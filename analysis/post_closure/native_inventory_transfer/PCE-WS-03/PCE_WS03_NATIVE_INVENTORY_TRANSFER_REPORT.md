@@ -9,16 +9,18 @@
 **Output root:** `analysis/post_closure/native_inventory_transfer/PCE-WS-03/` (exactly 9 files)  
 **Completion status:** `MECHANISM_PARTIAL`  
 **Independent acceptance baseline:** `49be2e5a53760048773d4ae4e4cd4ceaa5930a9a` — audit result `PARTIAL` (findings F-01..F-04)  
-**This revision:** remediation of F-01..F-04 plus a latent CSV well-formedness fix; no protected baseline modified.
+**Re-audit baseline:** `833218060eac216014abd31ff0b8dcf0096da5cb` — result `PARTIAL` (F-01/F-03/F-04 accepted; F-02 hash traceability disputed)  
+**This revision:** F-02 hash-provenance hardening (SHA-256 + Git blob SHA-1 + remote GitHub verification) plus F-01..F-04 remediation retained; no protected baseline modified.
 
 ---
 
-## 0. 独立审计整改记录（F-01..F-04）
+## 0. 独立审计整改记录（F-01..F-04、F-02b）
 
 | 发现 | 审计指出的问题 | 本次整改 |
 |------|----------------|----------|
 | F-01 | `bTakePlayerInventory` 分支极性写反：`__NFUN_129__` = `!`，因此 `if(!bTakePlayerInventory)` 销毁 transfer-only 拾取物；`else`（true）才把匹配库存写入持久化拾取物并从 Pawn 移除 | 已按源码改正 `02` CS-006、`03` ST-002、`04` DEP-003、报告第 2/5/7/8 节；补充 `SendPlayerToJail.uc:26` 的 base-game jail 触发路径；其他置位路径收窄为 `ConvertToNewGameState.uc:54` 与 mod `ACTION_SendPlayer`/`ArcadePointPlus` 等未运行时验证的路径 |
 | F-02 | `VAL-002` 声称 15 个哈希记录在 `01/02/04`，但 `01/02` 没有 `source_hash` 字段；`04` DEP-009 的 AddInventory/DeleteInventory 哈希实际是 `Pawn.uc`/`ConsolidateItems.uc` 的哈希 | `01/02/03/05` 均新增 `source_hash` 列；`04` 全部重算；所有单元格采用 `文件路径=sha256:<hash>`；DEP-009 修正为 AddInventory `4267d95a...`、DeleteInventory `ac746074...`、PostTravel `db361ace...`；`VAL-002` 重写为可复算的路径+算法+值 |
+| F-02b | 复验称 6 项来源哈希与 GitHub 文件不匹配（`PickupFunction.uc`、`ConsolidateItems.uc`、`SendPlayerToJail.uc`、`GameState.uc`、`P2Player/TravelPostAccept.uc`、`ConvertToNewGameState.uc`） | 按提交 `83321806` 从 GitHub raw 与 GitHub Contents API 逐项复核：22/22 个文件的 SHA-256 与记录值一致，6 个复验前缀无法从该提交的任何对应路径复现，故未把记录改成不可复现值。新增 `source_git_blob_sha1` 列，22/22 与 GitHub Contents API 的 `sha` 一致；`VAL-002` 重写并新增 `VAL-025` 远程 blob 校验 |
 | F-03 | `04` DEP 汇总 `UNRESOLVED_RELATION(4)` 无法从九行复现；`06` DISP 汇总误写“3 层 NOT_VERIFIABLE” | `04` 汇总改为 primary/all-tag 两种口径：primary `CALLBACK_ONLY(2)`/`UNRESOLVED_RELATION(3)`；all-tag `CALLBACK_ONLY(3)`/`UNRESOLVED_RELATION(3)`。`06` 汇总改为 `CONFIRMED(4) / PARTIALLY_CONFIRMED(3) / NOT_VERIFIABLE(2) / UNRESOLVED(0)` |
 | F-04 | `__NFUN_272__` 不在 PCE-WS-02 已验证的 14 个 token 中，不能直接声称其已被独立验收 | 新增 `01` OWN-010：源码语义 `CONFIRMED`（`Actor.uc:809` `native(272)` SetOwner；`P2Pawn.uc:3205/3435`），v5100 token 对应 `PARTIALLY_CONFIRMED`，ELF 注册/地址 `NOT_VERIFIABLE`；`02` CS-001/CS-002、`03` ST-005、`06` DISP-04 同步标注边界。`__NFUN_272__` 仍不在 PCE-WS-02 集合内，未新增任何原生索引断言 |
 | 附加 | 原 CSV 的自由文本逗号未加引号，导致多行（含汇总行）列数错位 | 七个 CSV 全部以标准 CSV 引号重建；每行列数与 header 严格一致（`VAL-024`）；未改变任何受保护文件 |
@@ -208,7 +210,23 @@
 
 ## 12. 验证与 manifest（`07_PCE_WS03_VALIDATION.csv` + `MANIFEST.sha256`）
 
-- 24 条验证项：22 PASS / 2 NOT_VERIFIABLE（VAL-007 指令地址不适用于脚本函数；VAL-015 全局守恒不可证） / 0 FAIL。新增 VAL-020（`__NFUN_272__` 边界）、VAL-021（F-01 极性整改）、VAL-022（F-03 计数对账）、VAL-023（F-01..F-04 整改）、VAL-024（CSV 结构完整性）。
+- 25 条验证项：23 PASS / 2 NOT_VERIFIABLE（VAL-007 指令地址不适用于脚本函数；VAL-015 全局守恒不可证） / 0 FAIL。新增 VAL-020（`__NFUN_272__` 边界）、VAL-021（F-01 极性整改）、VAL-022（F-03 计数对账）、VAL-023（F-01..F-04 整改）、VAL-024（CSV 结构完整性）、VAL-025（GitHub 远程 blob 校验）。
+- 哈希追溯采用双标识：每个 `source_locator` 文件同时记录 `path=sha256:<hash>` 与 `path=git-blob-sha1:<sha1>`。按提交 `83321806` 的 GitHub raw 内容与 Contents API 复核，22/22 SHA-256 一致、22/22 blob SHA-1 一致。复验列出的 6 个 SHA-256 前缀（`66f84286`、`cdf8390d`、`d41e53d7`、`75a18fa0`、`61535ee0`、`bceae353`）无法从该提交的对应路径复现，因此未采用；记录值保持 canonical。
+
+**12.1 哈希复核命令（可重复）**
+
+```bash
+# 主仓库文件（示例：PickupFunction.uc）
+curl -fsSL https://raw.githubusercontent.com/ousaki410/postal2/833218060eac216014abd31ff0b8dcf0096da5cb/decompiled_functions/Postal2Game/P2PowerupInv/PickupFunction.uc | sha256sum
+git hash-object decompiled_functions/Postal2Game/P2PowerupInv/PickupFunction.uc
+
+# 子模块文件（示例：GameState.uc；子模块提交 de4a881）
+curl -fsSL https://raw.githubusercontent.com/Kizoky/p2unrealscript/de4a8811092c78dc217d26be1081c7aa4085e2b0/Postal2Game/Classes/GameState.uc | sha256sum
+git -C ref/v1407-kizoky hash-object Postal2Game/Classes/GameState.uc
+```
+
+第一个命令输出 `path=sha256` 的记录值；第二个输出 `path=git-blob-sha1` 的记录值。GitHub Contents API 的 `sha` 字段与第二条命令一致。复核结果：22/22 SHA-256、22/22 Git blob SHA-1 均匹配；复验的 6 个 SHA-256 前缀无法从提交 `83321806` 复现（对应文件实际为 `49281eaf`、`0f6a09ad`、`7ec12468`、`c2edac2e`、`f6cbbcee`、`58d46222`）。未把任何可复算哈希改为不可复现值。
+
 - 文件存在不等于机制正确；报告自证不等于独立验证。所有结论均锚定到已读取的反编译源与参考源，未进行游戏执行、`.usa` 访问、网络测试、新 UELib 提取、解析器修改、完整 CFG 重建或全量 ELF 反汇编导出。
 - `MANIFEST.sha256` 覆盖前 8 个文件（报告 + 01-07 CSV），**排除自身**；目录恰好包含 9 个文件；manifest 覆盖的 8 个文件哈希均可验证。
 - 全部 7 个 CSV 以标准引号重建，所有行的列数与 header 一致（VAL-024），修正了原交付物中自由文本逗号导致的列错位。
@@ -245,7 +263,7 @@
 | 5 | `04_TRAVEL_INVENTORY_DEPENDENCY.csv` | Travel-Inventory 依赖（9 个，DEP-001..DEP-009；计数与哈希已修正） |
 | 6 | `05_TRANSFER_INTEGRITY_AND_LIMITATIONS.csv` | 转移完整性与局限（8 个检查，INT-001..INT-008） |
 | 7 | `06_GUR061_MECHANISM_DISPOSITION.csv` | GUR-061 机制处置（9 层，DISP-01..DISP-09；整体 PARTIALLY_CONFIRMED → MECHANISM_PARTIAL） |
-| 8 | `07_PCE_WS03_VALIDATION.csv` | 验证记录（24 项，22 PASS / 2 NOT_VERIFIABLE / 0 FAIL） |
+| 8 | `07_PCE_WS03_VALIDATION.csv` | 验证记录（25 项，23 PASS / 2 NOT_VERIFIABLE / 0 FAIL；含 VAL-025 远程 blob 校验） |
 | 9 | `MANIFEST.sha256` | 覆盖文件 1–8，排除自身 |
 
 **治理声明：** Phase 3 保持行政关闭；WP01–WP04 历史状态不变；GUR-061 权威寄存器条目保持不变（OPEN_BLOCKED_BY_NATIVE / PRESERVED / Not reconstructed）；89 条寄存器不变；PCE-WS-02 及其独立验收保持封存；静态证据单独不确认任何运行时库存行为。独立验收的 `PARTIAL` 状态不因本次整改自动升级；需重新独立复验。
