@@ -69,54 +69,59 @@ The `Success` (`+0x8c`), `SentJoin` (`+0x90`), `LonePlayer` (`+0x94`), and `File
 
 The Tick pending gate at `0x81ddbb8` proceeds to `LoadMap` (vtable `+0xdc` call at `0x81ddc52`) only when `Success != 0 && FilesNeeded == 0 && SentJoin == 0`; otherwise it keeps waiting.
 
-### 1.5 Single-player local travel does **not** construct/populate `UPendingLevel`
+### 1.5 Single-player local travel — Tick calls `Browse`, not a no-op stub
 
 - `UGameEngine::SetClientTravel` (`0x81d6320`) writes the travel URL into the viewport fields `+0x118` (TravelType), `+0x11c` (TravelURL string), `+0x120`, `+0x124`, `+0x128` (bTravelItems). It does **not** touch `[Engine+0x118]` (GPendingLevel).
-- `UGameEngine::Tick` local-travel branch (`0x81dd594`–`0x81dd6ff`) reads the viewport TravelURL, constructs a temporary `FURL`, calls `[vtable+0xd8]` (= `UEngine::edcamMouseControl`, a no-op stub returning 0; see §2), destroys the temporary `FURL`, and **clears** the viewport TravelURL. It never reads or writes GPendingLevel.
-- `UGameEngine::Tick` pending branch (`0x81dd730`) reads `[Engine+0x118]` (GPendingLevel); when NULL it jumps to `0x81dd910` — the independent no-pending path. Local travel follows this no-pending path.
+- `UGameEngine::Tick` local-travel branch (`0x81dd594`–`0x81dd6ff`) reads the viewport TravelURL, constructs a temporary `FURL`, and at `0x81dd631` calls `[vtable+0xd8]`. Per WP04 scope correction, `UGameEngine` vtable symbol is `0x847cca0`, actual vptr address point is `0x847cca8` (symbol + 8, skipping offset-to-top/typeinfo), so `vptr + 0xd8 = 0x847cd80`, which contains `0x081d31a0` = `UGameEngine::Browse`. The call is therefore **`UGameEngine::Browse`**, not a no-op stub.
+- After the call returns, the temporary `FURL` is destroyed and the viewport TravelURL is cleared (`0x81dd633`–`0x81dd652`).
+- `UGameEngine::Tick` pending branch (`0x81dd730`) reads `[Engine+0x118]` (GPendingLevel); when NULL it jumps to `0x81dd910` — the independent no-pending path.
 
-**Conclusion (Q1):** `UPendingLevel` is constructed only in the network `Browse` path (`UNetPendingLevel`) and the demo playback path (`UDemoPlayPendingLevel` → base ctor). Single-player local travel does **not** construct or populate `UPendingLevel`; it follows the pending==NULL branch in `Tick`. `Success`/`SentJoin`/`FilesNeeded` are populated only by the network pending receive callbacks, not by local travel.
+**Conclusion (Q1):** `UPendingLevel` is constructed in the `Browse` path via `UNetPendingLevel::UNetPendingLevel` (`0x830c8b0`, stored to `[Engine+0x118]` GPendingLevel), and in the demo playback path via `UDemoPlayPendingLevel` ctor → base `UPendingLevel` ctor (`0x830bf90`, xref `0x8302f2c`). `SetClientTravel` alone does not write GPendingLevel, but `Tick` routes local-travel URL through `UGameEngine::Browse` (`[vtable+0xd8]` at `0x81dd631`), and Browse internally contains the `UNetPendingLevel` construction call (`0x81d3b05` → `0x830c8b0`) guarded by `FURL::IsInternal()` and `GIsClient` checks. Whether a single-player local URL satisfies Browse's internal conditions to construct `UNetPendingLevel` has **not** been fully resolved in this read-only research; it cannot be ruled out solely because `SetClientTravel` does not directly write GPendingLevel. `Success`/`SentJoin`/`FilesNeeded` are populated only by the network pending receive callbacks (`NotifyReceivedText`/`NotifyReceivedFile`/`SendJoin`), not by local travel directly.
 
 ---
 
-## 2. The `[vtable+0xd8]` virtual call in Tick local travel
+## 2. The `[vtable+0xd8]` virtual call in Tick local travel — resolves to `UGameEngine::Browse`
 
-### 2.1 Vtable resolution
+### 2.1 Vtable resolution (corrected per WP04 scope correction)
 
-`UGameEngine` vtable base: `0x847cca0`. Slot byte offset `0xd8` reads from file address `0x847cd78`, which contains `e0 60 1c 08` = `0x081c60e0`.
+`UGameEngine` vtable symbol: `0x847cca0`. Actual vptr address point: `0x847cca8` (symbol + 8, skipping the 8-byte offset-to-top/typeinfo header). Slot byte offset `0xd8` reads from file address `0x847cca8 + 0xd8 = 0x847cd80`, which contains `a0 31 1d 08` = `0x081d31a0`.
 
-Symbol at `0x081c60e0`: `UEngine::edcamMouseControl(UViewport*)`.
+Symbol at `0x081d31a0`: `UGameEngine::Browse(FURL, TMap<FString, FString> const*, FString&)`.
 
-Disassembly:
+For reference, `vptr + 0xdc = 0x847cd84` contains `60 6b 1d 08` = `0x081d6b60` = `UGameEngine::LoadMap`, consistent with WP04's confirmed `LoadMap` vtable slot.
+
+Disassembly of the call target:
 ```
-081c60e0 <_ZN7UEngine17edcamMouseControlEP9UViewport>:
- 81c60e0:	31 c0                	xor    eax,eax     ; return 0
- 81c60e2:	c3                   	ret
+081d31a0 <_ZN11UGameEngine6BrowseE4FURLPK4TMapI7FStringS2_ERS2_>:
+ 81d31a0:	55                   	push   ebp
+  ...
 ```
-
-This is an **empty stub / no-op**: it takes no observable action on `this` or its argument, returns 0, and its return value is never checked by the caller.
 
 ### 2.2 Call context (`UGameEngine::Tick`, local travel branch)
 
 ```
 81dd5bd:  mov    ecx, [edi+0x120]   ; viewport->TravelURL.data
 81dd5c3:  mov    edx, [edi+0x118]   ; viewport->TravelType
-81dd5c9:  mov    esi, [eax+0xd8]    ; UGameEngine vptr -> vtable+0xd8 = edcamMouseControl
-81dd5de:  mov    eax, [edi+0x11c]   ; viewport->TravelURL (FString object)  ; or empty string if data is NULL
+81dd5c9:  mov    esi, [eax+0xd8]    ; UGameEngine vptr -> vtable+0xd8 = UGameEngine::Browse (0x81d31a0)
+81dd5de:  mov    eax, [edi+0x11c]   ; viewport->TravelURL (FString object)
 ...
 81dd605:  call   FURL::FURL(FURL*, wchar_t const*, ETravelType)  ; temporary FURL on stack
 ...
 81dd626:  mov    [esp], ebx         ; UGameEngine this
 81dd629:  mov    [esp+0x4], eax     ; &temporary FURL
 81dd62d:  mov    [esp+0x8], ecx     ; string pointer
-81dd631:  call   esi                ; call UEngine::edcamMouseControl (no-op)
+81dd631:  call   esi                ; call UGameEngine::Browse
 81dd633:  mov    eax, [ebp-0xdc]    ; temporary FURL address
 81dd63c:  call   FURL::~FURL()      ; destroy temporary FURL
 81dd641:  lea    eax, [edi+0x11c]   ; &viewport->TravelURL
 81dd652:  call   FStringNoInit::operator=(L"")  ; viewport->TravelURL = L""
 ```
 
-The net effect of the local-travel branch is **consume-and-discard**: read TravelURL, build a throwaway `FURL`, invoke a no-op virtual function, destroy the `FURL`, then clear the viewport TravelURL. It does **not** call `LoadMap`, does **not** touch `GPendingLevel`, and performs **no inventory operation**.
+The local-travel branch therefore **does call `UGameEngine::Browse`** (via `[vtable+0xd8]`), passing the constructed temporary `FURL`. After `Browse` returns, the temporary `FURL` is destroyed and the viewport TravelURL is cleared. `Browse` internally contains:
+- `UNetPendingLevel` construction at `0x81d3b05` (call to `0x830c8b0`), stored to `[Engine+0x118]` (GPendingLevel), guarded by `FURL::IsInternal()` and `GIsClient`.
+- Two `LoadMap` vtable call sites: `0x81d387b` (`[vtable+0xdc]`, guarded by `IsLocalInternal() != 0`) and `0x81d3d3c` (`[vtable+0xdc]`).
+
+Whether a single-player local URL satisfies Browse's internal conditions to reach `UNetPendingLevel` construction or either `LoadMap` call site has **not** been fully resolved in this read-only research. The `Tick → Browse → LoadMap` static call relationship confirmed by WP04 remains valid; this report does not overturn it. The cleared viewport TravelURL after the `Browse` call is a post-call side effect, not evidence that `Browse` was never invoked.
 
 ---
 
@@ -147,7 +152,7 @@ From the existing decompiled `.uc` sources (read-only reference only):
 - `SendPlayerTo.uc` — pre-travel: `TheGameState` inserted into `Player.Pawn` inventory via `AddInventory`; transfer-only pickups re-acquired via `SpawnCopy`+`PickupFunction`; then native travel; `TheGameState = none`.
 - `PostTravel.uc` — post-arrival: `TheGameState` recovered from pawn inventory via `FindInventoryType(GameStateClass)`; starting inventory inserted; listed inventory taken/destroyed.
 
-**Conclusion (Q2):** No native inventory-transfer helper function exists in the statically inspected ELF. Native-layer support is limited to the `bTravel` flag, `ExportTravel` textual property export, and `SpawnPlayActor` accepted-actor/travel-callback dispatch. Inventory transfer across levels is carried by script-layer `TravelInv` packing plus the `GameState` carrier inserted into the pawn inventory chain, not by a native serialiser.
+**Conclusion (Q2):** No independent native inventory-transfer helper function was located within the reviewed scope (`ExportTravel` at `0x81d6860`, `SpawnPlayActor` at `0x81f2c20`, and the Tick/Browse travel entry points). Native-layer support confirmed in this review is limited to the `bTravel` flag, `ExportTravel` textual property export, and `SpawnPlayActor` accepted-actor/travel-callback dispatch. Inventory transfer across levels appears to be carried by script-layer `TravelInv` packing plus the `GameState` carrier inserted into the pawn inventory chain. This is a **scope-bounded negative finding** (`NO_HELPER_LOCATED_WITHIN_REVIEWED_SCOPE`), not a strict proof that no such helper exists anywhere in the ELF; a full-ELF search was outside the read-only research authorization.
 
 ---
 
@@ -168,9 +173,9 @@ Consistent with the sealed PCE-WS-03 disposition and the authoritative GUR-061 r
 | Question | Static finding | Status |
 |----------|----------------|--------|
 | Q1a: Where is `UPendingLevel` constructed? | `UGameEngine::Browse` → `UNetPendingLevel` ctor (`0x830c8b0`, stored to `[Engine+0x118]`); `UDemoPlayPendingLevel` ctor → base `UPendingLevel` ctor (`0x830bf90`, xref `0x8302f2c`). Only two sites. | CONFIRMED (static) |
-| Q1b: Does local travel construct/populate `UPendingLevel`? | No. Local travel follows the pending==NULL branch in `Tick`; `SetClientTravel` only writes viewport TravelURL fields. | CONFIRMED (static) |
+| Q1b: Does local travel construct/populate `UPendingLevel`? | `Tick` routes local-travel URL through `UGameEngine::Browse` (`[vtable+0xd8]` at `0x81dd631`). Browse internally contains `UNetPendingLevel` construction (`0x81d3b05` → `0x830c8b0`) guarded by `IsInternal()`/`GIsClient`. Whether a single-player local URL satisfies Browse's internal conditions to construct `UNetPendingLevel` is **not fully resolved**; cannot be ruled out solely because `SetClientTravel` does not directly write GPendingLevel. | OPEN (within reviewed scope) |
 | Q1c: Who writes `Success`/`SentJoin`/`FilesNeeded`? | Network pending callbacks only: `SendJoin` (`+0x90`=1), `NotifyReceivedText` (`+0x8c`=1, `+0x98`++), `NotifyReceivedFile` (`+0x98`--). | CONFIRMED (static, network path) |
-| Q2a: Is there a native inventory-transfer helper? | No. `ExportTravel` is text property export; `SpawnPlayActor` handles accepted actors + callbacks; no native serialiser located. | CONFIRMED (negative finding) |
+| Q2a: Is there a native inventory-transfer helper? | No independent native inventory-transfer helper located within the reviewed scope (`ExportTravel`, `SpawnPlayActor`, Tick/Browse entry points). Scope-bounded negative finding (`NO_HELPER_LOCATED_WITHIN_REVIEWED_SCOPE`); not a strict proof of absence across the whole ELF. | NO_HELPER_LOCATED_WITHIN_REVIEWED_SCOPE |
 | Q2b: How is inventory transferred? | Script-layer `TravelInv` packing + `GameState` carrier in pawn inventory chain; native `bTravel` flag + `ExportTravel` text export + `TravelPreAccept`/`TravelPostAccept` callbacks. | CONFIRMED (mechanism location) |
 | Cross-travel pointer identity | Not provable statically; no instance proven to keep the same pointer across travel. | NOT_VERIFIABLE |
 | Inventory conservation | Not provable statically; no global invariant evidenced. | NOT_VERIFIABLE |
