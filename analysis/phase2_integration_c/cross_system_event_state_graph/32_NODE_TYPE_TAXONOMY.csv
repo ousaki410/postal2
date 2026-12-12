@@ -1,0 +1,50 @@
+node_type,category,description,source_phase,certainty
+INPUT_PHASE2D,Input,Phase 2D Global Closure artifacts,Phase 2D,CONFIRMED
+INPUT_PHASE2E,Input,Phase 2E NPC/AI/Weapons artifacts,Phase 2E,CONFIRMED
+INPUT_PHASE2F,Input,Phase 2F World/Level/Day artifacts,Phase 2F,CONFIRMED
+INPUT_PHASE2G,Input,Phase 2G Inventory/Economy artifacts,Phase 2G,CONFIRMED
+INPUT_INTEGRATION_A,Input,Integration A Player Lifecycle artifacts,Integration A,CONFIRMED
+INPUT_INTEGRATION_B,Input,Integration B Player State Persistence artifacts,Integration B,CONFIRMED
+SYSTEM_DEATH,System,Death & Combat System,Phase 2D/E/B,CONFIRMED
+SYSTEM_RESPAWN,System,Respawn System,Phase 2D/E/A/B,CONFIRMED
+SYSTEM_SAVE_LOAD,System,Save/Load System,Phase 2D/F/G/A/B,CONFIRMED
+SYSTEM_DAY_TRANSITION,System,Day Transition System,Phase 2F/G/B,CONFIRMED
+SYSTEM_LEVEL_TRAVEL,System,Level Transition System,Phase 2F/G,CONFIRMED
+SYSTEM_INVENTORY,System,Inventory System,Phase 2G,CONFIRMED
+SYSTEM_ECONOMY,System,Economy System,Phase 2G,CONFIRMED
+SYSTEM_COMBAT,System,Combat System,Phase 2E/G,CONFIRMED
+SYSTEM_NPC_AI,System,NPC AI System,Phase 2E,CONFIRMED
+SYSTEM_PLAYER_STATE,System,Player State Persistence,Integration A/B,CONFIRMED
+ENTITY_CATEGORY_SYSTEM,Entity,System Entities,All,CONFIRMED
+ENTITY_CATEGORY_ACTOR,Entity,Actor Entities,Phase 2D/E,CONFIRMED
+ENTITY_CATEGORY_ITEM,Entity,Item Entities,Phase 2G,CONFIRMED
+ENTITY_CATEGORY_WEAPON,Entity,Weapon Entities,Phase 2E/G,CONFIRMED
+ENTITY_CATEGORY_PLAYER,Entity,Player Entities,Integration A/B,CONFIRMED
+ENTITY_CATEGORY_NPC,Entity,NPC Entities,Phase 2E,CONFIRMED
+ENTITY_CATEGORY_ENVIRONMENT,Entity,Environment Entities,Phase 2F,CONFIRMED
+ENTITY_CATEGORY_PICKUP,Entity,Pickup Entities,Phase 2G,CONFIRMED
+EVENT_CATEGORY_CALL,Event,Direct Call Events,All,CONFIRMED
+EVENT_CATEGORY_DISPATCH,Event,Event Dispatch Events,All,CONFIRMED
+EVENT_CATEGORY_CALLBACK,Event,Callback Events,All,CONFIRMED
+STATE_CATEGORY_PROPERTY,State,Property State,Phase 2D,CONFIRMED
+STATE_CATEGORY_TRANSITION,State,State Transition Events,Phase 2E,CONFIRMED
+STATE_CATEGORY_CONTROLLER,State,Controller State,Integration A,CONFIRMED
+EDGE_CATEGORY_DIRECT_CALL,EdgeCategory,Direct Call Edges,All,CONFIRMED
+EDGE_CATEGORY_NATIVE_CALL,EdgeCategory,Native Call Edges,All,CONFIRMED
+EDGE_CATEGORY_EVENT_DISPATCH,EdgeCategory,Event Dispatch Edges,All,CONFIRMED
+EDGE_CATEGORY_CALLBACK,EdgeCategory,Callback Edges,All,CONFIRMED
+EDGE_CATEGORY_STATE_READ,EdgeCategory,State Read Edges,All,CONFIRMED
+EDGE_CATEGORY_STATE_WRITE,EdgeCategory,State Write Edges,All,CONFIRMED
+EDGE_CATEGORY_STATE_TRANSITION,EdgeCategory,State Transition Edges,All,CONFIRMED
+EDGE_CATEGORY_OBJECT_CREATE,EdgeCategory,Object Create Edges,All,CONFIRMED
+EDGE_CATEGORY_OBJECT_DESTROY_REQUEST,EdgeCategory,Object Destroy Request Edges,All,CONFIRMED
+EDGE_CATEGORY_REFERENCE_ASSIGNMENT,EdgeCategory,Reference Assignment Edges,All,CONFIRMED
+EDGE_CATEGORY_OWNERSHIP_RELATION,EdgeCategory,Ownership Relation Edges,All,CONFIRMED
+EDGE_CATEGORY_POSSESSION,EdgeCategory,Possession Edges,All,CONFIRMED
+EDGE_CATEGORY_REPLICATION_ASSOCIATION,EdgeCategory,Replication Association Edges,All,CONFIRMED
+EDGE_CATEGORY_INVENTORY_TRANSFER,EdgeCategory,Inventory Transfer Edges,Phase 2G,CONFIRMED
+EDGE_CATEGORY_SERIALIZE,EdgeCategory,Serialize Edges,Integration B,CONFIRMED
+EDGE_CATEGORY_DESERIALIZE,EdgeCategory,Deserialize Edges,Integration B,CONFIRMED
+EDGE_CATEGORY_DAY_TRANSITION,EdgeCategory,Day Transition Edges,Phase 2F,CONFIRMED
+EDGE_CATEGORY_LEVEL_TRAVEL,EdgeCategory,Level Travel Edges,Phase 2F,CONFIRMED
+EDGE_CATEGORY_INFERRED_DEPENDENCY,EdgeCategory,Inferred Dependency Edges,All,INFERRED

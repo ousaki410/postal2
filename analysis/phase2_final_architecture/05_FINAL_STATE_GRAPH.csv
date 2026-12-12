@@ -1,0 +1,20 @@
+state_variable_id,state_variable_name,package_class,subsystem,state_operation,source_operation,state_result,evidence_trace_ids,certainty,locator_status,limitation
+STA-GAMEINFO-WAITING-FOR-PLAYERS-FALSE,bWaitingToStartMatch=false,,SYS-ENGINE-GAMEINFO,DECLARED,variable declaration,UNKNOWN,TR-B-0037,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-GAMEINFO-MATCH-STARTED,bMatchHasBegun=true,,SYS-ENGINE-GAMEINFO,DECLARED,variable declaration,UNKNOWN,TR-B-0037,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-PAWN-DEATH-PLAYED,bPlayedDeath=true,,SYS-ENGINE-PAWN,DECLARED,variable declaration,UNKNOWN,TR-B-0038,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-LOAD-RESTORED,Load-time appearance/loadout restored,,SYS-P2-SAVELOAD,DECLARED,variable declaration,UNKNOWN,TR-B-0021,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-DAY-INCREMENTED,Day incremented,,SYS-P2-DAY,DECLARED,variable declaration,UNKNOWN,TR-B-0023,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-TRAVEL-REQUESTED,Server travel requested,,SYS-P2-TRAVEL,DECLARED,variable declaration,UNKNOWN,TR-B-0028,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-TRAVEL-COMPLETED,Level travel completed,,SYS-P2-TRAVEL,DECLARED,variable declaration,UNKNOWN,,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-WEAPON-ACQUIRED,Weapon inventory acquired,,SYS-P2-WEAPON,DECLARED,variable declaration,UNKNOWN,,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-WEAPON-CONSUMED,Consumption/destroy path completed,,SYS-P2-WEAPON,DECLARED,variable declaration,UNKNOWN,TR-2G-C003,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-PRI-REGISTERED,PRI registered in PRIArray,,SYS-ENGINE-GRI,DECLARED,variable declaration,UNKNOWN,,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-PRI-REMOVED,PRI removed from PRIArray,,SYS-ENGINE-GRI,DECLARED,variable declaration,UNKNOWN,,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-POSSESSED,Pawn possessed by controller,,SYS-ENGINE-PAWN,DECLARED,variable declaration,UNKNOWN,,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-BDELAYEDSTART-TRUE,bDelayedStart=true read in PostLogin,,SYS-ENGINE-GAMEINFO,DECLARED,variable declaration,UNKNOWN,TR-A-0158,UNKNOWN,SOURCE_RESOLVED,Property declaration does not constitute state write
+STA-BDELAYEDSTART-TRUE,,,,STATE_READ,PostLogin reads bDelayedStart in the RestartPlayer branch condition.,PARTIAL,TR-A-0158,CONFIRMED,LOCATOR_RESOLVED,
+OBJ-GAMEINFO-INSTANCE,,,,REFERENCE_ASSIGNMENT,Spawn result is assigned to GameInfo.GameReplicationInfo.,NOT_APPLICABLE,TR-A-0150,CONFIRMED,LOCATOR_RESOLVED,
+OBJ-PLAYERCONTROLLER-INSTANCE,,,,REFERENCE_ASSIGNMENT,GameInfo.Login writes NewPlayer.GameReplicationInfo after controller spawn.,CONFIRMED,TR-A-0151,CONFIRMED,LOCATOR_RESOLVED,
+OBJ-PLAYERCONTROLLER-INSTANCE,,,,REFERENCE_ASSIGNMENT,PRI spawn result is assigned to Controller.PlayerReplicationInfo.,NOT_APPLICABLE,TR-A-0153,CONFIRMED,LOCATOR_RESOLVED,
+OBJ-PLAYERCONTROLLER-INSTANCE,,,,REFERENCE_ASSIGNMENT,Pawn.PossessedBy sets Pawn.Controller = C as its first statement.,CONFIRMED,TR-A-0163,CONFIRMED,LOCATOR_RESOLVED,
+OBJ-PRI-INSTANCE,,,,REFERENCE_ASSIGNMENT,Pawn.PossessedBy sets Pawn.PlayerReplicationInfo when C.PlayerReplicationInfo is non-none.,PARTIAL,TR-A-0164,CONFIRMED,LOCATOR_RESOLVED,

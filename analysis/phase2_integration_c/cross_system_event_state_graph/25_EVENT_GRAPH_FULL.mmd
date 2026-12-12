@@ -1,0 +1,83 @@
+```mermaid
+graph TD
+    %% Event Graph - Full 28 Edge Types
+    classDef SYSTEM fill:#f9f,stroke:#333,stroke-width:2px
+    classDef ENTITY fill:#bbf,stroke:#333,stroke-width:2px
+    classDef EVENT fill:#bfb,stroke:#333,stroke-width:2px
+
+    %% Systems (9)
+    Death[Death System]:::SYSTEM
+    Respawn[Respawn System]:::SYSTEM
+    SaveLoad[Save/Load System]:::SYSTEM
+    DayTrans[Day Transition]:::SYSTEM
+    LevelTravel[Level Travel]:::SYSTEM
+    Inventory[Inventory System]:::SYSTEM
+    Economy[Economy System]:::SYSTEM
+    Combat[Combat System]:::SYSTEM
+    NPC_AI[NPC AI System]:::SYSTEM
+    PlayerState[Player State]:::SYSTEM
+
+    %% Events (10)
+    PlayerDeath[PlayerDeath]:::EVENT
+    PawnDestroyed[PawnDestroyed]:::EVENT
+    RespawnInit[RespawnInitialize]:::EVENT
+    SaveTrigger[SaveGameTrigger]:::EVENT
+    LoadGame[LoadGame]:::EVENT
+    DayStart[DayStart]:::EVENT
+    DayEnd[DayEnd]:::EVENT
+    TelepadTravel[TelepadTravel]:::EVENT
+    WeaponPickup[WeaponPickup]:::EVENT
+    ConsumptionComplete[ConsumptionComplete]:::EVENT
+
+    %% 28 Edge Types as subgraph categories
+    subgraph DIRECT_CALL[DIRECT_CALL]
+    end
+    subgraph NATIVE_CALL[NATIVE_CALL]
+    end
+    subgraph EVENT_DISPATCH[EVENT_DISPATCH]
+    end
+    subgraph CALLBACK[CALLBACK]
+    end
+    subgraph STATE_READ[STATE_READ]
+    end
+    subgraph STATE_WRITE[STATE_WRITE]
+    end
+    subgraph STATE_TRANSITION[STATE_TRANSITION]
+    end
+    subgraph OBJECT_CREATE[OBJECT_CREATE]
+    end
+    subgraph OBJECT_DESTROY_REQUEST[OBJECT_DESTROY_REQUEST]
+    end
+    subgraph REFERENCE_ASSIGNMENT[REFERENCE_ASSIGNMENT]
+    end
+    subgraph OWNERSHIP_RELATION[OWNERSHIP_RELATION]
+    end
+    subgraph POSSESSION[POSSESSION]
+    end
+    subgraph REPLICATION_ASSOCIATION[REPLICATION_ASSOCIATION]
+    end
+    subgraph INVENTORY_TRANSFER[INVENTORY_TRANSFER]
+    end
+    subgraph SERIALIZE[SERIALIZE]
+    end
+    subgraph DESERIALIZE[DESERIALIZE]
+    end
+    subgraph DAY_TRANSITION[DAY_TRANSITION]
+    end
+    subgraph LEVEL_TRAVEL[LEVEL_TRAVEL]
+    end
+    subgraph INFERRED_DEPENDENCY[INFERRED_DEPENDENCY]
+    end
+
+    %% Key flows (10 instantiated edges)
+    PlayerDeath -->|DIRECT_CALL| RespawnInit
+    PawnDestroyed -->|EVENT_DISPATCH| ConsumptionComplete
+    RespawnInit -->|DIRECT_CALL| WeaponPickup
+    SaveTrigger -->|DIRECT_CALL| LoadGame
+    TelepadTravel -->|DIRECT_CALL| ConsumptionComplete
+    WeaponPickup -->|DIRECT_CALL| ConsumptionComplete
+    LoadGame -->|DIRECT_CALL| TelepadTravel
+    DayStart -->|EVENT_DISPATCH| ConsumptionComplete
+    DayEnd -->|EVENT_DISPATCH| ConsumptionComplete
+    WeaponPickup -->|DIRECT_CALL| ConsumptionComplete
+```

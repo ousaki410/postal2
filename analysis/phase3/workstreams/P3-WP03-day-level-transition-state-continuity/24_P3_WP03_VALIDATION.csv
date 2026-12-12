@@ -1,0 +1,82 @@
+check_id,validation_check,expected_result,actual_result,status,evidence_command,notes
+V-001,WP03 output directory exists,Directory present,Directory present,PASS,test -d analysis/phase3/workstreams/P3-WP03-day-level-transition-state-continuity,New work package only.
+V-002,Exactly 25 CSVs numbered 00-24 are present,25 files,25 files,PASS,ls 0*.csv 1*.csv 2*.csv | wc -l,00 through 24 inclusive.
+V-003,All CSV rows have a consistent field count per file,No ragged rows,No ragged rows,PASS,python csv width check,Every file parsed with one width.
+V-004,All CSVs are UTF-8 parseable,Parse OK,Parse OK,PASS,python csv.reader,No decode or quoting failure.
+V-005,Source inventory has 134 artifact rows,134,134,PASS,wc -l 00_P3_WP03_SOURCE_INVENTORY.csv,Header plus 134 data rows.
+V-006,Every source-inventory path exists,No MISSING rows,No MISSING rows,PASS,test -f each artifact_path,All 134 paths resolve.
+V-007,Every source-inventory SHA-256 matches the current file,All match,All match,PASS,sha256sum each artifact_path,Recomputed at validation time.
+V-008,Source inventory has no duplicate artifact paths,0 duplicates,0 duplicates,PASS,sort | uniq -d,One row per path.
+V-009,Errand callgraph row count,19 edges,19 edges,PASS,wc -l 01_ERRAND_COMPLETION_CALLGRAPH.csv,EC-01..EC-19.
+V-010,Day callgraph row count,31 edges,31 edges,PASS,wc -l 02_DAY_TRANSITION_CALLGRAPH.csv,DT-01..DT-31.
+V-011,Day state ledger row count,20 states,20 states,PASS,wc -l 03_DAY_TRANSITION_STATE_LEDGER.csv,DL-01..DL-20.
+V-012,Level-travel request matrix row count,18 requests,18 requests,PASS,wc -l 04_LEVEL_TRAVEL_REQUEST_MATRIX.csv,RQ-01..RQ-18.
+V-013,Level-travel processing matrix row count,18 stages,18 stages,PASS,wc -l 05_LEVEL_TRAVEL_PROCESSING_MATRIX.csv,PR-01..PR-18.
+V-014,Pre-accept matrix row count,23 callbacks,23 callbacks,PASS,wc -l 06_TRAVEL_PRE_ACCEPT_MATRIX.csv,PA-01..PA-23.
+V-015,Post-accept matrix row count,28 callbacks,28 callbacks,PASS,wc -l 07_TRAVEL_POST_ACCEPT_MATRIX.csv,PO-01..PO-28.
+V-016,First-level initialization row count,20 stages,20 stages,PASS,wc -l 08_FIRST_LEVEL_OF_DAY_INITIALIZATION.csv,FL-01..FL-20.
+V-017,Load restoration row count,18 stages,18 stages,PASS,wc -l 09_LOAD_RELATED_TRAVEL_RESTORATION.csv,LR-01..LR-18.
+V-018,Object continuity row count,15 objects/stages,15 objects/stages,PASS,wc -l 10_OBJECT_CONTINUITY_AND_IDENTITY.csv,OC-01..OC-15.
+V-019,Inventory/equipment row count,14 rows,14 rows,PASS,wc -l 11_INVENTORY_EQUIPMENT_TRAVEL_CONTINUITY.csv,IN-01..IN-14.
+V-020,Health/armor/economy row count,12 rows,12 rows,PASS,wc -l 12_HEALTH_ARMOR_ECONOMY_CONTINUITY.csv,HE-01..HE-12.
+V-021,Player/weapon selection row count,14 rows,14 rows,PASS,wc -l 13_PLAYER_WEAPON_SELECTION_CONTINUITY.csv,PS-01..PS-14.
+V-022,GameState flag ledger row count,20 fields,20 fields,PASS,wc -l 14_GAMESTATE_FLAG_FIELD_LEDGER.csv,GF-01..GF-20.
+V-023,Errand reset/replay row count,16 stages,16 stages,PASS,wc -l 15_ERRAND_STATE_RESET_AND_REPLAY.csv,ER-01..ER-16.
+V-024,Day counter/URL commit row count,18 operations,18 operations,PASS,wc -l 16_DAY_COUNTER_AND_URL_COMMIT.csv,DC-01..DC-18.
+V-025,Eight-boundary matrix has exactly 8 rows,8,8,PASS,wc -l 17_EIGHT_BOUNDARY_SEPARATION_MATRIX.csv,BND-01..BND-08.
+V-026,All eight required boundary names are present,All 8,All 8,PASS,grep boundary_name column,"ERRAND_COMPLETION, DAY_TRANSITION, LEVEL_TRAVEL_REQUEST, LEVEL_TRAVEL_PROCESSING, TRAVEL_PRE_ACCEPT, TRAVEL_POST_ACCEPT, FIRST_LEVEL_OF_DAY_INITIALIZATION, LOAD_RELATED_TRAVEL_RESTORATION."
+V-027,Scenario reconciliation row count,13 scenarios,13 scenarios,PASS,wc -l 18_SCENARIO_RECONCILIATION.csv,Includes SCN-02a/02b split and death scenario.
+V-028,Scenario matrix marks death/respawn NOT_VERIFIABLE,NOT_VERIFIABLE present,NOT_VERIFIABLE present,PASS,grep SCN-08 18_SCENARIO_RECONCILIATION.csv,No death body was reconstructed.
+V-029,Sequence model row count,17 stages,17 stages,PASS,wc -l 19_SEQUENCE_AND_ORDERING_MODEL.csv,SQ-01..SQ-17.
+V-030,Evidence traceability row count,43 traces,43 traces,PASS,wc -l 20_EVIDENCE_TRACEABILITY.csv,TR-WP03-001..040C and TR-WP03-041; 43 traces.
+V-031,"Traceability separates existence, locator resolution and claim support",3 populated columns,3 populated columns,PASS,python csv check,source_exists/locator_resolution/claim_support are separate and non-blank.
+V-032,Unique evidence groups map to one artifact each,"32 groups, 0 multi-artifact","32 groups, 0 multi-artifact",PASS,python group check,Repeated citations of one body share a group.
+V-033,CLM-0048 is not upgraded,NOT_SUPPORTED (upgrade),NOT_SUPPORTED (upgrade),PASS,grep TR-WP03-034 20_EVIDENCE_TRACEABILITY.csv,Historical status preserved.
+V-034,Locator ledger row count,25 locators,25 locators,PASS,wc -l 21_LOCATOR_RESOLUTION_LEDGER.csv,LOC-01..LOC-25.
+V-035,Locator statuses use only RESOLVED/PARTIAL/UNRESOLVED,3 allowed values,3 allowed values,PASS,python value check,No invented status.
+V-036,Locator ledger records native-body and helper gaps,Present,Present,PASS,grep LOC-06 LOC-09 LOC-10 21_LOCATOR_RESOLUTION_LEDGER.csv,"Includes helper tokens, super.SendPlayerEx and native ClientTravel."
+V-037,"Hash recheck covers 3 protected artifacts, 2 absence checks and 14 frozen manifests",19 rows,19 rows,PASS,wc -l 22_PROTECTED_AND_FROZEN_HASH_RECHECK.csv,PR-01..05 and FR-01..14.
+V-038,Unresolved register row count,24 entries,24 entries,PASS,wc -l 23_UNRESOLVED_REGISTER.csv,UR-01..UR-24.
+V-039,Unresolved register preserves the highest-impact gaps,UR-01..UR-24 present,UR-01..UR-24 present,PASS,grep unresolved_id 23_UNRESOLVED_REGISTER.csv,"Native ordering, helper identity, data tables, runtime success."
+V-040,Source-inventory scope values use only the declared scope vocabulary,12 allowed values,12 allowed values,PASS,python value check on 00_P3_WP03_SOURCE_INVENTORY.csv,"Eight boundaries plus ALL plus the three cross-cutting analysis areas OBJECT_CONTINUITY, INVENTORY_EQUIPMENT and HEALTH_ARMOR_ECONOMY."
+V-041,No .usa file exists in the work package,0,0,PASS,"find . -name ""*.usa""","No .usa was read, created or modified."
+V-042,.usa appears only in explicit no-access statements,Negative context only,Negative context only,PASS,"grep -n "".usa"" report",Report and validation explicitly deny access; no path is used.
+V-043,No game process is running,No match,No match,PASS,pgrep -x postal2-bin; pgrep -x postal2,No process with either game executable name was found.
+V-044,No SQLite WAL/SHM sidecar exists,Absent,Absent,PASS,ls database/*.sqlite3-wal database/*.sqlite3-shm,Read-only queries did not create sidecars.
+V-045,Protected binary hash matches,324c3916...94bb29,324c3916...94bb29,PASS,"sha256sum ""game/POSTAL 2/System/postal2-bin""",Full digest recorded in 22.
+V-046,Protected database hash matches,a2180db5...a55bb3,a2180db5...a55bb3,PASS,sha256sum database/postal2_reverse.sqlite3,Full digest recorded in 22.
+V-047,Protected disassembly hash matches,97a3b48c...110151,97a3b48c...110151,PASS,sha256sum /tmp/opencode/postal2_disasm.txt,Full digest recorded in 22.
+V-048,Phase 2 Final manifest verifies,24/24,24/24,PASS,custom annotated parser,No mismatch.
+V-049,Phase 3.2 errata manifest verifies,10/10,10/10,PASS,sha256sum -c,No historical file changed.
+V-050,WP01 manifest verifies,10/10,10/10,PASS,sha256sum -c,WP01 status untouched.
+V-051,WP02 manifest verifies,10/10,10/10,PASS,sha256sum -c,WP02 status untouched.
+V-052,Planning manifest verifies,8/8,8/8,PASS,sha256sum -c,No planning change.
+V-053,Integration A freeze verifies,33/33,33/33,PASS,custom parser rooted at integration A,Path-base issue only.
+V-054,Integration B freeze verifies,28/28,28/28,PASS,custom parser rooted at integration B,Path-base issue only.
+V-055,Integration C freeze verifies,38/38,38/38,PASS,sha256sum -c,No mismatch.
+V-056,Integration C Round 2 verifies,15/15,15/15,PASS,custom annotated parser,Header/size format handled.
+V-057,Integration A remediation verifies,17/17,17/17,PASS,sha256sum -c,No mismatch.
+V-058,Integration B player-state verifies,27/27,27/27,PASS,sha256sum -c,No mismatch.
+V-059,Integration C remediation verifies,20/20,20/20,PASS,sha256sum -c,No mismatch.
+V-060,Integration C independent audit verifies,10/10,10/10,PASS,sha256sum -c,No mismatch.
+V-061,Integration C audit Round 2 verifies,14/14,14/14,PASS,custom annotated parser,No mismatch.
+V-062,No file outside the WP03 directory was modified during this work package,0 files,0 files,PASS,find analysis game database -newermt 2026-12-08 11:00 excluding WP03,Only WP03 outputs changed.
+V-063,NEW_PHASE_512 is used only in the explicit non-use statement,Negative context only,Negative context only,PASS,grep -R NEW_PHASE_512 WP03,No phase file was opened or created.
+V-064,"No save file was read, created or modified",0,0,PASS,attestation + no save paths written,Only existing read-only analysis and extracted sources were accessed.
+V-065,No game resource was modified,0,0,PASS,protected hashes + mtime check,"Binary, database and disassembly unchanged."
+V-066,Report exists,File present,File present,PASS,test -f P3_WP03_DAY_LEVEL_TRANSITION_STATE_CONTINUITY_REPORT.md,Static report only.
+V-067,Report declares the acceptance status,CLOSED_WITH_UNRESOLVED_EVIDENCE,CLOSED_WITH_UNRESOLVED_EVIDENCE,PASS,grep Acceptance status report,Declared in the header.
+V-068,Report contains the no-game/no-save/no-.usa confirmation,Present,Present,PASS,grep Final confirmation report,Explicit attestation.
+V-069,Report names all eight boundaries,8/8,8/8,PASS,grep boundary table report,All boundary names appear.
+V-070,Four Mermaid graphs exist,4 files,4 files,PASS,ls *.mmd | wc -l,"ERRAND_DAY_TRANSITION, LEVEL_TRAVEL, FIRST_LEVEL_INIT, LOAD_RESTORATION."
+V-071,Mermaid graphs declare a flowchart and contain edges,4/4,4/4,PASS,grep flowchart and -->,Static text check only; no renderer was run.
+V-072,SHA-256 manifest exists,File present,File present,PASS,test -f P3_WP03_SHA256_MANIFEST.sha256,Covers 30 deliverables excluding itself.
+V-073,Manifest covers exactly 30 deliverables,30 entries,30 entries,PASS,wc -l manifest,25 CSVs + report + 4 graphs.
+V-074,Manifest passes sha256sum -c,0 failures,0 failures,PASS,sha256sum -c P3_WP03_SHA256_MANIFEST.sha256,Final integrity gate.
+V-075,Native super.SendPlayerEx body and behavior reproduced,Full native data flow,Not in extracted script,NOT_VERIFIABLE,21_LOCATOR_RESOLUTION_LEDGER.csv LOC-09,Only the script call site is visible.
+V-076,TravelPreAccept/TravelPostAccept invocation set and order reproduced,Known actor loop and order,Dispatcher only,NOT_VERIFIABLE,LOC-11/LOC-12,Caller-side native loop is absent.
+V-077,PostLoadGame vs PostTravel/TravelPostAccept order established,Known order,No script edge,NOT_VERIFIABLE,LOC-13,Engine-invoked callbacks; no runtime trace.
+V-078,Runtime map-load/travel success verified,Observed success,Static only,NOT_VERIFIABLE,no execution,No game was run.
+V-079,Exact Dude first-level predicate resolved,Independent helper mapping,Unresolved,NOT_VERIFIABLE,UR-01,Phase 2 CLM-0048 remains NOT_VERIFIABLE.
+V-080,Concrete PlayerInvList/TakeFromPlayerList/LoadoutDays values enumerated,Full data tables,Not extracted,NOT_VERIFIABLE,LOC-17/LOC-18,Default property data is absent.
+V-081,Save/load runtime round-trip verified,Runtime round-trip,No save access,NOT_VERIFIABLE,WP01 boundary,"No save file was read, created or modified."

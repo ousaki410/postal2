@@ -1,0 +1,10 @@
+item_id,item,description,evidence_detail,source_phase,research_status,limitation
+WED-0001,Map and Level Graph,Map and level graph,109 maps,Phase 2F,SELECTED_PARTIAL,Map declarations distinct from travel execution
+WED-0002,Telepad Destinations,Telepad destination references,222 Telepad URL records,Phase 2F,SELECTED_PARTIAL,Declared destinations ≠ confirmed travel
+WED-0003,Level-Travel Functions,Level-travel functions,"SendPlayerTo, SendPlayerLevelTransition","Phase 2F, Integration B",PARTIAL,Receiver unresolved on some calls
+WED-0004,GameInfo Travel,GameInfo travel methods,ProcessServerTravel,Integration B,PARTIAL,ClientTravel URL per controller
+WED-0005,Errand Completion,Errand completion,ErrandCompleted state,Phase 2F,SELECTED_PARTIAL,Errand→travel coupling claimed
+WED-0006,Day Transition,Day transition,"IncrementDay, CurrentDay","Integration B, Phase 2F",PARTIAL,Day-write coverage incomplete
+WED-0007,Current-Day State,Current-day state,CurrentDay property,Integration B,PARTIAL,Weekend boundary CurrentDay>=5
+WED-0008,Player-State Changes,Relevant player-state changes,Day-transition write sites,Integration B,PARTIAL,Beyond inspected subset unresolved
+WED-0009,Destination vs Travel,Destination definitions vs travel execution,Telepad catalog vs SendPlayerTo,Phase 2F,SELECTED_PARTIAL,No runtime travel outcome confirmed

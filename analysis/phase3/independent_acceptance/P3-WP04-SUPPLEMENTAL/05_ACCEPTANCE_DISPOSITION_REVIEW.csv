@@ -1,0 +1,19 @@
+disposition_id,item,errata_status,audit_status,status_change,evidence,notes
+D01,Source preservation,PASS,PASS,No change,/tmp snapshot diff (EV02); 02_MANIFEST_AND_HASH_AUDIT.csv of audit,None
+D02,Artifact structure,PASS,PASS,No change,Audit 01/03..12 CSVs,None
+D03,Native entry integrity,PASS,PASS,Clarified (receiver wording),03 TB-04 context; audit AUD-N01/N02,Remote delivery separate (D11)
+D04,LoadMap callsite integrity,PASS,PASS,No change,03 TB-07/TB-08,Pending construction (UR-WP04-06)
+D05,SetClientTravel body enumeration,PASS,PASS,No change,Audit AUD-S04,None (negative is body-bounded)
+D06,Tick travel branch coverage,PARTIAL,PARTIAL,No status change; scope qualifier added for Browse-internal LoadMap vcalls (TB-09). PARTIAL remains correct.,03_TICK_TRAVEL_BRANCH_MATRIX.csv,0x81ddda8 downstream semantics; TB-05 alternate entries
+D07,SpawnPlayActor callback ordering,PASS,PASS,Clarified: PASS is static-order only; runtime order remains D10 NOT_VERIFIABLE.,Audit AUD-N08..N13,Accepted-list membership (UR-WP04-13)
+D08,Level selection boundary,PASS,PASS,No change,Audit AUD-N06; LB-01..LB-10,Old-level teardown order; PRI/GRI (D17-adjacent gap)
+D09,PostTravel dispatch interpretation,PARTIAL,PARTIAL,No change; located-search wording endorsed over universal-negative reading.,05 AUD-C06; AUD-V09,Alternative dispatch existence unprovable either way
+D10,PostLoadGame/PostTravel runtime ordering,NOT_VERIFIABLE,NOT_VERIFIABLE,Explicitly NOT upgraded (guard path: prohibited item).,AUD-N14; UR-WP04-03,Requires runtime trace (unauthorized)
+D11,Remote ClientTravel RPC delivery,NOT_VERIFIABLE,NOT_VERIFIABLE,Explicitly NOT upgraded (prohibited item).,TR-WP04-029; CS-10,Requires network/native reconstruction authorization
+D12,Day-state commit ordering,PARTIAL,PARTIAL,No change,07 AUD-D01..D08,UR-WP04-08 joint firing; UR-WP04-01/02 predicates
+D13,WP03 trace count reconciliation,FAIL,FAIL,"FAIL stands for historical claim; audit separately accepts measured 47/44/34 as governing current values. FAIL record retained, not deleted.",02_WP03_TRACE_COUNT_RECONCILIATION.csv,Undocumented historical counting rule (if any) remains unrecovered
+D14,TriggersArr statement correction,FAIL,FAIL,FAIL stands for historical cleared-claim; NO_CLEAR_IN_THIS_FUNCTION + RETENTION_UNPROVEN accepted as governing correction.,01_TRIGGERSARR_SOURCE_RECONCILIATION.csv,Preflight erratum still requires separate authorization
+D15,Graph endpoint resolution,PASS,PASS,No change,11_GRAPH_DIAGRAM_RECONCILIATION.csv,Graph01 Tick simplification (see D06)
+D16,Mermaid rendering verification,NOT_VERIFIABLE,NOT_VERIFIABLE,Explicitly NOT upgraded (no renderer; none installed).,AUD-V18,Rendering only; textual parse stands
+D17,Runtime LoadMap success,NOT_VERIFIABLE,NOT_VERIFIABLE,Explicitly NOT upgraded (prohibited item).,UR-WP04-05,Requires authorized runtime (prohibited here)
+D18,Overall research completeness,PARTIAL,PARTIAL,PARTIAL stands; errata completeness does not upgrade WP04 acceptance.,Independent audit report section 16,D06/D09/D10/D11/D12/D13/D14/D16/D17 items

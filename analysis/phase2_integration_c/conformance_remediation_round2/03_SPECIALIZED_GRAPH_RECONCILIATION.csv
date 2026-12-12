@@ -1,0 +1,6 @@
+graph_file,graph_name,csv_row_count,raw_edge_ref_count,unique_edge_id_count,raw_edge_dup_count,raw_trace_ref_count,unique_trace_id_count,raw_trace_dup_count,bad_ref_count,bad_ref_detail,duplicate_edge_refs,certainty_mismatch_count,reconciliation_note
+05_EVENT_GRAPH.csv,Event Graph,9,11,11,0,9,9,0,0,(none),(none),0,"54 is raw occurrences, not unique IDs. Unique edges=44, unique traces=35 across all graphs."
+06_STATE_GRAPH.csv,State Graph,11,11,11,0,11,8,3,0,(none),(none),0,"54 is raw occurrences, not unique IDs. Unique edges=44, unique traces=35 across all graphs."
+07_OBJECT_LIFECYCLE_GRAPH.csv,Object Lifecycle Graph,18,18,18,0,20,18,2,0,(none),(none),0,"54 is raw occurrences, not unique IDs. Unique edges=44, unique traces=35 across all graphs."
+08_PERSISTENCE_GRAPH.csv,Persistence Boundary Graph,14,14,13,1,14,9,5,0,(none),CE-B-BE042A,0,"54 is raw occurrences, not unique IDs. Unique edges=44, unique traces=35 across all graphs."
+ALL_SPECIALIZED_GRAPHS,Aggregate,52,54,44,10,54,35,19,0,(none),CE-F-T003;CE-B-BE038A;CE-B-BE038B;CE-B-BE038C;CE-B-BE019;CE-B-BE020;CE-B-BE021B;CE-B-BE026B;CE-B-BE044;CE-B-BE042A,0,54 raw edge refs = 44 unique edge IDs; 54 raw trace refs = 35 unique trace IDs. 54 != 52 because 54 is an occurrence count. Duplicate edge CE-B-BE042A retained once in reconciliation.

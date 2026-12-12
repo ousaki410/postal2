@@ -1,0 +1,28 @@
+check_id,target,check_type,expected,observed,status,notes
+I-N001,08_EVENT_GRAPH.csv,node_id_uniqueness,All node IDs unique,10 unique of 10 rows,PASS,
+I-N002,08_EVENT_GRAPH.csv,node_type_validity,All event_category values in taxonomy,"EVENT_CATEGORY_CALL=5, EVENT_CATEGORY_DISPATCH=4, EVENT_CATEGORY_CALLBACK=1",PASS,event_category is the node type; event_id E-001..E-010 is the identifier
+I-N003,08_EVENT_GRAPH.csv,subsystem_validity,All subsystems valid,"src_component values: System.Death, System.Combat, etc.",PASS,
+I-N004,08_EVENT_GRAPH.csv,evidence_status_validity,All certainty in domain,Certainties: {'CONFIRMED': 10},PASS,
+I-N005,08_EVENT_GRAPH.csv,trace_reference_validity,All nodes have trace refs,"input_artifacts column contains generic artifact names, not trace IDs",PARTIAL,No specific trace IDs
+I-E001,09_EVENT_EDGE.csv,edge_id_uniqueness,All edge IDs unique,10 unique of 10,PASS,
+I-E002,09_EVENT_EDGE.csv,source_node_existence,All source nodes exist in node registry,0/10 source nodes (SYSTEM_*) exist in EVENT_GRAPH.csv (E-*),FAIL,Referential integrity failure: edge endpoints use SYSTEM_* IDs not present as nodes
+I-E003,09_EVENT_EDGE.csv,target_node_existence,All target nodes exist in node registry,0/10 target nodes (SYSTEM_*) exist in EVENT_GRAPH.csv (E-*),FAIL,Same referential integrity failure
+I-E004,09_EVENT_EDGE.csv,edge_type_validity,All edge types in taxonomy,"Types: {'DIRECT_CALL': 6, 'EVENT_DISPATCH': 4}",PASS,
+I-E005,09_EVENT_EDGE.csv,certainty_explicitness,All edges have certainty,Certainties: {'CONFIRMED': 10},PASS,
+I-E006,09_EVENT_EDGE.csv,trace_id_specificity,All edges have specific trace IDs,"0/10 edges have specific trace IDs; all use generic ""traceability A/B"" or ""call-site evidence A/B""",FAIL,No specific trace reference
+I-E007,09_EVENT_EDGE.csv,temporal_order_status,All edges have temporal_order_status,No temporal_order_status column exists,FAIL,Missing required field
+I-E008,09_EVENT_EDGE.csv,duplicate_edge_check,"No duplicate (src,dst,type) edges",No duplicates found,PASS,
+I-S001,09_EVENT_EDGE.csv,inferred_as_direct_call,No inferred deps labeled DIRECT_CALL,0 DIRECT_CALL edges with INFERRED evidence,PASS,
+I-S002,09_EVENT_EDGE.csv,property_decl_as_state_write,No property declarations labeled STATE_WRITE,0 STATE_WRITE edges exist,NOT_VERIFIABLE,No state write edges to check
+I-S003,09_EVENT_EDGE.csv,object_create_vs_ref_assignment,No conflated object creation/reference,0 OBJECT_CREATE and 0 REFERENCE_ASSIGNMENT edges,NOT_VERIFIABLE,No edges of these types
+I-S004,09_EVENT_EDGE.csv,destroy_request_vs_completed,Destroy requests not labeled as completed destruction,0 OBJECT_DESTROY_REQUEST edges,NOT_VERIFIABLE,No destruction edges
+I-S005,09_EVENT_EDGE.csv,save_request_vs_serialization,Save requests not mislabeled as SERIALIZE,0 SERIALIZE edges,NOT_VERIFIABLE,No serialization edges
+I-S006,09_EVENT_EDGE.csv,deserialization_vs_restoration,Deserialization not labeled as successful restoration,0 DESERIALIZE edges,NOT_VERIFIABLE,No deserialization edges
+I-S007,09_EVENT_EDGE.csv,travel_def_vs_completed_travel,Travel definitions not labeled as completed travel,0 LEVEL_TRAVEL edges,NOT_VERIFIABLE,No travel edges in canonical graph
+I-S008,09_EVENT_EDGE.csv,nfun_promotion,No __NFUN_* tokens in edges,0 edges contain __NFUN_*,PASS,
+I-S009,09_EVENT_EDGE.csv,temporal_order_from_connectivity,No temporal ordering from graph connectivity alone,No temporal_order field; no ordering claims made,PASS,
+I-D001,08_EVENT_GRAPH.csv.mmd,diagram_csv_consistency,Diagram nodes/edges match CSV,Diagram has malformed edges (concatenated labels) and 11 edges vs 10 CSV edges,FAIL,Diagram generation bug: labels concatenated without separators
+I-N006,08_EVENT_GRAPH.csv,node_certainty_evidence_agreement,"CONFIRMED nodes have specific, traceable evidence","10/10 nodes are CONFIRMED; input_artifacts is generic ""traceability""; 0 specific trace IDs",FAIL,Node certainty unsupported by specific evidence
+I-E009,09_EVENT_EDGE.csv,certainty_evidence_agreement,"CONFIRMED edges have specific, traceable evidence","10/10 edges are CONFIRMED but evidence_basis is generic (""traceability A/B"" or ""call-site evidence A/B""); 0 specific trace IDs",FAIL,Governing rule violated: certainty and evidence do not agree
+I-E010,09_EVENT_EDGE.csv,endpoint_label_consistency,src_label/dst_label correspond to the referenced node IDs,src_node/dst_node are SYSTEM_* IDs; src_label/dst_label are event names; no node carries both identifiers,FAIL,Endpoint IDs and labels refer to different identifier spaces
+I-E011,09_EVENT_EDGE.csv,semantic_duplicate_edge,"No duplicate (src_label,dst_label,edge_type) relationships","E-E006 and E-E010 both ""WeaponPickup -> ConsumptionComplete"" (DIRECT_CALL) but use different SYSTEM_* endpoints",FAIL,Duplicate labeled relationship with inconsistent system endpoints

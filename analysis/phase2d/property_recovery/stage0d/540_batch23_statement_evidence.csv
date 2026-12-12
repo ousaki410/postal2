@@ -1,0 +1,1134 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+2868,UWindowMessageBox,STP,1,3,PARSED,Result,"
+
+var MessageBoxResult Result;","
+
+var MessageBoxResult Result;",
+2868,UWindowMessageBox,STP,3,4,PARSED,TimeOutTime,"
+var float TimeOutTime;","
+var float TimeOutTime;",
+2868,UWindowMessageBox,STP,4,5,PARSED,TimeOut,"
+var int TimeOut;","
+var int TimeOut;",
+2868,UWindowMessageBox,STP,5,6,PARSED,bSetupSize,"
+var bool bSetupSize;","
+var bool bSetupSize;",
+2868,UWindowMessageBox,STP,6,7,PARSED,FrameCount,"
+var int FrameCount;","
+var int FrameCount;",
+2868,UWindowMessageBox,STP,7,8,PARSED,MessageBoxWidth,"
+var float MessageBoxWidth;","
+var float MessageBoxWidth;",
+2868,UWindowMessageBox,STP,8,9,PARSED,TimerButton,"
+var UWindowSmallButton TimerButton;","
+var UWindowSmallButton TimerButton;",
+2868,UWindowMessageBox,STP,9,10,PARSED,TimerButtonOrigText,"
+var string TimerButtonOrigText;","
+var string TimerButtonOrigText;",
+2868,UWindowMessageBox,STP,10,11,PARSED,bTimedOut,"
+var bool bTimedOut;","
+var bool bTimedOut;",
+2868,UWindowMessageBox,Kizoky,1,3,PARSED,Result,"
+
+var MessageBoxResult Result;","
+
+var MessageBoxResult Result;",
+2868,UWindowMessageBox,Kizoky,3,4,PARSED,TimeOutTime,"
+var float TimeOutTime;","
+var float TimeOutTime;",
+2868,UWindowMessageBox,Kizoky,4,5,PARSED,TimeOut,"
+var int TimeOut;","
+var int TimeOut;",
+2868,UWindowMessageBox,Kizoky,5,6,PARSED,bSetupSize,"
+var bool bSetupSize;","
+var bool bSetupSize;",
+2868,UWindowMessageBox,Kizoky,6,7,PARSED,FrameCount,"
+var int FrameCount;","
+var int FrameCount;",
+2868,UWindowMessageBox,Kizoky,7,8,PARSED,MessageBoxWidth,"
+var float MessageBoxWidth;","
+var float MessageBoxWidth;",
+2868,UWindowMessageBox,Kizoky,8,9,PARSED,TimerButton,"
+var UWindowSmallButton TimerButton;","
+var UWindowSmallButton TimerButton;",
+2868,UWindowMessageBox,Kizoky,9,10,PARSED,TimerButtonOrigText,"
+var string TimerButtonOrigText;","
+var string TimerButtonOrigText;",
+2868,UWindowMessageBox,Kizoky,10,11,PARSED,bTimedOut,"
+var bool bTimedOut;","
+var bool bTimedOut;",
+2869,UWindowCheckbox,STP,4,6,PARSED,bChecked,"
+
+var bool		bChecked;","
+
+var bool		bChecked;",
+2869,UWindowCheckbox,STP,6,7,PARSED,CheckBoxAreaW,"
+var	float	    CheckBoxAreaW;","
+var	float	    CheckBoxAreaW;",
+2869,UWindowCheckbox,STP,7,9,PARSED,TC,"	// RWS CHANGE: 01/15/03 JMI Added CheckBoxAreaW.
+								// Used by look and feel to position checkbox.
+var Color TC;","	                                                 
+								                                               
+var Color TC;",
+2869,UWindowCheckbox,Kizoky,4,6,PARSED,bChecked,"
+
+var bool		bChecked;","
+
+var bool		bChecked;",
+2869,UWindowCheckbox,Kizoky,6,7,PARSED,CheckBoxAreaW,"
+var	float	    CheckBoxAreaW;","
+var	float	    CheckBoxAreaW;",
+2869,UWindowCheckbox,Kizoky,7,9,PARSED,TC,"	// RWS CHANGE: 01/15/03 JMI Added CheckBoxAreaW.
+								// Used by look and feel to position checkbox.
+var Color TC;","	                                                
+								                                              
+var Color TC;",
+2870,UWindowTextAreaControl,STP,1,3,PARSED,TextArea,"
+
+var string TextArea[750];","
+
+var string TextArea[750];",
+2870,UWindowTextAreaControl,STP,3,4,PARSED,Prompt,"
+var string Prompt;","
+var string Prompt;",
+2870,UWindowTextAreaControl,STP,4,5,PARSED,Font,"
+var int Font;","
+var int Font;",
+2870,UWindowTextAreaControl,STP,5,6,PARSED,AbsoluteFont,"
+var Font AbsoluteFont;","
+var Font AbsoluteFont;",
+2870,UWindowTextAreaControl,STP,6,7,PARSED,BufSize,"
+var int BufSize;","
+var int BufSize;",
+2870,UWindowTextAreaControl,STP,7,8,PARSED,Head|Tail|Lines|VisibleRows,"
+var int Head, Tail, Lines, VisibleRows;","
+var int Head, Tail, Lines, VisibleRows;",
+2870,UWindowTextAreaControl,STP,8,10,PARSED,bCursor,"
+
+var bool bCursor;","
+
+var bool bCursor;",
+2870,UWindowTextAreaControl,STP,10,11,PARSED,bScrollable,"
+var bool bScrollable;","
+var bool bScrollable;",
+2870,UWindowTextAreaControl,STP,11,12,PARSED,bShowCaret,"
+var bool bShowCaret;","
+var bool bShowCaret;",
+2870,UWindowTextAreaControl,STP,12,13,PARSED,bScrollOnResize,"
+var bool bScrollOnResize;","
+var bool bScrollOnResize;",
+2870,UWindowTextAreaControl,STP,13,15,PARSED,VertSB,"
+
+var UWindowVScrollBar VertSB;","
+
+var UWindowVScrollBar VertSB;",
+2870,UWindowTextAreaControl,STP,15,16,PARSED,LastDrawTime,"
+var float LastDrawTime;","
+var float LastDrawTime;",
+2870,UWindowTextAreaControl,Kizoky,1,3,PARSED,TextArea,"
+
+var string TextArea[750];","
+
+var string TextArea[750];",
+2870,UWindowTextAreaControl,Kizoky,3,4,PARSED,Prompt,"
+var string Prompt;","
+var string Prompt;",
+2870,UWindowTextAreaControl,Kizoky,4,5,PARSED,Font,"
+var int Font;","
+var int Font;",
+2870,UWindowTextAreaControl,Kizoky,5,6,PARSED,AbsoluteFont,"
+var Font AbsoluteFont;","
+var Font AbsoluteFont;",
+2870,UWindowTextAreaControl,Kizoky,6,7,PARSED,BufSize,"
+var int BufSize;","
+var int BufSize;",
+2870,UWindowTextAreaControl,Kizoky,7,8,PARSED,Head|Tail|Lines|VisibleRows,"
+var int Head, Tail, Lines, VisibleRows;","
+var int Head, Tail, Lines, VisibleRows;",
+2870,UWindowTextAreaControl,Kizoky,8,10,PARSED,bCursor,"
+
+var bool bCursor;","
+
+var bool bCursor;",
+2870,UWindowTextAreaControl,Kizoky,10,11,PARSED,bScrollable,"
+var bool bScrollable;","
+var bool bScrollable;",
+2870,UWindowTextAreaControl,Kizoky,11,12,PARSED,bShowCaret,"
+var bool bShowCaret;","
+var bool bShowCaret;",
+2870,UWindowTextAreaControl,Kizoky,12,13,PARSED,bScrollOnResize,"
+var bool bScrollOnResize;","
+var bool bScrollOnResize;",
+2870,UWindowTextAreaControl,Kizoky,13,15,PARSED,VertSB,"
+
+var UWindowVScrollBar VertSB;","
+
+var UWindowVScrollBar VertSB;",
+2870,UWindowTextAreaControl,Kizoky,15,16,PARSED,LastDrawTime,"
+var float LastDrawTime;","
+var float LastDrawTime;",
+2873,UWindowComboButton,STP,1,3,PARSED,Owner,"
+
+var UWindowComboControl Owner;","
+
+var UWindowComboControl Owner;",
+2873,UWindowComboButton,Kizoky,1,3,PARSED,Owner,"
+
+var UWindowComboControl Owner;","
+
+var UWindowComboControl Owner;",
+2874,UWindowMessageBoxCW,STP,1,3,PARSED,Buttons,"
+
+var MessageBoxButtons Buttons;","
+
+var MessageBoxButtons Buttons;",
+2874,UWindowMessageBoxCW,STP,3,5,PARSED,EnterResult,"
+
+var MessageBoxResult EnterResult;","
+
+var MessageBoxResult EnterResult;",
+2874,UWindowMessageBoxCW,STP,5,6,PARSED,YesButton|NoButton|OKButton|CancelButton,"
+var UWindowSmallButton YesButton, NoButton, OKButton, CancelButton;","
+var UWindowSmallButton YesButton, NoButton, OKButton, CancelButton;",
+2874,UWindowMessageBoxCW,STP,6,7,PARSED,YesText|NoText|OKText|CancelText,"
+var localized string YesText, NoText, OKText, CancelText;","
+var localized string YesText, NoText, OKText, CancelText;",localized
+2874,UWindowMessageBoxCW,STP,7,8,PARSED,MessageArea,"
+var UWindowMessageBoxArea MessageArea;","
+var UWindowMessageBoxArea MessageArea;",
+2874,UWindowMessageBoxCW,STP,8,10,PARSED,MB_BorderW,"
+
+var float MB_BorderW;","
+
+var float MB_BorderW;",
+2874,UWindowMessageBoxCW,STP,10,11,PARSED,MB_BorderH,"				// How much space to add on left and right sides of client area
+var float MB_BorderH;","				                                                                
+var float MB_BorderH;",
+2874,UWindowMessageBoxCW,STP,11,12,PARSED,MB_ButtonWidth,"				// How much space to add above and below client area
+var float MB_ButtonWidth;","				                                                     
+var float MB_ButtonWidth;",
+2874,UWindowMessageBoxCW,STP,12,13,PARSED,MB_ButtonHeight,"			// Button width
+var float MB_ButtonHeight;","			                
+var float MB_ButtonHeight;",
+2874,UWindowMessageBoxCW,STP,13,14,PARSED,MB_ButtonBorderW,"			// Button height
+var float MB_ButtonBorderW;","			                 
+var float MB_ButtonBorderW;",
+2874,UWindowMessageBoxCW,STP,14,15,PARSED,MB_ButtonBorderH,"			// Extra space around buttons
+var float MB_ButtonBorderH;","			                              
+var float MB_ButtonBorderH;",
+2874,UWindowMessageBoxCW,STP,15,17,PARSED,MB_ButtonAreaHeight,"			// Extra space around buttons
+
+var float MB_ButtonAreaHeight;","			                              
+
+var float MB_ButtonAreaHeight;",
+2874,UWindowMessageBoxCW,STP,17,18,PARSED,MB_ButtonDistFromFrameBottom,"			// Calculated at runtime -- height of button area
+var float MB_ButtonDistFromFrameBottom;","			                                                  
+var float MB_ButtonDistFromFrameBottom;",
+2874,UWindowMessageBoxCW,Kizoky,1,3,PARSED,Buttons,"
+
+var MessageBoxButtons Buttons;","
+
+var MessageBoxButtons Buttons;",
+2874,UWindowMessageBoxCW,Kizoky,3,5,PARSED,EnterResult,"
+
+var MessageBoxResult EnterResult;","
+
+var MessageBoxResult EnterResult;",
+2874,UWindowMessageBoxCW,Kizoky,5,6,PARSED,YesButton|NoButton|OKButton|CancelButton,"
+var UWindowSmallButton YesButton, NoButton, OKButton, CancelButton;","
+var UWindowSmallButton YesButton, NoButton, OKButton, CancelButton;",
+2874,UWindowMessageBoxCW,Kizoky,6,7,PARSED,YesText|NoText|OKText|CancelText,"
+var localized string YesText, NoText, OKText, CancelText;","
+var localized string YesText, NoText, OKText, CancelText;",localized
+2874,UWindowMessageBoxCW,Kizoky,7,8,PARSED,MessageArea,"
+var UWindowMessageBoxArea MessageArea;","
+var UWindowMessageBoxArea MessageArea;",
+2874,UWindowMessageBoxCW,Kizoky,8,10,PARSED,MB_BorderW,"
+
+var float MB_BorderW;","
+
+var float MB_BorderW;",
+2874,UWindowMessageBoxCW,Kizoky,10,11,PARSED,MB_BorderH,"				// How much space to add on left and right sides of client area
+var float MB_BorderH;","				                                                               
+var float MB_BorderH;",
+2874,UWindowMessageBoxCW,Kizoky,11,12,PARSED,MB_ButtonWidth,"				// How much space to add above and below client area
+var float MB_ButtonWidth;","				                                                    
+var float MB_ButtonWidth;",
+2874,UWindowMessageBoxCW,Kizoky,12,13,PARSED,MB_ButtonHeight,"			// Button width
+var float MB_ButtonHeight;","			               
+var float MB_ButtonHeight;",
+2874,UWindowMessageBoxCW,Kizoky,13,14,PARSED,MB_ButtonBorderW,"			// Button height
+var float MB_ButtonBorderW;","			                
+var float MB_ButtonBorderW;",
+2874,UWindowMessageBoxCW,Kizoky,14,15,PARSED,MB_ButtonBorderH,"			// Extra space around buttons
+var float MB_ButtonBorderH;","			                             
+var float MB_ButtonBorderH;",
+2874,UWindowMessageBoxCW,Kizoky,15,17,PARSED,MB_ButtonAreaHeight,"			// Extra space around buttons
+
+var float MB_ButtonAreaHeight;","			                             
+
+var float MB_ButtonAreaHeight;",
+2874,UWindowMessageBoxCW,Kizoky,17,18,PARSED,MB_ButtonDistFromFrameBottom,"			// Calculated at runtime -- height of button area
+var float MB_ButtonDistFromFrameBottom;","			                                                 
+var float MB_ButtonDistFromFrameBottom;",
+2874,UWindowMessageBoxCW,Kizoky,18,20,PARSED,DefaultKeyText|CancelKeyText,"	// Calculated at runtime -- distance of buttons from bottom of frame window
+
+var string DefaultKeyText, CancelKeyText;","	                                                                           
+
+var string DefaultKeyText, CancelKeyText;",
+2876,UWindowSBRightButton,STP,4,6,PARSED,NextClickTime,"
+
+var float NextClickTime;","
+
+var float NextClickTime;",
+2876,UWindowSBRightButton,Kizoky,4,6,PARSED,NextClickTime,"
+
+var float NextClickTime;","
+
+var float NextClickTime;",
+2877,UWindowSBLeftButton,STP,4,6,PARSED,NextClickTime,"
+
+var float NextClickTime;","
+
+var float NextClickTime;",
+2877,UWindowSBLeftButton,Kizoky,4,6,PARSED,NextClickTime,"
+
+var float NextClickTime;","
+
+var float NextClickTime;",
+2878,UWindowSBDownButton,STP,4,6,PARSED,NextClickTime,"
+
+var float NextClickTime;","
+
+var float NextClickTime;",
+2878,UWindowSBDownButton,Kizoky,4,6,PARSED,NextClickTime,"
+
+var float NextClickTime;","
+
+var float NextClickTime;",
+2879,UWindowSBUpButton,STP,4,6,PARSED,NextClickTime,"
+
+var float NextClickTime;","
+
+var float NextClickTime;",
+2879,UWindowSBUpButton,Kizoky,4,6,PARSED,NextClickTime,"
+
+var float NextClickTime;","
+
+var float NextClickTime;",
+2880,UWindowConsoleClientWindow,STP,1,3,PARSED,TextArea,"
+
+var UWindowConsoleTextAreaControl TextArea;","
+
+var UWindowConsoleTextAreaControl TextArea;",
+2880,UWindowConsoleClientWindow,STP,3,4,PARSED,EditControl,"
+var UWindowEditControl	EditControl;","
+var UWindowEditControl	EditControl;",
+2880,UWindowConsoleClientWindow,Kizoky,1,3,PARSED,TextArea,"
+
+var UWindowConsoleTextAreaControl TextArea;","
+
+var UWindowConsoleTextAreaControl TextArea;",
+2880,UWindowConsoleClientWindow,Kizoky,3,4,PARSED,EditControl,"
+var UWindowEditControl	EditControl;","
+var UWindowEditControl	EditControl;",
+2881,UWindowHSliderControl,STP,1,4,PARSED,MinValue,"
+
+
+var	float			MinValue;","
+
+
+var	float			MinValue;",
+2881,UWindowHSliderControl,STP,4,5,PARSED,MaxValue,"
+var	float			MaxValue;","
+var	float			MaxValue;",
+2881,UWindowHSliderControl,STP,5,6,PARSED,Value,"
+var	float			Value;","
+var	float			Value;",
+2881,UWindowHSliderControl,STP,6,7,PARSED,Step,"
+var	int				Step;","
+var	int				Step;",
+2881,UWindowHSliderControl,STP,7,9,PARSED,SliderWidth,"		// 0 = continuous
+					
+var	float			SliderWidth;","		                  
+					
+var	float			SliderWidth;",
+2881,UWindowHSliderControl,STP,9,10,PARSED,SliderDrawX|SliderDrawY,"
+var	float			SliderDrawX, SliderDrawY;","
+var	float			SliderDrawX, SliderDrawY;",
+2881,UWindowHSliderControl,STP,10,11,PARSED,TrackStart,"
+var float			TrackStart;","
+var float			TrackStart;",
+2881,UWindowHSliderControl,STP,11,12,PARSED,TrackWidth,"
+var float			TrackWidth;","
+var float			TrackWidth;",
+2881,UWindowHSliderControl,STP,12,13,PARSED,bSliding,"
+var bool			bSliding;","
+var bool			bSliding;",
+2881,UWindowHSliderControl,STP,13,14,PARSED,bNoSlidingNotify,"
+var bool			bNoSlidingNotify;","
+var bool			bNoSlidingNotify;",
+2881,UWindowHSliderControl,STP,14,15,PARSED,bDisplayVal,"
+var bool			bDisplayVal;","
+var bool			bDisplayVal;",
+2881,UWindowHSliderControl,STP,15,16,PARSED,ValX,"	// RWS CHANGE: 01/15/03 JMI Added optional display of value.
+var float			ValX;","	                                                             
+var float			ValX;",
+2881,UWindowHSliderControl,STP,16,17,PARSED,ValY,"			// RWS CHANGE: 01/15/03 JMI Added optional display of value.
+var float			ValY;","			                                                             
+var float			ValY;",
+2881,UWindowHSliderControl,STP,17,18,PARSED,ValColor,"			// RWS CHANGE: 01/15/03 JMI Added optional display of value.
+var color			ValColor;","			                                                             
+var color			ValColor;",
+2881,UWindowHSliderControl,STP,18,19,PARSED,fTickLen,"		// RWS CHANGE: 01/15/03 JMI Added optional display of value.
+var float			fTickLen;","		                                                             
+var float			fTickLen;",
+2881,UWindowHSliderControl,STP,19,20,PARSED,astrVals,"		// RWS CHANGE: 01/16/03 JMI Added optional display of tick marks.
+var array<string>	astrVals;","		                                                                  
+var array<string>	astrVals;",
+2881,UWindowHSliderControl,STP,20,21,PARSED,TrackHeight,"		// RWS CHANGE: 01/19/03 JMI Added optional array of strings to display for value next to slider.
+var float			TrackHeight;","		                                                                                                 
+var float			TrackHeight;",
+2881,UWindowHSliderControl,STP,21,22,PARSED,LastNotifiedValue,"	// RWS CHANGE: 02/06/03 MJR Added height
+var float			LastNotifiedValue;","	                                         
+var float			LastNotifiedValue;",
+2881,UWindowHSliderControl,Kizoky,1,4,PARSED,MinValue,"
+
+
+var	float			MinValue;","
+
+
+var	float			MinValue;",
+2881,UWindowHSliderControl,Kizoky,4,5,PARSED,MaxValue,"
+var	float			MaxValue;","
+var	float			MaxValue;",
+2881,UWindowHSliderControl,Kizoky,5,6,PARSED,Value,"
+var	float			Value;","
+var	float			Value;",
+2881,UWindowHSliderControl,Kizoky,6,7,PARSED,Step,"
+var	int				Step;","
+var	int				Step;",
+2881,UWindowHSliderControl,Kizoky,7,9,PARSED,SliderWidth,"		// 0 = continuous
+					
+var	float			SliderWidth;","		                 
+					
+var	float			SliderWidth;",
+2881,UWindowHSliderControl,Kizoky,9,10,PARSED,SliderDrawX|SliderDrawY,"
+var	float			SliderDrawX, SliderDrawY;","
+var	float			SliderDrawX, SliderDrawY;",
+2881,UWindowHSliderControl,Kizoky,10,11,PARSED,TrackStart,"
+var float			TrackStart;","
+var float			TrackStart;",
+2881,UWindowHSliderControl,Kizoky,11,12,PARSED,TrackWidth,"
+var float			TrackWidth;","
+var float			TrackWidth;",
+2881,UWindowHSliderControl,Kizoky,12,13,PARSED,bSliding,"
+var bool			bSliding;","
+var bool			bSliding;",
+2881,UWindowHSliderControl,Kizoky,13,14,PARSED,bNoSlidingNotify,"
+var bool			bNoSlidingNotify;","
+var bool			bNoSlidingNotify;",
+2881,UWindowHSliderControl,Kizoky,14,15,PARSED,bDisplayVal,"
+var bool			bDisplayVal;","
+var bool			bDisplayVal;",
+2881,UWindowHSliderControl,Kizoky,15,16,PARSED,ValX,"	// RWS CHANGE: 01/15/03 JMI Added optional display of value.
+var float			ValX;","	                                                            
+var float			ValX;",
+2881,UWindowHSliderControl,Kizoky,16,17,PARSED,ValY,"			// RWS CHANGE: 01/15/03 JMI Added optional display of value.
+var float			ValY;","			                                                            
+var float			ValY;",
+2881,UWindowHSliderControl,Kizoky,17,18,PARSED,ValColor,"			// RWS CHANGE: 01/15/03 JMI Added optional display of value.
+var color			ValColor;","			                                                            
+var color			ValColor;",
+2881,UWindowHSliderControl,Kizoky,18,19,PARSED,fTickLen,"		// RWS CHANGE: 01/15/03 JMI Added optional display of value.
+var float			fTickLen;","		                                                            
+var float			fTickLen;",
+2881,UWindowHSliderControl,Kizoky,19,20,PARSED,astrVals,"		// RWS CHANGE: 01/16/03 JMI Added optional display of tick marks.
+var array<string>	astrVals;","		                                                                 
+var array<string>	astrVals;",
+2881,UWindowHSliderControl,Kizoky,20,21,PARSED,TrackHeight,"		// RWS CHANGE: 01/19/03 JMI Added optional array of strings to display for value next to slider.
+var float			TrackHeight;","		                                                                                                
+var float			TrackHeight;",
+2881,UWindowHSliderControl,Kizoky,21,22,PARSED,LastNotifiedValue,"	// RWS CHANGE: 02/06/03 MJR Added height
+var float			LastNotifiedValue;","	                                        
+var float			LastNotifiedValue;",
+2883,UWindowEditBoxHistory,STP,1,3,PARSED,HistoryText,"
+
+var string HistoryText;","
+
+var string HistoryText;",
+2883,UWindowEditBoxHistory,Kizoky,1,3,PARSED,HistoryText,"
+
+var string HistoryText;","
+
+var string HistoryText;",
+2884,UWindowVSplitter,STP,4,6,PARSED,TopClientWindow,"
+
+var UWindowWindow			TopClientWindow;","
+
+var UWindowWindow			TopClientWindow;",
+2884,UWindowVSplitter,STP,6,7,PARSED,BottomClientWindow,"
+var UWindowWindow			BottomClientWindow;","
+var UWindowWindow			BottomClientWindow;",
+2884,UWindowVSplitter,STP,7,8,PARSED,bSizing,"
+var bool					bSizing;","
+var bool					bSizing;",
+2884,UWindowVSplitter,STP,8,9,PARSED,SplitPos,"
+var float					SplitPos;","
+var float					SplitPos;",
+2884,UWindowVSplitter,STP,9,10,PARSED,MinWinHeight,"
+var float					MinWinHeight;","
+var float					MinWinHeight;",
+2884,UWindowVSplitter,STP,10,11,PARSED,MaxSplitPos,"
+var float					MaxSplitPos;","
+var float					MaxSplitPos;",
+2884,UWindowVSplitter,STP,11,12,PARSED,OldWinHeight,"
+var float					OldWinHeight;","
+var float					OldWinHeight;",
+2884,UWindowVSplitter,STP,12,13,PARSED,bBottomGrow,"
+var bool					bBottomGrow;","
+var bool					bBottomGrow;",
+2884,UWindowVSplitter,STP,13,14,PARSED,bSizable,"
+var bool					bSizable;","
+var bool					bSizable;",
+2884,UWindowVSplitter,Kizoky,4,6,PARSED,TopClientWindow,"
+
+var UWindowWindow			TopClientWindow;","
+
+var UWindowWindow			TopClientWindow;",
+2884,UWindowVSplitter,Kizoky,6,7,PARSED,BottomClientWindow,"
+var UWindowWindow			BottomClientWindow;","
+var UWindowWindow			BottomClientWindow;",
+2884,UWindowVSplitter,Kizoky,7,8,PARSED,bSizing,"
+var bool					bSizing;","
+var bool					bSizing;",
+2884,UWindowVSplitter,Kizoky,8,9,PARSED,SplitPos,"
+var float					SplitPos;","
+var float					SplitPos;",
+2884,UWindowVSplitter,Kizoky,9,10,PARSED,MinWinHeight,"
+var float					MinWinHeight;","
+var float					MinWinHeight;",
+2884,UWindowVSplitter,Kizoky,10,11,PARSED,MaxSplitPos,"
+var float					MaxSplitPos;","
+var float					MaxSplitPos;",
+2884,UWindowVSplitter,Kizoky,11,12,PARSED,OldWinHeight,"
+var float					OldWinHeight;","
+var float					OldWinHeight;",
+2884,UWindowVSplitter,Kizoky,12,13,PARSED,bBottomGrow,"
+var bool					bBottomGrow;","
+var bool					bBottomGrow;",
+2884,UWindowVSplitter,Kizoky,13,14,PARSED,bSizable,"
+var bool					bSizable;","
+var bool					bSizable;",
+2885,UWindowHSplitter,STP,4,6,PARSED,LeftClientWindow,"
+
+var UWindowWindow			LeftClientWindow;","
+
+var UWindowWindow			LeftClientWindow;",
+2885,UWindowHSplitter,STP,6,7,PARSED,RightClientWindow,"
+var UWindowWindow			RightClientWindow;","
+var UWindowWindow			RightClientWindow;",
+2885,UWindowHSplitter,STP,7,8,PARSED,bSizing,"
+var bool					bSizing;","
+var bool					bSizing;",
+2885,UWindowHSplitter,STP,8,9,PARSED,SplitPos,"
+var float					SplitPos;","
+var float					SplitPos;",
+2885,UWindowHSplitter,STP,9,10,PARSED,MinWinWidth,"
+var float					MinWinWidth;","
+var float					MinWinWidth;",
+2885,UWindowHSplitter,STP,10,11,PARSED,OldWinWidth,"
+var float					OldWinWidth;","
+var float					OldWinWidth;",
+2885,UWindowHSplitter,STP,11,12,PARSED,MaxSplitPos,"
+var float					MaxSplitPos;","
+var float					MaxSplitPos;",
+2885,UWindowHSplitter,STP,12,13,PARSED,bRightGrow,"
+var bool					bRightGrow;","
+var bool					bRightGrow;",
+2885,UWindowHSplitter,STP,13,14,PARSED,bSizable,"
+var bool					bSizable;","
+var bool					bSizable;",
+2885,UWindowHSplitter,Kizoky,4,6,PARSED,LeftClientWindow,"
+
+var UWindowWindow			LeftClientWindow;","
+
+var UWindowWindow			LeftClientWindow;",
+2885,UWindowHSplitter,Kizoky,6,7,PARSED,RightClientWindow,"
+var UWindowWindow			RightClientWindow;","
+var UWindowWindow			RightClientWindow;",
+2885,UWindowHSplitter,Kizoky,7,8,PARSED,bSizing,"
+var bool					bSizing;","
+var bool					bSizing;",
+2885,UWindowHSplitter,Kizoky,8,9,PARSED,SplitPos,"
+var float					SplitPos;","
+var float					SplitPos;",
+2885,UWindowHSplitter,Kizoky,9,10,PARSED,MinWinWidth,"
+var float					MinWinWidth;","
+var float					MinWinWidth;",
+2885,UWindowHSplitter,Kizoky,10,11,PARSED,OldWinWidth,"
+var float					OldWinWidth;","
+var float					OldWinWidth;",
+2885,UWindowHSplitter,Kizoky,11,12,PARSED,MaxSplitPos,"
+var float					MaxSplitPos;","
+var float					MaxSplitPos;",
+2885,UWindowHSplitter,Kizoky,12,13,PARSED,bRightGrow,"
+var bool					bRightGrow;","
+var bool					bRightGrow;",
+2885,UWindowHSplitter,Kizoky,13,14,PARSED,bSizable,"
+var bool					bSizable;","
+var bool					bSizable;",
+2887,UWindowLayoutRow,STP,1,3,PARSED,CellList,"
+
+var UWindowLayoutCell	CellList;","
+
+var UWindowLayoutCell	CellList;",
+2887,UWindowLayoutRow,Kizoky,1,3,PARSED,CellList,"
+
+var UWindowLayoutCell	CellList;","
+
+var UWindowLayoutCell	CellList;",
+2889,UWindowScrollingDialogClient,STP,1,3,PARSED,bShowHorizSB,"
+
+var bool bShowHorizSB;","
+
+var bool bShowHorizSB;",
+2889,UWindowScrollingDialogClient,STP,3,4,PARSED,bShowVertSB,"
+var bool bShowVertSB;","
+var bool bShowVertSB;",
+2889,UWindowScrollingDialogClient,STP,4,6,PARSED,ClientArea,"
+
+var UWindowDialogClientWindow	ClientArea;","
+
+var UWindowDialogClientWindow	ClientArea;",
+2889,UWindowScrollingDialogClient,STP,6,7,PARSED,FixedArea,"
+var UWindowDialogClientWindow	FixedArea;","
+var UWindowDialogClientWindow	FixedArea;",
+2889,UWindowScrollingDialogClient,STP,7,8,PARSED,ClientClass,"
+var class<UWindowDialogClientWindow> ClientClass;","
+var class<UWindowDialogClientWindow> ClientClass;",
+2889,UWindowScrollingDialogClient,STP,8,9,PARSED,FixedAreaClass,"
+var class<UWindowDialogClientWindow> FixedAreaClass;","
+var class<UWindowDialogClientWindow> FixedAreaClass;",
+2889,UWindowScrollingDialogClient,STP,9,11,PARSED,VertSB,"
+
+var UWindowVScrollBar VertSB;","
+
+var UWindowVScrollBar VertSB;",
+2889,UWindowScrollingDialogClient,STP,11,12,PARSED,HorizSB,"
+var UWindowHScrollBar HorizSB;","
+var UWindowHScrollBar HorizSB;",
+2889,UWindowScrollingDialogClient,STP,12,13,PARSED,BRBitmap,"
+var UWindowBitmap	  BRBitmap;","
+var UWindowBitmap	  BRBitmap;",
+2889,UWindowScrollingDialogClient,Kizoky,1,3,PARSED,bShowHorizSB,"
+
+var bool bShowHorizSB;","
+
+var bool bShowHorizSB;",
+2889,UWindowScrollingDialogClient,Kizoky,3,4,PARSED,bShowVertSB,"
+var bool bShowVertSB;","
+var bool bShowVertSB;",
+2889,UWindowScrollingDialogClient,Kizoky,4,6,PARSED,ClientArea,"
+
+var UWindowDialogClientWindow	ClientArea;","
+
+var UWindowDialogClientWindow	ClientArea;",
+2889,UWindowScrollingDialogClient,Kizoky,6,7,PARSED,FixedArea,"
+var UWindowDialogClientWindow	FixedArea;","
+var UWindowDialogClientWindow	FixedArea;",
+2889,UWindowScrollingDialogClient,Kizoky,7,8,PARSED,ClientClass,"
+var class<UWindowDialogClientWindow> ClientClass;","
+var class<UWindowDialogClientWindow> ClientClass;",
+2889,UWindowScrollingDialogClient,Kizoky,8,9,PARSED,FixedAreaClass,"
+var class<UWindowDialogClientWindow> FixedAreaClass;","
+var class<UWindowDialogClientWindow> FixedAreaClass;",
+2889,UWindowScrollingDialogClient,Kizoky,9,11,PARSED,VertSB,"
+
+var UWindowVScrollBar VertSB;","
+
+var UWindowVScrollBar VertSB;",
+2889,UWindowScrollingDialogClient,Kizoky,11,12,PARSED,HorizSB,"
+var UWindowHScrollBar HorizSB;","
+var UWindowHScrollBar HorizSB;",
+2889,UWindowScrollingDialogClient,Kizoky,12,13,PARSED,BRBitmap,"
+var UWindowBitmap	  BRBitmap;","
+var UWindowBitmap	  BRBitmap;",
+2891,UWindowLayoutCell,STP,1,5,PARSED,RowSpan,"
+
+
+// Cell Layout Parameters
+var int					RowSpan;","
+
+
+                          
+var int					RowSpan;",
+2891,UWindowLayoutCell,STP,5,6,PARSED,ColSpan,"
+var int					ColSpan;","
+var int					ColSpan;",
+2891,UWindowLayoutCell,STP,6,7,PARSED,HAlign,"
+var EHorizAlign			HAlign;","
+var EHorizAlign			HAlign;",
+2891,UWindowLayoutCell,STP,7,8,PARSED,VAlign,"
+var EVerticalAlign		VAlign;","
+var EVerticalAlign		VAlign;",
+2891,UWindowLayoutCell,STP,8,10,PARSED,C,"
+
+var UWindowDialogControl C;","
+
+var UWindowDialogControl C;",
+2891,UWindowLayoutCell,Kizoky,1,5,PARSED,RowSpan,"
+
+
+// Cell Layout Parameters
+var int					RowSpan;","
+
+
+                         
+var int					RowSpan;",
+2891,UWindowLayoutCell,Kizoky,5,6,PARSED,ColSpan,"
+var int					ColSpan;","
+var int					ColSpan;",
+2891,UWindowLayoutCell,Kizoky,6,7,PARSED,HAlign,"
+var EHorizAlign			HAlign;","
+var EHorizAlign			HAlign;",
+2891,UWindowLayoutCell,Kizoky,7,8,PARSED,VAlign,"
+var EVerticalAlign		VAlign;","
+var EVerticalAlign		VAlign;",
+2891,UWindowLayoutCell,Kizoky,8,10,PARSED,C,"
+
+var UWindowDialogControl C;","
+
+var UWindowDialogControl C;",
+2893,UWindowRadioGroup,STP,4,6,PARSED,Buttons,"
+
+var array<UWindowRadioButton>		Buttons;","
+
+var array<UWindowRadioButton>		Buttons;",
+2893,UWindowRadioGroup,STP,6,7,PARSED,SelectedButton,"
+var UWindowRadioButton				SelectedButton;","
+var UWindowRadioButton				SelectedButton;",
+2893,UWindowRadioGroup,STP,7,8,PARSED,SelectedButtonIndex,"
+var int								SelectedButtonIndex;","
+var int								SelectedButtonIndex;",
+2893,UWindowRadioGroup,Kizoky,4,6,PARSED,Buttons,"
+
+var array<UWindowRadioButton>		Buttons;","
+
+var array<UWindowRadioButton>		Buttons;",
+2893,UWindowRadioGroup,Kizoky,6,7,PARSED,SelectedButton,"
+var UWindowRadioButton				SelectedButton;","
+var UWindowRadioButton				SelectedButton;",
+2893,UWindowRadioGroup,Kizoky,7,8,PARSED,SelectedButtonIndex,"
+var int								SelectedButtonIndex;","
+var int								SelectedButtonIndex;",
+2896,UWindowComboRightButton,STP,1,3,PARSED,Owner,"
+
+var UWindowComboControl Owner;","
+
+var UWindowComboControl Owner;",
+2896,UWindowComboRightButton,Kizoky,1,3,PARSED,Owner,"
+
+var UWindowComboControl Owner;","
+
+var UWindowComboControl Owner;",
+2897,UWindowComboLeftButton,STP,1,3,PARSED,Owner,"
+
+var UWindowComboControl Owner;","
+
+var UWindowComboControl Owner;",
+2897,UWindowComboLeftButton,Kizoky,1,3,PARSED,Owner,"
+
+var UWindowComboControl Owner;","
+
+var UWindowComboControl Owner;",
+2898,UWindowMessageBoxArea,STP,1,3,PARSED,Message,"
+
+var string Message;","
+
+var string Message;",
+2898,UWindowMessageBoxArea,Kizoky,1,3,PARSED,Message,"
+
+var string Message;","
+
+var string Message;",
+2899,UWindowLayoutControl,STP,1,3,PARSED,OwnerWindow,"
+
+var UWindowDialogClientWindow	OwnerWindow;","
+
+var UWindowDialogClientWindow	OwnerWindow;",
+2899,UWindowLayoutControl,STP,3,5,PARSED,WinTop,"
+
+var float				WinTop;","
+
+var float				WinTop;",
+2899,UWindowLayoutControl,STP,5,6,PARSED,WinLeft,"
+var float				WinLeft;","
+var float				WinLeft;",
+2899,UWindowLayoutControl,STP,6,7,PARSED,WinWidth,"
+var float				WinWidth;","
+var float				WinWidth;",
+2899,UWindowLayoutControl,STP,7,8,PARSED,WinHeight,"
+var float				WinHeight;","
+var float				WinHeight;",
+2899,UWindowLayoutControl,STP,8,10,PARSED,MinimumWidth,"
+
+var float				MinimumWidth;","
+
+var float				MinimumWidth;",
+2899,UWindowLayoutControl,STP,10,11,PARSED,MinimumHeight,"
+var float				MinimumHeight;","
+var float				MinimumHeight;",
+2899,UWindowLayoutControl,STP,11,14,PARSED,RowList,"
+
+
+var UWindowLayoutRow	RowList;","
+
+
+var UWindowLayoutRow	RowList;",
+2899,UWindowLayoutControl,Kizoky,1,3,PARSED,OwnerWindow,"
+
+var UWindowDialogClientWindow	OwnerWindow;","
+
+var UWindowDialogClientWindow	OwnerWindow;",
+2899,UWindowLayoutControl,Kizoky,3,5,PARSED,WinTop,"
+
+var float				WinTop;","
+
+var float				WinTop;",
+2899,UWindowLayoutControl,Kizoky,5,6,PARSED,WinLeft,"
+var float				WinLeft;","
+var float				WinLeft;",
+2899,UWindowLayoutControl,Kizoky,6,7,PARSED,WinWidth,"
+var float				WinWidth;","
+var float				WinWidth;",
+2899,UWindowLayoutControl,Kizoky,7,8,PARSED,WinHeight,"
+var float				WinHeight;","
+var float				WinHeight;",
+2899,UWindowLayoutControl,Kizoky,8,10,PARSED,MinimumWidth,"
+
+var float				MinimumWidth;","
+
+var float				MinimumWidth;",
+2899,UWindowLayoutControl,Kizoky,10,11,PARSED,MinimumHeight,"
+var float				MinimumHeight;","
+var float				MinimumHeight;",
+2899,UWindowLayoutControl,Kizoky,11,14,PARSED,RowList,"
+
+
+var UWindowLayoutRow	RowList;","
+
+
+var UWindowLayoutRow	RowList;",
+2900,UWindowProgressBar,STP,1,3,PARSED,Percent,"
+
+var float Percent;","
+
+var float Percent;",
+2900,UWindowProgressBar,Kizoky,1,3,PARSED,Percent,"
+
+var float Percent;","
+
+var float Percent;",
+2902,UWindowSmallCloseButton,STP,1,3,PARSED,CloseText,"
+
+var localized string CloseText;","
+
+var localized string CloseText;",localized
+2902,UWindowSmallCloseButton,Kizoky,1,3,PARSED,CloseText,"
+
+var localized string CloseText;","
+
+var localized string CloseText;",localized
+2903,UWindowControlFrame,STP,1,3,PARSED,Framed,"
+
+var UWindowWindow Framed;","
+
+var UWindowWindow Framed;",
+2903,UWindowControlFrame,Kizoky,1,3,PARSED,Framed,"
+
+var UWindowWindow Framed;","
+
+var UWindowWindow Framed;",
+2905,UWindowSmallCancelButton,STP,1,3,PARSED,CancelText,"
+
+var localized string CancelText;","
+
+var localized string CancelText;",localized
+2905,UWindowSmallCancelButton,Kizoky,1,3,PARSED,CancelText,"
+
+var localized string CancelText;","
+
+var localized string CancelText;",localized
+2906,UWindowSmallOKButton,STP,1,3,PARSED,OKText,"
+
+var localized string OKText;","
+
+var localized string OKText;",localized
+2906,UWindowSmallOKButton,Kizoky,1,3,PARSED,OKText,"
+
+var localized string OKText;","
+
+var localized string OKText;",localized
+2907,NotifyProperties,STP,9,11,PARSED,OldArrayCount,"
+
+var int OldArrayCount;","
+
+var int OldArrayCount;",
+2907,NotifyProperties,STP,11,12,PARSED,WBrowserAnimationPtr,"
+var const int WBrowserAnimationPtr;","
+var const int WBrowserAnimationPtr;",const
+2907,NotifyProperties,STP,19,21,PARSED,Notifys,"
+
+var() Array<NotifyInfo> Notifys;","
+
+var() Array<NotifyInfo> Notifys;",
+2907,NotifyProperties,Kizoky,9,11,PARSED,OldArrayCount,"
+
+var int OldArrayCount;","
+
+var int OldArrayCount;",
+2907,NotifyProperties,Kizoky,11,12,PARSED,WBrowserAnimationPtr,"
+var const int WBrowserAnimationPtr;","
+var const int WBrowserAnimationPtr;",const
+2907,NotifyProperties,Kizoky,19,21,PARSED,Notifys,"
+
+var() Array<NotifyInfo> Notifys;","
+
+var() Array<NotifyInfo> Notifys;",
+2908,MeshEditProps,STP,35,37,PARSED,WBrowserAnimationPtr,"
+
+var const int WBrowserAnimationPtr;","
+
+var const int WBrowserAnimationPtr;",const
+2908,MeshEditProps,STP,37,38,PARSED,Scale,"
+var(Mesh) vector			 Scale;","
+var(Mesh) vector			 Scale;",
+2908,MeshEditProps,STP,38,39,PARSED,Translation,"
+var(Mesh) vector             Translation;","
+var(Mesh) vector             Translation;",
+2908,MeshEditProps,STP,39,40,PARSED,Rotation,"
+var(Mesh) rotator            Rotation;","
+var(Mesh) rotator            Rotation;",
+2908,MeshEditProps,STP,40,41,PARSED,MinVisBound,"
+var(Mesh) vector             MinVisBound;","
+var(Mesh) vector             MinVisBound;",
+2908,MeshEditProps,STP,41,42,PARSED,MaxVisBound,"
+var(Mesh) vector			 MaxVisBound;","
+var(Mesh) vector			 MaxVisBound;",
+2908,MeshEditProps,STP,42,43,PARSED,VisSphereCenter,"
+var(Mesh) vector             VisSphereCenter;","
+var(Mesh) vector             VisSphereCenter;",
+2908,MeshEditProps,STP,43,44,PARSED,VisSphereRadius,"
+var(Mesh) float              VisSphereRadius;","
+var(Mesh) float              VisSphereRadius;",
+2908,MeshEditProps,STP,44,46,PARSED,LODStyle,"
+
+var(Redigest) int            LODStyle;","
+
+var(Redigest) int            LODStyle;",
+2908,MeshEditProps,STP,46,47,PARSED,DefaultAnimation," //Make drop-down box w. styles...
+var(Animation) MeshAnimation DefaultAnimation;","                                   
+var(Animation) MeshAnimation DefaultAnimation;",
+2908,MeshEditProps,STP,47,49,PARSED,Material,"
+
+var(Skin) array<Material>					Material;","
+
+var(Skin) array<Material>					Material;",
+2908,MeshEditProps,STP,49,56,PARSED,LOD_Strength,"
+
+// To be implemented: - material order specification to re-sort the sections (for multiple translucent materials )
+// var(RenderOrder) array<int>					MaterialOrder;
+// To be implemented: - originalmaterial names from Maya/Max
+// var(OriginalMaterial) array<name>			OrigMat;
+
+var(LOD) float            LOD_Strength;","
+
+                                                                                                                   
+                                                  
+                                                             
+                                                
+
+var(LOD) float            LOD_Strength;",
+2908,MeshEditProps,STP,56,57,PARSED,LODLevels,"
+var(LOD) array<LODLevel>  LODLevels;","
+var(LOD) array<LODLevel>  LODLevels;",
+2908,MeshEditProps,STP,57,60,PARSED,Sockets,"
+
+
+var(Attach) array<AttachSocket>   Sockets;","
+
+
+var(Attach) array<AttachSocket>   Sockets;",
+2908,MeshEditProps,STP,60,61,PARSED,ApplyNewSockets,"  // Sockets, with or without adjustment coordinates / bone aliases.
+var(Attach) bool  ApplyNewSockets;","                                                                     
+var(Attach) bool  ApplyNewSockets;",
+2908,MeshEditProps,STP,61,62,PARSED,ContinuousUpdate,"			// Explicit switch to apply changes 
+var(Attach) bool  ContinuousUpdate;","			                                     
+var(Attach) bool  ContinuousUpdate;",
+2908,MeshEditProps,Kizoky,35,37,PARSED,WBrowserAnimationPtr,"
+
+var const int WBrowserAnimationPtr;","
+
+var const int WBrowserAnimationPtr;",const
+2908,MeshEditProps,Kizoky,37,38,PARSED,Scale,"
+var(Mesh) vector			 Scale;","
+var(Mesh) vector			 Scale;",
+2908,MeshEditProps,Kizoky,38,39,PARSED,Translation,"
+var(Mesh) vector             Translation;","
+var(Mesh) vector             Translation;",
+2908,MeshEditProps,Kizoky,39,40,PARSED,Rotation,"
+var(Mesh) rotator            Rotation;","
+var(Mesh) rotator            Rotation;",
+2908,MeshEditProps,Kizoky,40,41,PARSED,MinVisBound,"
+var(Mesh) vector             MinVisBound;","
+var(Mesh) vector             MinVisBound;",
+2908,MeshEditProps,Kizoky,41,42,PARSED,MaxVisBound,"
+var(Mesh) vector			 MaxVisBound;","
+var(Mesh) vector			 MaxVisBound;",
+2908,MeshEditProps,Kizoky,42,43,PARSED,VisSphereCenter,"
+var(Mesh) vector             VisSphereCenter;","
+var(Mesh) vector             VisSphereCenter;",
+2908,MeshEditProps,Kizoky,43,44,PARSED,VisSphereRadius,"
+var(Mesh) float              VisSphereRadius;","
+var(Mesh) float              VisSphereRadius;",
+2908,MeshEditProps,Kizoky,44,46,PARSED,LODStyle,"
+
+var(Redigest) int            LODStyle;","
+
+var(Redigest) int            LODStyle;",
+2908,MeshEditProps,Kizoky,46,47,PARSED,DefaultAnimation," //Make drop-down box w. styles...
+var(Animation) MeshAnimation DefaultAnimation;","                                  
+var(Animation) MeshAnimation DefaultAnimation;",
+2908,MeshEditProps,Kizoky,47,49,PARSED,Material,"
+
+var(Skin) array<Material>					Material;","
+
+var(Skin) array<Material>					Material;",
+2908,MeshEditProps,Kizoky,49,56,PARSED,LOD_Strength,"
+
+// To be implemented: - material order specification to re-sort the sections (for multiple translucent materials )
+// var(RenderOrder) array<int>					MaterialOrder;
+// To be implemented: - originalmaterial names from Maya/Max
+// var(OriginalMaterial) array<name>			OrigMat;
+
+var(LOD) float            LOD_Strength;","
+
+                                                                                                                  
+                                                 
+                                                            
+                                               
+
+var(LOD) float            LOD_Strength;",
+2908,MeshEditProps,Kizoky,56,57,PARSED,LODLevels,"
+var(LOD) array<LODLevel>  LODLevels;","
+var(LOD) array<LODLevel>  LODLevels;",
+2908,MeshEditProps,Kizoky,57,60,PARSED,Sockets,"
+
+
+var(Attach) array<AttachSocket>   Sockets;","
+
+
+var(Attach) array<AttachSocket>   Sockets;",
+2908,MeshEditProps,Kizoky,60,61,PARSED,ApplyNewSockets,"  // Sockets, with or without adjustment coordinates / bone aliases.
+var(Attach) bool  ApplyNewSockets;","                                                                    
+var(Attach) bool  ApplyNewSockets;",
+2908,MeshEditProps,Kizoky,61,62,PARSED,ContinuousUpdate,"			// Explicit switch to apply changes 
+var(Attach) bool  ContinuousUpdate;","			                                    
+var(Attach) bool  ContinuousUpdate;",
+2909,AnimEditProps,STP,15,17,PARSED,WBrowserAnimationPtr,"
+
+var const int WBrowserAnimationPtr;","
+
+var const int WBrowserAnimationPtr;",const
+2909,AnimEditProps,STP,17,18,PARSED,GlobalCompression,"
+var(Compression) float   GlobalCompression;","
+var(Compression) float   GlobalCompression;",
+2909,AnimEditProps,Kizoky,15,17,PARSED,WBrowserAnimationPtr,"
+
+var const int WBrowserAnimationPtr;","
+
+var const int WBrowserAnimationPtr;",const
+2909,AnimEditProps,Kizoky,17,18,PARSED,GlobalCompression,"
+var(Compression) float   GlobalCompression;","
+var(Compression) float   GlobalCompression;",
+2910,SequEditProps,STP,14,16,PARSED,WBrowserAnimationPtr,"
+
+var const int WBrowserAnimationPtr;","
+
+var const int WBrowserAnimationPtr;",const
+2910,SequEditProps,STP,16,18,PARSED,Rate,"
+
+var(SequenceProperties) float	Rate;","
+
+var(SequenceProperties) float	Rate;",
+2910,SequEditProps,STP,18,19,PARSED,Compression,"
+var(SequenceProperties) float	Compression;","
+var(SequenceProperties) float	Compression;",
+2910,SequEditProps,STP,19,20,PARSED,SequenceName,"
+var(SequenceProperties) name	SequenceName;","
+var(SequenceProperties) name	SequenceName;",
+2910,SequEditProps,STP,20,21,PARSED,Groups,"
+var(Groups) array<name>			Groups;","
+var(Groups) array<name>			Groups;",
+2910,SequEditProps,Kizoky,14,16,PARSED,WBrowserAnimationPtr,"
+
+var const int WBrowserAnimationPtr;","
+
+var const int WBrowserAnimationPtr;",const
+2910,SequEditProps,Kizoky,16,18,PARSED,Rate,"
+
+var(SequenceProperties) float	Rate;","
+
+var(SequenceProperties) float	Rate;",
+2910,SequEditProps,Kizoky,18,19,PARSED,Compression,"
+var(SequenceProperties) float	Compression;","
+var(SequenceProperties) float	Compression;",
+2910,SequEditProps,Kizoky,19,20,PARSED,SequenceName,"
+var(SequenceProperties) name	SequenceName;","
+var(SequenceProperties) name	SequenceName;",
+2910,SequEditProps,Kizoky,20,21,PARSED,Groups,"
+var(Groups) array<name>			Groups;","
+var(Groups) array<name>			Groups;",
+2911,SkelPrefsEditProps,STP,15,17,PARSED,WBrowserAnimationPtr,"
+
+var const int WBrowserAnimationPtr;","
+
+var const int WBrowserAnimationPtr;",const
+2911,SkelPrefsEditProps,STP,17,19,PARSED,LODStyle,"
+
+var(Import) int            LODStyle;","
+
+var(Import) int            LODStyle;",
+2911,SkelPrefsEditProps,STP,19,20,PARSED,RootZero,"
+var(Interface) int         RootZero;","
+var(Interface) int         RootZero;",
+2911,SkelPrefsEditProps,Kizoky,15,17,PARSED,WBrowserAnimationPtr,"
+
+var const int WBrowserAnimationPtr;","
+
+var const int WBrowserAnimationPtr;",const
+2911,SkelPrefsEditProps,Kizoky,17,19,PARSED,LODStyle,"
+
+var(Import) int            LODStyle;","
+
+var(Import) int            LODStyle;",
+2911,SkelPrefsEditProps,Kizoky,19,20,PARSED,RootZero,"
+var(Interface) int         RootZero;","
+var(Interface) int         RootZero;",
+2912,UnrealEdEngine,STP,4,6,PARSED,NotifyVtbl,"
+
+var const int	NotifyVtbl;","
+
+var const int	NotifyVtbl;",const
+2912,UnrealEdEngine,STP,6,7,PARSED,hWndMain,"
+var const int	hWndMain;","
+var const int	hWndMain;",const
+2912,UnrealEdEngine,Kizoky,4,6,PARSED,NotifyVtbl,"
+
+var const int	NotifyVtbl;","
+
+var const int	NotifyVtbl;",const
+2912,UnrealEdEngine,Kizoky,6,7,PARSED,hWndMain,"
+var const int	hWndMain;","
+var const int	hWndMain;",const

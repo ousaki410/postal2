@@ -1,0 +1,95 @@
+check_id,description,pass,details
+V88-001,PARENT_DECLARED_CONFIRMED: ParticleEmitter.Pitch confirmed as parent declaration,PASS,Property Pitch found in direct parent class source (ref/v1407-stp/Engine/Classes/Object.uc)
+V88-002,PARENT_DECLARED_CONFIRMED: FPSHUD.Color confirmed as parent declaration,PASS,Property Color found in direct parent class source (ref/v1407-stp/Engine/Classes/HUD.uc)
+V88-003,PARENT_DECLARED_CONFIRMED: FPSHUD.DrawColor confirmed as parent declaration,PASS,Property DrawColor found in direct parent class source (ref/v1407-stp/Engine/Classes/HUD.uc)
+V88-004,PARENT_DECLARED_CONFIRMED: FPSHUD.EndOfLife confirmed as parent declaration,PASS,Property EndOfLife found in direct parent class source (ref/v1407-stp/Engine/Classes/HUD.uc)
+V88-005,PARENT_DECLARED_CONFIRMED: FPSHUD.LifeTime confirmed as parent declaration,PASS,Property LifeTime found in direct parent class source (ref/v1407-stp/Engine/Classes/HUD.uc)
+V88-006,PARENT_DECLARED_CONFIRMED: FPSHUD.OptionalObject confirmed as parent declaration,PASS,Property OptionalObject found in direct parent class source (ref/v1407-stp/Engine/Classes/HUD.uc)
+V88-007,PARENT_DECLARED_CONFIRMED: FPSHUD.StringMessage confirmed as parent declaration,PASS,Property StringMessage found in direct parent class source (ref/v1407-stp/Engine/Classes/HUD.uc)
+V88-008,PARENT_DECLARED_CONFIRMED: FPSHUD.Switch confirmed as parent declaration,PASS,Property Switch found in direct parent class source (ref/v1407-stp/Engine/Classes/HUD.uc)
+V88-009,COMPILER_OR_NATIVE_METADATA_CONFIRMED: Locale.AMPM confirmed as compiler/native metadata,PASS,Const localized property in Locale; native engine metadata; no source declaration in source tree
+V88-010,COMPILER_OR_NATIVE_METADATA_CONFIRMED: Locale.DateFormat confirmed as compiler/native metadata,PASS,Const localized property in Locale; native engine metadata; no source declaration in source tree
+V88-011,COMPILER_OR_NATIVE_METADATA_CONFIRMED: Locale.DaysOfWeek confirmed as compiler/native metadata,PASS,Const localized property in Locale; native engine metadata; no source declaration in source tree
+V88-012,COMPILER_OR_NATIVE_METADATA_CONFIRMED: Locale.DecimalCount confirmed as compiler/native metadata,PASS,Const localized property in Locale; native engine metadata; no source declaration in source tree
+V88-013,COMPILER_OR_NATIVE_METADATA_CONFIRMED: Locale.DisplayLanguage confirmed as compiler/native metadata,PASS,Const localized property in Locale; native engine metadata; no source declaration in source tree
+V88-014,COMPILER_OR_NATIVE_METADATA_CONFIRMED: Locale.EditableTimeFields confirmed as compiler/native metadata,PASS,Const localized property in Locale; native engine metadata; no source declaration in source tree
+V88-015,COMPILER_OR_NATIVE_METADATA_CONFIRMED: Locale.Months confirmed as compiler/native metadata,PASS,Const localized property in Locale; native engine metadata; no source declaration in source tree
+V88-016,COMPILER_OR_NATIVE_METADATA_CONFIRMED: Locale.PercentScaler confirmed as compiler/native metadata,PASS,Const localized property in Locale; native engine metadata; no source declaration in source tree
+V88-017,TYPE_OR_NAME_NORMALIZATION_CONFIRMED: MacheteProjectile.that confirmed as normalization difference,PASS,Reserved word property name; normalization rule applied; semantically safe
+V88-018,TYPE_OR_NAME_NORMALIZATION_CONFIRMED: ScytheProjectile.that confirmed as normalization difference,PASS,Reserved word property name; normalization rule applied; semantically safe
+V88-019,TYPE_OR_NAME_NORMALIZATION_CONFIRMED: FPSPawn.and confirmed as normalization difference,PASS,Reserved word property name; normalization rule applied; semantically safe
+V88-020,UNRESOLVED_INHERITANCE_HYPOTHESIS: DogController.run remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-021,UNRESOLVED_INHERITANCE_HYPOTHESIS: DogController.trot remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-022,UNRESOLVED_INHERITANCE_HYPOTHESIS: HolyExplosion.BlowOffMom remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-023,UNRESOLVED_INHERITANCE_HYPOTHESIS: NukeExplosion.BlowOffMom remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-024,UNRESOLVED_INHERITANCE_HYPOTHESIS: Explosion.damage remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-025,UNRESOLVED_INHERITANCE_HYPOTHESIS: Explosion.keep remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-026,UNRESOLVED_INHERITANCE_HYPOTHESIS: Head.notice remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-027,UNRESOLVED_INHERITANCE_HYPOTHESIS: Locale.ISO3Language remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-028,UNRESOLVED_INHERITANCE_HYPOTHESIS: Locale.ShowAMPM remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-029,UNRESOLVED_INHERITANCE_HYPOTHESIS: EditorEngine.Level remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-030,UNRESOLVED_INHERITANCE_HYPOTHESIS: Pawn.Back remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-031,UNRESOLVED_INHERITANCE_HYPOTHESIS: Pawn.Controller remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-032,UNRESOLVED_INHERITANCE_HYPOTHESIS: Pawn.Left remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-033,UNRESOLVED_INHERITANCE_HYPOTHESIS: Pawn.Right remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-034,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Color remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-035,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.ColorMultiplier remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-036,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Flags remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-037,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.HitCount remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-038,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Location remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-039,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Mass remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-040,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.MaxLifetime remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-041,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.OldLocation remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-042,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Probability remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-043,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Radius remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-044,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.RelativeSize remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-045,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.RelativeTime remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-046,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Size remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-047,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Sound remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-048,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.SpinsPerSecond remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-049,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.StartLocation remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-050,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.StartSize remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-051,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.StartSpin remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-052,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Subdivision remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-053,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Time remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-054,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Velocity remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-055,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Volume remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-056,UNRESOLVED_INHERITANCE_HYPOTHESIS: ParticleEmitter.Weight remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-057,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSHUD.FontSize remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-058,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSHUD.HAlign remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-059,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSHUD.Message remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-060,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSHUD.RelatedPRI_1 remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-061,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSHUD.RelatedPRI_2 remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-062,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSHUD.Stack remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-063,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSHUD.VAlign remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-064,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSHUD.XP remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-065,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSHUD.YP remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-066,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSHUD.bAlwaysUseColor remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-067,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSHUD.bDrawn remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-068,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSHUD.bPlainFont remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-069,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSGameInfo.Actor remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-070,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSGameInfo.Length remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-071,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSGameInfo.Pitch remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-072,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSGameInfo.Radius remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-073,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSGameInfo.RealHandle remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-074,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSGameInfo.Song remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-075,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSGameInfo.Volume remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-076,UNRESOLVED_INHERITANCE_HYPOTHESIS: FPSGameInfo.node remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-077,UNRESOLVED_INHERITANCE_HYPOTHESIS: WeatherZone.MyWeather remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-078,UNRESOLVED_INHERITANCE_HYPOTHESIS: WeatherZone.ViewOffset remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-079,UNRESOLVED_INHERITANCE_HYPOTHESIS: FireTexture.ByteA remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-080,UNRESOLVED_INHERITANCE_HYPOTHESIS: FireTexture.ByteB remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-081,UNRESOLVED_INHERITANCE_HYPOTHESIS: FireTexture.ByteC remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-082,UNRESOLVED_INHERITANCE_HYPOTHESIS: FireTexture.ByteD remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-083,UNRESOLVED_INHERITANCE_HYPOTHESIS: FireTexture.Heat remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-084,UNRESOLVED_INHERITANCE_HYPOTHESIS: FireTexture.Type remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-085,UNRESOLVED_INHERITANCE_HYPOTHESIS: FireTexture.X remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-086,UNRESOLVED_INHERITANCE_HYPOTHESIS: FireTexture.Y remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-087,UNRESOLVED_INHERITANCE_HYPOTHESIS: WaterTexture.ByteA remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-088,UNRESOLVED_INHERITANCE_HYPOTHESIS: WaterTexture.ByteB remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-089,UNRESOLVED_INHERITANCE_HYPOTHESIS: WaterTexture.ByteC remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-090,UNRESOLVED_INHERITANCE_HYPOTHESIS: WaterTexture.ByteD remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-091,UNRESOLVED_INHERITANCE_HYPOTHESIS: WaterTexture.Depth remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-092,UNRESOLVED_INHERITANCE_HYPOTHESIS: WaterTexture.Type remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-093,UNRESOLVED_INHERITANCE_HYPOTHESIS: WaterTexture.X remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor
+V88-094,UNRESOLVED_INHERITANCE_HYPOTHESIS: WaterTexture.Y remains as inheritance hypothesis,PASS,Property not found in direct parent; likely from grandparent+ ancestor

@@ -1,0 +1,95 @@
+class_id,class_name,parent_class_name,property_name,property_type,property_flags,raw_declaration,found_in_parent_source,parent_source_path,parent_location_type,found_in_struct,struct_source_path,is_compiler_metadata,attribution
+748,DogController,AnimalController,run,MoveType,,var MoveType run;,N,,,N,,N,UNEXPLAINED
+748,DogController,AnimalController,trot,MoveType,,var MoveType trot;,N,,,N,,N,UNEXPLAINED
+840,MacheteProjectile,P2Projectile,that,float,,var float that;,N,,,N,,N,UNEXPLAINED
+839,ScytheProjectile,P2Projectile,that,float,,var float that;,N,,,N,,N,UNEXPLAINED
+949,HolyExplosion,GrenadeExplosion,BlowOffMom,vector,,var vector BlowOffMom;,N,,,N,,N,UNEXPLAINED
+951,NukeExplosion,RocketExplosion,BlowOffMom,vector,,var vector BlowOffMom;,N,,,N,,N,UNEXPLAINED
+1046,Explosion,Wemitter,damage,float,,var float damage;,N,,,N,,N,UNEXPLAINED
+1046,Explosion,Wemitter,keep,Controller,,var Controller keep;,N,,,N,,N,UNEXPLAINED
+1115,Head,BodyPart,notice,P2Pawn,,var P2Pawn notice;,N,,,N,,N,UNEXPLAINED
+1208,Locale,Object,AMPM,string,const localized,var string AMPM;,N,,,N,,N,UNEXPLAINED
+1208,Locale,Object,DateFormat,string,const localized,var string DateFormat;,N,,,N,,N,UNEXPLAINED
+1208,Locale,Object,DaysOfWeek,string,const localized,var string DaysOfWeek;,N,,,N,,N,UNEXPLAINED
+1208,Locale,Object,DecimalCount,int,const localized,var int DecimalCount;,N,,,N,,N,UNEXPLAINED
+1208,Locale,Object,DisplayLanguage,string,const localized,var string DisplayLanguage;,N,,,N,,N,UNEXPLAINED
+1208,Locale,Object,EditableTimeFields,array,const localized,var array EditableTimeFields;,N,,,N,,N,UNEXPLAINED
+1208,Locale,Object,ISO3Language,string,const,var string ISO3Language;,N,,,N,,N,UNEXPLAINED
+1208,Locale,Object,Months,string,const localized,var string Months;,N,,,N,,N,UNEXPLAINED
+1208,Locale,Object,PercentScaler,int,const localized,var int PercentScaler;,N,,,N,,N,UNEXPLAINED
+1208,Locale,Object,ShowAMPM,localized,const,var localized ShowAMPM;,N,,,N,,N,UNEXPLAINED
+1271,EditorEngine,Engine,Level,level,const,var level Level;,N,,,N,,N,UNEXPLAINED
+1273,Pawn,Actor,Back,name,,var name Back;,N,,,N,,N,UNEXPLAINED
+1273,Pawn,Actor,Controller,Controller,,var Controller Controller;,N,,,N,,N,UNEXPLAINED
+1273,Pawn,Actor,Left,name,,var name Left;,N,,,N,,N,UNEXPLAINED
+1273,Pawn,Actor,Right,name,,var name Right;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Color,color,,var color Color;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,ColorMultiplier,vector,,var vector ColorMultiplier;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Flags,int,,var int Flags;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,HitCount,int,,var int HitCount;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Location,vector,,var vector Location;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Mass,float,,var float Mass;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,MaxLifetime,float,,var float MaxLifetime;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,OldLocation,vector,,var vector OldLocation;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Pitch,range,,var range Pitch;,Y,ref/v1407-stp/Core/Classes/Object.uc,var_declaration,N,,N,PARENT_DECLARED
+1348,ParticleEmitter,Object,Probability,range,,var range Probability;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Radius,range,,var range Radius;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,RelativeSize,float,,var float RelativeSize;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,RelativeTime,float,,var float RelativeTime;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Size,vector,,var vector Size;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Sound,sound,,var sound Sound;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,SpinsPerSecond,vector,,var vector SpinsPerSecond;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,StartLocation,vector,,var vector StartLocation;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,StartSize,vector,,var vector StartSize;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,StartSpin,vector,,var vector StartSpin;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Subdivision,int,,var int Subdivision;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Time,float,,var float Time;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Velocity,vector,,var vector Velocity;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Volume,range,,var range Volume;,N,,,N,,N,UNEXPLAINED
+1348,ParticleEmitter,Object,Weight,int,,var int Weight;,N,,,N,,N,UNEXPLAINED
+1482,FPSPawn,Pawn,and,bool,,var bool and;,N,,,N,,N,UNEXPLAINED
+1486,FPSHUD,HUD,Color,Color,,var Color Color;,Y,ref/v1407-stp/Engine/Classes/HUD.uc,var_declaration,N,,N,PARENT_DECLARED
+1486,FPSHUD,HUD,DrawColor,Color,,var Color DrawColor;,Y,ref/v1407-stp/Engine/Classes/HUD.uc,var_declaration,N,,N,PARENT_DECLARED
+1486,FPSHUD,HUD,EndOfLife,float,,var float EndOfLife;,Y,ref/v1407-stp/Engine/Classes/HUD.uc,var_declaration,N,,N,PARENT_DECLARED
+1486,FPSHUD,HUD,FontSize,int,,var int FontSize;,N,,,N,,N,UNEXPLAINED
+1486,FPSHUD,HUD,HAlign,TextHorzAlign,,var TextHorzAlign HAlign;,N,,,N,,N,UNEXPLAINED
+1486,FPSHUD,HUD,LifeTime,float,,var float LifeTime;,Y,ref/v1407-stp/Engine/Classes/HUD.uc,var_declaration,N,,N,PARENT_DECLARED
+1486,FPSHUD,HUD,Message,Class,,var Class Message;,N,,,N,,N,UNEXPLAINED
+1486,FPSHUD,HUD,OptionalObject,Object,,var Object OptionalObject;,Y,ref/v1407-stp/Engine/Classes/HUD.uc,var_declaration,N,,N,PARENT_DECLARED
+1486,FPSHUD,HUD,RelatedPRI_1,PlayerReplicationInfo,,var PlayerReplicationInfo RelatedPRI_1;,N,,,N,,N,UNEXPLAINED
+1486,FPSHUD,HUD,RelatedPRI_2,PlayerReplicationInfo,,var PlayerReplicationInfo RelatedPRI_2;,N,,,N,,N,UNEXPLAINED
+1486,FPSHUD,HUD,Stack,TextStack,,var TextStack Stack;,N,,,N,,N,UNEXPLAINED
+1486,FPSHUD,HUD,StringMessage,string,,var string StringMessage;,Y,ref/v1407-stp/Engine/Classes/HUD.uc,var_declaration,N,,N,PARENT_DECLARED
+1486,FPSHUD,HUD,Switch,int,,var int Switch;,Y,ref/v1407-stp/Engine/Classes/HUD.uc,var_declaration,N,,N,PARENT_DECLARED
+1486,FPSHUD,HUD,VAlign,TextVertAlign,,var TextVertAlign VAlign;,N,,,N,,N,UNEXPLAINED
+1486,FPSHUD,HUD,XP,float,,var float XP;,N,,,N,,N,UNEXPLAINED
+1486,FPSHUD,HUD,YP,float,,var float YP;,N,,,N,,N,UNEXPLAINED
+1486,FPSHUD,HUD,bAlwaysUseColor,bool,,var bool bAlwaysUseColor;,N,,,N,,N,UNEXPLAINED
+1486,FPSHUD,HUD,bDrawn,bool,,var bool bDrawn;,N,,,N,,N,UNEXPLAINED
+1486,FPSHUD,HUD,bPlainFont,bool,,var bool bPlainFont;,N,,,N,,N,UNEXPLAINED
+1487,FPSGameInfo,GameInfo,Actor,actor,,var actor Actor;,N,,,N,,N,UNEXPLAINED
+1487,FPSGameInfo,GameInfo,Length,int,,var int Length;,N,,,N,,N,UNEXPLAINED
+1487,FPSGameInfo,GameInfo,Pitch,float,,var float Pitch;,N,,,N,,N,UNEXPLAINED
+1487,FPSGameInfo,GameInfo,Radius,float,,var float Radius;,N,,,N,,N,UNEXPLAINED
+1487,FPSGameInfo,GameInfo,RealHandle,int,,var int RealHandle;,N,,,N,,N,UNEXPLAINED
+1487,FPSGameInfo,GameInfo,Song,string,,var string Song;,N,,,N,,N,UNEXPLAINED
+1487,FPSGameInfo,GameInfo,Volume,float,,var float Volume;,N,,,N,,N,UNEXPLAINED
+1487,FPSGameInfo,GameInfo,node,PathNode,,var PathNode node;,N,,,N,,N,UNEXPLAINED
+1835,WeatherZone,ZoneInfo,MyWeather,WeatherEffect,,var WeatherEffect MyWeather;,N,,,N,,N,UNEXPLAINED
+1835,WeatherZone,ZoneInfo,ViewOffset,vector,,var vector ViewOffset;,N,,,N,,N,UNEXPLAINED
+1841,FireTexture,FractalTexture,ByteA,byte,,var byte ByteA;,N,,,N,,N,UNEXPLAINED
+1841,FireTexture,FractalTexture,ByteB,byte,,var byte ByteB;,N,,,N,,N,UNEXPLAINED
+1841,FireTexture,FractalTexture,ByteC,byte,,var byte ByteC;,N,,,N,,N,UNEXPLAINED
+1841,FireTexture,FractalTexture,ByteD,byte,,var byte ByteD;,N,,,N,,N,UNEXPLAINED
+1841,FireTexture,FractalTexture,Heat,byte,,var byte Heat;,N,,,N,,N,UNEXPLAINED
+1841,FireTexture,FractalTexture,Type,ESpark,,var ESpark Type;,N,,,N,,N,UNEXPLAINED
+1841,FireTexture,FractalTexture,X,byte,,var byte X;,N,,,N,,N,UNEXPLAINED
+1841,FireTexture,FractalTexture,Y,byte,,var byte Y;,N,,,N,,N,UNEXPLAINED
+1840,WaterTexture,FractalTexture,ByteA,byte,,var byte ByteA;,N,,,N,,N,UNEXPLAINED
+1840,WaterTexture,FractalTexture,ByteB,byte,,var byte ByteB;,N,,,N,,N,UNEXPLAINED
+1840,WaterTexture,FractalTexture,ByteC,byte,,var byte ByteC;,N,,,N,,N,UNEXPLAINED
+1840,WaterTexture,FractalTexture,ByteD,byte,,var byte ByteD;,N,,,N,,N,UNEXPLAINED
+1840,WaterTexture,FractalTexture,Depth,byte,,var byte Depth;,N,,,N,,N,UNEXPLAINED
+1840,WaterTexture,FractalTexture,Type,WDrop,,var WDrop Type;,N,,,N,,N,UNEXPLAINED
+1840,WaterTexture,FractalTexture,X,byte,,var byte X;,N,,,N,,N,UNEXPLAINED
+1840,WaterTexture,FractalTexture,Y,byte,,var byte Y;,N,,,N,,N,UNEXPLAINED

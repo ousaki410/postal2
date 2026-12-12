@@ -1,0 +1,25 @@
+%% FINAL_STATE_GRAPH.mmd generated from remediated canonical graph (Round 2).
+%% Only CONFIRMED edges with STRONG trace support are displayed.
+%% Inferred/unresolved edges excluded. Rendering: NOT_VERIFIABLE.
+flowchart LR
+
+    FUN_GAMEINFO_POSTLOGIN["GameInfo.PostLogin"]
+    OBJ_GAMEINFO_INSTANCE["GameInfo instance"]
+    OBJ_GRI_INSTANCE["GameReplicationInfo instance"]
+    OBJ_PAWN_INSTANCE["Pawn instance"]
+    OBJ_PLAYERCONTROLLER_INSTANCE["PlayerController instance"]
+    OBJ_PRI_INSTANCE["PlayerReplicationInfo instance"]
+    STA_BDELAYEDSTART_TRUE["bDelayedStart=true read in PostLogin"]
+
+    FUN_GAMEINFO_POSTLOGIN -->|"STATE_READ / CONFIRMED / PARTIAL"| STA_BDELAYEDSTART_TRUE
+    OBJ_GRI_INSTANCE -->|"REFERENCE_ASSIGNMENT / CONFIRMED / NOT_APPLICABLE"| OBJ_GAMEINFO_INSTANCE
+    OBJ_GRI_INSTANCE -->|"REFERENCE_ASSIGNMENT / CONFIRMED / CONFIRMED"| OBJ_PLAYERCONTROLLER_INSTANCE
+    OBJ_PRI_INSTANCE -->|"REFERENCE_ASSIGNMENT / CONFIRMED / NOT_APPLICABLE"| OBJ_PLAYERCONTROLLER_INSTANCE
+    OBJ_PAWN_INSTANCE -->|"REFERENCE_ASSIGNMENT / CONFIRMED / CONFIRMED"| OBJ_PLAYERCONTROLLER_INSTANCE
+    OBJ_PAWN_INSTANCE -->|"REFERENCE_ASSIGNMENT / CONFIRMED / PARTIAL"| OBJ_PRI_INSTANCE
+
+    classDef confirmed fill:#d4edda,stroke:#28a745,color:#000;
+    classDef partial fill:#fff3cd,stroke:#ffc107,color:#000;
+    classDef unresolved fill:#f8d7da,stroke:#dc3545,color:#000,stroke-dasharray: 5 5;
+
+    class FUN_GAMEINFO_POSTLOGIN,OBJ_GAMEINFO_INSTANCE,OBJ_GRI_INSTANCE,OBJ_PAWN_INSTANCE,OBJ_PLAYERCONTROLLER_INSTANCE,OBJ_PRI_INSTANCE,STA_BDELAYEDSTART_TRUE confirmed;

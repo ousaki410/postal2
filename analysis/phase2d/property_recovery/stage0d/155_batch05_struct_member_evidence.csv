@@ -1,0 +1,130 @@
+class_id,class_name,source_tree,source_path,struct_name,line,declaration
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,13,"var() string DayName;		// Name of day (DAY_A, etc.)"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,14,var() name Event;		// Event to trigger on this day
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,17,"var(Days) array<DayEvent> DayEvents;	// If set, activates certain Events on certain days."
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,19,var() enum ETriggerType
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,21,"TT_PlayerProximity,	// Trigger is activated by player proximity."
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,22,"TT_PawnProximity,	// Trigger is activated by any pawn's proximity"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,23,"TT_ClassProximity,	// Trigger is activated by actor of ClassProximityType only"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,24,"TT_AnyProximity,    // Trigger is activated by any actor in proximity."
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,25,"TT_Shoot,		    // Trigger is activated by player shooting it."
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,26,"TT_HumanPlayerProximity,	// Trigger activated by human player (not bot)"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,29,var() localized string Message;
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,30,var() bool bTriggerOnceOnly;
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,31,var() bool bInitiallyActive;
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,32,var() class<actor> ClassProximityType;
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,33,"var() float RepeatTriggerTime; //if > 0, repeat trigger message at this interval is still touching other"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,34,var() float ReTriggerDelay; //minimum time before trigger can be triggered again
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,35,var() float DamageThreshold; //minimum damage to trigger if TT_Shoot
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,37,var float TriggerTime;
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,40,var	actor TriggerActor;	// actor that triggers this trigger
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,41,var actor TriggerActor2;
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,45,var bool bSavedInitialCollision;
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,46,var bool bSavedInitialActive;
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvent,57,Event = DayEvents[i].Event;
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,25,var () Sound ThisSong;			// use this to play sounds
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,27,var ()export editinline array<SoundStruct> Songs;	// different chants
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,28,var ()bool	bRandomizeSongOrder;	// Randomize the order in which you play your songs (default)
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,29,var ()int	TimesToLoopEachSong;	// Number of times to loop a song before you play another
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,30,"var int CurrentSongIndex;			// index in Songs, the one we're currently playing"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,31,var int LoopNum;					// how many times we've played this song
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,32,var int SongPlayTime;				// how long the song will last
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,34,var () String Music;				// use this to play music
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,35,var () float MusicFadeInTime;		// time (in seconds) to fade in music
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,36,var () float MusicFadeOutTime;		// time (in seconds) to fade out music
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,37,var () float MusicVolume;			// volume for music
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,38,var () float MusicRadius;			// radius for music
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,39,var int MusicHandle;				// Handle to currently playing music
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,41,"var () bool	bMusicStartsOff;		// Set to true, to have the music off, then trigger it on (just for"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,44,var LoopPoint FirstPoint;			// First point in loop
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,45,var array<LoopPoint> LoopPoints;	// List of loop points that protestors follow
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,46,var array<FPSPawn>	PawnList;			// List of actual pawn actors in our group
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,53,Super.PostBeginPlay();
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,25,var () Sound ThisSong;			// use this to play sounds
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,27,var ()export editinline array<SoundStruct> Songs;	// different chants
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,28,var ()bool	bRandomizeSongOrder;	// Randomize the order in which you play your songs (default)
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,29,var ()int	TimesToLoopEachSong;	// Number of times to loop a song before you play another
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,30,"var int CurrentSongIndex;			// index in Songs, the one we're currently playing"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,31,var int LoopNum;					// how many times we've played this song
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,32,var int SongPlayTime;				// how long the song will last
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,34,var () String Music;				// use this to play music
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,35,var () float MusicFadeInTime;		// time (in seconds) to fade in music
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,36,var () float MusicFadeOutTime;		// time (in seconds) to fade out music
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,37,var () float MusicVolume;			// volume for music
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,38,var () float MusicRadius;			// radius for music
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,39,var int MusicHandle;				// Handle to currently playing music
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,41,"var () bool	bMusicStartsOff;		// Set to true, to have the music off, then trigger it on (just for"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,44,var LoopPoint FirstPoint;			// First point in loop
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,45,var array<LoopPoint> LoopPoints;	// List of loop points that protestors follow
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,46,var array<FPSPawn>	PawnList;			// List of actual pawn actors in our group
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SoundStruct,53,Super.PostBeginPlay();
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenWeapon,14,var class<P2Weapon> WeaponClass;
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenWeapon,15,var int AmmoAmount;
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenPowerup,19,var class<P2PowerupInv> PowerupClass;
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenPowerup,20,var float Amount;
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenPowerup,23,var travel array<StolenWeapon> StolenWeapons;	// Array of stolen weapons.
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenPowerup,24,var travel array<StolenPowerup> StolenPowerups;	// Array of stolen powerups.
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenPowerup,40,"StolenPowerups.Insert(0,1);"
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenPowerup,41,StolenPowerups[0].PowerupClass = class<P2PowerupInv>(StealMe.Class);
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenPowerup,42,StolenPowerups[0].Amount = P2PowerupInv(StealMe).Amount;
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenPowerup,44,P2PowerupInv(StealMe).bThrowIndividually=false;
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenPowerup,46,StealMe.DetachFromPawn(DudePawn);
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenPowerup,47,DudePawn.DeleteInventory(StealMe);
+126,StorePoint,STP,ref/v1407-stp/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,32,var Actor LinkActor;
+126,StorePoint,STP,ref/v1407-stp/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,33,"var float dist;			// Possibly use this for tests to make it more desirable to pick,"
+126,StorePoint,STP,ref/v1407-stp/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,37,var array<LinkActorInfo>	LinkActorList;	// List of possible walk actors all matching the LinkToTag
+126,StorePoint,STP,ref/v1407-stp/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,38,var array<LinkActorInfo>	InterestActorList;	// List of possible interest actors all matching the InterestTag
+126,StorePoint,STP,ref/v1407-stp/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,56,"ForEach AllActors(class'Actor', CheckA, UseTag)"
+126,StorePoint,STP,ref/v1407-stp/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,69,"CheckList.Insert(i, 1);"
+126,StorePoint,STP,ref/v1407-stp/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,70,CheckList[i].LinkActor = CheckA;
+126,StorePoint,STP,ref/v1407-stp/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,71,CheckList[i].dist = dist;
+126,StorePoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,32,var Actor LinkActor;
+126,StorePoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,33,"var float dist;			// Possibly use this for tests to make it more desirable to pick,"
+126,StorePoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,37,var array<LinkActorInfo>	LinkActorList;	// List of possible walk actors all matching the LinkToTag
+126,StorePoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,38,var array<LinkActorInfo>	InterestActorList;	// List of possible interest actors all matching the InterestTag
+126,StorePoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,56,"ForEach AllActors(class'Actor', CheckA, UseTag)"
+126,StorePoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,69,"CheckList.Insert(i, 1);"
+126,StorePoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,70,CheckList[i].LinkActor = CheckA;
+126,StorePoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StorePoint.uc,LinkActorInfo,71,CheckList[i].dist = dist;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SHole,20,var() float x;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SHole,21,var() float y;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SHole,23,var() editinline array<SHole> Holes;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,27,var() int hole;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,28,var() Texture tex;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,29,var() Sound snd;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,31,var() editinline array<SPunch> Punches;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,32,var int PunchCount;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,34,var() name CursorName;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,35,var Texture Cursor;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,37,var() name PunchSoundName;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,38,var Sound PunchSound;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,40,var bool bButtonPressed;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,41,var bool bPunchedBallot;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,42,var bool bAllowNextPunch;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,50,PunchCount = -1;
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,58,"PunchSound = Sound(DynamicLoadObject(String(PunchSoundName), class'Sound'));"
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,60,"Cursor = Texture(DynamicLoadObject(String(CursorName), class'Texture'));"
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,63,AfterFadeInScreen = 'WaitForPunch';
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,SPunch,64,Super.Start();
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SHole,20,var() float x;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SHole,21,var() float y;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SHole,23,var() editinline array<SHole> Holes;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,27,var() int hole;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,28,var() Texture tex;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,29,var() Sound snd;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,31,var() editinline array<SPunch> Punches;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,32,var int PunchCount;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,34,var() name CursorName;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,35,var texture Cursor;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,37,var() name PunchSoundName;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,38,var Sound PunchSound;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,40,var bool bButtonPressed;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,41,var bool bPunchedBallot;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,42,var bool bAllowNextPunch;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,50,PunchCount = -1;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,56,UWindowRootWindow(Master.BaseMenu).bAllowJoyMouse = true;
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,57,"ViewportOwner.Actor.ConsoleCommand(""HIDEMOUSE"");"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,60,"PunchSound = Sound(DynamicLoadObject(String(PunchSoundName), class'Sound'));"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,62,"Cursor = Texture(DynamicLoadObject(String(CursorName), class'Texture'));"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,65,AfterFadeInScreen = 'WaitForPunch';
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,SPunch,66,Super.Start();

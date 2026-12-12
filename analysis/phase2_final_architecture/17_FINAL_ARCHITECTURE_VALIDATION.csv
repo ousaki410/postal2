@@ -1,0 +1,21 @@
+check_id,description,target,method,expected_result,observed_result,status,evidence_locator
+FA-0001,Source manifest integrity,All freeze manifests,SHA-256 verification,All entries OK,"33/33 A, 28/28 B, 27/28 B-orig, 38/38 C",PASS,Freeze manifests
+FA-0002,Source file hash preservation,22 recorded source hashes,Before/after comparison,All unchanged,22/22 unchanged,PASS,08_SOURCE_INTEGRITY.csv
+FA-0003,Phase input inventory,Integration A/B/C phases,Manifest count,33/28/27/38 entries,Verified,PASS,Freeze manifests
+FA-0004,Node ID uniqueness,164 canonical nodes,Duplicate ID check,0 duplicates,0 duplicates,PASS,03_FINAL_CANONICAL_NODE_REGISTRY.csv
+FA-0005,Edge ID uniqueness,75 edges,Duplicate ID check,0 duplicates,0 duplicates,PASS,05_REMEDIATED_CANONICAL_GRAPH_EDGES.csv
+FA-0006,Edge endpoint integrity,75 edges,Endpoint-to-node resolution,All resolve,75/75 resolve,PASS,Node registry
+FA-0007,Trace ID integrity,406 traces,Duplicate trace ID check,0 duplicates,0 duplicates,PASS,15_FINAL_EVIDENCE_TRACEABILITY.csv
+FA-0008,Claim-to-evidence mapping,75 claims,Trace association,All mapped,75/75 mapped,PASS,16_FINAL_CLAIM_EVIDENCE_MATRIX.csv
+FA-0009,Confirmed edge support,45 confirmed edges,Trace support check,All have traces,45/45 have traces,PASS,05_REMEDIATED_CANONICAL_GRAPH_EDGES.csv
+FA-0010,Temporal-order classification,41 temporal records,CONFIRMED review,Valid classifications,"38 CONFIRMED, 3 PARTIAL",PASS,Round 2 temporal audit
+FA-0011,Specialized graph consistency,52 rows / 54 raw / 44 unique / 35 unique,Count reconciliation,54 raw ≠ 44 unique,"54 raw = 44 unique edges, 35 unique traces",PASS,Round 2 graph reconciliation
+FA-0012,Persistence boundary separation,7 boundaries,Boundary separation,7 distinct,7 boundaries separate,PASS,07_FINAL_PERSISTENCE_BOUNDARY_MATRIX.csv
+FA-0013,Source phase coverage accuracy,7 phases,Coverage status check,SELECTED_PARTIAL for D-G,D/G SELECTED_PARTIAL; A/B complete with unresolved,PASS,12_PHASE2_COVERAGE_MATRIX.csv
+FA-0014,Unresolved question uniqueness,22 open questions,Duplicate ID check,0 duplicates,0 duplicates,PASS,13_GLOBAL_UNRESOLVED_REGISTER.csv
+FA-0015,Population-unit separation,8 population units,No combining,Units separate,Units separate,PASS,14_GLOBAL_UNRESOLVED_STATISTICS.csv
+FA-0016,Mermaid-to-CSV consistency,5 diagrams,Edge-to-CSV mapping,All edges map,All diagram edges from confirmed set,PASS,Diagrams vs 05_REMEDIATED_CANONICAL_GRAPH_EDGES.csv
+FA-0017,CSV schema validity,17 CSVs,Header/field count check,Valid schemas,All valid,PASS,All CSVs
+FA-0018,CSV field-count consistency,17 CSVs,Consistent row widths,Consistent,All consistent,PASS,All CSVs
+FA-0019,Duplicate record detection,All CSVs,Duplicate row check,No duplicates,No duplicates,PASS,All CSVs
+FA-0020,Final manifest verification,24 deliverables,SHA-256 verification,15/15 entries OK,15/15 entries OK,PASS,Round 2 remediation manifest

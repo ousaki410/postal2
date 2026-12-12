@@ -1,0 +1,36 @@
+check,expected,actual,status,evidence,explanation
+target_count,183,183,PASS,31_full_183_target_status.csv,one row per original comparison identity
+unique_class_id,183,183,PASS,31_full_183_target_status.csv,
+unique_class_name,183,183,PASS,31_full_183_target_status.csv,
+no_duplicate_comparison_id,183,183,PASS,31_full_183_target_status.csv,
+stp_candidates,120,120,PASS,31_full_183_target_status.csv,matches Stage 0B
+kizoky_candidates,183,183,PASS,31_full_183_target_status.csv,matches Stage 0B
+unique_stp_files_read,120,120,PASS,33 report s1,deduplicated before reading
+unique_kizoky_files_read,183,183,PASS,33 report s1,deduplicated before reading
+total_file_instances,303,303,PASS,33 report s1,
+missing_or_unreadable_files,0,0,PASS,31_full_183_target_status.csv,no SOURCE_READ_FAILED rows
+statements_found,18,18,PASS,29_full_183_declaration_statements.csv,
+statements_parsed_or_unparsed,18 = parsed+unparsed,18 parsed / 0 unparsed,PASS,29 + 32,no statement dropped
+unparsed_statements,0,0,PASS,32_full_183_unparsed_statements.csv,header-only CSV valid
+property_name_records,21,21,PASS,30_full_183_property_inventory.csv,"per-tree, not deduplicated"
+declaring_classes,8,8,PASS,29_full_183_declaration_statements.csv,
+stp_statement_total,6,6,PASS,29_full_183_declaration_statements.csv,
+kizoky_statement_total,12,12,PASS,29_full_183_declaration_statements.csv,
+stp_and_kizoky_independent,independent records,4 duplicate source rows retained,PASS,30_full_183_property_inventory.csv,trees never merged
+status_partition_sums_to_183,183,183,PASS,34_full_183_status_summary.csv,
+all_statuses_mutually_exclusive,one status per target,183,PASS,31_full_183_target_status.csv,single overall_status column
+stp_unavailable_not_mislabeled,<=62 with STP-unavailable status,62,PASS,34_full_183_status_summary.csv,63 stage0b STP-unavailable minus AxeWeapon
+has_direct_var_in_stp_only,0,0,PASS,34_full_183_status_summary.csv,no STP-only declarer exists
+db_property_rows_total,0,0,PASS,31_full_183_target_status.csv,"independently verified, all 183"
+provenance_conclusion_all_no_rows,183,183,PASS,31_full_183_target_status.csv,
+case_mismatch_resolved,4/4,4/4,PASS,31_full_183_target_status.csv,all four present and parsed
+preliminary_8_175_confirmed,8 declaring / 175 non-declaring,8 / 175,PASS,29 + 34,"independently recomputed, matches"
+six_vs_eight_resolved,8 (six was subset),"8 rows, 6 six / 8 eight",PASS,35_six_vs_eight_reconciliation.csv,six subset of eight; 2 added
+declaring_classes_have_line_evidence,8/8,8/8,PASS,29_full_183_declaration_statements.csv,every row has path+start_line+end_line
+old_parser_loss_explained,12/12,12,PASS,33 report s7,D1=6 D2=6
+dotted_struct_occurrence,0 (absent),0,PASS,33 report s4,not claimed as validated
+nonempty_editgroup_occurrence,0 (absent),0,PASS,33 report s4,not claimed as validated
+block_comment_in_stmt_occurrence,0 (absent),0,PASS,33 report s4,not claimed as validated
+multiline_decl_occurrence,0 (absent),0,PASS,33 report s4,not claimed as validated
+db_opened_readonly,mode=ro,mode=ro,PASS,31 generation,no writes performed
+inputs_unchanged,all baseline hashes match,verified,PASS,37_stage0c2_manifest.sha256 + /tmp/stage0c2_baseline.txt,

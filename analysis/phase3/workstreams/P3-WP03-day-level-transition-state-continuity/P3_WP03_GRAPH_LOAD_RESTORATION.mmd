@@ -1,0 +1,48 @@
+%% P3-WP03 Graph 4 — Load-related travel restoration
+%% Load uses the travel request machinery but is not a day transition.
+flowchart TD
+    subgraph LOADREQ["LOAD_RELATED_TRAVEL_RESTORATION — request"]
+        A["LoadGame<br/>selected save slot"] --> B["URL = ?load=slot<br/>SendPlayerTo"]
+        B --> C["SendPlayerEx<br/>TravelType = 0<br/>TravelItems = 1<br/>lines 13-18"]
+        C --> D["native super.SendPlayerEx<br/>not in extracted script"]
+        D -.->|native load<br/>not proven| E["Arriving level"]
+    end
+
+    subgraph ADOPT["PostTravel — state adoption"]
+        E --> F{"TheGameState already exists?"}
+        F -->|yes| G["bLoadedSavedGame = true<br/>use loaded GameState<br/>skip creation"]
+        F -->|no| H["Find GameState in player inventory<br/>delete carrier<br/>adopt fields"]
+        H --> I{"Legacy Postal2Game.GameState?"}
+        I -->|yes| J["create GameStateClass<br/>ConvertToNewGameState<br/>destroy legacy"]
+        I -->|no| K["use recovered GameState"]
+        G --> L{"bChangeDayPostTravel<br/>in loaded state?"}
+        J --> L
+        K --> L
+        L -->|false| M["bFirstLevelOfDay = false<br/>no day commit"]
+        L -->|true| N["Day block runs<br/>CurrentDay = NextDay<br/>data-dependent overlap"]
+    end
+
+    subgraph POSTLOAD["PostLoadGame — separate callback"]
+        O["P2GameInfoSingle.PostLoadGame"] --> P["RestoreDayAndErrands<br/>line 12"]
+        P --> Q["PrepIniStartVals / unpause<br/>weapon / difficulty / time defaults"]
+        R["P2Player.PostLoadGame"] --> R1["ragdoll / screens / catnip"]
+        S["DudePlayer.PostLoadGame"] --> S1["clothes / third-person / selectors"]
+    end
+
+    G -.->|ordering with PostTravel<br/>UNRESOLVED| O
+    N -.->|a loaded flag can trigger<br/>the day block| O
+
+    subgraph NOT["Boundary exclusions"]
+        T["LoadGame writes no day counter"]
+        U["Save serialization is WP01 scope"]
+        V["PostLoadGame vs PostTravel order is not script-visible"]
+    end
+
+    B -.-> T
+    P -.-> U
+    O -.-> V
+
+    style D fill:#f8d7da,stroke:#b02a37
+    style G fill:#d1e7dd,stroke:#146c43
+    style N fill:#fff3cd,stroke:#b8860b
+    style V fill:#f8d7da,stroke:#b02a37

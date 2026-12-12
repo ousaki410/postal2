@@ -1,0 +1,9 @@
+item_id,item,description,principal_classes,source_phase,research_status,limitation
+NAC-0001,NPC Class Structures,NPC/AI class structures,"Engine.Controller, Engine.AIController",Phase 2E,UNRESOLVED,191 unresolved items
+NAC-0002,State Machines,NPC/AI state machines,Controller states,Phase 2E,UNRESOLVED,49 state references unresolved
+NAC-0003,Confirmed Function Paths,Confirmed NPC/AI function paths,Engine.Controller functions,Phase 2E,PARTIAL,Native bodies unavailable
+NAC-0004,Weapon Class Structures,Weapon class structures,Postal2Game.Weapon,"Phase 2E, 2G",PARTIAL,Not all name candidates confirmed
+NAC-0005,Damage and Death,Damage and death mechanisms,"Pawn.Died, Pawn.TakeDamage",Integration B,PARTIAL,Death drops unresolved
+NAC-0006,Inventory/Weapon Interactions,Inventory/weapon interactions,"Pickup.SpawnCopy, TransferOwnershipBack",Phase 2E,PARTIAL,Virtual calls unresolved
+NAC-0007,Direct vs Virtual Calls,Direct versus virtual call relationships,"OwnedPickup, P2AmmoInv",Phase 2E,PARTIAL,RECEIVER_UNRESOLVED on virtual calls
+NAC-0008,__NFUN_* Placeholders,Unresolved native placeholders,__NFUN_* macros,"Phase 2E, 2F",EXCLUDED,"143 distinct macro tokens, not identities"

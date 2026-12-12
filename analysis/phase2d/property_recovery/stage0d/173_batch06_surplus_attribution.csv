@@ -1,0 +1,4 @@
+class_id,class_name,property_name,attribution,evidence
+1121,Limb,notice,UNEXPLAINED,"parent=False (), struct=False, compiler=False"
+1127,ZombieHead,undisturbed,UNEXPLAINED,"parent=False (), struct=False, compiler=False"
+1136,TorsoGuts,scale,UNEXPLAINED,"parent=False (), struct=False, compiler=False"

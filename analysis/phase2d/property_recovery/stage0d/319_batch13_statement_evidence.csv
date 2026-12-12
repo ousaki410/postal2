@@ -1,0 +1,2072 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+1864,AWDynaFOV,Kizoky,2,4,PARSED,MyPC,"
+
+var PlayerController MyPC;","
+
+var PlayerController MyPC;",
+1864,AWDynaFOV,Kizoky,4,5,PARSED,CycleBase,"
+var() float CycleBase;","
+var() float CycleBase;",
+1864,AWDynaFOV,Kizoky,5,6,PARSED,CycleTime,"
+var() float CycleTime;","
+var() float CycleTime;",
+1864,AWDynaFOV,Kizoky,6,7,PARSED,CycleRange,"
+var() float CycleRange;","
+var() float CycleRange;",
+1864,AWDynaFOV,Kizoky,7,8,PARSED,TotalTime,"
+var() float TotalTime;","
+var() float TotalTime;",
+1864,AWDynaFOV,Kizoky,8,9,PARSED,CycleFinal,"
+var() float CycleFinal;","
+var() float CycleFinal;",
+1864,AWDynaFOV,Kizoky,9,11,PARSED,bEnabled,"
+
+var bool bEnabled;","
+
+var bool bEnabled;",
+1864,AWDynaFOV,Kizoky,11,12,PARSED,Current,"
+var float Current;","
+var float Current;",
+1864,AWDynaFOV,Kizoky,12,13,PARSED,Elapsed,"
+var float Elapsed;","
+var float Elapsed;",
+1864,AWDynaFOV,Kizoky,13,14,PARSED,Direction,"
+var float Direction;","
+var float Direction;",
+1865,AWGameSP,Kizoky,12,13,PARSED,SundayUrl,"
+var() string SundayUrl;","
+var() string SundayUrl;",
+1867,DialogLoader,STP,12,21,PARSED,PreloadDialogOnStartup,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+// 1 means it will preload a lot of dialog using the DialogLoader in the Entry level. 0 means it won't
+// let the dialogloader do anything.
+var ()globalconfig int PreloadDialogOnStartup;","
+
+
+                                                                                
+                                   
+                                                                                
+
+                                                                                                       
+                                     
+var ()globalconfig int PreloadDialogOnStartup;",globalconfig
+1867,DialogLoader,STP,30,31,PARSED,Dialogs,"
+var array<LDialogObjects> Dialogs;","
+var array<LDialogObjects> Dialogs;",
+1867,DialogLoader,STP,31,33,UNPARSED,,"
+
+var() array< class<P2Dialog> > DialogClasses;","
+
+var() array< class<P2Dialog> > DialogClasses;",
+1867,DialogLoader,Kizoky,12,21,PARSED,PreloadDialogOnStartup,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+// 1 means it will preload a lot of dialog using the DialogLoader in the Entry level. 0 means it won't
+// let the dialogloader do anything.
+var ()globalconfig int PreloadDialogOnStartup;","
+
+
+                                                                               
+                                  
+                                                                               
+
+                                                                                                      
+                                    
+var ()globalconfig int PreloadDialogOnStartup;",globalconfig
+1867,DialogLoader,Kizoky,30,31,PARSED,Dialogs,"
+var array<LDialogObjects> Dialogs;","
+var array<LDialogObjects> Dialogs;",
+1867,DialogLoader,Kizoky,31,33,UNPARSED,,"
+
+var() array< class<P2Dialog> > DialogClasses;","
+
+var() array< class<P2Dialog> > DialogClasses;",
+1869,ACTION_SaveGame,Kizoky,12,14,PARSED,SaveSlot,"
+
+var() ESaveType SaveSlot;","
+
+var() ESaveType SaveSlot;",
+1870,AWWrapHUD,Kizoky,4,10,PARSED,GaryHeadTex,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var Texture GaryHeadTex;","
+
+
+                                                                               
+                                  
+                                                                               
+var Texture GaryHeadTex;",
+1871,AWDudePlayer,Kizoky,6,9,PARSED,HeadStartClass,"
+
+
+var class<P2Emitter>	HeadStartClass;","
+
+
+var class<P2Emitter>	HeadStartClass;",
+1871,AWDudePlayer,Kizoky,9,10,PARSED,HeadFlowClass,"		// head injury starting effects, like stars
+var class<P2Emitter>	HeadFlowClass;","		                                           
+var class<P2Emitter>	HeadFlowClass;",
+1871,AWDudePlayer,Kizoky,10,11,PARSED,HeadFlowEffects,"		// head injury effects that play ambiently
+var P2Emitter	HeadFlowEffects;","		                                          
+var P2Emitter	HeadFlowEffects;",
+1871,AWDudePlayer,Kizoky,11,12,PARSED,StartHeadSound,"
+var Sound StartHeadSound;","
+var Sound StartHeadSound;",
+1871,AWDudePlayer,Kizoky,12,13,PARSED,EndHeadSound,"					// head injury start sound
+var Sound EndHeadSound;","					                          
+var Sound EndHeadSound;",
+1871,AWDudePlayer,Kizoky,13,14,PARSED,GWeapClass,"						// head injury ending sound
+var class<GaryHeadWeapon> GWeapClass;","						                           
+var class<GaryHeadWeapon> GWeapClass;",
+1871,AWDudePlayer,Kizoky,14,15,PARSED,GaryHeadSpawnClass,"
+var class<GaryHeadOrbitDude> GaryHeadSpawnClass;","
+var class<GaryHeadOrbitDude> GaryHeadSpawnClass;",
+1871,AWDudePlayer,Kizoky,15,16,PARSED,GaryHeadLine,"
+var Sound GaryHeadLine;","
+var Sound GaryHeadLine;",
+1871,AWDudePlayer,Kizoky,16,17,PARSED,NewHeadsToGive,"
+var int NewHeadsToGive;","
+var int NewHeadsToGive;",
+1871,AWDudePlayer,Kizoky,17,18,PARSED,GaryHeadMax,"
+var int GaryHeadMax;","
+var int GaryHeadMax;",
+1871,AWDudePlayer,Kizoky,18,19,PARSED,bOldSwitchOnPickup,"
+var bool bOldSwitchOnPickup;","
+var bool bOldSwitchOnPickup;",
+1871,AWDudePlayer,Kizoky,19,20,PARSED,headblastclass,"
+var class<HeadStartBlast> headblastclass;","
+var class<HeadStartBlast> headblastclass;",
+1871,AWDudePlayer,Kizoky,25,27,PARSED,bWaitForGaryHeads,"
+
+var bool bWaitForGaryHeads;","
+
+var bool bWaitForGaryHeads;",
+1872,AWTrigger,Kizoky,9,11,PARSED,TimesTillTrigger,"
+
+var ()int TimesTillTrigger;","
+
+var ()int TimesTillTrigger;",
+1872,AWTrigger,Kizoky,11,13,PARSED,TriggeredSound,"		// Number of times you can be triggered before you trigger
+								// your event. Must be in CountTriggers state to work.
+var ()Sound TriggeredSound;","		                                                          
+								                                                      
+var ()Sound TriggeredSound;",
+1872,AWTrigger,Kizoky,13,14,PARSED,UseTimes,"		// Played each time a trigger is counted
+var int UseTimes;","		                                        
+var int UseTimes;",
+1872,AWTrigger,Kizoky,14,16,PARSED,PlayerWatch,"				// To preserve TimesTillTrigger as the max, we use this during
+								// actual triggers
+var DudePlayer		PlayerWatch;","				                                                              
+								                  
+var DudePlayer		PlayerWatch;",
+1872,AWTrigger,Kizoky,16,19,PARSED,LastTriggerActor,"// If a dude player is using us to count kills, notify him when
+								// we're done
+								
+var Actor LastTriggerActor;","                                                               
+								             
+								
+var Actor LastTriggerActor;",
+1872,AWTrigger,Kizoky,19,20,PARSED,bUniqueActorsOnly,"		// Don't allow the same actor to trigger us twice, maybe?
+var() bool bUniqueActorsOnly;","		                                                         
+var() bool bUniqueActorsOnly;",
+1873,PreLoader,STP,16,25,PARSED,AutoLoads,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+// References to items to preload when this class is loaded.  Anything in this
+// list will always be preloaded.
+var() array<Object>		AutoLoads;","
+
+
+                                                                                
+                                   
+                                                                                
+
+                                                                               
+                                  
+var() array<Object>		AutoLoads;",
+1873,PreLoader,STP,25,29,PARSED,TrigLoads,"
+
+// Names of items to preload when this object is triggered.  Anything in tihs
+// list will only be preloaded if this object is triggered.
+var() array<String>		TrigLoads;","
+
+                                                                              
+                                                            
+var() array<String>		TrigLoads;",
+1873,PreLoader,STP,29,30,PARSED,bTriggered,"
+var bool				bTriggered;","
+var bool				bTriggered;",
+1873,PreLoader,Kizoky,16,25,PARSED,AutoLoads,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+// References to items to preload when this class is loaded.  Anything in this
+// list will always be preloaded.
+var() array<Object>		AutoLoads;","
+
+
+                                                                               
+                                  
+                                                                               
+
+                                                                              
+                                 
+var() array<Object>		AutoLoads;",
+1873,PreLoader,Kizoky,25,29,PARSED,TrigLoads,"
+
+// Names of items to preload when this object is triggered.  Anything in tihs
+// list will only be preloaded if this object is triggered.
+var() array<String>		TrigLoads;","
+
+                                                                             
+                                                           
+var() array<String>		TrigLoads;",
+1873,PreLoader,Kizoky,29,30,PARSED,bTriggered,"
+var bool				bTriggered;","
+var bool				bTriggered;",
+1874,TriggerCounter,Kizoky,7,9,PARSED,TimesTillTrigger,"
+
+var ()int TimesTillTrigger;","
+
+var ()int TimesTillTrigger;",
+1874,TriggerCounter,Kizoky,9,12,PARSED,bRepeatable,"		// Number of times you can be triggered before you trigger
+								// your event. Must be in CountTriggers state to work.
+
+var() bool bRepeatable;","		                                                          
+								                                                      
+
+var() bool bRepeatable;",
+1874,TriggerCounter,Kizoky,12,15,PARSED,UseTimes,"			// If true, can be triggered over and over again so long
+								// as the number of triggers is met
+								
+var int UseTimes;","			                                                        
+								                                   
+								
+var int UseTimes;",
+1875,AWPGameInfo,Kizoky,4,17,PARSED,WeekendStartURL|SundayUrl,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Config Vars
+///////////////////////////////////////////////////////////////////////////////
+
+///////////////////////////////////////////////////////////////////////////////
+// Consts
+///////////////////////////////////////////////////////////////////////////////
+
+///////////////////////////////////////////////////////////////////////////////
+// Public Vars
+///////////////////////////////////////////////////////////////////////////////
+var() string WeekendStartURL, SundayUrl;","
+
+                                                                               
+              
+                                                                               
+
+                                                                               
+         
+                                                                               
+
+                                                                               
+              
+                                                                               
+var() string WeekendStartURL, SundayUrl;",
+1875,AWPGameInfo,Kizoky,17,18,PARSED,DynamicMainMenuURL,"
+var() array<string> DynamicMainMenuURL;","
+var() array<string> DynamicMainMenuURL;",
+1876,ACTION_AdjustStat,Kizoky,7,9,PARSED,StatAPIName,"
+
+var() name StatAPIName;","
+
+var() name StatAPIName;",
+1876,ACTION_AdjustStat,Kizoky,9,10,PARSED,Delta_int,"						// API Name of stat to adjust. See P2AchievementManager for list of APINames.
+var() int Delta_int;","						                                                                             
+var() int Delta_int;",
+1876,ACTION_AdjustStat,Kizoky,10,11,PARSED,Delta_float,"					// Amount to adjust stat by (int-based stats)
+var() float Delta_float;","					                                             
+var() float Delta_float;",
+1876,ACTION_AdjustStat,Kizoky,11,12,PARSED,bUnlockRelatedAchievement,"				// Amount to adjust stat by (float-based stats)
+var() bool bUnlockRelatedAchievement;","				                                               
+var() bool bUnlockRelatedAchievement;",
+1877,GameSinglePlayerDemo,STP,11,14,PARSED,YouHaveMessage,"
+
+
+var	localized string YouHaveMessage;","
+
+
+var	localized string YouHaveMessage;",localized
+1877,GameSinglePlayerDemo,STP,14,15,PARSED,MinutesMessage,"		// Helpful text telling the player how much time
+var localized string MinutesMessage;","		                                                 
+var localized string MinutesMessage;",localized
+1877,GameSinglePlayerDemo,STP,15,16,PARSED,MinuteMessage,"		// he has left to enjoy the demo.
+var localized string MinuteMessage;","		                                  
+var localized string MinuteMessage;",localized
+1877,GameSinglePlayerDemo,STP,16,17,PARSED,SecondsMessage,"
+var localized string SecondsMessage;","
+var localized string SecondsMessage;",localized
+1877,GameSinglePlayerDemo,STP,17,19,PARSED,LastDemoTime,"
+
+var float	LastDemoTime;","
+
+var float	LastDemoTime;",
+1877,GameSinglePlayerDemo,Kizoky,11,14,PARSED,YouHaveMessage,"
+
+
+var	localized string YouHaveMessage;","
+
+
+var	localized string YouHaveMessage;",localized
+1877,GameSinglePlayerDemo,Kizoky,14,15,PARSED,MinutesMessage,"		// Helpful text telling the player how much time
+var localized string MinutesMessage;","		                                                
+var localized string MinutesMessage;",localized
+1877,GameSinglePlayerDemo,Kizoky,15,16,PARSED,MinuteMessage,"		// he has left to enjoy the demo.
+var localized string MinuteMessage;","		                                 
+var localized string MinuteMessage;",localized
+1877,GameSinglePlayerDemo,Kizoky,16,17,PARSED,SecondsMessage,"
+var localized string SecondsMessage;","
+var localized string SecondsMessage;",localized
+1877,GameSinglePlayerDemo,Kizoky,17,19,PARSED,LastDemoTime,"
+
+var float	LastDemoTime;","
+
+var float	LastDemoTime;",
+1878,CreditsGameInfoP2,Kizoky,5,7,PARSED,BlackBackground,"
+
+var texture BlackBackground;","
+
+var texture BlackBackground;",
+1879,AchievementProgressMessage,Kizoky,5,7,PARSED,UnlockMessage,"
+
+var localized string UnlockMessage;","
+
+var localized string UnlockMessage;",localized
+1880,ACTION_UnlockAchievement,Kizoky,6,8,PARSED,AchievementAPIName,"
+
+var() name AchievementAPIName;","
+
+var() name AchievementAPIName;",
+1881,ACTION_SwitchDudeInventory,Kizoky,4,6,PARSED,SwitchTo,"
+
+var() class<Inventory> SwitchTo;","
+
+var() class<Inventory> SwitchTo;",
+1884,AchievementUnlockMessage,Kizoky,5,7,PARSED,UnlockMessage,"
+
+var localized string UnlockMessage;","
+
+var localized string UnlockMessage;",localized
+1886,ACTION_EnemyHealth,Kizoky,10,12,PARSED,EnemyTag,"
+
+var(Action) name	EnemyTag;","
+
+var(Action) name	EnemyTag;",
+1886,ACTION_EnemyHealth,Kizoky,12,13,PARSED,HudPawnIcon,"			// Enemy we want the health of
+var(Action) Texture HudPawnIcon;","			                              
+var(Action) Texture HudPawnIcon;",
+1886,ACTION_EnemyHealth,Kizoky,13,14,PARSED,bPercentageDisplay,"		// Picture of that enemy
+var(Action) bool	bPercentageDisplay;","		                        
+var(Action) bool	bPercentageDisplay;",
+1886,ACTION_EnemyHealth,Kizoky,14,15,PARSED,bHealthBar,"	// If true, displays as a % instead of (number)/(max)
+var(Action) bool	bHealthBar;","	                                                     
+var(Action) bool	bHealthBar;",
+1886,ACTION_EnemyHealth,Kizoky,15,16,PARSED,HealthBarText,"			// If true draws a health bar instead of the blood splat (forces percentage display = true)
+var(Action) string	HealthBarText;","			                                                                                           
+var(Action) string	HealthBarText;",
+1887,ACTION_AbortKillCount,Kizoky,1,3,PARSED,TriggerOrBossTag,"
+
+var(Action) name TriggerOrBossTag;","
+
+var(Action) name TriggerOrBossTag;",
+1889,ACTION_KillCounter,Kizoky,30,32,PARSED,KillsTriggerTag,"
+
+var(Action) name	KillsTriggerTag;","
+
+var(Action) name	KillsTriggerTag;",
+1889,ACTION_KillCounter,Kizoky,32,33,PARSED,HudPawnIcon,"	// AWTrigger tag that keeps track of our kills
+var(Action) Texture HudPawnIcon;","	                                              
+var(Action) Texture HudPawnIcon;",
+1889,ACTION_KillCounter,Kizoky,33,34,PARSED,bPercentageDisplay,"		// Icon for hud to display of pawns to kill
+var(Action) bool	bPercentageDisplay;","		                                           
+var(Action) bool	bPercentageDisplay;",
+1894,AWMover,Kizoky,6,8,PARSED,bTriggerEventOnDamage,"
+
+var (Mover) bool bTriggerEventOnDamage;","
+
+var (Mover) bool bTriggerEventOnDamage;",
+1894,AWMover,Kizoky,8,11,PARSED,bTriggerEventOnDamageOnce,"		// When damaged, if it's past the threshold and
+									// bDamageTriggered isn't true, then trigger my event
+
+var (Mover) bool bTriggerEventOnDamageOnce;","		                                               
+									                                                     
+
+var (Mover) bool bTriggerEventOnDamageOnce;",
+1904,RifleWeapon,STP,19,24,PARSED,bZoomed,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var bool bZoomed;","
+
+                                                                                
+                         
+                                                                                
+var bool bZoomed;",
+1904,RifleWeapon,STP,24,25,PARSED,SniperReticleCorner,"
+var Texture SniperReticleCorner;","
+var Texture SniperReticleCorner;",
+1904,RifleWeapon,STP,25,26,PARSED,SniperReticleCenter,"
+var Texture SniperReticleCenter;","
+var Texture SniperReticleCenter;",
+1904,RifleWeapon,STP,26,27,PARSED,BlackBackground,"
+var Texture BlackBackground;","
+var Texture BlackBackground;",
+1904,RifleWeapon,STP,27,28,PARSED,ZoomedTraceAccuracy,"
+var float ZoomedTraceAccuracy;","
+var float ZoomedTraceAccuracy;",
+1904,RifleWeapon,STP,28,29,PARSED,BotTraceAccuracy,"		// Better aim when you're zoomed in
+var float BotTraceAccuracy;","		                                    
+var float BotTraceAccuracy;",
+1904,RifleWeapon,STP,29,30,PARSED,SniperBreathing,"
+var Sound SniperBreathing;","
+var Sound SniperBreathing;",
+1904,RifleWeapon,STP,30,31,PARSED,SniperChangeZoomSound,"	// breathing while in zoomed mode
+var Sound SniperChangeZoomSound;","	                                  
+var Sound SniperChangeZoomSound;",
+1904,RifleWeapon,STP,31,32,PARSED,SniperFarting," // clicky noise as you zoom in and out
+var Sound SniperFarting[2];","                                        
+var Sound SniperFarting[2];",
+1904,RifleWeapon,STP,32,33,PARSED,ZoomFOV,"
+var float ZoomFOV;","
+var float ZoomFOV;",
+1904,RifleWeapon,STP,33,34,PARSED,FullScreenAlpha,"
+var float FullScreenAlpha;","
+var float FullScreenAlpha;",
+1904,RifleWeapon,STP,34,35,PARSED,FadeSpeed,"
+var float FadeSpeed;","
+var float FadeSpeed;",
+1904,RifleWeapon,STP,35,36,PARSED,bChangedZoom,"
+var bool  bChangedZoom;","
+var bool  bChangedZoom;",
+1904,RifleWeapon,STP,36,37,PARSED,BreathCount,"
+var int BreathCount;","
+var int BreathCount;",
+1904,RifleWeapon,STP,37,38,PARSED,BreathMax,"
+var int BreathMax;","
+var int BreathMax;",
+1904,RifleWeapon,STP,38,39,PARSED,SoundIndex,"
+var int SoundIndex;","
+var int SoundIndex;",
+1904,RifleWeapon,STP,39,40,PARSED,BreathWait,"
+var float BreathWait;","
+var float BreathWait;",
+1904,RifleWeapon,STP,40,41,PARSED,bShowHint1,"
+var travel bool bShowHint1;","
+var travel bool bShowHint1;",travel
+1904,RifleWeapon,STP,41,42,PARSED,bBlockZoomIn,"
+var bool bBlockZoomIn;","
+var bool bBlockZoomIn;",
+1904,RifleWeapon,STP,42,43,PARSED,TestTraceDist,"
+var float TestTraceDist;","
+var float TestTraceDist;",
+1904,RifleWeapon,STP,43,44,PARSED,MyTarget,"
+var P2Pawn MyTarget;","
+var P2Pawn MyTarget;",
+1904,RifleWeapon,STP,44,45,PARSED,TargetTime,"
+var float TargetTime;","
+var float TargetTime;",
+1904,RifleWeapon,Kizoky,19,24,PARSED,bZoomed," //P2Weapon;
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var bool bZoomed;","            
+
+                                                                               
+                        
+                                                                               
+var bool bZoomed;",
+1904,RifleWeapon,Kizoky,24,25,PARSED,SniperReticleCorner,"
+var texture SniperReticleCorner;","
+var texture SniperReticleCorner;",
+1904,RifleWeapon,Kizoky,25,26,PARSED,SniperReticleCenter,"
+var Texture SniperReticleCenter;","
+var Texture SniperReticleCenter;",
+1904,RifleWeapon,Kizoky,26,27,PARSED,BlackBackground,"
+var Texture BlackBackground;","
+var Texture BlackBackground;",
+1904,RifleWeapon,Kizoky,27,28,PARSED,ZoomedTraceAccuracy,"
+var float ZoomedTraceAccuracy;","
+var float ZoomedTraceAccuracy;",
+1904,RifleWeapon,Kizoky,28,29,PARSED,BotTraceAccuracy,"		// Better aim when you're zoomed in
+var float BotTraceAccuracy;","		                                   
+var float BotTraceAccuracy;",
+1904,RifleWeapon,Kizoky,29,30,PARSED,SniperBreathing,"
+var Sound SniperBreathing;","
+var Sound SniperBreathing;",
+1904,RifleWeapon,Kizoky,30,31,PARSED,SniperChangeZoomSound,"	// breathing while in zoomed mode
+var Sound SniperChangeZoomSound;","	                                 
+var Sound SniperChangeZoomSound;",
+1904,RifleWeapon,Kizoky,31,32,PARSED,SniperFarting," // clicky noise as you zoom in and out
+var Sound SniperFarting[2];","                                       
+var Sound SniperFarting[2];",
+1904,RifleWeapon,Kizoky,32,33,PARSED,ZoomFOV,"
+var float ZoomFOV;","
+var float ZoomFOV;",
+1904,RifleWeapon,Kizoky,33,34,PARSED,FullScreenAlpha,"
+var float FullScreenAlpha;","
+var float FullScreenAlpha;",
+1904,RifleWeapon,Kizoky,34,35,PARSED,FadeSpeed,"
+var float FadeSpeed;","
+var float FadeSpeed;",
+1904,RifleWeapon,Kizoky,35,36,PARSED,WeaponSpeedZoom,"
+var float WeaponSpeedZoom;","
+var float WeaponSpeedZoom;",
+1904,RifleWeapon,Kizoky,36,37,PARSED,bChangedZoom,"
+var bool  bChangedZoom;","
+var bool  bChangedZoom;",
+1904,RifleWeapon,Kizoky,37,38,PARSED,BreathCount,"
+var int BreathCount;","
+var int BreathCount;",
+1904,RifleWeapon,Kizoky,38,39,PARSED,BreathMax,"
+var int BreathMax;","
+var int BreathMax;",
+1904,RifleWeapon,Kizoky,39,40,PARSED,SoundIndex,"
+var int SoundIndex;","
+var int SoundIndex;",
+1904,RifleWeapon,Kizoky,40,41,PARSED,BreathWait,"
+var float BreathWait;","
+var float BreathWait;",
+1904,RifleWeapon,Kizoky,41,42,PARSED,bShowHint1,"
+var travel bool bShowHint1;","
+var travel bool bShowHint1;",travel
+1904,RifleWeapon,Kizoky,42,43,PARSED,bBlockZoomIn,"
+var bool bBlockZoomIn;","
+var bool bBlockZoomIn;",
+1904,RifleWeapon,Kizoky,43,44,PARSED,TestTraceDist,"
+var float TestTraceDist;","
+var float TestTraceDist;",
+1904,RifleWeapon,Kizoky,44,45,PARSED,MyTarget,"
+var P2Pawn MyTarget;","
+var P2Pawn MyTarget;",
+1904,RifleWeapon,Kizoky,45,46,PARSED,TargetTime,"
+var float TargetTime;","
+var float TargetTime;",
+1904,RifleWeapon,Kizoky,68,71,PARSED,EjectSound,"
+
+// Added by Man Chrzan: xPatch 2.0
+var sound EjectSound;","
+
+                                  
+var sound EjectSound;",
+1907,UrethraAmmoInv,STP,5,10,PARSED,bAmmoNotNormal,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var bool	bAmmoNotNormal;","
+
+                                                                                
+        
+                                                                                
+var bool	bAmmoNotNormal;",
+1907,UrethraAmmoInv,STP,10,11,PARSED,AmmoAmountToReturnToNormal,"		// it's bloodied or diseased or something.
+var int AmmoAmountToReturnToNormal;","		                                           
+var int AmmoAmountToReturnToNormal;",
+1907,UrethraAmmoInv,STP,11,16,PARSED,Bloodied,"	// Amount of ammo to use till you return to normal, set
+								// when bloodied or diseased.
+// These are seperate because you could be infected, get bloodied and then need to stay infected,
+// after the blood clears.
+//var travel int Infected;		// Whether or not you have gonorrhea (urethra only)
+var int Bloodied;","	                                                        
+								                              
+                                                                                                  
+                           
+                                                                                
+var int Bloodied;",
+1907,UrethraAmmoInv,Kizoky,5,10,PARSED,bAmmoNotNormal,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var bool	bAmmoNotNormal;","
+
+                                                                               
+       
+                                                                               
+var bool	bAmmoNotNormal;",
+1907,UrethraAmmoInv,Kizoky,10,11,PARSED,AmmoAmountToReturnToNormal,"		// it's bloodied or diseased or something.
+var int AmmoAmountToReturnToNormal;","		                                          
+var int AmmoAmountToReturnToNormal;",
+1907,UrethraAmmoInv,Kizoky,11,16,PARSED,Bloodied,"	// Amount of ammo to use till you return to normal, set
+								// when bloodied or diseased.
+// These are seperate because you could be infected, get bloodied and then need to stay infected,
+// after the blood clears.
+//var travel int Infected;		// Whether or not you have gonorrhea (urethra only)
+var int Bloodied;","	                                                       
+								                             
+                                                                                                 
+                          
+                                                                               
+var int Bloodied;",
+1908,DualCatableWeapon,Kizoky,18,20,PARSED,bPutCatOnGun,"
+
+var bool bPutCatOnGun;","
+
+var bool bPutCatOnGun;",
+1908,DualCatableWeapon,Kizoky,20,21,PARSED,CatOnGun,"			// A cat is getting slapped on us
+var travel int  CatOnGun;","			                                 
+var travel int  CatOnGun;",travel
+1908,DualCatableWeapon,Kizoky,21,22,PARSED,CatMesh,"		// A cat is stuck on the end of this gun, to act as silencer
+var Mesh CatMesh;","		                                                            
+var Mesh CatMesh;",
+1908,DualCatableWeapon,Kizoky,22,23,PARSED,OldCatMesh,"				// Mesh to use with cat on gun
+var Mesh OldCatMesh;","				                              
+var Mesh OldCatMesh;",
+1908,DualCatableWeapon,Kizoky,23,24,PARSED,MFBloodTexture,"			// Old Mesh to use with cat on gun 
+var Texture MFBloodTexture;","			                                   
+var Texture MFBloodTexture;",
+1908,DualCatableWeapon,Kizoky,24,25,PARSED,CatSkin,"		// bloody muzzle flash
+var travel Texture CatSkin;","		                      
+var travel Texture CatSkin;",travel
+1908,DualCatableWeapon,Kizoky,25,26,PARSED,CatAmmoLeft,"		// Texture the cat on the gun has
+var travel int CatAmmoLeft;","		                                 
+var travel int CatAmmoLeft;",travel
+1908,DualCatableWeapon,Kizoky,26,28,PARSED,StartShotsWithCat,"		// How many shots we've taken with the cat, when this reaches
+								// 0, the cat shoots off
+var int StartShotsWithCat;","		                                                             
+								                        
+var int StartShotsWithCat;",
+1908,DualCatableWeapon,Kizoky,28,29,PARSED,CatFireSound,"		// total shots we get with a cat, probably 9 for 9 lives
+var Sound CatFireSound;","		                                                        
+var Sound CatFireSound;",
+1908,DualCatableWeapon,Kizoky,29,30,PARSED,CatViolateSound,"			// sound to use when cat is on gun
+var Sound CatViolateSound;","			                                  
+var Sound CatViolateSound;",
+1908,DualCatableWeapon,Kizoky,30,31,PARSED,CatMoanSound,"		// sound for when cat is first violated by the muzzle
+var Sound CatMoanSound[MAX_MOAN_SOUNDS];","		                                                     
+var Sound CatMoanSound[MAX_MOAN_SOUNDS];",
+1908,DualCatableWeapon,Kizoky,31,32,PARSED,TimeMoan,"	// it's on the gun, and it's hurt
+var float TimeMoan;","	                                 
+var float TimeMoan;",
+1908,DualCatableWeapon,Kizoky,32,33,PARSED,TimeTillMoan,"				// time for moans
+var float TimeTillMoan;","				                 
+var float TimeTillMoan;",
+1908,DualCatableWeapon,Kizoky,33,34,PARSED,bMoaning,"			// time till it will moan
+var bool bMoaning;","			                         
+var bool bMoaning;",
+1908,DualCatableWeapon,Kizoky,34,36,PARSED,CatSkinIndex,"				// to know the time till moan means it's moaning now
+
+var int CatSkinIndex;","				                                                    
+
+var int CatSkinIndex;",
+1908,DualCatableWeapon,Kizoky,36,44,PARSED,RepeatCatGun,"			// Index into all catable weapons that the cat skin goes
+								// It is necessary to expand the skins array to include
+								// a cat skin for weapons that use the cat, but don't currently have it, and for
+								// weapons that have a cat on it (like shotgun, and shotguncat). The idea is
+								// with the skin used the same, we can swap the skin out for a specific cat skin
+								// for this weapon, because we have several different cat skins.
+								// We couldn't easily make the cat skin be in Skins[0] becuase none of the
+								// models were originaly built with this in mind.
+var travel byte RepeatCatGun;","			                                                        
+								                                                       
+								                                                                                
+								                                                                            
+								                                                                                
+								                                                                
+								                                                                          
+								                                                 
+var travel byte RepeatCatGun;",travel
+1908,DualCatableWeapon,Kizoky,44,45,PARSED,BounceCat,"	// Cheat that has this gun continually shoot off cats once it gets started
+var travel byte BounceCat;","	                                                                          
+var travel byte BounceCat;",travel
+1908,DualCatableWeapon,Kizoky,47,50,PARSED,BloodMFClass,"
+
+// xPatch
+var class<P2Emitter> BloodMFClass;","
+
+         
+var class<P2Emitter> BloodMFClass;",
+1908,DualCatableWeapon,Kizoky,50,51,PARSED,CatSilencerClass," 
+var class<xCatSilencer> CatSilencerClass;"," 
+var class<xCatSilencer> CatSilencerClass;",
+1908,DualCatableWeapon,Kizoky,51,52,PARSED,bAttachCat,"
+var bool bAttachCat;","
+var bool bAttachCat;",
+1908,DualCatableWeapon,Kizoky,52,53,PARSED,bCatStateControl,"
+var bool bCatStateControl;","
+var bool bCatStateControl;",
+1908,DualCatableWeapon,Kizoky,53,54,PARSED,Cat,"
+var xCatSilencer Cat;","
+var xCatSilencer Cat;",
+1908,DualCatableWeapon,Kizoky,54,55,PARSED,CatIdleAnim|CatFireAnim,"
+var() Name CatIdleAnim, CatFireAnim;","
+var() Name CatIdleAnim, CatFireAnim;",
+1908,DualCatableWeapon,Kizoky,55,56,PARSED,CatBoneName,"
+var() name CatBoneName;","
+var() name CatBoneName;",
+1908,DualCatableWeapon,Kizoky,56,57,PARSED,CatRelativeLocation,"
+var() vector CatRelativeLocation;","
+var() vector CatRelativeLocation;",
+1908,DualCatableWeapon,Kizoky,57,58,PARSED,CatRelativeRotation,"
+var() rotator CatRelativeRotation;","
+var() rotator CatRelativeRotation;",
+1908,DualCatableWeapon,Kizoky,58,59,PARSED,CatScale,"
+var float CatScale;","
+var float CatScale;",
+1908,DualCatableWeapon,Kizoky,59,60,PARSED,CrazyCatOnGun,"
+var travel int  CrazyCatOnGun;","
+var travel int  CrazyCatOnGun;",travel
+1909,LauncherProjectile,STP,11,16,PARSED,STrail,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars and Consts
+///////////////////////////////////////////////////////////////////////////////
+var P2Emitter STrail;","
+
+                                                                                
+                   
+                                                                                
+var P2Emitter STrail;",
+1909,LauncherProjectile,STP,16,17,PARSED,FTrail,"					// smoke trail
+var P2Emitter FTrail;","					               
+var P2Emitter FTrail;",
+1909,LauncherProjectile,STP,17,19,PARSED,ForwardAccelerationMag,"					// fire trail
+
+var float	ForwardAccelerationMag;","					              
+
+var float	ForwardAccelerationMag;",
+1909,LauncherProjectile,STP,19,20,PARSED,DefaultFuelTime,"		// how much acceleration mag after you've gotten going
+var float	DefaultFuelTime;","		                                                       
+var float	DefaultFuelTime;",
+1909,LauncherProjectile,STP,20,21,PARSED,FallAfterNoFuelTime,"			// How much flying fuel you get to start
+var float	FallAfterNoFuelTime;","			                                         
+var float	FallAfterNoFuelTime;",
+1909,LauncherProjectile,STP,21,22,PARSED,BlastOffVelMag,"		// How long you fall for, after you're out of fuel
+var float	BlastOffVelMag;","		                                                   
+var float	BlastOffVelMag;",
+1909,LauncherProjectile,STP,22,23,PARSED,RocketFlying,"				// Addition to velocity once you take off
+var Sound   RocketFlying;","				                                          
+var Sound   RocketFlying;",
+1909,LauncherProjectile,STP,23,24,PARSED,RocketBounce,"
+var Sound	RocketBounce;","
+var Sound	RocketBounce;",
+1909,LauncherProjectile,STP,24,25,PARSED,RocketLaunch,"
+var Sound	RocketLaunch;","
+var Sound	RocketLaunch;",
+1909,LauncherProjectile,STP,25,26,PARSED,NoDamageTime,"
+var float   NoDamageTime;","
+var float   NoDamageTime;",
+1909,LauncherProjectile,STP,26,28,PARSED,StartFlyTime,"				// Let them get going at least a little before you allow
+										// them to be shot
+var float   StartFlyTime;","				                                                         
+										                   
+var float   StartFlyTime;",
+1909,LauncherProjectile,STP,28,31,PARSED,ControlMult,"				// Time after eject that we started flying
+
+// When you're being controlled
+var int		ControlMult;","				                                           
+
+                                
+var int		ControlMult;",
+1909,LauncherProjectile,Kizoky,11,16,PARSED,STrail,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars and Consts
+///////////////////////////////////////////////////////////////////////////////
+var P2Emitter STrail;","
+
+                                                                               
+                  
+                                                                               
+var P2Emitter STrail;",
+1909,LauncherProjectile,Kizoky,16,17,PARSED,FTrail,"					// smoke trail
+var P2Emitter FTrail;","					              
+var P2Emitter FTrail;",
+1909,LauncherProjectile,Kizoky,17,19,PARSED,bCatRider,"					// fire trail
+
+var bool bCatRider;","					             
+
+var bool bCatRider;",
+1909,LauncherProjectile,Kizoky,19,21,PARSED,ForwardAccelerationMag,"
+
+var float	ForwardAccelerationMag;","
+
+var float	ForwardAccelerationMag;",
+1909,LauncherProjectile,Kizoky,21,22,PARSED,DefaultFuelTime,"		// how much acceleration mag after you've gotten going
+var float	DefaultFuelTime;","		                                                      
+var float	DefaultFuelTime;",
+1909,LauncherProjectile,Kizoky,22,23,PARSED,FallAfterNoFuelTime,"			// How much flying fuel you get to start
+var float	FallAfterNoFuelTime;","			                                        
+var float	FallAfterNoFuelTime;",
+1909,LauncherProjectile,Kizoky,23,24,PARSED,BlastOffVelMag,"		// How long you fall for, after you're out of fuel
+var float	BlastOffVelMag;","		                                                  
+var float	BlastOffVelMag;",
+1909,LauncherProjectile,Kizoky,24,25,PARSED,RocketFlying,"				// Addition to velocity once you take off
+var Sound   RocketFlying;","				                                         
+var Sound   RocketFlying;",
+1909,LauncherProjectile,Kizoky,25,26,PARSED,RocketBounce,"
+var Sound	RocketBounce;","
+var Sound	RocketBounce;",
+1909,LauncherProjectile,Kizoky,26,27,PARSED,RocketLaunch,"
+var Sound	RocketLaunch;","
+var Sound	RocketLaunch;",
+1909,LauncherProjectile,Kizoky,27,28,PARSED,NoDamageTime,"
+var float   NoDamageTime;","
+var float   NoDamageTime;",
+1909,LauncherProjectile,Kizoky,28,30,PARSED,StartFlyTime,"				// Let them get going at least a little before you allow
+										// them to be shot
+var float   StartFlyTime;","				                                                        
+										                  
+var float   StartFlyTime;",
+1909,LauncherProjectile,Kizoky,30,33,PARSED,ControlMult,"				// Time after eject that we started flying
+
+// When you're being controlled
+var int		ControlMult;","				                                          
+
+                               
+var int		ControlMult;",
+1910,ShovelAmmoInv,STP,4,6,PARSED,ShovelHitBody,"
+
+var Sound ShovelHitBody;","
+
+var Sound ShovelHitBody;",
+1910,ShovelAmmoInv,STP,6,7,PARSED,ShovelStab,"
+var Sound ShovelStab;","
+var Sound ShovelStab;",
+1910,ShovelAmmoInv,STP,7,8,PARSED,ShovelHitWall,"
+var Sound ShovelHitWall;","
+var Sound ShovelHitWall;",
+1910,ShovelAmmoInv,Kizoky,4,6,PARSED,ShovelHitBody,"
+
+var Sound ShovelHitBody;","
+
+var Sound ShovelHitBody;",
+1910,ShovelAmmoInv,Kizoky,6,7,PARSED,ShovelStab,"
+var Sound ShovelStab;","
+var Sound ShovelStab;",
+1910,ShovelAmmoInv,Kizoky,7,8,PARSED,ShovelHitWall,"
+var Sound ShovelHitWall;","
+var Sound ShovelHitWall;",
+1910,ShovelAmmoInv,Kizoky,10,12,PARSED,AltDamageTypeInflictedSever,"
+
+var() class<DamageType> AltDamageTypeInflictedSever;","
+
+var() class<DamageType> AltDamageTypeInflictedSever;",
+1910,ShovelAmmoInv,Kizoky,12,13,PARSED,ZombieHeadDamage,"
+var() class<DamageType> ZombieHeadDamage;","
+var() class<DamageType> ZombieHeadDamage;",
+1910,ShovelAmmoInv,Kizoky,16,18,PARSED,OldDamageAmount,"
+
+var float OldDamageAmount;","
+
+var float OldDamageAmount;",
+1911,GrenadeWeapon,STP,9,14,PARSED,ChargeTime,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var float ChargeTime;","
+
+                                                                                
+                         
+                                                                                
+var float ChargeTime;",
+1911,GrenadeWeapon,STP,14,16,PARSED,bChargedTimeSaved,"			// How long we've been charging the grenade to get ready to throw
+								// it. This corresponds to how far it will go
+var bool  bChargedTimeSaved;","			                                                                  
+								                                              
+var bool  bChargedTimeSaved;",
+1911,GrenadeWeapon,STP,16,17,PARSED,ChargeWaitState,"	// If we've gotten our charge time once, don't get it again
+var name  ChargeWaitState;","	                                                            
+var name  ChargeWaitState;",
+1911,GrenadeWeapon,STP,17,19,PARSED,ChargeTimeModifier,"		// Name of our charge waiting state. Extended classes of this
+								// weapon must have their own, in case they extend the base Charging state
+var float ChargeTimeModifier;","		                                                              
+								                                                                           
+var float ChargeTimeModifier;",
+1911,GrenadeWeapon,STP,19,20,PARSED,ChargeDistRatio,"	// Multiplier for how fast to charge
+var float ChargeDistRatio;","	                                     
+var float ChargeDistRatio;",
+1911,GrenadeWeapon,STP,20,22,PARSED,ChargeTimeMaxAI,"		// Ratio used to determine how long AI should make the charge time
+								// for this weapon, in order to hit it's target.
+var float ChargeTimeMaxAI;","		                                                                   
+								                                                 
+var float ChargeTimeMaxAI;",
+1911,GrenadeWeapon,STP,22,23,PARSED,ChargeTimeMinAI,"		// Max charge time allowed for AI characters. 
+var float ChargeTimeMinAI;","		                                               
+var float ChargeTimeMinAI;",
+1911,GrenadeWeapon,STP,23,26,PARSED,WeaponSpeedChargeIntro,"		// Min charge time allowed for AI characters (so they're
+								// less likely to hurt themselves).
+
+var float WeaponSpeedChargeIntro;","		                                                         
+								                                    
+
+var float WeaponSpeedChargeIntro;",
+1911,GrenadeWeapon,STP,26,27,PARSED,WeaponSpeedCharge,"	// How fast the intro anim to the charging animation should play
+var float WeaponSpeedCharge;","	                                                                 
+var float WeaponSpeedCharge;",
+1911,GrenadeWeapon,STP,27,29,PARSED,AltFireOffset,"	// How fast the charging animation should play
+
+var vector AltFireOffset;","	                                               
+
+var vector AltFireOffset;",
+1911,GrenadeWeapon,STP,29,31,PARSED,bShowMainHints,"		// Spot grenade comes out for alt fire
+
+var travel bool bShowMainHints;","		                                       
+
+var travel bool bShowMainHints;",travel
+1911,GrenadeWeapon,STP,31,32,PARSED,AltHint1,"		// Show the main hints
+var localized string AltHint1;","		                       
+var localized string AltHint1;",localized
+1911,GrenadeWeapon,STP,32,33,PARSED,AltHint2,"	// How to drop an un-armed grenade
+var localized string AltHint2;","	                                   
+var localized string AltHint2;",localized
+1911,GrenadeWeapon,Kizoky,9,14,PARSED,ChargeTime," //P2Weapon;
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var float ChargeTime;","            
+
+                                                                               
+                        
+                                                                               
+var float ChargeTime;",
+1911,GrenadeWeapon,Kizoky,14,16,PARSED,bChargedTimeSaved,"			// How long we've been charging the grenade to get ready to throw
+								// it. This corresponds to how far it will go
+var bool  bChargedTimeSaved;","			                                                                 
+								                                             
+var bool  bChargedTimeSaved;",
+1911,GrenadeWeapon,Kizoky,16,17,PARSED,ChargeWaitState,"	// If we've gotten our charge time once, don't get it again
+var name  ChargeWaitState;","	                                                           
+var name  ChargeWaitState;",
+1911,GrenadeWeapon,Kizoky,17,19,PARSED,ChargeTimeModifier,"		// Name of our charge waiting state. Extended classes of this
+								// weapon must have their own, in case they extend the base Charging state
+var float ChargeTimeModifier;","		                                                             
+								                                                                          
+var float ChargeTimeModifier;",
+1911,GrenadeWeapon,Kizoky,19,20,PARSED,ChargeDistRatio,"	// Multiplier for how fast to charge
+var float ChargeDistRatio;","	                                    
+var float ChargeDistRatio;",
+1911,GrenadeWeapon,Kizoky,20,22,PARSED,ChargeTimeMaxAI,"		// Ratio used to determine how long AI should make the charge time
+								// for this weapon, in order to hit it's target.
+var float ChargeTimeMaxAI;","		                                                                  
+								                                                
+var float ChargeTimeMaxAI;",
+1911,GrenadeWeapon,Kizoky,22,23,PARSED,ChargeTimeMinAI,"		// Max charge time allowed for AI characters.
+var float ChargeTimeMinAI;","		                                             
+var float ChargeTimeMinAI;",
+1911,GrenadeWeapon,Kizoky,23,26,PARSED,WeaponSpeedChargeIntro,"		// Min charge time allowed for AI characters (so they're
+								// less likely to hurt themselves).
+
+var float WeaponSpeedChargeIntro;","		                                                        
+								                                   
+
+var float WeaponSpeedChargeIntro;",
+1911,GrenadeWeapon,Kizoky,26,27,PARSED,WeaponSpeedCharge,"	// How fast the intro anim to the charging animation should play
+var float WeaponSpeedCharge;","	                                                                
+var float WeaponSpeedCharge;",
+1911,GrenadeWeapon,Kizoky,27,29,PARSED,AltFireOffset,"	// How fast the charging animation should play
+
+var vector AltFireOffset;","	                                              
+
+var vector AltFireOffset;",
+1911,GrenadeWeapon,Kizoky,29,31,PARSED,bShowMainHints,"		// Spot grenade comes out for alt fire
+
+var travel bool bShowMainHints;","		                                      
+
+var travel bool bShowMainHints;",travel
+1911,GrenadeWeapon,Kizoky,31,32,PARSED,AltHint1,"		// Show the main hints
+var localized string AltHint1;","		                      
+var localized string AltHint1;",localized
+1911,GrenadeWeapon,Kizoky,32,33,PARSED,AltHint2,"	// How to drop an un-armed grenade
+var localized string AltHint2;","	                                  
+var localized string AltHint2;",localized
+1911,GrenadeWeapon,Kizoky,33,35,PARSED,CatGrenadeClass,"
+
+var class<AnimalPawn> CatGrenadeClass;","
+
+var class<AnimalPawn> CatGrenadeClass;",
+1912,UrethraWeapon,STP,38,44,PARSED,Urinestream,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var FluidFeeder Urinestream;","
+
+                                                                                
+                         
+                                                                                
+
+var FluidFeeder Urinestream;",
+1912,UrethraWeapon,STP,44,45,PARSED,ColorChangeTime,"
+var float ColorChangeTime;","
+var float ColorChangeTime;",
+1912,UrethraWeapon,STP,45,46,PARSED,PeeTime,"
+var float PeeTime;","
+var float PeeTime;",
+1912,UrethraWeapon,STP,46,47,PARSED,bSighed,"
+var bool bSighed;","
+var bool bSighed;",
+1912,UrethraWeapon,STP,47,48,PARSED,bMentionedPee,"
+var travel bool	bMentionedPee;","
+var travel bool	bMentionedPee;",travel
+1912,UrethraWeapon,STP,48,52,PARSED,ZipPantsHint1,"		// Save if you need to say how you need to pee. This is
+									// only if you have gonorrhea. After you pee once, this will
+									// get marked so you don't keep talking about it.
+
+var const localized string ZipPantsHint1;","		                                                        
+									                                                             
+									                                                  
+
+var const localized string ZipPantsHint1;",const|localized
+1912,UrethraWeapon,STP,52,53,PARSED,ZipPantsHint2,"	// Hint as to how to pull up your pants
+var const localized string ZipPantsHint2;","	                                        
+var const localized string ZipPantsHint2;",const|localized
+1912,UrethraWeapon,Kizoky,38,44,PARSED,bElephantMode,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var travel bool bElephantMode;","
+
+                                                                               
+                        
+                                                                               
+
+var travel bool bElephantMode;",travel
+1912,UrethraWeapon,Kizoky,44,45,PARSED,ElephantPourSpeedMult,"
+var float ElephantPourSpeedMult;","
+var float ElephantPourSpeedMult;",
+1912,UrethraWeapon,Kizoky,45,46,PARSED,ElephantParticleScaleMult,"
+var float ElephantParticleScaleMult;","
+var float ElephantParticleScaleMult;",
+1912,UrethraWeapon,Kizoky,46,47,PARSED,CensorBarScale,"
+var travel float CensorBarScale;","
+var travel float CensorBarScale;",travel
+1912,UrethraWeapon,Kizoky,47,49,PARSED,Urinestream,"
+
+var FluidFeeder Urinestream;","
+
+var FluidFeeder Urinestream;",
+1912,UrethraWeapon,Kizoky,49,50,PARSED,ColorChangeTime,"
+var float ColorChangeTime;","
+var float ColorChangeTime;",
+1912,UrethraWeapon,Kizoky,50,51,PARSED,PeeTime,"
+var float PeeTime;","
+var float PeeTime;",
+1912,UrethraWeapon,Kizoky,51,52,PARSED,bSighed,"
+var bool bSighed;","
+var bool bSighed;",
+1912,UrethraWeapon,Kizoky,52,53,PARSED,bMentionedPee,"
+var travel bool	bMentionedPee;","
+var travel bool	bMentionedPee;",travel
+1912,UrethraWeapon,Kizoky,53,57,PARSED,ZipPantsHint1,"		// Save if you need to say how you need to pee. This is
+									// only if you have gonorrhea. After you pee once, this will
+									// get marked so you don't keep talking about it.
+
+var const localized string ZipPantsHint1;","		                                                       
+									                                                            
+									                                                 
+
+var const localized string ZipPantsHint1;",const|localized
+1912,UrethraWeapon,Kizoky,57,58,PARSED,ZipPantsHint2,"	// Hint as to how to pull up your pants
+var const localized string ZipPantsHint2;","	                                       
+var const localized string ZipPantsHint2;",const|localized
+1912,UrethraWeapon,Kizoky,64,72,PARSED,CurrentUrineType,"	// Make the auto picking code be very inclined to keep
+										// this weapon while it's active. This weights it so when you
+										// have the urethra out, and you walk across say.. a rocket launcher
+										// it won't auto select the stronger rocket launcher. We say this is
+										// stronger while using it. AutoSwitchPriority will get set back to its
+										// default when we put it away
+
+// Enhanced game - let the player pick urine type with alt-fire.
+var travel int CurrentUrineType;","	                                                      
+										                                                             
+										                                                                    
+										                                                                    
+										                                                                       
+										                              
+
+                                                                
+var travel int CurrentUrineType;",travel
+1912,UrethraWeapon,Kizoky,72,75,UNPARSED,,"	// Starts at 0, increments each time the player hits alt-fire.
+
+// Actual arrays that define the various types of ""urine"" we can ""piss"" in enhanced.
+var() array< class<FluidPourFeeder> > UrineFeederClassEnhanced;","	                                                              
+
+                                                                                    
+var() array< class<FluidPourFeeder> > UrineFeederClassEnhanced;",
+1912,UrethraWeapon,Kizoky,75,76,PARSED,HUDIconEnhanced,"
+var() array<Texture> HUDIconEnhanced;","
+var() array<Texture> HUDIconEnhanced;",
+1912,UrethraWeapon,Kizoky,76,77,PARSED,UrineTypeEnhanced,"
+var() array<Fluid.FluidTypeEnum> UrineTypeEnhanced;","
+var() array<Fluid.FluidTypeEnum> UrineTypeEnhanced;",
+1913,GrenadeProjectile,STP,8,10,PARSED,MinChargeTime,"
+
+var float MinChargeTime;","
+
+var float MinChargeTime;",
+1913,GrenadeProjectile,STP,10,12,PARSED,MinTossTime,"		// What's the min time for how long it can be charged. This 
+								// Determines the min velocity.
+var float MinTossTime;","		                                                             
+								                                
+var float MinTossTime;",
+1913,GrenadeProjectile,STP,12,13,PARSED,UpRatio,"			// Same as above, but smaller for when he lightly tosses it.
+var float UpRatio;","			                                                             
+var float UpRatio;",
+1913,GrenadeProjectile,STP,13,14,PARSED,bArmed,"				// How fast up it should go in relation to how fast outward it goes.
+var bool  bArmed;","				                                                                     
+var bool  bArmed;",
+1913,GrenadeProjectile,STP,14,15,PARSED,bBouncedOnce,"				// If it will go off at the touch of a pawn, or in a few seconds
+var bool  bBouncedOnce;","				                                                                 
+var bool  bBouncedOnce;",
+1913,GrenadeProjectile,STP,15,16,PARSED,SameSpot,"			// Has bounced at least once if true
+var vector SameSpot;","			                                     
+var vector SameSpot;",
+1913,GrenadeProjectile,STP,16,17,PARSED,SameSpotBounce,"			// Last spot we bounced when below min speed
+var int	  SameSpotBounce;","			                                             
+var int	  SameSpotBounce;",
+1913,GrenadeProjectile,STP,17,20,PARSED,GrenadeBounce,"		// Number of times we've bounced slowly in the same spot.
+								// Counting these up and doing something about it when we're too high
+								// helps us from never settling down.
+var Sound GrenadeBounce;","		                                                          
+								                                                                      
+								                                      
+var Sound GrenadeBounce;",
+1913,GrenadeProjectile,STP,20,21,PARSED,GTrail,"
+var GrenadeTrail	GTrail;","
+var GrenadeTrail	GTrail;",
+1913,GrenadeProjectile,Kizoky,9,11,PARSED,MinChargeTime,"
+
+var float MinChargeTime;","
+
+var float MinChargeTime;",
+1913,GrenadeProjectile,Kizoky,11,13,PARSED,MinTossTime,"		// What's the min time for how long it can be charged. This 
+								// Determines the min velocity.
+var float MinTossTime;","		                                                            
+								                               
+var float MinTossTime;",
+1913,GrenadeProjectile,Kizoky,13,14,PARSED,UpRatio,"			// Same as above, but smaller for when he lightly tosses it.
+var float UpRatio;","			                                                            
+var float UpRatio;",
+1913,GrenadeProjectile,Kizoky,14,15,PARSED,bArmed,"				// How fast up it should go in relation to how fast outward it goes.
+var bool  bArmed;","				                                                                    
+var bool  bArmed;",
+1913,GrenadeProjectile,Kizoky,15,16,PARSED,bBouncedOnce,"				// If it will go off at the touch of a pawn, or in a few seconds
+var bool  bBouncedOnce;","				                                                                
+var bool  bBouncedOnce;",
+1913,GrenadeProjectile,Kizoky,16,17,PARSED,SameSpot,"			// Has bounced at least once if true
+var vector SameSpot;","			                                    
+var vector SameSpot;",
+1913,GrenadeProjectile,Kizoky,17,18,PARSED,SameSpotBounce,"			// Last spot we bounced when below min speed
+var int	  SameSpotBounce;","			                                            
+var int	  SameSpotBounce;",
+1913,GrenadeProjectile,Kizoky,18,21,PARSED,GrenadeBounce,"		// Number of times we've bounced slowly in the same spot.
+								// Counting these up and doing something about it when we're too high
+								// helps us from never settling down.
+var Sound GrenadeBounce;","		                                                         
+								                                                                     
+								                                     
+var Sound GrenadeBounce;",
+1913,GrenadeProjectile,Kizoky,21,22,PARSED,GTrail,"
+var GrenadeTrail	GTrail;","
+var GrenadeTrail	GTrail;",
+1913,GrenadeProjectile,Kizoky,22,26,PARSED,bDoSplit,"		// grenade smoke trail to make them easier to see
+
+// Added by Man Chrzan: xPatch 2.0
+// Enhanced Mode stuff
+var bool bDoSplit;","		                                                 
+
+                                  
+                      
+var bool bDoSplit;",
+1913,GrenadeProjectile,Kizoky,26,27,PARSED,MaxChildren,"
+var byte MaxChildren;","
+var byte MaxChildren;",
+1914,ShotGunBulletAmmoInv,STP,13,16,PARSED,CatAmmoLeft,"
+
+
+var travel int CatAmmoLeft;","
+
+
+var travel int CatAmmoLeft;",travel
+1914,ShotGunBulletAmmoInv,STP,16,18,PARSED,ShotsWithCat,"		// How many shots we've taken with the cat, when this reaches
+								// 0, the cat shoots off
+var int ShotsWithCat;","		                                                              
+								                         
+var int ShotsWithCat;",
+1914,ShotGunBulletAmmoInv,STP,18,19,PARSED,FleshRad,"			// total shots we get with a cat, probably 9 for 9 lives
+var float FleshRad;","			                                                         
+var float FleshRad;",
+1914,ShotGunBulletAmmoInv,STP,19,20,PARSED,FleshHit,"
+var Sound FleshHit[4];","
+var Sound FleshHit[4];",
+1914,ShotGunBulletAmmoInv,Kizoky,15,17,PARSED,AltHeadDamage,"
+
+var class<DamageType>	AltHeadDamage;","
+
+var class<DamageType>	AltHeadDamage;",
+1914,ShotGunBulletAmmoInv,Kizoky,17,18,PARSED,AltBodyDamage,"	// Not used anymore, still better keep it for backward compability.
+var class<DamageType>	AltBodyDamage;","	                                                                   
+var class<DamageType>	AltBodyDamage;",
+1914,ShotGunBulletAmmoInv,Kizoky,19,21,PARSED,CatAmmoLeft," // was 600; 	NOTE: 440 equals shotgun's dist to explode head x 2
+
+var travel int CatAmmoLeft;","                                                                 
+
+var travel int CatAmmoLeft;",travel
+1914,ShotGunBulletAmmoInv,Kizoky,21,23,PARSED,ShotsWithCat,"		// How many shots we've taken with the cat, when this reaches
+								// 0, the cat shoots off
+var int ShotsWithCat;","		                                                             
+								                        
+var int ShotsWithCat;",
+1914,ShotGunBulletAmmoInv,Kizoky,23,24,PARSED,FleshRad,"			// total shots we get with a cat, probably 9 for 9 lives
+var float FleshRad;","			                                                        
+var float FleshRad;",
+1914,ShotGunBulletAmmoInv,Kizoky,24,25,PARSED,FleshHit,"
+var Sound FleshHit[4];","
+var Sound FleshHit[4];",
+1914,ShotGunBulletAmmoInv,Kizoky,25,27,PARSED,BotHit|SkelHit,"
+
+var array<Sound> BotHit, SkelHit;","
+
+var array<Sound> BotHit, SkelHit;",
+1915,DualGrenadeWeapon,Kizoky,12,17,PARSED,ChargeTime,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var float ChargeTime;","
+
+                                                                               
+                        
+                                                                               
+var float ChargeTime;",
+1915,DualGrenadeWeapon,Kizoky,17,19,PARSED,bChargedTimeSaved,"			// How long we've been charging the grenade to get ready to throw
+								// it. This corresponds to how far it will go
+var bool  bChargedTimeSaved;","			                                                                 
+								                                             
+var bool  bChargedTimeSaved;",
+1915,DualGrenadeWeapon,Kizoky,19,20,PARSED,ChargeWaitState,"	// If we've gotten our charge time once, don't get it again
+var name  ChargeWaitState;","	                                                           
+var name  ChargeWaitState;",
+1915,DualGrenadeWeapon,Kizoky,20,22,PARSED,ChargeTimeModifier,"		// Name of our charge waiting state. Extended classes of this
+								// weapon must have their own, in case they extend the base Charging state
+var float ChargeTimeModifier;","		                                                             
+								                                                                          
+var float ChargeTimeModifier;",
+1915,DualGrenadeWeapon,Kizoky,22,23,PARSED,ChargeDistRatio,"	// Multiplier for how fast to charge
+var float ChargeDistRatio;","	                                    
+var float ChargeDistRatio;",
+1915,DualGrenadeWeapon,Kizoky,23,25,PARSED,ChargeTimeMaxAI,"		// Ratio used to determine how long AI should make the charge time
+								// for this weapon, in order to hit it's target.
+var float ChargeTimeMaxAI;","		                                                                  
+								                                                
+var float ChargeTimeMaxAI;",
+1915,DualGrenadeWeapon,Kizoky,25,26,PARSED,ChargeTimeMinAI,"		// Max charge time allowed for AI characters.
+var float ChargeTimeMinAI;","		                                             
+var float ChargeTimeMinAI;",
+1915,DualGrenadeWeapon,Kizoky,26,29,PARSED,WeaponSpeedChargeIntro,"		// Min charge time allowed for AI characters (so they're
+								// less likely to hurt themselves).
+
+var float WeaponSpeedChargeIntro;","		                                                        
+								                                   
+
+var float WeaponSpeedChargeIntro;",
+1915,DualGrenadeWeapon,Kizoky,29,30,PARSED,WeaponSpeedCharge,"	// How fast the intro anim to the charging animation should play
+var float WeaponSpeedCharge;","	                                                                
+var float WeaponSpeedCharge;",
+1915,DualGrenadeWeapon,Kizoky,30,32,PARSED,AltFireOffset,"	// How fast the charging animation should play
+
+var vector AltFireOffset;","	                                              
+
+var vector AltFireOffset;",
+1915,DualGrenadeWeapon,Kizoky,32,34,PARSED,bShowMainHints,"		// Spot grenade comes out for alt fire
+
+var travel bool bShowMainHints;","		                                      
+
+var travel bool bShowMainHints;",travel
+1915,DualGrenadeWeapon,Kizoky,34,35,PARSED,AltHint1,"		// Show the main hints
+var localized string AltHint1;","		                      
+var localized string AltHint1;",localized
+1915,DualGrenadeWeapon,Kizoky,35,36,PARSED,AltHint2,"	// How to drop an un-armed grenade
+var localized string AltHint2;","	                                  
+var localized string AltHint2;",localized
+1916,ShovelWeapon,STP,9,11,PARSED,bShowHint1,"
+
+var travel bool bShowHint1;","
+
+var travel bool bShowHint1;",travel
+1916,ShovelWeapon,STP,11,12,PARSED,bStopAtDoor,"
+var bool bStopAtDoor;","
+var bool bStopAtDoor;",
+1916,ShovelWeapon,Kizoky,9,11,PARSED,bAltFiring,"
+
+var bool bAltFiring;","
+
+var bool bAltFiring;",
+1916,ShovelWeapon,Kizoky,11,13,PARSED,KActorHitAngle,"			
+
+var float KActorHitAngle;","			
+
+var float KActorHitAngle;",
+1917,FootAmmoInv,STP,5,7,PARSED,FootKickWall,"
+
+var Sound	FootKickWall;","
+
+var Sound	FootKickWall;",
+1917,FootAmmoInv,STP,7,8,PARSED,FootKickGuy,"
+var Sound	FootKickGuy;","
+var Sound	FootKickGuy;",
+1917,FootAmmoInv,STP,8,9,PARSED,FootKickDoor,"
+var Sound	FootKickDoor;","
+var Sound	FootKickDoor;",
+1917,FootAmmoInv,Kizoky,5,7,PARSED,FootKickWall,"
+
+var Sound	FootKickWall;","
+
+var Sound	FootKickWall;",
+1917,FootAmmoInv,Kizoky,7,8,PARSED,FootKickGuy,"
+var Sound	FootKickGuy;","
+var Sound	FootKickGuy;",
+1917,FootAmmoInv,Kizoky,8,9,PARSED,FootKickDoor,"
+var Sound	FootKickDoor;","
+var Sound	FootKickDoor;",
+1918,LauncherSeekingProjectileTrad,STP,14,19,PARSED,SeekingTarget,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars and Consts
+///////////////////////////////////////////////////////////////////////////////
+var Actor SeekingTarget;","
+
+                                                                                
+                   
+                                                                                
+var Actor SeekingTarget;",
+1918,LauncherSeekingProjectileTrad,STP,19,21,PARSED,TargetRadius,"	// What we're targetting
+
+var float TargetRadius;","	                         
+
+var float TargetRadius;",
+1918,LauncherSeekingProjectileTrad,STP,21,22,PARSED,BounceCount,"		// Radius inside which you can target something
+var byte  BounceCount;","		                                                
+var byte  BounceCount;",
+1918,LauncherSeekingProjectileTrad,STP,22,23,PARSED,BounceMax,"		// How many bounces we've had
+var byte  BounceMax;","		                              
+var byte  BounceMax;",
+1918,LauncherSeekingProjectileTrad,STP,23,25,PARSED,SeekReadjustFreq,"		// How many bounces we can sustain, at max or more bounces
+							// the rocket will finally detonate.
+var float SeekReadjustFreq;","		                                                           
+							                                     
+var float SeekReadjustFreq;",
+1918,LauncherSeekingProjectileTrad,STP,25,26,PARSED,BumpReadjustFreq," // This is for how often it tries to reorient to find it's Seeking target
+var float BumpReadjustFreq;","                                                                           
+var float BumpReadjustFreq;",
+1918,LauncherSeekingProjectileTrad,STP,26,27,PARSED,ControlledReadjustFreq," // Time we take to readjust after a bump
+var float ControlledReadjustFreq;","                                          
+var float ControlledReadjustFreq;",
+1918,LauncherSeekingProjectileTrad,STP,27,29,PARSED,SeekingAccelerationMag,"	// If the player starts the controlling the rocket, we let him
+									// and we wait this long to start recontrolling the rocket
+var float SeekingAccelerationMag;","	                                                               
+									                                                           
+var float SeekingAccelerationMag;",
+1918,LauncherSeekingProjectileTrad,STP,29,30,PARSED,GravAccZ," // how much acceleration mag you're getting towards your SeekingTarget
+var float GravAccZ;","                                                                        
+var float GravAccZ;",
+1918,LauncherSeekingProjectileTrad,STP,30,31,PARSED,ReadjustSpeed,"			// How much to factor in for gravity
+var float ReadjustSpeed;","			                                     
+var float ReadjustSpeed;",
+1918,LauncherSeekingProjectileTrad,STP,31,32,PARSED,UpdateCount,"	// The closer to 0 (from 1) this is, the faster it will reorient
+var byte  UpdateCount;","	                                                                 
+var byte  UpdateCount;",
+1918,LauncherSeekingProjectileTrad,Kizoky,14,19,PARSED,SeekingTarget,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars and Consts
+///////////////////////////////////////////////////////////////////////////////
+var Actor SeekingTarget;","
+
+                                                                               
+                  
+                                                                               
+var Actor SeekingTarget;",
+1918,LauncherSeekingProjectileTrad,Kizoky,19,21,PARSED,TargetRadius,"	// What we're targetting
+
+var float TargetRadius;","	                        
+
+var float TargetRadius;",
+1918,LauncherSeekingProjectileTrad,Kizoky,21,22,PARSED,BounceCount,"		// Radius inside which you can target something
+var byte  BounceCount;","		                                               
+var byte  BounceCount;",
+1918,LauncherSeekingProjectileTrad,Kizoky,22,23,PARSED,BounceMax,"		// How many bounces we've had
+var byte  BounceMax;","		                             
+var byte  BounceMax;",
+1918,LauncherSeekingProjectileTrad,Kizoky,23,25,PARSED,SeekReadjustFreq,"		// How many bounces we can sustain, at max or more bounces
+							// the rocket will finally detonate.
+var float SeekReadjustFreq;","		                                                          
+							                                    
+var float SeekReadjustFreq;",
+1918,LauncherSeekingProjectileTrad,Kizoky,25,26,PARSED,BumpReadjustFreq," // This is for how often it tries to reorient to find it's Seeking target
+var float BumpReadjustFreq;","                                                                          
+var float BumpReadjustFreq;",
+1918,LauncherSeekingProjectileTrad,Kizoky,26,27,PARSED,ControlledReadjustFreq," // Time we take to readjust after a bump
+var float ControlledReadjustFreq;","                                         
+var float ControlledReadjustFreq;",
+1918,LauncherSeekingProjectileTrad,Kizoky,27,29,PARSED,SeekingAccelerationMag,"	// If the player starts the controlling the rocket, we let him
+									// and we wait this long to start recontrolling the rocket
+var float SeekingAccelerationMag;","	                                                              
+									                                                          
+var float SeekingAccelerationMag;",
+1918,LauncherSeekingProjectileTrad,Kizoky,29,30,PARSED,GravAccZ," // how much acceleration mag you're getting towards your SeekingTarget
+var float GravAccZ;","                                                                       
+var float GravAccZ;",
+1918,LauncherSeekingProjectileTrad,Kizoky,30,31,PARSED,ReadjustSpeed,"			// How much to factor in for gravity
+var float ReadjustSpeed;","			                                    
+var float ReadjustSpeed;",
+1918,LauncherSeekingProjectileTrad,Kizoky,31,32,PARSED,UpdateCount,"	// The closer to 0 (from 1) this is, the faster it will reorient
+var byte  UpdateCount;","	                                                                
+var byte  UpdateCount;",
+1919,NapalmProjectile,STP,8,10,PARSED,BounceCount,"
+
+var byte	BounceCount;","
+
+var byte	BounceCount;",
+1919,NapalmProjectile,STP,10,11,PARSED,FirstBounceSpinMag,"		// Number of times we've bounced
+var float	FirstBounceSpinMag;","		                                 
+var float	FirstBounceSpinMag;",
+1919,NapalmProjectile,STP,11,12,PARSED,FuelLeak,"	// After the first bounce you take this spin mag
+var GasPourFeeder	FuelLeak;","	                                                 
+var GasPourFeeder	FuelLeak;",
+1919,NapalmProjectile,STP,12,13,PARSED,NapalmBounce,"	// feeder of fuel to leak out after you've bounced once
+var Sound  NapalmBounce;","	                                                        
+var Sound  NapalmBounce;",
+1919,NapalmProjectile,STP,13,14,PARSED,bExplodeOnContact,"
+var bool    bExplodeOnContact;","
+var bool    bExplodeOnContact;",
+1919,NapalmProjectile,Kizoky,8,10,PARSED,BounceCount,"
+
+var byte	BounceCount;","
+
+var byte	BounceCount;",
+1919,NapalmProjectile,Kizoky,10,11,PARSED,FirstBounceSpinMag,"		// Number of times we've bounced
+var float	FirstBounceSpinMag;","		                                
+var float	FirstBounceSpinMag;",
+1919,NapalmProjectile,Kizoky,11,12,PARSED,FuelLeak,"	// After the first bounce you take this spin mag
+var GasPourFeeder	FuelLeak;","	                                                
+var GasPourFeeder	FuelLeak;",
+1919,NapalmProjectile,Kizoky,12,13,PARSED,NapalmBounce,"	// feeder of fuel to leak out after you've bounced once
+var Sound  NapalmBounce;","	                                                       
+var Sound  NapalmBounce;",
+1919,NapalmProjectile,Kizoky,13,14,PARSED,bExplodeOnContact,"
+var bool    bExplodeOnContact;","
+var bool    bExplodeOnContact;",
+1919,NapalmProjectile,Kizoky,18,22,PARSED,PeopleBurned,"
+
+// Kamek 5-1
+// Count how many people we burn with this one can
+var int PeopleBurned;","
+
+            
+                                                  
+var int PeopleBurned;",
+1921,RifleProjectile,STP,19,21,PARSED,PawnHitMarkerMade,"
+
+var class<TimedMarker> PawnHitMarkerMade;","
+
+var class<TimedMarker> PawnHitMarkerMade;",
+1921,RifleProjectile,STP,21,22,PARSED,BulletHitMarkerMade,"	// danger made when bullet hits a pawn 
+var class<TimedMarker> BulletHitMarkerMade;","	                                        
+var class<TimedMarker> BulletHitMarkerMade;",
+1921,RifleProjectile,STP,22,23,PARSED,FleshHit,"	// danger made when bullet hits dirt
+var Sound FleshHit[FLESH_HIT_MAX];","	                                     
+var Sound FleshHit[FLESH_HIT_MAX];",
+1921,RifleProjectile,STP,23,24,PARSED,FleshRad,"
+var float FleshRad;","
+var float FleshRad;",
+1921,RifleProjectile,STP,24,25,PARSED,Direction,"
+var vector Direction;","
+var vector Direction;",
+1921,RifleProjectile,Kizoky,19,21,PARSED,PawnHitMarkerMade,"
+
+var class<TimedMarker> PawnHitMarkerMade;","
+
+var class<TimedMarker> PawnHitMarkerMade;",
+1921,RifleProjectile,Kizoky,21,22,PARSED,BulletHitMarkerMade,"	// danger made when bullet hits a pawn 
+var class<TimedMarker> BulletHitMarkerMade;","	                                       
+var class<TimedMarker> BulletHitMarkerMade;",
+1921,RifleProjectile,Kizoky,22,23,PARSED,FleshHit,"	// danger made when bullet hits dirt
+var Sound FleshHit[FLESH_HIT_MAX];","	                                    
+var Sound FleshHit[FLESH_HIT_MAX];",
+1921,RifleProjectile,Kizoky,23,24,PARSED,FleshRad,"
+var float FleshRad;","
+var float FleshRad;",
+1921,RifleProjectile,Kizoky,24,25,PARSED,Direction,"
+var vector Direction;","
+var vector Direction;",
+1922,RadarInv,STP,16,21,PARSED,TimeSlice,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var float TimeSlice;","
+
+                                                                                
+        
+                                                                                
+var float TimeSlice;",
+1922,RadarInv,STP,21,22,PARSED,BringupTime,"		// How long a 'unit' of radar lasts when the radar is on.
+var float BringupTime;","		                                                          
+var float BringupTime;",
+1922,RadarInv,STP,22,23,PARSED,PoweringupTime,"
+var float PoweringupTime;","
+var float PoweringupTime;",
+1922,RadarInv,STP,23,24,PARSED,PoweringdownTime,"		// How long it takes to start up and cool down
+var float PoweringdownTime;","		                                               
+var float PoweringdownTime;",
+1922,RadarInv,STP,24,25,PARSED,bOperating,"
+var travel bool bOperating;","
+var travel bool bOperating;",travel
+1922,RadarInv,STP,25,27,PARSED,TimeMod,"	// Use this to know if, after a level transition, we should
+							// automatically turn back on
+var int		TimeMod;","	                                                            
+							                              
+var int		TimeMod;",
+1922,RadarInv,STP,27,29,PARSED,BeepSound,"		// Every time this goes over BEEP_TIME, you make a noise
+							// in MP to balance the power of the radar
+var Sound BeepSound;","		                                                         
+							                                           
+var Sound BeepSound;",
+1922,RadarInv,Kizoky,16,21,PARSED,TimeSlice,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var float TimeSlice;","
+
+                                                                               
+       
+                                                                               
+var float TimeSlice;",
+1922,RadarInv,Kizoky,21,22,PARSED,BringupTime,"		// How long a 'unit' of radar lasts when the radar is on.
+var float BringupTime;","		                                                         
+var float BringupTime;",
+1922,RadarInv,Kizoky,22,23,PARSED,PoweringupTime,"
+var float PoweringupTime;","
+var float PoweringupTime;",
+1922,RadarInv,Kizoky,23,24,PARSED,PoweringdownTime,"		// How long it takes to start up and cool down
+var float PoweringdownTime;","		                                              
+var float PoweringdownTime;",
+1922,RadarInv,Kizoky,24,25,PARSED,bOperating,"
+var travel bool bOperating;","
+var travel bool bOperating;",travel
+1922,RadarInv,Kizoky,25,27,PARSED,TimeMod,"	// Use this to know if, after a level transition, we should
+							// automatically turn back on
+var int		TimeMod;","	                                                           
+							                             
+var int		TimeMod;",
+1922,RadarInv,Kizoky,27,29,PARSED,BeepSound,"		// Every time this goes over BEEP_TIME, you make a noise
+							// in MP to balance the power of the radar
+var Sound BeepSound;","		                                                        
+							                                          
+var Sound BeepSound;",
+1923,ShockerWeapon,STP,15,17,PARSED,gaspour,"
+
+var GasPourFeeder gaspour;","
+
+var GasPourFeeder gaspour;",
+1923,ShockerWeapon,STP,17,18,PARSED,mysparks,"
+var ShockerSparks	mysparks;","
+var ShockerSparks	mysparks;",
+1923,ShockerWeapon,STP,18,19,PARSED,mylightning,"		// sparks for when you hit someone/something
+var ShockerLightning mylightning;","		                                             
+var ShockerLightning mylightning;",
+1923,ShockerWeapon,STP,19,20,PARSED,mypawnlightning,"
+var ShockerPawnLightning mypawnlightning;","
+var ShockerPawnLightning mypawnlightning;",
+1923,ShockerWeapon,STP,20,21,PARSED,EffectsPawn,"
+var Pawn EffectsPawn;","
+var Pawn EffectsPawn;",
+1923,ShockerWeapon,STP,21,22,PARSED,sparkoffset,"			// pawn we have lightning shooting out of
+var vector sparkoffset;","			                                          
+var vector sparkoffset;",
+1923,ShockerWeapon,Kizoky,15,17,PARSED,gaspour,"
+
+var GasPourFeeder gaspour;","
+
+var GasPourFeeder gaspour;",
+1923,ShockerWeapon,Kizoky,17,18,PARSED,mysparks,"
+var ShockerSparks	mysparks;","
+var ShockerSparks	mysparks;",
+1923,ShockerWeapon,Kizoky,18,19,PARSED,mylightning,"		// sparks for when you hit someone/something
+var ShockerLightning mylightning;","		                                            
+var ShockerLightning mylightning;",
+1923,ShockerWeapon,Kizoky,19,20,PARSED,mypawnlightning,"
+var ShockerPawnLightning mypawnlightning;","
+var ShockerPawnLightning mypawnlightning;",
+1923,ShockerWeapon,Kizoky,20,21,PARSED,EffectsPawn,"
+var Pawn EffectsPawn;","
+var Pawn EffectsPawn;",
+1923,ShockerWeapon,Kizoky,21,22,PARSED,sparkoffset,"			// pawn we have lightning shooting out of
+var vector sparkoffset;","			                                         
+var vector sparkoffset;",
+1924,NPCUrethraWeapon,Kizoky,9,11,PARSED,Urinestream,"
+
+var FluidFeeder Urinestream;","
+
+var FluidFeeder Urinestream;",
+1924,NPCUrethraWeapon,Kizoky,11,12,PARSED,ColorChangeTime,"
+var float ColorChangeTime;","
+var float ColorChangeTime;",
+1924,NPCUrethraWeapon,Kizoky,12,13,PARSED,PeeTime,"
+var float PeeTime;","
+var float PeeTime;",
+1924,NPCUrethraWeapon,Kizoky,13,14,PARSED,bSighed,"
+var bool bSighed;","
+var bool bSighed;",
+1924,NPCUrethraWeapon,Kizoky,14,15,PARSED,bMentionedPee,"
+var travel bool	bMentionedPee;","
+var travel bool	bMentionedPee;",travel
+1924,NPCUrethraWeapon,Kizoky,15,19,PARSED,ZipPantsHint1,"		// Save if you need to say how you need to pee. This is
+									// only if you have gonorrhea. After you pee once, this will
+									// get marked so you don't keep talking about it.
+
+var const localized string ZipPantsHint1;","		                                                       
+									                                                            
+									                                                 
+
+var const localized string ZipPantsHint1;",const|localized
+1924,NPCUrethraWeapon,Kizoky,19,20,PARSED,ZipPantsHint2,"	// Hint as to how to pull up your pants
+var const localized string ZipPantsHint2;","	                                       
+var const localized string ZipPantsHint2;",const|localized
+1924,NPCUrethraWeapon,Kizoky,26,32,PARSED,LeakTime,"	// Make the auto picking code be very inclined to keep
+										// this weapon while it's active. This weights it so when you
+										// have the urethra out, and you walk across say.. a rocket launcher
+										// it won't auto select the stronger rocket launcher. We say this is
+										// stronger while using it. AutoSwitchPriority will get set back to its
+										// default when we put it away
+var float LeakTime;","	                                                      
+										                                                             
+										                                                                    
+										                                                                    
+										                                                                       
+										                              
+var float LeakTime;",
+1924,NPCUrethraWeapon,Kizoky,32,35,PARSED,bGonorrheaPiss,"
+// Non playable characters don't take a piss long enough, we made it
+// configurable for cinetmatics or just so John can get pissed on accidently.
+var bool bGonorrheaPiss;","
+                                                                    
+                                                                             
+var bool bGonorrheaPiss;",
+1924,NPCUrethraWeapon,Kizoky,35,37,PARSED,bFinishPissing,"
+// Whether or not we have gonorrhea piss.
+var bool bFinishPissing;","
+                                         
+var bool bFinishPissing;",
+1925,BouncyProjectile,STP,8,10,PARSED,BounceSound,"
+
+var sound BounceSound;","
+
+var sound BounceSound;",
+1925,BouncyProjectile,Kizoky,8,10,PARSED,BounceSound,"
+
+var sound BounceSound;","
+
+var sound BounceSound;",
+1925,BouncyProjectile,Kizoky,10,13,PARSED,BounceCounter,"
+
+// Change by NickP: MP fix
+var int BounceCounter;","
+
+                          
+var int BounceCounter;",
+1926,PistolBulletAmmoInv,STP,15,17,PARSED,FleshHit,"
+
+var Sound FleshHit[FLESH_HIT_MAX];","
+
+var Sound FleshHit[FLESH_HIT_MAX];",
+1926,PistolBulletAmmoInv,STP,17,18,PARSED,FleshRad,"
+var float FleshRad;","
+var float FleshRad;",
+1926,PistolBulletAmmoInv,Kizoky,15,16,PARSED,FleshHit,"
+var Sound FleshHit[FLESH_HIT_MAX];","
+var Sound FleshHit[FLESH_HIT_MAX];",
+1926,PistolBulletAmmoInv,Kizoky,16,18,PARSED,BotHit|SkelHit,"
+
+var array<Sound> BotHit, SkelHit;","
+
+var array<Sound> BotHit, SkelHit;",
+1926,PistolBulletAmmoInv,Kizoky,18,20,PARSED,FleshRad,"
+
+var float FleshRad;","
+
+var float FleshRad;",
+1927,CatRocket,STP,7,12,PARSED,Trail,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var	P2Emitter Trail;","
+
+                                                                                
+        
+                                                                                
+var	P2Emitter Trail;",
+1927,CatRocket,STP,12,13,PARSED,CatStartFlying,"
+var Sound   CatStartFlying;","
+var Sound   CatStartFlying;",
+1927,CatRocket,STP,13,14,PARSED,CatFlying,"
+var Sound   CatFlying;","
+var Sound   CatFlying;",
+1927,CatRocket,STP,14,15,PARSED,bExploded,"
+var bool	bExploded;","
+var bool	bExploded;",
+1927,CatRocket,STP,15,17,PARSED,bDoBounces,"
+// cheat stuff only
+var bool    bDoBounces;","
+                    
+var bool    bDoBounces;",
+1927,CatRocket,STP,17,18,PARSED,BounceCount,"
+var int		BounceCount;","
+var int		BounceCount;",
+1927,CatRocket,STP,18,19,PARSED,BouncingSound,"
+var Sound BouncingSound;","
+var Sound BouncingSound;",
+1927,CatRocket,Kizoky,7,12,PARSED,Trail,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var	P2Emitter Trail;","
+
+                                                                               
+       
+                                                                               
+var	P2Emitter Trail;",
+1927,CatRocket,Kizoky,12,13,PARSED,CatStartFlying,"
+var Sound   CatStartFlying;","
+var Sound   CatStartFlying;",
+1927,CatRocket,Kizoky,13,14,PARSED,CatFlying,"
+var Sound   CatFlying;","
+var Sound   CatFlying;",
+1927,CatRocket,Kizoky,14,15,PARSED,bExploded,"
+var bool	bExploded;","
+var bool	bExploded;",
+1927,CatRocket,Kizoky,15,17,PARSED,bDoBounces,"
+// cheat stuff only
+var bool    bDoBounces;","
+                   
+var bool    bDoBounces;",
+1927,CatRocket,Kizoky,17,18,PARSED,BounceCount,"
+var int		BounceCount;","
+var int		BounceCount;",
+1927,CatRocket,Kizoky,18,19,PARSED,BouncingSound,"
+var Sound BouncingSound;","
+var Sound BouncingSound;",
+1927,CatRocket,Kizoky,19,21,PARSED,bCrazyCat,"
+// xPatch: AW-Style Cat-Rocket
+var bool    bCrazyCat;","
+                              
+var bool    bCrazyCat;",
+1927,CatRocket,Kizoky,21,22,PARSED,bSpawned,"		
+var bool	bSpawned;","		
+var bool	bSpawned;",
+1927,CatRocket,Kizoky,22,23,PARSED,CrazyCatClass,"
+var class<AnimalPawn> CrazyCatClass;","
+var class<AnimalPawn> CrazyCatClass;",
+1928,MachineGunBulletAmmoInv,STP,6,8,PARSED,FleshHit,"
+
+var Sound FleshHit[FLESH_HIT_MAX];","
+
+var Sound FleshHit[FLESH_HIT_MAX];",
+1928,MachineGunBulletAmmoInv,STP,8,9,PARSED,FleshRad,"
+var float FleshRad;","
+var float FleshRad;",
+1928,MachineGunBulletAmmoInv,Kizoky,6,8,PARSED,FleshHit,"
+
+var Sound FleshHit[FLESH_HIT_MAX];","
+
+var Sound FleshHit[FLESH_HIT_MAX];",
+1928,MachineGunBulletAmmoInv,Kizoky,8,9,PARSED,FleshRad,"
+var float FleshRad;","
+var float FleshRad;",
+1928,MachineGunBulletAmmoInv,Kizoky,9,11,PARSED,BotHit|SkelHit,"
+
+var array<Sound> BotHit, SkelHit;","
+
+var array<Sound> BotHit, SkelHit;",
+1929,FlavinPickup,STP,9,11,PARSED,MaxDropTime,"
+
+var float           MaxDropTime;","
+
+var float           MaxDropTime;",
+1929,FlavinPickup,STP,11,12,PARSED,bDropped,"	// how long it can be dropped before returning
+var bool			bDropped;","	                                               
+var bool			bDropped;",
+1929,FlavinPickup,Kizoky,9,11,PARSED,MaxDropTime,"
+
+var float           MaxDropTime;","
+
+var float           MaxDropTime;",
+1929,FlavinPickup,Kizoky,11,12,PARSED,bDropped,"	// how long it can be dropped before returning
+var bool			bDropped;","	                                              
+var bool			bDropped;",
+1930,MrDKNadeWeapon,Kizoky,2,5,PARSED,InvisSkinTex,"
+
+// Change by NickP: MP fix
+var Texture InvisSkinTex;","
+
+                          
+var Texture InvisSkinTex;",
+1930,MrDKNadeWeapon,Kizoky,5,11,PARSED,Krotch,"
+// End
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var MrDKNade Krotch;","
+      
+
+                                                                               
+                        
+                                                                               
+var MrDKNade Krotch;",
+1933,BatonAmmoInv,STP,4,6,PARSED,BatonHit,"
+
+var Sound BatonHit;","
+
+var Sound BatonHit;",
+1933,BatonAmmoInv,Kizoky,4,6,PARSED,BatonHit,"
+
+var Sound BatonHit;","
+
+var Sound BatonHit;",
+1934,HandsWeapon,STP,24,26,PARSED,MyItems,"
+
+var array<SItem>		MyItems;","
+
+var array<SItem>		MyItems;",
+1934,HandsWeapon,STP,26,27,PARSED,CurrentItem,"			// array of items
+var PeoplePart			CurrentItem;","			                  
+var PeoplePart			CurrentItem;",
+1934,HandsWeapon,STP,27,28,PARSED,CurrentUpAnim,"		// current item
+var Name				CurrentUpAnim;","		                
+var Name				CurrentUpAnim;",
+1934,HandsWeapon,STP,28,29,PARSED,CurrentIdleAnim,"
+var Name				CurrentIdleAnim;","
+var Name				CurrentIdleAnim;",
+1934,HandsWeapon,STP,29,30,PARSED,CurrentDownAnim,"
+var Name				CurrentDownAnim;","
+var Name				CurrentDownAnim;",
+1934,HandsWeapon,STP,30,31,PARSED,CurrentDialog,"
+var Sound				CurrentDialog;","
+var Sound				CurrentDialog;",
+1934,HandsWeapon,Kizoky,24,26,PARSED,MyItems,"
+
+var array<SItem>		MyItems;","
+
+var array<SItem>		MyItems;",
+1934,HandsWeapon,Kizoky,26,27,PARSED,CurrentItem,"			// array of items
+var PeoplePart			CurrentItem;","			                 
+var PeoplePart			CurrentItem;",
+1934,HandsWeapon,Kizoky,27,28,PARSED,CurrentUpAnim,"		// current item
+var Name				CurrentUpAnim;","		               
+var Name				CurrentUpAnim;",
+1934,HandsWeapon,Kizoky,28,29,PARSED,CurrentIdleAnim,"
+var Name				CurrentIdleAnim;","
+var Name				CurrentIdleAnim;",
+1934,HandsWeapon,Kizoky,29,30,PARSED,CurrentDownAnim,"
+var Name				CurrentDownAnim;","
+var Name				CurrentDownAnim;",
+1934,HandsWeapon,Kizoky,30,31,PARSED,CurrentDialog,"
+var Sound				CurrentDialog;","
+var Sound				CurrentDialog;",
+1935,MultiPickup,STP,14,17,UNPARSED,,"
+
+// List set in the editor of pickups to cycle through
+var ()array< class<Pickup> > PickupClasses;","
+
+                                                      
+var ()array< class<Pickup> > PickupClasses;",
+1935,MultiPickup,STP,17,19,PARSED,PickupList,"
+// List used internally of those pickups
+var array< Pickup >			PickupList;","
+                                         
+var array< Pickup >			PickupList;",
+1935,MultiPickup,STP,19,21,PARSED,CurrIndex,"
+// index into above array of pickup currently used
+var int CurrIndex;","
+                                                   
+var int CurrIndex;",
+1935,MultiPickup,STP,21,23,PARSED,bRandomize,"
+// Whether or not to randomize the next pickup
+var()bool bRandomize;","
+                                               
+var()bool bRandomize;",
+1935,MultiPickup,Kizoky,14,17,UNPARSED,,"
+
+// List set in the editor of pickups to cycle through
+var ()array< class<Pickup> > PickupClasses;","
+
+                                                     
+var ()array< class<Pickup> > PickupClasses;",
+1935,MultiPickup,Kizoky,17,19,PARSED,PickupList,"
+// List used internally of those pickups
+var array< Pickup >			PickupList;","
+                                        
+var array< Pickup >			PickupList;",
+1935,MultiPickup,Kizoky,19,21,PARSED,CurrIndex,"
+// index into above array of pickup currently used
+var int CurrIndex;","
+                                                  
+var int CurrIndex;",
+1935,MultiPickup,Kizoky,21,23,PARSED,bRandomize,"
+// Whether or not to randomize the next pickup
+var()bool bRandomize;","
+                                              
+var()bool bRandomize;",
+1936,CowHeadProjectile,STP,19,21,PARSED,clingball,"
+
+var AnthBall clingball;","
+
+var AnthBall clingball;",
+1936,CowHeadProjectile,STP,21,22,PARSED,MyCloud,"
+var AnthCloud MyCloud;","
+var AnthCloud MyCloud;",
+1936,CowHeadProjectile,STP,22,23,PARSED,atrails,"
+var AnthTrailList atrails;","
+var AnthTrailList atrails;",
+1936,CowHeadProjectile,STP,23,24,PARSED,CowHeadBounce,"
+var Sound CowHeadBounce;","
+var Sound CowHeadBounce;",
+1936,CowHeadProjectile,STP,24,25,PARSED,ExplodeSound,"
+var Sound ExplodeSound;","
+var Sound ExplodeSound;",
+1936,CowHeadProjectile,STP,25,27,PARSED,bMakeCloudOnBounce,"
+//var Sound CowHeadGas;
+var bool bMakeCloudOnBounce;","
+                        
+var bool bMakeCloudOnBounce;",
+1936,CowHeadProjectile,STP,27,29,PARSED,bBurned,"	// Damaging has different rules, but this must be
+								// true before it can make a cloud on the move (among other things)
+var bool bBurned;","	                                                  
+								                                                                    
+var bool bBurned;",
+1936,CowHeadProjectile,STP,29,30,PARSED,BurnSkin,"			// It's been burned and used up--it's no good anymore.
+var Texture BurnSkin;","			                                                       
+var Texture BurnSkin;",
+1936,CowHeadProjectile,STP,30,31,PARSED,MinExtraSoundSpeed,"		// what I switch to after I get hit by fire
+var float MinExtraSoundSpeed;","		                                            
+var float MinExtraSoundSpeed;",
+1936,CowHeadProjectile,STP,31,32,PARSED,MinSpeedForSelfDamage,"
+var float MinSpeedForSelfDamage;","
+var float MinSpeedForSelfDamage;",
+1936,CowHeadProjectile,STP,32,33,PARSED,bCanPlayBounceSound,"	// Speed you need to hit something in order to hurt yourself
+var bool bCanPlayBounceSound;","	                                                             
+var bool bCanPlayBounceSound;",
+1936,CowHeadProjectile,Kizoky,19,21,PARSED,clingball,"
+
+var AnthBall clingball;","
+
+var AnthBall clingball;",
+1936,CowHeadProjectile,Kizoky,21,22,PARSED,MyCloud,"
+var AnthCloud MyCloud;","
+var AnthCloud MyCloud;",
+1936,CowHeadProjectile,Kizoky,22,23,PARSED,atrails,"
+var AnthTrailList atrails;","
+var AnthTrailList atrails;",
+1936,CowHeadProjectile,Kizoky,23,24,PARSED,CowHeadBounce,"
+var Sound CowHeadBounce;","
+var Sound CowHeadBounce;",
+1936,CowHeadProjectile,Kizoky,24,25,PARSED,ExplodeSound,"
+var Sound ExplodeSound;","
+var Sound ExplodeSound;",
+1936,CowHeadProjectile,Kizoky,25,27,PARSED,bMakeCloudOnBounce,"
+//var Sound CowHeadGas;
+var bool bMakeCloudOnBounce;","
+                       
+var bool bMakeCloudOnBounce;",
+1936,CowHeadProjectile,Kizoky,27,29,PARSED,bBurned,"	// Damaging has different rules, but this must be
+								// true before it can make a cloud on the move (among other things)
+var bool bBurned;","	                                                 
+								                                                                   
+var bool bBurned;",
+1936,CowHeadProjectile,Kizoky,29,30,PARSED,BurnSkin,"			// It's been burned and used up--it's no good anymore.
+var Material BurnSkin;","			                                                      
+var Material BurnSkin;",
+1936,CowHeadProjectile,Kizoky,30,31,PARSED,MinExtraSoundSpeed,"		// what I switch to after I get hit by fire
+var float MinExtraSoundSpeed;","		                                           
+var float MinExtraSoundSpeed;",
+1936,CowHeadProjectile,Kizoky,31,32,PARSED,MinSpeedForSelfDamage,"
+var float MinSpeedForSelfDamage;","
+var float MinSpeedForSelfDamage;",
+1936,CowHeadProjectile,Kizoky,32,33,PARSED,bCanPlayBounceSound,"	// Speed you need to hit something in order to hurt yourself
+var bool bCanPlayBounceSound;","	                                                            
+var bool bCanPlayBounceSound;",
+1937,GasCanWeapon,STP,13,20,PARSED,gaspour,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var GasPourFeeder gaspour;","
+
+
+                                                                                
+                         
+                                                                                
+
+var GasPourFeeder gaspour;",
+1937,GasCanWeapon,STP,20,21,PARSED,bPerformingAltFire,"
+var bool	bPerformingAltFire;","
+var bool	bPerformingAltFire;",
+1937,GasCanWeapon,STP,21,22,PARSED,soundMatchStrike,"
+var Sound	soundMatchStrike;","
+var Sound	soundMatchStrike;",
+1937,GasCanWeapon,STP,22,23,PARSED,FireRotator,"
+var() Rotator FireRotator;","
+var() Rotator FireRotator;",
+1937,GasCanWeapon,Kizoky,13,19,PARSED,gaspour,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var GasPourFeeder gaspour;","
+
+                                                                               
+                        
+                                                                               
+
+var GasPourFeeder gaspour;",
+1937,GasCanWeapon,Kizoky,19,20,PARSED,bPerformingAltFire,"
+var bool	bPerformingAltFire;","
+var bool	bPerformingAltFire;",
+1937,GasCanWeapon,Kizoky,20,21,PARSED,soundMatchStrike,"
+var Sound	soundMatchStrike;","
+var Sound	soundMatchStrike;",
+1937,GasCanWeapon,Kizoky,21,22,PARSED,FireRotator,"
+var() Rotator FireRotator;","
+var() Rotator FireRotator;",

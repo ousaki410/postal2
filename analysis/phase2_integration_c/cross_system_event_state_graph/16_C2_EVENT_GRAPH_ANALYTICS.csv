@@ -1,0 +1,7 @@
+metric,value,source,certainty
+event_nodes_total,10,08_EVENT_GRAPH.csv,CONFIRMED
+event_edges_total,10,09_EVENT_EDGE.csv,CONFIRMED
+edge_type_DIRECT_CALL,6,09_EVENT_EDGE.csv,CONFIRMED
+edge_type_EVENT_DISPATCH,4,09_EVENT_EDGE.csv,CONFIRMED
+dispatch_chains_identified,3,manual analysis,CONFIRMED
+cross_system_event_links,6,09_EVENT_EDGE.csv cross-system,CONFIRMED

@@ -1,0 +1,3048 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+2715,UBrowserGSpyFact,STP,1,3,PARSED,Link,"
+
+var UBrowserGSpyLink Link;","
+
+var UBrowserGSpyLink Link;",
+2715,UBrowserGSpyFact,STP,3,5,PARSED,MasterServerAddress,"
+
+var() config string		MasterServerAddress;","
+
+var() config string		MasterServerAddress;",config
+2715,UBrowserGSpyFact,STP,5,6,PARSED,MasterServerTCPPort,"	// Address of the master server
+var() config int		MasterServerTCPPort;","	                                
+var() config int		MasterServerTCPPort;",config
+2715,UBrowserGSpyFact,STP,6,7,PARSED,ServerRegion,"	// Optional port that the master server is listening on
+var() config int 		ServerRegion;","	                                                        
+var() config int 		ServerRegion;",config
+2715,UBrowserGSpyFact,STP,7,8,PARSED,MasterServerTimeout,"			// Region of the game server
+var() config int		MasterServerTimeout;","			                             
+var() config int		MasterServerTimeout;",config
+2715,UBrowserGSpyFact,Kizoky,1,3,PARSED,Link,"
+
+var UBrowserGSpyLink Link;","
+
+var UBrowserGSpyLink Link;",
+2715,UBrowserGSpyFact,Kizoky,3,5,PARSED,MasterServerAddress,"
+
+var() config string		MasterServerAddress;","
+
+var() config string		MasterServerAddress;",config
+2715,UBrowserGSpyFact,Kizoky,5,6,PARSED,MasterServerTCPPort,"	// Address of the master server
+var() config int		MasterServerTCPPort;","	                               
+var() config int		MasterServerTCPPort;",config
+2715,UBrowserGSpyFact,Kizoky,6,7,PARSED,ServerRegion,"	// Optional port that the master server is listening on
+var() config int 		ServerRegion;","	                                                       
+var() config int 		ServerRegion;",config
+2715,UBrowserGSpyFact,Kizoky,7,8,PARSED,MasterServerTimeout,"			// Region of the game server
+var() config int		MasterServerTimeout;","			                            
+var() config int		MasterServerTimeout;",config
+2717,UBrowserUpdateServerLink,STP,1,3,PARSED,UpdateServerAddress,"
+
+var config string		UpdateServerAddress;","
+
+var config string		UpdateServerAddress;",config
+2717,UBrowserUpdateServerLink,STP,3,4,PARSED,UpdateServerPort,"
+var config int			UpdateServerPort;","
+var config int			UpdateServerPort;",config
+2717,UBrowserUpdateServerLink,STP,4,5,PARSED,UpdateServerTimeout,"
+var config int			UpdateServerTimeout;","
+var config int			UpdateServerTimeout;",config
+2717,UBrowserUpdateServerLink,STP,5,6,PARSED,URIs,"
+var string				URIs[10];","
+var string				URIs[10];",
+2717,UBrowserUpdateServerLink,STP,6,7,PARSED,CurrentURI,"
+var int					CurrentURI;","
+var int					CurrentURI;",
+2717,UBrowserUpdateServerLink,STP,7,8,PARSED,MaxURI,"
+var int					MaxURI;","
+var int					MaxURI;",
+2717,UBrowserUpdateServerLink,STP,8,9,PARSED,UpdateWindow,"
+var UBrowserUpdateServerWindow	UpdateWindow;","
+var UBrowserUpdateServerWindow	UpdateWindow;",
+2717,UBrowserUpdateServerLink,Kizoky,1,3,PARSED,UpdateServerAddress,"
+
+var config string		UpdateServerAddress;","
+
+var config string		UpdateServerAddress;",config
+2717,UBrowserUpdateServerLink,Kizoky,3,4,PARSED,UpdateServerPort,"
+var config int			UpdateServerPort;","
+var config int			UpdateServerPort;",config
+2717,UBrowserUpdateServerLink,Kizoky,4,5,PARSED,UpdateServerTimeout,"
+var config int			UpdateServerTimeout;","
+var config int			UpdateServerTimeout;",config
+2717,UBrowserUpdateServerLink,Kizoky,5,6,PARSED,URIs,"
+var string				URIs[10];","
+var string				URIs[10];",
+2717,UBrowserUpdateServerLink,Kizoky,6,7,PARSED,CurrentURI,"
+var int					CurrentURI;","
+var int					CurrentURI;",
+2717,UBrowserUpdateServerLink,Kizoky,7,8,PARSED,MaxURI,"
+var int					MaxURI;","
+var int					MaxURI;",
+2717,UBrowserUpdateServerLink,Kizoky,8,9,PARSED,UpdateWindow,"
+var UBrowserUpdateServerWindow	UpdateWindow;","
+var UBrowserUpdateServerWindow	UpdateWindow;",
+2718,UBrowserScreenshotCW,STP,1,3,PARSED,Screenshot,"
+
+var Texture Screenshot;","
+
+var Texture Screenshot;",
+2718,UBrowserScreenshotCW,STP,3,4,PARSED,MapName,"
+var string MapName;","
+var string MapName;",
+2718,UBrowserScreenshotCW,STP,4,5,PARSED,MapTitle,"
+var string MapTitle;","
+var string MapTitle;",
+2718,UBrowserScreenshotCW,STP,5,6,PARSED,MapAuthor,"
+var string MapAuthor;","
+var string MapAuthor;",
+2718,UBrowserScreenshotCW,STP,6,8,PARSED,AuthorByText,"
+
+var localized string AuthorByText;","
+
+var localized string AuthorByText;",localized
+2718,UBrowserScreenshotCW,Kizoky,1,3,PARSED,Screenshot,"
+
+var Texture Screenshot;","
+
+var Texture Screenshot;",
+2718,UBrowserScreenshotCW,Kizoky,3,4,PARSED,MapName,"
+var string MapName;","
+var string MapName;",
+2718,UBrowserScreenshotCW,Kizoky,4,5,PARSED,MapTitle,"
+var string MapTitle;","
+var string MapTitle;",
+2718,UBrowserScreenshotCW,Kizoky,5,6,PARSED,MapAuthor,"
+var string MapAuthor;","
+var string MapAuthor;",
+2718,UBrowserScreenshotCW,Kizoky,6,8,PARSED,AuthorByText,"
+
+var localized string AuthorByText;","
+
+var localized string AuthorByText;",localized
+2719,UBrowserLocalFact,STP,1,3,PARSED,Link,"
+
+var UBrowserLocalLink	Link;","
+
+var UBrowserLocalLink	Link;",
+2719,UBrowserLocalFact,STP,3,6,PARSED,BeaconProduct,"
+
+// Config
+var config string		BeaconProduct;","
+
+          
+var config string		BeaconProduct;",config
+2719,UBrowserLocalFact,STP,6,7,PARSED,ServerBeaconPort,"
+var config int			ServerBeaconPort;","
+var config int			ServerBeaconPort;",config
+2719,UBrowserLocalFact,Kizoky,1,3,PARSED,Link,"
+
+var UBrowserLocalLink	Link;","
+
+var UBrowserLocalLink	Link;",
+2719,UBrowserLocalFact,Kizoky,3,6,PARSED,BeaconProduct,"
+
+// Config
+var config string		BeaconProduct;","
+
+         
+var config string		BeaconProduct;",config
+2719,UBrowserLocalFact,Kizoky,6,7,PARSED,ServerBeaconPort,"
+var config int			ServerBeaconPort;","
+var config int			ServerBeaconPort;",config
+2720,UBrowserGSpyLink,STP,1,4,PARSED,OwnerFactory,"
+
+// Misc
+var UBrowserGSpyFact		OwnerFactory;","
+
+        
+var UBrowserGSpyFact		OwnerFactory;",
+2720,UBrowserGSpyLink,STP,4,5,PARSED,MasterServerIpAddr,"
+var IpAddr					MasterServerIpAddr;","
+var IpAddr					MasterServerIpAddr;",
+2720,UBrowserGSpyLink,STP,5,6,PARSED,bOpened,"
+var bool					bOpened;","
+var bool					bOpened;",
+2720,UBrowserGSpyLink,STP,6,9,PARSED,MasterServerAddress,"
+
+// Params
+var string					MasterServerAddress;","
+
+          
+var string					MasterServerAddress;",
+2720,UBrowserGSpyLink,STP,9,10,PARSED,MasterServerTCPPort,"	// Address of the master server
+var int						MasterServerTCPPort;","	                                
+var int						MasterServerTCPPort;",
+2720,UBrowserGSpyLink,STP,10,11,PARSED,ServerRegion,"	// Optional port that the master server is listening on
+var int 					ServerRegion;","	                                                        
+var int 					ServerRegion;",
+2720,UBrowserGSpyLink,STP,11,12,PARSED,MasterServerTimeout,"			// Region of the game server
+var int						MasterServerTimeout;","			                             
+var int						MasterServerTimeout;",
+2720,UBrowserGSpyLink,STP,12,15,PARSED,ResolveFailedError,"
+
+// Error messages
+var localized string		ResolveFailedError;","
+
+                  
+var localized string		ResolveFailedError;",localized
+2720,UBrowserGSpyLink,STP,15,16,PARSED,TimeOutError,"
+var localized string		TimeOutError;","
+var localized string		TimeOutError;",localized
+2720,UBrowserGSpyLink,STP,16,17,PARSED,CouldNotConnectError,"
+var localized string		CouldNotConnectError;","
+var localized string		CouldNotConnectError;",localized
+2720,UBrowserGSpyLink,Kizoky,1,4,PARSED,OwnerFactory,"
+
+// Misc
+var UBrowserGSpyFact		OwnerFactory;","
+
+       
+var UBrowserGSpyFact		OwnerFactory;",
+2720,UBrowserGSpyLink,Kizoky,4,5,PARSED,MasterServerIpAddr,"
+var IpAddr					MasterServerIpAddr;","
+var IpAddr					MasterServerIpAddr;",
+2720,UBrowserGSpyLink,Kizoky,5,6,PARSED,bOpened,"
+var bool					bOpened;","
+var bool					bOpened;",
+2720,UBrowserGSpyLink,Kizoky,6,9,PARSED,MasterServerAddress,"
+
+// Params
+var string					MasterServerAddress;","
+
+         
+var string					MasterServerAddress;",
+2720,UBrowserGSpyLink,Kizoky,9,10,PARSED,MasterServerTCPPort,"	// Address of the master server
+var int						MasterServerTCPPort;","	                               
+var int						MasterServerTCPPort;",
+2720,UBrowserGSpyLink,Kizoky,10,11,PARSED,ServerRegion,"	// Optional port that the master server is listening on
+var int 					ServerRegion;","	                                                       
+var int 					ServerRegion;",
+2720,UBrowserGSpyLink,Kizoky,11,12,PARSED,MasterServerTimeout,"			// Region of the game server
+var int						MasterServerTimeout;","			                            
+var int						MasterServerTimeout;",
+2720,UBrowserGSpyLink,Kizoky,12,15,PARSED,ResolveFailedError,"
+
+// Error messages
+var localized string		ResolveFailedError;","
+
+                 
+var localized string		ResolveFailedError;",localized
+2720,UBrowserGSpyLink,Kizoky,15,16,PARSED,TimeOutError,"
+var localized string		TimeOutError;","
+var localized string		TimeOutError;",localized
+2720,UBrowserGSpyLink,Kizoky,16,17,PARSED,CouldNotConnectError,"
+var localized string		CouldNotConnectError;","
+var localized string		CouldNotConnectError;",localized
+2721,UBrowserHTTPLink,STP,1,4,PARSED,OwnerFactory,"
+
+// Misc
+var UBrowserHTTPFact		OwnerFactory;","
+
+        
+var UBrowserHTTPFact		OwnerFactory;",
+2721,UBrowserHTTPLink,STP,4,5,PARSED,MasterServerIpAddr,"
+var IpAddr					MasterServerIpAddr;","
+var IpAddr					MasterServerIpAddr;",
+2721,UBrowserHTTPLink,STP,5,6,PARSED,bHasOpened,"
+var bool					bHasOpened;","
+var bool					bHasOpened;",
+2721,UBrowserHTTPLink,STP,6,9,PARSED,MasterServerAddress,"
+
+// Params
+var string					MasterServerAddress;","
+
+          
+var string					MasterServerAddress;",
+2721,UBrowserHTTPLink,STP,9,10,PARSED,MasterServerURI,"	// Address of the master server
+var string					MasterServerURI;","	                                
+var string					MasterServerURI;",
+2721,UBrowserHTTPLink,STP,10,11,PARSED,MasterServerTCPPort,"
+var int						MasterServerTCPPort;","
+var int						MasterServerTCPPort;",
+2721,UBrowserHTTPLink,STP,11,12,PARSED,MasterServerTimeout,"	// Optional port that the master server is listening on
+var int						MasterServerTimeout;","	                                                        
+var int						MasterServerTimeout;",
+2721,UBrowserHTTPLink,STP,12,15,PARSED,ResolveFailedError,"
+
+// Error messages
+var localized string		ResolveFailedError;","
+
+                  
+var localized string		ResolveFailedError;",localized
+2721,UBrowserHTTPLink,STP,15,16,PARSED,TimeOutError,"
+var localized string		TimeOutError;","
+var localized string		TimeOutError;",localized
+2721,UBrowserHTTPLink,STP,16,17,PARSED,CouldNotConnectError,"
+var localized string		CouldNotConnectError;","
+var localized string		CouldNotConnectError;",localized
+2721,UBrowserHTTPLink,Kizoky,1,4,PARSED,OwnerFactory,"
+
+// Misc
+var UBrowserHTTPFact		OwnerFactory;","
+
+       
+var UBrowserHTTPFact		OwnerFactory;",
+2721,UBrowserHTTPLink,Kizoky,4,5,PARSED,MasterServerIpAddr,"
+var IpAddr					MasterServerIpAddr;","
+var IpAddr					MasterServerIpAddr;",
+2721,UBrowserHTTPLink,Kizoky,5,6,PARSED,bHasOpened,"
+var bool					bHasOpened;","
+var bool					bHasOpened;",
+2721,UBrowserHTTPLink,Kizoky,6,9,PARSED,MasterServerAddress,"
+
+// Params
+var string					MasterServerAddress;","
+
+         
+var string					MasterServerAddress;",
+2721,UBrowserHTTPLink,Kizoky,9,10,PARSED,MasterServerURI,"	// Address of the master server
+var string					MasterServerURI;","	                               
+var string					MasterServerURI;",
+2721,UBrowserHTTPLink,Kizoky,10,11,PARSED,MasterServerTCPPort,"
+var int						MasterServerTCPPort;","
+var int						MasterServerTCPPort;",
+2721,UBrowserHTTPLink,Kizoky,11,12,PARSED,MasterServerTimeout,"	// Optional port that the master server is listening on
+var int						MasterServerTimeout;","	                                                       
+var int						MasterServerTimeout;",
+2721,UBrowserHTTPLink,Kizoky,12,15,PARSED,ResolveFailedError,"
+
+// Error messages
+var localized string		ResolveFailedError;","
+
+                 
+var localized string		ResolveFailedError;",localized
+2721,UBrowserHTTPLink,Kizoky,15,16,PARSED,TimeOutError,"
+var localized string		TimeOutError;","
+var localized string		TimeOutError;",localized
+2721,UBrowserHTTPLink,Kizoky,16,17,PARSED,CouldNotConnectError,"
+var localized string		CouldNotConnectError;","
+var localized string		CouldNotConnectError;",localized
+2722,UBrowserLocalLink,STP,5,8,PARSED,OwnerFactory,"
+
+// Misc
+var UBrowserLocalFact			OwnerFactory;","
+
+        
+var UBrowserLocalFact			OwnerFactory;",
+2722,UBrowserLocalLink,STP,8,11,PARSED,BeaconProduct,"
+
+// Config
+var string						BeaconProduct;","
+
+          
+var string						BeaconProduct;",
+2722,UBrowserLocalLink,STP,11,12,PARSED,ServerBeaconPort,"
+var int							ServerBeaconPort;","
+var int							ServerBeaconPort;",
+2722,UBrowserLocalLink,Kizoky,5,8,PARSED,OwnerFactory,"
+
+// Misc
+var UBrowserLocalFact			OwnerFactory;","
+
+       
+var UBrowserLocalFact			OwnerFactory;",
+2722,UBrowserLocalLink,Kizoky,8,11,PARSED,BeaconProduct,"
+
+// Config
+var string						BeaconProduct;","
+
+         
+var string						BeaconProduct;",
+2722,UBrowserLocalLink,Kizoky,11,12,PARSED,ServerBeaconPort,"
+var int							ServerBeaconPort;","
+var int							ServerBeaconPort;",
+2723,UBrowserRootWindow,STP,4,6,PARSED,MainWindow,"
+
+var	UBrowserMainWindow MainWindow;","
+
+var	UBrowserMainWindow MainWindow;",
+2723,UBrowserRootWindow,Kizoky,4,6,PARSED,MainWindow,"
+
+var	UBrowserMainWindow MainWindow;","
+
+var	UBrowserMainWindow MainWindow;",
+2724,UBrowserOpenWindow,STP,1,3,PARSED,CloseButton,"
+
+var UWindowSmallCloseButton CloseButton;","
+
+var UWindowSmallCloseButton CloseButton;",
+2724,UBrowserOpenWindow,STP,3,4,PARSED,OKButton,"
+var UWindowSmallButton OKButton;","
+var UWindowSmallButton OKButton;",
+2724,UBrowserOpenWindow,STP,4,5,PARSED,OKText,"
+var localized string OKText;","
+var localized string OKText;",localized
+2724,UBrowserOpenWindow,Kizoky,1,3,PARSED,CloseButton,"
+
+var UWindowSmallCloseButton CloseButton;","
+
+var UWindowSmallCloseButton CloseButton;",
+2724,UBrowserOpenWindow,Kizoky,3,4,PARSED,OKButton,"
+var UWindowSmallButton OKButton;","
+var UWindowSmallButton OKButton;",
+2724,UBrowserOpenWindow,Kizoky,4,5,PARSED,OKText,"
+var localized string OKText;","
+var localized string OKText;",localized
+2725,UBrowserEditFavoriteWindow,STP,1,3,PARSED,CloseButton,"
+
+var UWindowSmallCloseButton CloseButton;","
+
+var UWindowSmallCloseButton CloseButton;",
+2725,UBrowserEditFavoriteWindow,STP,3,4,PARSED,OKButton,"
+var UWindowSmallButton OKButton;","
+var UWindowSmallButton OKButton;",
+2725,UBrowserEditFavoriteWindow,STP,4,5,PARSED,OKText,"
+var localized string OKText;","
+var localized string OKText;",localized
+2725,UBrowserEditFavoriteWindow,Kizoky,1,3,PARSED,CloseButton,"
+
+var UWindowSmallCloseButton CloseButton;","
+
+var UWindowSmallCloseButton CloseButton;",
+2725,UBrowserEditFavoriteWindow,Kizoky,3,4,PARSED,OKButton,"
+var UWindowSmallButton OKButton;","
+var UWindowSmallButton OKButton;",
+2725,UBrowserEditFavoriteWindow,Kizoky,4,5,PARSED,OKText,"
+var localized string OKText;","
+var localized string OKText;",localized
+2726,UBrowserRulesGrid,STP,4,6,PARSED,RuleColumn,"
+
+var UWindowGridColumn RuleColumn;","
+
+var UWindowGridColumn RuleColumn;",
+2726,UBrowserRulesGrid,STP,6,7,PARSED,ValueColumn,"
+var UWindowGridColumn ValueColumn;","
+var UWindowGridColumn ValueColumn;",
+2726,UBrowserRulesGrid,STP,7,9,PARSED,RuleText,"
+
+var localized string RuleText;","
+
+var localized string RuleText;",localized
+2726,UBrowserRulesGrid,STP,9,10,PARSED,ValueText,"
+var localized string ValueText;","
+var localized string ValueText;",localized
+2726,UBrowserRulesGrid,Kizoky,4,6,PARSED,RuleColumn,"
+
+var UWindowGridColumn RuleColumn;","
+
+var UWindowGridColumn RuleColumn;",
+2726,UBrowserRulesGrid,Kizoky,6,7,PARSED,ValueColumn,"
+var UWindowGridColumn ValueColumn;","
+var UWindowGridColumn ValueColumn;",
+2726,UBrowserRulesGrid,Kizoky,7,9,PARSED,RuleText,"
+
+var localized string RuleText;","
+
+var localized string RuleText;",localized
+2726,UBrowserRulesGrid,Kizoky,9,10,PARSED,ValueText,"
+var localized string ValueText;","
+var localized string ValueText;",localized
+2727,UBrowserGSpyBanner,STP,4,6,PARSED,GameSpyBanner,"
+
+var Texture GameSpyBanner;","
+
+var Texture GameSpyBanner;",
+2727,UBrowserGSpyBanner,STP,6,7,PARSED,BannerWidth,"
+var float BannerWidth;","
+var float BannerWidth;",
+2727,UBrowserGSpyBanner,STP,7,8,PARSED,BannerHeight,"
+var float BannerHeight;","
+var float BannerHeight;",
+2727,UBrowserGSpyBanner,Kizoky,4,6,PARSED,GameSpyBanner,"
+
+var Texture GameSpyBanner;","
+
+var Texture GameSpyBanner;",
+2727,UBrowserGSpyBanner,Kizoky,6,7,PARSED,BannerWidth,"
+var float BannerWidth;","
+var float BannerWidth;",
+2727,UBrowserGSpyBanner,Kizoky,7,8,PARSED,BannerHeight,"
+var float BannerHeight;","
+var float BannerHeight;",
+2728,UBrowserBrowserButton,STP,1,3,PARSED,LogoNames,"
+
+var string LogoNames[30];","
+
+var string LogoNames[30];",
+2728,UBrowserBrowserButton,STP,3,4,PARSED,LogoImages,"
+var Texture LogoImages[30];","
+var Texture LogoImages[30];",
+2728,UBrowserBrowserButton,STP,4,5,PARSED,LogoCount,"
+var int LogoCount;","
+var int LogoCount;",
+2728,UBrowserBrowserButton,STP,5,6,PARSED,ClickURL,"
+var string ClickURL;","
+var string ClickURL;",
+2728,UBrowserBrowserButton,STP,6,8,PARSED,CurrentFrame,"
+
+var int CurrentFrame;","
+
+var int CurrentFrame;",
+2728,UBrowserBrowserButton,STP,8,9,PARSED,CurrentTime,"
+var float CurrentTime;","
+var float CurrentTime;",
+2728,UBrowserBrowserButton,STP,9,11,PARSED,bSpin,"
+
+var bool bSpin;","
+
+var bool bSpin;",
+2728,UBrowserBrowserButton,Kizoky,1,3,PARSED,LogoNames,"
+
+var string LogoNames[30];","
+
+var string LogoNames[30];",
+2728,UBrowserBrowserButton,Kizoky,3,4,PARSED,LogoImages,"
+var Texture LogoImages[30];","
+var Texture LogoImages[30];",
+2728,UBrowserBrowserButton,Kizoky,4,5,PARSED,LogoCount,"
+var int LogoCount;","
+var int LogoCount;",
+2728,UBrowserBrowserButton,Kizoky,5,6,PARSED,ClickURL,"
+var string ClickURL;","
+var string ClickURL;",
+2728,UBrowserBrowserButton,Kizoky,6,8,PARSED,CurrentFrame,"
+
+var int CurrentFrame;","
+
+var int CurrentFrame;",
+2728,UBrowserBrowserButton,Kizoky,8,9,PARSED,CurrentTime,"
+var float CurrentTime;","
+var float CurrentTime;",
+2728,UBrowserBrowserButton,Kizoky,9,11,PARSED,bSpin,"
+
+var bool bSpin;","
+
+var bool bSpin;",
+2729,UBrowserIRCWindow,STP,1,3,PARSED,PageControl,"
+
+var UWindowPageControl		PageControl;","
+
+var UWindowPageControl		PageControl;",
+2729,UBrowserIRCWindow,STP,3,4,PARSED,SystemPage,"
+var UBrowserIRCSystemPage	SystemPage;","
+var UBrowserIRCSystemPage	SystemPage;",
+2729,UBrowserIRCWindow,STP,4,6,PARSED,SystemName,"
+
+var localized string SystemName;","
+
+var localized string SystemName;",localized
+2729,UBrowserIRCWindow,Kizoky,1,3,PARSED,PageControl,"
+
+var UWindowPageControl		PageControl;","
+
+var UWindowPageControl		PageControl;",
+2729,UBrowserIRCWindow,Kizoky,3,4,PARSED,SystemPage,"
+var UBrowserIRCSystemPage	SystemPage;","
+var UBrowserIRCSystemPage	SystemPage;",
+2729,UBrowserIRCWindow,Kizoky,4,6,PARSED,SystemName,"
+
+var localized string SystemName;","
+
+var localized string SystemName;",localized
+2730,UBrowserRightClickAdminMenu,STP,1,3,PARSED,Play,"
+
+var UWindowPulldownMenuItem Play;","
+
+var UWindowPulldownMenuItem Play;",
+2730,UBrowserRightClickAdminMenu,STP,3,4,PARSED,PlayName,"
+var localized string PlayName;","
+var localized string PlayName;",localized
+2730,UBrowserRightClickAdminMenu,STP,4,6,PARSED,Spec,"
+
+var UWindowPulldownMenuItem Spec;","
+
+var UWindowPulldownMenuItem Spec;",
+2730,UBrowserRightClickAdminMenu,STP,6,7,PARSED,SpecName,"
+var localized string SpecName;","
+var localized string SpecName;",localized
+2730,UBrowserRightClickAdminMenu,Kizoky,1,3,PARSED,Play,"
+
+var UWindowPulldownMenuItem Play;","
+
+var UWindowPulldownMenuItem Play;",
+2730,UBrowserRightClickAdminMenu,Kizoky,3,4,PARSED,PlayName,"
+var localized string PlayName;","
+var localized string PlayName;",localized
+2730,UBrowserRightClickAdminMenu,Kizoky,4,6,PARSED,Spec,"
+
+var UWindowPulldownMenuItem Spec;","
+
+var UWindowPulldownMenuItem Spec;",
+2730,UBrowserRightClickAdminMenu,Kizoky,6,7,PARSED,SpecName,"
+var localized string SpecName;","
+var localized string SpecName;",localized
+2733,UBrowserIRCSystemMenu,STP,1,3,PARSED,Connect,"
+
+var UWindowPulldownMenuItem Connect;","
+
+var UWindowPulldownMenuItem Connect;",
+2733,UBrowserIRCSystemMenu,STP,3,4,PARSED,Disconnect,"
+var UWindowPulldownMenuItem Disconnect;","
+var UWindowPulldownMenuItem Disconnect;",
+2733,UBrowserIRCSystemMenu,STP,4,5,PARSED,Join,"
+var UWindowPulldownMenuItem Join;","
+var UWindowPulldownMenuItem Join;",
+2733,UBrowserIRCSystemMenu,STP,5,6,PARSED,ConnectText,"
+var localized string ConnectText;","
+var localized string ConnectText;",localized
+2733,UBrowserIRCSystemMenu,STP,6,7,PARSED,DisconnectText,"
+var localized string DisconnectText;","
+var localized string DisconnectText;",localized
+2733,UBrowserIRCSystemMenu,STP,7,8,PARSED,JoinText,"
+var localized string JoinText;","
+var localized string JoinText;",localized
+2733,UBrowserIRCSystemMenu,Kizoky,1,3,PARSED,Connect,"
+
+var UWindowPulldownMenuItem Connect;","
+
+var UWindowPulldownMenuItem Connect;",
+2733,UBrowserIRCSystemMenu,Kizoky,3,4,PARSED,Disconnect,"
+var UWindowPulldownMenuItem Disconnect;","
+var UWindowPulldownMenuItem Disconnect;",
+2733,UBrowserIRCSystemMenu,Kizoky,4,5,PARSED,Join,"
+var UWindowPulldownMenuItem Join;","
+var UWindowPulldownMenuItem Join;",
+2733,UBrowserIRCSystemMenu,Kizoky,5,6,PARSED,ConnectText,"
+var localized string ConnectText;","
+var localized string ConnectText;",localized
+2733,UBrowserIRCSystemMenu,Kizoky,6,7,PARSED,DisconnectText,"
+var localized string DisconnectText;","
+var localized string DisconnectText;",localized
+2733,UBrowserIRCSystemMenu,Kizoky,7,8,PARSED,JoinText,"
+var localized string JoinText;","
+var localized string JoinText;",localized
+2735,UBrowserIRCChannelMenu,STP,1,3,PARSED,Part,"
+
+var UWindowPulldownMenuItem Part;","
+
+var UWindowPulldownMenuItem Part;",
+2735,UBrowserIRCChannelMenu,STP,3,4,PARSED,Join,"
+var UWindowPulldownMenuItem Join;","
+var UWindowPulldownMenuItem Join;",
+2735,UBrowserIRCChannelMenu,STP,4,5,PARSED,PartText,"
+var localized string PartText;","
+var localized string PartText;",localized
+2735,UBrowserIRCChannelMenu,STP,5,6,PARSED,JoinText,"
+var localized string JoinText;","
+var localized string JoinText;",localized
+2735,UBrowserIRCChannelMenu,Kizoky,1,3,PARSED,Part,"
+
+var UWindowPulldownMenuItem Part;","
+
+var UWindowPulldownMenuItem Part;",
+2735,UBrowserIRCChannelMenu,Kizoky,3,4,PARSED,Join,"
+var UWindowPulldownMenuItem Join;","
+var UWindowPulldownMenuItem Join;",
+2735,UBrowserIRCChannelMenu,Kizoky,4,5,PARSED,PartText,"
+var localized string PartText;","
+var localized string PartText;",localized
+2735,UBrowserIRCChannelMenu,Kizoky,5,6,PARSED,JoinText,"
+var localized string JoinText;","
+var localized string JoinText;",localized
+2736,UBrowserBannerBar,STP,4,6,PARSED,BannerAdWindow,"
+
+var UBrowserBannerAd		BannerAdWindow;","
+
+var UBrowserBannerAd		BannerAdWindow;",
+2736,UBrowserBannerBar,Kizoky,4,6,PARSED,BannerAdWindow,"
+
+var UBrowserBannerAd		BannerAdWindow;","
+
+var UBrowserBannerAd		BannerAdWindow;",
+2737,UBrowserIRCPrivateMenu,STP,1,3,PARSED,CloseChat,"
+
+var UWindowPulldownMenuItem CloseChat;","
+
+var UWindowPulldownMenuItem CloseChat;",
+2737,UBrowserIRCPrivateMenu,STP,3,4,PARSED,Join,"
+var UWindowPulldownMenuItem Join;","
+var UWindowPulldownMenuItem Join;",
+2737,UBrowserIRCPrivateMenu,STP,4,5,PARSED,CloseText,"
+var localized string CloseText;","
+var localized string CloseText;",localized
+2737,UBrowserIRCPrivateMenu,STP,5,6,PARSED,JoinText,"
+var localized string JoinText;","
+var localized string JoinText;",localized
+2737,UBrowserIRCPrivateMenu,Kizoky,1,3,PARSED,CloseChat,"
+
+var UWindowPulldownMenuItem CloseChat;","
+
+var UWindowPulldownMenuItem CloseChat;",
+2737,UBrowserIRCPrivateMenu,Kizoky,3,4,PARSED,Join,"
+var UWindowPulldownMenuItem Join;","
+var UWindowPulldownMenuItem Join;",
+2737,UBrowserIRCPrivateMenu,Kizoky,4,5,PARSED,CloseText,"
+var localized string CloseText;","
+var localized string CloseText;",localized
+2737,UBrowserIRCPrivateMenu,Kizoky,5,6,PARSED,JoinText,"
+var localized string JoinText;","
+var localized string JoinText;",localized
+2740,UDebugMapList,STP,1,3,PARSED,MapName,"
+
+var string MapName;","
+
+var string MapName;",
+2740,UDebugMapList,STP,3,4,PARSED,DisplayName,"
+var string DisplayName;","
+var string DisplayName;",
+2740,UDebugMapList,Kizoky,1,3,PARSED,MapName,"
+
+var string MapName;","
+
+var string MapName;",
+2740,UDebugMapList,Kizoky,3,4,PARSED,DisplayName,"
+var string DisplayName;","
+var string DisplayName;",
+2741,UDebugVideoClient,STP,1,4,PARSED,ResolutionCombo,"
+
+// Resolution
+var UWindowComboControl ResolutionCombo;","
+
+              
+var UWindowComboControl ResolutionCombo;",
+2741,UDebugVideoClient,STP,4,5,PARSED,ResolutionText,"
+var localized string ResolutionText;","
+var localized string ResolutionText;",localized
+2741,UDebugVideoClient,STP,5,6,PARSED,ResolutionHelp,"
+var localized string ResolutionHelp;","
+var localized string ResolutionHelp;",localized
+2741,UDebugVideoClient,STP,6,9,PARSED,BrightnessSlider,"
+
+// Brightness
+var UWindowHSliderControl BrightnessSlider;","
+
+              
+var UWindowHSliderControl BrightnessSlider;",
+2741,UDebugVideoClient,STP,9,10,PARSED,BrightnessText,"
+var localized string BrightnessText;","
+var localized string BrightnessText;",localized
+2741,UDebugVideoClient,STP,10,11,PARSED,BrightnessHelp,"
+var localized string BrightnessHelp;","
+var localized string BrightnessHelp;",localized
+2741,UDebugVideoClient,STP,11,15,PARSED,ConfirmSettings|ConfirmDriver|ConfirmWorldTextureDetail|ConfirmSkinTextureDetail,"
+
+// Confirm message box
+
+var UWindowMessageBox ConfirmSettings, ConfirmDriver, ConfirmWorldTextureDetail, ConfirmSkinTextureDetail;","
+
+                       
+
+var UWindowMessageBox ConfirmSettings, ConfirmDriver, ConfirmWorldTextureDetail, ConfirmSkinTextureDetail;",
+2741,UDebugVideoClient,STP,15,16,PARSED,ConfirmSettingsTitle,"
+var localized string ConfirmSettingsTitle;","
+var localized string ConfirmSettingsTitle;",localized
+2741,UDebugVideoClient,STP,16,17,PARSED,ConfirmSettingsText,"
+var localized string ConfirmSettingsText;","
+var localized string ConfirmSettingsText;",localized
+2741,UDebugVideoClient,STP,17,18,PARSED,ConfirmSettingsCancelTitle,"
+var localized string ConfirmSettingsCancelTitle;","
+var localized string ConfirmSettingsCancelTitle;",localized
+2741,UDebugVideoClient,STP,18,19,PARSED,ConfirmSettingsCancelText,"
+var localized string ConfirmSettingsCancelText;","
+var localized string ConfirmSettingsCancelText;",localized
+2741,UDebugVideoClient,STP,19,20,PARSED,ConfirmTextureDetailTitle,"
+var localized string ConfirmTextureDetailTitle;","
+var localized string ConfirmTextureDetailTitle;",localized
+2741,UDebugVideoClient,STP,20,21,PARSED,ConfirmTextureDetailText,"
+var localized string ConfirmTextureDetailText;","
+var localized string ConfirmTextureDetailText;",localized
+2741,UDebugVideoClient,STP,21,22,PARSED,ConfirmDriverTitle,"
+var localized string ConfirmDriverTitle;","
+var localized string ConfirmDriverTitle;",localized
+2741,UDebugVideoClient,STP,22,23,PARSED,ConfirmDriverText,"
+var localized string ConfirmDriverText;","
+var localized string ConfirmDriverText;",localized
+2741,UDebugVideoClient,STP,23,26,PARSED,OldSettings,"
+
+
+var string OldSettings;","
+
+
+var string OldSettings;",
+2741,UDebugVideoClient,STP,26,27,PARSED,bInitialized,"
+var bool bInitialized;","
+var bool bInitialized;",
+2741,UDebugVideoClient,STP,27,28,PARSED,ControlOffset,"
+var float ControlOffset;","
+var float ControlOffset;",
+2741,UDebugVideoClient,Kizoky,1,4,PARSED,ResolutionCombo,"
+
+// Resolution
+var UWindowComboControl ResolutionCombo;","
+
+             
+var UWindowComboControl ResolutionCombo;",
+2741,UDebugVideoClient,Kizoky,4,5,PARSED,ResolutionText,"
+var localized string ResolutionText;","
+var localized string ResolutionText;",localized
+2741,UDebugVideoClient,Kizoky,5,6,PARSED,ResolutionHelp,"
+var localized string ResolutionHelp;","
+var localized string ResolutionHelp;",localized
+2741,UDebugVideoClient,Kizoky,6,9,PARSED,BrightnessSlider,"
+
+// Brightness
+var UWindowHSliderControl BrightnessSlider;","
+
+             
+var UWindowHSliderControl BrightnessSlider;",
+2741,UDebugVideoClient,Kizoky,9,10,PARSED,BrightnessText,"
+var localized string BrightnessText;","
+var localized string BrightnessText;",localized
+2741,UDebugVideoClient,Kizoky,10,11,PARSED,BrightnessHelp,"
+var localized string BrightnessHelp;","
+var localized string BrightnessHelp;",localized
+2741,UDebugVideoClient,Kizoky,11,15,PARSED,ConfirmSettings|ConfirmDriver|ConfirmWorldTextureDetail|ConfirmSkinTextureDetail,"
+
+// Confirm message box
+
+var UWindowMessageBox ConfirmSettings, ConfirmDriver, ConfirmWorldTextureDetail, ConfirmSkinTextureDetail;","
+
+                      
+
+var UWindowMessageBox ConfirmSettings, ConfirmDriver, ConfirmWorldTextureDetail, ConfirmSkinTextureDetail;",
+2741,UDebugVideoClient,Kizoky,15,16,PARSED,ConfirmSettingsTitle,"
+var localized string ConfirmSettingsTitle;","
+var localized string ConfirmSettingsTitle;",localized
+2741,UDebugVideoClient,Kizoky,16,17,PARSED,ConfirmSettingsText,"
+var localized string ConfirmSettingsText;","
+var localized string ConfirmSettingsText;",localized
+2741,UDebugVideoClient,Kizoky,17,18,PARSED,ConfirmSettingsCancelTitle,"
+var localized string ConfirmSettingsCancelTitle;","
+var localized string ConfirmSettingsCancelTitle;",localized
+2741,UDebugVideoClient,Kizoky,18,19,PARSED,ConfirmSettingsCancelText,"
+var localized string ConfirmSettingsCancelText;","
+var localized string ConfirmSettingsCancelText;",localized
+2741,UDebugVideoClient,Kizoky,19,20,PARSED,ConfirmTextureDetailTitle,"
+var localized string ConfirmTextureDetailTitle;","
+var localized string ConfirmTextureDetailTitle;",localized
+2741,UDebugVideoClient,Kizoky,20,21,PARSED,ConfirmTextureDetailText,"
+var localized string ConfirmTextureDetailText;","
+var localized string ConfirmTextureDetailText;",localized
+2741,UDebugVideoClient,Kizoky,21,22,PARSED,ConfirmDriverTitle,"
+var localized string ConfirmDriverTitle;","
+var localized string ConfirmDriverTitle;",localized
+2741,UDebugVideoClient,Kizoky,22,23,PARSED,ConfirmDriverText,"
+var localized string ConfirmDriverText;","
+var localized string ConfirmDriverText;",localized
+2741,UDebugVideoClient,Kizoky,23,26,PARSED,OldSettings,"
+
+
+var string OldSettings;","
+
+
+var string OldSettings;",
+2741,UDebugVideoClient,Kizoky,26,27,PARSED,bInitialized,"
+var bool bInitialized;","
+var bool bInitialized;",
+2741,UDebugVideoClient,Kizoky,27,28,PARSED,ControlOffset,"
+var float ControlOffset;","
+var float ControlOffset;",
+2742,UDebugOpenCW,STP,1,3,PARSED,OpenCombo,"
+
+var UWindowComboControl OpenCombo;","
+
+var UWindowComboControl OpenCombo;",
+2742,UDebugOpenCW,STP,3,4,PARSED,OpenText,"
+var localized string	OpenText;","
+var localized string	OpenText;",localized
+2742,UDebugOpenCW,STP,4,5,PARSED,OpenHelp,"
+var localized string	OpenHelp;","
+var localized string	OpenHelp;",localized
+2742,UDebugOpenCW,STP,5,7,PARSED,OpenHistory,"
+
+var config string		OpenHistory[10];","
+
+var config string		OpenHistory[10];",config
+2742,UDebugOpenCW,Kizoky,1,3,PARSED,OpenCombo,"
+
+var UWindowComboControl OpenCombo;","
+
+var UWindowComboControl OpenCombo;",
+2742,UDebugOpenCW,Kizoky,3,4,PARSED,OpenText,"
+var localized string	OpenText;","
+var localized string	OpenText;",localized
+2742,UDebugOpenCW,Kizoky,4,5,PARSED,OpenHelp,"
+var localized string	OpenHelp;","
+var localized string	OpenHelp;",localized
+2742,UDebugOpenCW,Kizoky,5,7,PARSED,OpenHistory,"
+
+var config string		OpenHistory[10];","
+
+var config string		OpenHistory[10];",config
+2744,UDebugMapListCW,STP,1,3,PARSED,MapList,"
+
+var UDebugMapListBox MapList;","
+
+var UDebugMapListBox MapList;",
+2744,UDebugMapListCW,STP,3,5,PARSED,CloseButton,"
+
+var UWindowSmallCloseButton CloseButton;","
+
+var UWindowSmallCloseButton CloseButton;",
+2744,UDebugMapListCW,STP,5,6,PARSED,OkButton,"
+var UDebugSmallLoadMapButton OkButton;","
+var UDebugSmallLoadMapButton OkButton;",
+2744,UDebugMapListCW,STP,6,7,PARSED,GameCombo,"
+var UWindowComboControl GameCombo;","
+var UWindowComboControl GameCombo;",
+2744,UDebugMapListCW,STP,7,8,PARSED,NetworkCombo,"
+var UWindowComboControl NetworkCombo;","
+var UWindowComboControl NetworkCombo;",
+2744,UDebugMapListCW,Kizoky,1,3,PARSED,MapList,"
+
+var UDebugMapListBox MapList;","
+
+var UDebugMapListBox MapList;",
+2744,UDebugMapListCW,Kizoky,3,5,PARSED,CloseButton,"
+
+var UWindowSmallCloseButton CloseButton;","
+
+var UWindowSmallCloseButton CloseButton;",
+2744,UDebugMapListCW,Kizoky,5,6,PARSED,OkButton,"
+var UDebugSmallLoadMapButton OkButton;","
+var UDebugSmallLoadMapButton OkButton;",
+2744,UDebugMapListCW,Kizoky,6,7,PARSED,GameCombo,"
+var UWindowComboControl GameCombo;","
+var UWindowComboControl GameCombo;",
+2744,UDebugMapListCW,Kizoky,7,8,PARSED,NetworkCombo,"
+var UWindowComboControl NetworkCombo;","
+var UWindowComboControl NetworkCombo;",
+2745,UDebugMenuBar,STP,1,3,PARSED,Game|RModes|Rend|KDraw|Stats|Show|Player|Options,"
+
+var UWindowPulldownMenu Game, RModes, Rend, KDraw, Stats, Show, Player, Options;","
+
+var UWindowPulldownMenu Game, RModes, Rend, KDraw, Stats, Show, Player, Options;",
+2745,UDebugMenuBar,STP,3,4,PARSED,GameItem|RModesItem|RendItem|KDrawItem|StatsItem|ShowItem|PlayerItem|OptionsItem,"
+var UWindowMenuBarItem GameItem, RModesItem, RendItem, KDrawItem, StatsItem, ShowItem, PlayerItem, OptionsItem;","
+var UWindowMenuBarItem GameItem, RModesItem, RendItem, KDrawItem, StatsItem, ShowItem, PlayerItem, OptionsItem;",
+2745,UDebugMenuBar,STP,4,5,PARSED,bShowMenu,"
+var bool bShowMenu;","
+var bool bShowMenu;",
+2745,UDebugMenuBar,Kizoky,1,3,PARSED,Game|RModes|Rend|KDraw|Stats|Show|Player|Options,"
+
+var UWindowPulldownMenu Game, RModes, Rend, KDraw, Stats, Show, Player, Options;","
+
+var UWindowPulldownMenu Game, RModes, Rend, KDraw, Stats, Show, Player, Options;",
+2745,UDebugMenuBar,Kizoky,3,4,PARSED,GameItem|RModesItem|RendItem|KDrawItem|StatsItem|ShowItem|PlayerItem|OptionsItem,"
+var UWindowMenuBarItem GameItem, RModesItem, RendItem, KDrawItem, StatsItem, ShowItem, PlayerItem, OptionsItem;","
+var UWindowMenuBarItem GameItem, RModesItem, RendItem, KDrawItem, StatsItem, ShowItem, PlayerItem, OptionsItem;",
+2745,UDebugMenuBar,Kizoky,4,5,PARSED,bShowMenu,"
+var bool bShowMenu;","
+var bool bShowMenu;",
+2746,UDebugRootWindow,STP,8,10,PARSED,MenuBarClass,"
+
+var class<UWindowMenuBar> MenuBarClass;","
+
+var class<UWindowMenuBar> MenuBarClass;",
+2746,UDebugRootWindow,STP,10,11,PARSED,MenuBar,"				
+var UDebugMenuBar		 MenuBar;","				
+var UDebugMenuBar		 MenuBar;",
+2746,UDebugRootWindow,Kizoky,8,10,PARSED,MenuBarClass,"
+
+var class<UWindowMenuBar> MenuBarClass;","
+
+var class<UWindowMenuBar> MenuBarClass;",
+2746,UDebugRootWindow,Kizoky,10,11,PARSED,MenuBar,"				
+var UDebugMenuBar		 MenuBar;","				
+var UDebugMenuBar		 MenuBar;",
+2747,UDebugOpenWindow,STP,1,3,PARSED,CloseButton,"
+
+var UWindowSmallCloseButton CloseButton;","
+
+var UWindowSmallCloseButton CloseButton;",
+2747,UDebugOpenWindow,STP,3,4,PARSED,OKButton,"
+var UWindowSmallButton OKButton;","
+var UWindowSmallButton OKButton;",
+2747,UDebugOpenWindow,STP,4,5,PARSED,OKText,"
+var localized string OKText;","
+var localized string OKText;",localized
+2747,UDebugOpenWindow,Kizoky,1,3,PARSED,CloseButton,"
+
+var UWindowSmallCloseButton CloseButton;","
+
+var UWindowSmallCloseButton CloseButton;",
+2747,UDebugOpenWindow,Kizoky,3,4,PARSED,OKButton,"
+var UWindowSmallButton OKButton;","
+var UWindowSmallButton OKButton;",
+2747,UDebugOpenWindow,Kizoky,4,5,PARSED,OKText,"
+var localized string OKText;","
+var localized string OKText;",localized
+2752,UTBrowserServerList,STP,1,3,PARSED,bNGWorldStatsActive,"
+
+var bool bNGWorldStatsActive;","
+
+var bool bNGWorldStatsActive;",
+2752,UTBrowserServerList,STP,3,4,PARSED,bNGWorldStats,"
+var bool bNGWorldStats;","
+var bool bNGWorldStats;",
+2752,UTBrowserServerList,Kizoky,1,3,PARSED,bNGWorldStatsActive,"
+
+var bool bNGWorldStatsActive;","
+
+var bool bNGWorldStatsActive;",
+2752,UTBrowserServerList,Kizoky,3,4,PARSED,bNGWorldStats,"
+var bool bNGWorldStats;","
+var bool bNGWorldStats;",
+2752,UTBrowserServerList,Kizoky,4,5,PARSED,PasswordRequired,"
+var string PasswordRequired;","
+var string PasswordRequired;",
+2752,UTBrowserServerList,Kizoky,5,6,PARSED,RequiredText,"
+var localized string RequiredText;","
+var localized string RequiredText;",localized
+2753,UMenuMutatorList,STP,1,3,PARSED,MutatorName,"
+
+var string MutatorName;","
+
+var string MutatorName;",
+2753,UMenuMutatorList,STP,3,4,PARSED,MutatorClass,"
+var string MutatorClass;","
+var string MutatorClass;",
+2753,UMenuMutatorList,STP,4,5,PARSED,MutatorDescription,"
+var string MutatorDescription;","
+var string MutatorDescription;",
+2753,UMenuMutatorList,Kizoky,1,3,PARSED,MutatorName,"
+
+var string MutatorName;","
+
+var string MutatorName;",
+2753,UMenuMutatorList,Kizoky,3,4,PARSED,MutatorClass,"
+var string MutatorClass;","
+var string MutatorClass;",
+2753,UMenuMutatorList,Kizoky,4,5,PARSED,MutatorDescription,"
+var string MutatorDescription;","
+var string MutatorDescription;",
+2755,UMenuTeamBannerWindow,STP,1,3,PARSED,Banner,"
+
+var Texture Banner;","
+
+var Texture Banner;",
+2755,UMenuTeamBannerWindow,Kizoky,1,3,PARSED,Banner,"
+
+var Texture Banner;","
+
+var Texture Banner;",
+2756,UMenuMapList,STP,1,3,PARSED,MapName,"
+
+var string MapName;","
+
+var string MapName;",
+2756,UMenuMapList,STP,3,4,PARSED,DisplayName,"
+var string DisplayName;","
+var string DisplayName;",
+2756,UMenuMapList,Kizoky,1,3,PARSED,MapName,"
+
+var string MapName;","
+
+var string MapName;",
+2756,UMenuMapList,Kizoky,3,4,PARSED,DisplayName,"
+var string DisplayName;","
+var string DisplayName;",
+2758,UTBotConfigCW,STP,1,3,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2758,UTBotConfigCW,STP,3,5,PARSED,Initialized,"
+
+var bool Initialized;","
+
+var bool Initialized;",
+2758,UTBotConfigCW,STP,5,8,PARSED,AutoFillCheck,"
+
+// Auto Fill With Bots To MinPlayers - Play With Bots
+var UWindowCheckBox AutoFillCheck;","
+
+                                                      
+var UWindowCheckBox AutoFillCheck;",
+2758,UTBotConfigCW,STP,8,9,PARSED,AutoFillText,"
+var localized string AutoFillText;","
+var localized string AutoFillText;",localized
+2758,UTBotConfigCW,STP,9,10,PARSED,AutoFillHelp,"
+var localized string AutoFillHelp;","
+var localized string AutoFillHelp;",localized
+2758,UTBotConfigCW,STP,10,13,PARSED,MinPlayersEdit,"
+
+// Min Players
+var UWindowEditControl MinPlayersEdit;","
+
+               
+var UWindowEditControl MinPlayersEdit;",
+2758,UTBotConfigCW,STP,13,14,PARSED,MinPlayersText,"
+var localized string MinPlayersText;","
+var localized string MinPlayersText;",localized
+2758,UTBotConfigCW,STP,14,15,PARSED,MinPlayersHelp,"
+var localized string MinPlayersHelp;","
+var localized string MinPlayersHelp;",localized
+2758,UTBotConfigCW,STP,15,18,PARSED,SkillCombo,"
+
+// Bot's Base Skill Level
+var UWindowComboControl SkillCombo;","
+
+                          
+var UWindowComboControl SkillCombo;",
+2758,UTBotConfigCW,STP,18,19,PARSED,SkillText,"
+var localized string SkillText;","
+var localized string SkillText;",localized
+2758,UTBotConfigCW,STP,19,20,PARSED,SkillHelp,"
+var localized string SkillHelp;","
+var localized string SkillHelp;",localized
+2758,UTBotConfigCW,STP,20,21,PARSED,IQNames,"
+var localized string IQNames[8];","
+var localized string IQNames[8];",localized
+2758,UTBotConfigCW,STP,21,24,PARSED,AutoSkillCheck,"
+
+// Auto Adjust Bot Skill Level
+var UWindowCheckBox AutoSkillCheck;","
+
+                               
+var UWindowCheckBox AutoSkillCheck;",
+2758,UTBotConfigCW,STP,24,25,PARSED,AutoSkillText,"
+var localized string AutoSkillText;","
+var localized string AutoSkillText;",localized
+2758,UTBotConfigCW,STP,25,26,PARSED,AutoSkillHelp,"
+var localized string AutoSkillHelp;","
+var localized string AutoSkillHelp;",localized
+2758,UTBotConfigCW,STP,26,34,PARSED,BalanceCheck,"
+/*
+// Number of Bots
+var UWindowEditControl NumBotsEdit;
+var localized string NumBotsText;
+var localized string NumBotsHelp;
+*/
+// Bots Balance Teams
+var UWindowCheckbox BalanceCheck;","
+   
+                  
+                                    
+                                  
+                                  
+  
+                      
+var UWindowCheckbox BalanceCheck;",
+2758,UTBotConfigCW,STP,34,35,PARSED,BalanceText,"
+var localized string BalanceText;","
+var localized string BalanceText;",localized
+2758,UTBotConfigCW,STP,35,36,PARSED,BalanceHelp,"
+var localized string BalanceHelp;","
+var localized string BalanceHelp;",localized
+2758,UTBotConfigCW,Kizoky,1,3,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2758,UTBotConfigCW,Kizoky,3,5,PARSED,Initialized,"
+
+var bool Initialized;","
+
+var bool Initialized;",
+2758,UTBotConfigCW,Kizoky,5,8,PARSED,AutoFillCheck,"
+
+// Auto Fill With Bots To MinPlayers - Play With Bots
+var UWindowCheckBox AutoFillCheck;","
+
+                                                     
+var UWindowCheckBox AutoFillCheck;",
+2758,UTBotConfigCW,Kizoky,8,9,PARSED,AutoFillText,"
+var localized string AutoFillText;","
+var localized string AutoFillText;",localized
+2758,UTBotConfigCW,Kizoky,9,10,PARSED,AutoFillHelp,"
+var localized string AutoFillHelp;","
+var localized string AutoFillHelp;",localized
+2758,UTBotConfigCW,Kizoky,10,13,PARSED,MinPlayersEdit,"
+
+// Min Players
+var UWindowEditControl MinPlayersEdit;","
+
+              
+var UWindowEditControl MinPlayersEdit;",
+2758,UTBotConfigCW,Kizoky,13,14,PARSED,MinPlayersText,"
+var localized string MinPlayersText;","
+var localized string MinPlayersText;",localized
+2758,UTBotConfigCW,Kizoky,14,15,PARSED,MinPlayersHelp,"
+var localized string MinPlayersHelp;","
+var localized string MinPlayersHelp;",localized
+2758,UTBotConfigCW,Kizoky,15,18,PARSED,SkillCombo,"
+
+// Bot's Base Skill Level
+var UWindowComboControl SkillCombo;","
+
+                         
+var UWindowComboControl SkillCombo;",
+2758,UTBotConfigCW,Kizoky,18,19,PARSED,SkillText,"
+var localized string SkillText;","
+var localized string SkillText;",localized
+2758,UTBotConfigCW,Kizoky,19,20,PARSED,SkillHelp,"
+var localized string SkillHelp;","
+var localized string SkillHelp;",localized
+2758,UTBotConfigCW,Kizoky,20,21,PARSED,IQNames,"
+var localized string IQNames[8];","
+var localized string IQNames[8];",localized
+2758,UTBotConfigCW,Kizoky,21,24,PARSED,AutoSkillCheck,"
+
+// Auto Adjust Bot Skill Level
+var UWindowCheckBox AutoSkillCheck;","
+
+                              
+var UWindowCheckBox AutoSkillCheck;",
+2758,UTBotConfigCW,Kizoky,24,25,PARSED,AutoSkillText,"
+var localized string AutoSkillText;","
+var localized string AutoSkillText;",localized
+2758,UTBotConfigCW,Kizoky,25,26,PARSED,AutoSkillHelp,"
+var localized string AutoSkillHelp;","
+var localized string AutoSkillHelp;",localized
+2758,UTBotConfigCW,Kizoky,26,34,PARSED,BalanceCheck,"
+/*
+// Number of Bots
+var UWindowEditControl NumBotsEdit;
+var localized string NumBotsText;
+var localized string NumBotsHelp;
+*/
+// Bots Balance Teams
+var UWindowCheckbox BalanceCheck;","
+  
+                 
+                                   
+                                 
+                                 
+  
+                     
+var UWindowCheckbox BalanceCheck;",
+2758,UTBotConfigCW,Kizoky,34,35,PARSED,BalanceText,"
+var localized string BalanceText;","
+var localized string BalanceText;",localized
+2758,UTBotConfigCW,Kizoky,35,36,PARSED,BalanceHelp,"
+var localized string BalanceHelp;","
+var localized string BalanceHelp;",localized
+2759,UMenuGameSettingsBase,STP,1,3,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2759,UMenuGameSettingsBase,STP,3,5,PARSED,Initialized,"
+
+var bool Initialized;","
+
+var bool Initialized;",
+2759,UMenuGameSettingsBase,STP,5,8,PARSED,FragEdit,"
+
+// Frag Limit
+var UWindowEditControl FragEdit;","
+
+              
+var UWindowEditControl FragEdit;",
+2759,UMenuGameSettingsBase,STP,8,9,PARSED,FragText,"
+var localized string FragText;","
+var localized string FragText;",localized
+2759,UMenuGameSettingsBase,STP,9,10,PARSED,FragHelp,"
+var localized string FragHelp;","
+var localized string FragHelp;",localized
+2759,UMenuGameSettingsBase,STP,10,11,PARSED,bFragEditEnabled,"
+var bool bFragEditEnabled;","
+var bool bFragEditEnabled;",
+2759,UMenuGameSettingsBase,STP,11,14,PARSED,TimeEdit,"
+
+// Time Limit
+var UWindowEditControl TimeEdit;","
+
+              
+var UWindowEditControl TimeEdit;",
+2759,UMenuGameSettingsBase,STP,14,15,PARSED,TimeText,"
+var localized string TimeText;","
+var localized string TimeText;",localized
+2759,UMenuGameSettingsBase,STP,15,16,PARSED,TimeHelp,"
+var localized string TimeHelp;","
+var localized string TimeHelp;",localized
+2759,UMenuGameSettingsBase,Kizoky,1,3,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2759,UMenuGameSettingsBase,Kizoky,3,5,PARSED,Initialized,"
+
+var bool Initialized;","
+
+var bool Initialized;",
+2759,UMenuGameSettingsBase,Kizoky,5,8,PARSED,FragEdit,"
+
+// Frag Limit
+var UWindowEditControl FragEdit;","
+
+             
+var UWindowEditControl FragEdit;",
+2759,UMenuGameSettingsBase,Kizoky,8,9,PARSED,FragText,"
+var localized string FragText;","
+var localized string FragText;",localized
+2759,UMenuGameSettingsBase,Kizoky,9,10,PARSED,FragHelp,"
+var localized string FragHelp;","
+var localized string FragHelp;",localized
+2759,UMenuGameSettingsBase,Kizoky,10,11,PARSED,bFragEditEnabled,"
+var bool bFragEditEnabled;","
+var bool bFragEditEnabled;",
+2759,UMenuGameSettingsBase,Kizoky,11,14,PARSED,TimeEdit,"
+
+// Time Limit
+var UWindowEditControl TimeEdit;","
+
+             
+var UWindowEditControl TimeEdit;",
+2759,UMenuGameSettingsBase,Kizoky,14,15,PARSED,TimeText,"
+var localized string TimeText;","
+var localized string TimeText;",localized
+2759,UMenuGameSettingsBase,Kizoky,15,16,PARSED,TimeHelp,"
+var localized string TimeHelp;","
+var localized string TimeHelp;",localized
+2760,UMenuScreenshotCW,STP,1,3,PARSED,Screenshot,"
+
+var Texture Screenshot;","
+
+var Texture Screenshot;",
+2760,UMenuScreenshotCW,STP,3,4,PARSED,MapTitle,"
+var string MapTitle;","
+var string MapTitle;",
+2760,UMenuScreenshotCW,STP,4,5,PARSED,MapAuthor,"
+var string MapAuthor;","
+var string MapAuthor;",
+2760,UMenuScreenshotCW,STP,5,6,PARSED,IdealPlayerCount,"
+var string IdealPlayerCount;","
+var string IdealPlayerCount;",
+2760,UMenuScreenshotCW,STP,6,8,PARSED,PlayersText,"
+
+var localized string PlayersText;","
+
+var localized string PlayersText;",localized
+2760,UMenuScreenshotCW,Kizoky,1,3,PARSED,Screenshot,"
+
+var Texture Screenshot;","
+
+var Texture Screenshot;",
+2760,UMenuScreenshotCW,Kizoky,3,4,PARSED,MapTitle,"
+var string MapTitle;","
+var string MapTitle;",
+2760,UMenuScreenshotCW,Kizoky,4,5,PARSED,MapAuthor,"
+var string MapAuthor;","
+var string MapAuthor;",
+2760,UMenuScreenshotCW,Kizoky,5,6,PARSED,IdealPlayerCount,"
+var string IdealPlayerCount;","
+var string IdealPlayerCount;",
+2760,UMenuScreenshotCW,Kizoky,6,7,PARSED,TextColor|ShadowColor,"
+var Color TextColor, ShadowColor;","
+var Color TextColor, ShadowColor;",
+2760,UMenuScreenshotCW,Kizoky,7,9,PARSED,PlayersText,"
+
+var localized string PlayersText;","
+
+var localized string PlayersText;",localized
+2761,UMenuServerSetupPage,STP,1,3,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2761,UMenuServerSetupPage,STP,3,5,PARSED,bInitialized,"
+
+var bool bInitialized;","
+
+var bool bInitialized;",
+2761,UMenuServerSetupPage,STP,5,7,PARSED,DedicatedCheck,"
+
+var UWindowCheckBox DedicatedCheck;","
+
+var UWindowCheckBox DedicatedCheck;",
+2761,UMenuServerSetupPage,STP,7,8,PARSED,DedicatedText,"
+var localized string DedicatedText;","
+var localized string DedicatedText;",localized
+2761,UMenuServerSetupPage,STP,8,9,PARSED,DedicatedHelp,"
+var localized string DedicatedHelp;","
+var localized string DedicatedHelp;",localized
+2761,UMenuServerSetupPage,STP,9,10,PARSED,bDedicated,"
+var config bool bDedicated;","
+var config bool bDedicated;",config
+2761,UMenuServerSetupPage,STP,10,12,PARSED,DedicatedWarningTitle,"
+
+var localized string DedicatedWarningTitle;","
+
+var localized string DedicatedWarningTitle;",localized
+2761,UMenuServerSetupPage,STP,12,13,PARSED,DedicatedWarningText,"
+var localized string DedicatedWarningText;","
+var localized string DedicatedWarningText;",localized
+2761,UMenuServerSetupPage,STP,13,15,PARSED,AdminEMailEdit,"
+
+var UWindowEditControl AdminEMailEdit;","
+
+var UWindowEditControl AdminEMailEdit;",
+2761,UMenuServerSetupPage,STP,15,16,PARSED,AdminEMailText,"
+var localized string AdminEMailText;","
+var localized string AdminEMailText;",localized
+2761,UMenuServerSetupPage,STP,16,17,PARSED,AdminEMailHelp,"
+var localized string AdminEMailHelp;","
+var localized string AdminEMailHelp;",localized
+2761,UMenuServerSetupPage,STP,17,19,PARSED,AdminNameEdit,"
+
+var UWindowEditControl AdminNameEdit;","
+
+var UWindowEditControl AdminNameEdit;",
+2761,UMenuServerSetupPage,STP,19,20,PARSED,AdminNameText,"
+var localized string AdminNameText;","
+var localized string AdminNameText;",localized
+2761,UMenuServerSetupPage,STP,20,21,PARSED,AdminNameHelp,"
+var localized string AdminNameHelp;","
+var localized string AdminNameHelp;",localized
+2761,UMenuServerSetupPage,STP,21,38,PARSED,ServerNameEdit,"
+
+/* RWS CHANGE: No MOTD
+var UWindowEditControl MOTDLine1Edit;
+var localized string MOTDLine1Text;
+
+var UWindowEditControl MOTDLine2Edit;
+var localized string MOTDLine2Text;
+
+var UWindowEditControl MOTDLine3Edit;
+var localized string MOTDLine3Text;
+
+var UWindowEditControl MOTDLine4Edit;
+var localized string MOTDLine4Text;
+
+var localized string MOTDHelp;
+*/
+var UWindowEditControl ServerNameEdit;","
+
+                       
+                                      
+                                    
+ 
+                                      
+                                    
+ 
+                                      
+                                    
+ 
+                                      
+                                    
+ 
+                               
+  
+var UWindowEditControl ServerNameEdit;",
+2761,UMenuServerSetupPage,STP,38,39,PARSED,ServerNameText,"
+var localized string ServerNameText;","
+var localized string ServerNameText;",localized
+2761,UMenuServerSetupPage,STP,39,40,PARSED,ServerNameHelp,"
+var localized string ServerNameHelp;","
+var localized string ServerNameHelp;",localized
+2761,UMenuServerSetupPage,STP,40,42,PARSED,DoUplinkCheck,"
+
+var UWindowCheckbox DoUplinkCheck;","
+
+var UWindowCheckbox DoUplinkCheck;",
+2761,UMenuServerSetupPage,STP,42,43,PARSED,DoUplinkText,"
+var localized string DoUplinkText;","
+var localized string DoUplinkText;",localized
+2761,UMenuServerSetupPage,STP,43,44,PARSED,DoUplinkHelp,"
+var localized string DoUplinkHelp;","
+var localized string DoUplinkHelp;",localized
+2761,UMenuServerSetupPage,STP,44,46,PARSED,ngWorldStatsCheck,"
+
+var UWindowCheckbox ngWorldStatsCheck;","
+
+var UWindowCheckbox ngWorldStatsCheck;",
+2761,UMenuServerSetupPage,STP,46,47,PARSED,ngWorldStatsText,"
+var localized string ngWorldStatsText;","
+var localized string ngWorldStatsText;",localized
+2761,UMenuServerSetupPage,STP,47,48,PARSED,ngWorldStatsHelp,"
+var localized string ngWorldStatsHelp;","
+var localized string ngWorldStatsHelp;",localized
+2761,UMenuServerSetupPage,STP,48,55,PARSED,MaxPlayersEdit,"
+
+//var UWindowCheckbox LanPlayCheck;
+//var localized string LanPlayText;
+//var localized string LanPlayHelp;
+
+// Max Players
+var UWindowEditControl MaxPlayersEdit;","
+
+                                    
+                                    
+                                    
+
+               
+var UWindowEditControl MaxPlayersEdit;",
+2761,UMenuServerSetupPage,STP,55,56,PARSED,MaxPlayersText,"
+var localized string MaxPlayersText;","
+var localized string MaxPlayersText;",localized
+2761,UMenuServerSetupPage,STP,56,57,PARSED,MaxPlayersHelp,"
+var localized string MaxPlayersHelp;","
+var localized string MaxPlayersHelp;",localized
+2761,UMenuServerSetupPage,STP,57,60,PARSED,MaxSpectatorsEdit,"
+
+// Max Spectators
+var UWindowEditControl MaxSpectatorsEdit;","
+
+                  
+var UWindowEditControl MaxSpectatorsEdit;",
+2761,UMenuServerSetupPage,STP,60,61,PARSED,MaxSpectatorsText,"
+var localized string MaxSpectatorsText;","
+var localized string MaxSpectatorsText;",localized
+2761,UMenuServerSetupPage,STP,61,62,PARSED,MaxSpectatorsHelp,"
+var localized string MaxSpectatorsHelp;","
+var localized string MaxSpectatorsHelp;",localized
+2761,UMenuServerSetupPage,STP,62,64,PARSED,bLanPlay,"
+
+var config bool bLanPlay;","
+
+var config bool bLanPlay;",config
+2761,UMenuServerSetupPage,STP,64,65,PARSED,IpServerClass,"
+var Class IpServerClass;","
+var Class IpServerClass;",
+2761,UMenuServerSetupPage,Kizoky,1,3,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2761,UMenuServerSetupPage,Kizoky,3,5,PARSED,bInitialized,"
+
+var bool bInitialized;","
+
+var bool bInitialized;",
+2761,UMenuServerSetupPage,Kizoky,5,7,PARSED,DedicatedCheck,"
+
+var UWindowCheckBox DedicatedCheck;","
+
+var UWindowCheckBox DedicatedCheck;",
+2761,UMenuServerSetupPage,Kizoky,7,8,PARSED,DedicatedText,"
+var localized string DedicatedText;","
+var localized string DedicatedText;",localized
+2761,UMenuServerSetupPage,Kizoky,8,9,PARSED,DedicatedHelp,"
+var localized string DedicatedHelp;","
+var localized string DedicatedHelp;",localized
+2761,UMenuServerSetupPage,Kizoky,9,10,PARSED,bDedicated,"
+var config bool bDedicated;","
+var config bool bDedicated;",config
+2761,UMenuServerSetupPage,Kizoky,10,12,PARSED,DedicatedWarningTitle,"
+
+var localized string DedicatedWarningTitle;","
+
+var localized string DedicatedWarningTitle;",localized
+2761,UMenuServerSetupPage,Kizoky,12,13,PARSED,DedicatedWarningText,"
+var localized string DedicatedWarningText;","
+var localized string DedicatedWarningText;",localized
+2761,UMenuServerSetupPage,Kizoky,13,15,PARSED,AdminEMailEdit,"
+
+var UWindowEditControl AdminEMailEdit;","
+
+var UWindowEditControl AdminEMailEdit;",
+2761,UMenuServerSetupPage,Kizoky,15,16,PARSED,AdminEMailText,"
+var localized string AdminEMailText;","
+var localized string AdminEMailText;",localized
+2761,UMenuServerSetupPage,Kizoky,16,17,PARSED,AdminEMailHelp,"
+var localized string AdminEMailHelp;","
+var localized string AdminEMailHelp;",localized
+2761,UMenuServerSetupPage,Kizoky,17,19,PARSED,AdminNameEdit,"
+
+var UWindowEditControl AdminNameEdit;","
+
+var UWindowEditControl AdminNameEdit;",
+2761,UMenuServerSetupPage,Kizoky,19,20,PARSED,AdminNameText,"
+var localized string AdminNameText;","
+var localized string AdminNameText;",localized
+2761,UMenuServerSetupPage,Kizoky,20,21,PARSED,AdminNameHelp,"
+var localized string AdminNameHelp;","
+var localized string AdminNameHelp;",localized
+2761,UMenuServerSetupPage,Kizoky,21,38,PARSED,ServerNameEdit,"
+
+/* RWS CHANGE: No MOTD
+var UWindowEditControl MOTDLine1Edit;
+var localized string MOTDLine1Text;
+
+var UWindowEditControl MOTDLine2Edit;
+var localized string MOTDLine2Text;
+
+var UWindowEditControl MOTDLine3Edit;
+var localized string MOTDLine3Text;
+
+var UWindowEditControl MOTDLine4Edit;
+var localized string MOTDLine4Text;
+
+var localized string MOTDHelp;
+*/
+var UWindowEditControl ServerNameEdit;","
+
+                      
+                                     
+                                   
+
+                                     
+                                   
+
+                                     
+                                   
+
+                                     
+                                   
+
+                              
+  
+var UWindowEditControl ServerNameEdit;",
+2761,UMenuServerSetupPage,Kizoky,38,39,PARSED,ServerNameText,"
+var localized string ServerNameText;","
+var localized string ServerNameText;",localized
+2761,UMenuServerSetupPage,Kizoky,39,40,PARSED,ServerNameHelp,"
+var localized string ServerNameHelp;","
+var localized string ServerNameHelp;",localized
+2761,UMenuServerSetupPage,Kizoky,40,42,PARSED,DoUplinkCheck,"
+
+var UWindowCheckbox DoUplinkCheck;","
+
+var UWindowCheckbox DoUplinkCheck;",
+2761,UMenuServerSetupPage,Kizoky,42,43,PARSED,DoUplinkText,"
+var localized string DoUplinkText;","
+var localized string DoUplinkText;",localized
+2761,UMenuServerSetupPage,Kizoky,43,44,PARSED,DoUplinkHelp,"
+var localized string DoUplinkHelp;","
+var localized string DoUplinkHelp;",localized
+2761,UMenuServerSetupPage,Kizoky,44,46,PARSED,ngWorldStatsCheck,"
+
+var UWindowCheckbox ngWorldStatsCheck;","
+
+var UWindowCheckbox ngWorldStatsCheck;",
+2761,UMenuServerSetupPage,Kizoky,46,47,PARSED,ngWorldStatsText,"
+var localized string ngWorldStatsText;","
+var localized string ngWorldStatsText;",localized
+2761,UMenuServerSetupPage,Kizoky,47,48,PARSED,ngWorldStatsHelp,"
+var localized string ngWorldStatsHelp;","
+var localized string ngWorldStatsHelp;",localized
+2761,UMenuServerSetupPage,Kizoky,48,55,PARSED,MaxPlayersEdit,"
+
+//var UWindowCheckbox LanPlayCheck;
+//var localized string LanPlayText;
+//var localized string LanPlayHelp;
+
+// Max Players
+var UWindowEditControl MaxPlayersEdit;","
+
+                                   
+                                   
+                                   
+
+              
+var UWindowEditControl MaxPlayersEdit;",
+2761,UMenuServerSetupPage,Kizoky,55,56,PARSED,MaxPlayersText,"
+var localized string MaxPlayersText;","
+var localized string MaxPlayersText;",localized
+2761,UMenuServerSetupPage,Kizoky,56,57,PARSED,MaxPlayersHelp,"
+var localized string MaxPlayersHelp;","
+var localized string MaxPlayersHelp;",localized
+2761,UMenuServerSetupPage,Kizoky,57,60,PARSED,MaxSpectatorsEdit,"
+
+// Max Spectators
+var UWindowEditControl MaxSpectatorsEdit;","
+
+                 
+var UWindowEditControl MaxSpectatorsEdit;",
+2761,UMenuServerSetupPage,Kizoky,60,61,PARSED,MaxSpectatorsText,"
+var localized string MaxSpectatorsText;","
+var localized string MaxSpectatorsText;",localized
+2761,UMenuServerSetupPage,Kizoky,61,62,PARSED,MaxSpectatorsHelp,"
+var localized string MaxSpectatorsHelp;","
+var localized string MaxSpectatorsHelp;",localized
+2761,UMenuServerSetupPage,Kizoky,62,64,PARSED,bLanPlay,"
+
+var config bool bLanPlay;","
+
+var config bool bLanPlay;",config
+2761,UMenuServerSetupPage,Kizoky,64,65,PARSED,IpServerClass,"
+var Class IpServerClass;","
+var Class IpServerClass;",
+2762,UMenuTeamsCW,STP,2,4,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2762,UMenuTeamsCW,STP,4,6,PARSED,Initialized,"
+
+var bool Initialized;","
+
+var bool Initialized;",
+2762,UMenuTeamsCW,STP,6,7,PARSED,bUserChange,"
+var bool bUserChange;","
+var bool bUserChange;",
+2762,UMenuTeamsCW,STP,7,10,PARSED,TeamRadioGroup,"
+
+// Team mode radio buttons/group
+var UWindowRadioGroup TeamRadioGroup;","
+
+                                 
+var UWindowRadioGroup TeamRadioGroup;",
+2762,UMenuTeamsCW,STP,10,11,PARSED,RandomTeamsRadio,"
+var UWindowRadioButton RandomTeamsRadio;","
+var UWindowRadioButton RandomTeamsRadio;",
+2762,UMenuTeamsCW,STP,11,12,PARSED,RandomTeamsText,"
+var localized string RandomTeamsText;","
+var localized string RandomTeamsText;",localized
+2762,UMenuTeamsCW,STP,12,13,PARSED,RandomTeamsHelp,"
+var localized string RandomTeamsHelp;","
+var localized string RandomTeamsHelp;",localized
+2762,UMenuTeamsCW,STP,13,14,PARSED,MapTeamsRadio,"
+var UWindowRadioButton MapTeamsRadio;","
+var UWindowRadioButton MapTeamsRadio;",
+2762,UMenuTeamsCW,STP,14,15,PARSED,MapTeamsText,"
+var localized string MapTeamsText;","
+var localized string MapTeamsText;",localized
+2762,UMenuTeamsCW,STP,15,16,PARSED,MapTeamsHelp,"
+var localized string MapTeamsHelp;","
+var localized string MapTeamsHelp;",localized
+2762,UMenuTeamsCW,STP,16,17,PARSED,PickTeamsRadio,"
+var UWindowRadioButton PickTeamsRadio;","
+var UWindowRadioButton PickTeamsRadio;",
+2762,UMenuTeamsCW,STP,17,18,PARSED,PickTeamsText,"
+var localized string PickTeamsText;","
+var localized string PickTeamsText;",localized
+2762,UMenuTeamsCW,STP,18,19,PARSED,PickTeamsHelp,"
+var localized string PickTeamsHelp;","
+var localized string PickTeamsHelp;",localized
+2762,UMenuTeamsCW,STP,19,22,PARSED,T1Label,"
+
+// Team 1
+var UWindowLabelControl T1Label;","
+
+          
+var UWindowLabelControl T1Label;",
+2762,UMenuTeamsCW,STP,22,23,PARSED,T1Text,"
+var localized string T1Text;","
+var localized string T1Text;",localized
+2762,UMenuTeamsCW,STP,23,24,PARSED,T1Help,"
+var localized string T1Help;","
+var localized string T1Help;",localized
+2762,UMenuTeamsCW,STP,24,25,PARSED,T1Combo,"
+var UWindowComboControl T1Combo;","
+var UWindowComboControl T1Combo;",
+2762,UMenuTeamsCW,STP,25,26,PARSED,T1Banner,"
+var UMenuTeamBannerWindow T1Banner;","
+var UMenuTeamBannerWindow T1Banner;",
+2762,UMenuTeamsCW,STP,26,27,PARSED,T1Description,"
+var UWindowDynamicTextArea T1Description;","
+var UWindowDynamicTextArea T1Description;",
+2762,UMenuTeamsCW,STP,27,30,PARSED,T2Label,"
+
+// Team 2
+var UWindowLabelControl T2Label;","
+
+          
+var UWindowLabelControl T2Label;",
+2762,UMenuTeamsCW,STP,30,31,PARSED,T2Text,"
+var localized string T2Text;","
+var localized string T2Text;",localized
+2762,UMenuTeamsCW,STP,31,32,PARSED,T2Help,"
+var localized string T2Help;","
+var localized string T2Help;",localized
+2762,UMenuTeamsCW,STP,32,33,PARSED,T2Combo,"
+var UWindowComboControl T2Combo;","
+var UWindowComboControl T2Combo;",
+2762,UMenuTeamsCW,STP,33,34,PARSED,T2Banner,"
+var UMenuTeamBannerWindow T2Banner;","
+var UMenuTeamBannerWindow T2Banner;",
+2762,UMenuTeamsCW,STP,34,35,PARSED,T2Description,"
+var UWindowDynamicTextArea T2Description;","
+var UWindowDynamicTextArea T2Description;",
+2762,UMenuTeamsCW,STP,35,37,PARSED,RadioWidth,"
+
+var float RadioWidth;","
+
+var float RadioWidth;",
+2762,UMenuTeamsCW,STP,37,38,PARSED,RadioLeft,"
+var float RadioLeft;","
+var float RadioLeft;",
+2762,UMenuTeamsCW,STP,38,39,PARSED,RadioHeight,"
+var float RadioHeight;","
+var float RadioHeight;",
+2762,UMenuTeamsCW,STP,39,40,PARSED,ComboHeight,"
+var float ComboHeight;","
+var float ComboHeight;",
+2762,UMenuTeamsCW,STP,40,41,PARSED,LabelHeight,"
+var float LabelHeight;","
+var float LabelHeight;",
+2762,UMenuTeamsCW,STP,41,42,PARSED,BannerHeight,"
+var float BannerHeight;","
+var float BannerHeight;",
+2762,UMenuTeamsCW,Kizoky,2,4,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2762,UMenuTeamsCW,Kizoky,4,6,PARSED,Initialized,"
+
+var bool Initialized;","
+
+var bool Initialized;",
+2762,UMenuTeamsCW,Kizoky,6,7,PARSED,bUserChange,"
+var bool bUserChange;","
+var bool bUserChange;",
+2762,UMenuTeamsCW,Kizoky,7,10,PARSED,TeamRadioGroup,"
+
+// Team mode radio buttons/group
+var UWindowRadioGroup TeamRadioGroup;","
+
+                                
+var UWindowRadioGroup TeamRadioGroup;",
+2762,UMenuTeamsCW,Kizoky,10,11,PARSED,RandomTeamsRadio,"
+var UWindowRadioButton RandomTeamsRadio;","
+var UWindowRadioButton RandomTeamsRadio;",
+2762,UMenuTeamsCW,Kizoky,11,12,PARSED,RandomTeamsText,"
+var localized string RandomTeamsText;","
+var localized string RandomTeamsText;",localized
+2762,UMenuTeamsCW,Kizoky,12,13,PARSED,RandomTeamsHelp,"
+var localized string RandomTeamsHelp;","
+var localized string RandomTeamsHelp;",localized
+2762,UMenuTeamsCW,Kizoky,13,14,PARSED,MapTeamsRadio,"
+var UWindowRadioButton MapTeamsRadio;","
+var UWindowRadioButton MapTeamsRadio;",
+2762,UMenuTeamsCW,Kizoky,14,15,PARSED,MapTeamsText,"
+var localized string MapTeamsText;","
+var localized string MapTeamsText;",localized
+2762,UMenuTeamsCW,Kizoky,15,16,PARSED,MapTeamsHelp,"
+var localized string MapTeamsHelp;","
+var localized string MapTeamsHelp;",localized
+2762,UMenuTeamsCW,Kizoky,16,17,PARSED,PickTeamsRadio,"
+var UWindowRadioButton PickTeamsRadio;","
+var UWindowRadioButton PickTeamsRadio;",
+2762,UMenuTeamsCW,Kizoky,17,18,PARSED,PickTeamsText,"
+var localized string PickTeamsText;","
+var localized string PickTeamsText;",localized
+2762,UMenuTeamsCW,Kizoky,18,19,PARSED,PickTeamsHelp,"
+var localized string PickTeamsHelp;","
+var localized string PickTeamsHelp;",localized
+2762,UMenuTeamsCW,Kizoky,19,22,PARSED,T1Label,"
+
+// Team 1
+var UWindowLabelControl T1Label;","
+
+         
+var UWindowLabelControl T1Label;",
+2762,UMenuTeamsCW,Kizoky,22,23,PARSED,T1Text,"
+var localized string T1Text;","
+var localized string T1Text;",localized
+2762,UMenuTeamsCW,Kizoky,23,24,PARSED,T1Help,"
+var localized string T1Help;","
+var localized string T1Help;",localized
+2762,UMenuTeamsCW,Kizoky,24,25,PARSED,T1Combo,"
+var UWindowComboControl T1Combo;","
+var UWindowComboControl T1Combo;",
+2762,UMenuTeamsCW,Kizoky,25,26,PARSED,T1Banner,"
+var UMenuTeamBannerWindow T1Banner;","
+var UMenuTeamBannerWindow T1Banner;",
+2762,UMenuTeamsCW,Kizoky,26,27,PARSED,T1Description,"
+var UWindowDynamicTextArea T1Description;","
+var UWindowDynamicTextArea T1Description;",
+2762,UMenuTeamsCW,Kizoky,27,30,PARSED,T2Label,"
+
+// Team 2
+var UWindowLabelControl T2Label;","
+
+         
+var UWindowLabelControl T2Label;",
+2762,UMenuTeamsCW,Kizoky,30,31,PARSED,T2Text,"
+var localized string T2Text;","
+var localized string T2Text;",localized
+2762,UMenuTeamsCW,Kizoky,31,32,PARSED,T2Help,"
+var localized string T2Help;","
+var localized string T2Help;",localized
+2762,UMenuTeamsCW,Kizoky,32,33,PARSED,T2Combo,"
+var UWindowComboControl T2Combo;","
+var UWindowComboControl T2Combo;",
+2762,UMenuTeamsCW,Kizoky,33,34,PARSED,T2Banner,"
+var UMenuTeamBannerWindow T2Banner;","
+var UMenuTeamBannerWindow T2Banner;",
+2762,UMenuTeamsCW,Kizoky,34,35,PARSED,T2Description,"
+var UWindowDynamicTextArea T2Description;","
+var UWindowDynamicTextArea T2Description;",
+2762,UMenuTeamsCW,Kizoky,35,37,PARSED,RadioWidth,"
+
+var float RadioWidth;","
+
+var float RadioWidth;",
+2762,UMenuTeamsCW,Kizoky,37,38,PARSED,RadioLeft,"
+var float RadioLeft;","
+var float RadioLeft;",
+2762,UMenuTeamsCW,Kizoky,38,39,PARSED,RadioHeight,"
+var float RadioHeight;","
+var float RadioHeight;",
+2762,UMenuTeamsCW,Kizoky,39,40,PARSED,ComboHeight,"
+var float ComboHeight;","
+var float ComboHeight;",
+2762,UMenuTeamsCW,Kizoky,40,41,PARSED,LabelHeight,"
+var float LabelHeight;","
+var float LabelHeight;",
+2762,UMenuTeamsCW,Kizoky,41,42,PARSED,BannerHeight,"
+var float BannerHeight;","
+var float BannerHeight;",
+2763,UTBrowserServerGrid,STP,1,3,PARSED,ngStats,"
+
+var UWindowGridColumn ngStats;","
+
+var UWindowGridColumn ngStats;",
+2763,UTBrowserServerGrid,STP,3,4,PARSED,Ver,"
+var UWindowGridColumn Ver;","
+var UWindowGridColumn Ver;",
+2763,UTBrowserServerGrid,STP,4,6,PARSED,ngStatsName,"
+
+var localized string ngStatsName;","
+
+var localized string ngStatsName;",localized
+2763,UTBrowserServerGrid,STP,6,7,PARSED,VersionName,"
+var localized string VersionName;","
+var localized string VersionName;",localized
+2763,UTBrowserServerGrid,STP,7,8,PARSED,EnabledText,"
+var localized string EnabledText;","
+var localized string EnabledText;",localized
+2763,UTBrowserServerGrid,STP,8,9,PARSED,ConnectToServer,"
+var UBrowserServerList ConnectToServer;","
+var UBrowserServerList ConnectToServer;",
+2763,UTBrowserServerGrid,STP,9,15,PARSED,ActiveText,"
+
+//var UWindowMessageBox AskNgStats;
+//var localized string AskNgStatsTitle;
+//var localized string AskNgStatsText;
+
+var localized string ActiveText;","
+
+                                    
+                                        
+                                       
+
+var localized string ActiveText;",localized
+2763,UTBrowserServerGrid,STP,15,16,PARSED,InactiveText,"
+var localized string InactiveText;","
+var localized string InactiveText;",localized
+2763,UTBrowserServerGrid,STP,16,18,PARSED,bReallyJoinAdmin,"
+
+var bool bReallyJoinAdmin;","
+
+var bool bReallyJoinAdmin;",
+2763,UTBrowserServerGrid,STP,18,19,PARSED,ReallyJoinStatsPass,"
+var string ReallyJoinStatsPass;","
+var string ReallyJoinStatsPass;",
+2763,UTBrowserServerGrid,STP,19,20,PARSED,bGotStatsPass,"
+var bool bGotStatsPass;","
+var bool bGotStatsPass;",
+2763,UTBrowserServerGrid,STP,20,22,PARSED,MainWindow,"
+
+var UBrowserMainClientWindow MainWindow;","
+
+var UBrowserMainClientWindow MainWindow;",
+2763,UTBrowserServerGrid,Kizoky,1,3,PARSED,ngStats,"
+
+var UWindowGridColumn ngStats;","
+
+var UWindowGridColumn ngStats;",
+2763,UTBrowserServerGrid,Kizoky,3,4,PARSED,Ver,"
+var UWindowGridColumn Ver;","
+var UWindowGridColumn Ver;",
+2763,UTBrowserServerGrid,Kizoky,4,5,PARSED,Password,"
+var UWindowGridColumn Password;","
+var UWindowGridColumn Password;",
+2763,UTBrowserServerGrid,Kizoky,5,7,PARSED,ngStatsName,"
+
+var localized string ngStatsName;","
+
+var localized string ngStatsName;",localized
+2763,UTBrowserServerGrid,Kizoky,7,8,PARSED,VersionName,"
+var localized string VersionName;","
+var localized string VersionName;",localized
+2763,UTBrowserServerGrid,Kizoky,8,9,PARSED,PasswordName,"
+var localized string PasswordName;","
+var localized string PasswordName;",localized
+2763,UTBrowserServerGrid,Kizoky,9,10,PARSED,EnabledText,"
+var localized string EnabledText;","
+var localized string EnabledText;",localized
+2763,UTBrowserServerGrid,Kizoky,10,11,PARSED,ConnectToServer,"
+var UBrowserServerList ConnectToServer;","
+var UBrowserServerList ConnectToServer;",
+2763,UTBrowserServerGrid,Kizoky,11,17,PARSED,ActiveText,"
+
+//var UWindowMessageBox AskNgStats;
+//var localized string AskNgStatsTitle;
+//var localized string AskNgStatsText;
+
+var localized string ActiveText;","
+
+                                   
+                                       
+                                      
+
+var localized string ActiveText;",localized
+2763,UTBrowserServerGrid,Kizoky,17,18,PARSED,InactiveText,"
+var localized string InactiveText;","
+var localized string InactiveText;",localized
+2763,UTBrowserServerGrid,Kizoky,18,20,PARSED,bReallyJoinAdmin,"
+
+var bool bReallyJoinAdmin;","
+
+var bool bReallyJoinAdmin;",
+2763,UTBrowserServerGrid,Kizoky,20,21,PARSED,ReallyJoinStatsPass,"
+var string ReallyJoinStatsPass;","
+var string ReallyJoinStatsPass;",
+2763,UTBrowserServerGrid,Kizoky,21,22,PARSED,bGotStatsPass,"
+var bool bGotStatsPass;","
+var bool bGotStatsPass;",
+2763,UTBrowserServerGrid,Kizoky,22,24,PARSED,MainWindow,"
+
+var UBrowserMainClientWindow MainWindow;","
+
+var UBrowserMainClientWindow MainWindow;",
+2763,UTBrowserServerGrid,Kizoky,34,36,PARSED,SortTypeSave,"
+// Save what group the player wants to sort by
+var globalconfig int SortTypeSave;","
+                                              
+var globalconfig int SortTypeSave;",globalconfig
+2763,UTBrowserServerGrid,Kizoky,37,39,PARSED,SortDescendSave,"
+
+var globalconfig int SortDescendSave;","
+
+var globalconfig int SortDescendSave;",globalconfig
+2764,UMenuStartMatchClientWindow,STP,1,3,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2764,UMenuStartMatchClientWindow,STP,3,5,PARSED,Initialized|InGameChanged,"
+
+var bool Initialized, InGameChanged;","
+
+var bool Initialized, InGameChanged;",
+2764,UMenuStartMatchClientWindow,STP,5,8,PARSED,GameCombo,"
+
+// Game Type
+var UWindowComboControl GameCombo;","
+
+             
+var UWindowComboControl GameCombo;",
+2764,UMenuStartMatchClientWindow,STP,8,9,PARSED,GameTypeText,"
+var localized string GameTypeText;","
+var localized string GameTypeText;",localized
+2764,UMenuStartMatchClientWindow,STP,9,10,PARSED,GameTypeHelp,"
+var localized string GameTypeHelp;","
+var localized string GameTypeHelp;",localized
+2764,UMenuStartMatchClientWindow,STP,10,11,PARSED,Games,"
+var string Games[256];","
+var string Games[256];",
+2764,UMenuStartMatchClientWindow,STP,11,12,PARSED,MaxGames,"
+var int MaxGames;","
+var int MaxGames;",
+2764,UMenuStartMatchClientWindow,STP,12,15,PARSED,MapWindow,"
+
+// Map List
+var UMenuMapListCW MapWindow;","
+
+            
+var UMenuMapListCW MapWindow;",
+2764,UMenuStartMatchClientWindow,STP,15,16,PARSED,MapWindowHeight,"
+var float MapWindowHeight;","
+var float MapWindowHeight;",
+2764,UMenuStartMatchClientWindow,STP,16,17,PARSED,MapTitle,"
+var string MapTitle;","
+var string MapTitle;",
+2764,UMenuStartMatchClientWindow,STP,17,20,PARSED,ScreenshotWindow,"
+
+// Map screenshot
+var UMenuScreenshotCW ScreenshotWindow;","
+
+                  
+var UMenuScreenshotCW ScreenshotWindow;",
+2764,UMenuStartMatchClientWindow,STP,20,21,PARSED,ScreenshotSize,"
+var float ScreenshotSize;","
+var float ScreenshotSize;",
+2764,UMenuStartMatchClientWindow,STP,21,24,PARSED,SummaryWindow,"
+
+// Map summary
+var UWindowDynamicTextArea SummaryWindow;","
+
+               
+var UWindowDynamicTextArea SummaryWindow;",
+2764,UMenuStartMatchClientWindow,STP,24,25,PARSED,MapDescriptionMissingText,"
+var localized string MapDescriptionMissingText;","
+var localized string MapDescriptionMissingText;",localized
+2764,UMenuStartMatchClientWindow,STP,25,26,PARSED,MapTitleMissingText,"
+var localized string MapTitleMissingText;","
+var localized string MapTitleMissingText;",localized
+2764,UMenuStartMatchClientWindow,Kizoky,1,3,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2764,UMenuStartMatchClientWindow,Kizoky,3,5,PARSED,Initialized|InGameChanged,"
+
+var bool Initialized, InGameChanged;","
+
+var bool Initialized, InGameChanged;",
+2764,UMenuStartMatchClientWindow,Kizoky,5,8,PARSED,GameCombo,"
+
+// Game Type
+var UWindowComboControl GameCombo;","
+
+            
+var UWindowComboControl GameCombo;",
+2764,UMenuStartMatchClientWindow,Kizoky,8,9,PARSED,GameTypeText,"
+var localized string GameTypeText;","
+var localized string GameTypeText;",localized
+2764,UMenuStartMatchClientWindow,Kizoky,9,10,PARSED,GameTypeHelp,"
+var localized string GameTypeHelp;","
+var localized string GameTypeHelp;",localized
+2764,UMenuStartMatchClientWindow,Kizoky,10,11,PARSED,Games,"
+var string Games[256];","
+var string Games[256];",
+2764,UMenuStartMatchClientWindow,Kizoky,11,12,PARSED,MaxGames,"
+var int MaxGames;","
+var int MaxGames;",
+2764,UMenuStartMatchClientWindow,Kizoky,12,15,PARSED,MapWindow,"
+
+// Map List
+var UMenuMapListCW MapWindow;","
+
+           
+var UMenuMapListCW MapWindow;",
+2764,UMenuStartMatchClientWindow,Kizoky,15,16,PARSED,MapWindowHeight,"
+var float MapWindowHeight;","
+var float MapWindowHeight;",
+2764,UMenuStartMatchClientWindow,Kizoky,16,17,PARSED,MapTitle,"
+var string MapTitle;","
+var string MapTitle;",
+2764,UMenuStartMatchClientWindow,Kizoky,17,20,PARSED,ScreenshotWindow,"
+
+// Map screenshot
+var UMenuScreenshotCW ScreenshotWindow;","
+
+                 
+var UMenuScreenshotCW ScreenshotWindow;",
+2764,UMenuStartMatchClientWindow,Kizoky,20,21,PARSED,ScreenshotSize,"
+var float ScreenshotSize;","
+var float ScreenshotSize;",
+2764,UMenuStartMatchClientWindow,Kizoky,21,24,PARSED,SummaryWindow,"
+
+// Map summary
+var UWindowDynamicTextArea SummaryWindow;","
+
+              
+var UWindowDynamicTextArea SummaryWindow;",
+2764,UMenuStartMatchClientWindow,Kizoky,24,25,PARSED,MapDescriptionMissingText,"
+var localized string MapDescriptionMissingText;","
+var localized string MapDescriptionMissingText;",localized
+2764,UMenuStartMatchClientWindow,Kizoky,25,26,PARSED,MapTitleMissingText,"
+var localized string MapTitleMissingText;","
+var localized string MapTitleMissingText;",localized
+2765,UMenuRosterCW,STP,2,4,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2765,UMenuRosterCW,STP,4,6,PARSED,Initialized,"
+
+var bool Initialized;","
+
+var bool Initialized;",
+2765,UMenuRosterCW,STP,6,7,PARSED,bUserChange,"
+var bool bUserChange;","
+var bool bUserChange;",
+2765,UMenuRosterCW,STP,7,10,PARSED,RosterRadioGroup,"
+
+// Roster mode radio buttons/group
+var UWindowRadioGroup RosterRadioGroup;","
+
+                                   
+var UWindowRadioGroup RosterRadioGroup;",
+2765,UMenuRosterCW,STP,10,11,PARSED,MapRosterRadio,"
+var UWindowRadioButton MapRosterRadio;","
+var UWindowRadioButton MapRosterRadio;",
+2765,UMenuRosterCW,STP,11,12,PARSED,MapRosterText,"
+var localized string MapRosterText;","
+var localized string MapRosterText;",localized
+2765,UMenuRosterCW,STP,12,13,PARSED,MapRosterHelp,"
+var localized string MapRosterHelp;","
+var localized string MapRosterHelp;",localized
+2765,UMenuRosterCW,STP,13,14,PARSED,PickRosterRadio,"
+var UWindowRadioButton PickRosterRadio;","
+var UWindowRadioButton PickRosterRadio;",
+2765,UMenuRosterCW,STP,14,15,PARSED,PickRosterText,"
+var localized string PickRosterText;","
+var localized string PickRosterText;",localized
+2765,UMenuRosterCW,STP,15,16,PARSED,PickRosterHelp,"
+var localized string PickRosterHelp;","
+var localized string PickRosterHelp;",localized
+2765,UMenuRosterCW,STP,16,19,PARSED,RosterLabel,"
+
+// Roster
+var UWindowLabelControl RosterLabel;","
+
+          
+var UWindowLabelControl RosterLabel;",
+2765,UMenuRosterCW,STP,19,20,PARSED,RosterText,"
+var localized string RosterText;","
+var localized string RosterText;",localized
+2765,UMenuRosterCW,STP,20,21,PARSED,RosterHelp,"
+var localized string RosterHelp;","
+var localized string RosterHelp;",localized
+2765,UMenuRosterCW,STP,21,22,PARSED,RosterCombo,"
+var UWindowComboControl RosterCombo;","
+var UWindowComboControl RosterCombo;",
+2765,UMenuRosterCW,STP,22,25,PARSED,RosterBanner,"
+
+// Roster Banner
+var UMenuTeamBannerWindow RosterBanner;","
+
+                 
+var UMenuTeamBannerWindow RosterBanner;",
+2765,UMenuRosterCW,STP,25,28,PARSED,RosterDescription,"
+
+// Roster Description
+var UWindowDynamicTextArea RosterDescription;","
+
+                      
+var UWindowDynamicTextArea RosterDescription;",
+2765,UMenuRosterCW,STP,28,30,PARSED,RadioWidth,"
+
+var float RadioWidth;","
+
+var float RadioWidth;",
+2765,UMenuRosterCW,STP,30,31,PARSED,RadioLeft,"
+var float RadioLeft;","
+var float RadioLeft;",
+2765,UMenuRosterCW,STP,31,32,PARSED,RadioHeight,"
+var float RadioHeight;","
+var float RadioHeight;",
+2765,UMenuRosterCW,STP,32,33,PARSED,ComboHeight,"
+var float ComboHeight;","
+var float ComboHeight;",
+2765,UMenuRosterCW,STP,33,34,PARSED,LabelHeight,"
+var float LabelHeight;","
+var float LabelHeight;",
+2765,UMenuRosterCW,Kizoky,2,4,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2765,UMenuRosterCW,Kizoky,4,6,PARSED,Initialized,"
+
+var bool Initialized;","
+
+var bool Initialized;",
+2765,UMenuRosterCW,Kizoky,6,7,PARSED,bUserChange,"
+var bool bUserChange;","
+var bool bUserChange;",
+2765,UMenuRosterCW,Kizoky,7,10,PARSED,RosterRadioGroup,"
+
+// Roster mode radio buttons/group
+var UWindowRadioGroup RosterRadioGroup;","
+
+                                  
+var UWindowRadioGroup RosterRadioGroup;",
+2765,UMenuRosterCW,Kizoky,10,11,PARSED,MapRosterRadio,"
+var UWindowRadioButton MapRosterRadio;","
+var UWindowRadioButton MapRosterRadio;",
+2765,UMenuRosterCW,Kizoky,11,12,PARSED,MapRosterText,"
+var localized string MapRosterText;","
+var localized string MapRosterText;",localized
+2765,UMenuRosterCW,Kizoky,12,13,PARSED,MapRosterHelp,"
+var localized string MapRosterHelp;","
+var localized string MapRosterHelp;",localized
+2765,UMenuRosterCW,Kizoky,13,14,PARSED,PickRosterRadio,"
+var UWindowRadioButton PickRosterRadio;","
+var UWindowRadioButton PickRosterRadio;",
+2765,UMenuRosterCW,Kizoky,14,15,PARSED,PickRosterText,"
+var localized string PickRosterText;","
+var localized string PickRosterText;",localized
+2765,UMenuRosterCW,Kizoky,15,16,PARSED,PickRosterHelp,"
+var localized string PickRosterHelp;","
+var localized string PickRosterHelp;",localized
+2765,UMenuRosterCW,Kizoky,16,19,PARSED,RosterLabel,"
+
+// Roster
+var UWindowLabelControl RosterLabel;","
+
+         
+var UWindowLabelControl RosterLabel;",
+2765,UMenuRosterCW,Kizoky,19,20,PARSED,RosterText,"
+var localized string RosterText;","
+var localized string RosterText;",localized
+2765,UMenuRosterCW,Kizoky,20,21,PARSED,RosterHelp,"
+var localized string RosterHelp;","
+var localized string RosterHelp;",localized
+2765,UMenuRosterCW,Kizoky,21,22,PARSED,RosterCombo,"
+var UWindowComboControl RosterCombo;","
+var UWindowComboControl RosterCombo;",
+2765,UMenuRosterCW,Kizoky,22,25,PARSED,RosterBanner,"
+
+// Roster Banner
+var UMenuTeamBannerWindow RosterBanner;","
+
+                
+var UMenuTeamBannerWindow RosterBanner;",
+2765,UMenuRosterCW,Kizoky,25,28,PARSED,RosterDescription,"
+
+// Roster Description
+var UWindowDynamicTextArea RosterDescription;","
+
+                     
+var UWindowDynamicTextArea RosterDescription;",
+2765,UMenuRosterCW,Kizoky,28,30,PARSED,RadioWidth,"
+
+var float RadioWidth;","
+
+var float RadioWidth;",
+2765,UMenuRosterCW,Kizoky,30,31,PARSED,RadioLeft,"
+var float RadioLeft;","
+var float RadioLeft;",
+2765,UMenuRosterCW,Kizoky,31,32,PARSED,RadioHeight,"
+var float RadioHeight;","
+var float RadioHeight;",
+2765,UMenuRosterCW,Kizoky,32,33,PARSED,ComboHeight,"
+var float ComboHeight;","
+var float ComboHeight;",
+2765,UMenuRosterCW,Kizoky,33,34,PARSED,LabelHeight,"
+var float LabelHeight;","
+var float LabelHeight;",
+2767,UMenuMutatorFrameCW,STP,1,3,PARSED,Frame,"
+
+var UWindowControlFrame Frame;","
+
+var UWindowControlFrame Frame;",
+2767,UMenuMutatorFrameCW,Kizoky,1,3,PARSED,Frame,"
+
+var UWindowControlFrame Frame;","
+
+var UWindowControlFrame Frame;",
+2768,UTServerSetupPage,STP,1,3,PARSED,GamePasswordEdit,"
+
+var UWindowEditControl GamePasswordEdit;","
+
+var UWindowEditControl GamePasswordEdit;",
+2768,UTServerSetupPage,STP,3,4,PARSED,GamePasswordText,"
+var localized string GamePasswordText;","
+var localized string GamePasswordText;",localized
+2768,UTServerSetupPage,STP,4,5,PARSED,GamePasswordHelp,"
+var localized string GamePasswordHelp;","
+var localized string GamePasswordHelp;",localized
+2768,UTServerSetupPage,STP,5,7,PARSED,AdminPasswordEdit,"
+
+var UWindowEditControl AdminPasswordEdit;","
+
+var UWindowEditControl AdminPasswordEdit;",
+2768,UTServerSetupPage,STP,7,8,PARSED,AdminPasswordText,"
+var localized string AdminPasswordText;","
+var localized string AdminPasswordText;",localized
+2768,UTServerSetupPage,STP,8,9,PARSED,AdminPasswordHelp,"
+var localized string AdminPasswordHelp;","
+var localized string AdminPasswordHelp;",localized
+2768,UTServerSetupPage,STP,9,11,PARSED,EnableWebserverCheck,"
+
+var UWindowCheckbox EnableWebserverCheck;","
+
+var UWindowCheckbox EnableWebserverCheck;",
+2768,UTServerSetupPage,STP,11,12,PARSED,EnableWebserverText,"
+var localized string EnableWebserverText;","
+var localized string EnableWebserverText;",localized
+2768,UTServerSetupPage,STP,12,13,PARSED,EnableWebserverHelp,"
+var localized string EnableWebserverHelp;","
+var localized string EnableWebserverHelp;",localized
+2768,UTServerSetupPage,STP,13,15,PARSED,WebAdminUsernameEdit,"
+
+var UWindowEditControl WebAdminUsernameEdit;","
+
+var UWindowEditControl WebAdminUsernameEdit;",
+2768,UTServerSetupPage,STP,15,16,PARSED,WebAdminUsernameText,"
+var localized string WebAdminUsernameText;","
+var localized string WebAdminUsernameText;",localized
+2768,UTServerSetupPage,STP,16,17,PARSED,WebAdminUsernameHelp,"
+var localized string WebAdminUsernameHelp;","
+var localized string WebAdminUsernameHelp;",localized
+2768,UTServerSetupPage,STP,17,19,PARSED,WebAdminPasswordEdit,"
+
+var UWindowEditControl WebAdminPasswordEdit;","
+
+var UWindowEditControl WebAdminPasswordEdit;",
+2768,UTServerSetupPage,STP,19,20,PARSED,WebAdminPasswordText,"
+var localized string WebAdminPasswordText;","
+var localized string WebAdminPasswordText;",localized
+2768,UTServerSetupPage,STP,20,21,PARSED,WebAdminPasswordHelp,"
+var localized string WebAdminPasswordHelp;","
+var localized string WebAdminPasswordHelp;",localized
+2768,UTServerSetupPage,STP,21,23,PARSED,ListenPortEdit,"
+
+var UWindowEditControl ListenPortEdit;","
+
+var UWindowEditControl ListenPortEdit;",
+2768,UTServerSetupPage,STP,23,24,PARSED,ListenPortText,"
+var localized string ListenPortText;","
+var localized string ListenPortText;",localized
+2768,UTServerSetupPage,STP,24,25,PARSED,ListenPortHelp,"
+var localized string ListenPortHelp;","
+var localized string ListenPortHelp;",localized
+2768,UTServerSetupPage,STP,25,27,PARSED,bInitialized,"
+
+var bool bInitialized;","
+
+var bool bInitialized;",
+2768,UTServerSetupPage,Kizoky,1,3,PARSED,GamePasswordEdit,"
+
+var UWindowEditControl GamePasswordEdit;","
+
+var UWindowEditControl GamePasswordEdit;",
+2768,UTServerSetupPage,Kizoky,3,4,PARSED,GamePasswordText,"
+var localized string GamePasswordText;","
+var localized string GamePasswordText;",localized
+2768,UTServerSetupPage,Kizoky,4,5,PARSED,GamePasswordHelp,"
+var localized string GamePasswordHelp;","
+var localized string GamePasswordHelp;",localized
+2768,UTServerSetupPage,Kizoky,5,7,PARSED,AdminPasswordEdit,"
+
+var UWindowEditControl AdminPasswordEdit;","
+
+var UWindowEditControl AdminPasswordEdit;",
+2768,UTServerSetupPage,Kizoky,7,8,PARSED,AdminPasswordText,"
+var localized string AdminPasswordText;","
+var localized string AdminPasswordText;",localized
+2768,UTServerSetupPage,Kizoky,8,9,PARSED,AdminPasswordHelp,"
+var localized string AdminPasswordHelp;","
+var localized string AdminPasswordHelp;",localized
+2768,UTServerSetupPage,Kizoky,9,11,PARSED,EnableWebserverCheck,"
+
+var UWindowCheckbox EnableWebserverCheck;","
+
+var UWindowCheckbox EnableWebserverCheck;",
+2768,UTServerSetupPage,Kizoky,11,12,PARSED,EnableWebserverText,"
+var localized string EnableWebserverText;","
+var localized string EnableWebserverText;",localized
+2768,UTServerSetupPage,Kizoky,12,13,PARSED,EnableWebserverHelp,"
+var localized string EnableWebserverHelp;","
+var localized string EnableWebserverHelp;",localized
+2768,UTServerSetupPage,Kizoky,13,15,PARSED,WebAdminUsernameEdit,"
+
+var UWindowEditControl WebAdminUsernameEdit;","
+
+var UWindowEditControl WebAdminUsernameEdit;",
+2768,UTServerSetupPage,Kizoky,15,16,PARSED,WebAdminUsernameText,"
+var localized string WebAdminUsernameText;","
+var localized string WebAdminUsernameText;",localized
+2768,UTServerSetupPage,Kizoky,16,17,PARSED,WebAdminUsernameHelp,"
+var localized string WebAdminUsernameHelp;","
+var localized string WebAdminUsernameHelp;",localized
+2768,UTServerSetupPage,Kizoky,17,19,PARSED,WebAdminPasswordEdit,"
+
+var UWindowEditControl WebAdminPasswordEdit;","
+
+var UWindowEditControl WebAdminPasswordEdit;",
+2768,UTServerSetupPage,Kizoky,19,20,PARSED,WebAdminPasswordText,"
+var localized string WebAdminPasswordText;","
+var localized string WebAdminPasswordText;",localized
+2768,UTServerSetupPage,Kizoky,20,21,PARSED,WebAdminPasswordHelp,"
+var localized string WebAdminPasswordHelp;","
+var localized string WebAdminPasswordHelp;",localized
+2768,UTServerSetupPage,Kizoky,21,23,PARSED,ListenPortEdit,"
+
+var UWindowEditControl ListenPortEdit;","
+
+var UWindowEditControl ListenPortEdit;",
+2768,UTServerSetupPage,Kizoky,23,24,PARSED,ListenPortText,"
+var localized string ListenPortText;","
+var localized string ListenPortText;",localized
+2768,UTServerSetupPage,Kizoky,24,25,PARSED,ListenPortHelp,"
+var localized string ListenPortHelp;","
+var localized string ListenPortHelp;",localized
+2768,UTServerSetupPage,Kizoky,25,27,PARSED,bInitialized,"
+
+var bool bInitialized;","
+
+var bool bInitialized;",
+2769,UMenuMapListCW,STP,1,3,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2769,UMenuMapListCW,STP,3,5,PARSED,Exclude,"
+
+var UMenuMapListExclude Exclude;","
+
+var UMenuMapListExclude Exclude;",
+2769,UMenuMapListCW,STP,5,6,PARSED,Include,"
+var UMenuMapListInclude Include;","
+var UMenuMapListInclude Include;",
+2769,UMenuMapListCW,STP,6,8,PARSED,FrameExclude,"
+
+var UMenuMapListFrameCW FrameExclude;","
+
+var UMenuMapListFrameCW FrameExclude;",
+2769,UMenuMapListCW,STP,8,9,PARSED,FrameInclude,"
+var UMenuMapListFrameCW FrameInclude;","
+var UMenuMapListFrameCW FrameInclude;",
+2769,UMenuMapListCW,STP,9,11,PARSED,ExcludeCaption,"
+
+var localized string ExcludeCaption;","
+
+var localized string ExcludeCaption;",localized
+2769,UMenuMapListCW,STP,11,12,PARSED,ExcludeHelp,"
+var localized string ExcludeHelp;","
+var localized string ExcludeHelp;",localized
+2769,UMenuMapListCW,STP,12,13,PARSED,IncludeCaption,"
+var localized string IncludeCaption;","
+var localized string IncludeCaption;",localized
+2769,UMenuMapListCW,STP,13,14,PARSED,IncludeHelp,"
+var localized string IncludeHelp;","
+var localized string IncludeHelp;",localized
+2769,UMenuMapListCW,STP,14,16,PARSED,MoveLeftText,"
+
+var string MoveLeftText;","
+
+var string MoveLeftText;",
+2769,UMenuMapListCW,STP,16,17,PARSED,MoveRightText,"
+var string MoveRightText;","
+var string MoveRightText;",
+2769,UMenuMapListCW,STP,17,19,PARSED,helparea,"
+
+var MenuWrappedTextControl		helparea;","
+
+var MenuWrappedTextControl		helparea;",
+2769,UMenuMapListCW,STP,26,28,PARSED,bChangingDefault,"
+
+var bool bChangingDefault;","
+
+var bool bChangingDefault;",
+2769,UMenuMapListCW,Kizoky,1,3,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2769,UMenuMapListCW,Kizoky,3,5,PARSED,Exclude,"
+
+var UMenuMapListExclude Exclude;","
+
+var UMenuMapListExclude Exclude;",
+2769,UMenuMapListCW,Kizoky,5,6,PARSED,Include,"
+var UMenuMapListInclude Include;","
+var UMenuMapListInclude Include;",
+2769,UMenuMapListCW,Kizoky,6,8,PARSED,FrameExclude,"
+
+var UMenuMapListFrameCW FrameExclude;","
+
+var UMenuMapListFrameCW FrameExclude;",
+2769,UMenuMapListCW,Kizoky,8,9,PARSED,FrameInclude,"
+var UMenuMapListFrameCW FrameInclude;","
+var UMenuMapListFrameCW FrameInclude;",
+2769,UMenuMapListCW,Kizoky,9,11,PARSED,ExcludeCaption,"
+
+var localized string ExcludeCaption;","
+
+var localized string ExcludeCaption;",localized
+2769,UMenuMapListCW,Kizoky,11,12,PARSED,ExcludeHelp,"
+var localized string ExcludeHelp;","
+var localized string ExcludeHelp;",localized
+2769,UMenuMapListCW,Kizoky,12,13,PARSED,IncludeCaption,"
+var localized string IncludeCaption;","
+var localized string IncludeCaption;",localized
+2769,UMenuMapListCW,Kizoky,13,14,PARSED,IncludeHelp,"
+var localized string IncludeHelp;","
+var localized string IncludeHelp;",localized
+2769,UMenuMapListCW,Kizoky,14,16,PARSED,MoveLeftText,"
+
+var string MoveLeftText;","
+
+var string MoveLeftText;",
+2769,UMenuMapListCW,Kizoky,16,17,PARSED,MoveRightText,"
+var string MoveRightText;","
+var string MoveRightText;",
+2769,UMenuMapListCW,Kizoky,17,19,PARSED,helparea,"
+
+var MenuWrappedTextControl		helparea;","
+
+var MenuWrappedTextControl		helparea;",
+2769,UMenuMapListCW,Kizoky,26,28,PARSED,bChangingDefault,"
+
+var bool bChangingDefault;","
+
+var bool bChangingDefault;",
+2772,UTSettingsCWindow,STP,1,9,PARSED,ReadyCheck,"
+
+// Tournament Mode - Max number of players must join before match will start
+//var UWindowCheckbox TourneyCheck;
+//var localized string TourneyText;
+//var localized string TourneyHelp;
+
+// Players Must Be Ready
+var UWindowCheckBox ReadyCheck;","
+
+                                                                             
+                                    
+                                    
+                                    
+
+                         
+var UWindowCheckBox ReadyCheck;",
+2772,UTSettingsCWindow,STP,9,10,PARSED,ReadyText,"
+var localized string ReadyText;","
+var localized string ReadyText;",localized
+2772,UTSettingsCWindow,STP,10,11,PARSED,ReadyHelp,"
+var localized string ReadyHelp;","
+var localized string ReadyHelp;",localized
+2772,UTSettingsCWindow,STP,11,14,PARSED,ForceRespawnCheck,"
+
+// Force Players to Respawn Automatically
+var UWindowCheckbox ForceRespawnCheck;","
+
+                                          
+var UWindowCheckbox ForceRespawnCheck;",
+2772,UTSettingsCWindow,STP,14,15,PARSED,ForceRespawnText,"
+var localized string ForceRespawnText;","
+var localized string ForceRespawnText;",localized
+2772,UTSettingsCWindow,STP,15,16,PARSED,ForceRespawnHelp,"
+var localized string ForceRespawnHelp;","
+var localized string ForceRespawnHelp;",localized
+2772,UTSettingsCWindow,STP,16,18,PARSED,MaxLivesText,"
+
+var localized string MaxLivesText;","
+
+var localized string MaxLivesText;",localized
+2772,UTSettingsCWindow,STP,18,19,PARSED,MaxLivesHelp,"
+var localized string MaxLivesHelp;","
+var localized string MaxLivesHelp;",localized
+2772,UTSettingsCWindow,Kizoky,1,9,PARSED,ReadyCheck,"
+
+// Tournament Mode - Max number of players must join before match will start
+//var UWindowCheckbox TourneyCheck;
+//var localized string TourneyText;
+//var localized string TourneyHelp;
+
+// Players Must Be Ready
+var UWindowCheckBox ReadyCheck;","
+
+                                                                            
+                                   
+                                   
+                                   
+
+                        
+var UWindowCheckBox ReadyCheck;",
+2772,UTSettingsCWindow,Kizoky,9,10,PARSED,ReadyText,"
+var localized string ReadyText;","
+var localized string ReadyText;",localized
+2772,UTSettingsCWindow,Kizoky,10,11,PARSED,ReadyHelp,"
+var localized string ReadyHelp;","
+var localized string ReadyHelp;",localized
+2772,UTSettingsCWindow,Kizoky,11,14,PARSED,ForceRespawnCheck,"
+
+// Force Players to Respawn Automatically
+var UWindowCheckbox ForceRespawnCheck;","
+
+                                         
+var UWindowCheckbox ForceRespawnCheck;",
+2772,UTSettingsCWindow,Kizoky,14,15,PARSED,ForceRespawnText,"
+var localized string ForceRespawnText;","
+var localized string ForceRespawnText;",localized
+2772,UTSettingsCWindow,Kizoky,15,16,PARSED,ForceRespawnHelp,"
+var localized string ForceRespawnHelp;","
+var localized string ForceRespawnHelp;",localized
+2772,UTSettingsCWindow,Kizoky,16,18,PARSED,MaxLivesText,"
+
+var localized string MaxLivesText;","
+
+var localized string MaxLivesText;",localized
+2772,UTSettingsCWindow,Kizoky,18,19,PARSED,MaxLivesHelp,"
+var localized string MaxLivesHelp;","
+var localized string MaxLivesHelp;",localized
+2773,UTTeamSettingsCWindow,STP,1,14,PARSED,BalancePlayersCheck,"
+
+// Team Score
+//var UWindowEditControl TeamScoreEdit;
+//var localized string TeamScoreText;
+//var localized string TeamScoreHelp;
+
+// Max Teams
+//var UWindowEditControl MaxTeamsEdit;
+//var localized string MaxTeamsText;
+//var localized string MaxTeamsHelp;
+
+// PlayersBalanceTeams
+var UWindowCheckbox BalancePlayersCheck;","
+
+              
+                                        
+                                      
+                                      
+
+             
+                                       
+                                     
+                                     
+
+                       
+var UWindowCheckbox BalancePlayersCheck;",
+2773,UTTeamSettingsCWindow,STP,14,15,PARSED,BalancePlayersText,"
+var localized string BalancePlayersText;","
+var localized string BalancePlayersText;",localized
+2773,UTTeamSettingsCWindow,STP,15,16,PARSED,BalancePlayersHelp,"
+var localized string BalancePlayersHelp;","
+var localized string BalancePlayersHelp;",localized
+2773,UTTeamSettingsCWindow,STP,16,21,PARSED,FFSlider,"
+
+//var int MaxAllowedTeams;
+
+// Friendly Fire Scale
+var UWindowHSliderControl FFSlider;","
+
+                           
+
+                       
+var UWindowHSliderControl FFSlider;",
+2773,UTTeamSettingsCWindow,STP,21,22,PARSED,FFText,"
+var localized string FFText;","
+var localized string FFText;",localized
+2773,UTTeamSettingsCWindow,STP,22,23,PARSED,FFHelp,"
+var localized string FFHelp;","
+var localized string FFHelp;",localized
+2773,UTTeamSettingsCWindow,Kizoky,1,14,PARSED,BalancePlayersCheck,"
+
+// Team Score
+//var UWindowEditControl TeamScoreEdit;
+//var localized string TeamScoreText;
+//var localized string TeamScoreHelp;
+
+// Max Teams
+//var UWindowEditControl MaxTeamsEdit;
+//var localized string MaxTeamsText;
+//var localized string MaxTeamsHelp;
+
+// PlayersBalanceTeams
+var UWindowCheckbox BalancePlayersCheck;","
+
+             
+                                       
+                                     
+                                     
+
+            
+                                      
+                                    
+                                    
+
+                      
+var UWindowCheckbox BalancePlayersCheck;",
+2773,UTTeamSettingsCWindow,Kizoky,14,15,PARSED,BalancePlayersText,"
+var localized string BalancePlayersText;","
+var localized string BalancePlayersText;",localized
+2773,UTTeamSettingsCWindow,Kizoky,15,16,PARSED,BalancePlayersHelp,"
+var localized string BalancePlayersHelp;","
+var localized string BalancePlayersHelp;",localized
+2773,UTTeamSettingsCWindow,Kizoky,16,21,PARSED,FFSlider,"
+
+//var int MaxAllowedTeams;
+
+// Friendly Fire Scale
+var UWindowHSliderControl FFSlider;","
+
+                          
+
+                      
+var UWindowHSliderControl FFSlider;",
+2773,UTTeamSettingsCWindow,Kizoky,21,22,PARSED,FFText,"
+var localized string FFText;","
+var localized string FFText;",localized
+2773,UTTeamSettingsCWindow,Kizoky,22,23,PARSED,FFHelp,"
+var localized string FFHelp;","
+var localized string FFHelp;",localized
+2774,UTTDMSettingsCWindow,STP,3,6,PARSED,MaxLivesEdit,"
+
+// Max Lives
+var UWindowEditControl MaxLivesEdit;","
+
+             
+var UWindowEditControl MaxLivesEdit;",
+2774,UTTDMSettingsCWindow,Kizoky,3,6,PARSED,MaxLivesEdit,"
+
+// Max Lives
+var UWindowEditControl MaxLivesEdit;","
+
+            
+var UWindowEditControl MaxLivesEdit;",
+2775,UMenuMutatorCW,STP,1,3,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2775,UMenuMutatorCW,STP,3,5,PARSED,Exclude,"
+
+var UMenuMutatorExclude Exclude;","
+
+var UMenuMutatorExclude Exclude;",
+2775,UMenuMutatorCW,STP,5,6,PARSED,Include,"
+var UMenuMutatorInclude Include;","
+var UMenuMutatorInclude Include;",
+2775,UMenuMutatorCW,STP,6,8,PARSED,ExcludeCaption,"
+
+var localized string ExcludeCaption;","
+
+var localized string ExcludeCaption;",localized
+2775,UMenuMutatorCW,STP,8,9,PARSED,ExcludeHelp,"
+var localized string ExcludeHelp;","
+var localized string ExcludeHelp;",localized
+2775,UMenuMutatorCW,STP,9,10,PARSED,IncludeCaption,"
+var localized string IncludeCaption;","
+var localized string IncludeCaption;",localized
+2775,UMenuMutatorCW,STP,10,11,PARSED,IncludeHelp,"
+var localized string IncludeHelp;","
+var localized string IncludeHelp;",localized
+2775,UMenuMutatorCW,STP,11,13,PARSED,KeepCheck,"
+
+var UWindowCheckbox KeepCheck;","
+
+var UWindowCheckbox KeepCheck;",
+2775,UMenuMutatorCW,STP,13,14,PARSED,KeepText,"
+var localized string KeepText;","
+var localized string KeepText;",localized
+2775,UMenuMutatorCW,STP,14,15,PARSED,KeepHelp,"
+var localized string KeepHelp;","
+var localized string KeepHelp;",localized
+2775,UMenuMutatorCW,STP,15,17,PARSED,FrameExclude,"
+
+var UMenuMutatorFrameCW FrameExclude;","
+
+var UMenuMutatorFrameCW FrameExclude;",
+2775,UMenuMutatorCW,STP,17,18,PARSED,FrameInclude,"
+var UMenuMutatorFrameCW FrameInclude;","
+var UMenuMutatorFrameCW FrameInclude;",
+2775,UMenuMutatorCW,STP,18,20,PARSED,ListTitleY,"
+
+var float ListTitleY;","
+
+var float ListTitleY;",
+2775,UMenuMutatorCW,STP,20,21,PARSED,ListHeight,"
+var float ListHeight;","
+var float ListHeight;",
+2775,UMenuMutatorCW,STP,21,22,PARSED,ListWidth,"
+var float ListWidth;","
+var float ListWidth;",
+2775,UMenuMutatorCW,STP,22,24,PARSED,MutatorBaseClass,"
+
+var string MutatorBaseClass;","
+
+var string MutatorBaseClass;",
+2775,UMenuMutatorCW,STP,24,26,PARSED,MoveLeftText,"
+
+var string MoveLeftText;","
+
+var string MoveLeftText;",
+2775,UMenuMutatorCW,STP,26,27,PARSED,MoveRightText,"
+var string MoveRightText;","
+var string MoveRightText;",
+2775,UMenuMutatorCW,STP,27,30,PARSED,DescWindow,"
+
+// Mutator description
+var UWindowDynamicTextArea DescWindow;","
+
+                       
+var UWindowDynamicTextArea DescWindow;",
+2775,UMenuMutatorCW,STP,30,31,PARSED,DescAreaHeight,"
+var const float DescAreaHeight;","
+var const float DescAreaHeight;",const
+2775,UMenuMutatorCW,STP,31,32,PARSED,DescAreaTop,"
+var float DescAreaTop;","
+var float DescAreaTop;",
+2775,UMenuMutatorCW,Kizoky,1,3,PARSED,BotmatchParent,"
+
+var UMenuBotmatchClientWindow BotmatchParent;","
+
+var UMenuBotmatchClientWindow BotmatchParent;",
+2775,UMenuMutatorCW,Kizoky,3,5,PARSED,Exclude,"
+
+var UMenuMutatorExclude Exclude;","
+
+var UMenuMutatorExclude Exclude;",
+2775,UMenuMutatorCW,Kizoky,5,6,PARSED,Include,"
+var UMenuMutatorInclude Include;","
+var UMenuMutatorInclude Include;",
+2775,UMenuMutatorCW,Kizoky,6,8,PARSED,ExcludeCaption,"
+
+var localized string ExcludeCaption;","
+
+var localized string ExcludeCaption;",localized
+2775,UMenuMutatorCW,Kizoky,8,9,PARSED,ExcludeHelp,"
+var localized string ExcludeHelp;","
+var localized string ExcludeHelp;",localized
+2775,UMenuMutatorCW,Kizoky,9,10,PARSED,IncludeCaption,"
+var localized string IncludeCaption;","
+var localized string IncludeCaption;",localized
+2775,UMenuMutatorCW,Kizoky,10,11,PARSED,IncludeHelp,"
+var localized string IncludeHelp;","
+var localized string IncludeHelp;",localized
+2775,UMenuMutatorCW,Kizoky,11,13,PARSED,KeepCheck,"
+
+var UWindowCheckbox KeepCheck;","
+
+var UWindowCheckbox KeepCheck;",
+2775,UMenuMutatorCW,Kizoky,13,14,PARSED,KeepText,"
+var localized string KeepText;","
+var localized string KeepText;",localized
+2775,UMenuMutatorCW,Kizoky,14,15,PARSED,KeepHelp,"
+var localized string KeepHelp;","
+var localized string KeepHelp;",localized
+2775,UMenuMutatorCW,Kizoky,15,17,PARSED,FrameExclude,"
+
+var UMenuMutatorFrameCW FrameExclude;","
+
+var UMenuMutatorFrameCW FrameExclude;",
+2775,UMenuMutatorCW,Kizoky,17,18,PARSED,FrameInclude,"
+var UMenuMutatorFrameCW FrameInclude;","
+var UMenuMutatorFrameCW FrameInclude;",
+2775,UMenuMutatorCW,Kizoky,18,20,PARSED,ListTitleY,"
+
+var float ListTitleY;","
+
+var float ListTitleY;",
+2775,UMenuMutatorCW,Kizoky,20,21,PARSED,ListHeight,"
+var float ListHeight;","
+var float ListHeight;",
+2775,UMenuMutatorCW,Kizoky,21,22,PARSED,ListWidth,"
+var float ListWidth;","
+var float ListWidth;",
+2775,UMenuMutatorCW,Kizoky,22,24,PARSED,MutatorBaseClass,"
+
+var string MutatorBaseClass;","
+
+var string MutatorBaseClass;",
+2775,UMenuMutatorCW,Kizoky,24,26,PARSED,MoveLeftText,"
+
+var string MoveLeftText;","
+
+var string MoveLeftText;",
+2775,UMenuMutatorCW,Kizoky,26,27,PARSED,MoveRightText,"
+var string MoveRightText;","
+var string MoveRightText;",
+2775,UMenuMutatorCW,Kizoky,27,30,PARSED,DescWindow,"
+
+// Mutator description
+var UWindowDynamicTextArea DescWindow;","
+
+                      
+var UWindowDynamicTextArea DescWindow;",
+2775,UMenuMutatorCW,Kizoky,30,31,PARSED,DescAreaHeight,"
+var const float DescAreaHeight;","
+var const float DescAreaHeight;",const
+2775,UMenuMutatorCW,Kizoky,31,32,PARSED,DescAreaTop,"
+var float DescAreaTop;","
+var float DescAreaTop;",
+2777,UTDMSettingsCWindow,STP,3,6,PARSED,MaxLivesEdit,"
+
+// Max Lives
+var UWindowEditControl MaxLivesEdit;","
+
+             
+var UWindowEditControl MaxLivesEdit;",
+2777,UTDMSettingsCWindow,Kizoky,3,6,PARSED,MaxLivesEdit,"
+
+// Max Lives
+var UWindowEditControl MaxLivesEdit;","
+
+            
+var UWindowEditControl MaxLivesEdit;",
+2780,UMenuMapListFrameCW,STP,1,3,PARSED,Frame,"
+
+var UWindowControlFrame Frame;","
+
+var UWindowControlFrame Frame;",
+2780,UMenuMapListFrameCW,Kizoky,1,3,PARSED,Frame,"
+
+var UWindowControlFrame Frame;","
+
+var UWindowControlFrame Frame;",
+2782,ngWorldSecretClient,STP,1,4,PARSED,ExplainArea,"
+
+// Description Labels
+var MenuWrappedTextControl ExplainArea;","
+
+                      
+var MenuWrappedTextControl ExplainArea;",
+2782,ngWorldSecretClient,STP,4,5,PARSED,ExplainText,"
+var localized string ExplainText;","
+var localized string ExplainText;",localized
+2782,ngWorldSecretClient,STP,5,6,PARSED,ExplainAreaHeight,"
+var float ExplainAreaHeight;","
+var float ExplainAreaHeight;",
+2782,ngWorldSecretClient,STP,6,9,PARSED,PassEdit,"
+
+// Secret Combo
+var UWindowEditControl PassEdit;","
+
+                
+var UWindowEditControl PassEdit;",
+2782,ngWorldSecretClient,STP,9,10,PARSED,PassText,"
+var localized string PassText;","
+var localized string PassText;",localized
+2782,ngWorldSecretClient,STP,10,12,PARSED,OKButton,"
+
+var UWindowSmallButton OKButton;","
+
+var UWindowSmallButton OKButton;",
+2782,ngWorldSecretClient,STP,12,13,PARSED,OKText,"
+var localized string OKText;","
+var localized string OKText;",localized
+2782,ngWorldSecretClient,STP,13,15,PARSED,ControlHeight,"
+
+var float ControlHeight;","
+
+var float ControlHeight;",
+2782,ngWorldSecretClient,STP,15,16,PARSED,ControlOffset,"
+var float ControlOffset;","
+var float ControlOffset;",
+2782,ngWorldSecretClient,STP,16,18,PARSED,ControlColor,"
+
+var Color ControlColor;","
+
+var Color ControlColor;",
+2782,ngWorldSecretClient,Kizoky,1,4,PARSED,ExplainArea,"
+
+// Description Labels
+var MenuWrappedTextControl ExplainArea;","
+
+                     
+var MenuWrappedTextControl ExplainArea;",
+2782,ngWorldSecretClient,Kizoky,4,5,PARSED,ExplainText,"
+var localized string ExplainText;","
+var localized string ExplainText;",localized
+2782,ngWorldSecretClient,Kizoky,5,6,PARSED,ExplainAreaHeight,"
+var float ExplainAreaHeight;","
+var float ExplainAreaHeight;",
+2782,ngWorldSecretClient,Kizoky,6,9,PARSED,PassEdit,"
+
+// Secret Combo
+var UWindowEditControl PassEdit;","
+
+               
+var UWindowEditControl PassEdit;",
+2782,ngWorldSecretClient,Kizoky,9,10,PARSED,PassText,"
+var localized string PassText;","
+var localized string PassText;",localized
+2782,ngWorldSecretClient,Kizoky,10,12,PARSED,OKButton,"
+
+var UWindowSmallButton OKButton;","
+
+var UWindowSmallButton OKButton;",
+2782,ngWorldSecretClient,Kizoky,12,13,PARSED,OKText,"
+var localized string OKText;","
+var localized string OKText;",localized
+2782,ngWorldSecretClient,Kizoky,13,15,PARSED,ControlHeight,"
+
+var float ControlHeight;","
+
+var float ControlHeight;",
+2782,ngWorldSecretClient,Kizoky,15,16,PARSED,ControlOffset,"
+var float ControlOffset;","
+var float ControlOffset;",
+2782,ngWorldSecretClient,Kizoky,16,18,PARSED,ControlColor,"
+
+var Color ControlColor;","
+
+var Color ControlColor;",
+2783,UTMenuBotmatchCW,STP,1,3,PARSED,StartTab,"
+
+var UWindowPageControlPage StartTab;","
+
+var UWindowPageControlPage StartTab;",
+2783,UTMenuBotmatchCW,Kizoky,1,3,PARSED,StartTab,"
+
+var UWindowPageControlPage StartTab;","
+
+var UWindowPageControlPage StartTab;",

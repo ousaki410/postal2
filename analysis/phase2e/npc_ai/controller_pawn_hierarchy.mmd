@@ -1,0 +1,10 @@
+%% Controller/Pawn hierarchy; edges are class_inheritance records.
+graph TD
+    AIController["AIController"] --> ScriptedController["ScriptedController"]
+    Controller["Controller"] --> AIController["AIController"]
+    Controller["Controller"] --> PlayerController["PlayerController"]
+    Pawn["Pawn"] --> FPSPawn["FPSPawn"]
+    PersonController["PersonController"] --> BystanderController["BystanderController"]
+    PersonController["PersonController"] --> PoliceController["PoliceController"]
+    PlayerController["PlayerController"] --> FPSPlayer["FPSPlayer"]
+    ScriptedController["ScriptedController"] --> FPSController["FPSController"]

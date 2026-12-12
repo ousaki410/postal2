@@ -1,0 +1,3103 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+1379,InventorySpot,STP,10,12,PARSED,markedItem,"
+
+var Pickup markedItem;","
+
+var Pickup markedItem;",
+1379,InventorySpot,Kizoky,10,12,PARSED,markedItem,"
+
+var Pickup markedItem;","
+
+var Pickup markedItem;",
+1381,FileLog,STP,9,12,PARSED,LogAr,"
+
+// Internal
+var INT LogAr;","
+
+            
+var INT LogAr;",
+1381,FileLog,STP,12,15,PARSED,LogFileName," // FArchive*
+
+// File Names
+var string LogFileName;","              
+
+              
+var string LogFileName;",
+1381,FileLog,Kizoky,9,12,PARSED,LogAr,"
+
+// Internal
+var INT LogAr;","
+
+           
+var INT LogAr;",
+1381,FileLog,Kizoky,12,15,PARSED,LogFileName," // FArchive*
+
+// File Names
+var string LogFileName;","             
+
+             
+var string LogFileName;",
+1382,StaticMeshActor,STP,9,14,PARSED,MyDamageType,"
+
+// RWS Change 01/23/03	Added ability to allow static mesh actors to hurt pawns
+// Because it works with Bump, this doesn't work great, but it basically imparts this much damage
+// each time you bump it
+var()	class<damageType>	MyDamageType;","
+
+                                                                               
+                                                                                                  
+                         
+var()	class<damageType>	MyDamageType;",
+1382,StaticMeshActor,STP,14,15,PARSED,DamagePerHit,"	// Damage delivered
+var()	float				DamagePerHit;","	                    
+var()	float				DamagePerHit;",
+1382,StaticMeshActor,STP,15,16,PARSED,ThrowStrength,"
+var()	float				ThrowStrength;","
+var()	float				ThrowStrength;",
+1382,StaticMeshActor,Kizoky,10,15,PARSED,MyDamageType,"
+	
+// RWS Change 01/23/03	Added ability to allow static mesh actors to hurt pawns
+// Because it works with Bump, this doesn't work great, but it basically imparts this much damage
+// each time you bump it
+var()	class<damageType>	MyDamageType;","
+	
+                                                                              
+                                                                                                 
+                        
+var()	class<damageType>	MyDamageType;",
+1382,StaticMeshActor,Kizoky,15,16,PARSED,DamagePerHit,"	// Damage delivered
+var()	float				DamagePerHit;","	                   
+var()	float				DamagePerHit;",
+1382,StaticMeshActor,Kizoky,16,17,PARSED,ThrowStrength,"
+var()	float				ThrowStrength;","
+var()	float				ThrowStrength;",
+1383,FluidSurfaceInfo,STP,5,11,PARSED,FluidGridType,"
+
+var () enum EFluidGridType
+{
+	FGT_Square,
+	FGT_Hexagonal
+} FluidGridType;","
+
+var () enum EFluidGridType
+{
+	FGT_Square,
+	FGT_Hexagonal
+} FluidGridType;",
+1383,FluidSurfaceInfo,STP,11,13,PARSED,FluidGridSpacing,"
+
+var () float						FluidGridSpacing;","
+
+var () float						FluidGridSpacing;",
+1383,FluidSurfaceInfo,STP,13,14,PARSED,FluidXSize," // distance between grid points
+var () int							FluidXSize;","                                 
+var () int							FluidXSize;",
+1383,FluidSurfaceInfo,STP,14,15,PARSED,FluidYSize," // num vertices in X direction
+var () int							FluidYSize;","                                
+var () int							FluidYSize;",
+1383,FluidSurfaceInfo,STP,15,17,PARSED,FluidHeightScale," // num vertices in Y direction
+
+var () float						FluidHeightScale;","                                
+
+var () float						FluidHeightScale;",
+1383,FluidSurfaceInfo,STP,17,19,PARSED,FluidSpeed," // vertical scale factor
+
+var () float						FluidSpeed;","                          
+
+var () float						FluidSpeed;",
+1383,FluidSurfaceInfo,STP,19,20,PARSED,FluidDamping," // wave speed
+var () float						FluidDamping;","               
+var () float						FluidDamping;",
+1383,FluidSurfaceInfo,STP,20,22,PARSED,FluidNoiseFrequency," // between 0 and 1
+
+var () float						FluidNoiseFrequency;","                    
+
+var () float						FluidNoiseFrequency;",
+1383,FluidSurfaceInfo,STP,22,23,PARSED,FluidNoiseStrength,"
+var () range						FluidNoiseStrength;","
+var () range						FluidNoiseStrength;",
+1383,FluidSurfaceInfo,STP,23,25,PARSED,TestRipple,"
+
+var () bool							TestRipple;","
+
+var () bool							TestRipple;",
+1383,FluidSurfaceInfo,STP,25,26,PARSED,TestRippleSpeed,"
+var () float						TestRippleSpeed;","
+var () float						TestRippleSpeed;",
+1383,FluidSurfaceInfo,STP,26,27,PARSED,TestRippleStrength,"
+var () float						TestRippleStrength;","
+var () float						TestRippleStrength;",
+1383,FluidSurfaceInfo,STP,27,28,PARSED,TestRippleRadius,"
+var () float						TestRippleRadius;","
+var () float						TestRippleRadius;",
+1383,FluidSurfaceInfo,STP,28,30,PARSED,UTiles,"
+
+var () float						UTiles;","
+
+var () float						UTiles;",
+1383,FluidSurfaceInfo,STP,30,31,PARSED,UOffset,"
+var () float						UOffset;","
+var () float						UOffset;",
+1383,FluidSurfaceInfo,STP,31,32,PARSED,VTiles,"
+var	() float						VTiles;","
+var	() float						VTiles;",
+1383,FluidSurfaceInfo,STP,32,33,PARSED,VOffset,"
+var () float						VOffset;","
+var () float						VOffset;",
+1383,FluidSurfaceInfo,STP,33,34,PARSED,AlphaCurveScale,"
+var () float						AlphaCurveScale;","
+var () float						AlphaCurveScale;",
+1383,FluidSurfaceInfo,STP,34,35,PARSED,AlphaHeightScale,"
+var () float						AlphaHeightScale;","
+var () float						AlphaHeightScale;",
+1383,FluidSurfaceInfo,STP,35,36,PARSED,AlphaMax,"
+var () byte 						AlphaMax;","
+var () byte 						AlphaMax;",
+1383,FluidSurfaceInfo,STP,36,39,PARSED,ShootStrength,"
+
+// How hard to ripple water when shot
+var () float						ShootStrength;","
+
+                                      
+var () float						ShootStrength;",
+1383,FluidSurfaceInfo,STP,39,42,PARSED,RippleVelocityFactor,"
+
+// How much to ripple the water when interacting with actors
+var () float						RippleVelocityFactor;","
+
+                                                             
+var () float						RippleVelocityFactor;",
+1383,FluidSurfaceInfo,STP,42,43,PARSED,TouchStrength,"
+var () float						TouchStrength;","
+var () float						TouchStrength;",
+1383,FluidSurfaceInfo,STP,43,46,PARSED,ShootEffect,"
+
+// Effect spawned when water surface it shot or touched by an actor
+var () class<Effects>				ShootEffect;","
+
+                                                                    
+var () class<Effects>				ShootEffect;",
+1383,FluidSurfaceInfo,STP,46,47,PARSED,OrientShootEffect,"
+var () bool							OrientShootEffect;","
+var () bool							OrientShootEffect;",
+1383,FluidSurfaceInfo,STP,47,49,PARSED,TouchEffect,"
+
+var () class<Effects>				TouchEffect;","
+
+var () class<Effects>				TouchEffect;",
+1383,FluidSurfaceInfo,STP,49,50,PARSED,OrientTouchEffect,"
+var () bool							OrientTouchEffect;","
+var () bool							OrientTouchEffect;",
+1383,FluidSurfaceInfo,STP,50,53,PARSED,ClampBitmap,"
+
+// Bitmap indicating which water verts are 'clamped' ie. dont move
+var const array<int>				ClampBitmap;","
+
+                                                                   
+var const array<int>				ClampBitmap;",const
+1383,FluidSurfaceInfo,STP,53,56,PARSED,ClampTerrain,"
+
+// Terrain used for auto-clamping water verts if below terrain level.
+var () edfindable TerrainInfo		ClampTerrain;","
+
+                                                                      
+var () edfindable TerrainInfo		ClampTerrain;",edfindable
+1383,FluidSurfaceInfo,STP,56,58,PARSED,bShowBoundingBox,"
+
+var () bool							bShowBoundingBox;","
+
+var () bool							bShowBoundingBox;",
+1383,FluidSurfaceInfo,STP,58,61,PARSED,WarmUpTime,"
+
+// Amount of time to simulate during postload before water is first displayed
+var () float						WarmUpTime;","
+
+                                                                              
+var () float						WarmUpTime;",
+1383,FluidSurfaceInfo,STP,61,64,PARSED,UpdateRate,"
+
+// Rate at which fluid sim will be updated (default 30Hz)
+var () float						UpdateRate;","
+
+                                                          
+var () float						UpdateRate;",
+1383,FluidSurfaceInfo,STP,64,67,PARSED,Verts0,"
+
+// Sim storage
+var transient const array<float>	Verts0;","
+
+               
+var transient const array<float>	Verts0;",transient const
+1383,FluidSurfaceInfo,STP,67,68,PARSED,Verts1,"
+var transient const array<float>	Verts1;","
+var transient const array<float>	Verts1;",transient const
+1383,FluidSurfaceInfo,STP,68,69,PARSED,VertAlpha,"
+var transient const array<byte>		VertAlpha;","
+var transient const array<byte>		VertAlpha;",transient const
+1383,FluidSurfaceInfo,STP,69,71,PARSED,LatestVerts,"
+
+var transient const int				LatestVerts;","
+
+var transient const int				LatestVerts;",transient const
+1383,FluidSurfaceInfo,STP,71,73,PARSED,FluidBoundingBox,"
+
+var transient const box				FluidBoundingBox;","
+
+var transient const box				FluidBoundingBox;",transient const
+1383,FluidSurfaceInfo,STP,73,74,PARSED,FluidOrigin,"	// Current world-space AABB
+var transient const vector			FluidOrigin;","	                            
+var transient const vector			FluidOrigin;",transient const
+1383,FluidSurfaceInfo,STP,74,76,PARSED,TimeRollover,"		// Current bottom-left corner
+
+var transient const float			TimeRollover;","		                              
+
+var transient const float			TimeRollover;",transient const
+1383,FluidSurfaceInfo,STP,76,79,PARSED,TestRippleAng,"
+//var transient const float			AverageTimeStep;
+//var transient const int  			StepCount;
+var transient const float			TestRippleAng;","
+                                               
+                                         
+var transient const float			TestRippleAng;",transient const
+1383,FluidSurfaceInfo,STP,79,81,PARSED,Primitive,"
+
+var transient const FluidSurfacePrimitive			Primitive;","
+
+var transient const FluidSurfacePrimitive			Primitive;",transient const
+1383,FluidSurfaceInfo,STP,81,82,PARSED,Oscillators,"
+var transient const array<FluidSurfaceOscillator>	Oscillators;","
+var transient const array<FluidSurfaceOscillator>	Oscillators;",transient const
+1383,FluidSurfaceInfo,STP,82,83,PARSED,bHasWarmedUp,"
+var transient const bool			bHasWarmedUp;","
+var transient const bool			bHasWarmedUp;",transient const
+1383,FluidSurfaceInfo,Kizoky,13,15,PARSED,FluidGridSpacing,"
+
+var () float						FluidGridSpacing;","
+
+var () float						FluidGridSpacing;",
+1383,FluidSurfaceInfo,Kizoky,15,16,PARSED,FluidXSize," // distance between grid points
+var () int							FluidXSize;","                                
+var () int							FluidXSize;",
+1383,FluidSurfaceInfo,Kizoky,16,17,PARSED,FluidYSize," // num vertices in X direction
+var () int							FluidYSize;","                               
+var () int							FluidYSize;",
+1383,FluidSurfaceInfo,Kizoky,17,19,PARSED,FluidHeightScale," // num vertices in Y direction
+
+var () float						FluidHeightScale;","                               
+
+var () float						FluidHeightScale;",
+1383,FluidSurfaceInfo,Kizoky,19,21,PARSED,FluidSpeed," // vertical scale factor
+
+var () float						FluidSpeed;","                         
+
+var () float						FluidSpeed;",
+1383,FluidSurfaceInfo,Kizoky,21,22,PARSED,FluidDamping," // wave speed
+var () float						FluidDamping;","              
+var () float						FluidDamping;",
+1383,FluidSurfaceInfo,Kizoky,22,24,PARSED,FluidNoiseFrequency," // between 0 and 1
+
+var () float						FluidNoiseFrequency;","                   
+
+var () float						FluidNoiseFrequency;",
+1383,FluidSurfaceInfo,Kizoky,24,25,PARSED,FluidNoiseStrength,"
+var () range						FluidNoiseStrength;","
+var () range						FluidNoiseStrength;",
+1383,FluidSurfaceInfo,Kizoky,25,27,PARSED,TestRipple,"
+
+var () bool							TestRipple;","
+
+var () bool							TestRipple;",
+1383,FluidSurfaceInfo,Kizoky,27,28,PARSED,TestRippleSpeed,"
+var () float						TestRippleSpeed;","
+var () float						TestRippleSpeed;",
+1383,FluidSurfaceInfo,Kizoky,28,29,PARSED,TestRippleStrength,"
+var () float						TestRippleStrength;","
+var () float						TestRippleStrength;",
+1383,FluidSurfaceInfo,Kizoky,29,30,PARSED,TestRippleRadius,"
+var () float						TestRippleRadius;","
+var () float						TestRippleRadius;",
+1383,FluidSurfaceInfo,Kizoky,30,32,PARSED,UTiles,"
+
+var () float						UTiles;","
+
+var () float						UTiles;",
+1383,FluidSurfaceInfo,Kizoky,32,33,PARSED,UOffset,"
+var () float						UOffset;","
+var () float						UOffset;",
+1383,FluidSurfaceInfo,Kizoky,33,34,PARSED,VTiles,"
+var	() float						VTiles;","
+var	() float						VTiles;",
+1383,FluidSurfaceInfo,Kizoky,34,35,PARSED,VOffset,"
+var () float						VOffset;","
+var () float						VOffset;",
+1383,FluidSurfaceInfo,Kizoky,35,36,PARSED,AlphaCurveScale,"
+var () float						AlphaCurveScale;","
+var () float						AlphaCurveScale;",
+1383,FluidSurfaceInfo,Kizoky,36,37,PARSED,AlphaHeightScale,"
+var () float						AlphaHeightScale;","
+var () float						AlphaHeightScale;",
+1383,FluidSurfaceInfo,Kizoky,37,38,PARSED,AlphaMax,"
+var () byte 						AlphaMax;","
+var () byte 						AlphaMax;",
+1383,FluidSurfaceInfo,Kizoky,38,41,PARSED,ShootStrength,"
+
+// How hard to ripple water when shot
+var () float						ShootStrength;","
+
+                                     
+var () float						ShootStrength;",
+1383,FluidSurfaceInfo,Kizoky,41,44,PARSED,RippleVelocityFactor,"
+
+// How much to ripple the water when interacting with actors
+var () float						RippleVelocityFactor;","
+
+                                                            
+var () float						RippleVelocityFactor;",
+1383,FluidSurfaceInfo,Kizoky,44,45,PARSED,TouchStrength,"
+var () float						TouchStrength;","
+var () float						TouchStrength;",
+1383,FluidSurfaceInfo,Kizoky,45,48,PARSED,ShootEffect,"
+
+// Effect spawned when water surface it shot or touched by an actor
+var () class<Effects>				ShootEffect;","
+
+                                                                   
+var () class<Effects>				ShootEffect;",
+1383,FluidSurfaceInfo,Kizoky,48,49,PARSED,OrientShootEffect,"
+var () bool							OrientShootEffect;","
+var () bool							OrientShootEffect;",
+1383,FluidSurfaceInfo,Kizoky,49,51,PARSED,TouchEffect,"
+
+var () class<Effects>				TouchEffect;","
+
+var () class<Effects>				TouchEffect;",
+1383,FluidSurfaceInfo,Kizoky,51,52,PARSED,OrientTouchEffect,"
+var () bool							OrientTouchEffect;","
+var () bool							OrientTouchEffect;",
+1383,FluidSurfaceInfo,Kizoky,52,55,PARSED,ClampBitmap,"
+
+// Bitmap indicating which water verts are 'clamped' ie. dont move
+var const array<int>				ClampBitmap;","
+
+                                                                  
+var const array<int>				ClampBitmap;",const
+1383,FluidSurfaceInfo,Kizoky,55,58,PARSED,ClampTerrain,"
+
+// Terrain used for auto-clamping water verts if below terrain level.
+var () edfindable TerrainInfo		ClampTerrain;","
+
+                                                                     
+var () edfindable TerrainInfo		ClampTerrain;",edfindable
+1383,FluidSurfaceInfo,Kizoky,58,60,PARSED,bShowBoundingBox,"
+
+var () bool							bShowBoundingBox;","
+
+var () bool							bShowBoundingBox;",
+1383,FluidSurfaceInfo,Kizoky,60,63,PARSED,WarmUpTime,"
+
+// Amount of time to simulate during postload before water is first displayed
+var () float						WarmUpTime;","
+
+                                                                             
+var () float						WarmUpTime;",
+1383,FluidSurfaceInfo,Kizoky,63,66,PARSED,UpdateRate,"
+
+// Rate at which fluid sim will be updated (default 30Hz)
+var () float						UpdateRate;","
+
+                                                         
+var () float						UpdateRate;",
+1383,FluidSurfaceInfo,Kizoky,66,69,PARSED,Verts0,"
+
+// Sim storage
+var transient const array<float>	Verts0;","
+
+              
+var transient const array<float>	Verts0;",transient const
+1383,FluidSurfaceInfo,Kizoky,69,70,PARSED,Verts1,"
+var transient const array<float>	Verts1;","
+var transient const array<float>	Verts1;",transient const
+1383,FluidSurfaceInfo,Kizoky,70,71,PARSED,VertAlpha,"
+var transient const array<byte>		VertAlpha;","
+var transient const array<byte>		VertAlpha;",transient const
+1383,FluidSurfaceInfo,Kizoky,71,73,PARSED,LatestVerts,"
+
+var transient const int				LatestVerts;","
+
+var transient const int				LatestVerts;",transient const
+1383,FluidSurfaceInfo,Kizoky,73,75,PARSED,FluidBoundingBox,"
+
+var transient const box				FluidBoundingBox;","
+
+var transient const box				FluidBoundingBox;",transient const
+1383,FluidSurfaceInfo,Kizoky,75,76,PARSED,FluidOrigin,"	// Current world-space AABB
+var transient const vector			FluidOrigin;","	                           
+var transient const vector			FluidOrigin;",transient const
+1383,FluidSurfaceInfo,Kizoky,76,78,PARSED,TimeRollover,"		// Current bottom-left corner
+
+var transient const float			TimeRollover;","		                             
+
+var transient const float			TimeRollover;",transient const
+1383,FluidSurfaceInfo,Kizoky,78,81,PARSED,TestRippleAng,"
+//var transient const float			AverageTimeStep;
+//var transient const int  			StepCount;
+var transient const float			TestRippleAng;","
+                                              
+                                        
+var transient const float			TestRippleAng;",transient const
+1383,FluidSurfaceInfo,Kizoky,81,83,PARSED,Primitive,"
+
+var transient const FluidSurfacePrimitive			Primitive;","
+
+var transient const FluidSurfacePrimitive			Primitive;",transient const
+1383,FluidSurfaceInfo,Kizoky,83,84,PARSED,Oscillators,"
+var transient const array<FluidSurfaceOscillator>	Oscillators;","
+var transient const array<FluidSurfaceOscillator>	Oscillators;",transient const
+1383,FluidSurfaceInfo,Kizoky,84,85,PARSED,bHasWarmedUp,"
+var transient const bool			bHasWarmedUp;","
+var transient const bool			bHasWarmedUp;",transient const
+1384,Projector,STP,19,22,PARSED,MaterialBlendingOp|FrameBufferBlendingOp,"
+
+var() EProjectorBlending	MaterialBlendingOp,		// The blending operation between the material being projected onto and ProjTexture.
+							FrameBufferBlendingOp;","
+
+var() EProjectorBlending	MaterialBlendingOp,		                                                                                     
+							FrameBufferBlendingOp;",
+1384,Projector,STP,22,26,PARSED,ProjTexture,"	// The blending operation between the framebuffer and the result of the base material blend.
+
+// Projector properties.
+
+var() Material	ProjTexture;","	                                                                                             
+
+                         
+
+var() Material	ProjTexture;",
+1384,Projector,STP,26,27,PARSED,FOV,"
+var() int		FOV;","
+var() int		FOV;",
+1384,Projector,STP,27,28,PARSED,MaxTraceDistance,"
+var() int		MaxTraceDistance;","
+var() int		MaxTraceDistance;",
+1384,Projector,STP,28,29,PARSED,bProjectBSP,"
+var() bool		bProjectBSP;","
+var() bool		bProjectBSP;",
+1384,Projector,STP,29,30,PARSED,bProjectTerrain,"
+var() bool		bProjectTerrain;","
+var() bool		bProjectTerrain;",
+1384,Projector,STP,30,31,PARSED,bProjectStaticMesh,"
+var() bool		bProjectStaticMesh;","
+var() bool		bProjectStaticMesh;",
+1384,Projector,STP,31,32,PARSED,bProjectParticles,"
+var() bool		bProjectParticles;","
+var() bool		bProjectParticles;",
+1384,Projector,STP,32,33,PARSED,bProjectActor,"
+var() bool		bProjectActor;","
+var() bool		bProjectActor;",
+1384,Projector,STP,33,34,PARSED,bLevelStatic,"
+var() bool		bLevelStatic;","
+var() bool		bLevelStatic;",
+1384,Projector,STP,34,35,PARSED,bClipBSP,"
+var() bool		bClipBSP;","
+var() bool		bClipBSP;",
+1384,Projector,STP,35,36,PARSED,bProjectOnUnlit,"
+var() bool		bProjectOnUnlit;","
+var() bool		bProjectOnUnlit;",
+1384,Projector,STP,36,37,PARSED,bGradient,"
+var() bool		bGradient;","
+var() bool		bGradient;",
+1384,Projector,STP,37,38,PARSED,bProjectOnAlpha,"
+var() bool		bProjectOnAlpha;","
+var() bool		bProjectOnAlpha;",
+1384,Projector,STP,38,39,PARSED,bProjectOnParallelBSP,"
+var() bool		bProjectOnParallelBSP;","
+var() bool		bProjectOnParallelBSP;",
+1384,Projector,STP,39,40,PARSED,ProjectTag,"
+var() name		ProjectTag;","
+var() name		ProjectTag;",
+1384,Projector,STP,40,41,PARSED,GradientTexture,"
+var() Texture	GradientTexture;","
+var() Texture	GradientTexture;",
+1384,Projector,STP,41,47,PARSED,bUseProjectors,"
+
+
+// Internal state.
+
+// RWS CHANGE: Moved this here from GameInfo so it's available even in multiplayer games
+var config bool bUseProjectors;","
+
+
+                   
+
+                                                                                         
+var config bool bUseProjectors;",config
+1384,Projector,STP,47,53,PARSED,bReprojectAfterLoad,"
+
+// RWS Change 02/20/02	If you've projected once, save that you have, but stay around, so that on
+// a reload, we can come back, reproject, and then wait again. Reprojecting on a reload is okay, because actors
+// that store us projecting on them use transient variables, so nothing is saved. Thus, we must reproject
+// after a load.
+var bool bReprojectAfterLoad;","
+
+                                                                                                 
+                                                                                                                
+                                                                                                          
+                 
+var bool bReprojectAfterLoad;",
+1384,Projector,STP,53,55,PARSED,FrustumPlanes,"
+
+var const transient plane FrustumPlanes[6];","
+
+var const transient plane FrustumPlanes[6];",const transient
+1384,Projector,STP,55,56,PARSED,FrustumVertices,"
+var const transient vector FrustumVertices[8];","
+var const transient vector FrustumVertices[8];",const transient
+1384,Projector,STP,56,57,PARSED,Box,"
+var const transient Box Box;","
+var const transient Box Box;",const transient
+1384,Projector,STP,57,58,PARSED,RenderInfo,"
+var const transient ProjectorRenderInfoPtr RenderInfo;","
+var const transient ProjectorRenderInfoPtr RenderInfo;",const transient
+1384,Projector,STP,58,59,PARSED,GradientMatrix,"
+var transient Matrix GradientMatrix;","
+var transient Matrix GradientMatrix;",transient
+1384,Projector,STP,59,60,PARSED,Matrix,"
+var transient Matrix Matrix;","
+var transient Matrix Matrix;",transient
+1384,Projector,STP,60,61,PARSED,OldLocation,"
+var transient Vector OldLocation;","
+var transient Vector OldLocation;",transient
+1384,Projector,Kizoky,20,23,PARSED,MaterialBlendingOp|FrameBufferBlendingOp,"
+
+var() EProjectorBlending	MaterialBlendingOp,		// The blending operation between the material being projected onto and ProjTexture.
+							FrameBufferBlendingOp;","
+
+var() EProjectorBlending	MaterialBlendingOp,		                                                                                    
+							FrameBufferBlendingOp;",
+1384,Projector,Kizoky,23,27,PARSED,ProjTexture,"	// The blending operation between the framebuffer and the result of the base material blend.
+
+// Projector properties.
+
+var() Material	ProjTexture;","	                                                                                            
+
+                        
+
+var() Material	ProjTexture;",
+1384,Projector,Kizoky,27,28,PARSED,FOV,"
+var() int		FOV;","
+var() int		FOV;",
+1384,Projector,Kizoky,28,29,PARSED,MaxTraceDistance,"
+var() int		MaxTraceDistance;","
+var() int		MaxTraceDistance;",
+1384,Projector,Kizoky,29,30,PARSED,bProjectBSP,"
+var() bool		bProjectBSP;","
+var() bool		bProjectBSP;",
+1384,Projector,Kizoky,30,31,PARSED,bProjectTerrain,"
+var() bool		bProjectTerrain;","
+var() bool		bProjectTerrain;",
+1384,Projector,Kizoky,31,32,PARSED,bProjectStaticMesh,"
+var() bool		bProjectStaticMesh;","
+var() bool		bProjectStaticMesh;",
+1384,Projector,Kizoky,32,33,PARSED,bProjectParticles,"
+var() bool		bProjectParticles;","
+var() bool		bProjectParticles;",
+1384,Projector,Kizoky,33,34,PARSED,bProjectActor,"
+var() bool		bProjectActor;","
+var() bool		bProjectActor;",
+1384,Projector,Kizoky,34,35,PARSED,bLevelStatic,"
+var() bool		bLevelStatic;","
+var() bool		bLevelStatic;",
+1384,Projector,Kizoky,35,36,PARSED,bClipBSP,"
+var() bool		bClipBSP;","
+var() bool		bClipBSP;",
+1384,Projector,Kizoky,36,37,PARSED,bProjectOnUnlit,"
+var() bool		bProjectOnUnlit;","
+var() bool		bProjectOnUnlit;",
+1384,Projector,Kizoky,37,38,PARSED,bGradient,"
+var() bool		bGradient;","
+var() bool		bGradient;",
+1384,Projector,Kizoky,38,39,PARSED,bProjectOnAlpha,"
+var() bool		bProjectOnAlpha;","
+var() bool		bProjectOnAlpha;",
+1384,Projector,Kizoky,39,40,PARSED,bProjectOnParallelBSP,"
+var() bool		bProjectOnParallelBSP;","
+var() bool		bProjectOnParallelBSP;",
+1384,Projector,Kizoky,40,41,PARSED,ProjectTag,"
+var() name		ProjectTag;","
+var() name		ProjectTag;",
+1384,Projector,Kizoky,41,42,PARSED,GradientTexture,"
+var() Texture	GradientTexture;","
+var() Texture	GradientTexture;",
+1384,Projector,Kizoky,42,48,PARSED,bUseProjectors,"
+
+
+// Internal state.
+
+// RWS CHANGE: Moved this here from GameInfo so it's available even in multiplayer games
+var config bool bUseProjectors;","
+
+
+                  
+
+                                                                                        
+var config bool bUseProjectors;",config
+1384,Projector,Kizoky,48,54,PARSED,bReprojectAfterLoad,"
+
+// RWS Change 02/20/02	If you've projected once, save that you have, but stay around, so that on
+// a reload, we can come back, reproject, and then wait again. Reprojecting on a reload is okay, because actors
+// that store us projecting on them use transient variables, so nothing is saved. Thus, we must reproject
+// after a load.
+var bool bReprojectAfterLoad;","
+
+                                                                                                
+                                                                                                               
+                                                                                                         
+                
+var bool bReprojectAfterLoad;",
+1384,Projector,Kizoky,54,56,PARSED,FrustumPlanes,"
+
+var const transient plane FrustumPlanes[6];","
+
+var const transient plane FrustumPlanes[6];",const transient
+1384,Projector,Kizoky,56,57,PARSED,FrustumVertices,"
+var const transient vector FrustumVertices[8];","
+var const transient vector FrustumVertices[8];",const transient
+1384,Projector,Kizoky,57,58,PARSED,Box,"
+var const transient Box Box;","
+var const transient Box Box;",const transient
+1384,Projector,Kizoky,58,59,PARSED,RenderInfo,"
+var const transient ProjectorRenderInfoPtr RenderInfo;","
+var const transient ProjectorRenderInfoPtr RenderInfo;",const transient
+1384,Projector,Kizoky,59,60,PARSED,GradientMatrix,"
+var transient Matrix GradientMatrix;","
+var transient Matrix GradientMatrix;",transient
+1384,Projector,Kizoky,60,61,PARSED,Matrix,"
+var transient Matrix Matrix;","
+var transient Matrix Matrix;",transient
+1384,Projector,Kizoky,61,62,PARSED,OldLocation,"
+var transient Vector OldLocation;","
+var transient Vector OldLocation;",transient
+1386,KarmaParamsCollision,STP,10,13,PARSED,KarmaData,"
+
+// Used internally for Karma stuff - DO NOT CHANGE!
+var transient const int     KarmaData;","
+
+                                                    
+var transient const int     KarmaData;",transient const
+1386,KarmaParamsCollision,STP,13,15,PARSED,KScale,"
+
+var const float				KScale;","
+
+var const float				KScale;",const
+1386,KarmaParamsCollision,STP,15,17,PARSED,KFriction,"  // Usually kept in sync with actor's DrawScale, this is how much to scale moi/com-offset (but not mass!)
+
+var()    float   KFriction;","                                                                                                           
+
+var()    float   KFriction;",
+1386,KarmaParamsCollision,STP,17,18,PARSED,KRestitution,"          // Multiplied pairwise to get contact friction
+var()    float   KRestitution;","                                                         
+var()    float   KRestitution;",
+1386,KarmaParamsCollision,STP,18,19,PARSED,KImpactThreshold,"       // 'Bouncy-ness' - Normally between 0 and 1. Multiplied pairwise to get contact restitution.
+var()    float   KImpactThreshold;","                                                                                                    
+var()    float   KImpactThreshold;",
+1386,KarmaParamsCollision,Kizoky,10,13,PARSED,KarmaData,"
+
+// Used internally for Karma stuff - DO NOT CHANGE!
+var transient const int     KarmaData;","
+
+                                                   
+var transient const int     KarmaData;",transient const
+1386,KarmaParamsCollision,Kizoky,13,15,PARSED,KScale,"
+
+var const float				KScale;","
+
+var const float				KScale;",const
+1386,KarmaParamsCollision,Kizoky,15,17,PARSED,KFriction,"  // Usually kept in sync with actor's DrawScale, this is how much to scale moi/com-offset (but not mass!)
+
+var()    float   KFriction;","                                                                                                          
+
+var()    float   KFriction;",
+1386,KarmaParamsCollision,Kizoky,17,18,PARSED,KRestitution,"          // Multiplied pairwise to get contact friction
+var()    float   KRestitution;","                                                        
+var()    float   KRestitution;",
+1386,KarmaParamsCollision,Kizoky,18,19,PARSED,KImpactThreshold,"       // 'Bouncy-ness' - Normally between 0 and 1. Multiplied pairwise to get contact restitution.
+var()    float   KImpactThreshold;","                                                                                                   
+var()    float   KImpactThreshold;",
+1387,KarmaParams,STP,18,21,PARSED,KAng3,"
+
+// Used internally for Karma stuff - DO NOT CHANGE!
+var transient const int		KAng3;","
+
+                                                    
+var transient const int		KAng3;",transient const
+1387,KarmaParams,STP,21,24,PARSED,KMass,"
+
+
+var()    float   KMass;","
+
+
+var()    float   KMass;",
+1387,KarmaParams,STP,24,25,PARSED,KLinearDamping,"              // Mass used for Karma physics
+var()    float   KLinearDamping;","                                             
+var()    float   KLinearDamping;",
+1387,KarmaParams,STP,25,26,PARSED,KAngularDamping,"
+var()    float   KAngularDamping;","
+var()    float   KAngularDamping;",
+1387,KarmaParams,STP,26,28,PARSED,KStartEnabled,"
+
+var()    bool    KStartEnabled;","
+
+var()    bool    KStartEnabled;",
+1387,KarmaParams,STP,28,30,PARSED,bKNonSphericalInertia,"      // Start simulating body as soon as PHYS_Karma starts
+
+var ()	 bool	bKNonSphericalInertia;","                                                            
+
+var ()	 bool	bKNonSphericalInertia;",
+1387,KarmaParams,STP,30,33,PARSED,bKStayUpright,"	// Simulate body without using sphericalised inertia tensor
+
+// NB - these do not apply to skeletons
+var()	 bool	bKStayUpright;","	                                                            
+
+                                        
+var()	 bool	bKStayUpright;",
+1387,KarmaParams,STP,33,34,PARSED,bKAllowRotate,"		// Stop this object from being able to rotate (using Angular3 constraint)
+var()	 bool	bKAllowRotate;","		                                                                          
+var()	 bool	bKAllowRotate;",
+1387,KarmaParams,Kizoky,18,21,PARSED,KAng3,"
+
+// Used internally for Karma stuff - DO NOT CHANGE!
+var transient const int		KAng3;","
+
+                                                   
+var transient const int		KAng3;",transient const
+1387,KarmaParams,Kizoky,21,24,PARSED,KMass,"
+
+
+var()    float   KMass;","
+
+
+var()    float   KMass;",
+1387,KarmaParams,Kizoky,24,25,PARSED,KLinearDamping,"              // Mass used for Karma physics
+var()    float   KLinearDamping;","                                            
+var()    float   KLinearDamping;",
+1387,KarmaParams,Kizoky,25,26,PARSED,KAngularDamping,"
+var()    float   KAngularDamping;","
+var()    float   KAngularDamping;",
+1387,KarmaParams,Kizoky,26,28,PARSED,KStartEnabled,"
+
+var()    bool    KStartEnabled;","
+
+var()    bool    KStartEnabled;",
+1387,KarmaParams,Kizoky,28,30,PARSED,bKNonSphericalInertia,"      // Start simulating body as soon as PHYS_Karma starts
+
+var ()	 bool	bKNonSphericalInertia;","                                                           
+
+var ()	 bool	bKNonSphericalInertia;",
+1387,KarmaParams,Kizoky,30,33,PARSED,bKStayUpright,"	// Simulate body without using sphericalised inertia tensor
+
+// NB - these do not apply to skeletons
+var()	 bool	bKStayUpright;","	                                                           
+
+                                       
+var()	 bool	bKStayUpright;",
+1387,KarmaParams,Kizoky,33,34,PARSED,bKAllowRotate,"		// Stop this object from being able to rotate (using Angular3 constraint)
+var()	 bool	bKAllowRotate;","		                                                                         
+var()	 bool	bKAllowRotate;",
+1388,WarpZoneMarker,STP,5,7,PARSED,markedWarpZone,"
+
+var WarpZoneInfo markedWarpZone;","
+
+var WarpZoneInfo markedWarpZone;",
+1388,WarpZoneMarker,STP,7,10,PARSED,TriggerActor,"
+
+// AI related
+var Actor TriggerActor;","
+
+              
+var Actor TriggerActor;",
+1388,WarpZoneMarker,STP,10,11,PARSED,TriggerActor2,"		//used to tell AI how to trigger me
+var Actor TriggerActor2;","		                                    
+var Actor TriggerActor2;",
+1388,WarpZoneMarker,Kizoky,5,7,PARSED,markedWarpZone,"
+
+var WarpZoneInfo markedWarpZone;","
+
+var WarpZoneInfo markedWarpZone;",
+1388,WarpZoneMarker,Kizoky,7,10,PARSED,TriggerActor,"
+
+// AI related
+var Actor TriggerActor;","
+
+             
+var Actor TriggerActor;",
+1388,WarpZoneMarker,Kizoky,10,11,PARSED,TriggerActor2,"		//used to tell AI how to trigger me
+var Actor TriggerActor2;","		                                   
+var Actor TriggerActor2;",
+1391,MusicTrigger,STP,2,4,PARSED,Song,"	// RWS CHANGE: These don't conform to our way of playing music
+
+var()				string		Song;","	                                                               
+
+var()				string		Song;",
+1391,MusicTrigger,STP,4,5,PARSED,FadeInTime,"
+var()				float		FadeInTime;","
+var()				float		FadeInTime;",
+1391,MusicTrigger,STP,5,6,PARSED,FadeOutTime,"
+var()				float		FadeOutTime;","
+var()				float		FadeOutTime;",
+1391,MusicTrigger,STP,6,7,PARSED,FadeOutAllSongs,"
+var()				bool		FadeOutAllSongs;","
+var()				bool		FadeOutAllSongs;",
+1391,MusicTrigger,STP,7,9,PARSED,Triggered,"
+
+var		transient	bool		Triggered;","
+
+var		transient	bool		Triggered;",transient
+1391,MusicTrigger,STP,9,10,PARSED,SongHandle,"
+var 	transient	int			SongHandle;","
+var 	transient	int			SongHandle;",transient
+1391,MusicTrigger,Kizoky,2,4,PARSED,Song,"	// RWS CHANGE: These don't conform to our way of playing music
+
+var()				string		Song;","	                                                              
+
+var()				string		Song;",
+1391,MusicTrigger,Kizoky,4,5,PARSED,FadeInTime,"
+var()				float		FadeInTime;","
+var()				float		FadeInTime;",
+1391,MusicTrigger,Kizoky,5,6,PARSED,FadeOutTime,"
+var()				float		FadeOutTime;","
+var()				float		FadeOutTime;",
+1391,MusicTrigger,Kizoky,6,7,PARSED,FadeOutAllSongs,"
+var()				bool		FadeOutAllSongs;","
+var()				bool		FadeOutAllSongs;",
+1391,MusicTrigger,Kizoky,7,9,PARSED,Triggered,"
+
+var		transient	bool		Triggered;","
+
+var		transient	bool		Triggered;",transient
+1391,MusicTrigger,Kizoky,9,10,PARSED,SongHandle,"
+var 	transient	int			SongHandle;","
+var 	transient	int			SongHandle;",transient
+1393,LineOfSightTrigger,STP,9,11,PARSED,MaxViewDist,"
+
+var() float MaxViewDist;","
+
+var() float MaxViewDist;",
+1393,LineOfSightTrigger,STP,11,12,PARSED,OldTickTime,"	// maximum distance player can be from this trigger to trigger it
+var   float OldTickTime;","	                                                                  
+var   float OldTickTime;",
+1393,LineOfSightTrigger,STP,12,13,PARSED,bEnabled,"
+var() bool  bEnabled;","
+var() bool  bEnabled;",
+1393,LineOfSightTrigger,STP,13,14,PARSED,bTriggered,"
+var	  bool  bTriggered;","
+var	  bool  bTriggered;",
+1393,LineOfSightTrigger,STP,14,15,PARSED,SeenActorTag,"		
+var() name	SeenActorTag;","		
+var() name	SeenActorTag;",
+1393,LineOfSightTrigger,STP,15,16,PARSED,SeenActor,"	// tag of actor which triggers this trigger when seen
+var	  actor SeenActor;","	                                                      
+var	  actor SeenActor;",
+1393,LineOfSightTrigger,STP,16,17,PARSED,MaxViewAngle,"
+var() int MaxViewAngle;","
+var() int MaxViewAngle;",
+1393,LineOfSightTrigger,STP,17,18,PARSED,RequiredViewDir,"		// how directly a player must be looking at SeenActor center (in degrees)
+var float RequiredViewDir;","		                                                                          
+var float RequiredViewDir;",
+1393,LineOfSightTrigger,Kizoky,13,14,PARSED,OldTickTime,"	// maximum distance player can be from this trigger to trigger it
+var   float OldTickTime;","	                                                                 
+var   float OldTickTime;",
+1393,LineOfSightTrigger,Kizoky,14,15,PARSED,bEnabled,"
+var() bool  bEnabled;","
+var() bool  bEnabled;",
+1393,LineOfSightTrigger,Kizoky,15,16,PARSED,bTriggered,"
+var	  bool  bTriggered;","
+var	  bool  bTriggered;",
+1393,LineOfSightTrigger,Kizoky,16,17,PARSED,SeenActorTag,"		
+var() name	SeenActorTag;","		
+var() name	SeenActorTag;",
+1393,LineOfSightTrigger,Kizoky,17,18,PARSED,SeenActor,"	// tag of actor which triggers this trigger when seen
+var	  actor SeenActor;","	                                                     
+var	  actor SeenActor;",
+1393,LineOfSightTrigger,Kizoky,18,19,PARSED,MaxViewAngle,"
+var() int MaxViewAngle;","
+var() int MaxViewAngle;",
+1393,LineOfSightTrigger,Kizoky,19,20,PARSED,RequiredViewDir,"		// how directly a player must be looking at SeenActor center (in degrees)
+var float RequiredViewDir;","		                                                                         
+var float RequiredViewDir;",
+1394,VolumeTimer,STP,1,3,PARSED,V,"
+
+var PhysicsVolume V;","
+
+var PhysicsVolume V;",
+1394,VolumeTimer,Kizoky,1,3,PARSED,V,"
+
+var PhysicsVolume V;","
+
+var PhysicsVolume V;",
+1398,AnimNotify_Trigger,STP,1,3,PARSED,EventName,"
+
+var() name EventName;","
+
+var() name EventName;",
+1398,AnimNotify_Trigger,Kizoky,1,3,PARSED,EventName,"
+
+var() name EventName;","
+
+var() name EventName;",
+1399,TexOscillator,STP,16,18,PARSED,UOscillationRate,"
+
+var() Float UOscillationRate;","
+
+var() Float UOscillationRate;",
+1399,TexOscillator,STP,18,19,PARSED,VOscillationRate,"
+var() Float VOscillationRate;","
+var() Float VOscillationRate;",
+1399,TexOscillator,STP,19,20,PARSED,UOscillationPhase,"
+var() Float UOscillationPhase;","
+var() Float UOscillationPhase;",
+1399,TexOscillator,STP,20,21,PARSED,VOscillationPhase,"
+var() Float VOscillationPhase;","
+var() Float VOscillationPhase;",
+1399,TexOscillator,STP,21,22,PARSED,UOscillationAmplitude,"
+var() Float UOscillationAmplitude;","
+var() Float UOscillationAmplitude;",
+1399,TexOscillator,STP,22,23,PARSED,VOscillationAmplitude,"
+var() Float VOscillationAmplitude;","
+var() Float VOscillationAmplitude;",
+1399,TexOscillator,STP,23,24,PARSED,UOscillationType,"
+var() ETexOscillationType UOscillationType;","
+var() ETexOscillationType UOscillationType;",
+1399,TexOscillator,STP,24,25,PARSED,VOscillationType,"
+var() ETexOscillationType VOscillationType;","
+var() ETexOscillationType VOscillationType;",
+1399,TexOscillator,STP,25,26,PARSED,UOffset,"
+var() float UOffset;","
+var() float UOffset;",
+1399,TexOscillator,STP,26,27,PARSED,VOffset,"
+var() float VOffset;","
+var() float VOffset;",
+1399,TexOscillator,STP,27,29,PARSED,M,"
+
+var Matrix M;","
+
+var Matrix M;",
+1399,TexOscillator,Kizoky,16,18,PARSED,UOscillationRate,"
+
+var() Float UOscillationRate;","
+
+var() Float UOscillationRate;",
+1399,TexOscillator,Kizoky,18,19,PARSED,VOscillationRate,"
+var() Float VOscillationRate;","
+var() Float VOscillationRate;",
+1399,TexOscillator,Kizoky,19,20,PARSED,UOscillationPhase,"
+var() Float UOscillationPhase;","
+var() Float UOscillationPhase;",
+1399,TexOscillator,Kizoky,20,21,PARSED,VOscillationPhase,"
+var() Float VOscillationPhase;","
+var() Float VOscillationPhase;",
+1399,TexOscillator,Kizoky,21,22,PARSED,UOscillationAmplitude,"
+var() Float UOscillationAmplitude;","
+var() Float UOscillationAmplitude;",
+1399,TexOscillator,Kizoky,22,23,PARSED,VOscillationAmplitude,"
+var() Float VOscillationAmplitude;","
+var() Float VOscillationAmplitude;",
+1399,TexOscillator,Kizoky,23,24,PARSED,UOscillationType,"
+var() ETexOscillationType UOscillationType;","
+var() ETexOscillationType UOscillationType;",
+1399,TexOscillator,Kizoky,24,25,PARSED,VOscillationType,"
+var() ETexOscillationType VOscillationType;","
+var() ETexOscillationType VOscillationType;",
+1399,TexOscillator,Kizoky,25,26,PARSED,UOffset,"
+var() float UOffset;","
+var() float UOffset;",
+1399,TexOscillator,Kizoky,26,27,PARSED,VOffset,"
+var() float VOffset;","
+var() float VOffset;",
+1399,TexOscillator,Kizoky,27,29,PARSED,M,"
+
+var Matrix M;","
+
+var Matrix M;",
+1400,BeamEmitter,STP,35,37,PARSED,BeamDistanceRange,"
+
+var (Beam)			range						BeamDistanceRange;","
+
+var (Beam)			range						BeamDistanceRange;",
+1400,BeamEmitter,STP,37,38,PARSED,BeamEndPoints,"	
+var (Beam)			array<ParticleBeamEndPoint>	BeamEndPoints;","	
+var (Beam)			array<ParticleBeamEndPoint>	BeamEndPoints;",
+1400,BeamEmitter,STP,38,39,PARSED,DetermineEndPointBy,"
+var (Beam)			EBeamEndPointType			DetermineEndPointBy;","
+var (Beam)			EBeamEndPointType			DetermineEndPointBy;",
+1400,BeamEmitter,STP,39,40,PARSED,BeamTextureUScale,"		
+var (Beam)			float						BeamTextureUScale;","		
+var (Beam)			float						BeamTextureUScale;",
+1400,BeamEmitter,STP,40,41,PARSED,BeamTextureVScale,"
+var (Beam)			float						BeamTextureVScale;","
+var (Beam)			float						BeamTextureVScale;",
+1400,BeamEmitter,STP,41,42,PARSED,RotatingSheets,"
+var (Beam)			int							RotatingSheets;","
+var (Beam)			int							RotatingSheets;",
+1400,BeamEmitter,STP,42,44,PARSED,LowFrequencyNoiseRange,"
+
+var (BeamNoise)		rangevector					LowFrequencyNoiseRange;","
+
+var (BeamNoise)		rangevector					LowFrequencyNoiseRange;",
+1400,BeamEmitter,STP,44,45,PARSED,LowFrequencyPoints,"
+var (BeamNoise)		int							LowFrequencyPoints;","
+var (BeamNoise)		int							LowFrequencyPoints;",
+1400,BeamEmitter,STP,45,46,PARSED,HighFrequencyNoiseRange,"
+var (BeamNoise)		rangevector					HighFrequencyNoiseRange;","
+var (BeamNoise)		rangevector					HighFrequencyNoiseRange;",
+1400,BeamEmitter,STP,46,47,PARSED,HighFrequencyPoints,"
+var (BeamNoise)		int							HighFrequencyPoints;","
+var (BeamNoise)		int							HighFrequencyPoints;",
+1400,BeamEmitter,STP,47,48,PARSED,LFScaleFactors,"
+var (BeamNoise)		array<ParticleBeamScale>	LFScaleFactors;","
+var (BeamNoise)		array<ParticleBeamScale>	LFScaleFactors;",
+1400,BeamEmitter,STP,48,49,PARSED,HFScaleFactors,"
+var (BeamNoise)		array<ParticleBeamScale>	HFScaleFactors;","
+var (BeamNoise)		array<ParticleBeamScale>	HFScaleFactors;",
+1400,BeamEmitter,STP,49,50,PARSED,LFScaleRepeats,"
+var (BeamNoise)		float						LFScaleRepeats;","
+var (BeamNoise)		float						LFScaleRepeats;",
+1400,BeamEmitter,STP,50,51,PARSED,HFScaleRepeats,"
+var (BeamNoise)		float						HFScaleRepeats;","
+var (BeamNoise)		float						HFScaleRepeats;",
+1400,BeamEmitter,STP,51,52,PARSED,UseHighFrequencyScale,"
+var (BeamNoise)		bool						UseHighFrequencyScale;","
+var (BeamNoise)		bool						UseHighFrequencyScale;",
+1400,BeamEmitter,STP,52,53,PARSED,UseLowFrequencyScale,"
+var (BeamNoise)		bool						UseLowFrequencyScale;","
+var (BeamNoise)		bool						UseLowFrequencyScale;",
+1400,BeamEmitter,STP,53,54,PARSED,NoiseDeterminesEndPoint,"
+var (BeamNoise)		bool						NoiseDeterminesEndPoint;","
+var (BeamNoise)		bool						NoiseDeterminesEndPoint;",
+1400,BeamEmitter,STP,54,56,PARSED,UseBranching,"
+
+var (BeamBranching) bool						UseBranching;","
+
+var (BeamBranching) bool						UseBranching;",
+1400,BeamEmitter,STP,56,57,PARSED,BranchProbability,"
+var (BeamBranching)	range						BranchProbability;","
+var (BeamBranching)	range						BranchProbability;",
+1400,BeamEmitter,STP,57,58,PARSED,BranchEmitter,"
+var (BeamBranching)	int							BranchEmitter;","
+var (BeamBranching)	int							BranchEmitter;",
+1400,BeamEmitter,STP,58,59,PARSED,BranchSpawnAmountRange,"
+var (BeamBranching) range						BranchSpawnAmountRange;","
+var (BeamBranching) range						BranchSpawnAmountRange;",
+1400,BeamEmitter,STP,59,60,PARSED,LinkupLifetime,"
+var (BeamBranching) bool						LinkupLifetime;","
+var (BeamBranching) bool						LinkupLifetime;",
+1400,BeamEmitter,STP,60,62,PARSED,SheetsUsed,"
+
+var	transient		int							SheetsUsed;","
+
+var	transient		int							SheetsUsed;",transient
+1400,BeamEmitter,STP,62,63,PARSED,VerticesPerParticle,"
+var transient		int							VerticesPerParticle;","
+var transient		int							VerticesPerParticle;",transient
+1400,BeamEmitter,STP,63,64,PARSED,IndicesPerParticle,"
+var transient		int							IndicesPerParticle;","
+var transient		int							IndicesPerParticle;",transient
+1400,BeamEmitter,STP,64,65,PARSED,PrimitivesPerParticle,"
+var transient		int							PrimitivesPerParticle;","
+var transient		int							PrimitivesPerParticle;",transient
+1400,BeamEmitter,STP,65,66,PARSED,BeamValueSum,"
+var transient		float						BeamValueSum;","
+var transient		float						BeamValueSum;",transient
+1400,BeamEmitter,STP,66,67,PARSED,HFPoints,"
+var transient		array<ParticleBeamData>		HFPoints;","
+var transient		array<ParticleBeamData>		HFPoints;",transient
+1400,BeamEmitter,STP,67,68,PARSED,LFPoints,"
+var transient		array<vector>				LFPoints;","
+var transient		array<vector>				LFPoints;",transient
+1400,BeamEmitter,STP,68,69,PARSED,HitActors,"
+var transient		array<actor>				HitActors;","
+var transient		array<actor>				HitActors;",transient
+1400,BeamEmitter,Kizoky,35,37,PARSED,BeamDistanceRange,"
+
+var (Beam)			range						BeamDistanceRange;","
+
+var (Beam)			range						BeamDistanceRange;",
+1400,BeamEmitter,Kizoky,37,38,PARSED,BeamEndPoints,"	
+var (Beam)			array<ParticleBeamEndPoint>	BeamEndPoints;","	
+var (Beam)			array<ParticleBeamEndPoint>	BeamEndPoints;",
+1400,BeamEmitter,Kizoky,38,39,PARSED,DetermineEndPointBy,"
+var (Beam)			EBeamEndPointType			DetermineEndPointBy;","
+var (Beam)			EBeamEndPointType			DetermineEndPointBy;",
+1400,BeamEmitter,Kizoky,39,40,PARSED,BeamTextureUScale,"		
+var (Beam)			float						BeamTextureUScale;","		
+var (Beam)			float						BeamTextureUScale;",
+1400,BeamEmitter,Kizoky,40,41,PARSED,BeamTextureVScale,"
+var (Beam)			float						BeamTextureVScale;","
+var (Beam)			float						BeamTextureVScale;",
+1400,BeamEmitter,Kizoky,41,42,PARSED,RotatingSheets,"
+var (Beam)			int							RotatingSheets;","
+var (Beam)			int							RotatingSheets;",
+1400,BeamEmitter,Kizoky,42,44,PARSED,LowFrequencyNoiseRange,"
+
+var (BeamNoise)		rangevector					LowFrequencyNoiseRange;","
+
+var (BeamNoise)		rangevector					LowFrequencyNoiseRange;",
+1400,BeamEmitter,Kizoky,44,45,PARSED,LowFrequencyPoints,"
+var (BeamNoise)		int							LowFrequencyPoints;","
+var (BeamNoise)		int							LowFrequencyPoints;",
+1400,BeamEmitter,Kizoky,45,46,PARSED,HighFrequencyNoiseRange,"
+var (BeamNoise)		rangevector					HighFrequencyNoiseRange;","
+var (BeamNoise)		rangevector					HighFrequencyNoiseRange;",
+1400,BeamEmitter,Kizoky,46,47,PARSED,HighFrequencyPoints,"
+var (BeamNoise)		int							HighFrequencyPoints;","
+var (BeamNoise)		int							HighFrequencyPoints;",
+1400,BeamEmitter,Kizoky,47,48,PARSED,LFScaleFactors,"
+var (BeamNoise)		array<ParticleBeamScale>	LFScaleFactors;","
+var (BeamNoise)		array<ParticleBeamScale>	LFScaleFactors;",
+1400,BeamEmitter,Kizoky,48,49,PARSED,HFScaleFactors,"
+var (BeamNoise)		array<ParticleBeamScale>	HFScaleFactors;","
+var (BeamNoise)		array<ParticleBeamScale>	HFScaleFactors;",
+1400,BeamEmitter,Kizoky,49,50,PARSED,LFScaleRepeats,"
+var (BeamNoise)		float						LFScaleRepeats;","
+var (BeamNoise)		float						LFScaleRepeats;",
+1400,BeamEmitter,Kizoky,50,51,PARSED,HFScaleRepeats,"
+var (BeamNoise)		float						HFScaleRepeats;","
+var (BeamNoise)		float						HFScaleRepeats;",
+1400,BeamEmitter,Kizoky,51,52,PARSED,UseHighFrequencyScale,"
+var (BeamNoise)		bool						UseHighFrequencyScale;","
+var (BeamNoise)		bool						UseHighFrequencyScale;",
+1400,BeamEmitter,Kizoky,52,53,PARSED,UseLowFrequencyScale,"
+var (BeamNoise)		bool						UseLowFrequencyScale;","
+var (BeamNoise)		bool						UseLowFrequencyScale;",
+1400,BeamEmitter,Kizoky,53,54,PARSED,NoiseDeterminesEndPoint,"
+var (BeamNoise)		bool						NoiseDeterminesEndPoint;","
+var (BeamNoise)		bool						NoiseDeterminesEndPoint;",
+1400,BeamEmitter,Kizoky,54,56,PARSED,UseBranching,"
+
+var (BeamBranching) bool						UseBranching;","
+
+var (BeamBranching) bool						UseBranching;",
+1400,BeamEmitter,Kizoky,56,57,PARSED,BranchProbability,"
+var (BeamBranching)	range						BranchProbability;","
+var (BeamBranching)	range						BranchProbability;",
+1400,BeamEmitter,Kizoky,57,58,PARSED,BranchEmitter,"
+var (BeamBranching)	int							BranchEmitter;","
+var (BeamBranching)	int							BranchEmitter;",
+1400,BeamEmitter,Kizoky,58,59,PARSED,BranchSpawnAmountRange,"
+var (BeamBranching) range						BranchSpawnAmountRange;","
+var (BeamBranching) range						BranchSpawnAmountRange;",
+1400,BeamEmitter,Kizoky,59,60,PARSED,LinkupLifetime,"
+var (BeamBranching) bool						LinkupLifetime;","
+var (BeamBranching) bool						LinkupLifetime;",
+1400,BeamEmitter,Kizoky,60,62,PARSED,SheetsUsed,"
+
+var	transient		int							SheetsUsed;","
+
+var	transient		int							SheetsUsed;",transient
+1400,BeamEmitter,Kizoky,62,63,PARSED,VerticesPerParticle,"
+var transient		int							VerticesPerParticle;","
+var transient		int							VerticesPerParticle;",transient
+1400,BeamEmitter,Kizoky,63,64,PARSED,IndicesPerParticle,"
+var transient		int							IndicesPerParticle;","
+var transient		int							IndicesPerParticle;",transient
+1400,BeamEmitter,Kizoky,64,65,PARSED,PrimitivesPerParticle,"
+var transient		int							PrimitivesPerParticle;","
+var transient		int							PrimitivesPerParticle;",transient
+1400,BeamEmitter,Kizoky,65,66,PARSED,BeamValueSum,"
+var transient		float						BeamValueSum;","
+var transient		float						BeamValueSum;",transient
+1400,BeamEmitter,Kizoky,66,67,PARSED,HFPoints,"
+var transient		array<ParticleBeamData>		HFPoints;","
+var transient		array<ParticleBeamData>		HFPoints;",transient
+1400,BeamEmitter,Kizoky,67,68,PARSED,LFPoints,"
+var transient		array<vector>				LFPoints;","
+var transient		array<vector>				LFPoints;",transient
+1400,BeamEmitter,Kizoky,68,69,PARSED,HitActors,"
+var transient		array<actor>				HitActors;","
+var transient		array<actor>				HitActors;",transient
+1403,StationaryWeapons,STP,11,13,PARSED,TeamIndex,"
+
+var()	int  TeamIndex;","
+
+var()	int  TeamIndex;",
+1403,StationaryWeapons,STP,13,14,PARSED,bIgnoreTeammates,"			// The team that owns this weapon
+var()   bool bIgnoreTeammates;","			                                  
+var()   bool bIgnoreTeammates;",
+1403,StationaryWeapons,STP,14,15,PARSED,Meshes,"	// This weapon will ignore teammates
+var()	StaticMesh Meshes[2];","	                                     
+var()	StaticMesh Meshes[2];",
+1403,StationaryWeapons,STP,15,17,PARSED,bActive,"	// What meshes to use
+
+var 	byte bActive;","	                      
+
+var 	byte bActive;",
+1403,StationaryWeapons,STP,17,18,PARSED,bLastActive,"			// Is this weapon active
+var	byte bLastActive;","			                         
+var	byte bLastActive;",
+1403,StationaryWeapons,Kizoky,11,13,PARSED,TeamIndex,"
+
+var()	int  TeamIndex;","
+
+var()	int  TeamIndex;",
+1403,StationaryWeapons,Kizoky,13,14,PARSED,bIgnoreTeammates,"			// The team that owns this weapon
+var()   bool bIgnoreTeammates;","			                                 
+var()   bool bIgnoreTeammates;",
+1403,StationaryWeapons,Kizoky,14,15,PARSED,Meshes,"	// This weapon will ignore teammates
+var()	StaticMesh Meshes[2];","	                                    
+var()	StaticMesh Meshes[2];",
+1403,StationaryWeapons,Kizoky,15,17,PARSED,bActive,"	// What meshes to use
+
+var 	byte bActive;","	                     
+
+var 	byte bActive;",
+1403,StationaryWeapons,Kizoky,17,18,PARSED,bLastActive,"			// Is this weapon active
+var	byte bLastActive;","			                        
+var	byte bLastActive;",
+1404,TerrainInfo,STP,89,91,PARSED,TerrainSectorSize,"
+
+var() int						TerrainSectorSize;","
+
+var() int						TerrainSectorSize;",
+1404,TerrainInfo,STP,91,92,PARSED,TerrainMap,"
+var() Texture					TerrainMap;","
+var() Texture					TerrainMap;",
+1404,TerrainInfo,STP,92,93,PARSED,TerrainScale,"
+var() vector					TerrainScale;","
+var() vector					TerrainScale;",
+1404,TerrainInfo,STP,93,94,PARSED,Layers,"
+var() TerrainLayer				Layers[32];","
+var() TerrainLayer				Layers[32];",
+1404,TerrainInfo,STP,94,95,PARSED,DecoLayers,"
+var() array<DecorationLayer>	DecoLayers;","
+var() array<DecorationLayer>	DecoLayers;",
+1404,TerrainInfo,STP,95,96,PARSED,Inverted,"
+var() bool						Inverted;","
+var() bool						Inverted;",
+1404,TerrainInfo,STP,96,101,PARSED,JustLoaded,"
+
+//
+// Internal data
+//
+var transient int							JustLoaded;","
+
+   
+                 
+   
+var transient int							JustLoaded;",transient
+1404,TerrainInfo,STP,101,102,PARSED,DecoLayerData,"
+var	native const array<DecorationLayerData> DecoLayerData;","
+var	native const array<DecorationLayerData> DecoLayerData;",native const
+1404,TerrainInfo,STP,102,103,PARSED,Sectors,"
+var native const array<TerrainSector>		Sectors;","
+var native const array<TerrainSector>		Sectors;",native const
+1404,TerrainInfo,STP,103,104,PARSED,Vertices,"
+var native const array<vector>				Vertices;","
+var native const array<vector>				Vertices;",native const
+1404,TerrainInfo,STP,104,105,PARSED,HeightmapX,"
+var native const int						HeightmapX;","
+var native const int						HeightmapX;",native const
+1404,TerrainInfo,STP,105,106,PARSED,HeightmapY,"
+var native const int 						HeightmapY;","
+var native const int 						HeightmapY;",native const
+1404,TerrainInfo,STP,106,107,PARSED,SectorsX,"
+var native const int 						SectorsX;","
+var native const int 						SectorsX;",native const
+1404,TerrainInfo,STP,107,108,PARSED,SectorsY,"
+var native const int 						SectorsY;","
+var native const int 						SectorsY;",native const
+1404,TerrainInfo,STP,108,109,PARSED,Primitive,"
+var native const TerrainPrimitive 			Primitive;","
+var native const TerrainPrimitive 			Primitive;",native const
+1404,TerrainInfo,STP,109,110,PARSED,FaceNormals,"
+var native const array<NormalPair>			FaceNormals;","
+var native const array<NormalPair>			FaceNormals;",native const
+1404,TerrainInfo,STP,110,111,PARSED,ToWorld,"
+var native const vector						ToWorld[4];","
+var native const vector						ToWorld[4];",native const
+1404,TerrainInfo,STP,111,112,PARSED,ToHeightmap,"
+var native const vector						ToHeightmap[4];","
+var native const vector						ToHeightmap[4];",native const
+1404,TerrainInfo,STP,112,113,PARSED,SelectedVertices,"
+var native const array<int>					SelectedVertices;","
+var native const array<int>					SelectedVertices;",native const
+1404,TerrainInfo,STP,113,114,PARSED,ShowGrid,"
+var native const int						ShowGrid;","
+var native const int						ShowGrid;",native const
+1404,TerrainInfo,STP,114,115,PARSED,QuadVisibilityBitmap,"
+var const array<int>						QuadVisibilityBitmap;","
+var const array<int>						QuadVisibilityBitmap;",const
+1404,TerrainInfo,STP,115,116,PARSED,EdgeTurnBitmap,"
+var const array<int>						EdgeTurnBitmap;","
+var const array<int>						EdgeTurnBitmap;",const
+1404,TerrainInfo,STP,116,117,PARSED,RenderCombinations,"
+var native const array<int>					RenderCombinations;","
+var native const array<int>					RenderCombinations;",native const
+1404,TerrainInfo,STP,117,118,PARSED,VertexStreams,"
+var native const array<int>					VertexStreams;","
+var native const array<int>					VertexStreams;",native const
+1404,TerrainInfo,STP,118,119,PARSED,VertexColors,"
+var native const array<color>				VertexColors;","
+var native const array<color>				VertexColors;",native const
+1404,TerrainInfo,STP,119,120,PARSED,PaintedColor,"
+var native const array<color>				PaintedColor;","
+var native const array<color>				PaintedColor;",native const
+1404,TerrainInfo,STP,120,123,PARSED,OldTerrainMap,"		// editor only
+
+// OLD
+var native const Texture OldTerrainMap;","		               
+
+       
+var native const Texture OldTerrainMap;",native const
+1404,TerrainInfo,STP,123,124,PARSED,OldHeightmap,"
+var native const array<byte> OldHeightmap;","
+var native const array<byte> OldHeightmap;",native const
+1404,TerrainInfo,Kizoky,90,92,PARSED,TerrainSectorSize,"
+
+var() int						TerrainSectorSize;","
+
+var() int						TerrainSectorSize;",
+1404,TerrainInfo,Kizoky,92,93,PARSED,TerrainMap,"
+var() Texture					TerrainMap;","
+var() Texture					TerrainMap;",
+1404,TerrainInfo,Kizoky,93,94,PARSED,TerrainScale,"
+var() vector					TerrainScale;","
+var() vector					TerrainScale;",
+1404,TerrainInfo,Kizoky,94,95,PARSED,Layers,"
+var() TerrainLayer				Layers[32];","
+var() TerrainLayer				Layers[32];",
+1404,TerrainInfo,Kizoky,95,96,PARSED,DecoLayers,"
+var() array<DecorationLayer>	DecoLayers;","
+var() array<DecorationLayer>	DecoLayers;",
+1404,TerrainInfo,Kizoky,96,97,PARSED,Inverted,"
+var() bool						Inverted;","
+var() bool						Inverted;",
+1404,TerrainInfo,Kizoky,97,102,PARSED,JustLoaded,"
+
+//
+// Internal data
+//
+var transient int							JustLoaded;","
+
+  
+                
+  
+var transient int							JustLoaded;",transient
+1404,TerrainInfo,Kizoky,102,103,PARSED,DecoLayerData,"
+var	native const array<DecorationLayerData> DecoLayerData;","
+var	native const array<DecorationLayerData> DecoLayerData;",native const
+1404,TerrainInfo,Kizoky,103,104,PARSED,Sectors,"
+var native const array<TerrainSector>		Sectors;","
+var native const array<TerrainSector>		Sectors;",native const
+1404,TerrainInfo,Kizoky,104,105,PARSED,Vertices,"
+var native const array<vector>				Vertices;","
+var native const array<vector>				Vertices;",native const
+1404,TerrainInfo,Kizoky,105,106,PARSED,HeightmapX,"
+var native const int						HeightmapX;","
+var native const int						HeightmapX;",native const
+1404,TerrainInfo,Kizoky,106,107,PARSED,HeightmapY,"
+var native const int 						HeightmapY;","
+var native const int 						HeightmapY;",native const
+1404,TerrainInfo,Kizoky,107,108,PARSED,SectorsX,"
+var native const int 						SectorsX;","
+var native const int 						SectorsX;",native const
+1404,TerrainInfo,Kizoky,108,109,PARSED,SectorsY,"
+var native const int 						SectorsY;","
+var native const int 						SectorsY;",native const
+1404,TerrainInfo,Kizoky,109,110,PARSED,Primitive,"
+var native const TerrainPrimitive 			Primitive;","
+var native const TerrainPrimitive 			Primitive;",native const
+1404,TerrainInfo,Kizoky,110,111,PARSED,FaceNormals,"
+var native const array<NormalPair>			FaceNormals;","
+var native const array<NormalPair>			FaceNormals;",native const
+1404,TerrainInfo,Kizoky,111,112,PARSED,ToWorld,"
+var native const vector						ToWorld[4];","
+var native const vector						ToWorld[4];",native const
+1404,TerrainInfo,Kizoky,112,113,PARSED,ToHeightmap,"
+var native const vector						ToHeightmap[4];","
+var native const vector						ToHeightmap[4];",native const
+1404,TerrainInfo,Kizoky,113,114,PARSED,SelectedVertices,"
+var native const array<int>					SelectedVertices;","
+var native const array<int>					SelectedVertices;",native const
+1404,TerrainInfo,Kizoky,114,115,PARSED,ShowGrid,"
+var native const int						ShowGrid;","
+var native const int						ShowGrid;",native const
+1404,TerrainInfo,Kizoky,115,116,PARSED,QuadVisibilityBitmap,"
+var const array<int>						QuadVisibilityBitmap;","
+var const array<int>						QuadVisibilityBitmap;",const
+1404,TerrainInfo,Kizoky,116,117,PARSED,EdgeTurnBitmap,"
+var const array<int>						EdgeTurnBitmap;","
+var const array<int>						EdgeTurnBitmap;",const
+1404,TerrainInfo,Kizoky,117,118,PARSED,RenderCombinations,"
+var native const array<int>					RenderCombinations;","
+var native const array<int>					RenderCombinations;",native const
+1404,TerrainInfo,Kizoky,118,119,PARSED,VertexStreams,"
+var native const array<int>					VertexStreams;","
+var native const array<int>					VertexStreams;",native const
+1404,TerrainInfo,Kizoky,119,120,PARSED,VertexColors,"
+var native const array<color>				VertexColors;","
+var native const array<color>				VertexColors;",native const
+1404,TerrainInfo,Kizoky,120,121,PARSED,PaintedColor,"
+var native const array<color>				PaintedColor;","
+var native const array<color>				PaintedColor;",native const
+1404,TerrainInfo,Kizoky,121,124,PARSED,OldTerrainMap,"		// editor only
+
+// OLD
+var native const Texture OldTerrainMap;","		              
+
+      
+var native const Texture OldTerrainMap;",native const
+1404,TerrainInfo,Kizoky,124,125,PARSED,OldHeightmap,"
+var native const array<byte> OldHeightmap;","
+var native const array<byte> OldHeightmap;",native const
+1405,Engine,STP,8,20,PARSED,Cylinder,"
+
+// RWS CHANGE: Bug fix per unprog -- these aren't used in script and cause a crash if written out via SaveConfig()
+// Drivers.
+//var(Drivers) config class<AudioSubsystem> AudioDevice;
+//var(Drivers) config class<Interaction>    Console;				// The default system console
+//var(Drivers) config class<Interaction>	  DefaultMenu;			// The default system menu 
+//var(Drivers) config class<Interaction>	  DefaultPlayerMenu;	// The default player menu
+//var(Drivers) config class<NetDriver>      NetworkDevice;
+//var(Drivers) config class<Language>       Language;
+
+// Variables.
+var primitive Cylinder;","
+
+                                                                                                                   
+            
+                                                         
+                                                                                      
+                                                                                      
+                                                                                         
+                                                           
+                                                      
+
+              
+var primitive Cylinder;",
+1405,Engine,STP,20,21,PARSED,Client,"
+var const client Client;","
+var const client Client;",const
+1405,Engine,STP,21,22,PARSED,Audio,"
+var const audiosubsystem Audio;","
+var const audiosubsystem Audio;",const
+1405,Engine,STP,22,23,PARSED,GRenDev,"
+var const renderdevice GRenDev;","
+var const renderdevice GRenDev;",const
+1405,Engine,STP,23,26,PARSED,bShowFrameRate,"
+
+// Stats.
+var int bShowFrameRate;","
+
+          
+var int bShowFrameRate;",
+1405,Engine,STP,26,27,PARSED,bShowRenderStats,"
+var int bShowRenderStats;","
+var int bShowRenderStats;",
+1405,Engine,STP,27,28,PARSED,bShowHardwareStats,"
+var int bShowHardwareStats;","
+var int bShowHardwareStats;",
+1405,Engine,STP,28,29,PARSED,bShowGameStats,"
+var int bShowGameStats;","
+var int bShowGameStats;",
+1405,Engine,STP,29,30,PARSED,bShowAnimStats,"
+var int bShowAnimStats;","
+var int bShowAnimStats;",
+1405,Engine,STP,30,31,PARSED,bShowNetStats,"		 // Show animation statistics.
+var int bShowNetStats;","		                               
+var int bShowNetStats;",
+1405,Engine,STP,31,32,PARSED,bShowHistograph,"
+var int bShowHistograph;","
+var int bShowHistograph;",
+1405,Engine,STP,32,33,PARSED,bShowXboxMemStats,"
+var int bShowXboxMemStats;","
+var int bShowXboxMemStats;",
+1405,Engine,STP,33,34,PARSED,bShowMatineeStats,"
+var int bShowMatineeStats;","
+var int bShowMatineeStats;",
+1405,Engine,STP,34,35,PARSED,bShowAudioStats,"	// Show Matinee specific information
+var int bShowAudioStats;","	                                     
+var int bShowAudioStats;",
+1405,Engine,STP,35,37,PARSED,TickCycles|GameCycles|ClientCycles,"
+
+var int TickCycles, GameCycles, ClientCycles;","
+
+var int TickCycles, GameCycles, ClientCycles;",
+1405,Engine,STP,37,38,PARSED,CacheSizeMegs,"
+var(Settings) config int CacheSizeMegs;","
+var(Settings) config int CacheSizeMegs;",config
+1405,Engine,STP,38,39,PARSED,UseSound,"
+var(Settings) config bool UseSound;","
+var(Settings) config bool UseSound;",config
+1405,Engine,STP,39,40,PARSED,CurrentTickRate,"
+var(Settings) float CurrentTickRate;","
+var(Settings) float CurrentTickRate;",
+1405,Engine,STP,40,76,PARSED,C_WorldBox|C_GroundPlane|C_GroundHighlight|C_BrushWire|C_Pivot|C_Select|C_Current|C_AddWire|C_SubtractWire|C_GreyWire|C_BrushVertex|C_BrushSnap|C_Invalid|C_ActorWire|C_ActorHiWire|C_Black|C_White|C_Mask|C_SemiSolidWire|C_NonSolidWire|C_WireBackground|C_WireGridAxis|C_ActorArrow|C_ScaleBox|C_ScaleBoxHi|C_ZoneWire|C_Mover|C_OrthoBackground|C_StaticMesh|C_VolumeBrush|C_ConstraintLine|C_AnimMesh|C_TerrainWire,"
+
+// Color preferences.
+var(Colors) config color
+	C_WorldBox,
+	C_GroundPlane,
+	C_GroundHighlight,
+	C_BrushWire,
+	C_Pivot,
+	C_Select,
+	C_Current,
+	C_AddWire,
+	C_SubtractWire,
+	C_GreyWire,
+	C_BrushVertex,
+	C_BrushSnap,
+	C_Invalid,
+	C_ActorWire,
+	C_ActorHiWire,
+	C_Black,
+	C_White,
+	C_Mask,
+	C_SemiSolidWire,
+	C_NonSolidWire,
+	C_WireBackground,
+	C_WireGridAxis,
+	C_ActorArrow,
+	C_ScaleBox,
+	C_ScaleBoxHi,
+	C_ZoneWire,
+	C_Mover,
+	C_OrthoBackground,
+	C_StaticMesh,
+	C_VolumeBrush,
+	C_ConstraintLine,
+	C_AnimMesh,
+	C_TerrainWire;","
+
+                      
+var(Colors) config color
+	C_WorldBox,
+	C_GroundPlane,
+	C_GroundHighlight,
+	C_BrushWire,
+	C_Pivot,
+	C_Select,
+	C_Current,
+	C_AddWire,
+	C_SubtractWire,
+	C_GreyWire,
+	C_BrushVertex,
+	C_BrushSnap,
+	C_Invalid,
+	C_ActorWire,
+	C_ActorHiWire,
+	C_Black,
+	C_White,
+	C_Mask,
+	C_SemiSolidWire,
+	C_NonSolidWire,
+	C_WireBackground,
+	C_WireGridAxis,
+	C_ActorArrow,
+	C_ScaleBox,
+	C_ScaleBoxHi,
+	C_ZoneWire,
+	C_Mover,
+	C_OrthoBackground,
+	C_StaticMesh,
+	C_VolumeBrush,
+	C_ConstraintLine,
+	C_AnimMesh,
+	C_TerrainWire;",config
+1405,Engine,Kizoky,8,20,PARSED,Cylinder,"
+
+// RWS CHANGE: Bug fix per unprog -- these aren't used in script and cause a crash if written out via SaveConfig()
+// Drivers.
+//var(Drivers) config class<AudioSubsystem> AudioDevice;
+//var(Drivers) config class<Interaction>    Console;				// The default system console
+//var(Drivers) config class<Interaction>	  DefaultMenu;			// The default system menu 
+//var(Drivers) config class<Interaction>	  DefaultPlayerMenu;	// The default player menu
+//var(Drivers) config class<NetDriver>      NetworkDevice;
+//var(Drivers) config class<Language>       Language;
+
+// Variables.
+var primitive Cylinder;","
+
+                                                                                                                  
+           
+                                                        
+                                                                                     
+                                                                                     
+                                                                                        
+                                                          
+                                                     
+
+             
+var primitive Cylinder;",
+1405,Engine,Kizoky,20,21,PARSED,Client,"
+var const client Client;","
+var const client Client;",const
+1405,Engine,Kizoky,21,22,PARSED,Audio,"
+var const audiosubsystem Audio;","
+var const audiosubsystem Audio;",const
+1405,Engine,Kizoky,22,23,PARSED,GRenDev,"
+var const renderdevice GRenDev;","
+var const renderdevice GRenDev;",const
+1405,Engine,Kizoky,23,24,PARSED,GSteam,"
+var private const native Steam GSteam;","
+var private const native Steam GSteam;",private const native
+1405,Engine,Kizoky,24,27,PARSED,bShowFrameRate,"
+
+// Stats.
+var int bShowFrameRate;","
+
+         
+var int bShowFrameRate;",
+1405,Engine,Kizoky,27,28,PARSED,bShowRenderStats,"
+var int bShowRenderStats;","
+var int bShowRenderStats;",
+1405,Engine,Kizoky,28,29,PARSED,bShowHardwareStats,"
+var int bShowHardwareStats;","
+var int bShowHardwareStats;",
+1405,Engine,Kizoky,29,30,PARSED,bShowGameStats,"
+var int bShowGameStats;","
+var int bShowGameStats;",
+1405,Engine,Kizoky,30,31,PARSED,bShowAnimStats,"
+var int bShowAnimStats;","
+var int bShowAnimStats;",
+1405,Engine,Kizoky,31,32,PARSED,bShowNetStats,"		 // Show animation statistics.
+var int bShowNetStats;","		                              
+var int bShowNetStats;",
+1405,Engine,Kizoky,32,33,PARSED,bShowHistograph,"
+var int bShowHistograph;","
+var int bShowHistograph;",
+1405,Engine,Kizoky,33,34,PARSED,bShowXboxMemStats,"
+var int bShowXboxMemStats;","
+var int bShowXboxMemStats;",
+1405,Engine,Kizoky,34,35,PARSED,bShowMatineeStats,"
+var int bShowMatineeStats;","
+var int bShowMatineeStats;",
+1405,Engine,Kizoky,35,36,PARSED,bShowAudioStats,"	// Show Matinee specific information
+var int bShowAudioStats;","	                                    
+var int bShowAudioStats;",
+1405,Engine,Kizoky,36,38,PARSED,TickCycles|GameCycles|ClientCycles,"
+
+var int TickCycles, GameCycles, ClientCycles;","
+
+var int TickCycles, GameCycles, ClientCycles;",
+1405,Engine,Kizoky,38,39,PARSED,CacheSizeMegs,"
+var(Settings) config int CacheSizeMegs;","
+var(Settings) config int CacheSizeMegs;",config
+1405,Engine,Kizoky,39,40,PARSED,UseSound,"
+var(Settings) config bool UseSound;","
+var(Settings) config bool UseSound;",config
+1405,Engine,Kizoky,40,41,PARSED,CurrentTickRate,"
+var(Settings) float CurrentTickRate;","
+var(Settings) float CurrentTickRate;",
+1405,Engine,Kizoky,41,80,PARSED,C_WorldBox|C_GroundPlane|C_GroundHighlight|C_BrushWire|C_Pivot|C_Select|C_Current|C_AddWire|C_SubtractWire|C_GreyWire|C_BrushVertex|C_BrushSnap|C_Invalid|C_ActorWire|C_ActorHiWire|C_Black|C_White|C_Mask|C_SemiSolidWire|C_NonSolidWire|C_WireBackground|C_WireGridAxis|C_ActorArrow|C_ScaleBox|C_ScaleBoxHi|C_ZoneWire|C_Mover|C_OrthoBackground|C_StaticMesh|C_VolumeBrush|C_ConstraintLine|C_AnimMesh|C_TerrainWire|C_KActor|C_ExplodableActor|C_DayBlocker,"
+
+// Color preferences.
+var(Colors) config color
+	C_WorldBox,
+	C_GroundPlane,
+	C_GroundHighlight,
+	C_BrushWire,
+	C_Pivot,
+	C_Select,
+	C_Current,
+	C_AddWire,
+	C_SubtractWire,
+	C_GreyWire,
+	C_BrushVertex,
+	C_BrushSnap,
+	C_Invalid,
+	C_ActorWire,
+	C_ActorHiWire,
+	C_Black,
+	C_White,
+	C_Mask,
+	C_SemiSolidWire,
+	C_NonSolidWire,
+	C_WireBackground,
+	C_WireGridAxis,
+	C_ActorArrow,
+	C_ScaleBox,
+	C_ScaleBoxHi,
+	C_ZoneWire,
+	C_Mover,
+	C_OrthoBackground,
+	C_StaticMesh,
+	C_VolumeBrush,
+	C_ConstraintLine,
+	C_AnimMesh,
+	C_TerrainWire,
+	C_KActor,
+	C_ExplodableActor,
+	C_DayBlocker;","
+
+                     
+var(Colors) config color
+	C_WorldBox,
+	C_GroundPlane,
+	C_GroundHighlight,
+	C_BrushWire,
+	C_Pivot,
+	C_Select,
+	C_Current,
+	C_AddWire,
+	C_SubtractWire,
+	C_GreyWire,
+	C_BrushVertex,
+	C_BrushSnap,
+	C_Invalid,
+	C_ActorWire,
+	C_ActorHiWire,
+	C_Black,
+	C_White,
+	C_Mask,
+	C_SemiSolidWire,
+	C_NonSolidWire,
+	C_WireBackground,
+	C_WireGridAxis,
+	C_ActorArrow,
+	C_ScaleBox,
+	C_ScaleBoxHi,
+	C_ZoneWire,
+	C_Mover,
+	C_OrthoBackground,
+	C_StaticMesh,
+	C_VolumeBrush,
+	C_ConstraintLine,
+	C_AnimMesh,
+	C_TerrainWire,
+	C_KActor,
+	C_ExplodableActor,
+	C_DayBlocker;",config
+1406,ParticleMaterial,STP,11,13,PARSED,ParticleBlending,"
+
+var const int				ParticleBlending;","
+
+var const int				ParticleBlending;",const
+1406,ParticleMaterial,STP,13,14,PARSED,BlendBetweenSubdivisions,"
+var const int				BlendBetweenSubdivisions;","
+var const int				BlendBetweenSubdivisions;",const
+1406,ParticleMaterial,STP,14,15,PARSED,RenderTwoSided,"
+var const int				RenderTwoSided;","
+var const int				RenderTwoSided;",const
+1406,ParticleMaterial,STP,15,16,PARSED,UseTFactor,"
+var const int				UseTFactor;","
+var const int				UseTFactor;",const
+1406,ParticleMaterial,STP,16,17,PARSED,BitmapMaterial,"
+var const bitmapmaterial	BitmapMaterial;","
+var const bitmapmaterial	BitmapMaterial;",const
+1406,ParticleMaterial,STP,17,18,PARSED,AlphaTest,"
+var const int				AlphaTest;","
+var const int				AlphaTest;",const
+1406,ParticleMaterial,STP,18,19,PARSED,AlphaRef,"
+var const int				AlphaRef;","
+var const int				AlphaRef;",const
+1406,ParticleMaterial,STP,19,20,PARSED,ZTest,"
+var const int				ZTest;","
+var const int				ZTest;",const
+1406,ParticleMaterial,STP,20,21,PARSED,ZWrite,"
+var const int				ZWrite;","
+var const int				ZWrite;",const
+1406,ParticleMaterial,STP,21,22,PARSED,Wireframe,"
+var const int				Wireframe;","
+var const int				Wireframe;",const
+1406,ParticleMaterial,STP,22,24,PARSED,AcceptsProjectors,"		
+
+var transient bool							AcceptsProjectors;","		
+
+var transient bool							AcceptsProjectors;",transient
+1406,ParticleMaterial,STP,24,25,PARSED,NumProjectors,"
+var transient const int						NumProjectors;","
+var transient const int						NumProjectors;",transient const
+1406,ParticleMaterial,STP,25,26,PARSED,Projectors,"
+var transient const ParticleProjectorInfo	Projectors[8];","
+var transient const ParticleProjectorInfo	Projectors[8];",transient const
+1406,ParticleMaterial,Kizoky,11,13,PARSED,ParticleBlending,"
+
+var const int				ParticleBlending;","
+
+var const int				ParticleBlending;",const
+1406,ParticleMaterial,Kizoky,13,14,PARSED,BlendBetweenSubdivisions,"
+var const int				BlendBetweenSubdivisions;","
+var const int				BlendBetweenSubdivisions;",const
+1406,ParticleMaterial,Kizoky,14,15,PARSED,RenderTwoSided,"
+var const int				RenderTwoSided;","
+var const int				RenderTwoSided;",const
+1406,ParticleMaterial,Kizoky,15,16,PARSED,UseTFactor,"
+var const int				UseTFactor;","
+var const int				UseTFactor;",const
+1406,ParticleMaterial,Kizoky,16,17,PARSED,BitmapMaterial,"
+var const bitmapmaterial	BitmapMaterial;","
+var const bitmapmaterial	BitmapMaterial;",const
+1406,ParticleMaterial,Kizoky,17,18,PARSED,AlphaTest,"
+var const int				AlphaTest;","
+var const int				AlphaTest;",const
+1406,ParticleMaterial,Kizoky,18,19,PARSED,AlphaRef,"
+var const int				AlphaRef;","
+var const int				AlphaRef;",const
+1406,ParticleMaterial,Kizoky,19,20,PARSED,ZTest,"
+var const int				ZTest;","
+var const int				ZTest;",const
+1406,ParticleMaterial,Kizoky,20,21,PARSED,ZWrite,"
+var const int				ZWrite;","
+var const int				ZWrite;",const
+1406,ParticleMaterial,Kizoky,21,22,PARSED,Wireframe,"
+var const int				Wireframe;","
+var const int				Wireframe;",const
+1406,ParticleMaterial,Kizoky,22,24,PARSED,AcceptsProjectors,"		
+
+var transient bool							AcceptsProjectors;","		
+
+var transient bool							AcceptsProjectors;",transient
+1406,ParticleMaterial,Kizoky,24,25,PARSED,NumProjectors,"
+var transient const int						NumProjectors;","
+var transient const int						NumProjectors;",transient const
+1406,ParticleMaterial,Kizoky,25,26,PARSED,Projectors,"
+var transient const ParticleProjectorInfo	Projectors[8];","
+var transient const ParticleProjectorInfo	Projectors[8];",transient const
+1407,FluidSurfaceOscillator,STP,13,16,PARSED,FluidInfo,"
+
+// FluidSurface to oscillate
+var() edfindable FluidSurfaceInfo	FluidInfo;","
+
+                             
+var() edfindable FluidSurfaceInfo	FluidInfo;",edfindable
+1407,FluidSurfaceOscillator,STP,16,17,PARSED,Frequency,"
+var() float							Frequency;","
+var() float							Frequency;",
+1407,FluidSurfaceOscillator,STP,17,18,PARSED,Phase,"
+var() byte							Phase;","
+var() byte							Phase;",
+1407,FluidSurfaceOscillator,STP,18,19,PARSED,Strength,"
+var() float							Strength;","
+var() float							Strength;",
+1407,FluidSurfaceOscillator,STP,19,20,PARSED,Radius,"
+var() float							Radius;","
+var() float							Radius;",
+1407,FluidSurfaceOscillator,STP,20,22,PARSED,OscTime,"
+
+var transient const float			OscTime;","
+
+var transient const float			OscTime;",transient const
+1407,FluidSurfaceOscillator,Kizoky,18,19,PARSED,Frequency,"
+var() float							Frequency;","
+var() float							Frequency;",
+1407,FluidSurfaceOscillator,Kizoky,19,20,PARSED,Phase,"
+var() byte							Phase;","
+var() byte							Phase;",
+1407,FluidSurfaceOscillator,Kizoky,20,21,PARSED,Strength,"
+var() float							Strength;","
+var() float							Strength;",
+1407,FluidSurfaceOscillator,Kizoky,21,22,PARSED,Radius,"
+var() float							Radius;","
+var() float							Radius;",
+1407,FluidSurfaceOscillator,Kizoky,22,24,PARSED,OscTime,"
+
+var transient const float			OscTime;","
+
+var transient const float			OscTime;",transient const
+1408,I3DL2Listener,STP,8,11,PARSED,EnvironmentSize,"
+
+
+var()			float		EnvironmentSize;","
+
+
+var()			float		EnvironmentSize;",
+1408,I3DL2Listener,STP,11,12,PARSED,EnvironmentDiffusion,"
+var()			float		EnvironmentDiffusion;","
+var()			float		EnvironmentDiffusion;",
+1408,I3DL2Listener,STP,12,13,PARSED,Room,"
+var()			int			Room;","
+var()			int			Room;",
+1408,I3DL2Listener,STP,13,14,PARSED,RoomHF,"
+var()			int			RoomHF;","
+var()			int			RoomHF;",
+1408,I3DL2Listener,STP,14,15,PARSED,RoomLF,"
+var()			int			RoomLF;","
+var()			int			RoomLF;",
+1408,I3DL2Listener,STP,15,16,PARSED,DecayTime,"
+var()			float		DecayTime;","
+var()			float		DecayTime;",
+1408,I3DL2Listener,STP,16,17,PARSED,DecayHFRatio,"
+var()			float		DecayHFRatio;","
+var()			float		DecayHFRatio;",
+1408,I3DL2Listener,STP,17,18,PARSED,DecayLFRatio,"
+var()			float		DecayLFRatio;","
+var()			float		DecayLFRatio;",
+1408,I3DL2Listener,STP,18,19,PARSED,Reflections,"
+var()			int			Reflections;","
+var()			int			Reflections;",
+1408,I3DL2Listener,STP,19,20,PARSED,ReflectionsDelay,"
+var()			float		ReflectionsDelay;","
+var()			float		ReflectionsDelay;",
+1408,I3DL2Listener,STP,20,21,PARSED,ReflectionsPan,"
+var()			vector		ReflectionsPan;","
+var()			vector		ReflectionsPan;",
+1408,I3DL2Listener,STP,21,22,PARSED,Reverb,"
+var()			int			Reverb;","
+var()			int			Reverb;",
+1408,I3DL2Listener,STP,22,23,PARSED,ReverbDelay,"
+var()			float		ReverbDelay;","
+var()			float		ReverbDelay;",
+1408,I3DL2Listener,STP,23,24,PARSED,ReverbPan,"
+var()			vector		ReverbPan;","
+var()			vector		ReverbPan;",
+1408,I3DL2Listener,STP,24,25,PARSED,EchoTime,"
+var()			float		EchoTime;","
+var()			float		EchoTime;",
+1408,I3DL2Listener,STP,25,26,PARSED,EchoDepth,"
+var()			float		EchoDepth;","
+var()			float		EchoDepth;",
+1408,I3DL2Listener,STP,26,27,PARSED,ModulationTime,"
+var()			float		ModulationTime;","
+var()			float		ModulationTime;",
+1408,I3DL2Listener,STP,27,28,PARSED,ModulationDepth,"
+var()			float		ModulationDepth;","
+var()			float		ModulationDepth;",
+1408,I3DL2Listener,STP,28,29,PARSED,RoomRolloffFactor,"
+var()			float		RoomRolloffFactor;","
+var()			float		RoomRolloffFactor;",
+1408,I3DL2Listener,STP,29,30,PARSED,AirAbsorptionHF,"
+var()			float		AirAbsorptionHF;","
+var()			float		AirAbsorptionHF;",
+1408,I3DL2Listener,STP,30,31,PARSED,HFReference,"
+var()			float		HFReference;","
+var()			float		HFReference;",
+1408,I3DL2Listener,STP,31,32,PARSED,LFReference,"
+var()			float		LFReference;","
+var()			float		LFReference;",
+1408,I3DL2Listener,STP,32,33,PARSED,bDecayTimeScale,"
+var()			bool		bDecayTimeScale;","
+var()			bool		bDecayTimeScale;",
+1408,I3DL2Listener,STP,33,34,PARSED,bReflectionsScale,"
+var()			bool		bReflectionsScale;","
+var()			bool		bReflectionsScale;",
+1408,I3DL2Listener,STP,34,35,PARSED,bReflectionsDelayScale,"
+var()			bool		bReflectionsDelayScale;","
+var()			bool		bReflectionsDelayScale;",
+1408,I3DL2Listener,STP,35,36,PARSED,bReverbScale,"
+var()			bool		bReverbScale;","
+var()			bool		bReverbScale;",
+1408,I3DL2Listener,STP,36,37,PARSED,bReverbDelayScale,"
+var()			bool		bReverbDelayScale;","
+var()			bool		bReverbDelayScale;",
+1408,I3DL2Listener,STP,37,38,PARSED,bEchoTimeScale,"
+var()			bool		bEchoTimeScale;","
+var()			bool		bEchoTimeScale;",
+1408,I3DL2Listener,STP,38,39,PARSED,bModulationTimeScale,"
+var()			bool		bModulationTimeScale;","
+var()			bool		bModulationTimeScale;",
+1408,I3DL2Listener,STP,39,40,PARSED,bDecayHFLimit,"
+var()			bool		bDecayHFLimit;","
+var()			bool		bDecayHFLimit;",
+1408,I3DL2Listener,STP,40,42,PARSED,Environment,"
+
+var	transient	int			Environment;","
+
+var	transient	int			Environment;",transient
+1408,I3DL2Listener,STP,42,43,PARSED,Updated,"
+var transient	int			Updated;","
+var transient	int			Updated;",transient
+1408,I3DL2Listener,Kizoky,8,11,PARSED,EnvironmentSize,"
+
+
+var()			float		EnvironmentSize;","
+
+
+var()			float		EnvironmentSize;",
+1408,I3DL2Listener,Kizoky,11,12,PARSED,EnvironmentDiffusion,"
+var()			float		EnvironmentDiffusion;","
+var()			float		EnvironmentDiffusion;",
+1408,I3DL2Listener,Kizoky,12,13,PARSED,Room,"
+var()			int			Room;","
+var()			int			Room;",
+1408,I3DL2Listener,Kizoky,13,14,PARSED,RoomHF,"
+var()			int			RoomHF;","
+var()			int			RoomHF;",
+1408,I3DL2Listener,Kizoky,14,15,PARSED,RoomLF,"
+var()			int			RoomLF;","
+var()			int			RoomLF;",
+1408,I3DL2Listener,Kizoky,15,16,PARSED,DecayTime,"
+var()			float		DecayTime;","
+var()			float		DecayTime;",
+1408,I3DL2Listener,Kizoky,16,17,PARSED,DecayHFRatio,"
+var()			float		DecayHFRatio;","
+var()			float		DecayHFRatio;",
+1408,I3DL2Listener,Kizoky,17,18,PARSED,DecayLFRatio,"
+var()			float		DecayLFRatio;","
+var()			float		DecayLFRatio;",
+1408,I3DL2Listener,Kizoky,18,19,PARSED,Reflections,"
+var()			int			Reflections;","
+var()			int			Reflections;",
+1408,I3DL2Listener,Kizoky,19,20,PARSED,ReflectionsDelay,"
+var()			float		ReflectionsDelay;","
+var()			float		ReflectionsDelay;",
+1408,I3DL2Listener,Kizoky,20,21,PARSED,ReflectionsPan,"
+var()			vector		ReflectionsPan;","
+var()			vector		ReflectionsPan;",
+1408,I3DL2Listener,Kizoky,21,22,PARSED,Reverb,"
+var()			int			Reverb;","
+var()			int			Reverb;",
+1408,I3DL2Listener,Kizoky,22,23,PARSED,ReverbDelay,"
+var()			float		ReverbDelay;","
+var()			float		ReverbDelay;",
+1408,I3DL2Listener,Kizoky,23,24,PARSED,ReverbPan,"
+var()			vector		ReverbPan;","
+var()			vector		ReverbPan;",
+1408,I3DL2Listener,Kizoky,24,25,PARSED,EchoTime,"
+var()			float		EchoTime;","
+var()			float		EchoTime;",
+1408,I3DL2Listener,Kizoky,25,26,PARSED,EchoDepth,"
+var()			float		EchoDepth;","
+var()			float		EchoDepth;",
+1408,I3DL2Listener,Kizoky,26,27,PARSED,ModulationTime,"
+var()			float		ModulationTime;","
+var()			float		ModulationTime;",
+1408,I3DL2Listener,Kizoky,27,28,PARSED,ModulationDepth,"
+var()			float		ModulationDepth;","
+var()			float		ModulationDepth;",
+1408,I3DL2Listener,Kizoky,28,29,PARSED,RoomRolloffFactor,"
+var()			float		RoomRolloffFactor;","
+var()			float		RoomRolloffFactor;",
+1408,I3DL2Listener,Kizoky,29,30,PARSED,AirAbsorptionHF,"
+var()			float		AirAbsorptionHF;","
+var()			float		AirAbsorptionHF;",
+1408,I3DL2Listener,Kizoky,30,31,PARSED,HFReference,"
+var()			float		HFReference;","
+var()			float		HFReference;",
+1408,I3DL2Listener,Kizoky,31,32,PARSED,LFReference,"
+var()			float		LFReference;","
+var()			float		LFReference;",
+1408,I3DL2Listener,Kizoky,32,33,PARSED,bDecayTimeScale,"
+var()			bool		bDecayTimeScale;","
+var()			bool		bDecayTimeScale;",
+1408,I3DL2Listener,Kizoky,33,34,PARSED,bReflectionsScale,"
+var()			bool		bReflectionsScale;","
+var()			bool		bReflectionsScale;",
+1408,I3DL2Listener,Kizoky,34,35,PARSED,bReflectionsDelayScale,"
+var()			bool		bReflectionsDelayScale;","
+var()			bool		bReflectionsDelayScale;",
+1408,I3DL2Listener,Kizoky,35,36,PARSED,bReverbScale,"
+var()			bool		bReverbScale;","
+var()			bool		bReverbScale;",
+1408,I3DL2Listener,Kizoky,36,37,PARSED,bReverbDelayScale,"
+var()			bool		bReverbDelayScale;","
+var()			bool		bReverbDelayScale;",
+1408,I3DL2Listener,Kizoky,37,38,PARSED,bEchoTimeScale,"
+var()			bool		bEchoTimeScale;","
+var()			bool		bEchoTimeScale;",
+1408,I3DL2Listener,Kizoky,38,39,PARSED,bModulationTimeScale,"
+var()			bool		bModulationTimeScale;","
+var()			bool		bModulationTimeScale;",
+1408,I3DL2Listener,Kizoky,39,40,PARSED,bDecayHFLimit,"
+var()			bool		bDecayHFLimit;","
+var()			bool		bDecayHFLimit;",
+1408,I3DL2Listener,Kizoky,40,42,PARSED,Environment,"
+
+var	transient	int			Environment;","
+
+var	transient	int			Environment;",transient
+1408,I3DL2Listener,Kizoky,42,43,PARSED,Updated,"
+var transient	int			Updated;","
+var transient	int			Updated;",transient
+1410,LevelSummary,STP,6,8,PARSED,Title,"
+
+var(LevelSummary) localized String Title;","
+
+var(LevelSummary) localized String Title;",localized
+1410,LevelSummary,STP,8,9,PARSED,Author,"
+var(LevelSummary) String Author;","
+var(LevelSummary) String Author;",
+1410,LevelSummary,STP,9,10,PARSED,Description,"
+var(LevelSummary) String Description;","
+var(LevelSummary) String Description;",
+1410,LevelSummary,STP,10,12,PARSED,Screenshot,"
+
+var(LevelSummary) Material Screenshot;","
+
+var(LevelSummary) Material Screenshot;",
+1410,LevelSummary,STP,12,13,PARSED,DecoTextName,"
+var(LevelSummary) String DecoTextName;","
+var(LevelSummary) String DecoTextName;",
+1410,LevelSummary,STP,13,15,PARSED,IdealPlayerCountMin,"
+
+var(LevelSummary) int IdealPlayerCountMin;","
+
+var(LevelSummary) int IdealPlayerCountMin;",
+1410,LevelSummary,STP,15,16,PARSED,IdealPlayerCountMax,"
+var(LevelSummary) int IdealPlayerCountMax;","
+var(LevelSummary) int IdealPlayerCountMax;",
+1410,LevelSummary,STP,16,19,PARSED,bGrabBagCompatible,"
+
+// RWS CHANGE: Added new GrabBag flag
+var(LevelSummary) bool	bGrabBagCompatible;","
+
+                                      
+var(LevelSummary) bool	bGrabBagCompatible;",
+1410,LevelSummary,STP,19,21,PARSED,HideFromMenus,"		// Whether this map is compatible with GrabBag game type
+
+var(LevelSummary) bool HideFromMenus;","		                                                         
+
+var(LevelSummary) bool HideFromMenus;",
+1410,LevelSummary,STP,21,23,PARSED,SinglePlayerTeamSize,"
+
+var(SinglePlayer) int   SinglePlayerTeamSize;","
+
+var(SinglePlayer) int   SinglePlayerTeamSize;",
+1410,LevelSummary,STP,23,25,PARSED,LevelEnterText,"
+
+var() localized string LevelEnterText;","
+
+var() localized string LevelEnterText;",localized
+1410,LevelSummary,Kizoky,6,8,PARSED,Title,"
+
+var(LevelSummary) localized String Title;","
+
+var(LevelSummary) localized String Title;",localized
+1410,LevelSummary,Kizoky,8,9,PARSED,Author,"
+var(LevelSummary) String Author;","
+var(LevelSummary) String Author;",
+1410,LevelSummary,Kizoky,9,10,PARSED,Description,"
+var(LevelSummary) String Description;","
+var(LevelSummary) String Description;",
+1410,LevelSummary,Kizoky,10,12,PARSED,Screenshot,"
+
+var(LevelSummary) Material Screenshot;","
+
+var(LevelSummary) Material Screenshot;",
+1410,LevelSummary,Kizoky,12,13,PARSED,DecoTextName,"
+var(LevelSummary) String DecoTextName;","
+var(LevelSummary) String DecoTextName;",
+1410,LevelSummary,Kizoky,13,15,PARSED,IdealPlayerCountMin,"
+
+var(LevelSummary) int IdealPlayerCountMin;","
+
+var(LevelSummary) int IdealPlayerCountMin;",
+1410,LevelSummary,Kizoky,15,16,PARSED,IdealPlayerCountMax,"
+var(LevelSummary) int IdealPlayerCountMax;","
+var(LevelSummary) int IdealPlayerCountMax;",
+1410,LevelSummary,Kizoky,16,19,PARSED,bGrabBagCompatible,"
+
+// RWS CHANGE: Added new GrabBag flag
+var(LevelSummary) bool	bGrabBagCompatible;","
+
+                                     
+var(LevelSummary) bool	bGrabBagCompatible;",
+1410,LevelSummary,Kizoky,19,21,PARSED,HideFromMenus,"		// Whether this map is compatible with GrabBag game type
+
+var(LevelSummary) bool HideFromMenus;","		                                                        
+
+var(LevelSummary) bool HideFromMenus;",
+1410,LevelSummary,Kizoky,21,23,PARSED,SinglePlayerTeamSize,"
+
+var(SinglePlayer) int   SinglePlayerTeamSize;","
+
+var(SinglePlayer) int   SinglePlayerTeamSize;",
+1410,LevelSummary,Kizoky,23,25,PARSED,LevelEnterText,"
+
+var() localized string LevelEnterText;","
+
+var() localized string LevelEnterText;",localized
+1411,AIMarker,STP,10,12,PARSED,markedScript,"
+
+var AIScript markedScript;","
+
+var AIScript markedScript;",
+1411,AIMarker,Kizoky,10,12,PARSED,markedScript,"
+
+var AIScript markedScript;","
+
+var AIScript markedScript;",
+1413,PathNode,STP,6,8,PARSED,NextNode,"
+
+var PathNode NextNode;","
+
+var PathNode NextNode;",
+1413,PathNode,STP,8,13,PARSED,bNoRandomCost,"		// Next path node in the linked list of nodes similar
+							// to this one. Homenodes use this to link each other
+							// together by tag. Pathnodes use it to just link 
+							// all remaining non-home pathnodes together.
+
+var()bool bNoRandomCost;","		                                                      
+							                                                      
+							                                                   
+							                                              
+
+var()bool bNoRandomCost;",
+1413,PathNode,Kizoky,10,15,PARSED,bNoRandomCost,"		// Next path node in the linked list of nodes similar
+							// to this one. Homenodes use this to link each other
+							// together by tag. Pathnodes use it to just link 
+							// all remaining non-home pathnodes together.
+
+var()bool bNoRandomCost;","		                                                     
+							                                                     
+							                                                  
+							                                             
+
+var()bool bNoRandomCost;",
+1415,KCarWheelJoint,STP,9,12,PARSED,KSteerAngle,"
+
+// STEERING
+var(KarmaConstraint) float KSteerAngle;","
+
+            
+var(KarmaConstraint) float KSteerAngle;",
+1415,KCarWheelJoint,STP,12,13,PARSED,KProportionalGap,"       // desired steering angle to achieve using controller (65535 = 360 deg)
+var(KarmaConstraint) float KProportionalGap;","                                                                               
+var(KarmaConstraint) float KProportionalGap;",
+1415,KCarWheelJoint,STP,13,14,PARSED,KMaxSteerTorque,"  // for steering controller (65535 = 360 deg)
+var(KarmaConstraint) float KMaxSteerTorque;","                                               
+var(KarmaConstraint) float KMaxSteerTorque;",
+1415,KCarWheelJoint,STP,14,15,PARSED,KMaxSteerSpeed,"   // for steering controller
+var(KarmaConstraint) float KMaxSteerSpeed;","                              
+var(KarmaConstraint) float KMaxSteerSpeed;",
+1415,KCarWheelJoint,STP,15,16,PARSED,bKSteeringLocked,"    // for steering controller (65535 = 1 rotation per second)
+var(KarmaConstraint) bool  bKSteeringLocked;","                                                               
+var(KarmaConstraint) bool  bKSteeringLocked;",
+1415,KCarWheelJoint,STP,16,19,PARSED,KMotorTorque,"   // steering 'locked' in straight ahead direction
+
+// MOTOR
+var(KarmaConstraint) float KMotorTorque;","                                                    
+
+         
+var(KarmaConstraint) float KMotorTorque;",
+1415,KCarWheelJoint,STP,19,20,PARSED,KMaxSpeed,"      // torque applied to drive this wheel (can be negative)
+var(KarmaConstraint) float KMaxSpeed;","                                                              
+var(KarmaConstraint) float KMaxSpeed;",
+1415,KCarWheelJoint,STP,20,21,PARSED,KBraking,"         // max speed to try and reach using KMotorTorque (65535 = 1 rotation per second)
+var(KarmaConstraint) float KBraking;","                                                                                          
+var(KarmaConstraint) float KBraking;",
+1415,KCarWheelJoint,STP,21,24,PARSED,KSuspLowLimit,"          // torque applied to brake wheel
+
+// SUSPENSION
+var(KarmaConstraint) float KSuspLowLimit;","                                           
+
+              
+var(KarmaConstraint) float KSuspLowLimit;",
+1415,KCarWheelJoint,STP,24,25,PARSED,KSuspHighLimit,"
+var(KarmaConstraint) float KSuspHighLimit;","
+var(KarmaConstraint) float KSuspHighLimit;",
+1415,KCarWheelJoint,STP,25,26,PARSED,KSuspStiffness,"
+var(KarmaConstraint) float KSuspStiffness;","
+var(KarmaConstraint) float KSuspStiffness;",
+1415,KCarWheelJoint,STP,26,27,PARSED,KSuspDamping,"
+var(KarmaConstraint) float KSuspDamping;","
+var(KarmaConstraint) float KSuspDamping;",
+1415,KCarWheelJoint,STP,27,28,PARSED,KSuspRef,"
+var(KarmaConstraint) float KSuspRef;","
+var(KarmaConstraint) float KSuspRef;",
+1415,KCarWheelJoint,STP,28,30,PARSED,KWheelOnGround,"
+
+var					 bool  KWheelOnGround;","
+
+var					 bool  KWheelOnGround;",
+1415,KCarWheelJoint,STP,30,33,PARSED,KWheelHeight,"	   // Indicates if car wheel is on ground
+
+// Other output
+var const float KWheelHeight;","	                                          
+
+                
+var const float KWheelHeight;",const
+1415,KCarWheelJoint,Kizoky,11,14,PARSED,KSteerAngle,"
+
+// STEERING
+var(KarmaConstraint) float KSteerAngle;","
+
+           
+var(KarmaConstraint) float KSteerAngle;",
+1415,KCarWheelJoint,Kizoky,14,15,PARSED,KProportionalGap,"       // desired steering angle to achieve using controller (65535 = 360 deg)
+var(KarmaConstraint) float KProportionalGap;","                                                                              
+var(KarmaConstraint) float KProportionalGap;",
+1415,KCarWheelJoint,Kizoky,15,16,PARSED,KMaxSteerTorque,"  // for steering controller (65535 = 360 deg)
+var(KarmaConstraint) float KMaxSteerTorque;","                                              
+var(KarmaConstraint) float KMaxSteerTorque;",
+1415,KCarWheelJoint,Kizoky,16,17,PARSED,KMaxSteerSpeed,"   // for steering controller
+var(KarmaConstraint) float KMaxSteerSpeed;","                             
+var(KarmaConstraint) float KMaxSteerSpeed;",
+1415,KCarWheelJoint,Kizoky,17,18,PARSED,bKSteeringLocked,"    // for steering controller (65535 = 1 rotation per second)
+var(KarmaConstraint) bool  bKSteeringLocked;","                                                              
+var(KarmaConstraint) bool  bKSteeringLocked;",
+1415,KCarWheelJoint,Kizoky,18,21,PARSED,KMotorTorque,"   // steering 'locked' in straight ahead direction
+
+// MOTOR
+var(KarmaConstraint) float KMotorTorque;","                                                   
+
+        
+var(KarmaConstraint) float KMotorTorque;",
+1415,KCarWheelJoint,Kizoky,21,22,PARSED,KMaxSpeed,"      // torque applied to drive this wheel (can be negative)
+var(KarmaConstraint) float KMaxSpeed;","                                                             
+var(KarmaConstraint) float KMaxSpeed;",
+1415,KCarWheelJoint,Kizoky,22,23,PARSED,KBraking,"         // max speed to try and reach using KMotorTorque (65535 = 1 rotation per second)
+var(KarmaConstraint) float KBraking;","                                                                                         
+var(KarmaConstraint) float KBraking;",
+1415,KCarWheelJoint,Kizoky,23,26,PARSED,KSuspLowLimit,"          // torque applied to brake wheel
+
+// SUSPENSION
+var(KarmaConstraint) float KSuspLowLimit;","                                          
+
+             
+var(KarmaConstraint) float KSuspLowLimit;",
+1415,KCarWheelJoint,Kizoky,26,27,PARSED,KSuspHighLimit,"
+var(KarmaConstraint) float KSuspHighLimit;","
+var(KarmaConstraint) float KSuspHighLimit;",
+1415,KCarWheelJoint,Kizoky,27,28,PARSED,KSuspStiffness,"
+var(KarmaConstraint) float KSuspStiffness;","
+var(KarmaConstraint) float KSuspStiffness;",
+1415,KCarWheelJoint,Kizoky,28,29,PARSED,KSuspDamping,"
+var(KarmaConstraint) float KSuspDamping;","
+var(KarmaConstraint) float KSuspDamping;",
+1415,KCarWheelJoint,Kizoky,29,30,PARSED,KSuspRef,"
+var(KarmaConstraint) float KSuspRef;","
+var(KarmaConstraint) float KSuspRef;",
+1415,KCarWheelJoint,Kizoky,30,32,PARSED,KWheelOnGround,"
+
+var					 bool  KWheelOnGround;","
+
+var					 bool  KWheelOnGround;",
+1415,KCarWheelJoint,Kizoky,32,35,PARSED,KWheelHeight,"	   // Indicates if car wheel is on ground
+
+// Other output
+var const float KWheelHeight;","	                                         
+
+               
+var const float KWheelHeight;",const
+1418,SparkEmitter,STP,13,15,PARSED,LineSegmentsRange,"
+
+var (Spark)			range						LineSegmentsRange;","
+
+var (Spark)			range						LineSegmentsRange;",
+1418,SparkEmitter,STP,15,16,PARSED,TimeBeforeVisibleRange,"
+var (Spark)			range						TimeBeforeVisibleRange;","
+var (Spark)			range						TimeBeforeVisibleRange;",
+1418,SparkEmitter,STP,16,17,PARSED,TimeBetweenSegmentsRange,"
+var (Spark)			range						TimeBetweenSegmentsRange;","
+var (Spark)			range						TimeBetweenSegmentsRange;",
+1418,SparkEmitter,STP,17,19,PARSED,SparkData,"
+
+var transient		array<ParticleSparkData>	SparkData;","
+
+var transient		array<ParticleSparkData>	SparkData;",transient
+1418,SparkEmitter,STP,19,20,PARSED,VertexBuffer,"
+var transient		vertexbuffer				VertexBuffer;","
+var transient		vertexbuffer				VertexBuffer;",transient
+1418,SparkEmitter,STP,20,21,PARSED,IndexBuffer,"
+var transient		indexbuffer					IndexBuffer;","
+var transient		indexbuffer					IndexBuffer;",transient
+1418,SparkEmitter,STP,21,22,PARSED,NumSegments,"
+var transient		int							NumSegments;","
+var transient		int							NumSegments;",transient
+1418,SparkEmitter,STP,22,23,PARSED,VerticesPerParticle,"
+var transient		int							VerticesPerParticle;","
+var transient		int							VerticesPerParticle;",transient
+1418,SparkEmitter,STP,23,24,PARSED,IndicesPerParticle,"
+var transient		int							IndicesPerParticle;","
+var transient		int							IndicesPerParticle;",transient
+1418,SparkEmitter,STP,24,25,PARSED,PrimitivesPerParticle,"
+var transient		int							PrimitivesPerParticle;","
+var transient		int							PrimitivesPerParticle;",transient
+1418,SparkEmitter,Kizoky,13,15,PARSED,LineSegmentsRange,"
+
+var (Spark)			range						LineSegmentsRange;","
+
+var (Spark)			range						LineSegmentsRange;",
+1418,SparkEmitter,Kizoky,15,16,PARSED,TimeBeforeVisibleRange,"
+var (Spark)			range						TimeBeforeVisibleRange;","
+var (Spark)			range						TimeBeforeVisibleRange;",
+1418,SparkEmitter,Kizoky,16,17,PARSED,TimeBetweenSegmentsRange,"
+var (Spark)			range						TimeBetweenSegmentsRange;","
+var (Spark)			range						TimeBetweenSegmentsRange;",
+1418,SparkEmitter,Kizoky,17,19,PARSED,SparkData,"
+
+var transient		array<ParticleSparkData>	SparkData;","
+
+var transient		array<ParticleSparkData>	SparkData;",transient
+1418,SparkEmitter,Kizoky,19,20,PARSED,VertexBuffer,"
+var transient		vertexbuffer				VertexBuffer;","
+var transient		vertexbuffer				VertexBuffer;",transient
+1418,SparkEmitter,Kizoky,20,21,PARSED,IndexBuffer,"
+var transient		indexbuffer					IndexBuffer;","
+var transient		indexbuffer					IndexBuffer;",transient
+1418,SparkEmitter,Kizoky,21,22,PARSED,NumSegments,"
+var transient		int							NumSegments;","
+var transient		int							NumSegments;",transient
+1418,SparkEmitter,Kizoky,22,23,PARSED,VerticesPerParticle,"
+var transient		int							VerticesPerParticle;","
+var transient		int							VerticesPerParticle;",transient
+1418,SparkEmitter,Kizoky,23,24,PARSED,IndicesPerParticle,"
+var transient		int							IndicesPerParticle;","
+var transient		int							IndicesPerParticle;",transient
+1418,SparkEmitter,Kizoky,24,25,PARSED,PrimitivesPerParticle,"
+var transient		int							PrimitivesPerParticle;","
+var transient		int							PrimitivesPerParticle;",transient
+1419,SpriteEmitter,STP,17,20,PARSED,UseDirectionAs,"
+
+
+var (Sprite)		EParticleDirectionUsage		UseDirectionAs;","
+
+
+var (Sprite)		EParticleDirectionUsage		UseDirectionAs;",
+1419,SpriteEmitter,STP,20,21,PARSED,ProjectionNormal,"
+var (Sprite)		vector						ProjectionNormal;","
+var (Sprite)		vector						ProjectionNormal;",
+1419,SpriteEmitter,STP,21,23,PARSED,RealProjectionNormal,"
+
+var transient		vector						RealProjectionNormal;","
+
+var transient		vector						RealProjectionNormal;",transient
+1419,SpriteEmitter,Kizoky,17,20,PARSED,UseDirectionAs,"
+
+
+var (Sprite)		EParticleDirectionUsage		UseDirectionAs;","
+
+
+var (Sprite)		EParticleDirectionUsage		UseDirectionAs;",
+1419,SpriteEmitter,Kizoky,20,21,PARSED,ProjectionNormal,"
+var (Sprite)		vector						ProjectionNormal;","
+var (Sprite)		vector						ProjectionNormal;",
+1419,SpriteEmitter,Kizoky,21,23,PARSED,RealProjectionNormal,"
+
+var transient		vector						RealProjectionNormal;","
+
+var transient		vector						RealProjectionNormal;",transient
+1420,Combiner,STP,24,27,PARSED,CombineOperation,"
+
+
+var() EColorOperation CombineOperation;","
+
+
+var() EColorOperation CombineOperation;",
+1420,Combiner,STP,27,28,PARSED,AlphaOperation,"
+var() EAlphaOperation AlphaOperation;","
+var() EAlphaOperation AlphaOperation;",
+1420,Combiner,STP,28,29,UNPARSED,,"
+var() editinlineuse Material Material1;","
+var() editinlineuse Material Material1;",
+1420,Combiner,STP,29,30,UNPARSED,,"
+var() editinlineuse Material Material2;","
+var() editinlineuse Material Material2;",
+1420,Combiner,STP,30,31,UNPARSED,,"
+var() editinlineuse Material Mask;","
+var() editinlineuse Material Mask;",
+1420,Combiner,STP,31,32,PARSED,InvertMask,"
+var() bool InvertMask;","
+var() bool InvertMask;",
+1420,Combiner,STP,32,33,PARSED,Modulate2X,"
+var() bool Modulate2X;","
+var() bool Modulate2X;",
+1420,Combiner,STP,33,34,PARSED,Modulate4X,"
+var() bool Modulate4X;","
+var() bool Modulate4X;",
+1420,Combiner,Kizoky,24,27,PARSED,CombineOperation,"
+
+
+var() EColorOperation CombineOperation;","
+
+
+var() EColorOperation CombineOperation;",
+1420,Combiner,Kizoky,27,28,PARSED,AlphaOperation,"
+var() EAlphaOperation AlphaOperation;","
+var() EAlphaOperation AlphaOperation;",
+1420,Combiner,Kizoky,28,29,UNPARSED,,"
+var() editinlineuse Material Material1;","
+var() editinlineuse Material Material1;",
+1420,Combiner,Kizoky,29,30,UNPARSED,,"
+var() editinlineuse Material Material2;","
+var() editinlineuse Material Material2;",
+1420,Combiner,Kizoky,30,31,UNPARSED,,"
+var() editinlineuse Material Mask;","
+var() editinlineuse Material Mask;",
+1420,Combiner,Kizoky,31,32,PARSED,InvertMask,"
+var() bool InvertMask;","
+var() bool InvertMask;",
+1420,Combiner,Kizoky,32,33,PARSED,Modulate2X,"
+var() bool Modulate2X;","
+var() bool Modulate2X;",
+1420,Combiner,Kizoky,33,34,PARSED,Modulate4X,"
+var() bool Modulate4X;","
+var() bool Modulate4X;",
+1421,TexRotator,STP,26,28,PARSED,M,"
+
+var Matrix M;","
+
+var Matrix M;",
+1421,TexRotator,STP,28,29,PARSED,TexRotationType,"
+var() ETexRotationType TexRotationType;","
+var() ETexRotationType TexRotationType;",
+1421,TexRotator,STP,29,30,PARSED,Rotation,"
+var() rotator Rotation;","
+var() rotator Rotation;",
+1421,TexRotator,STP,30,31,PARSED,ConstantRotation,"
+var deprecated bool ConstantRotation;","
+var deprecated bool ConstantRotation;",deprecated
+1421,TexRotator,STP,31,32,PARSED,UOffset,"
+var() float UOffset;","
+var() float UOffset;",
+1421,TexRotator,STP,32,33,PARSED,VOffset,"
+var() float VOffset;","
+var() float VOffset;",
+1421,TexRotator,STP,33,34,PARSED,OscillationRate,"
+var() rotator OscillationRate;","
+var() rotator OscillationRate;",
+1421,TexRotator,STP,34,35,PARSED,OscillationAmplitude,"
+var() rotator OscillationAmplitude;","
+var() rotator OscillationAmplitude;",
+1421,TexRotator,STP,35,36,PARSED,OscillationPhase,"
+var() rotator OscillationPhase;","
+var() rotator OscillationPhase;",
+1421,TexRotator,Kizoky,26,28,PARSED,M,"
+
+var Matrix M;","
+
+var Matrix M;",
+1421,TexRotator,Kizoky,28,29,PARSED,TexRotationType,"
+var() ETexRotationType TexRotationType;","
+var() ETexRotationType TexRotationType;",
+1421,TexRotator,Kizoky,29,30,PARSED,Rotation,"
+var() rotator Rotation;","
+var() rotator Rotation;",
+1421,TexRotator,Kizoky,30,31,PARSED,ConstantRotation,"
+var deprecated bool ConstantRotation;","
+var deprecated bool ConstantRotation;",deprecated
+1421,TexRotator,Kizoky,31,32,PARSED,UOffset,"
+var() float UOffset;","
+var() float UOffset;",
+1421,TexRotator,Kizoky,32,33,PARSED,VOffset,"
+var() float VOffset;","
+var() float VOffset;",
+1421,TexRotator,Kizoky,33,34,PARSED,OscillationRate,"
+var() rotator OscillationRate;","
+var() rotator OscillationRate;",
+1421,TexRotator,Kizoky,34,35,PARSED,OscillationAmplitude,"
+var() rotator OscillationAmplitude;","
+var() rotator OscillationAmplitude;",
+1421,TexRotator,Kizoky,35,36,PARSED,OscillationPhase,"
+var() rotator OscillationPhase;","
+var() rotator OscillationPhase;",
+1423,FinalBlend,STP,15,17,PARSED,FrameBufferBlending,"
+
+var() EFrameBufferBlending FrameBufferBlending;","
+
+var() EFrameBufferBlending FrameBufferBlending;",
+1423,FinalBlend,STP,17,18,PARSED,ZWrite,"
+var() bool ZWrite;","
+var() bool ZWrite;",
+1423,FinalBlend,STP,18,19,PARSED,ZTest,"
+var() bool ZTest;","
+var() bool ZTest;",
+1423,FinalBlend,STP,19,20,PARSED,AlphaTest,"
+var() bool AlphaTest;","
+var() bool AlphaTest;",
+1423,FinalBlend,STP,20,21,PARSED,TwoSided,"
+var() bool TwoSided;","
+var() bool TwoSided;",
+1423,FinalBlend,STP,21,22,PARSED,AlphaRef,"
+var() byte AlphaRef;","
+var() byte AlphaRef;",
+1423,FinalBlend,Kizoky,15,17,PARSED,FrameBufferBlending,"
+
+var() EFrameBufferBlending FrameBufferBlending;","
+
+var() EFrameBufferBlending FrameBufferBlending;",
+1423,FinalBlend,Kizoky,17,18,PARSED,ZWrite,"
+var() bool ZWrite;","
+var() bool ZWrite;",
+1423,FinalBlend,Kizoky,18,19,PARSED,ZTest,"
+var() bool ZTest;","
+var() bool ZTest;",
+1423,FinalBlend,Kizoky,19,20,PARSED,AlphaTest,"
+var() bool AlphaTest;","
+var() bool AlphaTest;",
+1423,FinalBlend,Kizoky,20,21,PARSED,TwoSided,"
+var() bool TwoSided;","
+var() bool TwoSided;",
+1423,FinalBlend,Kizoky,21,22,PARSED,AlphaRef,"
+var() byte AlphaRef;","
+var() byte AlphaRef;",
+1424,FadeColor,STP,17,19,PARSED,Color1,"
+
+var() Color Color1;","
+
+var() Color Color1;",
+1424,FadeColor,STP,19,20,PARSED,Color2,"
+var() Color Color2;","
+var() Color Color2;",
+1424,FadeColor,STP,20,21,PARSED,FadePeriod,"
+var() float FadePeriod;","
+var() float FadePeriod;",
+1424,FadeColor,STP,21,22,PARSED,FadePhase,"
+var() float FadePhase;","
+var() float FadePhase;",
+1424,FadeColor,STP,22,23,PARSED,ColorFadeType,"
+var() EColorFadeType ColorFadeType;","
+var() EColorFadeType ColorFadeType;",
+1424,FadeColor,Kizoky,17,19,PARSED,Color1,"
+
+var() Color Color1;","
+
+var() Color Color1;",
+1424,FadeColor,Kizoky,19,20,PARSED,Color2,"
+var() Color Color2;","
+var() Color Color2;",
+1424,FadeColor,Kizoky,20,21,PARSED,FadePeriod,"
+var() float FadePeriod;","
+var() float FadePeriod;",
+1424,FadeColor,Kizoky,21,22,PARSED,FadePhase,"
+var() float FadePhase;","
+var() float FadePhase;",
+1424,FadeColor,Kizoky,22,23,PARSED,ColorFadeType,"
+var() EColorFadeType ColorFadeType;","
+var() EColorFadeType ColorFadeType;",
+1425,TerrainMaterial,STP,16,18,PARSED,Layers,"
+
+var const array<TerrainMaterialLayer> Layers;","
+
+var const array<TerrainMaterialLayer> Layers;",const
+1425,TerrainMaterial,STP,18,19,PARSED,RenderMethod,"
+var const byte RenderMethod;","
+var const byte RenderMethod;",const
+1425,TerrainMaterial,STP,19,20,PARSED,FirstPass,"
+var const bool FirstPass;","
+var const bool FirstPass;",const
+1425,TerrainMaterial,Kizoky,16,18,PARSED,Layers,"
+
+var const array<TerrainMaterialLayer> Layers;","
+
+var const array<TerrainMaterialLayer> Layers;",const
+1425,TerrainMaterial,Kizoky,18,19,PARSED,RenderMethod,"
+var const byte RenderMethod;","
+var const byte RenderMethod;",const
+1425,TerrainMaterial,Kizoky,19,20,PARSED,FirstPass,"
+var const bool FirstPass;","
+var const bool FirstPass;",const
+1426,ScriptedTexture,STP,7,11,PARSED,NotifyActor,"
+
+// A SciptedTexture calls its Script's Render() method to draw to the texture at
+// runtime
+var Actor NotifyActor;","
+
+                                                                                 
+           
+var Actor NotifyActor;",
+1426,ScriptedTexture,STP,11,12,PARSED,SourceTexture,"
+var() Texture SourceTexture;","
+var() Texture SourceTexture;",
+1426,ScriptedTexture,STP,12,14,PARSED,Junk1,"
+
+var transient const int Junk1;","
+
+var transient const int Junk1;",transient const
+1426,ScriptedTexture,STP,14,15,PARSED,Junk2,"	// C++ stuff
+var transient const int Junk2;","	             
+var transient const int Junk2;",transient const
+1426,ScriptedTexture,STP,15,16,PARSED,Junk3,"	// C++ stuff
+var transient const int Junk3;","	             
+var transient const int Junk3;",transient const
+1426,ScriptedTexture,STP,16,17,PARSED,LocalTime,"	// C++ stuff
+var transient const float LocalTime;","	             
+var transient const float LocalTime;",transient const
+1426,ScriptedTexture,Kizoky,7,11,PARSED,NotifyActor,"
+
+// A SciptedTexture calls its Script's Render() method to draw to the texture at
+// runtime
+var Actor NotifyActor;","
+
+                                                                                
+          
+var Actor NotifyActor;",
+1426,ScriptedTexture,Kizoky,11,12,PARSED,SourceTexture,"
+var() Texture SourceTexture;","
+var() Texture SourceTexture;",
+1426,ScriptedTexture,Kizoky,12,14,PARSED,Junk1,"
+
+var transient const int Junk1;","
+
+var transient const int Junk1;",transient const
+1426,ScriptedTexture,Kizoky,14,15,PARSED,Junk2,"	// C++ stuff
+var transient const int Junk2;","	            
+var transient const int Junk2;",transient const
+1426,ScriptedTexture,Kizoky,15,16,PARSED,Junk3,"	// C++ stuff
+var transient const int Junk3;","	            
+var transient const int Junk3;",transient const
+1426,ScriptedTexture,Kizoky,16,17,PARSED,LocalTime,"	// C++ stuff
+var transient const float LocalTime;","	            
+var transient const float LocalTime;",transient const
+1427,Note,Kizoky,12,18,PARSED,DisplayInEditor,"			// Note text
+var() enum ENoteDisplay
+{
+	ND_Never,
+	ND_Selected,
+	ND_Always
+} DisplayInEditor;","			            
+var() enum ENoteDisplay
+{
+	ND_Never,
+	ND_Selected,
+	ND_Always
+} DisplayInEditor;",
+1427,Note,Kizoky,18,19,PARSED,TextColor,"			// When we should display note text in editor
+var() Color TextColor;","			                                             
+var() Color TextColor;",
+1427,Note,Kizoky,19,26,PARSED,FontSize,"		// Color to draw note text in
+var() enum EFontSize
+{
+	FONT_Small,
+	FONT_Medium,
+	FONT_Large,
+	FONT_Huge
+} FontSize;","		                             
+var() enum EFontSize
+{
+	FONT_Small,
+	FONT_Medium,
+	FONT_Large,
+	FONT_Huge
+} FontSize;",
+1428,GameEngine,STP,20,23,PARSED,GLevel|GEntry,"
+
+var Level			GLevel,
+					GEntry;","
+
+var Level			GLevel,
+					GEntry;",
+1428,GameEngine,STP,23,24,PARSED,GPendingLevel,"
+var PendingLevel	GPendingLevel;","
+var PendingLevel	GPendingLevel;",
+1428,GameEngine,STP,24,25,PARSED,LastURL,"
+var URL				LastURL;","
+var URL				LastURL;",
+1428,GameEngine,STP,25,27,PARSED,ServerActors|ServerPackages,"
+var config array<string>	ServerActors,
+					ServerPackages;","
+var config array<string>	ServerActors,
+					ServerPackages;",config
+1428,GameEngine,STP,27,29,PARSED,FramePresentPending,"
+
+var bool			FramePresentPending;","
+
+var bool			FramePresentPending;",
+1428,GameEngine,STP,29,33,PARSED,ProgressBarController,"
+
+// RWS CHANGE: Level loading progress bar
+// WARNING: These are in a very particular order so that this class' script size matches it's C++ size!
+var PlayerController	ProgressBarController;","
+
+                                          
+                                                                                                        
+var PlayerController	ProgressBarController;",
+1428,GameEngine,STP,33,34,PARSED,ProgressBarTotalSteps,"
+var int					ProgressBarTotalSteps;","
+var int					ProgressBarTotalSteps;",
+1428,GameEngine,STP,34,35,PARSED,ProgressBarSteps,"
+var int					ProgressBarSteps;","
+var int					ProgressBarSteps;",
+1428,GameEngine,STP,35,36,PARSED,ProgressBarPhase,"
+var int					ProgressBarPhase;","
+var int					ProgressBarPhase;",
+1428,GameEngine,STP,36,37,PARSED,ProgressBarEnabled,"
+var int					ProgressBarEnabled;","
+var int					ProgressBarEnabled;",
+1428,GameEngine,STP,37,38,PARSED,ProgressBarPercent,"
+var float				ProgressBarPercent;","
+var float				ProgressBarPercent;",
+1428,GameEngine,STP,38,39,PARSED,ProgressBarTimer,"
+var float				ProgressBarTimer;","
+var float				ProgressBarTimer;",
+1428,GameEngine,STP,39,40,PARSED,ProgressBarDummy,"
+var float				ProgressBarDummy;","
+var float				ProgressBarDummy;",
+1428,GameEngine,STP,40,41,PARSED,ProgressBarMap,"	// Timer is a double in C++ so we pad it out with this dummy
+var String				ProgressBarMap;","	                                                             
+var String				ProgressBarMap;",
+1428,GameEngine,STP,41,42,PARSED,DrawToAllFrameBuffers,"
+var bool				DrawToAllFrameBuffers;","
+var bool				DrawToAllFrameBuffers;",
+1428,GameEngine,Kizoky,20,23,PARSED,GLevel|GEntry,"
+
+var Level			GLevel,
+					GEntry;","
+
+var Level			GLevel,
+					GEntry;",
+1428,GameEngine,Kizoky,23,24,PARSED,GPendingLevel,"
+var PendingLevel	GPendingLevel;","
+var PendingLevel	GPendingLevel;",
+1428,GameEngine,Kizoky,24,25,PARSED,LastURL,"
+var URL				LastURL;","
+var URL				LastURL;",
+1428,GameEngine,Kizoky,25,27,PARSED,ServerActors|ServerPackages,"
+var config array<string>	ServerActors,
+					ServerPackages;","
+var config array<string>	ServerActors,
+					ServerPackages;",config
+1428,GameEngine,Kizoky,27,29,PARSED,FramePresentPending,"
+
+var bool			FramePresentPending;","
+
+var bool			FramePresentPending;",
+1428,GameEngine,Kizoky,29,33,PARSED,ProgressBarController,"
+
+// RWS CHANGE: Level loading progress bar
+// WARNING: These are in a very particular order so that this class' script size matches it's C++ size!
+var PlayerController	ProgressBarController;","
+
+                                         
+                                                                                                       
+var PlayerController	ProgressBarController;",
+1428,GameEngine,Kizoky,33,34,PARSED,ProgressBarTotalSteps,"
+var int					ProgressBarTotalSteps;","
+var int					ProgressBarTotalSteps;",
+1428,GameEngine,Kizoky,34,35,PARSED,ProgressBarSteps,"
+var int					ProgressBarSteps;","
+var int					ProgressBarSteps;",
+1428,GameEngine,Kizoky,35,36,PARSED,ProgressBarPhase,"
+var int					ProgressBarPhase;","
+var int					ProgressBarPhase;",
+1428,GameEngine,Kizoky,36,37,PARSED,ProgressBarEnabled,"
+var int					ProgressBarEnabled;","
+var int					ProgressBarEnabled;",
+1428,GameEngine,Kizoky,37,38,PARSED,ProgressBarPercent,"
+var float				ProgressBarPercent;","
+var float				ProgressBarPercent;",
+1428,GameEngine,Kizoky,38,39,PARSED,ProgressBarTimer,"
+var float				ProgressBarTimer;","
+var float				ProgressBarTimer;",
+1428,GameEngine,Kizoky,39,40,PARSED,ProgressBarDummy,"
+var float				ProgressBarDummy;","
+var float				ProgressBarDummy;",
+1428,GameEngine,Kizoky,40,41,PARSED,ProgressBarMap,"	// Timer is a double in C++ so we pad it out with this dummy
+var String				ProgressBarMap;","	                                                            
+var String				ProgressBarMap;",
+1428,GameEngine,Kizoky,41,42,PARSED,DrawToAllFrameBuffers,"
+var bool				DrawToAllFrameBuffers;","
+var bool				DrawToAllFrameBuffers;",
+1429,DemoRecSpectator,STP,5,7,PARSED,PlaybackActor,"
+
+var PlayerController PlaybackActor;","
+
+var PlayerController PlaybackActor;",
+1429,DemoRecSpectator,STP,7,8,PARSED,PlaybackGRI,"
+var GameReplicationInfo PlaybackGRI;","
+var GameReplicationInfo PlaybackGRI;",
+1429,DemoRecSpectator,Kizoky,5,7,PARSED,PlaybackActor,"
+
+var PlayerController PlaybackActor;","
+
+var PlayerController PlaybackActor;",
+1429,DemoRecSpectator,Kizoky,7,8,PARSED,PlaybackGRI,"
+var GameReplicationInfo PlaybackGRI;","
+var GameReplicationInfo PlaybackGRI;",
+1430,DecorationList,STP,20,22,PARSED,Decorations,"
+
+var(List) array<DecorationType> Decorations;","
+
+var(List) array<DecorationType> Decorations;",
+1430,DecorationList,Kizoky,20,22,PARSED,Decorations,"
+
+var(List) array<DecorationType> Decorations;","
+
+var(List) array<DecorationType> Decorations;",
+1431,KarmaParamsRBFull,STP,9,16,PARSED,KInertiaTensor,"
+
+// Inertia tensor of object assuming a mass of 1 - symmetric so just store 6 elements:
+// (0 1 2)
+// (1 3 4)
+// (2 4 5)
+// This will be scaled by the mass of the object to work out its actual inertia tensor.
+var()    float   KInertiaTensor[6];","
+
+                                                                                       
+           
+           
+           
+                                                                                        
+var()    float   KInertiaTensor[6];",
+1431,KarmaParamsRBFull,STP,16,17,PARSED,KCOMOffset,"
+var()    vector  KCOMOffset;","
+var()    vector  KCOMOffset;",
+1431,KarmaParamsRBFull,Kizoky,9,16,PARSED,KInertiaTensor,"
+
+// Inertia tensor of object assuming a mass of 1 - symmetric so just store 6 elements:
+// (0 1 2)
+// (1 3 4)
+// (2 4 5)
+// This will be scaled by the mass of the object to work out its actual inertia tensor.
+var()    float   KInertiaTensor[6];","
+
+                                                                                      
+          
+          
+          
+                                                                                       
+var()    float   KInertiaTensor[6];",
+1431,KarmaParamsRBFull,Kizoky,16,17,PARSED,KCOMOffset,"
+var()    vector  KCOMOffset;","
+var()    vector  KCOMOffset;",
+1432,KarmaParamsSkel,STP,7,9,PARSED,KSkeleton,"
+
+var() name KSkeleton;","
+
+var() name KSkeleton;",
+1432,KarmaParamsSkel,Kizoky,7,9,PARSED,KSkeleton,"
+
+var() name KSkeleton;","
+
+var() name KSkeleton;",
+1434,Scout,STP,6,8,PARSED,MaxLandingVelocity,"
+
+var const float MaxLandingVelocity;","
+
+var const float MaxLandingVelocity;",const
+1434,Scout,Kizoky,6,8,PARSED,MaxLandingVelocity,"
+
+var const float MaxLandingVelocity;","
+
+var const float MaxLandingVelocity;",const
+1439,TexScaler,STP,9,11,PARSED,M,"
+
+var Matrix M;","
+
+var Matrix M;",
+1439,TexScaler,STP,11,12,PARSED,UScale,"
+var() float UScale;","
+var() float UScale;",
+1439,TexScaler,STP,12,13,PARSED,VScale,"
+var() float VScale;","
+var() float VScale;",
+1439,TexScaler,STP,13,14,PARSED,UOffset,"
+var() float UOffset;","
+var() float UOffset;",
+1439,TexScaler,STP,14,15,PARSED,VOffset,"
+var() float VOffset;","
+var() float VOffset;",
+1439,TexScaler,Kizoky,9,11,PARSED,M,"
+
+var Matrix M;","
+
+var Matrix M;",
+1439,TexScaler,Kizoky,11,12,PARSED,UScale,"
+var() float UScale;","
+var() float UScale;",
+1439,TexScaler,Kizoky,12,13,PARSED,VScale,"
+var() float VScale;","
+var() float VScale;",
+1439,TexScaler,Kizoky,13,14,PARSED,UOffset,"
+var() float UOffset;","
+var() float UOffset;",
+1439,TexScaler,Kizoky,14,15,PARSED,VOffset,"
+var() float VOffset;","
+var() float VOffset;",
+1440,TexPanner,STP,9,11,PARSED,PanDirection,"
+
+var() rotator PanDirection;","
+
+var() rotator PanDirection;",
+1440,TexPanner,STP,11,12,PARSED,PanRate,"
+var() float PanRate;","
+var() float PanRate;",
+1440,TexPanner,STP,12,13,PARSED,M,"
+var Matrix M;","
+var Matrix M;",
+1440,TexPanner,Kizoky,9,11,PARSED,PanDirection,"
+
+var() rotator PanDirection;","
+
+var() rotator PanDirection;",
+1440,TexPanner,Kizoky,11,12,PARSED,PanRate,"
+var() float PanRate;","
+var() float PanRate;",
+1440,TexPanner,Kizoky,12,13,PARSED,M,"
+var Matrix M;","
+var Matrix M;",
+1441,TexMatrix,STP,8,10,PARSED,Matrix,"
+
+var Matrix Matrix;","
+
+var Matrix Matrix;",
+1441,TexMatrix,Kizoky,8,10,PARSED,Matrix,"
+
+var Matrix Matrix;","
+
+var Matrix Matrix;",
+1442,TexCoordSource,STP,4,6,PARSED,SourceChannel,"
+
+var() int	SourceChannel;","
+
+var() int	SourceChannel;",
+1442,TexCoordSource,Kizoky,4,6,PARSED,SourceChannel,"
+
+var() int	SourceChannel;","
+
+var() int	SourceChannel;",
+1443,SubActionTrigger,STP,7,9,PARSED,EventName,"
+
+var(Trigger)	name	EventName;","
+
+var(Trigger)	name	EventName;",
+1443,SubActionTrigger,Kizoky,7,9,PARSED,EventName,"
+
+var(Trigger)	name	EventName;","
+
+var(Trigger)	name	EventName;",
+1444,SubActionSceneSpeed,STP,7,9,PARSED,SceneSpeed,"
+
+var(SceneSpeed)	range	SceneSpeed;","
+
+var(SceneSpeed)	range	SceneSpeed;",
+1444,SubActionSceneSpeed,Kizoky,7,9,PARSED,SceneSpeed,"
+
+var(SceneSpeed)	range	SceneSpeed;","
+
+var(SceneSpeed)	range	SceneSpeed;",
+1445,SubActionOrientation,STP,7,9,PARSED,CamOrientation,"
+
+var(Orientation)	Orientation		CamOrientation;","
+
+var(Orientation)	Orientation		CamOrientation;",
+1445,SubActionOrientation,Kizoky,7,9,PARSED,CamOrientation,"
+
+var(Orientation)	Orientation		CamOrientation;","
+
+var(Orientation)	Orientation		CamOrientation;",
+1446,SubActionGameSpeed,STP,7,9,PARSED,GameSpeed,"
+
+var(GameSpeed)	range	GameSpeed;","
+
+var(GameSpeed)	range	GameSpeed;",
+1446,SubActionGameSpeed,Kizoky,7,9,PARSED,GameSpeed,"
+
+var(GameSpeed)	range	GameSpeed;","
+
+var(GameSpeed)	range	GameSpeed;",
+1447,SubActionFOV,STP,7,9,PARSED,FOV,"
+
+var(FOV)	range		FOV;","
+
+var(FOV)	range		FOV;",
+1447,SubActionFOV,Kizoky,7,9,PARSED,FOV,"
+
+var(FOV)	range		FOV;","
+
+var(FOV)	range		FOV;",
+1448,SubActionFade,STP,7,9,PARSED,FadeColor,"
+
+var(Fade)	color	FadeColor;","
+
+var(Fade)	color	FadeColor;",
+1448,SubActionFade,STP,9,10,PARSED,bFadeOut,"		// The color to use for the fade
+var(Fade)	bool	bFadeOut;","		                                 
+var(Fade)	bool	bFadeOut;",
+1448,SubActionFade,Kizoky,7,9,PARSED,FadeColor,"
+
+var(Fade)	color	FadeColor;","
+
+var(Fade)	color	FadeColor;",
+1448,SubActionFade,Kizoky,9,10,PARSED,bFadeOut,"		// The color to use for the fade
+var(Fade)	bool	bFadeOut;","		                                
+var(Fade)	bool	bFadeOut;",
+1449,SubActionCameraShake,STP,7,9,PARSED,Shake,"
+
+var(Shake)	rangevector		Shake;","
+
+var(Shake)	rangevector		Shake;",
+1449,SubActionCameraShake,Kizoky,7,9,PARSED,Shake,"
+
+var(Shake)	rangevector		Shake;","
+
+var(Shake)	rangevector		Shake;",

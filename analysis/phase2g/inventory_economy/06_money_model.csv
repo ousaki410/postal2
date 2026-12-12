@@ -1,0 +1,14 @@
+claim,value,evidence_source,evidence,confidence
+currency class,MoneyInv,Phase2D class table + decompiled body,class_id=1968 package=Inventory; body postal2__Inventory__8e8955e7aead/MoneyInv/Activated__CheckToPayInterest.uc,CONFIRMED
+currency inheritance,MoneyInv < OwnedInv < P2PowerupInv < Powerups < Inventory < Actor,resolved parent graph,Phase2D class_inheritance + declarations,CONFIRMED
+balance field,"Amount (float, var travel)",P2PowerupInv declaration,P2PowerupInv.uc: var travel float Amount;,CONFIRMED
+balance cap field,MaxAmount (int),P2PowerupInv declaration,P2PowerupInv.uc: var int MaxAmount;,CONFIRMED
+cap enforcement,SetAmount clamps Amount to MaxAmount when MaxAmount>0,decompiled body P2PowerupInv.SetAmount,if(Amount > float(MaxAmount) && MaxAmount > 0) Amount = float(MaxAmount);,CONFIRMED
+add path,AddAmount(AddThis) does Amount += AddThis then clamps,decompiled body P2PowerupInv.AddAmount,Amount += AddThis; if(Amount > MaxAmount) Amount = MaxAmount;,CONFIRMED
+subtract path,ReduceAmount(UseAmount) does Amount -= UseAmount; if Amount < 0 && !bNoUsedUp then UsedUp(),decompiled body P2PowerupInv.ReduceAmount,Amount -= float(UseAmount); if(Amount < 0 && !bNoUsedUp) UsedUp();,CONFIRMED
+initial money on pickup,MoneyPickup.AmountToAdd = 10,v1407-stp declaration,Inventory/Classes/MoneyPickup.uc: AmountToAdd=10,CORROBORATED
+negative balance handling,Amount can go below 0 before UsedUp fires,decompiled body P2PowerupInv.ReduceAmount,no floor clamp before the UsedUp() test,CONFIRMED
+persistence across travel,"Amount is `var travel`, so it survives level travel",P2PowerupInv declaration,var travel float Amount;,CONFIRMED
+balance display,bShowAmmoOnHud is on P2AmmoInv; money HUD display is not established by this evidence set,Phase 2D properties + declarations,no money-specific HUD field found,UNKNOWN
+authoritative balance holder,the MoneyInv instance owned by the pawn,decompiled bodies,every read/write of the balance goes through the inventory instance,CONFIRMED
+money spent counter,"P2GameState.MoneySpent accumulates via RecordMoneySpent(Spender, moneyused) when Spender.bPlayer",decompiled body CashierController.RecordMoneySpent,if(Spender.bPlayer) MoneySpent += moneyused;,CONFIRMED

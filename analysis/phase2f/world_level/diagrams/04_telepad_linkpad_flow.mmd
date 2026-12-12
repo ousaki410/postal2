@@ -1,0 +1,13 @@
+graph LR
+  classDef pad fill:#2d4a63,stroke:#7fb3d5,color:#fff;
+  classDef link fill:#4a3f63,stroke:#b39ddb,color:#fff;
+  classDef mark fill:#3f4a2d,stroke:#c5e1a5,color:#fff;
+  TP["Telepad<br/>302 actors, 222 store a URL"]:::pad
+  LP["Linkpad<br/>4 actors, 0 store a URL"]:::link
+  TM["Telemarketer<br/>233 actors, 0 store a URL"]:::mark
+  URL["URL: Map#Tag?peer"]:::pad
+  TP -->|"Trigger/Touch when enabled"| URL
+  LP -.->|"MyLinkpad: SaveNearbyPawns chain"| TP
+  URL -->|"#Tag resolved by FindPlayerStart"| TM
+  TM -->|"spawn / place player"| ARR["Player arrives"]:::mark
+  LP -.->|"Touch is a stub: cannot be entered"| ARR

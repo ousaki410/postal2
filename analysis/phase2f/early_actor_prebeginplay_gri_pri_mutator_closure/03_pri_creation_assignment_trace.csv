@@ -1,0 +1,8 @@
+pri_creation_assignment_trace.csv
+location,action,pri_state,controller_state,level_game_state,base_mutator_state,timing_phase,evidence_grade,status
+Engine.Controller.PostBeginPlay line 15,spawn PlayerReplicationInfo using Spawn,PRI,PlayerController,assigned,ready,0,post Login completes,PRI spawned in PostBeginPlay,V5100_DIRECT,PRI_SPAWN_TIMING
+Engine.Controller.PostBeginPlay line 16,call InitPlayerReplicationInfo to set name,PRI: with name,PRI in PostBeginPlay,assigned,ready,0,post name check,sets PRI name if empty,V5100_DIRECT,ASSET_SCOPE_CAN_VETO_RELEVANCE
+Engine.GameInfo.Login line 68,spawn PlayerController using Spawn,none,PlayerController,assigned,ready,0,pre Login completes,PlayerController spawned,V5100_DIRECT,PRI_SPAWN_TIMING
+Engine.GameInfo.Login line 77,assign GRI to controller,none,PlayerController with GRI,assigned,ready,0,pre Login completes,GRI reference assigned,V5100_DIRECT,ORDER_DIRECTLY_CONFIRMED
+GameReplicationInfo.PostNetBeginPlay line 14,register PRI in GRI.PRIArray,PRI,PRI in PostNetBeginPlay,assigned,ready,0,post setInitialState,add PRI to GRI array,V5100_CORROBORATED,PRI_REGISTRATION
+Engine.GameInfo.RestartPlayer line 42,spawn Pawn for player replacement,PRI,PlayerController with PRI,assigned,ready,0,post RestartPlayer,Pawn spawned for player,V5100_DIRECT,ORDER_CORROBORATED

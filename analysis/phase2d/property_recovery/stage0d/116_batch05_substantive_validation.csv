@@ -1,0 +1,14 @@
+deliverable_id,filename,file_exists,file_size_bytes,sha256,structure_valid,validation_detail,audit_timestamp
+148,148_batch05_worklist.csv,Y,12644,7fbe2ec0763fcb3b786594c16760dc65f649975d91ecaa7aafcf127f80a310a6,Y,OK (51 rows),2026-11-24T07:46:59.001992Z
+149,149_batch05_post_remaining_class_manifest.csv,Y,164715,68933867891fe5c845c7f1677d7cfab4f5642a6f3963cbf536d2021e5ee95bf8,Y,OK (884 rows),2026-11-24T07:46:59.003704Z
+150,150_batch05_frozen_evidence_manifest.sha256,Y,13263,3df0efe26c1d796976bc463e8c30cbe6580e4f21c1ec877d1c5985730febaf74,Y,OK (99 entries),2026-11-24T07:46:59.003881Z
+151,151_batch05_reference_resolution.csv,Y,8530,3cd944d97fb465a425dfd1ba75f1f62af8eecd8d345d1b7ff09fa49adcfff535,Y,OK (51 rows),2026-11-24T07:46:59.004035Z
+152,152_batch05_parsed_properties.json,Y,4571293,ff033211ac44e69ee74192cf4caa6eab923e6b81be2542d0f0d9aadfd309f291,Y,OK (66 entries),2026-11-24T07:46:59.024558Z
+153,153_batch05_parsed_properties.csv,Y,6906,87192d74f6a58d80bc2276427dfe21b4bea9e7d641bdac55ce98413771f22132,Y,OK (67 rows),2026-11-24T07:46:59.024800Z
+154,154_batch05_statement_evidence.csv,Y,180176,a316ddd8efff295a8e9cc954c2249f03ebb64a590a9eaad4ecb879c1064849e4,Y,OK (872 rows),2026-11-24T07:46:59.026384Z
+155,155_batch05_struct_member_evidence.csv,Y,17718,e79eda44f50bcd9a836a09f5d9be5af5919aedcdc530814811bfe910735af349,Y,OK (130 rows),2026-11-24T07:46:59.026596Z
+156,156_batch05_consolidated_properties.csv,Y,16621,3fa294b9fbf63b932e2dcadfea24ee3a1cbe60a7f6c90eccfc9dfb4420cefc85,Y,OK (51 rows),2026-11-24T07:46:59.026788Z
+157,157_batch05_db_reconciliation.csv,Y,4808,9ccce6f2797b2e8e4255163e4b4ff2ae97f549180a7bd597bacf6365fbc445ad,Y,OK (51 rows),2026-11-24T07:46:59.026910Z
+158,158_batch05_property_detail.csv,Y,22152,db32a0f69465bed6356fb260093081bf906642ecc5356f9854e0f14776153f7a,Y,OK (489 rows),2026-11-24T07:46:59.027200Z
+159,159_batch05_parent_declaration_evidence.csv,Y,6480,1b7c2071ab95697741ec8bd421f07b50d1c0f947ec0171b351d33b7018e350a1,Y,OK (62 rows),2026-11-24T07:46:59.027334Z
+160,160_batch05_surplus_attribution.csv,Y,5916,5056157db8c5611becfb7e0d35b85cd4615ea019c7688e775ea5dd0dc00b2756,Y,OK (62 rows),2026-11-24T07:46:59.027460Z

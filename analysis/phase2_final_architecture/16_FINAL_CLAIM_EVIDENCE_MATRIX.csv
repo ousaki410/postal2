@@ -1,0 +1,76 @@
+claim_id,subsystem,claim_text,claim_type,source_trace_ids,supporting_locator,certainty,limitation,final_treatment
+CLM-0001,Integration A,Controller.Possess dispatches Pawn.PossessedBy; the controller possesses the pawn.,STRUCTURAL_RELATIONSHIP,TR-A-0161;TR-A-0162,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0002,Integration A,Pawn.Controller is set to the possessing controller.,STRUCTURAL_RELATIONSHIP,TR-A-0163,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0003,Integration A,PRI registers with GRI.PRIArray through AddPRI.,STRUCTURAL_RELATIONSHIP,TR-A-0155;TR-A-0156,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0004,Integration A,PRI removal from GRI.PRIArray through RemovePRI before super.Destroyed.,STRUCTURAL_RELATIONSHIP,TR-A-0157,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0005,Integration A,PostLogin reads bDelayedStart in the RestartPlayer branch condition.,STRUCTURAL_RELATIONSHIP,TR-A-0158,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0006,Integration A,GameInfo.PreBeginPlay spawns the GameReplicationInfo instance.,STRUCTURAL_RELATIONSHIP,TR-A-0149,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0007,Integration A,Spawn result is assigned to GameInfo.GameReplicationInfo.,STRUCTURAL_RELATIONSHIP,TR-A-0150,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0008,Integration A,GameInfo.Login writes NewPlayer.GameReplicationInfo after controller spawn.,STRUCTURAL_RELATIONSHIP,TR-A-0151,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0009,Integration A,Controller.PostBeginPlay spawns the PlayerReplicationInfo inside the line-13 condition.,STRUCTURAL_RELATIONSHIP,TR-A-0152,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0010,Integration A,PRI spawn result is assigned to Controller.PlayerReplicationInfo.,STRUCTURAL_RELATIONSHIP,TR-A-0153,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0011,Integration A,Controller.PostBeginPlay calls InitPlayerReplicationInfo after PRI spawn/assignment.,STRUCTURAL_RELATIONSHIP,TR-A-0154,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0012,Integration A,PRI.PostNetBeginPlay calls GRI.AddPRI(self) inside a foreach over GRI actors.,STRUCTURAL_RELATIONSHIP,TR-A-0155,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0013,Integration A,GRI.PostNetBeginPlay calls AddPRI(PRI) inside a foreach over PRI actors.,STRUCTURAL_RELATIONSHIP,TR-A-0156,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0014,Integration A,PRI.Destroyed calls GRI.RemovePRI(self) before super.Destroyed.,STRUCTURAL_RELATIONSHIP,TR-A-0157,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0015,Integration A,GameInfo.PostLogin calls RestartPlayer(NewPlayer) in the delayed-start branch.,STRUCTURAL_RELATIONSHIP,TR-A-0158,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0016,Integration A,GameInfo.StartMatch calls RestartPlayer(P) for controllers after CanRestartPlayer.,STRUCTURAL_RELATIONSHIP,TR-A-0159,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0017,Integration A,GameInfo.RestartPlayer spawns the Pawn and assigns aPlayer.Pawn.,STRUCTURAL_RELATIONSHIP,TR-A-0160,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0018,Integration A,GameInfo.RestartPlayer calls aPlayer.Possess(aPlayer.Pawn) after spawn.,STRUCTURAL_RELATIONSHIP,TR-A-0161,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0019,Integration A,Controller.Possess calls aPawn.PossessedBy(self) before Controller.Pawn assignment.,STRUCTURAL_RELATIONSHIP,TR-A-0162,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0020,Integration A,Pawn.PossessedBy sets Pawn.Controller = C as its first statement.,STRUCTURAL_RELATIONSHIP,TR-A-0163,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0021,Integration A,Pawn.PossessedBy sets Pawn.PlayerReplicationInfo when C.PlayerReplicationInfo is non-none.,STRUCTURAL_RELATIONSHIP,TR-A-0164,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0022,Integration A,GameInfo.RestartPlayer calls AddDefaultInventory(aPlayer.Pawn) after possession.,STRUCTURAL_RELATIONSHIP,TR-A-0165,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0023,Integration A,AddDefaultInventory queries BaseMutator.GetDefaultWeapon before the spawn branch.,STRUCTURAL_RELATIONSHIP,TR-A-0166,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0024,Integration A,SetPlayerDefaults invokes BaseMutator.ModifyPlayer after movement-default writes.,STRUCTURAL_RELATIONSHIP,TR-A-0167,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0025,Integration A,RestartPlayer invokes BaseMutator.PlayerChangedClass before the pawn spawn branch.,STRUCTURAL_RELATIONSHIP,TR-A-0168,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0026,Integration A,Actor.PreBeginPlay evaluates BaseMutator.CheckRelevance as the final line-12 operand.,STRUCTURAL_RELATIONSHIP,TR-A-0169,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0027,Phase 2E Weapons/Combat,OwnedPickup.InitDroppedPickupFor calls TransferOwnershipBack directly.,STRUCTURAL_RELATIONSHIP,TR-2E-W0003,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0028,Phase 2E Weapons/Combat,OwnedPickup.PostBeginPlay calls UseTagToNearestActor directly.,STRUCTURAL_RELATIONSHIP,TR-2E-W0005,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0029,Phase 2E Weapons/Combat,P2AmmoInv.HandlePickupQuery calls AddAmmo directly.,STRUCTURAL_RELATIONSHIP,TR-2E-W0006,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0030,Phase 2E Weapons/Combat,P2AmmoInv.HasAmmoFinished calls HasAmmo directly.,STRUCTURAL_RELATIONSHIP,TR-2E-W0010,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0031,Phase 2E Weapons/Combat,P2AmmoPickup.ValidTouch calls TriggerEvent directly.,STRUCTURAL_RELATIONSHIP,TR-2E-W0011,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0032,Phase 2F,SendPlayerLevelTransition calls SendPlayerTo.,STRUCTURAL_RELATIONSHIP,TR-2F-T001,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0033,Phase 2F,SendPlayerLevelTransition calls WillPlayerBeDivertedHome.,STRUCTURAL_RELATIONSHIP,TR-2F-T002,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0034,Phase 2F,Telepad.Touch calls SaveNearbyPawns.,STRUCTURAL_RELATIONSHIP,TR-2F-T003,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0035,Phase 2F,AtPlayerHouse calls SendPlayerTo.,STRUCTURAL_RELATIONSHIP,TR-2F-T004,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0036,Phase 2F,SendPlayerTo calls SendPlayerEx.,STRUCTURAL_RELATIONSHIP,TR-2F-T006,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0037,Phase 2F,SendPlayerTo contains a self-recursive call token.,STRUCTURAL_RELATIONSHIP,TR-2F-T007,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0038,Phase 2F,SetDay calls SendPlayerTo.,STRUCTURAL_RELATIONSHIP,TR-2F-T009,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0039,Phase 2G,RadarInv.Activate has an immediate destroy path.,STRUCTURAL_RELATIONSHIP,TR-2G-C003,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0040,Phase 2G,P2WeaponPickup.Touch announces the pickup.,STRUCTURAL_RELATIONSHIP,TR-2G-PW009,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0041,Phase 2G,"WeaponPickup INVENTORY_CREATION stage is implemented by inherited Pickup.SpawnCopy, which creates/reuses inventory.",STRUCTURAL_RELATIONSHIP,TR-2G-PW018,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0042,Phase 2G,WeaponPickup.Touch uses inherited Pickup.Touch and announces the pickup.,STRUCTURAL_RELATIONSHIP,TR-2G-PW021,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0043,Phase 2G,A weapon references its ammunition actor through AmmoType rather than storing a counter.,STRUCTURAL_RELATIONSHIP,TR-2G-W001,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0044,Phase 2G,P2Pawn.AddInventory destroys a newly added Ammunition whose class is already present.,STRUCTURAL_RELATIONSHIP,TR-2G-W003,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0045,Phase 2G,P2PowerupInv.HandlePickupQuery absorbs a same-class pickup via AddAmount.,STRUCTURAL_RELATIONSHIP,TR-2G-W004,SEE_TRACE_LEDGER,CONFIRMED,,CONFIRMED
+CLM-0046,Integration A,Spawn intrinsic is bridged by native SpawnActor; the bridge is prior-phase evidence.,UNRESOLVED_CLAIM,TR-A-0149,NOT_VERIFIABLE,INFERRED,Downgraded/excluded: ,EXCLUDED
+CLM-0047,Integration B,"DudePlayer.PostLoadGame restores clothes, view mode and refreshes weapon/inventory selectors.",UNRESOLVED_CLAIM,TR-B-0021,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0048,Integration B,TravelPostAccept distinguishes first-level-of-day-after-load full restore from normal travel inventory-group restore.,UNRESOLVED_CLAIM,TR-B-0022,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0049,Integration B,ACTION_NextDayNoSend.InitActionFor calls P2GameInfoSingle.IncrementDay.,UNRESOLVED_CLAIM,TR-B-0023,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0050,Integration B,Day increment is script-invoked by the next-day action.,UNRESOLVED_CLAIM,TR-B-0023,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0051,Integration B,ProcessServerTravel calls ClientTravel(URL) for each player controller.,UNRESOLVED_CLAIM,TR-B-0028,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0052,Integration B,ProcessServerTravel sets Level.NextURL and resets NextSwitchCountdown.,UNRESOLVED_CLAIM,TR-B-0028,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0053,Integration B,"Pawn.Died calls Level.Game.Killed(Killer,Controller,self,DamageType).",UNRESOLVED_CLAIM,TR-B-0033,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0054,Integration B,Pawn.Destroyed calls Controller.PawnDied(self).,UNRESOLVED_CLAIM,TR-B-0034,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0055,Integration B,Dead controller ServerReStartPlayer calls Level.Game.RestartPlayer(self).,UNRESOLVED_CLAIM,TR-B-0035,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0056,Integration B,Save slot 0 dispatches P2GameInfoSingle.TryAutoSave.,UNRESOLVED_CLAIM,TR-B-0036,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0057,Integration B,Save slot 1 dispatches P2GameInfoSingle.QuickSave.,UNRESOLVED_CLAIM,TR-B-0036,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0058,Integration B,Other save slots dispatch P2GameInfoSingle.CheckpointSave.,UNRESOLVED_CLAIM,TR-B-0036,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0059,Integration B,StartMatch changes bWaitingToStartMatch=false and bMatchHasBegun=true.,UNRESOLVED_CLAIM,TR-B-0037,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0060,Integration B,StartMatch writes bWaitingToStartMatch=false.,UNRESOLVED_CLAIM,TR-B-0037,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0061,Integration B,StartMatch writes bMatchHasBegun=true.,UNRESOLVED_CLAIM,TR-B-0037,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0062,Integration B,PlayDying sets bPlayedDeath=true.,UNRESOLVED_CLAIM,TR-B-0038,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0063,Integration B,PlayDying writes bPlayedDeath=true.,UNRESOLVED_CLAIM,TR-B-0038,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0064,Integration B,Actor.Destroyed native dispatch timing remains unresolved.,UNRESOLVED_CLAIM,TR-B-0043,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0065,Integration B,Native destruction dispatch boundary remains unresolved.,UNRESOLVED_CLAIM,TR-B-0043,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0066,Integration B,Save request reaches serialization only as an unresolved boundary.,UNRESOLVED_CLAIM,TR-B-0044,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0067,Integration B,Save-file format and deserialization/restoration path are unresolved.,UNRESOLVED_CLAIM,TR-B-0044,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0068,Integration B,Cross-session death/respawn/save/day ordering cannot be established statically.,UNRESOLVED_CLAIM,TR-B-0045,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0069,Integration B,Additional day-transition write sites beyond inspected evidence remain possible.,UNRESOLVED_CLAIM,TR-B-0046,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0070,Phase 2E Weapons/Combat,OwnedPickup.SpawnCopy has a virtual TransferOwnership call token with unresolved receiver.,UNRESOLVED_CLAIM,TR-2E-W0001,NOT_VERIFIABLE,INFERRED,Downgraded/excluded: ,EXCLUDED
+CLM-0071,Phase 2E Weapons/Combat,OwnedPickup.SpawnCopy has a virtual SpawnCopy call token with unresolved receiver.,UNRESOLVED_CLAIM,TR-2E-W0002,NOT_VERIFIABLE,INFERRED,Downgraded/excluded: ,EXCLUDED
+CLM-0072,Phase 2F,"Telepad stores a literal destination URL, but no confirmed runtime level transition exists.",UNRESOLVED_CLAIM,TR-2F-D001,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED
+CLM-0073,Phase 2F,SendPlayerTo has a ParseLevelName call token with unresolved receiver.,UNRESOLVED_CLAIM,TR-2F-T005,NOT_VERIFIABLE,INFERRED,Downgraded/excluded: ,EXCLUDED
+CLM-0074,Phase 2F,SetDay has a ParseLevelName call token with unresolved receiver.,UNRESOLVED_CLAIM,TR-2F-T008,NOT_VERIFIABLE,INFERRED,Downgraded/excluded: ,EXCLUDED
+CLM-0075,Phase 2G,No Use/consumption function exists on WeaponPickup; the claimed pickup-to-consumption relationship is unsupported.,UNRESOLVED_CLAIM,TR-2G-C004,NOT_VERIFIABLE,UNRESOLVED,Downgraded/excluded: ,EXCLUDED

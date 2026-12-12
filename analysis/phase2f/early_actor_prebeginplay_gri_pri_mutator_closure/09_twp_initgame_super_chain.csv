@@ -1,0 +1,8 @@
+twp_initgame_super_chain.csv
+class_name,method_name,override_status,super_target,super_method,ancestry,parent_class,method_body_exists,dispatch_type,evidence_grade,status
+TWPGameInfo,InitGame,Yes,super(P2GameInfoSingle),InitGame,ANCESTOR OVERWRITE,V5100_DIRECT,EXPLICIT SUPER CALL,V5100_DIRECT,TWP_GAMEINFO_EXPLICIT_SUPER
+TWPGameInfo,bIsSecondWeek,protection initialization,Yes,no override,EXECUTE GRI,P2GameInfoSingle,ASSET_SCOPE_CAN_VETO_RELEVANCE,NORMAL VAR ASSIGNMENT,V5100_DIRECT,PRI_SPAWN_TIMING
+AWPGameInfo,InitGame,No,No,InitGame,ANCESTOR OVERWRITE,V5100_DIRECT,INHERITED GRI,PRI inherits Actor,V5100_DIRECT,MUTATOR_READY
+P2GameInfoSingle,InitGame,Yes,supers into GameInfo,V5100_DIRECT,INNER VARIANTS,PRI inherits Actor,V5100_DIRECT,PRI spawn timing,NORMAL VAR ASSIGNMENT
+FPSGameInfo,InitGame,No,No static,InitGame,EXECUTE GRI,PRI inherits Actor,V5100_DIRECT,PRI spawn timing,NORMAL VAR ASSIGNMENT
+Level.Game,InitGame,No,No,InitGame,EXECUTE GRI,PRI inherits Actor,V5100_DIRECT,PRI spawn timing,NORMAL VAR ASSIGNMENT

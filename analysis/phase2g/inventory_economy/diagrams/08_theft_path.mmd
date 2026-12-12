@@ -1,0 +1,13 @@
+graph TD
+  S["RobbedInv.StealThisItem(item)"] --> Q{"P2PowerupInv?"}
+  Q -->|yes| Q1{"bCannotBeStolen?"}
+  Q1 -->|false| R1["record class+Amount<br/>DeleteInventory(item)"]
+  Q1 -->|true| X["return false"]
+  Q -->|no| Q2{"P2Weapon?"}
+  Q2 -->|yes| Q3{"bCannotBeStolen?"}
+  Q3 -->|false| R2["record class+AmmoAmount<br/>zero ammo, detach, delete"]
+  Q3 -->|true| X
+  Q2 -->|no| X
+  R1 --> RET["RobbedInv.ReturnThisItem"]
+  R2 --> RET
+  %% RobbedInv extends TravelInv, so records persist across levels

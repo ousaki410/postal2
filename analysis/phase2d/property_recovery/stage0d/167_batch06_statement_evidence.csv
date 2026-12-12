@@ -1,0 +1,953 @@
+class_id,class_name,source_tree,source_path,property_name,property_type,modifiers,array_dim,line_start,line_end,is_struct_member,struct_name,declaration_text
+982,AWGaryHead,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWGaryHead.uc,spinheadtime,float,,{},7,9,False,,"
+
+var float spinheadtime;"
+982,AWGaryHead,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWGaryHead.uc,spinspeed,float,,{},9,10,False,,"
+var float spinspeed;"
+982,AWGaryHead,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWGaryHead.uc,toolheadtime,float,,{},10,11,False,,"
+var float toolheadtime;"
+982,AWGaryHead,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWGaryHead.uc,activetime,float,,{},11,12,False,,"
+var float activetime;"
+982,AWGaryHead,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWGaryHead.uc,activerand,float,,{},12,13,False,,"
+var float activerand;"
+982,AWGaryHead,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWGaryHead.uc,StartRotation,rotator,,{},13,14,False,,"
+var rotator StartRotation;"
+983,MadCowPawn,Kizoky,ref/v1407-kizoky/AWPawns/Classes/MadCowPawn.uc,PickTargetFreq,float,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var (PawnAttributes) float PickTargetFreq;"
+983,MadCowPawn,Kizoky,ref/v1407-kizoky/AWPawns/Classes/MadCowPawn.uc,PickDudeFreq,float,,{},13,14,False,,"
+var (PawnAttributes) float PickDudeFreq;"
+984,AWRWSController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWRWSController.uc,BadPickup,Actor,,{},8,16,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// User set vars
+
+// Internal vars
+var Actor BadPickup;"
+987,AWCowHeadGaryController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryController.uc,AttackerContactDamageClass,class<P2Damage>,,{},15,23,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// User set vars
+
+// Internal vars
+var class<P2Damage> AttackerContactDamageClass;"
+987,AWCowHeadGaryController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryController.uc,YellFreq,float,,{},23,24,False,,"	// damage dealt to me when I hit my attacker
+var float YellFreq;"
+987,AWCowHeadGaryController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryController.uc,bWalkAttack,bool,,{},24,25,False,,"
+var bool bWalkAttack;"
+990,AWGaryHeadCow,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWGaryHeadCow.uc,cloudclass,class<AnthCloud>,,{},8,11,False,,"
+
+
+var class<AnthCloud> cloudclass;"
+1030,AWMenuStart,Kizoky,ref/v1407-kizoky/AWShell/Classes/AWMenuStart.uc,StartGameURL,string,,{},6,8,False,,"
+
+var string StartGameURL;"
+1031,AWMainMenu,Kizoky,ref/v1407-kizoky/AWShell/Classes/AWMainMenu.uc,DudeClassStr,string,,{},8,15,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var string				DudeClassStr;"
+1031,AWMainMenu,Kizoky,ref/v1407-kizoky/AWShell/Classes/AWMainMenu.uc,MenuOptionsClass,class<ShellMenuCW>,,{},15,16,False,,"	// dude class to pick for single player AW
+var class<ShellMenuCW>	MenuOptionsClass;"
+1032,AWMenuOptions,Kizoky,ref/v1407-kizoky/AWShell/Classes/AWMenuOptions.uc,MenuCreditsClass,class<ShellMenuCW>,,{},8,14,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var class<ShellMenuCW>	MenuCreditsClass;"
+1042,Wemitter,STP,ref/v1407-stp/BaseFX/Classes/Wemitter.uc,OldWindAcc,vector,,{},4,7,False,,"
+
+// records what the wind told it the last time it was applied
+var vector OldWindAcc;"
+1042,Wemitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/Wemitter.uc,OldWindAcc,vector,,{},4,7,False,,"
+
+// records what the wind told it the last time it was applied
+var vector OldWindAcc;"
+1043,SmokeEmitter,STP,ref/v1407-stp/BaseFX/Classes/SmokeEmitter.uc,OrigLifeSpan,int,,{},4,6,False,,"
+
+var	int		OrigLifeSpan;"
+1043,SmokeEmitter,STP,ref/v1407-stp/BaseFX/Classes/SmokeEmitter.uc,WindCheckDist,float,,{},6,7,False,,"
+var float	WindCheckDist;"
+1043,SmokeEmitter,STP,ref/v1407-stp/BaseFX/Classes/SmokeEmitter.uc,WindXPosDist,float,,{},7,8,False,,"
+var float	WindXPosDist;"
+1043,SmokeEmitter,STP,ref/v1407-stp/BaseFX/Classes/SmokeEmitter.uc,WindXNegDist,float,,{},8,9,False,,"
+var float	WindXNegDist;"
+1043,SmokeEmitter,STP,ref/v1407-stp/BaseFX/Classes/SmokeEmitter.uc,WindYPosDist,float,,{},9,10,False,,"
+var float	WindYPosDist;"
+1043,SmokeEmitter,STP,ref/v1407-stp/BaseFX/Classes/SmokeEmitter.uc,WindYNegDist,float,,{},10,11,False,,"
+var float	WindYNegDist;"
+1043,SmokeEmitter,STP,ref/v1407-stp/BaseFX/Classes/SmokeEmitter.uc,FadeTime,float,,{},11,12,False,,"
+var float	FadeTime;"
+1043,SmokeEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SmokeEmitter.uc,OrigLifeSpan,int,,{},4,6,False,,"
+
+var	int		OrigLifeSpan;"
+1043,SmokeEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SmokeEmitter.uc,WindCheckDist,float,,{},6,7,False,,"
+var float	WindCheckDist;"
+1043,SmokeEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SmokeEmitter.uc,WindXPosDist,float,,{},7,8,False,,"
+var float	WindXPosDist;"
+1043,SmokeEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SmokeEmitter.uc,WindXNegDist,float,,{},8,9,False,,"
+var float	WindXNegDist;"
+1043,SmokeEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SmokeEmitter.uc,WindYPosDist,float,,{},9,10,False,,"
+var float	WindYPosDist;"
+1043,SmokeEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SmokeEmitter.uc,WindYNegDist,float,,{},10,11,False,,"
+var float	WindYNegDist;"
+1043,SmokeEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SmokeEmitter.uc,FadeTime,float,,{},11,12,False,,"
+var float	FadeTime;"
+1044,MeatExplosion,STP,ref/v1407-stp/BaseFX/Classes/MeatExplosion.uc,FullBlastDist,float,,{},1,4,False,,"
+
+
+var float FullBlastDist;"
+1044,MeatExplosion,STP,ref/v1407-stp/BaseFX/Classes/MeatExplosion.uc,VelMax,float,,{},4,5,False,,"	// below this is, and you get a full blast explosion
+var float VelMax;"
+1044,MeatExplosion,STP,ref/v1407-stp/BaseFX/Classes/MeatExplosion.uc,ExplodingSound,Sound,,{},5,6,False,,"			// max starting velocity for particles
+var Sound ExplodingSound;"
+1044,MeatExplosion,Kizoky,ref/v1407-kizoky/BaseFX/Classes/MeatExplosion.uc,FullBlastDist,float,,{},1,4,False,,"
+
+
+var float FullBlastDist;"
+1044,MeatExplosion,Kizoky,ref/v1407-kizoky/BaseFX/Classes/MeatExplosion.uc,VelMax,float,,{},4,5,False,,"	// below this is, and you get a full blast explosion
+var float VelMax;"
+1044,MeatExplosion,Kizoky,ref/v1407-kizoky/BaseFX/Classes/MeatExplosion.uc,ExplodingSound,Sound,,{},5,6,False,,"			// max starting velocity for particles
+var Sound ExplodingSound;"
+1050,TimedEmitter,STP,ref/v1407-stp/BaseFX/Classes/TimedEmitter.uc,PlayTime,float,,{},6,8,False,,"
+
+var float	PlayTime;"
+1050,TimedEmitter,STP,ref/v1407-stp/BaseFX/Classes/TimedEmitter.uc,FinishUpTime,float,,{},8,9,False,,"			// how long we normally spark for, before we must be refreshed
+var float	FinishUpTime;"
+1050,TimedEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/TimedEmitter.uc,PlayTime,float,,{},6,8,False,,"
+
+var float	PlayTime;"
+1050,TimedEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/TimedEmitter.uc,FinishUpTime,float,,{},8,9,False,,"			// how long we normally spark for, before we must be refreshed
+var float	FinishUpTime;"
+1052,SuperSpriteEmitter,STP,ref/v1407-stp/BaseFX/Classes/SuperSpriteEmitter.uc,LineStart,vector,,{},18,20,False,,"
+
+var (Location)          vector                          LineStart;"
+1052,SuperSpriteEmitter,STP,ref/v1407-stp/BaseFX/Classes/SuperSpriteEmitter.uc,LineEnd,vector,,{},20,21,False,,"
+var (Location)          vector                          LineEnd;"
+1052,SuperSpriteEmitter,STP,ref/v1407-stp/BaseFX/Classes/SuperSpriteEmitter.uc,LocationShapeExtend,EParticleStartLocationShapeExtend,,{},21,22,False,,"
+var (Location)			EParticleStartLocationShapeExtend LocationShapeExtend;"
+1052,SuperSpriteEmitter,STP,ref/v1407-stp/BaseFX/Classes/SuperSpriteEmitter.uc,CoordinateSystemExtend,EParticleCoordinateSystemExtend,,{},22,24,False,,"
+
+var (General)			EParticleCoordinateSystemExtend CoordinateSystemExtend;"
+1052,SuperSpriteEmitter,STP,ref/v1407-stp/BaseFX/Classes/SuperSpriteEmitter.uc,AllowParticleSpawn,bool,,{},24,33,False,,"
+
+//var (Location)          bool                            UseLine;
+//var (Location)			bool							UseCircle;
+//var (Location)			bool							UseFillCircle;
+
+//var (Size)		        bool                            ScaleAlongLine;
+//var (Size)				array<float>					LineSizeScale;
+
+var	(Local)				bool							AllowParticleSpawn;"
+1052,SuperSpriteEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SuperSpriteEmitter.uc,LineStart,vector,,{},18,20,False,,"
+
+var (Location)          vector                          LineStart;"
+1052,SuperSpriteEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SuperSpriteEmitter.uc,LineEnd,vector,,{},20,21,False,,"
+var (Location)          vector                          LineEnd;"
+1052,SuperSpriteEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SuperSpriteEmitter.uc,LocationShapeExtend,EParticleStartLocationShapeExtend,,{},21,22,False,,"
+var (Location)			EParticleStartLocationShapeExtend LocationShapeExtend;"
+1052,SuperSpriteEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SuperSpriteEmitter.uc,CoordinateSystemExtend,EParticleCoordinateSystemExtend,,{},22,24,False,,"
+
+var (General)			EParticleCoordinateSystemExtend CoordinateSystemExtend;"
+1052,SuperSpriteEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SuperSpriteEmitter.uc,AllowParticleSpawn,bool,,{},24,33,False,,"
+
+//var (Location)          bool                            UseLine;
+//var (Location)			bool							UseCircle;
+//var (Location)			bool							UseFillCircle;
+
+//var (Size)		        bool                            ScaleAlongLine;
+//var (Size)				array<float>					LineSizeScale;
+
+var	(Local)				bool							AllowParticleSpawn;"
+1055,Splat,STP,ref/v1407-stp/BaseFX/Classes/Splat.uc,Lifetime,float,,{},5,7,False,,"
+
+var float Lifetime;"
+1055,Splat,STP,ref/v1407-stp/BaseFX/Classes/Splat.uc,UseLife,float,,{},7,8,False,,"
+var float UseLife;"
+1055,Splat,STP,ref/v1407-stp/BaseFX/Classes/Splat.uc,StartTime,float,,{},8,9,False,,"
+var float StartTime;"
+1055,Splat,Kizoky,ref/v1407-kizoky/BaseFX/Classes/Splat.uc,Lifetime,float,,{},5,7,False,,"
+
+var float Lifetime;"
+1055,Splat,Kizoky,ref/v1407-kizoky/BaseFX/Classes/Splat.uc,UseLife,float,,{},7,8,False,,"
+var float UseLife;"
+1055,Splat,Kizoky,ref/v1407-kizoky/BaseFX/Classes/Splat.uc,StartTime,float,,{},8,9,False,,"
+var float StartTime;"
+1059,EmitterTalkMP,STP,ref/v1407-stp/BaseFX/Classes/EmitterTalkMP.uc,GoHereState,name,,{},9,11,False,,"
+
+var name GoHereState;"
+1059,EmitterTalkMP,Kizoky,ref/v1407-kizoky/BaseFX/Classes/EmitterTalkMP.uc,GoHereState,name,,{},9,11,False,,"
+
+var name GoHereState;"
+1061,SplatMaker,STP,ref/v1407-stp/BaseFX/Classes/SplatMaker.uc,mysplatclass,class<Splat>,,{},16,18,False,,"
+
+var class<Splat>		mysplatclass;"
+1061,SplatMaker,Kizoky,ref/v1407-kizoky/BaseFX/Classes/SplatMaker.uc,mysplatclass,class<Splat>,,{},16,18,False,,"
+
+var class<Splat>		mysplatclass;"
+1062,BulletHitPack,STP,ref/v1407-stp/BaseFX/Classes/BulletHitPack.uc,mysplatclass,class<Splat>,,{},16,18,False,,"
+
+var class<Splat>		mysplatclass;"
+1062,BulletHitPack,STP,ref/v1407-stp/BaseFX/Classes/BulletHitPack.uc,mysmokeclass,class<P2Emitter>,,{},18,19,False,,"
+var class<P2Emitter>	mysmokeclass;"
+1062,BulletHitPack,STP,ref/v1407-stp/BaseFX/Classes/BulletHitPack.uc,mysparkclass,class<P2Emitter>,,{},19,20,False,,"
+var class<P2Emitter>	mysparkclass;"
+1062,BulletHitPack,STP,ref/v1407-stp/BaseFX/Classes/BulletHitPack.uc,mydirtclass,class<P2Emitter>,,{},20,21,False,,"
+var class<P2Emitter>	mydirtclass;"
+1062,BulletHitPack,STP,ref/v1407-stp/BaseFX/Classes/BulletHitPack.uc,mytracerclass,class<P2Emitter>,,{},21,22,False,,"
+var class<P2Emitter>    mytracerclass;"
+1062,BulletHitPack,STP,ref/v1407-stp/BaseFX/Classes/BulletHitPack.uc,WallHit,Sound,,"{""WallHit"": ""2""}",22,24,False,,"
+
+var Sound WallHit[2];"
+1062,BulletHitPack,STP,ref/v1407-stp/BaseFX/Classes/BulletHitPack.uc,RicHit,Sound,,"{""RicHit"": ""2""}",24,25,False,,"
+var Sound RicHit[2];"
+1062,BulletHitPack,STP,ref/v1407-stp/BaseFX/Classes/BulletHitPack.uc,RandSpark,float,,{},25,27,False,,"
+
+var float RandSpark;"
+1062,BulletHitPack,STP,ref/v1407-stp/BaseFX/Classes/BulletHitPack.uc,RandDirt,float,,{},27,28,False,," // frequency (0-1.0) with which these things are made
+var float RandDirt;"
+1062,BulletHitPack,STP,ref/v1407-stp/BaseFX/Classes/BulletHitPack.uc,RandSmokeSound,float,,{},28,29,False,,"
+var float RandSmokeSound;"
+1062,BulletHitPack,STP,ref/v1407-stp/BaseFX/Classes/BulletHitPack.uc,RandSparkSound,float,,{},29,30,False,,"
+var float RandSparkSound;"
+1062,BulletHitPack,Kizoky,ref/v1407-kizoky/BaseFX/Classes/BulletHitPack.uc,mysplatclass,class<Splat>,,{},16,18,False,,"
+
+var class<Splat>		mysplatclass;"
+1062,BulletHitPack,Kizoky,ref/v1407-kizoky/BaseFX/Classes/BulletHitPack.uc,mysmokeclass,class<P2Emitter>,,{},18,19,False,,"
+var class<P2Emitter>	mysmokeclass;"
+1062,BulletHitPack,Kizoky,ref/v1407-kizoky/BaseFX/Classes/BulletHitPack.uc,mysparkclass,class<P2Emitter>,,{},19,20,False,,"
+var class<P2Emitter>	mysparkclass;"
+1062,BulletHitPack,Kizoky,ref/v1407-kizoky/BaseFX/Classes/BulletHitPack.uc,mydirtclass,class<P2Emitter>,,{},20,21,False,,"
+var class<P2Emitter>	mydirtclass;"
+1062,BulletHitPack,Kizoky,ref/v1407-kizoky/BaseFX/Classes/BulletHitPack.uc,mytracerclass,class<P2Emitter>,,{},21,22,False,,"
+var class<P2Emitter>    mytracerclass;"
+1062,BulletHitPack,Kizoky,ref/v1407-kizoky/BaseFX/Classes/BulletHitPack.uc,WallHit,Sound,,"{""WallHit"": ""2""}",22,24,False,,"
+
+var Sound WallHit[2];"
+1062,BulletHitPack,Kizoky,ref/v1407-kizoky/BaseFX/Classes/BulletHitPack.uc,RicHit,Sound,,"{""RicHit"": ""2""}",24,25,False,,"
+var Sound RicHit[2];"
+1062,BulletHitPack,Kizoky,ref/v1407-kizoky/BaseFX/Classes/BulletHitPack.uc,RandSpark,float,,{},25,27,False,,"
+
+var float RandSpark;"
+1062,BulletHitPack,Kizoky,ref/v1407-kizoky/BaseFX/Classes/BulletHitPack.uc,RandDirt,float,,{},27,28,False,," // frequency (0-1.0) with which these things are made
+var float RandDirt;"
+1062,BulletHitPack,Kizoky,ref/v1407-kizoky/BaseFX/Classes/BulletHitPack.uc,RandSmokeSound,float,,{},28,29,False,,"
+var float RandSmokeSound;"
+1062,BulletHitPack,Kizoky,ref/v1407-kizoky/BaseFX/Classes/BulletHitPack.uc,RandSparkSound,float,,{},29,30,False,,"
+var float RandSparkSound;"
+1066,Anth,STP,ref/v1407-stp/BaseFX/Classes/Anth.uc,Damage,float,,{},4,6,False,,"
+
+var		float Damage;"
+1066,Anth,STP,ref/v1407-stp/BaseFX/Classes/Anth.uc,DamageDistMag,float,,{},6,7,False,,"         
+var		float DamageDistMag;"
+1066,Anth,STP,ref/v1407-stp/BaseFX/Classes/Anth.uc,MyDamageType,class<DamageType>,,{},7,12,False,,"		// How far the radius or trace should go to hurt stuff
+									// Make it seperate from the official CollisionRadius 
+									// because this is just for damage and the other is const
+									// and this needs to change dynamically sometimes.
+
+var	class<DamageType> MyDamageType;"
+1066,Anth,STP,ref/v1407-stp/BaseFX/Classes/Anth.uc,CollisionLocation,vector,,{},12,13,False,,"
+var	vector CollisionLocation;"
+1066,Anth,Kizoky,ref/v1407-kizoky/BaseFX/Classes/Anth.uc,Damage,float,,{},4,6,False,,"
+
+var		float Damage;"
+1066,Anth,Kizoky,ref/v1407-kizoky/BaseFX/Classes/Anth.uc,DamageDistMag,float,,{},6,7,False,,"         
+var		float DamageDistMag;"
+1066,Anth,Kizoky,ref/v1407-kizoky/BaseFX/Classes/Anth.uc,MyDamageType,class<DamageType>,,{},7,12,False,,"		// How far the radius or trace should go to hurt stuff
+									// Make it seperate from the official CollisionRadius 
+									// because this is just for damage and the other is const
+									// and this needs to change dynamically sometimes.
+
+var	class<DamageType> MyDamageType;"
+1066,Anth,Kizoky,ref/v1407-kizoky/BaseFX/Classes/Anth.uc,CollisionLocation,vector,,{},12,13,False,,"
+var	vector CollisionLocation;"
+1066,Anth,Kizoky,ref/v1407-kizoky/BaseFX/Classes/Anth.uc,bDCdInstigator,bool,,{},13,16,False,,"
+
+// Kamek additions -- if our instigator is disconnected, reset it
+var bool bDCdInstigator;"
+1068,EffectMaker,STP,ref/v1407-stp/BaseFX/Classes/EffectMaker.uc,myemitterclass,class<P2Emitter>,,{},16,18,False,,"
+
+var class<P2Emitter>	myemitterclass;"
+1068,EffectMaker,STP,ref/v1407-stp/BaseFX/Classes/EffectMaker.uc,myemitterclassMP,class<P2Emitter>,,{},18,19,False,,"
+var class<P2Emitter>	myemitterclassMP;"
+1068,EffectMaker,Kizoky,ref/v1407-kizoky/BaseFX/Classes/EffectMaker.uc,bSTPBloodFX,bool,globalconfig,{},17,19,False,,"
+
+var globalconfig bool bSTPBloodFX;"
+1068,EffectMaker,Kizoky,ref/v1407-kizoky/BaseFX/Classes/EffectMaker.uc,myemitterclass,class<P2Emitter>,,{},19,21,False,,"	// xPatch: MP blood in SP as an option
+
+var class<P2Emitter>	myemitterclass;"
+1068,EffectMaker,Kizoky,ref/v1407-kizoky/BaseFX/Classes/EffectMaker.uc,myemitterclassMP,class<P2Emitter>,,{},21,22,False,,"
+var class<P2Emitter>	myemitterclassMP;"
+1069,StripEmitter,STP,ref/v1407-stp/BaseFX/Classes/StripEmitter.uc,OrderedIndices,indexbuffer,transient,{},10,12,False,,"
+
+var transient		indexbuffer					OrderedIndices;"
+1069,StripEmitter,STP,ref/v1407-stp/BaseFX/Classes/StripEmitter.uc,RealActiveParticles,int,transient,{},12,13,False,,"
+var transient		int							RealActiveParticles;"
+1069,StripEmitter,STP,ref/v1407-stp/BaseFX/Classes/StripEmitter.uc,RealProjectionNormal,vector,transient,{},13,14,False,,"
+var transient		vector						RealProjectionNormal;"
+1069,StripEmitter,STP,ref/v1407-stp/BaseFX/Classes/StripEmitter.uc,UseDirectionAs,EStripDirectionUsage,,{},14,16,False,,"
+
+var (Strip)			EStripDirectionUsage		UseDirectionAs;"
+1069,StripEmitter,STP,ref/v1407-stp/BaseFX/Classes/StripEmitter.uc,ProjectionNormal,vector,,{},16,17,False,,"
+var (Strip)			vector						ProjectionNormal;"
+1069,StripEmitter,STP,ref/v1407-stp/BaseFX/Classes/StripEmitter.uc,LineEnd,vector,,{},17,18,False,,"
+var					vector						LineEnd;"
+1069,StripEmitter,STP,ref/v1407-stp/BaseFX/Classes/StripEmitter.uc,AllowParticleSpawn,bool,,{},18,20,False,,"
+
+var	(Local)			bool						AllowParticleSpawn;"
+1069,StripEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/StripEmitter.uc,OrderedIndices,indexbuffer,transient,{},10,12,False,,"
+
+var transient		indexbuffer					OrderedIndices;"
+1069,StripEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/StripEmitter.uc,RealActiveParticles,int,transient,{},12,13,False,,"
+var transient		int							RealActiveParticles;"
+1069,StripEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/StripEmitter.uc,RealProjectionNormal,vector,transient,{},13,14,False,,"
+var transient		vector						RealProjectionNormal;"
+1069,StripEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/StripEmitter.uc,UseDirectionAs,EStripDirectionUsage,,{},14,16,False,,"
+
+var (Strip)			EStripDirectionUsage		UseDirectionAs;"
+1069,StripEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/StripEmitter.uc,ProjectionNormal,vector,,{},16,17,False,,"
+var (Strip)			vector						ProjectionNormal;"
+1069,StripEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/StripEmitter.uc,LineEnd,vector,,{},17,18,False,,"
+var					vector						LineEnd;"
+1069,StripEmitter,Kizoky,ref/v1407-kizoky/BaseFX/Classes/StripEmitter.uc,AllowParticleSpawn,bool,,{},18,20,False,,"
+
+var	(Local)			bool						AllowParticleSpawn;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,bFat,bool,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var bool bFat;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,bFemale,bool,,{},13,14,False,,"					// from a fat person
+var bool bFemale;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,bPants,bool,,{},14,15,False,,"				// from a girl
+var bool bPants;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,bSkirt,bool,,{},15,16,False,,"				// has pant leg showing
+var bool bSkirt;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,StumpIndex,byte,,{},16,17,False,,"				// has skirt on
+var byte StumpIndex;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,Meshes,array<StaticMesh>,const,{},17,19,False,,"			// which part you are
+
+var const array<StaticMesh> Meshes;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,FemaleMeshes,array<StaticMesh>,const,{},19,20,False,,"	// various stumps
+var const array<StaticMesh> FemaleMeshes;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,SkirtMeshes,array<StaticMesh>,const,{},20,21,False,," // same stumps, but for girls
+var const array<StaticMesh> SkirtMeshes;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,LeftLegI,byte,const,{},21,23,False,," // same stumps, but for skirts
+
+var const byte LeftLegI, RightLegI, LeftArmI, RightArmI;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,RightLegI,byte,const,{},21,23,False,," // same stumps, but for skirts
+
+var const byte LeftLegI, RightLegI, LeftArmI, RightArmI;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,LeftArmI,byte,const,{},21,23,False,," // same stumps, but for skirts
+
+var const byte LeftLegI, RightLegI, LeftArmI, RightArmI;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,RightArmI,byte,const,{},21,23,False,," // same stumps, but for skirts
+
+var const byte LeftLegI, RightLegI, LeftArmI, RightArmI;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,TorsoI,byte,const,{},23,24,False,,"	// indices into Meshes array
+var const byte TorsoI, PelvisI;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,PelvisI,byte,const,{},23,24,False,,"	// indices into Meshes array
+var const byte TorsoI, PelvisI;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,bClientSync,bool,,{},24,26,False,,"
+
+var bool bClientSync;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,FatMeshes,array<StaticMesh>,const,{},26,29,False,,"
+
+// Added by Man Chrzan: xPatch 2.0
+var const array<StaticMesh> FatMeshes;"
+1116,Stump,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Stump.uc,FatFemaleMeshes,array<StaticMesh>,const,{},29,30,False,,"	// various stumps
+var const array<StaticMesh> FatFemaleMeshes;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,InitAttackTag,name,,{},9,11,False,,"
+
+var(PawnAttributes)name  InitAttackTag;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,ChargeFreq,float,,{},11,12,False,,"		// Tag to attack when you get triggered
+var(PawnAttributes)float ChargeFreq;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,VomitFreq,float,,{},12,13,False,,"		// 1.0 - 0.0, checks to charge second
+var(PawnAttributes)float VomitFreq;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,SpitSpeedMin,float,,{},13,14,False,,"			// 1.0 - 0.0,  checks to vomit first
+var(PawnAttributes)float SpitSpeedMin;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,SpitSpeedMax,float,,{},14,15,False,,"		// Minimum speed of spit vomit
+var(PawnAttributes)float SpitSpeedMax;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,MoanFreq,float,,{},15,16,False,,"		// Maximum speed of spit vomit
+var(PawnAttributes)float MoanFreq;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,TouretteFreq,float,,{},16,17,False,,"			// 1.0 - 0.0
+var(PawnAttributes)float TouretteFreq;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,WalkAttackTimeHalf,float,,{},17,21,False,,"		// 1.0 - 0.0
+// All of this time will automatically be used, and a the same will have a portion randomly added
+// so it has the potentional to be double the number entered
+// 1.0 + Frand()*1.0 + MinTime (0.1)
+var(PawnAttributes)float WalkAttackTimeHalf;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,ChargeAttackTimeHalf,float,,{},21,22,False,,"// How long they walk towards attacker before they decide to attack
+var(PawnAttributes)float ChargeAttackTimeHalf;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,CrawlAttackTimeHalf,float,,{},22,23,False,,"// How long they charge towards attacker before they decide to attack
+var(PawnAttributes)float CrawlAttackTimeHalf;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,PreSledgeChargeFreq,float,,{},23,26,False,,"// How long they crawl towards attacker before they decide to attack
+// When the sledge hammer/scythe is raised to strike they are told about it, and will act accordingly to
+// either attack you sooner, off guard, or run from you, or charge and then attack
+var(PawnAttributes)float PreSledgeChargeFreq;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,PreSledgeAttackFreq,float,,{},26,27,False,,"	// Frequency of doing a charge attack if the player winds up for a sledge swing
+var(PawnAttributes)float PreSledgeAttackFreq;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,PreSledgeFleeFreq,float,,{},27,28,False,,"	// Frequency of doing an attack if the player winds up for a sledge swing
+var(PawnAttributes)float PreSledgeFleeFreq;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,MyDamage,class<DamageType>,,{},28,30,False,,"		// Frequency of moving out of the way if the player winds up for a sledge swing
+
+var class<DamageType> MyDamage;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,BigSmashDamage,class<DamageType>,,{},30,31,False,,"			// melee attack
+var class<DamageType> BigSmashDamage;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,vomitclass,class<VomitProjectile>,,{},31,32,False,,"	// stronger melee
+var class<VomitProjectile> vomitclass;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,bBlendTakeHit,bool,,{},32,33,False,,"
+var bool bBlendTakeHit;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,DissolveTime,float,,{},33,38,False,,"			// When you're attacked during an attack, or if you're 
+									// crawling, you'll quickly blend the attack if it's 
+									// just a bludgeon attack. Otherwise, you'll play
+									// a longer animation in a seperate state, to be stunned
+									// by the attack.
+var float DissolveTime;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,DissolveRate,float,,{},38,39,False,,"				// Actual time we bubble for when dissolving
+var float DissolveRate;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,MinDissolveSize,float,,{},39,41,False,,"				// DissolveRate*DeltaTime is subtracted from the scale each time
+									// so have the time this takes be about the same as DissolveTime
+var float MinDissolveSize;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,dissolveclass,class<ZDissolvePuddle>,,{},41,42,False,,"
+var class<ZDissolvePuddle> dissolveclass;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,DissolveSound,Sound,,{},42,43,False,,"
+var Sound DissolveSound;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,bFloating,bool,,{},43,44,False,,"			// sound we make as we dissolve
+var bool  bFloating;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,FloatTime,float,,{},44,45,False,,"
+var float FloatTime;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,LastFloatTime,float,,{},45,46,False,,"				// time we have to float
+var float LastFloatTime;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,StartingFloatTime,float,,{},46,47,False,,"			// time since last check
+var float StartingFloatTime;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,FloatTimeInc,float,,{},47,48,False,,"
+var float FloatTimeInc;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,PissTime,float,,{},48,49,False,,"
+var float PissTime;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,PissReqTime,float,,{},49,50,False,,"
+var float PissReqTime;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,ShakeMag,float,,{},50,51,False,,"
+var float ShakeMag;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,PissInc,float,,{},51,52,False,,"
+var float PissInc;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,StartPissTime,float,,{},52,53,False,,"
+var float StartPissTime;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,zfstartclass,class<ZFloatStart>,,{},53,54,False,,"
+var class<ZFloatStart> zfstartclass;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,zfstart,ZFloatStart,,{},54,55,False,,"
+var ZFloatStart zfstart;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,zfmoveclass,class<ZFloatMove>,,{},55,56,False,,"
+var class<ZFloatMove> zfmoveclass;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,zfmove,ZFloatMove,,{},56,57,False,,"
+var ZFloatMove zfmove;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,zfblastclass,class<ZFloatBlast>,,{},57,58,False,,"
+var class<ZFloatBlast> zfblastclass;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,zfblast,ZFloatBlast,,{},58,59,False,,"
+var ZFloatBlast zfblast;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,zfreviveclass,class<ZFloatRevive>,,{},59,60,False,,"
+var class<ZFloatRevive> zfreviveclass;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,zfrevive,ZFloatRevive,,{},60,61,False,,"
+var ZFloatRevive zfrevive;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,zfzapclass,class<ZFloatZap>,,{},61,62,False,,"
+var class<ZFloatZap> zfzapclass;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,zfzapminiclass,class<ZFloatZapMini>,,{},62,63,False,,"
+var class<ZFloatZapMini> zfzapminiclass;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,GenAnimSpeed,float,,{},63,64,False,,"
+var float GenAnimSpeed, DefAnimSpeed;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,DefAnimSpeed,float,,{},63,64,False,,"
+var float GenAnimSpeed, DefAnimSpeed;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,ZapSound,Sound,,{},64,65,False,,"				// Speed of most animations--defaults to 1.0
+var Sound ZapSound;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,OldRagdollVersion,AWZombie,transient,{},65,66,False,,"
+var transient AWZombie OldRagdollVersion;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,NewRagdollVersion,AWZombie,transient,{},66,68,False,,"		// Version of me that was ragdolling still alive, save it
+										// to replace it when I'm supposed to animate again
+var transient AWZombie NewRagdollVersion;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,MyZombieHead,ZombieHead,transient,{},68,69,False,,"	// version to take my place
+var transient ZombieHead	MyZombieHead;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,StumpBloodClass,class<StumpBlood>,,{},69,72,False,,"	// Zombie head we have--use to keep track of decapped head
+											// as I'm destroyed and respawned after ragdolled from an explosion
+											// Set and cleared by ZombieHead
+var class<StumpBlood> StumpBloodClass;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,OldHeadSkin,Texture,,{},111,114,False,,"
+
+// Man Chrzan: xPatch
+var Texture OldHeadSkin;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,OldBodySkin,Texture,,{},114,115,False,,"
+var Texture OldBodySkin;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,OldHeadMesh,Mesh,,{},115,116,False,,"
+var Mesh OldHeadMesh;"
+1117,AWZombie,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc,OldBodyMesh,Mesh,,{},116,117,False,,"
+var Mesh OldBodyMesh;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,usegrenade,AnimNotifyActor,,{},20,22,False,,"
+
+var AnimNotifyActor usegrenade;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,grenade,StaticMesh,,{},22,23,False,,"	// Grenade we have in our hand for grenade suicides
+var StaticMesh grenade;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,bPlayingFootstepSound,bool,,{},23,28,False,,"
+
+//var Sound FootStepSounds[5];
+//var Sound MPFootStepSounds[5];
+
+var bool bPlayingFootstepSound;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,CoreMPMeshAnim,MeshAnimation,,{},28,30,False,,"	// Set to true when you play a step, false after timer is
+								// called again
+var(Character) MeshAnimation	CoreMPMeshAnim;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,CoreSPMesh,Mesh,,{},30,31,False,,"		// Core MP animations (used in addition to special animations)
+var(Character) Mesh				CoreSPMesh;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,HasHeadInjury,int,travel,{},31,33,False,,"		// Original, non-MP mesh. Make the default the MP mesh
+
+var travel int			HasHeadInjury;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,P2BloodWeaponTextureIndex,int,travel,{},33,34,False,,"	// if you have head injury effects occuring, 1 if true
+var travel int			P2BloodWeaponTextureIndex;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,GaryHeads,int,travel,{},34,36,False,,"	// Index into blood this current weapon
+													// is at, for travelling between levels
+var	travel int			GaryHeads;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,dblastclass,class<P2Emitter>,,{},36,37,False,,"
+var class<P2Emitter> dblastclass;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,dblastexplclass,class<P2Emitter>,,{},37,38,False,,"
+var class<P2Emitter> dblastexplclass;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,BlastBlockSound,Sound,,{},38,39,False,,"
+var Sound BlastBlockSound;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,bLeprechaunMode,bool,travel,{},39,41,False,," //reflector wave thing blocks damage
+
+var travel bool bLeprechaunMode;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,LeprechaunDrawScale,float,,{},41,42,False,,"
+var float LeprechaunDrawScale;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,LeprechaunVoicePitch,float,,{},42,43,False,,"
+var float LeprechaunVoicePitch;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,LeprechaunHatScale,float,,{},43,44,False,,"
+var float LeprechaunHatScale;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,LeprechaunBeardScale,float,,{},44,45,False,,"
+var float LeprechaunBeardScale;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,LeprechaunHatPivot,vector,,{},45,46,False,,"
+var vector LeprechaunHatPivot;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,LeprechaunBeardPivot,vector,,{},46,47,False,,"
+var vector LeprechaunBeardPivot;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,LeprechaunHatBolton,StaticMesh,,{},47,48,False,,"
+var StaticMesh LeprechaunHatBolton;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,LeprechaunBeardBolton,StaticMesh,,{},48,49,False,,"
+var StaticMesh LeprechaunBeardBolton;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,FootstepTime,float,,{},71,73,False,,"	// How often we update our surfacetype if our velocity > 0 but accel == 0
+
+var float FootstepTime;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,LastFootstepTime,float,,{},73,74,False,,"		// Time in seconds that the current footstep should last
+var float LastFootstepTime;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,LastSurfaceTime,float,,{},74,75,False,,"	// Last time we played a footstep
+var float LastSurfaceTime;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,FootprintTime,float,,{},75,76,False,,"	// Last time we updated our surface type
+var float FootprintTime;"
+1119,AWDude,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDude.uc,LastFootprintTime,float,,{},76,77,False,,"	// Time in seconds that the current footprint should last
+var float LastFootprintTime;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,bFat,bool,,{},11,16,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var bool bFat;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,bFemale,bool,,{},16,17,False,,"					// from a fat person
+var bool bFemale;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,bPants,bool,,{},17,18,False,,"				// from a girl
+var bool bPants;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,WaitTime,float,,{},18,20,False,,"				// has pant leg showing
+
+var float WaitTime;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,SameSpotTime,float,,{},20,21,False,,"				// Time to wait in Exploding before you destroy yourself.
+var float  SameSpotTime;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,LastSpot,vector,,{},21,22,False,,"		// Last time since you've moved
+var vector LastSpot;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,AnimalClassString,String,,{},22,25,False,,"			// Spot where you're stuck
+
+// Special variables to attract animals
+var String	AnimalClassString;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,MyAnimalClass,class<AnimalPawn>,,{},25,26,False,,"
+var class<AnimalPawn>	MyAnimalClass;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,PlayerMovedMe,P2Pawn,,{},26,27,False,,"
+var P2Pawn PlayerMovedMe;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,ExplodeLimbSound,Sound,,{},27,29,False,,"		// If the limb is disembodied and the player knocked us around, notice
+								// this, so we can report it to dogs.
+var Sound ExplodeLimbSound;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,LimbBounce,array<Sound>,,{},29,30,False,,"
+var array<Sound> LimbBounce;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,bCanPlayBounceSound,bool,,{},30,31,False,,"
+var bool bCanPlayBounceSound;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,LimbDrips,PartDrip,,{},31,33,False,,"
+
+var PartDrip LimbDrips;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,BloodFlow,P2Emitter,,{},33,34,False,,"			// Gas or pee on the limb
+var P2Emitter BloodFlow;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,SpinStartRate,float,,{},34,36,False,,"		// blood dripping from the stump end
+
+var float SpinStartRate;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,MaxSpeed,float,,{},36,37,False,,"		// How fast we start spinning
+var float MaxSpeed;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,SplitMag,float,,{},37,38,False,,"				// Fastest we can go
+var float SplitMag;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,BurnSkin,Material,,{},38,40,False,,"				// How fast we fly after a split
+
+var	Material	BurnSkin;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,bExtraFlammable,bool,,{},40,41,False,,"			// Texture for my burned limb
+var bool bExtraFlammable;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,Meshes,array<StaticMesh>,const,{},41,42,False,,"		// Means just a match will catch this on fire if true
+var const array<StaticMesh> Meshes;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,SleeveMeshes,array<StaticMesh>,const,{},42,43,False,,"	// various limbs
+var const array<StaticMesh> SleeveMeshes;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,bCanCutInHalf,bool,,{},43,44,False,," // same limbs, but with sleeves
+var bool bCanCutInHalf;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,LeftLegI,byte,,{},44,46,False,,"			// starts true, for basic limbs
+
+var byte LeftLegI, RightLegI, LeftArmI, RightArmI;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,RightLegI,byte,,{},44,46,False,,"			// starts true, for basic limbs
+
+var byte LeftLegI, RightLegI, LeftArmI, RightArmI;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,LeftArmI,byte,,{},44,46,False,,"			// starts true, for basic limbs
+
+var byte LeftLegI, RightLegI, LeftArmI, RightArmI;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,RightArmI,byte,,{},44,46,False,,"			// starts true, for basic limbs
+
+var byte LeftLegI, RightLegI, LeftArmI, RightArmI;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,TimeTillDissolve,float,,{},46,48,False,,"	// indices into Meshes array
+
+var float TimeTillDissolve;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,DissolveTime,float,,{},48,49,False,,"			// gotten from your zombie parent
+var float DissolveTime;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,DissolveRate,float,,{},49,50,False,,"				// Actual time we bubble for when dissolving
+var float DissolveRate;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,MinDissolveSize,float,,{},50,52,False,,"				// DissolveRate*DeltaTime is subtracted from the scale each time
+									// so have the time this takes be about the same as DissolveTime
+var float MinDissolveSize;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,dissolveclass,class<ZDissolvePuddle>,,{},52,53,False,,"
+var class<ZDissolvePuddle> dissolveclass;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,DissolveSound,Sound,,{},53,54,False,,"
+var Sound DissolveSound;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,Health,float,,{},54,57,False,,"			// sound we make as we dissolve
+
+// Make limbs blow up into chunks if damaged much more
+var float Health;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,TakesExploded,float,,{},57,58,False,,"
+var float TakesExploded;"
+1121,Limb,Kizoky,ref/v1407-kizoky/BasePeople/Classes/Limb.uc,bTakeDamageTimer,bool,,{},58,60,False,,"			// 0.0 to 1.0 for normal ranges
+
+var bool bTakeDamageTimer;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitTakesSledgeDamage,float,,{},3,5,False,,"
+    
+var (AWPawnSpawner)float InitTakesSledgeDamage;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitTakesMacheteDamage,float,,{},5,6,False,,"
+var (AWPawnSpawner)float InitTakesMacheteDamage;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitTakesScytheDamage,float,,{},6,7,False,,"
+var (AWPawnSpawner)float InitTakesScytheDamage;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitAttackFreq,float,,{},7,8,False,,"
+var (Dervish)float InitAttackFreq;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitDervishTimeMax,float,,{},8,9,False,,"
+var (Dervish)float InitDervishTimeMax;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitbStartMissingLegs,int,,{},9,10,False,,"
+var (AWPawnSpawner)int InitbStartMissingLegs;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitTimeTillDissolve,float,,{},10,11,False,,"
+var (AWPawnSpawner)float InitTimeTillDissolve;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitChargeFreq,float,,{},11,12,False,,"
+var (Zombie) float InitChargeFreq;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitVomitFreq,float,,{},12,13,False,,"
+var (Zombie) float InitVomitFreq;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitMoanFreq,float,,{},13,14,False,,"
+var (Zombie) float InitMoanFreq;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitbCheapBloodSpouts,int,,{},14,15,False,,"
+var (AWPawnSpawner)int InitbCheapBloodSpouts;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitTakesZombieSmashDamage,float,,{},15,16,False,,"
+var (AWPawnSpawner)float InitTakesZombieSmashDamage;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitbLookForZombies,int,,{},16,17,False,,"
+var (AWPawnSpawner)int InitbLookForZombies;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,SpawnHeadSkin,Material,,{},17,18,False,,"
+var (AWPawnSpawner)Material SpawnHeadSkin;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitCatchProjFreq,float,,{},18,19,False,,"
+var (Dog)float InitCatchProjFreq;"
+1125,AWBasePawnSpawner,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWBasePawnSpawner.uc,InitbNoDismemberment,int,,{},19,20,False,,"
+var (AWPawnSpawner)int InitbNoDismemberment;"
+1126,AWHead,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWHead.uc,TimeAtCut,int,,{},7,13,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var int TimeAtCut;"
+1127,ZombieHead,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc,MyZombie,AWZombie,,{},9,11,False,,"
+
+var AWZombie MyZombie;"
+1127,ZombieHead,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc,LastHurter,Pawn,,{},11,13,False,,"		// Same as MyBody but we keep it becuase
+							// zombies don't die till the head is dead (usually)
+var Pawn LastHurter;"
+1127,ZombieHead,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc,TimeTillDissolve,float,,{},13,15,False,,"		// Person who last hurt us
+
+var float TimeTillDissolve;"
+1127,ZombieHead,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc,DissolveTime,float,,{},15,16,False,,"	// Time the head can sit around, undisturbed, before it dissolves
+var float DissolveTime;"
+1127,ZombieHead,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc,DissolveRate,float,,{},16,17,False,,"				// Actual time we bubble for when dissolving
+var float DissolveRate;"
+1127,ZombieHead,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc,MinDissolveSize,float,,{},17,19,False,,"				// DissolveRate*DeltaTime is subtracted from the scale each time
+									// so have the time this takes be about the same as DissolveTime
+var float MinDissolveSize;"
+1127,ZombieHead,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc,dissolveclass,class<ZDissolvePuddle>,,{},19,20,False,,"
+var class<ZDissolvePuddle> dissolveclass;"
+1127,ZombieHead,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc,DissolveSound,Sound,,{},20,21,False,,"
+var Sound DissolveSound;"
+1128,VomitProjectile,Kizoky,ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc,SpitTrail,P2Emitter,,{},8,10,False,,"
+
+var P2Emitter	SpitTrail;"
+1128,VomitProjectile,Kizoky,ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc,UpRatio,float,,{},10,11,False,,"		// spit trail to make them easier to see
+var float UpRatio;"
+1128,VomitProjectile,Kizoky,ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc,splatmakerclass,class<splatmaker>,,{},11,12,False,,"				// How fast up it should go in relation to how fast outward it goes.
+var class<splatmaker> splatmakerclass;"
+1128,VomitProjectile,Kizoky,ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc,TrailClass,class<P2Emitter>,,{},12,13,False,,"
+var class<P2Emitter> TrailClass;"
+1128,VomitProjectile,Kizoky,ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc,explclass,class<P2Explosion>,,{},13,14,False,,"	// nasty trail that follows behind us
+var class<P2Explosion> explclass;"
+1128,VomitProjectile,Kizoky,ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc,explflyclass,class<P2Explosion>,,{},14,15,False,,"
+var class<P2Explosion> explflyclass;"
+1131,ACTION_Say,STP,ref/v1407-stp/BasePeople/Classes/ACTION_Say.uc,Sound,sound,,{},1,3,False,,"
+
+var(Action)		sound	Sound;"
+1131,ACTION_Say,STP,ref/v1407-stp/BasePeople/Classes/ACTION_Say.uc,Volume,float,,{},3,4,False,,"
+var(Action)		float	Volume;"
+1131,ACTION_Say,STP,ref/v1407-stp/BasePeople/Classes/ACTION_Say.uc,bAttenuate,bool,,{},4,5,False,,"
+var				bool	bAttenuate;"
+1131,ACTION_Say,STP,ref/v1407-stp/BasePeople/Classes/ACTION_Say.uc,bYell,bool,,{},5,6,False,,"	// no longer used but not deleted to avoid possible load/save problems
+var(Action)		bool	bYell;"
+1131,ACTION_Say,STP,ref/v1407-stp/BasePeople/Classes/ACTION_Say.uc,bWaitUntilFinished,bool,,{},6,7,False,,"
+var(Action)		bool	bWaitUntilFinished;"
+1131,ACTION_Say,STP,ref/v1407-stp/BasePeople/Classes/ACTION_Say.uc,Radius,float,,{},7,8,False,,"
+var(Action)		float	Radius;"
+1131,ACTION_Say,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ACTION_Say.uc,Sound,sound,,{},1,3,False,,"
+
+var(Action)		sound	Sound;"
+1131,ACTION_Say,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ACTION_Say.uc,Volume,float,,{},3,4,False,,"					// Line to be spoken
+var(Action)		float	Volume;"
+1131,ACTION_Say,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ACTION_Say.uc,bAttenuate,bool,,{},4,5,False,,"					// Volume to play sound
+var				bool	bAttenuate;"
+1131,ACTION_Say,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ACTION_Say.uc,bYell,bool,,{},5,6,False,,"				// no longer used but not deleted to avoid possible load/save problems
+var(Action)		bool	bYell;"
+1131,ACTION_Say,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ACTION_Say.uc,bWaitUntilFinished,bool,,{},6,7,False,,"					// Whether we should yell or not
+var(Action)		bool	bWaitUntilFinished;"
+1131,ACTION_Say,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ACTION_Say.uc,Radius,float,,{},7,8,False,,"		// If true, do not advance to the next action until the sound is finished playing
+var(Action)		float	Radius;"
+1133,ZFloatBlast,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZFloatBlast.uc,OrigZClass,class<AWZombie>,,{},1,3,False,,"
+
+var class<AWZombie>	OrigZClass;"
+1133,ZFloatBlast,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZFloatBlast.uc,OrigZLocation,vector,,{},3,4,False,,"
+var vector			OrigZLocation;"
+1133,ZFloatBlast,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZFloatBlast.uc,OrigZSkin,Material,,{},4,5,False,,"
+var Material		OrigZSkin;"
+1133,ZFloatBlast,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZFloatBlast.uc,trycount,int,,{},5,6,False,,"
+var int trycount;"
+1133,ZFloatBlast,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZFloatBlast.uc,newguy,AWZombie,,{},6,7,False,,"
+var AWZombie		newguy;"
+1133,ZFloatBlast,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZFloatBlast.uc,awp,P2Player,,{},7,8,False,,"
+var P2Player		awp;"
+1136,TorsoGuts,Kizoky,ref/v1407-kizoky/BasePeople/Classes/TorsoGuts.uc,ScaleMax,float,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var float ScaleMax;"
+1136,TorsoGuts,Kizoky,ref/v1407-kizoky/BasePeople/Classes/TorsoGuts.uc,ScaleSpeed,float,,{},13,14,False,,"	// As big as we want to get, scale
+var float ScaleSpeed;"
+1136,TorsoGuts,Kizoky,ref/v1407-kizoky/BasePeople/Classes/TorsoGuts.uc,PosMax,float,,{},14,15,False,,"
+var float PosMax;"
+1136,TorsoGuts,Kizoky,ref/v1407-kizoky/BasePeople/Classes/TorsoGuts.uc,PosSpeed,float,,{},15,16,False,,"	// Relative motion
+var float PosSpeed;"
+1136,TorsoGuts,Kizoky,ref/v1407-kizoky/BasePeople/Classes/TorsoGuts.uc,SplitTime,float,,{},16,17,False,,"
+var float SplitTime, TotalTime;"
+1136,TorsoGuts,Kizoky,ref/v1407-kizoky/BasePeople/Classes/TorsoGuts.uc,TotalTime,float,,{},16,17,False,,"
+var float SplitTime, TotalTime;"
+1136,TorsoGuts,Kizoky,ref/v1407-kizoky/BasePeople/Classes/TorsoGuts.uc,FemMesh,StaticMesh,,{},17,19,False,,"
+
+var StaticMesh FemMesh;"
+1138,AnimalPart,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AnimalPart.uc,bIsDog,bool,,{},9,14,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var bool bIsDog;"
+1138,AnimalPart,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AnimalPart.uc,bIsCat,bool,,{},14,15,False,,"
+var bool bIsCat;"
+1138,AnimalPart,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AnimalPart.uc,DogI,byte,,{},15,17,False,,"
+
+var byte DogI, CatI;"
+1138,AnimalPart,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AnimalPart.uc,CatI,byte,,{},15,17,False,,"
+
+var byte DogI, CatI;"
+1139,BloodWeapon,Kizoky,ref/v1407-kizoky/BasePeople/Classes/BloodWeapon.uc,bShowHint1,bool,travel,{},8,10,False,,"
+
+var travel bool bShowHint1;"
+1139,BloodWeapon,Kizoky,ref/v1407-kizoky/BasePeople/Classes/BloodWeapon.uc,bStopAtDoor,bool,,{},10,11,False,,"
+var bool bStopAtDoor;"
+1139,BloodWeapon,Kizoky,ref/v1407-kizoky/BasePeople/Classes/BloodWeapon.uc,BloodTextureIndex,int,,{},11,17,False,,"		// If this is set, then we care about hitting doors first and people
+							// later. This is really for just the foot. Most of the time we kick doors
+							// open. If we directly kick a door open, but a person was on the other side
+							// we *don't* want them pissed off (attacking) because we couldn't know they	
+							// we're on the other side and for the most part we didn't mean to do that.
+
+var int BloodTextureIndex;"
+1139,BloodWeapon,Kizoky,ref/v1407-kizoky/BasePeople/Classes/BloodWeapon.uc,BloodTextures,array<Texture>,,{},17,18,False,,"			// index into following array
+var array<Texture> BloodTextures;"
+1139,BloodWeapon,Kizoky,ref/v1407-kizoky/BasePeople/Classes/BloodWeapon.uc,AlertRadius,float,,{},18,20,False,,"	// bloodier versions of this weapon skin
+
+var float AlertRadius;"
+1140,ThroatBloodSpoutFeeder,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ThroatBloodSpoutFeeder.uc,PumpingTime,float,,{},4,6,False,,"
+
+var float PumpingTime;"
+1140,ThroatBloodSpoutFeeder,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ThroatBloodSpoutFeeder.uc,PourSpeedBase,float,,{},6,7,False,,"		// timer to get track of pumping (controls flow)
+var float PourSpeedBase;"
+1140,ThroatBloodSpoutFeeder,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ThroatBloodSpoutFeeder.uc,PourSpeedRatio,float,,{},7,8,False,,"	// starting speed
+var float PourSpeedRatio;"
+1140,ThroatBloodSpoutFeeder,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ThroatBloodSpoutFeeder.uc,PourReduction,float,,{},8,9,False,,"	// ratio of time passed added to base to make total speed
+var float PourReduction;"
+1140,ThroatBloodSpoutFeeder,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ThroatBloodSpoutFeeder.uc,RotationOffset,vector,,{},9,11,False,,"	// how much the pour ratio is reduced over time
+
+var vector RotationOffset;"
+1140,ThroatBloodSpoutFeeder,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ThroatBloodSpoutFeeder.uc,DirOffset,vector,,{},11,12,False,,"	// offset for SetDir--set by a punctured head
+var vector DirOffset;"
+1140,ThroatBloodSpoutFeeder,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ThroatBloodSpoutFeeder.uc,SplashingSound,Sound,,{},12,14,False,,"		// direction offset to be used in set dir--set on the fly for a good wiggle effect
+
+var Sound SplashingSound;"
+1142,ZFloatStart,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ZFloatStart.uc,bSelfDestroying,bool,,{},4,7,False,,"
+
+
+var bool bSelfDestroying;"
+1144,ACTION_ShutUp,Kizoky,ref/v1407-kizoky/BasePeople/Classes/ACTION_ShutUp.uc,SilentSound,Sound,,{},1,3,False,,"
+
+var Sound SilentSound;"
+1145,AWDudeHead,Kizoky,ref/v1407-kizoky/BasePeople/Classes/AWDudeHead.uc,HeadSkinIndex,int,,{},10,15,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var int HeadSkinIndex;"
+1149,SuicideBomber,Kizoky,ref/v1407-kizoky/BasePeople/Classes/SuicideBomber.uc,bSuicided,bool,,{},4,6,False,,"
+
+var bool bSuicided;"
+1149,SuicideBomber,Kizoky,ref/v1407-kizoky/BasePeople/Classes/SuicideBomber.uc,TimedMarkerMade,class<TimedMarker>,,{},6,7,False,,"
+var class<TimedMarker> TimedMarkerMade;"
+1204,SimpleCommandlet,STP,ref/v1407-stp/Core/Classes/SimpleCommandlet.uc,intparm,int,,{},1,3,False,,"
+
+var int intparm;"
+1204,SimpleCommandlet,Kizoky,ref/v1407-kizoky/Core/Classes/SimpleCommandlet.uc,intparm,int,,{},1,3,False,,"
+
+var int intparm;"
+1207,Subsystem,STP,ref/v1407-stp/Core/Classes/Subsystem.uc,ExecVtbl,int,private native const,{},12,15,False,,"
+
+// Internal.
+var private native const int ExecVtbl;"
+1207,Subsystem,Kizoky,ref/v1407-kizoky/Core/Classes/Subsystem.uc,ExecVtbl,int,private native const,{},12,15,False,,"
+
+// Internal.
+var private native const int ExecVtbl;"
+1211,ShearsAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/ShearsAmmoInv.uc,ShovelHitBody,Sound,,{},6,8,False,,"
+
+var Sound ShovelHitBody;"
+1211,ShearsAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/ShearsAmmoInv.uc,ShovelStab,Sound,,{},8,9,False,,"
+var Sound ShovelStab;"
+1211,ShearsAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/ShearsAmmoInv.uc,ShovelHitWall,Sound,,{},9,10,False,,"
+var Sound ShovelHitWall;"
+1211,ShearsAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/ShearsAmmoInv.uc,ShovelHitBot,Sound,,{},10,11,False,,"
+var Sound ShovelHitBot, ShovelHitSkel;"
+1211,ShearsAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/ShearsAmmoInv.uc,ShovelHitSkel,Sound,,{},10,11,False,,"
+var Sound ShovelHitBot, ShovelHitSkel;"
+1211,ShearsAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/ShearsAmmoInv.uc,LowerDamageTypeInflicted,class<DamageType>,,{},13,16,False,,"
+
+// xPatch: 
+var class<DamageType> LowerDamageTypeInflicted;"
+1213,BaliWeapon,Kizoky,ref/v1407-kizoky/EDStuff/Classes/BaliWeapon.uc,WeaponSpeedAltIdle,float,,{},9,11,False,,"
+
+var float WeaponSpeedAltIdle;"
+1218,NineAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/NineAmmoInv.uc,FleshHit,Sound,,"{""FleshHit"": ""FLESH_HIT_MAX""}",8,10,False,,"
+
+var Sound FleshHit[FLESH_HIT_MAX];"
+1218,NineAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/NineAmmoInv.uc,FleshRad,float,,{},10,11,False,,"
+var float FleshRad;"
+1218,NineAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/NineAmmoInv.uc,BotHit,array<Sound>,,{},11,12,False,,"
+var array<Sound> BotHit, SkelHit;"
+1218,NineAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/NineAmmoInv.uc,SkelHit,array<Sound>,,{},11,12,False,,"
+var array<Sound> BotHit, SkelHit;"
+1218,NineAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/NineAmmoInv.uc,AltPickupClass,class<Pickup>,,{},12,14,False,,"
+
+var	class<Pickup>  AltPickupClass;"
+1218,NineAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/NineAmmoInv.uc,AltDamageAmount,float,,{},14,15,False,,"
+var float AltDamageAmount;"
+1218,NineAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/NineAmmoInv.uc,MP5,MP5Weapon,,{},15,16,False,,"
+var MP5Weapon MP5;"
+1219,GSelectAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/GSelectAmmoInv.uc,FleshHit,Sound,,"{""FleshHit"": ""FLESH_HIT_MAX""}",6,8,False,,"
+
+var Sound FleshHit[FLESH_HIT_MAX];"
+1219,GSelectAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/GSelectAmmoInv.uc,FleshRad,float,,{},8,9,False,,"
+var float FleshRad;"
+1219,GSelectAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/GSelectAmmoInv.uc,BotHit,array<Sound>,,{},9,10,False,,"
+var array<Sound> BotHit, SkelHit;"
+1219,GSelectAmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/GSelectAmmoInv.uc,SkelHit,array<Sound>,,{},9,10,False,,"
+var array<Sound> BotHit, SkelHit;"
+1220,MP5AmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/MP5AmmoInv.uc,FleshHit,Sound,,"{""FleshHit"": ""FLESH_HIT_MAX""}",6,8,False,,"
+
+var Sound FleshHit[FLESH_HIT_MAX];"
+1220,MP5AmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/MP5AmmoInv.uc,FleshRad,float,,{},8,9,False,,"
+var float FleshRad;"
+1220,MP5AmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/MP5AmmoInv.uc,BotHit,array<Sound>,,{},9,10,False,,"
+var array<Sound> BotHit, SkelHit;"
+1220,MP5AmmoInv,Kizoky,ref/v1407-kizoky/EDStuff/Classes/MP5AmmoInv.uc,SkelHit,array<Sound>,,{},9,10,False,,"
+var array<Sound> BotHit, SkelHit;"
+1221,DynamiteProjectile,Kizoky,ref/v1407-kizoky/EDStuff/Classes/DynamiteProjectile.uc,BounceMax,byte,,{},7,9,False,,"   
+
+var byte	BounceMax;"
+1221,DynamiteProjectile,Kizoky,ref/v1407-kizoky/EDStuff/Classes/DynamiteProjectile.uc,wickfire,DynamiteSparkler,,{},9,10,False,,"								// Determines the min velocity.
+var DynamiteSparkler	wickfire;"
+1221,DynamiteProjectile,Kizoky,ref/v1407-kizoky/EDStuff/Classes/DynamiteProjectile.uc,DynamiteFuse,Sound,,{},10,11,False,,"    				// added by Tom
+var Sound   DynamiteFuse;"
+1223,BetaShotgunWeapon,Kizoky,ref/v1407-kizoky/EDStuff/Classes/BetaShotgunWeapon.uc,AltShotCountMaxForNotify,int,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var int AltShotCountMaxForNotify;"
+1223,BetaShotgunWeapon,Kizoky,ref/v1407-kizoky/EDStuff/Classes/BetaShotgunWeapon.uc,AltShotAmmoUse,int,,{},13,14,False,,"
+var int AltShotAmmoUse;"
+1223,BetaShotgunWeapon,Kizoky,ref/v1407-kizoky/EDStuff/Classes/BetaShotgunWeapon.uc,BetaGimpHands,texture,,{},14,15,False,,"
+var texture BetaGimpHands;"
+1223,BetaShotgunWeapon,Kizoky,ref/v1407-kizoky/EDStuff/Classes/BetaShotgunWeapon.uc,BetaCopHands,texture,,{},15,16,False,,"
+var texture BetaCopHands;"
+1224,DynamiteWeapon,Kizoky,ref/v1407-kizoky/EDStuff/Classes/DynamiteWeapon.uc,DynamiteFuse,Sound,,{},9,14,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var Sound   DynamiteFuse;"
+1224,DynamiteWeapon,Kizoky,ref/v1407-kizoky/EDStuff/Classes/DynamiteWeapon.uc,DetonateTime,float,,{},14,15,False,,"
+var float DetonateTime;"
+1224,DynamiteWeapon,Kizoky,ref/v1407-kizoky/EDStuff/Classes/DynamiteWeapon.uc,DetonateTimeStart,float,,{},15,16,False,,"
+var float DetonateTimeStart;"
+1224,DynamiteWeapon,Kizoky,ref/v1407-kizoky/EDStuff/Classes/DynamiteWeapon.uc,SaveDetonateTime,float,,{},16,17,False,,"
+var float SaveDetonateTime;"
+1224,DynamiteWeapon,Kizoky,ref/v1407-kizoky/EDStuff/Classes/DynamiteWeapon.uc,bDetonateChargedTimeSaved,bool,,{},17,18,False,,"
+var bool bDetonateChargedTimeSaved;"
+1225,GrenadeLauncherProjectile,Kizoky,ref/v1407-kizoky/EDStuff/Classes/GrenadeLauncherProjectile.uc,GrenadeMesh,StaticMesh,,{},4,9,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var StaticMesh GrenadeMesh;"
+1225,GrenadeLauncherProjectile,Kizoky,ref/v1407-kizoky/EDStuff/Classes/GrenadeLauncherProjectile.uc,ThrowMod,float,,{},9,10,False,,"
+var float	ThrowMod;"
+1225,GrenadeLauncherProjectile,Kizoky,ref/v1407-kizoky/EDStuff/Classes/GrenadeLauncherProjectile.uc,bExplodeOnContact,bool,,{},10,11,False,,"
+var bool 	bExplodeOnContact;"
+1226,MP5Weapon,Kizoky,ref/v1407-kizoky/EDStuff/Classes/MP5Weapon.uc,cocksound,sound,,{},1,3,False,,"
+
+var sound cocksound;"

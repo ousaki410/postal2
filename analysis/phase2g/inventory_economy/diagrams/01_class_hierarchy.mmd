@@ -1,0 +1,37 @@
+graph TD
+  N0["Inventory"]
+  N1["Actor"]
+  N2["Object"]
+  N3["Weapon"]
+  N4["Ammunition"]
+  N5["Powerups"]
+  N6["OwnedInv"]
+  N7["P2PowerupInv"]
+  N8["MoneyInv"]
+  N9["Pickup"]
+  N10["OwnedPickup"]
+  N11["P2PowerupPickup"]
+  N12["MoneyPickup"]
+  N13["TravelInv"]
+  N14["RobbedInv"]
+  N15["GameState"]
+  N16["FPSGameState"]
+  N1 --> N0
+  N2 --> N1
+  N0 --> N3
+  N0 --> N4
+  N0 --> N5
+  N7 --> N6
+  N5 --> N7
+  N6 --> N8
+  N1 --> N9
+  N11 --> N10
+  N9 --> N11
+  N10 --> N12
+  N0 --> N13
+  N13 --> N14
+  N16 --> N15
+  N0 --> N16
+
+  classDef base fill:#e8f0ff,stroke:#4472c4;
+  %% 481 structural classes total; only key ancestors shown

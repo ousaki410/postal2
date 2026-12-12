@@ -1,0 +1,14 @@
+metric,count,identity_key,scope,notes
+struct_member_rows,136,"(class_id, struct_member_name, source_tree)","Batch 02 classes only",Source-specific struct member evidence rows
+struct_distinct_logical,69,"(class_id, struct_member_name)","Batch 02 classes only",Unique struct members across both STP and Kizoky trees
+struct_stp_logical,67,"(class_id, struct_member_name)","Batch 02 classes only",Unique STP struct members
+struct_kizoky_logical,69,"(class_id, struct_member_name)","Batch 02 classes only",Unique Kizoky struct members
+struct_union_logical,69,"(class_id, struct_member_name)","Batch 02 classes only",Union of STP and Kizoky struct members
+struct_dual_tree_logical,67,"(class_id, struct_member_name)","Batch 02 classes only",Struct members appearing in both STP and Kizoky trees
+struct_class_overlap,0,"(class_id, name)","Batch 02 classes only",Zero overlap between struct members and class-level properties
+classes_with_structs,5,"class_id","Batch 02 classes only",Classes that have struct definitions with members
+total_struct_rows_all_trees,136,"(class_id, struct_member_name, source_tree)","All Batch 02 classes",Total source-specific struct evidence rows across STP and Kizoky
+struct_member_evidence_source_distribution,"STP: 67 rows, Kizoky: 69 rows","Batch 02 classes only","Source tree breakdown of struct evidence"
+struct_member_unique_by_class,"5 classes have struct definitions","Batch 02 classes only","Classes with at least one struct member"
+struct_member_per_class_distribution,"Classes with 1 struct member: 3, Classes with 2 struct members: 2","Batch 02 classes only","Distribution of struct members per class"
+struct_integrity_status,"PASS — Struct and class property datasets remain separate with 0 overlap","Batch 02 reconciliation","Verified that no class property is misclassified as a struct member and vice versa"

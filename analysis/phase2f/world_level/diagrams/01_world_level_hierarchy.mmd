@@ -1,0 +1,432 @@
+graph TD
+  classDef root fill:#1f3b57,stroke:#7fb3d5,color:#fff;
+  classDef world fill:#22402c,stroke:#7dcea0,color:#fff;
+  R_DayBase["DayBase"]:::root
+  R_ErrandBase["ErrandBase"]:::root
+  R_ErrandGoal["ErrandGoal"]:::root
+  C2189["ErrandGoalCompleteSuberrands [2189]"]:::world
+  R_ErrandGoal --> C2189
+  C2184["ErrandGoalDropOffPickup [2184]"]:::world
+  R_ErrandGoal --> C2184
+  C2179["ErrandGoalGetAmmoMax [2179]"]:::world
+  R_ErrandGoal --> C2179
+  C2178["ErrandGoalGetInvClass [2178]"]:::world
+  R_ErrandGoal --> C2178
+  C2207["ErrandGoalGetInvClassFromPerson [2207]"]:::world
+  R_ErrandGoal --> C2207
+  C2175["ErrandGoalGetPickup [2175]"]:::world
+  R_ErrandGoal --> C2175
+  C2196["ErrandGoalGiveInventory [2196]"]:::world
+  R_ErrandGoal --> C2196
+  C2194["ErrandGoalKillMe [2194]"]:::world
+  R_ErrandGoal --> C2194
+  C2217["ErrandGoalTag [2217]"]:::world
+  R_ErrandGoal --> C2217
+  C2212["ErrandGoalTalkTo [2212]"]:::world
+  R_ErrandGoal --> C2212
+  C2228["ErrandGoalTriggeredAction [2228]"]:::world
+  R_ErrandGoal --> C2228
+  C2215["ErrandGoalUrineQuotaMet [2215]"]:::world
+  R_ErrandGoal --> C2215
+  C2209["ErrandGoalUseUpInventory [2209]"]:::world
+  R_ErrandGoal --> C2209
+  R_FPSGameState["FPSGameState"]:::root
+  R_GameEngine["GameEngine"]:::root
+  R_GameInfo["GameInfo"]:::root
+  C1865["AWGameSP [1865]"]:::world
+  R_GameInfo --> C1865
+  C1866["AWGameSPFinal [1866]"]:::world
+  R_GameInfo --> C1866
+  C1875["AWPGameInfo [1875]"]:::world
+  R_GameInfo --> C1875
+  C290["CreditsGameInfo [290]"]:::world
+  R_GameInfo --> C290
+  C406["CreditsGameInfo [406]"]:::world
+  R_GameInfo --> C406
+  C1878["CreditsGameInfoP2 [1878]"]:::world
+  R_GameInfo --> C1878
+  C2251["CTFGame [2251]"]:::world
+  R_GameInfo --> C2251
+  C2240["DeathMatch [2240]"]:::world
+  R_GameInfo --> C2240
+  C1868["EmptyGameInfo [1868]"]:::world
+  R_GameInfo --> C1868
+  C1487["FPSGameInfo [1487]"]:::world
+  R_GameInfo --> C1487
+  C1859["GameSinglePlayer [1859]"]:::world
+  R_GameInfo --> C1859
+  C1877["GameSinglePlayerDemo [1877]"]:::world
+  R_GameInfo --> C1877
+  C2256["GrabBagGame [2256]"]:::world
+  R_GameInfo --> C2256
+  C2239["MPGameInfo [2239]"]:::world
+  R_GameInfo --> C2239
+  C79["P2GameInfo [79]"]:::world
+  R_GameInfo --> C79
+  C80["P2GameInfoMulti [80]"]:::world
+  R_GameInfo --> C80
+  C81["P2GameInfoSingle [81]"]:::world
+  R_GameInfo --> C81
+  C303["PLBaseGameInfo [303]"]:::world
+  R_GameInfo --> C303
+  C276["PLGameInfo [276]"]:::world
+  R_GameInfo --> C276
+  C385["PLGameInfo [385]"]:::world
+  R_GameInfo --> C385
+  C2241["TeamGame [2241]"]:::world
+  R_GameInfo --> C2241
+  C386["TWPGameInfo [386]"]:::world
+  R_GameInfo --> C386
+  C2306["xCTFGame [2306]"]:::world
+  R_GameInfo --> C2306
+  C2326["xDeathMatch [2326]"]:::world
+  R_GameInfo --> C2326
+  C2293["xGrabBag [2293]"]:::world
+  R_GameInfo --> C2293
+  C2317["xTeamGame [2317]"]:::world
+  R_GameInfo --> C2317
+  R_GameReplicationInfo["GameReplicationInfo"]:::root
+  C2283["CTFGameReplicationInfo [2283]"]:::world
+  R_GameReplicationInfo --> C2283
+  C2260["MPGameReplicationInfo [2260]"]:::world
+  R_GameReplicationInfo --> C2260
+  R_GameState["GameState"]:::root
+  C1851["AWGameState [1851]"]:::world
+  R_GameState --> C1851
+  C307["PLBaseGameState [307]"]:::world
+  R_GameState --> C307
+  C274["PLGameState [274]"]:::world
+  R_GameState --> C274
+  C383["PLGameState [383]"]:::world
+  R_GameState --> C383
+  C394["TWPGameState [394]"]:::world
+  R_GameState --> C394
+  R_Info["Info"]:::root
+  R_Keypoint["Keypoint"]:::root
+  C1339["AIScript [1339]"]:::world
+  R_Keypoint --> C1339
+  C1478["AmbientSound [1478]"]:::world
+  R_Keypoint --> C1478
+  C2232["AnimalAttackMarker [2232]"]:::world
+  R_Keypoint --> C2232
+  C2505["ArcadePointPlus [2505]"]:::world
+  R_Keypoint --> C2505
+  C2222["AuthorityOrderMarker [2222]"]:::world
+  R_Keypoint --> C2222
+  C981["AWElephantShake [981]"]:::world
+  R_Keypoint --> C981
+  C2231["BadGuyYellMarker [2231]"]:::world
+  R_Keypoint --> C2231
+  C7["BlipMarker [7]"]:::world
+  R_Keypoint --> C7
+  C979["BossEarlyCheck [979]"]:::world
+  R_Keypoint --> C979
+  C22["BulletHitMarker [22]"]:::world
+  R_Keypoint --> C22
+  C759["BuyerStandPoint [759]"]:::world
+  R_Keypoint --> C759
+  C2230["CameraSpot [2230]"]:::world
+  R_Keypoint --> C2230
+  C745["CashRegPoint [745]"]:::world
+  R_Keypoint --> C745
+  C2229["CatnipMarker [2229]"]:::world
+  R_Keypoint --> C2229
+  C2193["checkpoint [2193]"]:::world
+  R_Keypoint --> C2193
+  C1471["ClipMarker [1471]"]:::world
+  R_Keypoint --> C1471
+  C1346["CubemapMaker [1346]"]:::world
+  R_Keypoint --> C1346
+  C32["DeadBodyMarker [32]"]:::world
+  R_Keypoint --> C32
+  C33["DeadCatHitGuyMarker [33]"]:::world
+  R_Keypoint --> C33
+  C34["DeadDudeMarker [34]"]:::world
+  R_Keypoint --> C34
+  C35["DeadHeadMarker [35]"]:::world
+  R_Keypoint --> C35
+  C1430["DecorationList [1430]"]:::world
+  R_Keypoint --> C1430
+  C36["DesiredThingMarker [36]"]:::world
+  R_Keypoint --> C36
+  C37["DonutMarker [37]"]:::world
+  R_Keypoint --> C37
+  C39["DoorBufferPoint [39]"]:::world
+  R_Keypoint --> C39
+  C944["DoorDestroyedMarker [944]"]:::world
+  R_Keypoint --> C944
+  C1897["DudeCowHunting [1897]"]:::world
+  R_Keypoint --> C1897
+  C1896["DudeHungry [1896]"]:::world
+  R_Keypoint --> C1896
+  C1858["DudeTalkMarker [1858]"]:::world
+  R_Keypoint --> C1858
+  C1059["EmitterTalkMP [1059]"]:::world
+  R_Keypoint --> C1059
+  C44["ExplosionMarker [44]"]:::world
+  R_Keypoint --> C44
+  C1060["FireEmitterTalk [1060]"]:::world
+  R_Keypoint --> C1060
+  C1604["FPSScriptedSequence [1604]"]:::world
+  R_Keypoint --> C1604
+  C47["FunnyThingMarker [47]"]:::world
+  R_Keypoint --> C47
+  C49["GrossThingMarker [49]"]:::world
+  R_Keypoint --> C49
+  C50["GunfireMarker [50]"]:::world
+  R_Keypoint --> C50
+  C51["HeadExplodeMarker [51]"]:::world
+  R_Keypoint --> C51
+  C2263["HoldSpot [2263]"]:::world
+  R_Keypoint --> C2263
+  C53["InterestPoint [53]"]:::world
+  R_Keypoint --> C53
+  C1412["InterpolationPoint [1412]"]:::world
+  R_Keypoint --> C1412
+  C55["KickHitNothingMarker [55]"]:::world
+  R_Keypoint --> C55
+  C1459["LookTarget [1459]"]:::world
+  R_Keypoint --> C1459
+  C1558["LoopPoint [1558]"]:::world
+  R_Keypoint --> C1558
+  C60["MapPoint [60]"]:::world
+  R_Keypoint --> C60
+  C63["MeleeHitNothingMarker [63]"]:::world
+  R_Keypoint --> C63
+  C64["MoneyMarker [64]"]:::world
+  R_Keypoint --> C64
+  C551["MonsterBitchEarlyCheck [551]"]:::world
+  R_Keypoint --> C551
+  C2244["MpScriptedSequence [2244]"]:::world
+  R_Keypoint --> C2244
+  C744["OperateMePoint [744]"]:::world
+  R_Keypoint --> C744
+  C67["OtherFoodMarker [67]"]:::world
+  R_Keypoint --> C67
+  C94["P2ScriptedSequence [94]"]:::world
+  R_Keypoint --> C94
+  C104["PanicMarker [104]"]:::world
+  R_Keypoint --> C104
+  C105["ParadeMarker [105]"]:::world
+  R_Keypoint --> C105
+  C106["PawnBeatenMarker [106]"]:::world
+  R_Keypoint --> C106
+  C432["PawnDildoedMarker [432]"]:::world
+  R_Keypoint --> C432
+  C107["PawnShotMarker [107]"]:::world
+  R_Keypoint --> C107
+  C1453["PolyMarker [1453]"]:::world
+  R_Keypoint --> C1453
+  C846["ProjectileAlert [846]"]:::world
+  R_Keypoint --> C846
+  C116["PropBreakMarker [116]"]:::world
+  R_Keypoint --> C116
+  C118["QPathPoint [118]"]:::world
+  R_Keypoint --> C118
+  C119["QPoint [119]"]:::world
+  R_Keypoint --> C119
+  C742["QStartPoint [742]"]:::world
+  R_Keypoint --> C742
+  C1598["RemovePawnsCenter [1598]"]:::world
+  R_Keypoint --> C1598
+  C1488["ScriptedSequence [1488]"]:::world
+  R_Keypoint --> C1488
+  C1531["ScriptedTrigger [1531]"]:::world
+  R_Keypoint --> C1531
+  C124["StandHerePoint [124]"]:::world
+  R_Keypoint --> C124
+  C756["StolenPoint [756]"]:::world
+  R_Keypoint --> C756
+  C126["StorePoint [126]"]:::world
+  R_Keypoint --> C126
+  C1141["SuicideBomberMarker [1141]"]:::world
+  R_Keypoint --> C1141
+  C129["TimedMarker [129]"]:::world
+  R_Keypoint --> C129
+  C1437["WayBeacon [1437]"]:::world
+  R_Keypoint --> C1437
+  R_LevelInfo["LevelInfo"]:::root
+  R_LevelLoadingView["LevelLoadingView"]:::root
+  R_LevelSummary["LevelSummary"]:::root
+  R_MapScreen["MapScreen"]:::root
+  C298["PLMapScreen [298]"]:::world
+  R_MapScreen --> C298
+  C413["PLMapScreen [413]"]:::world
+  R_MapScreen --> C413
+  R_NavigationPoint["NavigationPoint"]:::root
+  C1411["AIMarker [1411]"]:::world
+  R_NavigationPoint --> C1411
+  C2245["AssaultPath [2245]"]:::world
+  R_NavigationPoint --> C2245
+  C1476["AutoDoor [1476]"]:::world
+  R_NavigationPoint --> C1476
+  C1475["AutoLadder [1475]"]:::world
+  R_NavigationPoint --> C1475
+  C2346["BlueFlagBase [2346]"]:::world
+  R_NavigationPoint --> C2346
+  C2272["CTFBase [2272]"]:::world
+  R_NavigationPoint --> C2272
+  C1331["Door [1331]"]:::world
+  R_NavigationPoint --> C1331
+  C2236["GameObjective [2236]"]:::world
+  R_NavigationPoint --> C2236
+  C1575["HomeNode [1575]"]:::world
+  R_NavigationPoint --> C1575
+  C1379["InventorySpot [1379]"]:::world
+  R_NavigationPoint --> C1379
+  C1334["JumpDest [1334]"]:::world
+  R_NavigationPoint --> C1334
+  C1347["JumpPad [1347]"]:::world
+  R_NavigationPoint --> C1347
+  C309["JumpSpot [309]"]:::world
+  R_NavigationPoint --> C309
+  C1319["Ladder [1319]"]:::world
+  R_NavigationPoint --> C1319
+  C1344["LiftCenter [1344]"]:::world
+  R_NavigationPoint --> C1344
+  C1363["LiftExit [1363]"]:::world
+  R_NavigationPoint --> C1363
+  C1392["MapPreviewPoint [1392]"]:::world
+  R_NavigationPoint --> C1392
+  C84["P2HintPoint [84]"]:::world
+  R_NavigationPoint --> C84
+  C1413["PathNode [1413]"]:::world
+  R_NavigationPoint --> C1413
+  C1357["PlayerStart [1357]"]:::world
+  R_NavigationPoint --> C1357
+  C2461["PotOfGoldNode [2461]"]:::world
+  R_NavigationPoint --> C2461
+  C2318["RedFlagBase [2318]"]:::world
+  R_NavigationPoint --> C2318
+  C1310["SmallNavigationPoint [1310]"]:::world
+  R_NavigationPoint --> C1310
+  C1388["WarpZoneMarker [1388]"]:::world
+  R_NavigationPoint --> C1388
+  C2307["xCTFBase [2307]"]:::world
+  R_NavigationPoint --> C2307
+  R_P2GameMod["P2GameMod"]:::root
+  R_PhysicsVolume["PhysicsVolume"]:::root
+  C1606["CullVolume [1606]"]:::world
+  R_PhysicsVolume --> C1606
+  C1409["DefaultPhysicsVolume [1409]"]:::world
+  R_PhysicsVolume --> C1409
+  C45["FellOutOfMapVolume [45]"]:::world
+  R_PhysicsVolume --> C45
+  C54["InterestVolume [54]"]:::world
+  R_PhysicsVolume --> C54
+  C1335["LadderVolume [1335]"]:::world
+  R_PhysicsVolume --> C1335
+  C2227["MoveablePhysicsVolume [2227]"]:::world
+  R_PhysicsVolume --> C2227
+  C98["P2TriggerVolume [98]"]:::world
+  R_PhysicsVolume --> C98
+  C1511["SoundVolume [1511]"]:::world
+  R_PhysicsVolume --> C1511
+  C1593["WaterVolume [1593]"]:::world
+  R_PhysicsVolume --> C1593
+  R_ReachSpec["ReachSpec"]:::root
+  R_RevLevelInfo["RevLevelInfo"]:::root
+  R_Scout["Scout"]:::root
+  R_Telemarketer["Telemarketer"]:::root
+  R_Teleporter["Teleporter"]:::root
+  C57["Linkpad [57]"]:::world
+  R_Teleporter --> C57
+  C128["Telepad [128]"]:::world
+  R_Teleporter --> C128
+  R_TravelInv["TravelInv"]:::root
+  C41["DoorTravelInv [41]"]:::world
+  R_TravelInv --> C41
+  C108["PawnTravelInv [108]"]:::world
+  R_TravelInv --> C108
+  C113["PickupTravelInv [113]"]:::world
+  R_TravelInv --> C113
+  C114["PowerupTravelInv [114]"]:::world
+  R_TravelInv --> C114
+  C120["RobbedInv [120]"]:::world
+  R_TravelInv --> C120
+  C130["TriggerTravelInv [130]"]:::world
+  R_TravelInv --> C130
+  C132["WeaponTravelInv [132]"]:::world
+  R_TravelInv --> C132
+  C133["WindowTravelInv [133]"]:::world
+  R_TravelInv --> C133
+  R_Trigger["Trigger"]:::root
+  C726["ActorVelTrigger [726]"]:::world
+  R_Trigger --> C726
+  C3["ATMTrigger [3]"]:::world
+  R_Trigger --> C3
+  C1872["AWTrigger [1872]"]:::world
+  R_Trigger --> C1872
+  C1862["checkpoint [1862]"]:::world
+  R_Trigger --> C1862
+  C2438["CrackolaTrigger [2438]"]:::world
+  R_Trigger --> C2438
+  C31["DayTrigger [31]"]:::world
+  R_Trigger --> C31
+  C2221["FaceToTalkTrigger [2221]"]:::world
+  R_Trigger --> C2221
+  C2174["HungryTrigger [2174]"]:::world
+  R_Trigger --> C2174
+  C2223["TriggerApocalypse [2223]"]:::world
+  R_Trigger --> C2223
+  C1874["TriggerCounter [1874]"]:::world
+  R_Trigger --> C1874
+  C2182["TriggeredHint [2182]"]:::world
+  R_Trigger --> C2182
+  C2191["TriggeredPopupMsg [2191]"]:::world
+  R_Trigger --> C2191
+  C2200["TriggerMapReminder [2200]"]:::world
+  R_Trigger --> C2200
+  C1554["TriggerStatic [1554]"]:::world
+  R_Trigger --> C1554
+  C1557["TriggerSuper [1557]"]:::world
+  R_Trigger --> C1557
+  C1390["ZoneTrigger [1390]"]:::world
+  R_Trigger --> C1390
+  R_TriggerVolume["TriggerVolume"]:::root
+  R_UseTrigger["UseTrigger"]:::root
+  C2441["ATFRUSVendingMachine [2441]"]:::world
+  R_UseTrigger --> C2441
+  C2439["CrackolaUseTrigger [2439]"]:::world
+  R_UseTrigger --> C2439
+  C2442["FastFoodVendingMachine [2442]"]:::world
+  R_UseTrigger --> C2442
+  C289["HealthVendingMachine [289]"]:::world
+  R_UseTrigger --> C289
+  C402["HealthVendingMachine [402]"]:::world
+  R_UseTrigger --> C402
+  C287["MountedWeaponTrigger [287]"]:::world
+  R_UseTrigger --> C287
+  C400["MountedWeaponTrigger [400]"]:::world
+  R_UseTrigger --> C400
+  C2427["P2EVendingMachineTrigger [2427]"]:::world
+  R_UseTrigger --> C2427
+  C288["WeaponsVendingMachine [288]"]:::world
+  R_UseTrigger --> C288
+  C401["WeaponsVendingMachine [401]"]:::world
+  R_UseTrigger --> C401
+  C2428["xATFRUSVendingMachine [2428]"]:::world
+  R_UseTrigger --> C2428
+  C2440["xCrackolaVendingMachine [2440]"]:::world
+  R_UseTrigger --> C2440
+  R_Volume["Volume"]:::root
+  C1433["BlockingVolume [1433]"]:::world
+  R_Volume --> C1433
+  C1803["EmitterToggleVolume [1803]"]:::world
+  R_Volume --> C1803
+  C1602["KarmaBlockingVolume [1602]"]:::world
+  R_Volume --> C1602
+  C592["LabMonkeyReleaseVolume [592]"]:::world
+  R_Volume --> C592
+  C2480["OnTopVolume [2480]"]:::world
+  R_Volume --> C2480
+  C1592["PathBlockingVolume [1592]"]:::world
+  R_Volume --> C1592
+  C586["PLFormationBlockingVolume [586]"]:::world
+  R_Volume --> C586
+  C572["SlimBitchArenaVolume [572]"]:::world
+  R_Volume --> C572
+  C2269["SnipingVolume [2269]"]:::world
+  R_Volume --> C2269
+  C2195["TriggeredBlockingVolume [2195]"]:::world
+  R_Volume --> C2195

@@ -1,0 +1,13 @@
+prior_validation_reconciliation.csv
+check_id,prior_narrative,total_checks,pass_count,pass_correct,skip_count,skip_correct,fail_count,fail_correct,source_csv,evidence_grade,status
+V01-V30,narrative omitted,38,34,incorrect,4,incorrect,0,correct,analysis/gameinfo_init_dependency_startup_integration/12_validation_checks.csv,V5100_CREDENTIAL_REPORT,VALCON_COUNT_RECONCILIATION
+V31-V38,total/narrative missing,38,32,correct,6,correct,0,correct,analysis/phase2f/gameinfo_init_dependency_startup_integration/12_validation_checks.csv,V5100_CREDENTIAL_REPORT,VALCON_COUNT_RECONCILIATION
+V28-V33,skip id list mismatch,V5100_VALIDATION,34,incorrect,4,incorrect,0,correct,analysis/phase2f/gameinfo_init_dependency_startup_integration/12_validation_checks.csv,V5100_CREDENTIAL_REPORT,VALCON_COUNT_FIX
+
+---
+Summary:
+- Source CSV data rows: 38
+- Narrative accounts: Pass 34 / Skip 4
+- Actual CSV counts: Pass 32 / Skip 6 / Fail 0
+- Total validation: 38 rows
+- Root cause: arithmetic error in narrative count

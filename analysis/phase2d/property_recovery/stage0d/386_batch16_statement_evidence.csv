@@ -1,0 +1,2205 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+2246,CTFSquadAI,STP,1,3,PARSED,LastSeeFlagCarrier,"
+
+var float LastSeeFlagCarrier;","
+
+var float LastSeeFlagCarrier;",
+2246,CTFSquadAI,STP,3,4,PARSED,FriendlyFlag|EnemyFlag,"
+var CTFFlag FriendlyFlag, EnemyFlag;","
+var CTFFlag FriendlyFlag, EnemyFlag;",
+2246,CTFSquadAI,Kizoky,1,3,PARSED,LastSeeFlagCarrier,"
+
+var float LastSeeFlagCarrier;","
+
+var float LastSeeFlagCarrier;",
+2246,CTFSquadAI,Kizoky,3,4,PARSED,FriendlyFlag|EnemyFlag,"
+var CTFFlag FriendlyFlag, EnemyFlag;","
+var CTFFlag FriendlyFlag, EnemyFlag;",
+2247,RosterEntry,STP,2,4,PARSED,PawnClass,"
+
+var() class<MpPawn> PawnClass;","
+
+var() class<MpPawn> PawnClass;",
+2247,RosterEntry,STP,4,5,PARSED,PawnClassName,"
+var() string PawnClassName;","
+var() string PawnClassName;",
+2247,RosterEntry,STP,5,6,PARSED,PlayerName,"
+var() string PlayerName;","
+var() string PlayerName;",
+2247,RosterEntry,STP,6,12,PARSED,Orders,"
+var() enum EOrders
+{
+	ORDERS_Attack,
+	ORDERS_Defend,
+	ORDERS_Freelance
+} Orders;","
+var() enum EOrders
+{
+	ORDERS_Attack,
+	ORDERS_Defend,
+	ORDERS_Freelance
+} Orders;",
+2247,RosterEntry,STP,12,13,PARSED,SquadNumber,"
+var   byte SquadNumber;","
+var   byte SquadNumber;",
+2247,RosterEntry,STP,13,14,PARSED,bTaken,"		// FIXME USE
+var   bool bTaken;","		             
+var   bool bTaken;",
+2247,RosterEntry,STP,14,16,PARSED,FavoriteWeapon,"
+
+var() class<Weapon> FavoriteWeapon;","
+
+var() class<Weapon> FavoriteWeapon;",
+2247,RosterEntry,STP,16,17,PARSED,Aggressiveness,"
+var() float Aggressiveness;","
+var() float Aggressiveness;",
+2247,RosterEntry,STP,17,18,PARSED,Accuracy,"		// 0 to 1 (0.3 default, higher is more aggressive)
+var() float Accuracy;","		                                                   
+var() float Accuracy;",
+2247,RosterEntry,STP,18,19,PARSED,CombatStyle,"			// -1 to 1 (0 is default, higher is more accurate)
+var() float CombatStyle;","			                                                   
+var() float CombatStyle;",
+2247,RosterEntry,STP,19,20,PARSED,StrafingAbility,"		// 0 to 1 (0= stay back more, 1 = charge more)
+var() float StrafingAbility;","		                                               
+var() float StrafingAbility;",
+2247,RosterEntry,Kizoky,2,4,PARSED,PawnClass,"
+
+var() class<MpPawn> PawnClass;","
+
+var() class<MpPawn> PawnClass;",
+2247,RosterEntry,Kizoky,4,5,PARSED,PawnClassName,"
+var() string PawnClassName;","
+var() string PawnClassName;",
+2247,RosterEntry,Kizoky,5,6,PARSED,PlayerName,"
+var() string PlayerName;","
+var() string PlayerName;",
+2247,RosterEntry,Kizoky,6,12,PARSED,Orders,"
+var() enum EOrders
+{
+	ORDERS_Attack,
+	ORDERS_Defend,
+	ORDERS_Freelance
+} Orders;","
+var() enum EOrders
+{
+	ORDERS_Attack,
+	ORDERS_Defend,
+	ORDERS_Freelance
+} Orders;",
+2247,RosterEntry,Kizoky,12,13,PARSED,SquadNumber,"
+var   byte SquadNumber;","
+var   byte SquadNumber;",
+2247,RosterEntry,Kizoky,13,14,PARSED,bTaken,"		// FIXME USE
+var   bool bTaken;","		            
+var   bool bTaken;",
+2247,RosterEntry,Kizoky,14,16,PARSED,FavoriteWeapon,"
+
+var() class<Weapon> FavoriteWeapon;","
+
+var() class<Weapon> FavoriteWeapon;",
+2247,RosterEntry,Kizoky,16,17,PARSED,Aggressiveness,"
+var() float Aggressiveness;","
+var() float Aggressiveness;",
+2247,RosterEntry,Kizoky,17,18,PARSED,Accuracy,"		// 0 to 1 (0.3 default, higher is more aggressive)
+var() float Accuracy;","		                                                  
+var() float Accuracy;",
+2247,RosterEntry,Kizoky,18,19,PARSED,CombatStyle,"			// -1 to 1 (0 is default, higher is more accurate)
+var() float CombatStyle;","			                                                  
+var() float CombatStyle;",
+2247,RosterEntry,Kizoky,19,20,PARSED,StrafingAbility,"		// 0 to 1 (0= stay back more, 1 = charge more)
+var() float StrafingAbility;","		                                              
+var() float StrafingAbility;",
+2248,TeamAI,STP,6,8,PARSED,Team,"
+
+var MpTeamInfo Team;","
+
+var MpTeamInfo Team;",
+2248,TeamAI,STP,8,9,PARSED,EnemyTeam,"
+var MpTeamInfo EnemyTeam;","
+var MpTeamInfo EnemyTeam;",
+2248,TeamAI,STP,9,10,PARSED,NumSupportingPlayer,"
+var	int	NumSupportingPlayer;","
+var	int	NumSupportingPlayer;",
+2248,TeamAI,STP,10,11,PARSED,Objectives," 
+var GameObjective Objectives;"," 
+var GameObjective Objectives;",
+2248,TeamAI,STP,11,12,PARSED,PickedObjective," // list of objectives to be defended or attacked by this team
+var GameObjective PickedObjective;","                                                               
+var GameObjective PickedObjective;",
+2248,TeamAI,STP,12,13,PARSED,Squads,"	// objective that was picked from a list of equal priority objectives
+var SquadAI Squads;","	                                                                      
+var SquadAI Squads;",
+2248,TeamAI,STP,13,14,PARSED,AttackSquad|FreelanceSquad,"		
+var SquadAI AttackSquad, FreelanceSquad;","		
+var SquadAI AttackSquad, FreelanceSquad;",
+2248,TeamAI,STP,14,15,PARSED,SquadType,"
+var class<SquadAI> SquadType;","
+var class<SquadAI> SquadType;",
+2248,TeamAI,Kizoky,6,8,PARSED,Team,"
+
+var MpTeamInfo Team;","
+
+var MpTeamInfo Team;",
+2248,TeamAI,Kizoky,8,9,PARSED,EnemyTeam,"
+var MpTeamInfo EnemyTeam;","
+var MpTeamInfo EnemyTeam;",
+2248,TeamAI,Kizoky,9,10,PARSED,NumSupportingPlayer,"
+var	int	NumSupportingPlayer;","
+var	int	NumSupportingPlayer;",
+2248,TeamAI,Kizoky,10,11,PARSED,Objectives," 
+var GameObjective Objectives;"," 
+var GameObjective Objectives;",
+2248,TeamAI,Kizoky,11,12,PARSED,PickedObjective," // list of objectives to be defended or attacked by this team
+var GameObjective PickedObjective;","                                                              
+var GameObjective PickedObjective;",
+2248,TeamAI,Kizoky,12,13,PARSED,Squads,"	// objective that was picked from a list of equal priority objectives
+var SquadAI Squads;","	                                                                     
+var SquadAI Squads;",
+2248,TeamAI,Kizoky,13,14,PARSED,AttackSquad|FreelanceSquad,"		
+var SquadAI AttackSquad, FreelanceSquad;","		
+var SquadAI AttackSquad, FreelanceSquad;",
+2248,TeamAI,Kizoky,14,15,PARSED,SquadType,"
+var class<SquadAI> SquadType;","
+var class<SquadAI> SquadType;",
+2249,MpPlayerReplicationInfo,STP,8,10,PARSED,Squad,"
+
+var SquadAI Squad;","
+
+var SquadAI Squad;",
+2249,MpPlayerReplicationInfo,STP,10,11,PARSED,Ranking,"
+var int Ranking;","
+var int Ranking;",
+2249,MpPlayerReplicationInfo,Kizoky,8,10,PARSED,Squad,"
+
+var SquadAI Squad;","
+
+var SquadAI Squad;",
+2249,MpPlayerReplicationInfo,Kizoky,10,11,PARSED,Ranking,"
+var int Ranking;","
+var int Ranking;",
+2250,MatchIntro,STP,9,16,PARSED,bRunning,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var bool						bRunning;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var bool						bRunning;",
+2250,MatchIntro,STP,16,18,PARSED,TotalDuration,"
+
+var float						TotalDuration;","
+
+var float						TotalDuration;",
+2250,MatchIntro,STP,18,19,PARSED,RealStartTime,"
+var float						RealStartTime;","
+var float						RealStartTime;",
+2250,MatchIntro,STP,19,20,PARSED,StartTime,"
+var float						StartTime;","
+var float						StartTime;",
+2250,MatchIntro,STP,20,21,PARSED,MaxReadyWaitTime,"
+var float						MaxReadyWaitTime;","
+var float						MaxReadyWaitTime;",
+2250,MatchIntro,STP,21,23,PARSED,Percent,"
+
+var float						Percent;","
+
+var float						Percent;",
+2250,MatchIntro,STP,23,24,PARSED,PrevPercent,"
+var float						PrevPercent;","
+var float						PrevPercent;",
+2250,MatchIntro,STP,24,25,PARSED,ElapsedTime,"
+var float						ElapsedTime;","
+var float						ElapsedTime;",
+2250,MatchIntro,STP,25,27,PARSED,bStableFrameRate,"
+
+var bool						bStableFrameRate;","
+
+var bool						bStableFrameRate;",
+2250,MatchIntro,STP,27,28,PARSED,ConsecGoodFrames,"
+var int							ConsecGoodFrames;","
+var int							ConsecGoodFrames;",
+2250,MatchIntro,STP,28,29,PARSED,FirstFrameTime,"
+var float						FirstFrameTime;","
+var float						FirstFrameTime;",
+2250,MatchIntro,STP,29,30,PARSED,LastFrameTime,"
+var float						LastFrameTime;","
+var float						LastFrameTime;",
+2250,MatchIntro,STP,30,31,PARSED,MaxGoodFrameTime,"
+var const float					MaxGoodFrameTime;","
+var const float					MaxGoodFrameTime;",const
+2250,MatchIntro,STP,31,32,PARSED,MinGoodFrames,"
+var const int					MinGoodFrames;","
+var const int					MinGoodFrames;",const
+2250,MatchIntro,STP,32,33,PARSED,MaxStableWaitTime,"
+var const float					MaxStableWaitTime;","
+var const float					MaxStableWaitTime;",const
+2250,MatchIntro,STP,33,35,PARSED,bJumpToEnd,"
+
+var private bool				bJumpToEnd;","
+
+var private bool				bJumpToEnd;",private
+2250,MatchIntro,STP,35,37,PARSED,WhiteColor,"
+			
+var color						WhiteColor;","
+			
+var color						WhiteColor;",
+2250,MatchIntro,Kizoky,9,16,PARSED,bRunning,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var bool						bRunning;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var bool						bRunning;",
+2250,MatchIntro,Kizoky,16,18,PARSED,TotalDuration,"
+
+var float						TotalDuration;","
+
+var float						TotalDuration;",
+2250,MatchIntro,Kizoky,18,19,PARSED,RealStartTime,"
+var float						RealStartTime;","
+var float						RealStartTime;",
+2250,MatchIntro,Kizoky,19,20,PARSED,StartTime,"
+var float						StartTime;","
+var float						StartTime;",
+2250,MatchIntro,Kizoky,20,21,PARSED,MaxReadyWaitTime,"
+var float						MaxReadyWaitTime;","
+var float						MaxReadyWaitTime;",
+2250,MatchIntro,Kizoky,21,23,PARSED,Percent,"
+
+var float						Percent;","
+
+var float						Percent;",
+2250,MatchIntro,Kizoky,23,24,PARSED,PrevPercent,"
+var float						PrevPercent;","
+var float						PrevPercent;",
+2250,MatchIntro,Kizoky,24,25,PARSED,ElapsedTime,"
+var float						ElapsedTime;","
+var float						ElapsedTime;",
+2250,MatchIntro,Kizoky,25,27,PARSED,bStableFrameRate,"
+
+var bool						bStableFrameRate;","
+
+var bool						bStableFrameRate;",
+2250,MatchIntro,Kizoky,27,28,PARSED,ConsecGoodFrames,"
+var int							ConsecGoodFrames;","
+var int							ConsecGoodFrames;",
+2250,MatchIntro,Kizoky,28,29,PARSED,FirstFrameTime,"
+var float						FirstFrameTime;","
+var float						FirstFrameTime;",
+2250,MatchIntro,Kizoky,29,30,PARSED,LastFrameTime,"
+var float						LastFrameTime;","
+var float						LastFrameTime;",
+2250,MatchIntro,Kizoky,30,31,PARSED,MaxGoodFrameTime,"
+var const float					MaxGoodFrameTime;","
+var const float					MaxGoodFrameTime;",const
+2250,MatchIntro,Kizoky,31,32,PARSED,MinGoodFrames,"
+var const int					MinGoodFrames;","
+var const int					MinGoodFrames;",const
+2250,MatchIntro,Kizoky,32,33,PARSED,MaxStableWaitTime,"
+var const float					MaxStableWaitTime;","
+var const float					MaxStableWaitTime;",const
+2250,MatchIntro,Kizoky,33,35,PARSED,bJumpToEnd,"
+
+var private bool				bJumpToEnd;","
+
+var private bool				bJumpToEnd;",private
+2250,MatchIntro,Kizoky,35,37,PARSED,WhiteColor,"
+			
+var color						WhiteColor;","
+			
+var color						WhiteColor;",
+2251,CTFGame,STP,5,7,PARSED,CaptureSound,"
+
+var sound CaptureSound[2];","
+
+var sound CaptureSound[2];",
+2251,CTFGame,STP,7,8,PARSED,ReturnSounds,"
+var sound ReturnSounds[2];","
+var sound ReturnSounds[2];",
+2251,CTFGame,STP,8,9,PARSED,DroppedSounds,"
+var sound DroppedSounds[2];","
+var sound DroppedSounds[2];",
+2251,CTFGame,Kizoky,5,7,PARSED,CaptureSound,"
+
+var sound CaptureSound[2];","
+
+var sound CaptureSound[2];",
+2251,CTFGame,Kizoky,7,8,PARSED,ReturnSounds,"
+var sound ReturnSounds[2];","
+var sound ReturnSounds[2];",
+2251,CTFGame,Kizoky,8,9,PARSED,DroppedSounds,"
+var sound DroppedSounds[2];","
+var sound DroppedSounds[2];",
+2252,CTFTeamAI,STP,1,3,PARSED,FriendlyFlag|EnemyFlag,"
+
+var CTFFlag FriendlyFlag, EnemyFlag;","
+
+var CTFFlag FriendlyFlag, EnemyFlag;",
+2252,CTFTeamAI,STP,3,4,PARSED,LastGotFlag," 
+var float LastGotFlag;"," 
+var float LastGotFlag;",
+2252,CTFTeamAI,Kizoky,1,3,PARSED,FriendlyFlag|EnemyFlag,"
+
+var CTFFlag FriendlyFlag, EnemyFlag;","
+
+var CTFFlag FriendlyFlag, EnemyFlag;",
+2252,CTFTeamAI,Kizoky,3,4,PARSED,LastGotFlag," 
+var float LastGotFlag;"," 
+var float LastGotFlag;",
+2253,RestingFormation,STP,2,4,PARSED,Occupant,"
+
+var Bot Occupant[16];","
+
+var Bot Occupant[16];",
+2253,RestingFormation,STP,4,5,PARSED,Offset,"
+var vector Offset[16];","
+var vector Offset[16];",
+2253,RestingFormation,STP,5,6,PARSED,LookDir,"
+var vector LookDir[16];","
+var vector LookDir[16];",
+2253,RestingFormation,STP,6,7,PARSED,FormationSize,"
+var float FormationSize;","
+var float FormationSize;",
+2253,RestingFormation,Kizoky,2,4,PARSED,Occupant,"
+
+var Bot Occupant[16];","
+
+var Bot Occupant[16];",
+2253,RestingFormation,Kizoky,4,5,PARSED,Offset,"
+var vector Offset[16];","
+var vector Offset[16];",
+2253,RestingFormation,Kizoky,5,6,PARSED,LookDir,"
+var vector LookDir[16];","
+var vector LookDir[16];",
+2253,RestingFormation,Kizoky,6,7,PARSED,FormationSize,"
+var float FormationSize;","
+var float FormationSize;",
+2255,Cheerleaders,STP,9,11,PARSED,CheerSound,"
+
+var Sound CheerSound;","
+
+var Sound CheerSound;",
+2255,Cheerleaders,Kizoky,9,11,PARSED,CheerSound,"
+
+var Sound CheerSound;","
+
+var Sound CheerSound;",
+2257,MpHUDBase,STP,9,16,PARSED,MyMatchIntro,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var private MatchIntro			MyMatchIntro;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var private MatchIntro			MyMatchIntro;",private
+2257,MpHUDBase,Kizoky,9,16,PARSED,MyMatchIntro,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var private MatchIntro			MyMatchIntro;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var private MatchIntro			MyMatchIntro;",private
+2258,DMRoster,STP,4,6,PARSED,Position,"
+
+var int Position;","
+
+var int Position;",
+2258,DMRoster,Kizoky,4,6,PARSED,Position,"
+
+var int Position;","
+
+var int Position;",
+2259,CTFMessage,STP,30,32,PARSED,ReturnedString,"
+
+var(Message) localized string ReturnedString[2];","
+
+var(Message) localized string ReturnedString[2];",localized
+2259,CTFMessage,STP,32,33,PARSED,ReturnedByString,"
+var(Message) localized string ReturnedByString[2];","
+var(Message) localized string ReturnedByString[2];",localized
+2259,CTFMessage,STP,33,34,PARSED,CapturedString,"
+var(Message) localized string CapturedString[2];","
+var(Message) localized string CapturedString[2];",localized
+2259,CTFMessage,STP,34,35,PARSED,DroppedString,"
+var(Message) localized string DroppedString[2];","
+var(Message) localized string DroppedString[2];",localized
+2259,CTFMessage,STP,35,36,PARSED,TakenString,"
+var(Message) localized string TakenString[2];","
+var(Message) localized string TakenString[2];",localized
+2259,CTFMessage,STP,36,39,PARSED,ReturnSounds,"
+
+//var Sound	CapturedSounds[2];
+var sound	ReturnSounds[2];","
+
+                               
+var sound	ReturnSounds[2];",
+2259,CTFMessage,STP,39,40,PARSED,DroppedSounds,"
+var sound	DroppedSounds[2];","
+var sound	DroppedSounds[2];",
+2259,CTFMessage,STP,40,41,PARSED,TakenSounds,"
+var Sound	TakenSounds[2];","
+var Sound	TakenSounds[2];",
+2259,CTFMessage,Kizoky,30,32,PARSED,ReturnedString,"
+
+var(Message) localized string ReturnedString[2];","
+
+var(Message) localized string ReturnedString[2];",localized
+2259,CTFMessage,Kizoky,32,33,PARSED,ReturnedByString,"
+var(Message) localized string ReturnedByString[2];","
+var(Message) localized string ReturnedByString[2];",localized
+2259,CTFMessage,Kizoky,33,34,PARSED,CapturedString,"
+var(Message) localized string CapturedString[2];","
+var(Message) localized string CapturedString[2];",localized
+2259,CTFMessage,Kizoky,34,35,PARSED,DroppedString,"
+var(Message) localized string DroppedString[2];","
+var(Message) localized string DroppedString[2];",localized
+2259,CTFMessage,Kizoky,35,36,PARSED,TakenString,"
+var(Message) localized string TakenString[2];","
+var(Message) localized string TakenString[2];",localized
+2259,CTFMessage,Kizoky,36,39,PARSED,ReturnSounds,"
+
+//var Sound	CapturedSounds[2];
+var sound	ReturnSounds[2];","
+
+                              
+var sound	ReturnSounds[2];",
+2259,CTFMessage,Kizoky,39,40,PARSED,DroppedSounds,"
+var sound	DroppedSounds[2];","
+var sound	DroppedSounds[2];",
+2259,CTFMessage,Kizoky,40,41,PARSED,TakenSounds,"
+var Sound	TakenSounds[2];","
+var Sound	TakenSounds[2];",
+2262,LevelGameRules,STP,1,3,PARSED,bSpawnInTeamArea,"
+
+var() bool			bSpawnInTeamArea;","
+
+var() bool			bSpawnInTeamArea;",
+2262,LevelGameRules,STP,3,4,PARSED,RecommendedNumPlayers,"			// players spawn in marked team playerstarts
+var() int			RecommendedNumPlayers[2];","			                                             
+var() int			RecommendedNumPlayers[2];",
+2262,LevelGameRules,STP,4,5,PARSED,DefaultRosters,"	// recommended players (bots will fill out in single player)
+var() string		DefaultRosters[2];","	                                                             
+var() string		DefaultRosters[2];",
+2262,LevelGameRules,STP,5,6,PARSED,DefaultDMRoster,"
+var() string		DefaultDMRoster;","
+var() string		DefaultDMRoster;",
+2262,LevelGameRules,STP,6,8,PARSED,Rosters,"
+
+var MpTeamInfo		Rosters[2];","
+
+var MpTeamInfo		Rosters[2];",
+2262,LevelGameRules,STP,8,9,PARSED,DMRoster,"
+var DMRoster		DMRoster;","
+var DMRoster		DMRoster;",
+2262,LevelGameRules,Kizoky,1,3,PARSED,bSpawnInTeamArea,"
+
+var() bool			bSpawnInTeamArea;","
+
+var() bool			bSpawnInTeamArea;",
+2262,LevelGameRules,Kizoky,3,4,PARSED,RecommendedNumPlayers,"			// players spawn in marked team playerstarts
+var() int			RecommendedNumPlayers[2];","			                                            
+var() int			RecommendedNumPlayers[2];",
+2262,LevelGameRules,Kizoky,4,5,PARSED,DefaultRosters,"	// recommended players (bots will fill out in single player)
+var() string		DefaultRosters[2];","	                                                            
+var() string		DefaultRosters[2];",
+2262,LevelGameRules,Kizoky,5,6,PARSED,DefaultDMRoster,"
+var() string		DefaultDMRoster;","
+var() string		DefaultDMRoster;",
+2262,LevelGameRules,Kizoky,6,8,PARSED,Rosters,"
+
+var MpTeamInfo		Rosters[2];","
+
+var MpTeamInfo		Rosters[2];",
+2262,LevelGameRules,Kizoky,8,9,PARSED,DMRoster,"
+var DMRoster		DMRoster;","
+var DMRoster		DMRoster;",
+2264,GBMessage,STP,1,3,PARSED,GrabbedABagString1,"
+
+var(Message) localized string GrabbedABagString1;","
+
+var(Message) localized string GrabbedABagString1;",localized
+2264,GBMessage,STP,3,4,PARSED,GrabbedABagString2,"
+var(Message) localized string GrabbedABagString2;","
+var(Message) localized string GrabbedABagString2;",localized
+2264,GBMessage,STP,4,5,PARSED,YellowColor,"
+var(Message) color YellowColor;","
+var(Message) color YellowColor;",
+2264,GBMessage,Kizoky,1,3,PARSED,GrabbedABagString1,"
+
+var(Message) localized string GrabbedABagString1;","
+
+var(Message) localized string GrabbedABagString1;",localized
+2264,GBMessage,Kizoky,3,4,PARSED,GrabbedABagString2,"
+var(Message) localized string GrabbedABagString2;","
+var(Message) localized string GrabbedABagString2;",localized
+2264,GBMessage,Kizoky,4,5,PARSED,YellowColor,"
+var(Message) color YellowColor;","
+var(Message) color YellowColor;",
+2267,DMMutator,STP,5,7,PARSED,bMegaSpeed,"
+
+var() globalconfig bool bMegaSpeed;","
+
+var() globalconfig bool bMegaSpeed;",globalconfig
+2267,DMMutator,STP,7,8,PARSED,AirControl,"
+var() globalconfig float AirControl;","
+var() globalconfig float AirControl;",globalconfig
+2267,DMMutator,Kizoky,5,7,PARSED,bMegaSpeed,"
+
+var() globalconfig bool bMegaSpeed;","
+
+var() globalconfig bool bMegaSpeed;",globalconfig
+2267,DMMutator,Kizoky,7,8,PARSED,AirControl,"
+var() globalconfig float AirControl;","
+var() globalconfig float AirControl;",globalconfig
+2269,SnipingVolume,STP,1,3,PARSED,SnipingPoints,"
+
+var MpScriptedSequence SnipingPoints[16];","
+
+var MpScriptedSequence SnipingPoints[16];",
+2269,SnipingVolume,Kizoky,1,3,PARSED,SnipingPoints,"
+
+var MpScriptedSequence SnipingPoints[16];","
+
+var MpScriptedSequence SnipingPoints[16];",
+2270,WillowWhisp,STP,1,3,PARSED,WayPoints,"
+
+var		vector		WayPoints[17];","
+
+var		vector		WayPoints[17];",
+2270,WillowWhisp,STP,3,4,PARSED,NumPoints,"
+var		int			NumPoints;","
+var		int			NumPoints;",
+2270,WillowWhisp,STP,4,5,PARSED,Position,"
+var		int			Position;","
+var		int			Position;",
+2270,WillowWhisp,STP,5,6,PARSED,Sleeptime,"
+var		float		Sleeptime;","
+var		float		Sleeptime;",
+2270,WillowWhisp,Kizoky,1,3,PARSED,WayPoints,"
+
+var		vector		WayPoints[17];","
+
+var		vector		WayPoints[17];",
+2270,WillowWhisp,Kizoky,3,4,PARSED,NumPoints,"
+var		int			NumPoints;","
+var		int			NumPoints;",
+2270,WillowWhisp,Kizoky,4,5,PARSED,Position,"
+var		int			Position;","
+var		int			Position;",
+2270,WillowWhisp,Kizoky,5,6,PARSED,Sleeptime,"
+var		float		Sleeptime;","
+var		float		Sleeptime;",
+2272,CTFBase,STP,5,7,PARSED,myFlag,"
+
+var CTFFlag myFlag;","
+
+var CTFFlag myFlag;",
+2272,CTFBase,STP,7,8,PARSED,FlagType,"
+var class<CTFFlag> FlagType;","
+var class<CTFFlag> FlagType;",
+2272,CTFBase,Kizoky,5,7,PARSED,myFlag,"
+
+var CTFFlag myFlag;","
+
+var CTFFlag myFlag;",
+2272,CTFBase,Kizoky,7,8,PARSED,FlagType,"
+var class<CTFFlag> FlagType;","
+var class<CTFFlag> FlagType;",
+2273,BotAdvanced,Kizoky,15,17,PARSED,bCanBotMoan,"
+
+var bool bCanBotMoan;","
+
+var bool bCanBotMoan;",
+2273,BotAdvanced,Kizoky,17,18,PARSED,BotMoanTimeLast,"
+var float BotMoanTimeLast;","
+var float BotMoanTimeLast;",
+2273,BotAdvanced,Kizoky,18,19,PARSED,BotMoanFiringTime,"
+var float BotMoanFiringTime;","
+var float BotMoanFiringTime;",
+2274,GBMessage2,STP,1,3,PARSED,GrabbedABagString1,"
+
+var(Message) localized string GrabbedABagString1;","
+
+var(Message) localized string GrabbedABagString1;",localized
+2274,GBMessage2,STP,3,4,PARSED,YellowColor,"
+var(Message) color YellowColor;","
+var(Message) color YellowColor;",
+2274,GBMessage2,Kizoky,1,3,PARSED,GrabbedABagString1,"
+
+var(Message) localized string GrabbedABagString1;","
+
+var(Message) localized string GrabbedABagString1;",localized
+2274,GBMessage2,Kizoky,3,4,PARSED,YellowColor,"
+var(Message) color YellowColor;","
+var(Message) color YellowColor;",
+2280,CTFMessage2,STP,1,9,PARSED,YouHaveFlagString,"
+
+// CTF Messages
+//
+// Switch 0: You have the flag message.
+//
+// Switch 1: Enemy has the flag message.
+
+var(Message) localized string YouHaveFlagString;","
+
+                
+   
+                                        
+   
+                                         
+
+var(Message) localized string YouHaveFlagString;",localized
+2280,CTFMessage2,STP,9,10,PARSED,EnemyHasFlagString,"
+var(Message) localized string EnemyHasFlagString;","
+var(Message) localized string EnemyHasFlagString;",localized
+2280,CTFMessage2,STP,10,11,PARSED,RedColor|YellowColor,"
+var(Message) color RedColor, YellowColor;","
+var(Message) color RedColor, YellowColor;",
+2280,CTFMessage2,Kizoky,1,9,PARSED,YouHaveFlagString,"
+
+// CTF Messages
+//
+// Switch 0: You have the flag message.
+//
+// Switch 1: Enemy has the flag message.
+
+var(Message) localized string YouHaveFlagString;","
+
+               
+  
+                                       
+  
+                                        
+
+var(Message) localized string YouHaveFlagString;",localized
+2280,CTFMessage2,Kizoky,9,10,PARSED,EnemyHasFlagString,"
+var(Message) localized string EnemyHasFlagString;","
+var(Message) localized string EnemyHasFlagString;",localized
+2280,CTFMessage2,Kizoky,10,11,PARSED,RedColor|YellowColor,"
+var(Message) color RedColor, YellowColor;","
+var(Message) color RedColor, YellowColor;",
+2282,CheerLeaderMusic,STP,9,11,PARSED,musicsounds,"
+
+var Sound musicsounds[3];","
+
+var Sound musicsounds[3];",
+2282,CheerLeaderMusic,Kizoky,9,11,PARSED,musicsounds,"
+
+var Sound musicsounds[3];","
+
+var Sound musicsounds[3];",
+2289,TeamVoicePack,STP,5,7,PARSED,NameSound,"
+
+var() Sound NameSound[4];","
+
+var() Sound NameSound[4];",
+2289,TeamVoicePack,STP,7,9,PARSED,AckSound," // leader names
+
+var() Sound AckSound[16];","                 
+
+var() Sound AckSound[16];",
+2289,TeamVoicePack,STP,9,10,PARSED,AckString," // acknowledgement sounds
+var() string AckString[16];","                           
+var() string AckString[16];",
+2289,TeamVoicePack,STP,10,11,PARSED,AckAbbrev,"
+var() string AckAbbrev[16];","
+var() string AckAbbrev[16];",
+2289,TeamVoicePack,STP,11,12,PARSED,numAcks,"
+var() int numAcks;","
+var() int numAcks;",
+2289,TeamVoicePack,STP,12,14,PARSED,FFireSound,"
+
+var() Sound FFireSound[16];","
+
+var() Sound FFireSound[16];",
+2289,TeamVoicePack,STP,14,15,PARSED,FFireString,"
+var() string FFireString[16];","
+var() string FFireString[16];",
+2289,TeamVoicePack,STP,15,16,PARSED,FFireAbbrev,"
+var() string FFireAbbrev[16];","
+var() string FFireAbbrev[16];",
+2289,TeamVoicePack,STP,16,17,PARSED,numFFires,"
+var() int numFFires;","
+var() int numFFires;",
+2289,TeamVoicePack,STP,17,19,PARSED,TauntSound,"
+
+var() Sound TauntSound[32];","
+
+var() Sound TauntSound[32];",
+2289,TeamVoicePack,STP,19,20,PARSED,TauntString,"
+var() string TauntString[32];","
+var() string TauntString[32];",
+2289,TeamVoicePack,STP,20,21,PARSED,TauntAbbrev,"
+var() string TauntAbbrev[32];","
+var() string TauntAbbrev[32];",
+2289,TeamVoicePack,STP,21,22,PARSED,numTaunts,"
+var() int numTaunts;","
+var() int numTaunts;",
+2289,TeamVoicePack,STP,22,23,PARSED,MatureTaunt,"
+var() byte MatureTaunt[32];","
+var() byte MatureTaunt[32];",
+2289,TeamVoicePack,STP,23,24,PARSED,Pitch,"
+var   float Pitch;","
+var   float Pitch;",
+2289,TeamVoicePack,STP,24,26,PARSED,LeaderSign,"
+
+var String LeaderSign[4];","
+
+var String LeaderSign[4];",
+2289,TeamVoicePack,STP,26,35,PARSED,OrderSound,"
+
+/* Orders (in same order as in Orders Menu 
+	0 = Defend, 
+	1 = Hold, 
+	2 = Attack, 
+	3 = Follow, 
+	4 = FreeLance
+*/
+var() Sound OrderSound[16];","
+
+                                            
+              
+            
+              
+              
+               
+  
+var() Sound OrderSound[16];",
+2289,TeamVoicePack,STP,35,36,PARSED,OrderString,"
+var() localized string OrderString[16];","
+var() localized string OrderString[16];",localized
+2289,TeamVoicePack,STP,36,37,PARSED,OrderAbbrev,"
+var() localized string OrderAbbrev[16];","
+var() localized string OrderAbbrev[16];",localized
+2289,TeamVoicePack,STP,37,39,PARSED,CommaText,"
+
+var string CommaText;","
+
+var string CommaText;",
+2289,TeamVoicePack,STP,39,50,PARSED,OtherSound,"
+
+/* Other messages - use passed messageIndex
+	0 = Base Undefended
+	1 = Get Flag
+	2 = Got Flag
+	3 = Back up
+	4 = Im Hit
+	5 = Under Attack
+	6 = Man Down
+*/
+var() Sound OtherSound[32];","
+
+                                            
+                     
+              
+              
+             
+            
+                  
+              
+  
+var() Sound OtherSound[32];",
+2289,TeamVoicePack,STP,50,51,PARSED,OtherString,"
+var() string OtherString[32];","
+var() string OtherString[32];",
+2289,TeamVoicePack,STP,51,52,PARSED,OtherAbbrev,"
+var() string OtherAbbrev[32];","
+var() string OtherAbbrev[32];",
+2289,TeamVoicePack,STP,52,53,PARSED,OtherDelayed,"
+var() byte OtherDelayed[32];","
+var() byte OtherDelayed[32];",
+2289,TeamVoicePack,STP,53,55,PARSED,Phrase,"
+
+var Sound Phrase[8];","
+
+var Sound Phrase[8];",
+2289,TeamVoicePack,STP,55,56,PARSED,PhraseNum,"
+var int PhraseNum;","
+var int PhraseNum;",
+2289,TeamVoicePack,STP,56,57,PARSED,DelayedResponse,"
+var string DelayedResponse;","
+var string DelayedResponse;",
+2289,TeamVoicePack,STP,57,58,PARSED,bDelayedResponse,"
+var bool bDelayedResponse;","
+var bool bDelayedResponse;",
+2289,TeamVoicePack,STP,58,59,PARSED,DelayedSender,"
+var PlayerReplicationInfo DelayedSender;","
+var PlayerReplicationInfo DelayedSender;",
+2289,TeamVoicePack,Kizoky,5,7,PARSED,NameSound,"
+
+var() Sound NameSound[4];","
+
+var() Sound NameSound[4];",
+2289,TeamVoicePack,Kizoky,7,9,PARSED,AckSound," // leader names
+
+var() Sound AckSound[16];","                
+
+var() Sound AckSound[16];",
+2289,TeamVoicePack,Kizoky,9,10,PARSED,AckString," // acknowledgement sounds
+var() string AckString[16];","                          
+var() string AckString[16];",
+2289,TeamVoicePack,Kizoky,10,11,PARSED,AckAbbrev,"
+var() string AckAbbrev[16];","
+var() string AckAbbrev[16];",
+2289,TeamVoicePack,Kizoky,11,12,PARSED,numAcks,"
+var() int numAcks;","
+var() int numAcks;",
+2289,TeamVoicePack,Kizoky,12,14,PARSED,FFireSound,"
+
+var() Sound FFireSound[16];","
+
+var() Sound FFireSound[16];",
+2289,TeamVoicePack,Kizoky,14,15,PARSED,FFireString,"
+var() string FFireString[16];","
+var() string FFireString[16];",
+2289,TeamVoicePack,Kizoky,15,16,PARSED,FFireAbbrev,"
+var() string FFireAbbrev[16];","
+var() string FFireAbbrev[16];",
+2289,TeamVoicePack,Kizoky,16,17,PARSED,numFFires,"
+var() int numFFires;","
+var() int numFFires;",
+2289,TeamVoicePack,Kizoky,17,19,PARSED,TauntSound,"
+
+var() Sound TauntSound[32];","
+
+var() Sound TauntSound[32];",
+2289,TeamVoicePack,Kizoky,19,20,PARSED,TauntString,"
+var() string TauntString[32];","
+var() string TauntString[32];",
+2289,TeamVoicePack,Kizoky,20,21,PARSED,TauntAbbrev,"
+var() string TauntAbbrev[32];","
+var() string TauntAbbrev[32];",
+2289,TeamVoicePack,Kizoky,21,22,PARSED,numTaunts,"
+var() int numTaunts;","
+var() int numTaunts;",
+2289,TeamVoicePack,Kizoky,22,23,PARSED,MatureTaunt,"
+var() byte MatureTaunt[32];","
+var() byte MatureTaunt[32];",
+2289,TeamVoicePack,Kizoky,23,24,PARSED,Pitch,"
+var   float Pitch;","
+var   float Pitch;",
+2289,TeamVoicePack,Kizoky,24,26,PARSED,LeaderSign,"
+
+var String LeaderSign[4];","
+
+var String LeaderSign[4];",
+2289,TeamVoicePack,Kizoky,26,35,PARSED,OrderSound,"
+
+/* Orders (in same order as in Orders Menu 
+	0 = Defend, 
+	1 = Hold, 
+	2 = Attack, 
+	3 = Follow, 
+	4 = FreeLance
+*/
+var() Sound OrderSound[16];","
+
+                                           
+             
+           
+             
+             
+              
+  
+var() Sound OrderSound[16];",
+2289,TeamVoicePack,Kizoky,35,36,PARSED,OrderString,"
+var() localized string OrderString[16];","
+var() localized string OrderString[16];",localized
+2289,TeamVoicePack,Kizoky,36,37,PARSED,OrderAbbrev,"
+var() localized string OrderAbbrev[16];","
+var() localized string OrderAbbrev[16];",localized
+2289,TeamVoicePack,Kizoky,37,39,PARSED,CommaText,"
+
+var string CommaText;","
+
+var string CommaText;",
+2289,TeamVoicePack,Kizoky,39,50,PARSED,OtherSound,"
+
+/* Other messages - use passed messageIndex
+	0 = Base Undefended
+	1 = Get Flag
+	2 = Got Flag
+	3 = Back up
+	4 = Im Hit
+	5 = Under Attack
+	6 = Man Down
+*/
+var() Sound OtherSound[32];","
+
+                                           
+                    
+             
+             
+            
+           
+                 
+             
+  
+var() Sound OtherSound[32];",
+2289,TeamVoicePack,Kizoky,50,51,PARSED,OtherString,"
+var() string OtherString[32];","
+var() string OtherString[32];",
+2289,TeamVoicePack,Kizoky,51,52,PARSED,OtherAbbrev,"
+var() string OtherAbbrev[32];","
+var() string OtherAbbrev[32];",
+2289,TeamVoicePack,Kizoky,52,53,PARSED,OtherDelayed,"
+var() byte OtherDelayed[32];","
+var() byte OtherDelayed[32];",
+2289,TeamVoicePack,Kizoky,53,55,PARSED,Phrase,"
+
+var Sound Phrase[8];","
+
+var Sound Phrase[8];",
+2289,TeamVoicePack,Kizoky,55,56,PARSED,PhraseNum,"
+var int PhraseNum;","
+var int PhraseNum;",
+2289,TeamVoicePack,Kizoky,56,57,PARSED,DelayedResponse,"
+var string DelayedResponse;","
+var string DelayedResponse;",
+2289,TeamVoicePack,Kizoky,57,58,PARSED,bDelayedResponse,"
+var bool bDelayedResponse;","
+var bool bDelayedResponse;",
+2289,TeamVoicePack,Kizoky,58,59,PARSED,DelayedSender,"
+var PlayerReplicationInfo DelayedSender;","
+var PlayerReplicationInfo DelayedSender;",
+2290,MpHUD,STP,9,16,PARSED,PawnOwnerPRI,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var PlayerReplicationInfo		PawnOwnerPRI;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var PlayerReplicationInfo		PawnOwnerPRI;",
+2290,MpHUD,STP,16,18,PARSED,IdentityFadeTime,"
+
+var float						IdentityFadeTime;","
+
+var float						IdentityFadeTime;",
+2290,MpHUD,STP,18,19,PARSED,IdentityFadeDuration,"
+var float						IdentityFadeDuration;","
+var float						IdentityFadeDuration;",
+2290,MpHUD,STP,19,20,PARSED,IdentityTarget,"
+var MpPlayerReplicationInfo		IdentityTarget;","
+var MpPlayerReplicationInfo		IdentityTarget;",
+2290,MpHUD,STP,20,21,PARSED,IdentityInfoPY,"
+var float						IdentityInfoPY;","
+var float						IdentityInfoPY;",
+2290,MpHUD,STP,21,22,PARSED,IdentityHealthPW,"
+var float						IdentityHealthPW;","
+var float						IdentityHealthPW;",
+2290,MpHUD,STP,22,23,PARSED,IdentityHealthPH,"
+var float						IdentityHealthPH;","
+var float						IdentityHealthPH;",
+2290,MpHUD,STP,23,24,PARSED,IdentityBorderPS,"
+var float						IdentityBorderPS;","
+var float						IdentityBorderPS;",
+2290,MpHUD,STP,24,26,PARSED,ScoreWindow,"
+
+var Texture						ScoreWindow;","
+
+var Texture						ScoreWindow;",
+2290,MpHUD,STP,26,27,PARSED,MessageWindow,"
+var Texture						MessageWindow;","
+var Texture						MessageWindow;",
+2290,MpHUD,STP,27,29,PARSED,BlinkVal,"
+
+var float						BlinkVal;","
+
+var float						BlinkVal;",
+2290,MpHUD,STP,29,30,PARSED,BlinkDir,"
+var float						BlinkDir;","
+var float						BlinkDir;",
+2290,MpHUD,STP,30,32,PARSED,LastReportedTime,"
+
+var int							LastReportedTime;","
+
+var int							LastReportedTime;",
+2290,MpHUD,STP,32,33,PARSED,bTimeValid,"
+var bool						bTimeValid;","
+var bool						bTimeValid;",
+2290,MpHUD,STP,33,35,PARSED,bHideOwnScore,"
+
+var bool						bHideOwnScore;","
+
+var bool						bHideOwnScore;",
+2290,MpHUD,STP,35,37,PARSED,WeaponFadeTime,"
+
+var float						WeaponFadeTime;","
+
+var float						WeaponFadeTime;",
+2290,MpHUD,STP,37,38,PARSED,MessageFadeTime,"
+var float						MessageFadeTime;","
+var float						MessageFadeTime;",
+2290,MpHUD,STP,38,40,PARSED,TimeMessageClassName,"
+
+var string						TimeMessageClassName;","
+
+var string						TimeMessageClassName;",
+2290,MpHUD,STP,40,41,PARSED,TimeMessageClass,"
+var class<TimeMessage>			TimeMessageClass;","
+var class<TimeMessage>			TimeMessageClass;",
+2290,MpHUD,STP,41,43,PARSED,LastTime,"
+
+var float						LastTime;","
+
+var float						LastTime;",
+2290,MpHUD,STP,43,44,PARSED,CurrentDeltaTime,"
+var float						CurrentDeltaTime;","
+var float						CurrentDeltaTime;",
+2290,MpHUD,STP,44,46,PARSED,ViewFrom,"
+
+var localized string			ViewFrom;","
+
+var localized string			ViewFrom;",localized
+2290,MpHUD,STP,46,47,PARSED,LoadoutMessage,"
+var localized string			LoadoutMessage;","
+var localized string			LoadoutMessage;",localized
+2290,MpHUD,STP,47,48,PARSED,LoadoutCycle,"
+var localized string			LoadoutCycle;","
+var localized string			LoadoutCycle;",localized
+2290,MpHUD,STP,48,50,PARSED,RankingText,"
+
+var localized string			RankingText[16];","
+
+var localized string			RankingText[16];",localized
+2290,MpHUD,STP,50,51,PARSED,PrevRanking,"
+var int							PrevRanking;","
+var int							PrevRanking;",
+2290,MpHUD,STP,51,52,PARSED,bBlinkRanking,"
+var bool						bBlinkRanking;","
+var bool						bBlinkRanking;",
+2290,MpHUD,STP,52,53,PARSED,RankingBlinkDuration,"
+var float						RankingBlinkDuration;","
+var float						RankingBlinkDuration;",
+2290,MpHUD,STP,53,54,PARSED,RankingBlinkExpiration,"
+var float						RankingBlinkExpiration;","
+var float						RankingBlinkExpiration;",
+2290,MpHUD,STP,54,56,PARSED,OwnScoreWindowPX,"
+
+var const float					OwnScoreWindowPX;","
+
+var const float					OwnScoreWindowPX;",const
+2290,MpHUD,STP,56,57,PARSED,OwnScoreWindowPY,"
+var const float					OwnScoreWindowPY;","
+var const float					OwnScoreWindowPY;",const
+2290,MpHUD,STP,57,58,PARSED,OwnScoreWindowPW,"
+var const float					OwnScoreWindowPW;","
+var const float					OwnScoreWindowPW;",const
+2290,MpHUD,STP,58,59,PARSED,OwnScoreInfoPY,"
+var const float					OwnScoreInfoPY;","
+var const float					OwnScoreInfoPY;",const
+2290,MpHUD,STP,59,60,PARSED,OwnScoreRankPX,"
+var const float					OwnScoreRankPX;","
+var const float					OwnScoreRankPX;",const
+2290,MpHUD,STP,60,64,PARSED,MatchScorePY,"
+//var const float				OwnScoreKillsPX;
+//var const float				OwnScoreDeathsPX;
+
+var float						MatchScorePY;","
+                                      
+                                       
+
+var float						MatchScorePY;",
+2290,MpHUD,STP,64,66,PARSED,bPlayersSorted,"
+
+var bool						bPlayersSorted;","
+
+var bool						bPlayersSorted;",
+2290,MpHUD,Kizoky,9,16,PARSED,PawnOwnerPRI,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var PlayerReplicationInfo		PawnOwnerPRI;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var PlayerReplicationInfo		PawnOwnerPRI;",
+2290,MpHUD,Kizoky,16,18,PARSED,IdentityFadeTime,"
+
+var float						IdentityFadeTime;","
+
+var float						IdentityFadeTime;",
+2290,MpHUD,Kizoky,18,19,PARSED,IdentityFadeDuration,"
+var float						IdentityFadeDuration;","
+var float						IdentityFadeDuration;",
+2290,MpHUD,Kizoky,19,20,PARSED,IdentityTarget,"
+var MpPlayerReplicationInfo		IdentityTarget;","
+var MpPlayerReplicationInfo		IdentityTarget;",
+2290,MpHUD,Kizoky,20,21,PARSED,IdentityInfoPY,"
+var float						IdentityInfoPY;","
+var float						IdentityInfoPY;",
+2290,MpHUD,Kizoky,21,22,PARSED,IdentityHealthPW,"
+var float						IdentityHealthPW;","
+var float						IdentityHealthPW;",
+2290,MpHUD,Kizoky,22,23,PARSED,IdentityHealthPH,"
+var float						IdentityHealthPH;","
+var float						IdentityHealthPH;",
+2290,MpHUD,Kizoky,23,24,PARSED,IdentityBorderPS,"
+var float						IdentityBorderPS;","
+var float						IdentityBorderPS;",
+2290,MpHUD,Kizoky,24,26,PARSED,ScoreWindow,"
+
+var Texture						ScoreWindow;","
+
+var Texture						ScoreWindow;",
+2290,MpHUD,Kizoky,26,27,PARSED,MessageWindow,"
+var Texture						MessageWindow;","
+var Texture						MessageWindow;",
+2290,MpHUD,Kizoky,27,29,PARSED,BlinkVal,"
+
+var float						BlinkVal;","
+
+var float						BlinkVal;",
+2290,MpHUD,Kizoky,29,30,PARSED,BlinkDir,"
+var float						BlinkDir;","
+var float						BlinkDir;",
+2290,MpHUD,Kizoky,30,32,PARSED,LastReportedTime,"
+
+var int							LastReportedTime;","
+
+var int							LastReportedTime;",
+2290,MpHUD,Kizoky,32,33,PARSED,bTimeValid,"
+var bool						bTimeValid;","
+var bool						bTimeValid;",
+2290,MpHUD,Kizoky,33,35,PARSED,bHideOwnScore,"
+
+var bool						bHideOwnScore;","
+
+var bool						bHideOwnScore;",
+2290,MpHUD,Kizoky,35,37,PARSED,WeaponFadeTime,"
+
+var float						WeaponFadeTime;","
+
+var float						WeaponFadeTime;",
+2290,MpHUD,Kizoky,37,38,PARSED,MessageFadeTime,"
+var float						MessageFadeTime;","
+var float						MessageFadeTime;",
+2290,MpHUD,Kizoky,38,40,PARSED,TimeMessageClassName,"
+
+var string						TimeMessageClassName;","
+
+var string						TimeMessageClassName;",
+2290,MpHUD,Kizoky,40,41,PARSED,TimeMessageClass,"
+var class<TimeMessage>			TimeMessageClass;","
+var class<TimeMessage>			TimeMessageClass;",
+2290,MpHUD,Kizoky,41,43,PARSED,LastTime,"
+
+var float						LastTime;","
+
+var float						LastTime;",
+2290,MpHUD,Kizoky,43,44,PARSED,CurrentDeltaTime,"
+var float						CurrentDeltaTime;","
+var float						CurrentDeltaTime;",
+2290,MpHUD,Kizoky,44,46,PARSED,ViewFrom,"
+
+var localized string			ViewFrom;","
+
+var localized string			ViewFrom;",localized
+2290,MpHUD,Kizoky,46,47,PARSED,LoadoutMessage,"
+var localized string			LoadoutMessage;","
+var localized string			LoadoutMessage;",localized
+2290,MpHUD,Kizoky,47,48,PARSED,LoadoutCycle,"
+var localized string			LoadoutCycle;","
+var localized string			LoadoutCycle;",localized
+2290,MpHUD,Kizoky,48,50,PARSED,RankingText,"
+
+var localized string			RankingText[16];","
+
+var localized string			RankingText[16];",localized
+2290,MpHUD,Kizoky,50,51,PARSED,PrevRanking,"
+var int							PrevRanking;","
+var int							PrevRanking;",
+2290,MpHUD,Kizoky,51,52,PARSED,bBlinkRanking,"
+var bool						bBlinkRanking;","
+var bool						bBlinkRanking;",
+2290,MpHUD,Kizoky,52,53,PARSED,RankingBlinkDuration,"
+var float						RankingBlinkDuration;","
+var float						RankingBlinkDuration;",
+2290,MpHUD,Kizoky,53,54,PARSED,RankingBlinkExpiration,"
+var float						RankingBlinkExpiration;","
+var float						RankingBlinkExpiration;",
+2290,MpHUD,Kizoky,54,56,PARSED,OwnScoreWindowPX,"
+
+var const float					OwnScoreWindowPX;","
+
+var const float					OwnScoreWindowPX;",const
+2290,MpHUD,Kizoky,56,57,PARSED,OwnScoreWindowPY,"
+var const float					OwnScoreWindowPY;","
+var const float					OwnScoreWindowPY;",const
+2290,MpHUD,Kizoky,57,58,PARSED,OwnScoreWindowPW,"
+var const float					OwnScoreWindowPW;","
+var const float					OwnScoreWindowPW;",const
+2290,MpHUD,Kizoky,58,59,PARSED,OwnScoreInfoPY,"
+var const float					OwnScoreInfoPY;","
+var const float					OwnScoreInfoPY;",const
+2290,MpHUD,Kizoky,59,60,PARSED,OwnScoreRankPX,"
+var const float					OwnScoreRankPX;","
+var const float					OwnScoreRankPX;",const
+2290,MpHUD,Kizoky,60,64,PARSED,MatchScorePY,"
+//var const float				OwnScoreKillsPX;
+//var const float				OwnScoreDeathsPX;
+
+var float						MatchScorePY;","
+                                     
+                                      
+
+var float						MatchScorePY;",
+2290,MpHUD,Kizoky,64,66,PARSED,bPlayersSorted,"
+
+var bool						bPlayersSorted;","
+
+var bool						bPlayersSorted;",
+2292,TeamHUD,STP,8,15,PARSED,OrderNames,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var() name					OrderNames[16];","
+
+
+                                                                                
+                                   
+                                                                                
+
+var() name					OrderNames[16];",
+2292,TeamHUD,STP,15,16,PARSED,NumOrders,"
+var() int					NumOrders;","
+var() int					NumOrders;",
+2292,TeamHUD,STP,16,18,PARSED,StartupTeamPrefix,"
+
+var localized string		StartupTeamPrefix;","
+
+var localized string		StartupTeamPrefix;",localized
+2292,TeamHUD,STP,18,19,PARSED,StartupTeamSuffix,"
+var localized string		StartupTeamSuffix;","
+var localized string		StartupTeamSuffix;",localized
+2292,TeamHUD,STP,19,20,PARSED,StartupTeamChange,"
+var localized string		StartupTeamChange;","
+var localized string		StartupTeamChange;",localized
+2292,TeamHUD,STP,20,22,PARSED,MatchScoreWindow,"
+
+var Texture					MatchScoreWindow[2];","
+
+var Texture					MatchScoreWindow[2];",
+2292,TeamHUD,STP,22,23,PARSED,MatchScoreWindowPW,"
+var float					MatchScoreWindowPW;","
+var float					MatchScoreWindowPW;",
+2292,TeamHUD,STP,23,24,PARSED,MatchScoreWindowPX,"		// width of team score window
+var	float					MatchScoreWindowPX;","		                              
+var	float					MatchScoreWindowPX;",
+2292,TeamHUD,STP,24,25,PARSED,MatchScorePX,"		// center of window, relative to center of screen (- for left, + for right)
+var float					MatchScorePX;","		                                                                            
+var float					MatchScorePX;",
+2292,TeamHUD,STP,25,26,PARSED,TeamIconPX,"			// center of score, relative to team score window width
+var float					TeamIconPX;","			                                                        
+var float					TeamIconPX;",
+2292,TeamHUD,STP,26,27,PARSED,TeamIconPY,"				// center of icon, relative to team score window width
+var float					TeamIconPY;","				                                                       
+var float					TeamIconPY;",
+2292,TeamHUD,STP,27,28,PARSED,TeamIconPW,"				// center of icon, relative to team score window height
+var float					TeamIconPW;","				                                                        
+var float					TeamIconPW;",
+2292,TeamHUD,STP,28,30,PARSED,TeamMirrorX,"				// width of team icon
+
+var const float				TeamMirrorX[2];","				                      
+
+var const float				TeamMirrorX[2];",const
+2292,TeamHUD,Kizoky,8,15,PARSED,OrderNames,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var() name					OrderNames[16];","
+
+
+                                                                               
+                                  
+                                                                               
+
+var() name					OrderNames[16];",
+2292,TeamHUD,Kizoky,15,16,PARSED,NumOrders,"
+var() int					NumOrders;","
+var() int					NumOrders;",
+2292,TeamHUD,Kizoky,16,18,PARSED,StartupTeamPrefix,"
+
+var localized string		StartupTeamPrefix;","
+
+var localized string		StartupTeamPrefix;",localized
+2292,TeamHUD,Kizoky,18,19,PARSED,StartupTeamSuffix,"
+var localized string		StartupTeamSuffix;","
+var localized string		StartupTeamSuffix;",localized
+2292,TeamHUD,Kizoky,19,20,PARSED,StartupTeamChange,"
+var localized string		StartupTeamChange;","
+var localized string		StartupTeamChange;",localized
+2292,TeamHUD,Kizoky,20,22,PARSED,MatchScoreWindow,"
+
+var Texture					MatchScoreWindow[2];","
+
+var Texture					MatchScoreWindow[2];",
+2292,TeamHUD,Kizoky,22,23,PARSED,MatchScoreWindowPW,"
+var float					MatchScoreWindowPW;","
+var float					MatchScoreWindowPW;",
+2292,TeamHUD,Kizoky,23,24,PARSED,MatchScoreWindowPX,"		// width of team score window
+var	float					MatchScoreWindowPX;","		                             
+var	float					MatchScoreWindowPX;",
+2292,TeamHUD,Kizoky,24,25,PARSED,MatchScorePX,"		// center of window, relative to center of screen (- for left, + for right)
+var float					MatchScorePX;","		                                                                           
+var float					MatchScorePX;",
+2292,TeamHUD,Kizoky,25,26,PARSED,TeamIconPX,"			// center of score, relative to team score window width
+var float					TeamIconPX;","			                                                       
+var float					TeamIconPX;",
+2292,TeamHUD,Kizoky,26,27,PARSED,TeamIconPY,"				// center of icon, relative to team score window width
+var float					TeamIconPY;","				                                                      
+var float					TeamIconPY;",
+2292,TeamHUD,Kizoky,27,28,PARSED,TeamIconPW,"				// center of icon, relative to team score window height
+var float					TeamIconPW;","				                                                       
+var float					TeamIconPW;",
+2292,TeamHUD,Kizoky,28,30,PARSED,TeamMirrorX,"				// width of team icon
+
+var const float				TeamMirrorX[2];","				                     
+
+var const float				TeamMirrorX[2];",const
+2293,xGrabBag,STP,1,3,PARSED,BagCheckTime,"
+
+var int BagCheckTime;","
+
+var int BagCheckTime;",
+2293,xGrabBag,STP,3,4,PARSED,ErrorCount,"	// Handles how often we test bag count
+var int ErrorCount;","	                                       
+var int ErrorCount;",
+2293,xGrabBag,Kizoky,1,3,PARSED,BagCheckTime,"
+
+var int BagCheckTime;","
+
+var int BagCheckTime;",
+2293,xGrabBag,Kizoky,3,4,PARSED,ErrorCount,"	// Handles how often we test bag count
+var int ErrorCount;","	                                      
+var int ErrorCount;",
+2294,GBHUD,STP,9,15,PARSED,RadarStar,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var Texture RadarStar;","
+
+
+                                                                                
+                                   
+                                                                                
+var Texture RadarStar;",
+2294,GBHUD,Kizoky,9,15,PARSED,RadarStar,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var Texture RadarStar;","
+
+
+                                                                               
+                                  
+                                                                               
+var Texture RadarStar;",
+2295,TimeMessage,STP,1,3,PARSED,TimeMessage,"
+
+var localized string TimeMessage[16];","
+
+var localized string TimeMessage[16];",localized
+2295,TimeMessage,STP,3,4,PARSED,TimeSound,"
+var Sound TimeSound[16];","
+var Sound TimeSound[16];",
+2295,TimeMessage,Kizoky,1,3,PARSED,TimeMessage,"
+
+var localized string TimeMessage[16];","
+
+var localized string TimeMessage[16];",localized
+2295,TimeMessage,Kizoky,3,4,PARSED,TimeSound,"
+var Sound TimeSound[16];","
+var Sound TimeSound[16];",
+2296,GBScoreboard,STP,7,10,PARSED,GBHints,"
+
+
+var localized string			GBHints[48];","
+
+
+var localized string			GBHints[48];",localized
+2296,GBScoreboard,STP,10,11,PARSED,GBHintMax,"
+var const int					GBHintMax;","
+var const int					GBHintMax;",const
+2296,GBScoreboard,Kizoky,7,10,PARSED,GBHints,"
+
+
+var localized string			GBHints[48];","
+
+
+var localized string			GBHints[48];",localized
+2296,GBScoreboard,Kizoky,10,11,PARSED,GBHintMax,"
+var const int					GBHintMax;","
+var const int					GBHintMax;",const
+2297,DMScoreboard,STP,7,10,PARSED,DMHints,"
+
+
+var localized string			DMHints[48];","
+
+
+var localized string			DMHints[48];",localized
+2297,DMScoreboard,STP,10,11,PARSED,DMHintMax,"
+var const int					DMHintMax;","
+var const int					DMHintMax;",const
+2297,DMScoreboard,Kizoky,7,10,PARSED,DMHints,"
+
+
+var localized string			DMHints[48];","
+
+
+var localized string			DMHints[48];",localized
+2297,DMScoreboard,Kizoky,10,11,PARSED,DMHintMax,"
+var const int					DMHintMax;","
+var const int					DMHintMax;",const
+2298,CTFScoreboard,STP,7,14,PARSED,FlagHolderIconPX,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var float						FlagHolderIconPX;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var float						FlagHolderIconPX;",
+2298,CTFScoreboard,STP,14,15,PARSED,FlagHolderIconPW,"	// Position of flag
+var float						FlagHolderIconPW;","	                    
+var float						FlagHolderIconPW;",
+2298,CTFScoreboard,STP,15,17,PARSED,CTFHints,"	// Width of flag
+
+var localized string			CTFHints[48];","	                 
+
+var localized string			CTFHints[48];",localized
+2298,CTFScoreboard,STP,17,18,PARSED,CTFHintMax,"
+var const int					CTFHintMax;","
+var const int					CTFHintMax;",const
+2298,CTFScoreboard,Kizoky,7,14,PARSED,FlagHolderIconPX,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var float						FlagHolderIconPX;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var float						FlagHolderIconPX;",
+2298,CTFScoreboard,Kizoky,14,15,PARSED,FlagHolderIconPW,"	// Position of flag
+var float						FlagHolderIconPW;","	                   
+var float						FlagHolderIconPW;",
+2298,CTFScoreboard,Kizoky,15,17,PARSED,CTFHints,"	// Width of flag
+
+var localized string			CTFHints[48];","	                
+
+var localized string			CTFHints[48];",localized
+2298,CTFScoreboard,Kizoky,17,18,PARSED,CTFHintMax,"
+var const int					CTFHintMax;","
+var const int					CTFHintMax;",const
+2299,TeamSwapMesh,STP,14,16,PARSED,bRed,"
+
+var() bool bRed;","
+
+var() bool bRed;",
+2299,TeamSwapMesh,Kizoky,14,16,PARSED,bRed,"
+
+var() bool bRed;","
+
+var() bool bRed;",
+2300,CTFHUD,STP,8,15,PARSED,FlagIcons,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var Texture						FlagIcons[4];","
+
+
+                                                                                
+                                   
+                                                                                
+
+var Texture						FlagIcons[4];",
+2300,CTFHUD,STP,15,16,PARSED,FlagIconPX,"
+var float						FlagIconPX;","
+var float						FlagIconPX;",
+2300,CTFHUD,STP,16,17,PARSED,FlagIconPY,"
+var float						FlagIconPY;","
+var float						FlagIconPY;",
+2300,CTFHUD,STP,17,18,PARSED,FlagIconPW,"
+var float						FlagIconPW;","
+var float						FlagIconPW;",
+2300,CTFHUD,Kizoky,8,15,PARSED,FlagIcons,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var Texture						FlagIcons[4];","
+
+
+                                                                               
+                                  
+                                                                               
+
+var Texture						FlagIcons[4];",
+2300,CTFHUD,Kizoky,15,16,PARSED,FlagIconPX,"
+var float						FlagIconPX;","
+var float						FlagIconPX;",
+2300,CTFHUD,Kizoky,16,17,PARSED,FlagIconPY,"
+var float						FlagIconPY;","
+var float						FlagIconPY;",
+2300,CTFHUD,Kizoky,17,18,PARSED,FlagIconPW,"
+var float						FlagIconPW;","
+var float						FlagIconPW;",
+2305,xDeathMessage,STP,10,12,PARSED,KilledString|SomeoneString,"
+
+var localized string KilledString, SomeoneString;","
+
+var localized string KilledString, SomeoneString;",localized
+2305,xDeathMessage,STP,12,13,PARSED,KillerMessageClass,"
+var class<LocalMessage>	KillerMessageClass;","
+var class<LocalMessage>	KillerMessageClass;",
+2305,xDeathMessage,STP,13,14,PARSED,VictimMessageClass,"
+var class<LocalMessage> VictimMessageClass;","
+var class<LocalMessage> VictimMessageClass;",
+2305,xDeathMessage,Kizoky,10,12,PARSED,KilledString|SomeoneString,"
+
+var localized string KilledString, SomeoneString;","
+
+var localized string KilledString, SomeoneString;",localized
+2305,xDeathMessage,Kizoky,12,13,PARSED,KillerMessageClass,"
+var class<LocalMessage>	KillerMessageClass;","
+var class<LocalMessage>	KillerMessageClass;",
+2305,xDeathMessage,Kizoky,13,14,PARSED,VictimMessageClass,"
+var class<LocalMessage> VictimMessageClass;","
+var class<LocalMessage> VictimMessageClass;",
+2306,xCTFGame,STP,1,3,PARSED,GameRedFlag,"
+
+var RedFlag GameRedFlag;","
+
+var RedFlag GameRedFlag;",
+2306,xCTFGame,STP,3,4,PARSED,GameBlueFlag,"
+var BlueFlag GameBlueFlag;","
+var BlueFlag GameBlueFlag;",
+2306,xCTFGame,Kizoky,1,3,PARSED,GameRedFlag,"
+
+var RedFlag GameRedFlag;","
+
+var RedFlag GameRedFlag;",
+2306,xCTFGame,Kizoky,3,4,PARSED,GameBlueFlag,"
+var BlueFlag GameBlueFlag;","
+var BlueFlag GameBlueFlag;",
+2312,KillerMessagePlus,STP,1,3,PARSED,YouKilled,"
+
+var localized string YouKilled;","
+
+var localized string YouKilled;",localized
+2312,KillerMessagePlus,STP,3,4,PARSED,YouKilledTrailer,"
+var localized string YouKilledTrailer;","
+var localized string YouKilledTrailer;",localized
+2312,KillerMessagePlus,Kizoky,1,3,PARSED,YouKilled,"
+
+var localized string YouKilled;","
+
+var localized string YouKilled;",localized
+2312,KillerMessagePlus,Kizoky,3,4,PARSED,YouKilledTrailer,"
+var localized string YouKilledTrailer;","
+var localized string YouKilledTrailer;",localized
+2349,MpGary,STP,9,11,PARSED,PercentOfBody,"
+
+var transient float PercentOfBody;","
+
+var transient float PercentOfBody;",transient
+2349,MpGary,Kizoky,9,11,PARSED,PercentOfBody,"
+
+var transient float PercentOfBody;","
+
+var transient float PercentOfBody;",transient
+2354,MutLowGrav,STP,1,3,PARSED,GravityZ,"
+
+var float GravityZ;","
+
+var float GravityZ;",
+2354,MutLowGrav,Kizoky,1,3,PARSED,GravityZ,"
+
+var float GravityZ;","
+
+var float GravityZ;",
+2384,ProtestSignAmmoInv,Kizoky,1,90,PARSED,SignHitBody,"
+
+/*
+var Sound BatonHit;
+
+///////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////
+function ProcessTraceHit(Weapon W, Actor Other, Vector HitLocation, Vector HitNormal, Vector X, Vector Y, Vector Z)
+{
+	local SmokeHitPuff smoke1;
+	local DirtClodsMachineGun dirt1;
+	local SparkHitMachineGun spark1;
+	local Rotator NewRot;
+	local vector mom;
+	local float UseDamage;
+
+	if ( Other == None )
+		return;
+
+	if(Pawn(Other) == None
+		&& PeoplePart(Other) == None)
+	{
+		// randomly orient the splat on the wall (rotate around the normal)
+		NewRot = Rotator(-HitNormal);
+		NewRot.Roll=(65536*FRand());
+
+		smoke1 = Spawn(class'Fx.SmokeHitPuffMelee',,,HitLocation, Rotator(HitNormal));
+		if(FRand()<0.3)
+		{
+			dirt1 = Spawn(class'Fx.DirtClodsMachineGun',,,HitLocation, Rotator(HitNormal));
+		}
+		if(FRand()<0.15)
+		{
+			spark1 = Spawn(class'Fx.SparkHitMachineGun',,,HitLocation, Rotator(HitNormal));
+		}
+	}
+
+
+	if ( (Other != self) && (Other != Owner) ) 
+	{
+		Instigator.PlaySound(BatonHit, SLOT_None, 1.0,,TransientSoundRadius,GetRandPitch());
+
+		if(Level.Game != None
+			&& Level.Game.bIsSinglePlayer)
+			UseDamage = DamageAmount;
+		else
+			UseDamage = DamageAmountMP;
+
+		if(!P2Weapon(W).bAltFiring)
+		{
+			if(FPSPawn(Other) == None
+				|| HurtingAttacker(FPSPawn(Other)))
+				Other.TakeDamage(UseDamage, Pawn(Owner), HitLocation, -MomentumHitMag*Y  + MomentumHitMag*vect(0, 0, 1.0)*(FRand() + 0.2), DamageTypeInflicted);
+		}
+		else
+		{
+			if(FPSPawn(Other) == None
+				|| HurtingAttacker(FPSPawn(Other)))
+			{
+				mom = VRand();
+				mom.z=0;
+				mom.x*=0.1;
+				mom.y*=0.1;
+
+				Other.TakeDamage(UseDamage, Pawn(Owner), HitLocation, -MomentumHitMag*Z + MomentumHitMag*mom, DamageTypeInflicted);
+			}
+		}
+	}
+}
+
+defaultproperties
+{
+//	BatonHit=Sound'WeaponSounds.foot_kickbody'
+	DamageAmount=10.000000
+//	MomentumHitMag=30000.000000
+	DamageTypeInflicted=Class'ProtestSignDamage'
+	AltDamageTypeInflicted=class'ProtestSignDamage'
+	AltDamageTypeInflictedSever=class'ProtestSignDamage'
+//	DamageAmountMP=25.000000
+	bInstantHit=True
+	Texture=Texture'P2R_Tex_D.Weapons.Protest_HUD'
+	ShovelStab=Sound'WeaponSounds.foot_kickbody'
+	ShovelHitWall=Sound'WeaponSounds.foot_kickwall'
+	ShovelHitBody=Sound'WeaponSounds.foot_kickhead'
+//	TransientSoundRadius=80.000000
+}
+
+*/
+
+var Sound SignHitBody;","
+
+  
+                   
+
+                                                                               
+                                                                               
+                                                                                                                   
+ 
+                           
+                                 
+                                 
+                      
+                  
+                       
+
+                     
+         
+
+                       
+                               
+  
+                                                                     
+                               
+                              
+
+                                                                                
+                 
+   
+                                                                                  
+   
+                  
+   
+                                                                                  
+   
+  
+
+
+                                            
+  
+                                                                                      
+
+                       
+                                 
+                            
+      
+                              
+
+                             
+   
+                            
+                                       
+                                                                                                                                                    
+   
+      
+   
+                            
+                                       
+    
+                  
+            
+               
+               
+
+                                                                                                                       
+    
+   
+  
+ 
+
+                 
+ 
+                                             
+                       
+                              
+                                             
+                                                
+                                                     
+                           
+                 
+                                               
+                                             
+                                                
+                                                
+                                 
+ 
+
+  
+
+var Sound SignHitBody;",
+2384,ProtestSignAmmoInv,Kizoky,90,91,PARSED,SignStab,"
+var Sound SignStab;","
+var Sound SignStab;",
+2384,ProtestSignAmmoInv,Kizoky,91,92,PARSED,SignHitWall,"
+var Sound SignHitWall;","
+var Sound SignHitWall;",
+2386,ProtestSignPickup,Kizoky,1,3,PARSED,SaveProtestSkin,"
+
+var travel Material SaveProtestSkin;","
+
+var travel Material SaveProtestSkin;",travel
+2387,CarExplodable_Taxi,Kizoky,1,6,PARSED,bCanHurtAgain,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var bool bCanHurtAgain;","
+
+                                                                               
+       
+                                                                               
+var bool bCanHurtAgain;",
+2387,CarExplodable_Taxi,Kizoky,6,7,PARSED,SmashingDamage,"		// Gets reset if he's hurt something recently
+var class<DamageType> SmashingDamage;","		                                             
+var class<DamageType> SmashingDamage;",
+2388,CarExplodable_CC,Kizoky,1,6,PARSED,bCanHurtAgain,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var bool bCanHurtAgain;","
+
+                                                                               
+       
+                                                                               
+var bool bCanHurtAgain;",
+2388,CarExplodable_CC,Kizoky,6,7,PARSED,SmashingDamage,"		// Gets reset if he's hurt something recently
+var class<DamageType> SmashingDamage;","		                                             
+var class<DamageType> SmashingDamage;",
+2395,CatGrenadePawn,Kizoky,9,14,PARSED,Grenade,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var xCatGrenadeProjectile Grenade;","
+
+                                                                               
+       
+                                                                               
+var xCatGrenadeProjectile Grenade;",
+2396,DogPawn,STP,8,13,PARSED,Barks,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var Sound Barks[3];","
+
+                                                                                
+        
+                                                                                
+var Sound Barks[3];",
+2396,DogPawn,STP,13,14,PARSED,MeanBark,"		// Barking sounds
+var Sound MeanBark;","		                  
+var Sound MeanBark;",
+2396,DogPawn,STP,14,15,PARSED,BitingSounds,"		// When he's really mad
+var Sound BitingSounds[2];","		                        
+var Sound BitingSounds[2];",
+2396,DogPawn,STP,15,16,PARSED,GrowlSounds,"  // when he's biting someone
+var Sound GrowlSounds[2];","                              
+var Sound GrowlSounds[2];",
+2396,DogPawn,STP,16,17,PARSED,PantSound,"   // just growling
+var Sound PantSound;","                    
+var Sound PantSound;",
+2396,DogPawn,STP,17,18,PARSED,WhimperSound,"    // panting
+var Sound WhimperSound;","               
+var Sound WhimperSound;",
+2396,DogPawn,STP,18,19,PARSED,HurtSounds," // whimpering to get your attention
+var Sound HurtSounds[2];","                                     
+var Sound HurtSounds[2];",
+2396,DogPawn,STP,19,20,PARSED,Sniff," // just got hurt
+var Sound Sniff;","                  
+var Sound Sniff;",
+2396,DogPawn,STP,20,22,PARSED,PounceSpeed,"        // sniffing
+
+var float PounceSpeed;","                    
+
+var float PounceSpeed;",
+2396,DogPawn,Kizoky,9,14,PARSED,Barks,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var Sound Barks[3];","
+
+                                                                               
+       
+                                                                               
+var Sound Barks[3];",
+2396,DogPawn,Kizoky,14,15,PARSED,MeanBark,"		// Barking sounds
+var Sound MeanBark;","		                 
+var Sound MeanBark;",
+2396,DogPawn,Kizoky,15,16,PARSED,BitingSounds,"		// When he's really mad
+var Sound BitingSounds[2];","		                       
+var Sound BitingSounds[2];",
+2396,DogPawn,Kizoky,16,17,PARSED,GrowlSounds,"  // when he's biting someone
+var Sound GrowlSounds[2];","                             
+var Sound GrowlSounds[2];",
+2396,DogPawn,Kizoky,17,18,PARSED,PantSound,"   // just growling
+var Sound PantSound;","                   
+var Sound PantSound;",
+2396,DogPawn,Kizoky,18,19,PARSED,WhimperSound,"    // panting
+var Sound WhimperSound;","              
+var Sound WhimperSound;",
+2396,DogPawn,Kizoky,19,20,PARSED,HurtSounds," // whimpering to get your attention
+var Sound HurtSounds[2];","                                    
+var Sound HurtSounds[2];",
+2396,DogPawn,Kizoky,20,21,PARSED,Sniff," // just got hurt
+var Sound Sniff;","                 
+var Sound Sniff;",
+2396,DogPawn,Kizoky,21,23,PARSED,PounceSpeed,"        // sniffing
+
+var float PounceSpeed;","                   
+
+var float PounceSpeed;",
+2396,DogPawn,Kizoky,29,34,PARSED,CatchProjFreq,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var (PawnAttributes) float CatchProjFreq;","
+
+                                                                               
+       
+                                                                               
+var (PawnAttributes) float CatchProjFreq;",
+2396,DogPawn,Kizoky,34,35,PARSED,bNoDismemberment,"		// How often they'll catch a projectile thrown at them
+var (PawnAttributes) bool bNoDismemberment;","		                                                      
+var (PawnAttributes) bool bNoDismemberment;",
+2396,DogPawn,Kizoky,35,37,PARSED,PartClass,"		// Prevent slicing in half
+
+var class<AnimalPart> PartClass;","		                          
+
+var class<AnimalPart> PartClass;",
+2396,DogPawn,Kizoky,37,38,PARSED,CutPartSound,"
+var Sound CutPartSound;","
+var Sound CutPartSound;",
+2396,DogPawn,Kizoky,38,39,PARSED,PartMomMag,"
+var float PartMomMag;","
+var float PartMomMag;",
+2397,AWDogController,Kizoky,6,11,PARSED,CaughtProjectilePickupClass,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var class<Pickup> CaughtProjectilePickupClass;","
+
+                                                                               
+       
+                                                                               
+var class<Pickup> CaughtProjectilePickupClass;",
+2399,ElephantPawn,STP,8,14,PARSED,StoppedRotationRate,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+
+var Rotator StoppedRotationRate;","
+
+                                                                                
+        
+                                                                                
+
+var Rotator StoppedRotationRate;",
+2399,ElephantPawn,STP,14,15,PARSED,NormalRotationRate,"	// stopped rotating
+var Rotator NormalRotationRate;","	                    
+var Rotator NormalRotationRate;",
+2399,ElephantPawn,STP,15,16,PARSED,FastRotationRate,"	// how slowly he normaly turns
+var Rotator FastRotationRate;","	                               
+var Rotator FastRotationRate;",
+2399,ElephantPawn,STP,16,17,PARSED,Trumpet," // how quickly he turns when attacking
+var Sound Trumpet;","                                        
+var Sound Trumpet;",
+2399,ElephantPawn,STP,17,18,PARSED,MyDamage,"
+var class<DamageType> MyDamage;","
+var class<DamageType> MyDamage;",
+2399,ElephantPawn,Kizoky,8,14,PARSED,StoppedRotationRate,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+
+var Rotator StoppedRotationRate;","
+
+                                                                               
+       
+                                                                               
+
+var Rotator StoppedRotationRate;",
+2399,ElephantPawn,Kizoky,14,15,PARSED,NormalRotationRate,"	// stopped rotating
+var Rotator NormalRotationRate;","	                   
+var Rotator NormalRotationRate;",
+2399,ElephantPawn,Kizoky,15,16,PARSED,FastRotationRate,"	// how slowly he normaly turns
+var Rotator FastRotationRate;","	                              
+var Rotator FastRotationRate;",
+2399,ElephantPawn,Kizoky,16,17,PARSED,Trumpet," // how quickly he turns when attacking
+var Sound Trumpet;","                                       
+var Sound Trumpet;",
+2399,ElephantPawn,Kizoky,17,18,PARSED,MyDamage,"
+var class<DamageType> MyDamage;","
+var class<DamageType> MyDamage;",
+2400,CowPawn,STP,8,14,PARSED,StoppedRotationRate,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+
+var Rotator StoppedRotationRate;","
+
+                                                                                
+        
+                                                                                
+
+var Rotator StoppedRotationRate;",
+2400,CowPawn,STP,14,15,PARSED,NormalRotationRate,"	// stopped rotating
+var Rotator NormalRotationRate;","	                    
+var Rotator NormalRotationRate;",
+2400,CowPawn,STP,15,16,PARSED,FastRotationRate,"	// how slowly he normaly turns
+var Rotator FastRotationRate;","	                               
+var Rotator FastRotationRate;",
+2400,CowPawn,Kizoky,9,15,PARSED,StoppedRotationRate,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+
+var Rotator StoppedRotationRate;","
+
+                                                                               
+       
+                                                                               
+
+var Rotator StoppedRotationRate;",
+2400,CowPawn,Kizoky,15,16,PARSED,NormalRotationRate,"	// stopped rotating
+var Rotator NormalRotationRate;","	                   
+var Rotator NormalRotationRate;",
+2400,CowPawn,Kizoky,16,17,PARSED,FastRotationRate,"	// how slowly he normaly turns
+var Rotator FastRotationRate;","	                              
+var Rotator FastRotationRate;",
+2403,PostalDudeNPC,Kizoky,5,7,PARSED,PostInjuryHeadSkin,"
+
+var() Material PostInjuryHeadSkin;","
+
+var() Material PostInjuryHeadSkin;",
+2428,xATFRUSVendingMachine,Kizoky,6,8,PARSED,DLCMondayItemList,"
+
+var array<Item> DLCMondayItemList;","
+
+var array<Item> DLCMondayItemList;",
+2428,xATFRUSVendingMachine,Kizoky,8,9,PARSED,DLCTuesdayItemList,"
+var array<Item> DLCTuesdayItemList;","
+var array<Item> DLCTuesdayItemList;",
+2428,xATFRUSVendingMachine,Kizoky,9,10,PARSED,DLCWednesdayItemList,"
+var array<Item> DLCWednesdayItemList;","
+var array<Item> DLCWednesdayItemList;",
+2428,xATFRUSVendingMachine,Kizoky,10,11,PARSED,DLCThursdayItemList,"
+var array<Item> DLCThursdayItemList;","
+var array<Item> DLCThursdayItemList;",
+2428,xATFRUSVendingMachine,Kizoky,11,12,PARSED,DLCFridayItemList,"
+var array<Item> DLCFridayItemList;","
+var array<Item> DLCFridayItemList;",
+2429,P2EInteraction,Kizoky,39,43,PARSED,bAutoRemoveAfterLevelChange,"
+
+// Steven:	Modder option to auto remove this interaction after a
+//		level change. Needed by some such as 1409XLGame.ZPHUD
+var bool	bAutoRemoveAfterLevelChange;","
+
+                                                                
+                                                         
+var bool	bAutoRemoveAfterLevelChange;",
+2429,P2EInteraction,Kizoky,43,46,PARSED,SongHandle,"
+	
+/** Integer reference to the current song playing in this Interaction */
+var transient int SongHandle;","
+	
+                                                                        
+var transient int SongHandle;",transient
+2429,P2EInteraction,Kizoky,46,49,PARSED,ButtonTexture,"
+
+/** Button texture to use */
+var texture ButtonTexture;","
+
+                            
+var texture ButtonTexture;",
+2429,P2EInteraction,Kizoky,49,51,PARSED,Buttons,"
+/** List of buttons */
+var array<ButtonInfo> Buttons;","
+                      
+var array<ButtonInfo> Buttons;",
+2429,P2EInteraction,Kizoky,51,54,PARSED,CursorTexture,"
+
+/** Cursor texture to draw for the player to use to select stuff */
+var texture CursorTexture;","
+
+                                                                   
+var texture CursorTexture;",
+2429,P2EInteraction,Kizoky,54,56,PARSED,CursorDrawScale,"
+/** Draw scale for the player's cursor on the screen */
+var vector CursorDrawScale;","
+                                                       
+var vector CursorDrawScale;",
+2429,P2EInteraction,Kizoky,56,59,PARSED,PlayerOwner,"
+
+// Quick reference to the P2 version of PlayerController.
+var P2Player 	PlayerOwner;","
+
+                                                         
+var P2Player 	PlayerOwner;",
+2429,P2EInteraction,Kizoky,59,62,PARSED,CurrentURL,"
+
+// Steven: Needed for detecting level changes and resolution changes.
+var private string CurrentURL;","
+
+                                                                     
+var private string CurrentURL;",private
+2429,P2EInteraction,Kizoky,62,63,PARSED,CurrentResolution,"
+var private vector CurrentResolution;","
+var private vector CurrentResolution;",private
+2429,P2EInteraction,Kizoky,63,67,PARSED,_P2EUtils,"
+
+// Steven: Quick access to P2EUtils. Use GetP2EUtils() in case the reference to
+// P2EUtils ever gets broken in some way.
+var private P2EUtils	_P2EUtils;","
+
+                                                                               
+                                         
+var private P2EUtils	_P2EUtils;",private

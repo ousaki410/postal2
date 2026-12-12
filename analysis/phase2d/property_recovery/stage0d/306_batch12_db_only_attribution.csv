@@ -1,0 +1,7 @@
+class_id,class_name,property_name,db_class_parent,attribution,evidence,in_own_stp_raw,in_own_kizoky_raw
+1849,P2WeaponSelector,InvGroup,P2EInteraction,UNRESOLVED_INHERITANCE_HYPOTHESIS,struct SInvGroupInfo Kizoky ref/v1407-kizoky/GameTypes/Classes/P2WeaponSelector.uc:16 (var int	InvGroup;),False,True
+1849,P2WeaponSelector,WList,P2EInteraction,UNRESOLVED_INHERITANCE_HYPOTHESIS,struct SInvGroupInfo Kizoky ref/v1407-kizoky/GameTypes/Classes/P2WeaponSelector.uc:19 (var array< Weapon > WList;),False,True
+1850,P2InventorySelector,ColIndex,P2EInteraction,UNRESOLVED_INHERITANCE_HYPOTHESIS,struct DisplayItem Kizoky ref/v1407-kizoky/GameTypes/Classes/P2InventorySelector.uc:19 (var int ColIndex;),False,True
+1850,P2InventorySelector,Inv,P2EInteraction,UNRESOLVED_INHERITANCE_HYPOTHESIS,struct DisplayItem Kizoky ref/v1407-kizoky/GameTypes/Classes/P2InventorySelector.uc:17 (var Inventory Inv;),False,True
+1850,P2InventorySelector,RowIndex,P2EInteraction,UNRESOLVED_INHERITANCE_HYPOTHESIS,struct DisplayItem Kizoky ref/v1407-kizoky/GameTypes/Classes/P2InventorySelector.uc:18 (var int RowIndex;),False,True
+1850,P2InventorySelector,SortOrder,P2EInteraction,UNRESOLVED_INHERITANCE_HYPOTHESIS,struct DisplayItem Kizoky ref/v1407-kizoky/GameTypes/Classes/P2InventorySelector.uc:20 (var int SortOrder;),False,True

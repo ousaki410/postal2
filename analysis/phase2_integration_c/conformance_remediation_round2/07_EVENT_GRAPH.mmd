@@ -1,0 +1,24 @@
+%% Event graph generated mechanically from remediated canonical graph (05_REMEDIATED_CANONICAL_GRAPH_EDGES.csv).
+%% Only retained CONFIRMED edges are shown; excluded/downgraded edges omitted.
+%% Node IDs are namespace-suffixed; edge labels are edge_type / certainty / temporal.
+flowchart LR
+
+    FUN_CONTROLLER_POSSESS["Controller.Possess"]
+    FUN_GAMEINFO_POSTLOGIN["GameInfo.PostLogin"]
+    FUN_GAMEINFO_RESTARTPLAYER["GameInfo.RestartPlayer"]
+    FUN_GAMEINFO_STARTMATCH["GameInfo.StartMatch"]
+    FUN_PAWN_POSSESSEDBY["Pawn.PossessedBy"]
+    FUN_TELEPAD_SAVENEARBYPAWNS["Telepad.SaveNearbyPawns"]
+    FUN_TELEPAD_TOUCH["Telepad.Touch"]
+
+    FUN_GAMEINFO_POSTLOGIN -->|"DIRECT_CALL / CONFIRMED / PARTIAL"| FUN_GAMEINFO_RESTARTPLAYER
+    FUN_GAMEINFO_STARTMATCH -->|"DIRECT_CALL / CONFIRMED / PARTIAL"| FUN_GAMEINFO_RESTARTPLAYER
+    FUN_CONTROLLER_POSSESS -->|"DIRECT_CALL / CONFIRMED / CONFIRMED"| FUN_PAWN_POSSESSEDBY
+    FUN_TELEPAD_TOUCH -->|"DIRECT_CALL / CONFIRMED / CONFIRMED"| FUN_TELEPAD_SAVENEARBYPAWNS
+
+    classDef confirmed fill:#d4edda,stroke:#28a745,color:#000;
+    classDef partial fill:#fff3cd,stroke:#ffc107,color:#000;
+    classDef inferred fill:#e2e3ff,stroke:#6c63ff,color:#000,stroke-dasharray: 5 5;
+    classDef unresolved fill:#f8d7da,stroke:#dc3545,color:#000,stroke-dasharray: 3 3;
+
+    class FUN_CONTROLLER_POSSESS,FUN_GAMEINFO_POSTLOGIN,FUN_GAMEINFO_RESTARTPLAYER,FUN_GAMEINFO_STARTMATCH,FUN_PAWN_POSSESSEDBY,FUN_TELEPAD_SAVENEARBYPAWNS,FUN_TELEPAD_TOUCH confirmed;

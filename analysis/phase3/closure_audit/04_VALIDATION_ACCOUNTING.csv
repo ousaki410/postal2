@@ -1,0 +1,17 @@
+accounting_id,scope,metric,claimed_value,claimed_source,actual_value,delta,status,detail
+V01,PLANNING,Planning validation checks,23,PHASE3_PLANNING_VALIDATION.csv,23,0,PASS,23/23 PASS; manifest 8/8 verifies.
+V02,WP01,WP01 validation checks,28,FINAL_PROGRESS_REPORT.md line 56,23,-5,FAIL,Actual 23/23 PASS.
+V03,WP01,WP01 validation checks (alternate claim),6,FINAL_PROGRESS_REPORT.md 3.2/Appendix C,23,17,FAIL,The report claims both 28/28 and 6/6 for the same deliverable; actual is 23/23.
+V04,WP01,WP01 validation checks (Appendix A 9.1),23,FINAL_PROGRESS_REPORT.md 9.1; summary §2,23,0,PASS,Correct in the FINAL Appendix and the summary; the 28/28 and 6/6 claims elsewhere are stale.
+V05,WP02,WP02 validation checks,22,FINAL_PROGRESS_REPORT.md 2.2,22,0,PASS,Actual 22/22 PASS.
+V06,WP02,WP02 pass/fail result,21,summary §1/§3/§11: 22 PASS + 1 FAIL / 21/22,22,1,FAIL,Actual 22/22 PASS; there is no FAIL row in the CSV. Summary §1 also says 'all PASS' while declaring an overall FAIL.
+V07,GLOBAL,Global integrity checks,9,FINAL_PROGRESS_REPORT.md 3.2,9,0,PASS,9/9 PASS.
+V08,TOTAL,Total validation checks,22,FINAL_PROGRESS_REPORT.md line 30,77,55,FAIL,22 is only WP02. Full count is 23 planning + 23 WP01 + 22 WP02 + 9 global = 77.
+V09,TOTAL,Core validation checks (WP01+WP02+global),37,FINAL_PROGRESS_REPORT.md Appendix C,54,17,FAIL,Actual 23 + 22 + 9 = 54; the 37 uses a stale WP01 count of 6.
+V10,TOTAL,Work-package validation checks (WP01+WP02),45,derived,45,0,PASS,"23 + 22 = 45, all PASS."
+V12,WP01,P3-WP01-V01 result,FAIL (8/9),PHASE3_VERIFICATION_SUMMARY.md section 1,9,0,FALSE_FAIL,"The summary's explanation attributes the non-PASS to P3-WP01-V01; the actual CSV says PASS, 9/9 present."
+V13,WP02,P3-WP02-V01 result,FAIL (8/9),PHASE3_VERIFICATION_SUMMARY.md section 3,8,0,FALSE_FAIL,"The summary table says FAIL (8/9); the actual CSV says PASS, 8/8 present."
+V14,WP02,P3-WP02-V21 manifest-scope,9,09_P3_WP02_VALIDATION.csv,10,+1,CHECK_SCOPE_GAP,The manifest has 10 entries (including the report); V21 reports 9/9 and does not cover the report entry.
+V15,WP02,P3-WP02-V20 matrix-reference check,0,09_P3_WP02_VALIDATION.csv,0,0,WEAK_PASS,The check reports 0 cited / 0 dangling; it is vacuous.
+V16,TOTAL,All recorded validation checks,77,actual files,77,0,PASS,"77/77 PASS across planning, WP01, WP02 and global integrity; the validation layer itself passes, but it does not validate the inconsistent reports/registers."
+V17,WP02,WP02 report validation-count description,20,P3_WP02 report section 10 / deliverables table,22,2,FAIL,"The WP02 report's deliverables table says 20 checks; the actual CSV has 22, all PASS."

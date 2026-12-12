@@ -1,0 +1,39 @@
+check_id,check_description,method,result,evidence,reason_or_skip_condition
+V01,Binary identity: SHA-256 matches reported value,sha256sum postal2-bin,PASS,324c3916be1a7f315b830b9c88cac65ef7a326de7012d4b8586f58f17294bb29,n/a
+V02,Binary identity: BuildID matches reported value,readelf -n | grep Build ID,PASS,ec7371ec7e7f2612669d1d1df3afcf4c3e9fa870,n/a
+V03,Binary identity: file size matches reported value,stat -c %s,PASS,54057265 bytes,n/a
+V04,Binary identity: ELF 32-bit i386 not stripped,file/readelf,PASS,ELF 32-bit LSB, Intel 80386, not stripped,n/a
+V05,Database hash unchanged before/after,sha256sum database/postal2_reverse.sqlite3,PASS,a2180db58a2725acff3f73e60c90df1f9506fd822764adc5be579985bda55bb3,n/a
+V06,Prior study gameinfo_postinit_lifecycle byte-identical,combined sha256 of directory files,PASS,ec628e1965e66051b6f289c3a125e088e8f166a371649cbdd90ef1fafd6a695f,n/a
+V07,Prior study gameinfo_runtime_resolution_boundary byte-identical,combined sha256 of directory files,PASS,add7f0972ff99f0e76db11d620bcadc293e8f3242a2af87a67fb97c4f19f2182,n/a
+V08,Prior study gameinfo_registry_dlc_reconciliation byte-identical,combined sha256 of directory files,PASS,3d8e77e3084d2c35e5c80c2d375cfae52aaa959d3b771a68f2ea85d63a417f2a,n/a
+V09,Prior study native_actor_lifecycle_defaultgametype_closure byte-identical,combined sha256 of directory files,PASS,783317c2d2717ab26102ba9d73cb7c679dfb2757d6c0aab2c1784d3d1e5fcc27,n/a
+V10,ULevel::SpawnActor symbol at 0x81f20a0,vtable +0xb4 = 0x81f20a0,PASS,0x8482928 vtable; slot +0xb4 = 0x81f20a0;n/a
+V11,Level.Game field at ALevelInfo +0x410,gdb ptype + objdump mov [ebx+0x410],PASS,0x81dd156 mov [ebx+0x410],eax;n/a
+V12,DefaultGameType FString at +0x404; Count at +0x408,gdb ptype ALevelInfo; Engine.u line 43460,PASS,+0x404 DefaultGameType; +0x408 Count member (not GameCount),n/a
+V13,SpawnActor dispatches PreBeginPlay/BeginPlay/PostBeginPlay/SetInitialState,objdump 0x81f2632/0x81f2673/0x81f27ad/0x81f27f9,PASS,ProcessEvent calls with FName globals;n/a
+V14,GameInfo lifecycle precedes Level.Game assignment,control-flow 0x81f2xxx before 0x81dd156,PASS,SpawnActor lifecycle before mov [ebx+0x410],n/a
+V15,Level.Game assignment precedes eventInitGame,control-flow 0x81dd156 before 0x81db8aa,PASS,0x81dd156 then 0x81db8aa same path,n/a
+V16,GRI created in GameInfo.PreBeginPlay (before Level.Game + InitGame),PreBeginPlay.uc line 13 __NFUN_278__(GameReplicationInfoClass),PASS,GRI spawned in PreBeginPlay;n/a
+V17,AddMutator (BaseMutator) built in GameInfo.InitGame (after PreBeginPlay),InitGame.uc line 24 AddMutator(MutatorClass),PASS,BaseMutator chain built in InitGame;n/a
+V18,Actor.PreBeginPlay reads Level.Game.BaseMutator.CheckRelevance(self),Actor.PreBeginPlay.uc line 12,PASS,Level.Game.BaseMutator dependency confirmed;n/a
+V19,PlayerController spawned in GameInfo.Login,Login.uc line 68 __NFUN_278__(PlayerControllerClass),PASS,PlayerController spawn in Login;n/a
+V20,Login assigns GRI to PlayerController,Login.uc line 77 NewPlayer.GameReplicationInfo = GameReplicationInfo,PASS,GRI assignment confirmed;n/a
+V21,PostLogin dispatched via ENGINE_PostLogin 0x86372b0 at 0x81f2f44,objdump SpawnPlayActor 0x81f2f44 FName load,PASS,SpawnPlayActor dispatches PostLogin;n/a
+V22,Pawn spawned in GameInfo.RestartPlayer,RestartPlayer.uc line 42 __NFUN_278__(PawnClass),PASS,Pawn spawn in RestartPlayer;n/a
+V23,Pawn possessed in RestartPlayer,RestartPlayer.uc line 60 aPlayer.Possess(aPlayer.Pawn),PASS,Possession confirmed;n/a
+V24,AddDefaultInventory reads BaseMutator.GetDefaultWeapon,AddDefaultInventory.uc line 13,PASS,BaseMutator dependency confirmed;n/a
+V25,Level-wide fallback loop 0x81dc34f guarded by Level.Game == NULL,objdump je 0x81db86f→0x81dc333,PASS,loop only when Level.Game NULL;n/a
+V26,Fallback loop dispatches PreBeginPlay…SetInitialState with bScriptInitialized filter,objdump 0x81dc37d/0x81dc3e4/0x81dc530/0x81dc5d5/0x81dc63c + [esi+0x242]&1,PASS,five events + bScriptInitialized gate;n/a
+V27,ResolveName ini: prefix + ResolveName 0x8159c00 + GetString 0x8125a30,objdump 0x8159c00 / 0x8125a30 / config strings,PASS,ini: resolution mechanism confirmed;n/a
+V28,Exact ResolveName section/key split fully annotated,disassembly 0x8159da0-0x8159ec5,SKIP,partial annotation only (dot branch at 0x8462cda),precise delimiter parsing and config precedence not fully resolved
+V29,CDO DefaultGameType serialized default directly observed,no defaultproperties block; property_defaults empty; CDO not parsed,SKIP,CDO binary parsing not performed/limited; no defaultproperties block,CDO default value unresolved
+V30,Map-authored DefaultGameType at serialization level proven,109-map string scan only,SKIP,string absence ≠ serialization-level proof; no package/property parsing tooling authorized,limited search only
+V31,DefaultGameType population mechanism found,searched LoadMap/SpawnActor/constructor,SKIP,no native write site to +0x404; no script assignments,population mechanism unresolved
+V32,xDeathMatch/xTeamGame v5100 bodies available,ref source only,SKIP,v5100 decompiled bodies absent; historical corroboration only,not authorized to produce bodies
+V33,PRI creation timing vs GRI traced,PRI spawn call sites not found,SKIP,PlayerReplicationInfo creation path not established in available evidence,GRI→PRI dependency unresolved
+V34,Exactly 14 deliverables in target directory,ls target directory count,PASS,14 files (13 deliverables + manifest),n/a
+V35,CSV headers match §12 exactly,header comparison vs task_prompt.md §12,PASS,all 13 CSV headers exact,n/a
+V36,Manifest verifies with sha256sum -c,sha256sum -c 13_sha256_manifest.sha256,PASS,all 13 preceding files verified,n/a
+V37,No scratch files in project tree,target directory contains only 14 authorized files,PASS,no extra files,n/a
+V38,Batch 09 not started / Phase 3 not authorized / 733 identities untouched,process confirmation,PASS,n/a,n/a

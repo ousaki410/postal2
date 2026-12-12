@@ -1,0 +1,337 @@
+{
+  "phase": "2E-1",
+  "generated": "deterministic (no timestamp)",
+  "source_sets": {
+    "v5100_Linux": "database/postal2_reverse.sqlite3 (primary)",
+    "v1407-stp": "ref/v1407-stp (comparison)",
+    "v1407-kizoky": "ref/v1407-kizoky (comparison)"
+  },
+  "totals": {
+    "db_classes": 2777,
+    "db_functions": 18965,
+    "db_states": 1404,
+    "npc_ai_classes": 374,
+    "npc_ai_controllers": 129,
+    "npc_ai_pawns": 245,
+    "npc_ai_functions": 8628,
+    "npc_ai_state_scoped_functions": 4364,
+    "npc_ai_states": 859,
+    "npc_ai_states_ref_confirmed": 630,
+    "npc_ai_states_not_in_ref": 49,
+    "npc_ai_states_no_ref": 180
+  },
+  "function_types": {
+    "function": 8204,
+    "event": 424
+  },
+  "native_status": {
+    "script": 8586,
+    "native": 42
+  },
+  "body_status": {
+    "has_body": 8619,
+    "placeholder": 9
+  },
+  "domain_hits": {
+    "lifecycle": 802,
+    "perception": 952,
+    "relationships": 876,
+    "damage_death": 943,
+    "combat": 2679,
+    "state_machine": 1479,
+    "movement": 1335
+  },
+  "classes_per_package": {
+    "PLPawns": 118,
+    "AWPawns": 49,
+    "AIPack": 39,
+    "BasePeople": 35,
+    "People": 31,
+    "MultiStuff": 30,
+    "Postal2Holidays": 21,
+    "Engine": 10,
+    "Postal2Game": 7,
+    "PLGame": 7,
+    "AWPStuff": 6,
+    "(name_conflict)_PLGame": 5,
+    "FPSGame": 5,
+    "GameTypes": 4,
+    "MultiBase": 4,
+    "PLBase": 2,
+    "Postal2Extras": 1
+  },
+  "functions_per_package": {
+    "Postal2Game": 2885,
+    "AIPack": 1466,
+    "PLPawns": 1227,
+    "AWPawns": 610,
+    "Engine": 552,
+    "People": 397,
+    "Postal2Holidays": 380,
+    "BasePeople": 327,
+    "MultiBase": 244,
+    "FPSGame": 154,
+    "GameTypes": 128,
+    "PLGame": 87,
+    "(name_conflict)_PLGame": 70,
+    "MultiStuff": 40,
+    "Postal2Extras": 38,
+    "AWPStuff": 23
+  },
+  "top_controllers_by_function_count": [
+    [
+      "PersonController",
+      "Postal2Game",
+      1622
+    ],
+    [
+      "P2Player",
+      "Postal2Game",
+      626
+    ],
+    [
+      "PoliceController",
+      "AIPack",
+      318
+    ],
+    [
+      "PlayerController",
+      "Engine",
+      276
+    ],
+    [
+      "BystanderController",
+      "AIPack",
+      262
+    ],
+    [
+      "DogController",
+      "AIPack",
+      221
+    ],
+    [
+      "Bot",
+      "MultiBase",
+      189
+    ],
+    [
+      "AWZombieController",
+      "AWPawns",
+      171
+    ],
+    [
+      "CatController",
+      "AIPack",
+      168
+    ],
+    [
+      "LambController",
+      "Postal2Game",
+      167
+    ],
+    [
+      "EasterBunnyController",
+      "Postal2Holidays",
+      159
+    ],
+    [
+      "SlimBitchController",
+      "PLPawns",
+      128
+    ],
+    [
+      "AWCatController",
+      "People",
+      116
+    ],
+    [
+      "CashierController",
+      "AIPack",
+      109
+    ],
+    [
+      "Controller",
+      "Engine",
+      103
+    ],
+    [
+      "MonsterBitchController",
+      "PLPawns",
+      99
+    ],
+    [
+      "DudePlayer",
+      "GameTypes",
+      87
+    ],
+    [
+      "MuggerController",
+      "AIPack",
+      81
+    ],
+    [
+      "ObeseBitchController",
+      "PLPawns",
+      80
+    ],
+    [
+      "AWMilitaryController",
+      "AWPawns",
+      79
+    ],
+    [
+      "VendACureController",
+      "PLPawns",
+      75
+    ],
+    [
+      "PartnerController",
+      "PLPawns",
+      73
+    ],
+    [
+      "ZackWardController",
+      "PLPawns",
+      59
+    ],
+    [
+      "AWCowBossController",
+      "AWPawns",
+      58
+    ],
+    [
+      "RaptorController",
+      "PLPawns",
+      54
+    ]
+  ],
+  "top_pawns_by_function_count": [
+    [
+      "P2MoCapPawn",
+      "Postal2Game",
+      245
+    ],
+    [
+      "Pawn",
+      "Engine",
+      134
+    ],
+    [
+      "P2Pawn",
+      "Postal2Game",
+      125
+    ],
+    [
+      "MonsterBitch",
+      "PLPawns",
+      111
+    ],
+    [
+      "AWZombie",
+      "BasePeople",
+      111
+    ],
+    [
+      "CatPawn",
+      "People",
+      75
+    ],
+    [
+      "AnimalPawn",
+      "Postal2Game",
+      74
+    ],
+    [
+      "AWPerson",
+      "BasePeople",
+      72
+    ],
+    [
+      "FPSPawn",
+      "FPSGame",
+      66
+    ],
+    [
+      "AWCowPawn",
+      "AWPawns",
+      63
+    ],
+    [
+      "PersonPawn",
+      "BasePeople",
+      61
+    ],
+    [
+      "DogPawn",
+      "People",
+      61
+    ],
+    [
+      "RaptorPawn",
+      "PLPawns",
+      59
+    ],
+    [
+      "AWCowBossPawn",
+      "AWPawns",
+      53
+    ],
+    [
+      "ObeseBitch",
+      "PLPawns",
+      40
+    ],
+    [
+      "SkeletonBase",
+      "Postal2Holidays",
+      39
+    ],
+    [
+      "ElephantPawn",
+      "People",
+      37
+    ],
+    [
+      "PLMikeJ",
+      "PLPawns",
+      36
+    ],
+    [
+      "AWDude",
+      "BasePeople",
+      36
+    ],
+    [
+      "CowPawn",
+      "People",
+      35
+    ],
+    [
+      "VendACurePawn",
+      "PLPawns",
+      33
+    ],
+    [
+      "BigMcWillis",
+      "PLPawns",
+      31
+    ],
+    [
+      "EasterBunny",
+      "Postal2Holidays",
+      27
+    ],
+    [
+      "SlimBitch",
+      "PLPawns",
+      22
+    ],
+    [
+      "Dude",
+      "BasePeople",
+      20
+    ]
+  ],
+  "reference_sources_indexed": 2331,
+  "evidence_records": 1075
+}

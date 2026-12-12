@@ -1,0 +1,8 @@
+# Stage 0D-2A — Batch 01 Classification Closure Manifest
+# Date: 2026-11-24
+# Scope: 215 DB-only property attributions fully verified
+
+41d01f6025fc6004588d683c2f1a4b8a74c3cd9e3356a6f0ad191931b8ea07c3  47_batch01_classification_row_audit.csv
+2de0a9f019ebaf3d5e12a49de8a5eef28f288de79429258df065228e4c0b5481  48_batch01_struct_member_inventory.csv
+f89d1bab529d95bb4d0665fb8d3f095e860b409cb65df3435b4034f4179ba976  49_batch01_classification_closure_report.md
+7a9accb22c55427e4942ae23c2b408f231f4d46344cd9e27720f1638b6fe0c3d  50_batch01_classification_closure_validation.csv

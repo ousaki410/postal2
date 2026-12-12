@@ -1,0 +1,24 @@
+check_id,validation_check,expected_result,actual_result,status,evidence_command,notes
+P3V-001,Planning deliverables present,8/8 present,8/8 present,PASS,ls analysis/phase3/planning,All required planning files present after validation CSV creation.
+P3V-002,CSV parser validity,4/4 parse,4/4 parse,PASS,python3 csv.reader,RFC 4180-compatible parse succeeded.
+P3V-003,Unique CSV headers,No duplicate header names,All unique,PASS,python3 csv header check,
+P3V-004,Consistent CSV row widths,All rows match header width,All match,PASS,python3 csv width check,
+P3V-005,Unique planning identifiers,22 questions; 22 matrix rows; unique deps/inventory,q=22; m=22; d=6; inv=37,PASS,python3 id uniqueness check,
+P3V-006,22-question aggregate preserved,"A=7,B=4,C-only=3,2G=8; total=22","A=7,B=4,C-only=3,2G=8; total=22",PASS,python3 csv count,
+P3V-007,Priority distribution,"P0=4,P1=6,P2=12,P3=0","P0=4,P1=6,P2=12,P3=0",PASS,python3 csv count,
+P3V-008,Verification method distribution,"STATIC_SOURCE=17,STATIC_BINARY=3,NOT_RESOLVABLE=2","STATIC_SOURCE=17,STATIC_BINARY=3,NOT_RESOLVABLE=2",PASS,python3 csv count,
+P3V-009,Dependency endpoints resolve,All source/target IDs in 22-question set,6/6 resolve,PASS,python3 dependency endpoint check,
+P3V-010,Source inventory hashes match,All inventory SHA-256 values match,37/37 match,PASS,python3 sha256 check,
+P3V-011,Source inventory paths exist,All inventory paths exist,37/37 exist,PASS,python3 os.path.exists,
+P3V-012,Phase 2 final manifest verifies,24/24 files match,24/24 match; bad=0; missing=0,PASS,python3 custom manifest verifier,Custom format: SHA-256 filename (size bytes).
+P3V-013,Integration A freeze manifest verifies,33/33,33/33; fail=0,PASS,cd analysis/phase2_integration_a && sha256sum -c freeze/...,
+P3V-014,Integration B freeze manifest verifies,28/28,28/28; fail=0,PASS,cd analysis/phase2_integration_b && sha256sum -c freeze/...,
+P3V-015,Integration C freeze manifest verifies,38/38,38/38; fail=0,PASS,cd analysis/phase2_integration_c/cross_system_event_state_graph && sha256sum -c ...,
+P3V-016,Integration C Round-2 remediation manifest verifies,15/15,15/15; bad=0; missing=0,PASS,python3 custom manifest verifier,Custom format: SHA-256 filename (size bytes).
+P3V-017,No POSTAL 2 process running,pgrep returns no process,no process,PASS,pgrep -x postal2-bin,Absence of a running process does not prove no historical execution; it is a current-state check.
+P3V-018,No .usa save file found under game/,No .usa files,none,PASS,"find game -iname ""*.usa""",Filesystem presence check only; it does not prove no save-file read/write occurred elsewhere.
+P3V-019,Phase 3.3 not started,No Phase 3.3 artifact,none,PASS,"find analysis/phase3 -iname ""*3.3*""",
+P3V-020,Planning manifest verifies,8/8 files match,8/8 files match,PASS,sha256sum -c PHASE3_PLANNING_SHA256_MANIFEST.sha256,Manifest generated and verified in second pass.
+P3V-021,No protected source modified,Phase 2 manifests and source hashes match,Phase 2 final 24/24; A 33/33; B 28/28; C 38/38; Round2 15/15,PASS,python3 + sha256sum -c,No protected file was written in this phase.
+P3V-022,Planning reports non-empty,All reports > 0 bytes,all non-empty,PASS,stat -c %s,
+P3V-023,No runtime/save-file operation claimed,Planning text contains no executed-runtime claim,Manual review: static methods only,PASS,manual review of planning docs,Phase 3.3 remains unauthorized.

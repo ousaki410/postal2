@@ -1,0 +1,11 @@
+# ERRAND OUTCOME SEMANTICS DELIVERABLES - SHA256 MANIFEST
+# Generated: 2026-11-25
+# Hash baseline: a2180db58a2725acff3f73e60c90df1f9506fd822764adc5be579985bda55bb3
+
+ERRAND_OUTCOME_SEMANTICS_AUDIT.md                   | ef1c2f554d77564bec5d36c4b879082a757ebc5e82b26549122205f791f6fb84
+01_errand_state_transition_matrix.csv              | d6e654fb12963536986983961b806919ea72dce50fd70552a27111cf0af07df3
+02_reward_effect_ledger.csv                        | 1d4cd54d37328c82ec4a9061c72f00cf465e580ef8c67a66e0468ffda11df468
+03_failure_deactivation_ledger.csv                  | 5f7e154b89d71727056d74e788e3de3ebc59261eec72efe25e226250064b2db2
+04_weekend_travel_crossout_trace.csv                | ceaa0db8d0b9dad881a01ebd9fbcd6317799b6c93fde6780d38bfccf46b8a547
+05_source_trace_index.csv                          | 3e8d1bdff402db21160766170814f0c663e36a230434e5628ab90423dca5b488
+06_validation_checks.csv                            | 7917e85434dab9c2cbf0573c72891a88052f3422b2ec3c5f1bb4e0405534403f

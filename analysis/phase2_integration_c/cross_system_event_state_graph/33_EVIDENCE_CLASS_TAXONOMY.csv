@@ -1,0 +1,15 @@
+evidence_class,description,promotion_rules,phase_usage
+SCRIPT_DIRECT,SCRIPT_DIRECT evidence per taxonomy,No auto-promotion; manual review required,All phases
+BINARY_DIRECT,BINARY_DIRECT evidence per taxonomy,No auto-promotion; manual review required,All phases
+CALLSITE_DIRECT,CALLSITE_DIRECT evidence per taxonomy,No auto-promotion; manual review required,All phases
+EVENT_DISPATCH_DIRECT,EVENT_DISPATCH_DIRECT evidence per taxonomy,No auto-promotion; manual review required,All phases
+PROPERTY_DECLARATION,PROPERTY_DECLARATION evidence per taxonomy,No auto-promotion; manual review required,All phases
+PROPERTY_ASSIGNMENT,PROPERTY_ASSIGNMENT evidence per taxonomy,No auto-promotion; manual review required,All phases
+OBJECT_CREATION_DIRECT,OBJECT_CREATION_DIRECT evidence per taxonomy,No auto-promotion; manual review required,All phases
+OBJECT_DESTRUCTION_REQUEST,OBJECT_DESTRUCTION_REQUEST evidence per taxonomy,No auto-promotion; manual review required,All phases
+SERIALIZATION_DIRECT,SERIALIZATION_DIRECT evidence per taxonomy,No auto-promotion; manual review required,All phases
+DESERIALIZATION_DIRECT,DESERIALIZATION_DIRECT evidence per taxonomy,No auto-promotion; manual review required,All phases
+STATE_TRANSITION_DIRECT,STATE_TRANSITION_DIRECT evidence per taxonomy,No auto-promotion; manual review required,All phases
+TRAVEL_DEFINITION,TRAVEL_DEFINITION evidence per taxonomy,No auto-promotion; manual review required,All phases
+INFERRED_DEPENDENCY,INFERRED_DEPENDENCY evidence per taxonomy,No auto-promotion; manual review required,All phases
+UNRESOLVED,UNRESOLVED evidence per taxonomy,No auto-promotion; manual review required,All phases

@@ -1,0 +1,12 @@
+metric,value,source,certainty
+shipped_maps,109,02_map_level_catalog.csv,CONFIRMED
+telepad_destinations,222,10_url_construction_evidence.csv,CONFIRMED
+level_transition_edges,183,13_travel_call_edges.csv (Phase2F reports 183),CONFIRMED
+day_transition_edges,27,10_travel_save_integration.csv,CONFIRMED
+travel_mechanism_LEVEL_TRAVEL,16,10_travel_save_integration.csv,CONFIRMED
+travel_mechanism_DAY_PROGRESSION,4,10_travel_save_integration.csv,CONFIRMED
+travel_mechanism_DEATH_RESPAWN,3,10_travel_save_integration.csv,CONFIRMED
+travel_mechanism_SAVE_LOAD,2,10_travel_save_integration.csv,CONFIRMED
+errand_completion_travel,confirmed,11_day_errand_integration.csv,CONFIRMED
+trigger_travel_coupling,confirmed,06_trigger_event_matrix.csv,CONFIRMED
+daybase_url_properties,6,20_daybase_version_field_comparison.csv,CONFIRMED

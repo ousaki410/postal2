@@ -1,0 +1,18 @@
+lifecycle_id,lifecycle_stage,description,principal_subsystem,source_phase,lifecycle_status,evidence_trace_ids,certainty,limitation
+PL-0001,GameInfo,GameInfo lifecycle,GameInfo,Integration A,CONFIRMED,,CONFIRMED,Native dispatch unresolved where applicable
+PL-0002,GRI Creation,GRI creation,GameReplicationInfo,Integration A,CONFIRMED,,CONFIRMED,Native dispatch unresolved where applicable
+PL-0003,Level.Game Assignment,Level.Game assignment,GameInfo,Integration A,CONFIRMED,,CONFIRMED,Native dispatch unresolved where applicable
+PL-0004,InitGame,InitGame,GameInfo,Integration A,CONFIRMED,,CONFIRMED,Native dispatch unresolved where applicable
+PL-0005,Mutator Lifecycle,Mutator lifecycle,BaseMutator,Integration A,PARTIAL,,PARTIAL,Native dispatch unresolved where applicable
+PL-0006,Login,Login,GameInfo,Integration A,CONFIRMED,,CONFIRMED,Native dispatch unresolved where applicable
+PL-0007,PlayerController Lifecycle,PlayerController lifecycle,PlayerController,"Integration A, B",PARTIAL,,PARTIAL,Native dispatch unresolved where applicable
+PL-0008,PRI Creation,PRI creation and assignment,PlayerReplicationInfo,Integration A,CONFIRMED,,CONFIRMED,Native dispatch unresolved where applicable
+PL-0009,PostLogin,PostLogin,GameInfo,Integration A,PARTIAL,,PARTIAL,Native dispatch unresolved where applicable
+PL-0010,RestartPlayer,RestartPlayer,GameInfo,Integration A,CONFIRMED,,CONFIRMED,Native dispatch unresolved where applicable
+PL-0011,Pawn Spawn,Pawn spawn,Pawn,Integration A,CONFIRMED,,CONFIRMED,Native dispatch unresolved where applicable
+PL-0012,Possess,Possess,PlayerController,Integration A,CONFIRMED,,CONFIRMED,Native dispatch unresolved where applicable
+PL-0013,Default Inventory,Default inventory,Inventory,Integration A,PARTIAL,,PARTIAL,Native dispatch unresolved where applicable
+PL-0014,Death,Death,Pawn,Integration B,PARTIAL,,PARTIAL,Native dispatch unresolved where applicable
+PL-0015,Destruction,Destruction,Pawn,Integration B,UNRESOLVED,,UNRESOLVED,Native dispatch unresolved where applicable
+PL-0016,Respawn,Respawn,GameInfo,Integration B,PARTIAL,,PARTIAL,Native dispatch unresolved where applicable
+PL-0017,Player-State Restoration,Player-state restoration,PlayerController,Integration B,UNRESOLVED,,UNRESOLVED,Native dispatch unresolved where applicable

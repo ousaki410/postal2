@@ -1,0 +1,7 @@
+dependency_id,source_question_id,target_question_id,dependency_relationship,impact_on_target,resolution_order,notes
+DEP-0001,B-E042,B-E043,Save routine bodies must exist before cross-session ordering can be assessed,Blocks B-E043,source_before_target,Cross-workstream dependency from Phase 2 unresolved register
+DEP-0002,B-E041,UQ-07,Actor destruction timing relates to null receiver semantics,Related,parallel,Cross-workstream dependency from Phase 2 unresolved register
+DEP-0003,2G-Q07,B-E042,Inventory serialization depends on save serializer,Depends on,source_before_target,Cross-workstream dependency from Phase 2 unresolved register
+DEP-0004,2G-Q04,2G-Q07,Money survival across day change depends on save/load,Depends on,source_before_target,Cross-workstream dependency from Phase 2 unresolved register
+DEP-0005,UQ-03,UQ-07,PreBeginPlay guard relates to null receiver semantics,Related,parallel,Cross-workstream dependency from Phase 2 unresolved register
+DEP-0006,B-E043,S002,Cross-session ordering cannot be proven without runtime,Blocks,source_before_target,Cross-workstream dependency from Phase 2 unresolved register

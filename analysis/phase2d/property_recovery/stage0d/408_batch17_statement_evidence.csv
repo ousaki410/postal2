@@ -1,0 +1,2289 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+2430,P2EVendingMachineInteraction,Kizoky,28,31,PARSED,MenuFont,"
+
+/** Font to use for menu text rendering */
+var Font MenuFont;","
+
+                                          
+var Font MenuFont;",
+2430,P2EVendingMachineInteraction,Kizoky,31,34,PARSED,SelectedItemButton,"
+
+/** Currently highlighted item button */
+var int SelectedItemButton;","
+
+                                        
+var int SelectedItemButton;",
+2430,P2EVendingMachineInteraction,Kizoky,34,36,PARSED,DesiredItemButton,"
+/** Item button the joystick user wishes to select */
+var int DesiredItemButton;","
+                                                     
+var int DesiredItemButton;",
+2430,P2EVendingMachineInteraction,Kizoky,36,38,PARSED,ItemButtonScrollRange,"
+/** Range from 0.0f to some negative value we should scroll */
+var Range ItemButtonScrollRange;","
+                                                              
+var Range ItemButtonScrollRange;",
+2430,P2EVendingMachineInteraction,Kizoky,38,40,PARSED,ItemButtonScrollOffset,"
+/** Screen percentage that's the destination value for ItemButtonScrollCurOffset */
+var float ItemButtonScrollOffset;","
+                                                                                   
+var float ItemButtonScrollOffset;",
+2430,P2EVendingMachineInteraction,Kizoky,40,42,PARSED,ItemButtonScrollCurOffset,"
+/** Current screen percentage that's going to be updated with Hooke's Law */
+var float ItemButtonScrollCurOffset;","
+                                                                            
+var float ItemButtonScrollCurOffset;",
+2430,P2EVendingMachineInteraction,Kizoky,42,44,PARSED,ItemButtonScrollIncrement,"
+/** Screen percentage to move up or down when the mouse wheel moves */
+var float ItemButtonScrollIncrement;","
+                                                                      
+var float ItemButtonScrollIncrement;",
+2430,P2EVendingMachineInteraction,Kizoky,44,46,PARSED,ItemButtonScrollSpringConstant,"
+/** Strength of the imaginary spring that scrolls the menu up and down */
+var float ItemButtonScrollSpringConstant;","
+                                                                         
+var float ItemButtonScrollSpringConstant;",
+2430,P2EVendingMachineInteraction,Kizoky,46,48,PARSED,ItemButtonOffset,"
+/** Screen percentage we move down for each item button */
+var float ItemButtonOffset;","
+                                                          
+var float ItemButtonOffset;",
+2430,P2EVendingMachineInteraction,Kizoky,48,50,PARSED,ItemButton,"
+/** Render settings for the base item button position, scaling, and text offset */
+var TextBoxDrawInfo ItemButton;","
+                                                                                  
+var TextBoxDrawInfo ItemButton;",
+2430,P2EVendingMachineInteraction,Kizoky,50,57,PARSED,MoneyBox,"
+
+/** Money icon to draw to tell the player how much cash s/he has */
+//var texture MoneyTexture;
+/** Draw scale for the money icon */
+//var DrawInfo MoneyIcon;
+/** Render settings for the box containing detailed information on the item */
+var TextBoxDrawInfo MoneyBox;","
+
+                                                                   
+                           
+                                    
+                         
+                                                                              
+var TextBoxDrawInfo MoneyBox;",
+2430,P2EVendingMachineInteraction,Kizoky,57,60,PARSED,ItemInfoDescriptionOffset,"
+
+/** Screen percentage to move down for each line */
+var float ItemInfoDescriptionOffset;","
+
+                                                   
+var float ItemInfoDescriptionOffset;",
+2430,P2EVendingMachineInteraction,Kizoky,60,62,PARSED,ItemInfoIconTallScale,"
+/** Draw scale to use for items that are tall */
+var vector ItemInfoIconTallScale;","
+                                                
+var vector ItemInfoIconTallScale;",
+2430,P2EVendingMachineInteraction,Kizoky,62,64,PARSED,ItemInfoBox,"
+/** Render settings for the info box about the highlighted item */
+var DrawInfo ItemInfoBox;","
+                                                                  
+var DrawInfo ItemInfoBox;",
+2430,P2EVendingMachineInteraction,Kizoky,64,66,PARSED,ItemInfoIcon,"
+/** Render settings for the icon */
+var DrawInfo ItemInfoIcon;","
+                                   
+var DrawInfo ItemInfoIcon;",
+2430,P2EVendingMachineInteraction,Kizoky,66,68,PARSED,ItemInfoName,"
+/** Render settings for the item's name */
+var DrawInfo ItemInfoName;","
+                                          
+var DrawInfo ItemInfoName;",
+2430,P2EVendingMachineInteraction,Kizoky,68,70,PARSED,ItemInfoDescription,"
+/** Render settings for the item's description */
+var DrawInfo ItemInfoDescription;","
+                                                 
+var DrawInfo ItemInfoDescription;",
+2430,P2EVendingMachineInteraction,Kizoky,70,72,PARSED,ItemInfoBuy,"
+/** Render settings for the item's cost and quantity recieved for it */
+var DrawInfo ItemInfoBuy;","
+                                                                       
+var DrawInfo ItemInfoBuy;",
+2430,P2EVendingMachineInteraction,Kizoky,72,74,PARSED,ItemInfoSell,"
+/** Render settings for the item's resale quantity and value */
+var DrawInfo ItemInfoSell;","
+                                                               
+var DrawInfo ItemInfoSell;",
+2430,P2EVendingMachineInteraction,Kizoky,74,76,PARSED,ItemInfoInv,"
+/** Render settings for the player's current inventory count on the item */
+var DrawInfo ItemInfoInv;","
+                                                                           
+var DrawInfo ItemInfoInv;",
+2430,P2EVendingMachineInteraction,Kizoky,76,78,PARSED,ItemInfoQuantity,"
+/** Render settings for the item's max quantity */
+var DrawInfo ItemInfoQuantity;","
+                                                  
+var DrawInfo ItemInfoQuantity;",
+2430,P2EVendingMachineInteraction,Kizoky,78,81,PARSED,bPlayGreeting,"
+
+/** Whether or not we can play the greeting */
+var bool bPlayGreeting;","
+
+                                              
+var bool bPlayGreeting;",
+2430,P2EVendingMachineInteraction,Kizoky,81,83,PARSED,GreetingDelay,"
+/** Time in seconds before the greeting plays */
+var float GreetingDelay;","
+                                                
+var float GreetingDelay;",
+2430,P2EVendingMachineInteraction,Kizoky,83,86,PARSED,VendingHintTime,"
+
+/** Time in seconds before the hints are taken down */
+var float VendingHintTime;","
+
+                                                      
+var float VendingHintTime;",
+2430,P2EVendingMachineInteraction,Kizoky,86,88,PARSED,VendingHintOffset,"
+/** Screen percentage to move down for each hint line */
+var float VendingHintOffset;","
+                                                        
+var float VendingHintOffset;",
+2430,P2EVendingMachineInteraction,Kizoky,88,90,PARSED,VendingHint,"
+/** Render settings for control hints on how to use the menu */
+var DrawInfo VendingHint;","
+                                                               
+var DrawInfo VendingHint;",
+2430,P2EVendingMachineInteraction,Kizoky,90,93,PARSED,bExitButtonHighlighted,"
+
+/** Whether or not the exit button has been highlighted */
+var bool bExitButtonHighlighted;","
+
+                                                          
+var bool bExitButtonHighlighted;",
+2430,P2EVendingMachineInteraction,Kizoky,93,95,PARSED,ExitButton,"
+/** Menu exit button, to exit the menu! */
+var TextBoxDrawInfo ExitButton;","
+                                          
+var TextBoxDrawInfo ExitButton;",
+2430,P2EVendingMachineInteraction,Kizoky,95,98,PARSED,HelpBox,"
+
+/** Help box */
+var TextBoxDrawInfo HelpBox;","
+
+               
+var TextBoxDrawInfo HelpBox;",
+2430,P2EVendingMachineInteraction,Kizoky,98,101,PARSED,MenuUser,"
+
+/** Pawn object currently using this vending machine, used to access his inventory */
+var Pawn MenuUser;","
+
+                                                                                     
+var Pawn MenuUser;",
+2430,P2EVendingMachineInteraction,Kizoky,101,103,PARSED,MenuUserMoney,"
+/** Money object owned by the user we're gonna charge to */
+var MoneyInv MenuUserMoney;","
+                                                           
+var MoneyInv MenuUserMoney;",
+2430,P2EVendingMachineInteraction,Kizoky,103,105,PARSED,VMT,"
+/** P2EVendingMachineTrigger object that triggered this interaction */
+var P2EVendingMachineTrigger VMT;","
+                                                                      
+var P2EVendingMachineTrigger VMT;",
+2430,P2EVendingMachineInteraction,Kizoky,108,109,PARSED,HintTextMouse|HintTextJoystick,"
+var localized string HintTextMouse[HINT_LINES_MAX], HintTextJoystick[HINT_LINES_MAX];","
+var localized string HintTextMouse[HINT_LINES_MAX], HintTextJoystick[HINT_LINES_MAX];",localized
+2430,P2EVendingMachineInteraction,Kizoky,109,111,PARSED,BuySuccessfulSound|ItemSelectedSound|SellSuccessfulSound,"
+
+var Sound			BuySuccessfulSound, ItemSelectedSound, SellSuccessfulSound;","
+
+var Sound			BuySuccessfulSound, ItemSelectedSound, SellSuccessfulSound;",
+2431,P2EHandsWeapon,Kizoky,26,29,PARSED,ActorPolicies,"
+
+/** A list of Actor policies defining what and how to interact with them */
+var array<ActorPolicy> ActorPolicies;","
+
+                                                                           
+var array<ActorPolicy> ActorPolicies;",
+2431,P2EHandsWeapon,Kizoky,29,32,PARSED,ActorCheckDistance,"
+
+/** Distance away from the player to hold the item */
+var float ActorCheckDistance;","
+
+                                                     
+var float ActorCheckDistance;",
+2431,P2EHandsWeapon,Kizoky,32,35,PARSED,RagdollSpringConstant,"
+
+/** Strength of the imaginary ""spring"" used to hold ragdolls */
+var float RagdollSpringConstant;","
+
+                                                               
+var float RagdollSpringConstant;",
+2431,P2EHandsWeapon,Kizoky,35,37,PARSED,RagdollThrowVelocity,"
+/** Velocity component of the impulse to apply to the ragdoll */
+var float RagdollThrowVelocity;","
+                                                                
+var float RagdollThrowVelocity;",
+2431,P2EHandsWeapon,Kizoky,37,39,PARSED,RagdollThrowDuration,"
+/** Time in seconds to continuously add force to a ragdoll */
+var float RagdollThrowDuration;","
+                                                             
+var float RagdollThrowDuration;",
+2431,P2EHandsWeapon,Kizoky,39,41,PARSED,RagdollThrowTime,"
+/** Elapsed time in seconds the ragdoll has had Impulse applied */
+var float RagdollThrowTime;","
+                                                                  
+var float RagdollThrowTime;",
+2431,P2EHandsWeapon,Kizoky,41,43,PARSED,RagdollThrowDir,"
+/** Direction the ragdoll should be thrown */
+var vector RagdollThrowDir;","
+                                             
+var vector RagdollThrowDir;",
+2431,P2EHandsWeapon,Kizoky,43,45,PARSED,Ragdoll,"
+/** Actor object to continously apply Impulse to simulate ""throwing"" */
+var P2Pawn Ragdoll;","
+                                                                       
+var P2Pawn Ragdoll;",
+2431,P2EHandsWeapon,Kizoky,45,48,PARSED,KActorThrowPolicy,"
+
+/** Actor policy that contains the throw velocity component of the Impulse */
+var int KActorThrowPolicy;","
+
+                                                                             
+var int KActorThrowPolicy;",
+2431,P2EHandsWeapon,Kizoky,48,50,PARSED,KActorThrowDuration,"
+/** Time in seconds the impulse to the KActor */
+var float KActorThrowDuration;","
+                                                
+var float KActorThrowDuration;",
+2431,P2EHandsWeapon,Kizoky,50,52,PARSED,KActorThrowTime,"
+/** Elapsed time in seconds the KActor has had Impulse applied */
+var float KActorThrowTime;","
+                                                                 
+var float KActorThrowTime;",
+2431,P2EHandsWeapon,Kizoky,52,54,PARSED,KActorThrowDir,"
+/** Direction the KActor should be thrown */
+var vector KActorThrowDir;","
+                                            
+var vector KActorThrowDir;",
+2431,P2EHandsWeapon,Kizoky,54,56,PARSED,KActor,"
+/** KActor object to continuously apply Impulse to */
+var KActor KActor;","
+                                                     
+var KActor KActor;",
+2431,P2EHandsWeapon,Kizoky,56,59,PARSED,HeldActor,"
+
+/** Object that is currently being held */
+var Actor HeldActor;","
+
+                                          
+var Actor HeldActor;",
+2431,P2EHandsWeapon,Kizoky,59,61,PARSED,HeldActorPolicy,"
+/** Index of the policy we use to handle said held object */
+var int HeldActorPolicy;","
+                                                            
+var int HeldActorPolicy;",
+2431,P2EHandsWeapon,Kizoky,61,64,PARSED,DebugFont,"
+
+/** Font used for Canvas debug text rendering */
+var Font DebugFont;","
+
+                                                
+var Font DebugFont;",
+2431,P2EHandsWeapon,Kizoky,64,66,PARSED,bShowHint1,"
+
+var travel bool bShowHint1;","
+
+var travel bool bShowHint1;",travel
+2431,P2EHandsWeapon,Kizoky,69,70,PARSED,ChargeTime,"
+var float ChargeTime;","
+var float ChargeTime;",
+2431,P2EHandsWeapon,Kizoky,70,71,PARSED,ChargeStart,"
+var float ChargeStart;","
+var float ChargeStart;",
+2431,P2EHandsWeapon,Kizoky,71,72,PARSED,ProgressBarColor,"
+var color ProgressBarColor;","
+var color ProgressBarColor;",
+2432,P2EWeaponSelectionMenu,Kizoky,25,28,PARSED,AmmoFont,"
+
+/** Font to use for weapon ammo rendering */
+var Font AmmoFont;","
+
+                                            
+var Font AmmoFont;",
+2432,P2EWeaponSelectionMenu,Kizoky,28,30,PARSED,WeaponBoxTexture,"
+/** Box texture to draw */
+var texture WeaponBoxTexture;","
+                          
+var texture WeaponBoxTexture;",
+2432,P2EWeaponSelectionMenu,Kizoky,30,33,PARSED,WeaponBarPos,"
+
+/** Screen percentage position for the first weapon slot */
+var vector WeaponBarPos;","
+
+                                                           
+var vector WeaponBarPos;",
+2432,P2EWeaponSelectionMenu,Kizoky,33,35,PARSED,WeaponBarScale,"
+/** X and Y scale for each of the weapon bar box textures */
+var vector WeaponBarScale;","
+                                                            
+var vector WeaponBarScale;",
+2432,P2EWeaponSelectionMenu,Kizoky,35,37,PARSED,WeaponBarAmmoOffset,"
+/** Screen percentage offset from the weapon box's position to draw the ammo */
+var vector WeaponBarAmmoOffset;","
+                                                                               
+var vector WeaponBarAmmoOffset;",
+2432,P2EWeaponSelectionMenu,Kizoky,37,39,PARSED,WeaponBarAmmoScale,"
+/** X and Y scale for the ammo text */
+var vector WeaponBarAmmoScale;","
+                                      
+var vector WeaponBarAmmoScale;",
+2432,P2EWeaponSelectionMenu,Kizoky,39,41,PARSED,WeaponBarIconOffset,"
+/** Screen percentage offset from the weapon box's position to draw the icon */
+var vector WeaponBarIconOffset;","
+                                                                               
+var vector WeaponBarIconOffset;",
+2432,P2EWeaponSelectionMenu,Kizoky,41,43,PARSED,WeaponBarIconWideOffset,"
+/** Screen percentage offset, except this one is for the wider weapon icons */
+var vector WeaponBarIconWideOffset;","
+                                                                              
+var vector WeaponBarIconWideOffset;",
+2432,P2EWeaponSelectionMenu,Kizoky,43,45,PARSED,WeaponBarIconScale,"
+/** X and Y scale for the weapon icon drawn inside the weapon box */
+var vector WeaponBarIconScale;","
+                                                                    
+var vector WeaponBarIconScale;",
+2432,P2EWeaponSelectionMenu,Kizoky,45,47,PARSED,WeaponBoxOffset,"
+/** Screen percentage to move to the right before drawing the next weapon box slot */
+var float WeaponBoxOffset;","
+                                                                                     
+var float WeaponBoxOffset;",
+2432,P2EWeaponSelectionMenu,Kizoky,47,50,PARSED,SelectedSlotSize,"
+
+/** Number of previous and next weapons to display */
+var int SelectedSlotSize;","
+
+                                                     
+var int SelectedSlotSize;",
+2432,P2EWeaponSelectionMenu,Kizoky,50,52,PARSED,SelectedScaleOffset,"
+/** Percentage bigger the selected weapon box should grow to when selected */
+var float SelectedScaleOffset;","
+                                                                             
+var float SelectedScaleOffset;",
+2432,P2EWeaponSelectionMenu,Kizoky,52,54,PARSED,SelectedOffset,"
+/** Screen percentage upwards and to the left to move the selected slot */
+var vector SelectedOffset;","
+                                                                          
+var vector SelectedOffset;",
+2432,P2EWeaponSelectionMenu,Kizoky,54,56,PARSED,SelectedInterpExponent,"
+/** Exponent for the weapon slot box interpolation */
+var float SelectedInterpExponent;","
+                                                     
+var float SelectedInterpExponent;",
+2432,P2EWeaponSelectionMenu,Kizoky,56,58,PARSED,SelectedInterpTime,"
+/** Time in seconds for the slot to reach it's raised selected position */
+var float SelectedInterpTime;","
+                                                                          
+var float SelectedInterpTime;",
+2432,P2EWeaponSelectionMenu,Kizoky,58,61,PARSED,ScrollWheelOffset,"
+
+/** Screen percentage higher and lower than the base selected position */
+var float ScrollWheelOffset;","
+
+                                                                         
+var float ScrollWheelOffset;",
+2432,P2EWeaponSelectionMenu,Kizoky,61,63,PARSED,ScrollSpringConstant,"
+/** Ironically it's not a constant! */
+var float ScrollSpringConstant;","
+                                      
+var float ScrollSpringConstant;",
+2432,P2EWeaponSelectionMenu,Kizoky,63,66,PARSED,WeaponSlots,"
+
+/** Five weapon slots consisting of the list of weapons and HUD information */
+var WeaponSlot WeaponSlots[5];","
+
+                                                                              
+var WeaponSlot WeaponSlots[5];",
+2432,P2EWeaponSelectionMenu,Kizoky,66,69,PARSED,SelectedSlot,"
+
+/** Currently expanded weapon slot */
+var byte SelectedSlot;","
+
+                                     
+var byte SelectedSlot;",
+2432,P2EWeaponSelectionMenu,Kizoky,69,71,PARSED,SelectedWeapon,"
+/** Weapon that is currently highlighted */
+var Weapon SelectedWeapon;","
+                                           
+var Weapon SelectedWeapon;",
+2433,P2EAIController,Kizoky,77,80,PARSED,bLogDebug,"
+
+/** Whether or not we should log debug information */
+var bool bLogDebug;","
+
+                                                     
+var bool bLogDebug;",
+2433,P2EAIController,Kizoky,80,83,PARSED,VisionFOV,"
+
+/** Field of vision, or basically how wide is this character's vision */
+var float VisionFOV;","
+
+                                                                        
+var float VisionFOV;",
+2433,P2EAIController,Kizoky,83,85,PARSED,VisionRange,"
+/** Distance this character can see */
+var float VisionRange;","
+                                      
+var float VisionRange;",
+2433,P2EAIController,Kizoky,85,88,PARSED,bInterpSpeed,"
+
+/** Whether or not we're currently interpolating this Pawn's speed */
+var bool bInterpSpeed;","
+
+                                                                     
+var bool bInterpSpeed;",
+2433,P2EAIController,Kizoky,88,90,PARSED,InterpSpeedTime,"
+/** Time in seconds since the interpolation has started */
+var float InterpSpeedTime;","
+                                                          
+var float InterpSpeedTime;",
+2433,P2EAIController,Kizoky,90,92,PARSED,InterpSpeedEndTime,"
+/** Time in seconds for the interpolation to complete */
+var float InterpSpeedEndTime;","
+                                                        
+var float InterpSpeedEndTime;",
+2433,P2EAIController,Kizoky,92,94,PARSED,InterpSpeedExponent,"
+/** Used to adjust the EaseIn and EaseOut acceleration and deceleration */
+var float InterpSpeedExponent;","
+                                                                          
+var float InterpSpeedExponent;",
+2433,P2EAIController,Kizoky,94,96,PARSED,InterpSpeedStart,"
+/** GroundSpeed of the Pawn to start interpolating from */
+var float InterpSpeedStart;","
+                                                          
+var float InterpSpeedStart;",
+2433,P2EAIController,Kizoky,96,98,PARSED,InterpSpeedEnd,"
+/** GroundSpeed for the Pawn to interpolate to */
+var float InterpSpeedEnd;","
+                                                 
+var float InterpSpeedEnd;",
+2433,P2EAIController,Kizoky,98,100,PARSED,InterpSpeedStyle,"
+/** Style of interpolation to use */
+var EInterpStyle InterpSpeedStyle;","
+                                    
+var EInterpStyle InterpSpeedStyle;",
+2433,P2EAIController,Kizoky,100,103,PARSED,bInterpLoc,"
+
+/** Whether or not we're currently interpolating this Pawn's location */
+var bool bInterpLoc;","
+
+                                                                        
+var bool bInterpLoc;",
+2433,P2EAIController,Kizoky,103,105,PARSED,InterpLocTime,"
+/** Time in seconds since the interpolation has started */
+var float InterpLocTime;","
+                                                          
+var float InterpLocTime;",
+2433,P2EAIController,Kizoky,105,107,PARSED,InterpLocEndTime,"
+/** Time in seconds for the interpolation to complete */
+var float InterpLocEndTime;","
+                                                        
+var float InterpLocEndTime;",
+2433,P2EAIController,Kizoky,107,109,PARSED,InterpLocHeight,"
+/** Height above the apex of the interpolation the Pawn will be */
+var float InterpLocHeight;","
+                                                                  
+var float InterpLocHeight;",
+2433,P2EAIController,Kizoky,109,111,PARSED,InterpLocExponent,"
+/** Used to adjust the EaseIn and EaseOut acceleration and deceleration */
+var float InterpLocExponent;","
+                                                                          
+var float InterpLocExponent;",
+2433,P2EAIController,Kizoky,111,113,PARSED,InterpLocStart,"
+/** Location in the world where to interpolate from */
+var vector InterpLocStart;","
+                                                      
+var vector InterpLocStart;",
+2433,P2EAIController,Kizoky,113,115,PARSED,InterpLocEnd,"
+/** Location in the world to interpolate to */
+var vector InterpLocEnd;","
+                                              
+var vector InterpLocEnd;",
+2433,P2EAIController,Kizoky,115,117,PARSED,InterpLocStyle,"
+/** Style of interpolation to use */
+var EInterpStyle InterpLocStyle;","
+                                    
+var EInterpStyle InterpLocStyle;",
+2433,P2EAIController,Kizoky,117,120,PARSED,TimerList,"
+
+/** List of timers currently active */
+var array<TimerInfo> TimerList;","
+
+                                      
+var array<TimerInfo> TimerList;",
+2434,P2EUtils,Kizoky,18,21,PARSED,DrawRegionStack,"
+
+// Internal.
+var private array<UWindowBase.Region>	DrawRegionStack;","
+
+            
+var private array<UWindowBase.Region>	DrawRegionStack;",private
+2436,P2EWeedFireEmitter,Kizoky,6,8,PARSED,SmokeSizeChange,"
+
+var float SmokeSizeChange;","
+
+var float SmokeSizeChange;",
+2436,P2EWeedFireEmitter,Kizoky,8,9,PARSED,SmokeVelZChange,"
+var float SmokeVelZChange;","
+var float SmokeVelZChange;",
+2436,P2EWeedFireEmitter,Kizoky,9,10,PARSED,SmokeEmissionChange,"
+var float SmokeEmissionChange;","
+var float SmokeEmissionChange;",
+2437,P2EWeedActor,Kizoky,7,10,PARSED,bCanOverheal,"
+
+/** Whether or not this weed is good enough to overheal the Dude */
+var(Weed) bool bCanOverheal;","
+
+                                                                   
+var(Weed) bool bCanOverheal;",
+2437,P2EWeedActor,Kizoky,10,13,PARSED,WeedHealPct,"
+
+/** Percent of either HealthMax or WeedOverhealPct to heal at each interval */
+var(Weed) float WeedHealPct;","
+
+                                                                              
+var(Weed) float WeedHealPct;",
+2437,P2EWeedActor,Kizoky,13,15,PARSED,WeedOverhealPct,"
+/** Percent of the Pawn's HealthMax for overheal, 2.0f would mean twice normal health */
+var(Weed) float WeedOverhealPct;","
+                                                                                        
+var(Weed) float WeedOverhealPct;",
+2437,P2EWeedActor,Kizoky,15,17,PARSED,WeedHealInterval,"
+/** Time in seconds between health adding */
+var(Weed) float WeedHealInterval;","
+                                            
+var(Weed) float WeedHealInterval;",
+2437,P2EWeedActor,Kizoky,17,19,PARSED,WeedHealRadius,"
+/** Radius from the burning weed to recieve it's healing effect */
+var(Weed) float WeedHealRadius;","
+                                                                  
+var(Weed) float WeedHealRadius;",
+2437,P2EWeedActor,Kizoky,19,21,PARSED,WeedBurnTime,"
+/** Time in seconds until the weed has been completely used up */
+var(Weed) float WeedBurnTime;","
+                                                                 
+var(Weed) float WeedBurnTime;",
+2437,P2EWeedActor,Kizoky,21,24,PARSED,WeedHealOffset,"
+
+/** Offset from the weed actor's perspective to check for pawns to heal */
+var(Weed) vector WeedHealOffset;","
+
+                                                                          
+var(Weed) vector WeedHealOffset;",
+2437,P2EWeedActor,Kizoky,24,26,PARSED,WeedFireOffset,"
+/** Offset from the weed actor's perspective to spawn the fire */
+var(Weed) vector WeedFireOffset;","
+                                                                 
+var(Weed) vector WeedFireOffset;",
+2437,P2EWeedActor,Kizoky,26,29,PARSED,HealCurTime,"
+
+/** Time in seconds since the last heal */
+var float HealCurTime;","
+
+                                          
+var float HealCurTime;",
+2437,P2EWeedActor,Kizoky,29,31,PARSED,BurnCurTime,"
+/** Time in seconds this weed has been burning so far */
+var float BurnCurTime;","
+                                                        
+var float BurnCurTime;",
+2437,P2EWeedActor,Kizoky,31,33,PARSED,WeedFireEmitter,"
+/** Fire Emitter to spawn */
+var P2EWeedFireEmitter WeedFireEmitter;","
+                            
+var P2EWeedFireEmitter WeedFireEmitter;",
+2438,CrackolaTrigger,Kizoky,9,11,PARSED,UseTriggerClass,"
+
+var() class<UseTrigger> UseTriggerClass;","
+
+var() class<UseTrigger> UseTriggerClass;",
+2438,CrackolaTrigger,Kizoky,11,12,PARSED,MyUseTrigger,"
+var() edfindable UseTrigger MyUseTrigger;","
+var() edfindable UseTrigger MyUseTrigger;",edfindable
+2439,CrackolaUseTrigger,Kizoky,5,7,PARSED,QuantityAvailable," //ATMTrigger;
+
+var() int QuantityAvailable;","              
+
+var() int QuantityAvailable;",
+2439,CrackolaUseTrigger,Kizoky,7,8,PARSED,ItemPrice,"
+var() int ItemPrice;","
+var() int ItemPrice;",
+2439,CrackolaUseTrigger,Kizoky,8,9,PARSED,ItemAmount,"
+var() int ItemAmount;","
+var() int ItemAmount;",
+2439,CrackolaUseTrigger,Kizoky,9,10,PARSED,ItemClass,"
+var() class<Pickup> ItemClass;","
+var() class<Pickup> ItemClass;",
+2439,CrackolaUseTrigger,Kizoky,10,11,PARSED,CantAffordMessage|SoldOutMessage,"
+var() localized string CantAffordMessage, SoldOutMessage;","
+var() localized string CantAffordMessage, SoldOutMessage;",localized
+2439,CrackolaUseTrigger,Kizoky,11,13,PARSED,UserMoney,"
+
+var MoneyInv UserMoney;","
+
+var MoneyInv UserMoney;",
+2444,EasterBunny,Kizoky,8,13,PARSED,BludgeonDamageCoef,"
+
+//var config float DefaultGroundSpeed;
+//var config float MaxHealth;
+
+var float BludgeonDamageCoef;","
+
+                                      
+                             
+
+var float BludgeonDamageCoef;",
+2444,EasterBunny,Kizoky,13,15,PARSED,CloneMaxHealth,"
+
+var float CloneMaxHealth;","
+
+var float CloneMaxHealth;",
+2444,EasterBunny,Kizoky,15,17,PARSED,GrappleRunAnimCoef,"
+
+var float GrappleRunAnimCoef;","
+
+var float GrappleRunAnimCoef;",
+2444,EasterBunny,Kizoky,17,18,PARSED,FinisherRunAnimCoef,"
+var float FinisherRunAnimCoef;","
+var float FinisherRunAnimCoef;",
+2444,EasterBunny,Kizoky,18,20,PARSED,EntrancePathNodeTag,"
+
+var() name EntrancePathNodeTag;","
+
+var() name EntrancePathNodeTag;",
+2444,EasterBunny,Kizoky,20,21,PARSED,EntranceMatineeEvent,"
+var() name EntranceMatineeEvent;","
+var() name EntranceMatineeEvent;",
+2444,EasterBunny,Kizoky,21,22,PARSED,KnockoutTriggerEvent,"
+var() name KnockoutTriggerEvent;","
+var() name KnockoutTriggerEvent;",
+2444,EasterBunny,Kizoky,22,24,PARSED,EasterBunnyController,"
+
+var EasterBunnyController EasterBunnyController;","
+
+var EasterBunnyController EasterBunnyController;",
+2445,SkeletonBase,Kizoky,8,13,PARSED,GenDifficultyMod,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc.
+///////////////////////////////////////////////////////////////////////////////
+var(PawnAttributes) float GenDifficultyMod;","
+
+                                                                               
+                            
+                                                                               
+var(PawnAttributes) float GenDifficultyMod;",
+2445,SkeletonBase,Kizoky,13,14,PARSED,AttackChanceSmash,"		// Adds this number to the game's difficulty to make this zombie easier/harder	
+var(PawnAttributes) float AttackChanceSmash;","		                                                                               
+var(PawnAttributes) float AttackChanceSmash;",
+2445,SkeletonBase,Kizoky,14,15,PARSED,bVomitLeadsTarget,"	// Chance to attack with a double-hand smash instead of a regular attack. Must have both arms
+var(PawnAttributes) bool bVomitLeadsTarget;","	                                                                                             
+var(PawnAttributes) bool bVomitLeadsTarget;",
+2445,SkeletonBase,Kizoky,15,16,PARSED,VomitDamage,"		// If true, vomit attacks lead the player's velocity for a better hit chance
+var(PawnAttributes) float VomitDamage;","		                                                                            
+var(PawnAttributes) float VomitDamage;",
+2445,SkeletonBase,Kizoky,16,17,PARSED,ZWalkPct,"			// Amount of damage caused by vomit attacks
+var(PawnAttributes) float ZWalkPct;","			                                           
+var(PawnAttributes) float ZWalkPct;",
+2445,SkeletonBase,Kizoky,17,18,PARSED,SwipeDamage,"				// Percent of maximum speed used when walking
+var(PawnAttributes) float SwipeDamage;","				                                             
+var(PawnAttributes) float SwipeDamage;",
+2445,SkeletonBase,Kizoky,18,19,PARSED,SmashDamage,"			// Amount of damage done by the zombie's swipe attack (two hits)
+var(PawnAttributes) float SmashDamage;","			                                                                
+var(PawnAttributes) float SmashDamage;",
+2445,SkeletonBase,Kizoky,21,23,PARSED,BaseMeshAnim,"
+
+var(Character) MeshAnimation BaseMeshAnim;","
+
+var(Character) MeshAnimation BaseMeshAnim;",
+2446,LeprechaunGaryInteraction,Kizoky,8,11,PARSED,HighlightedButton,"
+
+/** Index of the button from the Buttons array that is currently highlighted */
+var int HighlightedButton;","
+
+                                                                               
+var int HighlightedButton;",
+2446,LeprechaunGaryInteraction,Kizoky,11,13,PARSED,WishButtonFont,"
+/** Font to use for the wish button */
+var Font WishButtonFont;","
+                                      
+var Font WishButtonFont;",
+2446,LeprechaunGaryInteraction,Kizoky,13,16,PARSED,LeprechaunInv,"
+
+/** Leprechaun Gary inventory to perform the wish granting */
+var LeprechaunGaryInv LeprechaunInv;","
+
+                                                             
+var LeprechaunGaryInv LeprechaunInv;",
+2447,EasterEgg,Kizoky,29,31,PARSED,Health,"
+
+var() int Health;","
+
+var() int Health;",
+2447,EasterEgg,Kizoky,31,32,PARSED,RespawnTime,"
+var() float RespawnTime;","
+var() float RespawnTime;",
+2447,EasterEgg,Kizoky,32,34,PARSED,EasterEggIndex,"
+
+var() int EasterEggIndex;","
+
+var() int EasterEggIndex;",
+2447,EasterEgg,Kizoky,34,35,PARSED,EasterEggSkins,"
+var() array<Texture> EasterEggSkins;","
+var() array<Texture> EasterEggSkins;",
+2447,EasterEgg,Kizoky,35,37,PARSED,EasterEggFragments,"
+
+var array<EasterEggFracture> EasterEggFragments;","
+
+var array<EasterEggFracture> EasterEggFragments;",
+2447,EasterEgg,Kizoky,37,39,PARSED,BreakSound,"
+
+var() sound BreakSound;","
+
+var() sound BreakSound;",
+2447,EasterEgg,Kizoky,39,40,PARSED,BreakEmitter,"
+var() class<Emitter> BreakEmitter;","
+var() class<Emitter> BreakEmitter;",
+2447,EasterEgg,Kizoky,40,42,PARSED,ItemDropRange,"
+
+var() float ItemDropRange;","
+
+var() float ItemDropRange;",
+2447,EasterEgg,Kizoky,42,43,PARSED,ItemDropVelocity,"
+var() float ItemDropVelocity;","
+var() float ItemDropVelocity;",
+2447,EasterEgg,Kizoky,43,44,PARSED,ItemDrops,"
+var() array<ItemPolicy> ItemDrops;","
+var() array<ItemPolicy> ItemDrops;",
+2447,EasterEgg,Kizoky,44,45,PARSED,HealthDrops,"
+var() array<HealthPolicy> HealthDrops;","
+var() array<HealthPolicy> HealthDrops;",
+2448,SkeletonController,Kizoky,13,16,PARSED,AnimBlendTime|ThinkInterval,"
+
+/** Miscellaneous AI values */
+var float AnimBlendTime, ThinkInterval;","
+
+                              
+var float AnimBlendTime, ThinkInterval;",
+2448,SkeletonController,Kizoky,16,19,PARSED,IdleWaitTime,"
+
+/** Idle variables */
+var range IdleWaitTime;","
+
+                     
+var range IdleWaitTime;",
+2448,SkeletonController,Kizoky,19,20,PARSED,SkeletonIdleAnim,"
+var AnimInfo SkeletonIdleAnim;","
+var AnimInfo SkeletonIdleAnim;",
+2448,SkeletonController,Kizoky,20,23,PARSED,bSkeletonIsWalking,"
+
+/** Movement variables */
+var bool bSkeletonIsWalking;","
+
+                         
+var bool bSkeletonIsWalking;",
+2448,SkeletonController,Kizoky,23,24,PARSED,MoveReachedRadius,"
+var float MoveReachedRadius;","
+var float MoveReachedRadius;",
+2448,SkeletonController,Kizoky,24,25,PARSED,SkeletonWalkAnim|SkeletonRunAnim,"
+var AnimInfo SkeletonWalkAnim, SkeletonRunAnim;","
+var AnimInfo SkeletonWalkAnim, SkeletonRunAnim;",
+2448,SkeletonController,Kizoky,25,28,PARSED,RiseFromGraveTime,"
+
+/** Rising from our graves properties */
+var float RiseFromGraveTime;","
+
+                                        
+var float RiseFromGraveTime;",
+2448,SkeletonController,Kizoky,28,29,PARSED,RiseFromGraveAnim,"
+var AnimInfo RiseFromGraveAnim;","
+var AnimInfo RiseFromGraveAnim;",
+2448,SkeletonController,Kizoky,29,32,PARSED,Destination,"
+
+/** Various objects we should keep track of */
+var Actor Destination;","
+
+                                              
+var Actor Destination;",
+2448,SkeletonController,Kizoky,32,33,PARSED,Skeleton,"
+var SkeletonBase Skeleton;","
+var SkeletonBase Skeleton;",
+2449,SkeletonKamikazeController,Kizoky,10,12,PARSED,CantFindPathLimit,"
+
+var int CantFindPathLimit;","
+
+var int CantFindPathLimit;",
+2449,SkeletonKamikazeController,Kizoky,12,13,PARSED,BombBeepInterval,"
+var float BombBeepInterval;","
+var float BombBeepInterval;",
+2449,SkeletonKamikazeController,Kizoky,13,14,PARSED,FinalWordsAnim,"
+var AnimInfo FinalWordsAnim;","
+var AnimInfo FinalWordsAnim;",
+2449,SkeletonKamikazeController,Kizoky,14,16,PARSED,CantFindPathCount,"
+
+var int CantFindPathCount;","
+
+var int CantFindPathCount;",
+2449,SkeletonKamikazeController,Kizoky,16,17,PARSED,SkeletonKamikaze,"
+var SkeletonKamikaze SkeletonKamikaze;","
+var SkeletonKamikaze SkeletonKamikaze;",
+2450,SkeletonMeleeController,Kizoky,12,15,PARSED,bWalksTowardEnemy,"
+
+/** General movement variables */
+var bool bWalksTowardEnemy;","
+
+                                 
+var bool bWalksTowardEnemy;",
+2450,SkeletonMeleeController,Kizoky,15,16,PARSED,EnemyAbandonDistance,"
+var float EnemyAbandonDistance;","
+var float EnemyAbandonDistance;",
+2450,SkeletonMeleeController,Kizoky,16,19,PARSED,HSwingDamage|HSwingMomentum|HSwingFlyVel|HSwingAngle|HSwingTime,"
+
+/** General information on the different melee attacks */
+var float HSwingDamage, HSwingMomentum, HSwingFlyVel, HSwingAngle, HSwingTime;","
+
+                                                         
+var float HSwingDamage, HSwingMomentum, HSwingFlyVel, HSwingAngle, HSwingTime;",
+2450,SkeletonMeleeController,Kizoky,19,20,PARSED,VSwingDamage|VSwingMomentum|VSwingFlyVel|VSwingAngle|VSwingTime,"
+var float VSwingDamage, VSwingMomentum, VSwingFlyVel, VSwingAngle, VSwingTime;","
+var float VSwingDamage, VSwingMomentum, VSwingFlyVel, VSwingAngle, VSwingTime;",
+2450,SkeletonMeleeController,Kizoky,20,23,PARSED,HSwingStopMovePct|VSwingStopMovePct,"
+
+/** Animations used for the horizontal and vertical swing animations */
+var float HSwingStopMovePct, VSwingStopMovePct;","
+
+                                                                       
+var float HSwingStopMovePct, VSwingStopMovePct;",
+2450,SkeletonMeleeController,Kizoky,23,24,PARSED,HSwingAnim|VSwingAnim,"
+var AnimInfo HSwingAnim, VSwingAnim;","
+var AnimInfo HSwingAnim, VSwingAnim;",
+2450,SkeletonMeleeController,Kizoky,24,27,PARSED,MeleeSwingMoveSpeed,"
+
+/** General common properties for melee attacks such as range and damage type */
+var float MeleeSwingMoveSpeed;","
+
+                                                                                
+var float MeleeSwingMoveSpeed;",
+2450,SkeletonMeleeController,Kizoky,27,28,PARSED,MeleeRange|MeleeSwingRange|MeleePlayerDamageMult,"
+var float MeleeRange, MeleeSwingRange, MeleePlayerDamageMult;","
+var float MeleeRange, MeleeSwingRange, MeleePlayerDamageMult;",
+2450,SkeletonMeleeController,Kizoky,28,29,PARSED,MeleeDamageType,"
+var class<DamageType> MeleeDamageType;","
+var class<DamageType> MeleeDamageType;",
+2450,SkeletonMeleeController,Kizoky,29,30,PARSED,MeleeSwingMarker,"
+var class<TimedMarker> MeleeSwingMarker;","
+var class<TimedMarker> MeleeSwingMarker;",
+2450,SkeletonMeleeController,Kizoky,30,33,PARSED,MeleeSkeleton,"
+
+/** Various object(s) we should keep track of */
+var SkeletonMelee MeleeSkeleton;","
+
+                                                
+var SkeletonMelee MeleeSkeleton;",
+2451,LeprechaunController,Kizoky,8,11,PARSED,bRandomizeStartLocation,"
+
+/** Whether or not we randomize our start location; Used for debugging */
+var bool bRandomizeStartLocation;","
+
+                                                                         
+var bool bRandomizeStartLocation;",
+2451,LeprechaunController,Kizoky,11,14,PARSED,bPlayingPainSound,"
+
+/** Whether or not we're playing a pain sound, prevents sound overlapping */
+var bool bPlayingPainSound;","
+
+                                                                            
+var bool bPlayingPainSound;",
+2451,LeprechaunController,Kizoky,14,17,PARSED,LeprechaunSpawnChance,"
+
+/** Chances the Leprechaun will spawn; 0.0f = No Chance, 1.0f = Always spawn */
+var float LeprechaunSpawnChance;","
+
+                                                                               
+var float LeprechaunSpawnChance;",
+2451,LeprechaunController,Kizoky,17,20,PARSED,DestReachedRange,"
+
+/** Distance away from the MoveTarget that's considered reached */
+var float DestReachedRange;","
+
+                                                                  
+var float DestReachedRange;",
+2451,LeprechaunController,Kizoky,20,22,PARSED,PotofGoldReachedRange,"
+/** Distance away from the Pot of Gold that Gary should just jump in */
+var float PotofGoldReachedRange;","
+                                                                       
+var float PotofGoldReachedRange;",
+2451,LeprechaunController,Kizoky,22,25,PARSED,IdleThinkInterval,"
+
+/** Time in econds before Leprechaun Gary ""thinks"" while Idle */
+var float IdleThinkInterval;","
+
+                                                                
+var float IdleThinkInterval;",
+2451,LeprechaunController,Kizoky,25,27,PARSED,WanderThinkInterval,"
+/** Time in seconds before Leprechaun Gary ""thinks"" while Wandering */
+var float WanderThinkInterval;","
+                                                                      
+var float WanderThinkInterval;",
+2451,LeprechaunController,Kizoky,27,29,PARSED,RunToPotThinkInterval,"
+/** Time in seconds before Leprechaun Gary ""thinks"" while running away */
+var float RunToPotThinkInterval;","
+                                                                         
+var float RunToPotThinkInterval;",
+2451,LeprechaunController,Kizoky,29,31,PARSED,RunTauntInterval,"
+/** Time in seconds before Leprechaun Gary screams again */
+var float RunTauntInterval;","
+                                                           
+var float RunTauntInterval;",
+2451,LeprechaunController,Kizoky,31,34,PARSED,IdleAnims,"
+
+/** List of idle animations for Leprechaun Gary */
+var array<AnimInfo> IdleAnims;","
+
+                                                  
+var array<AnimInfo> IdleAnims;",
+2451,LeprechaunController,Kizoky,34,36,PARSED,DeathCurlAnims,"
+/** List of writhing animations for Leprechaun Gary */
+var array<AnimInfo> DeathCurlAnims;","
+                                                      
+var array<AnimInfo> DeathCurlAnims;",
+2451,LeprechaunController,Kizoky,36,39,PARSED,FallAnim,"
+
+/** Animation to play when Leprechaun Gary takes so much damage he falls */
+var AnimInfo FallAnim;","
+
+                                                                           
+var AnimInfo FallAnim;",
+2451,LeprechaunController,Kizoky,39,41,PARSED,ScreamAnim,"
+/** Animation to play when Leprechaun Gary screams at the sight of the Dude */
+var AnimInfo ScreamAnim;","
+                                                                              
+var AnimInfo ScreamAnim;",
+2451,LeprechaunController,Kizoky,41,43,PARSED,DiveAnim,"
+/** Animation to play when Leprechaun Gary jumpts into his pot of gold */
+var AnimInfo DiveAnim;","
+                                                                         
+var AnimInfo DiveAnim;",
+2451,LeprechaunController,Kizoky,43,46,PARSED,ScreamSound,"
+
+/** Sound to play when Leprechaun Gary has seen the Dude */
+var sound ScreamSound;","
+
+                                                           
+var sound ScreamSound;",
+2451,LeprechaunController,Kizoky,46,48,PARSED,PickupSounds,"
+/** List of sounds that can be played when Leprechaun Gary is picked up */
+var array<sound> PickupSounds;","
+                                                                          
+var array<sound> PickupSounds;",
+2451,LeprechaunController,Kizoky,48,50,PARSED,PainSounds,"
+/** List of sounds to play when we're shot */
+var array<sound> PainSounds;","
+                                             
+var array<sound> PainSounds;",
+2451,LeprechaunController,Kizoky,50,52,PARSED,DeathCurlSounds,"
+/** List of sounds to play to announce we're losing a lot of blood */
+var array<sound> DeathCurlSounds;","
+                                                                     
+var array<sound> DeathCurlSounds;",
+2451,LeprechaunController,Kizoky,52,54,PARSED,TauntSounds,"
+/** List of sounds to play to taunt the player while running away */
+var array<sound> TauntSounds;","
+                                                                    
+var array<sound> TauntSounds;",
+2451,LeprechaunController,Kizoky,54,57,PARSED,WanderDest,"
+
+/** Random PathNode to walk to */
+var PathNode WanderDest;","
+
+                                 
+var PathNode WanderDest;",
+2451,LeprechaunController,Kizoky,57,59,PARSED,PotOfGoldDest,"
+/** Pot of Gold PathNode that is chosen for Leprechaun Gary to run to */
+var PotOfGoldNode PotOfGoldDest;","
+                                                                        
+var PotOfGoldNode PotOfGoldDest;",
+2451,LeprechaunController,Kizoky,59,62,PARSED,WalkSpeed,"
+
+/** Speed that Leprechaun Gary will move at when just wandering around */
+var float WalkSpeed;","
+
+                                                                         
+var float WalkSpeed;",
+2451,LeprechaunController,Kizoky,62,64,PARSED,RunSpeed,"
+/** Speed that Leprechaun Gary will move at when running away from the Dude */
+var float RunSpeed;","
+                                                                              
+var float RunSpeed;",
+2451,LeprechaunController,Kizoky,64,69,PARSED,GaryAnimHeightScale,"
+
+/** How much smaller Gary is compared to a normal Pawn, used to adjust the
+ * movement animation even more
+ */
+var float GaryAnimHeightScale;","
+
+                                                                          
+                               
+   
+var float GaryAnimHeightScale;",
+2451,LeprechaunController,Kizoky,69,71,PARSED,RunAnimScale,"
+/** Additional scaling to adjust the speed the run animation plays at */
+var float RunAnimScale;","
+                                                                        
+var float RunAnimScale;",
+2451,LeprechaunController,Kizoky,71,74,PARSED,PotOfGoldJumpTime,"
+
+/** Time in seconds from the start of the jump till he is fully inside */
+var float PotOfGoldJumpTime;","
+
+                                                                         
+var float PotOfGoldJumpTime;",
+2451,LeprechaunController,Kizoky,74,76,PARSED,PotOfGoldJumpHeight,"
+/** Height of the jump into the pot of gold */
+var float PotOfGoldJumpHeight;","
+                                              
+var float PotOfGoldJumpHeight;",
+2451,LeprechaunController,Kizoky,76,79,PARSED,PotOfGoldJumpElapsedTime,"
+
+/** Time in seconds since the start of the jump */
+var float PotOfGoldJumpElapsedTime;","
+
+                                                  
+var float PotOfGoldJumpElapsedTime;",
+2451,LeprechaunController,Kizoky,79,81,PARSED,PotOfGoldJumpStart,"
+/** Location in the world where the Jump would start */
+var vector PotOfGoldJumpStart;","
+                                                       
+var vector PotOfGoldJumpStart;",
+2451,LeprechaunController,Kizoky,81,84,PARSED,LeprechaunGary,"
+
+/** Leprechaun Gary that this controller corresponds to in the world */
+var LeprechaunGary LeprechaunGary;","
+
+                                                                       
+var LeprechaunGary LeprechaunGary;",
+2451,LeprechaunController,Kizoky,84,86,PARSED,PostalDude,"
+/** Pawn that is currently being controlled by the player */
+var Pawn PostalDude;","
+                                                            
+var Pawn PostalDude;",
+2451,LeprechaunController,Kizoky,86,88,PARSED,PotOfGold,"
+/** Me lucky charms! */
+var PotOfGold PotOfGold;","
+                       
+var PotOfGold PotOfGold;",
+2452,SkeletonProjectileZombie,Kizoky,6,11,PARSED,UseDamage,"
+
+//////////////////////////////////////////////////////////////////////////////
+// Vars and shit
+//////////////////////////////////////////////////////////////////////////////
+var float UseDamage;","
+
+                                                                              
+                
+                                                                              
+var float UseDamage;",
+2453,LeprechaunGary,Kizoky,8,11,PARSED,bOverrideJumpAnim,"
+
+/** TRUE if we're jumping into our pot of gold overriding the default anims */
+var bool bOverrideJumpAnim;","
+
+                                                                              
+var bool bOverrideJumpAnim;",
+2453,LeprechaunGary,Kizoky,11,14,PARSED,LeprechaunCashDropCount,"
+
+/** Number of MoneyPickups to spawn when Leprechaun Gary is shot down */
+var int   LeprechaunCashDropCount;","
+
+                                                                        
+var int   LeprechaunCashDropCount;",
+2453,LeprechaunGary,Kizoky,14,16,PARSED,LeprechaunCashAmount,"
+/** Amount of cash all the pickups will add up to */
+var int   LeprechaunCashAmount;","
+                                                    
+var int   LeprechaunCashAmount;",
+2453,LeprechaunGary,Kizoky,16,18,PARSED,LeprechaunCashDropVel,"
+/** Velocity in which cash flies out after Leprechaun Gary is killed */
+var float LeprechaunCashDropVel;","
+                                                                       
+var float LeprechaunCashDropVel;",
+2453,LeprechaunGary,Kizoky,18,21,PARSED,LeprechaunDeathCurlHealthtPct,"
+
+/** Health percentage when Leprechaun Gary will collapse, but not die */
+var float LeprechaunDeathCurlHealthtPct;","
+
+                                                                        
+var float LeprechaunDeathCurlHealthtPct;",
+2453,LeprechaunGary,Kizoky,21,24,PARSED,LeprechaunController,"
+
+/** LeprechaunController currently controlling this LeprechaunGary */
+var LeprechaunController LeprechaunController;","
+
+                                                                     
+var LeprechaunController LeprechaunController;",
+2455,SkeletonMaceController,Kizoky,11,14,PARSED,MeleeGroundHitEmitterClass,"
+
+/** Emitter to spawn when the Mace hits the ground */
+var class<P2Emitter> MeleeGroundHitEmitterClass;","
+
+                                                     
+var class<P2Emitter> MeleeGroundHitEmitterClass;",
+2455,SkeletonMaceController,Kizoky,14,17,PARSED,MaceSkeleton,"
+
+/** Various object(s) we should keep track of */
+var SkeletonMace MaceSkeleton;","
+
+                                                
+var SkeletonMace MaceSkeleton;",
+2456,PotOfGold,Kizoky,8,11,PARSED,PotOfGoldCashDropCount,"
+
+/** Number of MoneyPickups to spawn when the Pot of Gold has been destroyed */
+var int PotOfGoldCashDropCount;","
+
+                                                                              
+var int PotOfGoldCashDropCount;",
+2456,PotOfGold,Kizoky,11,13,PARSED,PotOfGoldCashAmount,"
+/** Amount of cash in total that will drop */
+var int PotOfGoldCashAmount;","
+                                             
+var int PotOfGoldCashAmount;",
+2456,PotOfGold,Kizoky,13,15,PARSED,PotOfGoldCashDropVel,"
+/** Maximum velocity of the cash pickups will fly out */
+var int PotOfGoldCashDropVel;","
+                                                        
+var int PotOfGoldCashDropVel;",
+2456,PotOfGold,Kizoky,15,17,PARSED,PotOfGoldCashOffset,"
+/** Z offet from the Pot of Gold's location to spawn the cash from */
+var float PotOfGoldCashOffset;","
+                                                                     
+var float PotOfGoldCashOffset;",
+2456,PotOfGold,Kizoky,17,19,PARSED,PotOfGoldCashDropTime,"
+/** Duration in seconds the Pot of Gold will be spewing our money */
+var float PotOfGoldCashDropTime;","
+                                                                    
+var float PotOfGoldCashDropTime;",
+2456,PotOfGold,Kizoky,19,22,PARSED,PotOfGoldBeaconOffset,"
+
+/** Z Offset from the Pot of Gold's location to spawn our rainbow beacon */
+var float PotOfGoldBeaconOffset;","
+
+                                                                           
+var float PotOfGoldBeaconOffset;",
+2456,PotOfGold,Kizoky,22,25,PARSED,bSpawningCash,"
+
+/** Whether or not we're currently spawning cash */
+var bool bSpawningCash;","
+
+                                                   
+var bool bSpawningCash;",
+2456,PotOfGold,Kizoky,25,27,PARSED,bLeprechaunProtected,"
+/** Whether or not Leprechaun Gary's magic is protecting his loot */
+var bool bLeprechaunProtected;","
+                                                                    
+var bool bLeprechaunProtected;",
+2456,PotOfGold,Kizoky,27,29,PARSED,CashDropCount,"
+/** Current number of MoneyPickup spawned */
+var int CashDropCount;","
+                                            
+var int CashDropCount;",
+2456,PotOfGold,Kizoky,29,31,PARSED,Rainbow,"
+/** End of the rainbow where our pot of gold is */
+var PotOfGoldBeacon Rainbow;","
+                                                  
+var PotOfGoldBeacon Rainbow;",
+2458,SkeletonMelee,Kizoky,11,14,PARSED,MeleeSwingSounds|MeleeHitSounds,"
+
+/** Various skeleton and weapon swing sounds */
+var array<sound> MeleeSwingSounds, MeleeHitSounds;","
+
+                                               
+var array<sound> MeleeSwingSounds, MeleeHitSounds;",
+2458,SkeletonMelee,Kizoky,14,17,PARSED,MeleeController,"
+
+/** Various objects that we should keep track of */
+var SkeletonMeleeController MeleeController;","
+
+                                                   
+var SkeletonMeleeController MeleeController;",
+2459,LeprechaunGaryInv,Kizoky,22,28,PARSED,WishType,"
+
+//-----------------------------------------------------------------------------
+// General Wish Variables
+
+/** Which wish are we currently granting */
+var travel EWishType WishType;","
+
+                                                                               
+                         
+
+                                           
+var travel EWishType WishType;",travel
+2459,LeprechaunGaryInv,Kizoky,28,30,PARSED,WishTimeRemaining,"
+/** Time remaining until the wish has been fulfilled */
+var travel float WishTimeRemaining;","
+                                                       
+var travel float WishTimeRemaining;",travel
+2459,LeprechaunGaryInv,Kizoky,30,36,PARSED,DickGrowTime,"
+
+//-----------------------------------------------------------------------------
+// Dick Grow Wish Variables
+
+/** Time in seconds for your dick to full grow to elephant */
+var float DickGrowTime;","
+
+                                                                               
+                           
+
+                                                             
+var float DickGrowTime;",
+2459,LeprechaunGaryInv,Kizoky,36,38,PARSED,DickGrowElapsedTime,"
+/** Time in seconds since your dick has started turning into a trumpet */
+var travel float DickGrowElapsedTime;","
+                                                                         
+var travel float DickGrowElapsedTime;",travel
+2459,LeprechaunGaryInv,Kizoky,38,40,PARSED,DickGrowSize,"
+/** New draw scale for your dick censor bubble */
+var float DickGrowSize;","
+                                                 
+var float DickGrowSize;",
+2459,LeprechaunGaryInv,Kizoky,40,42,PARSED,Dick,"
+/** Urethra attachment in the form of a censor bubble */
+var travel UrethraWeapon Dick;","
+                                                        
+var travel UrethraWeapon Dick;",travel
+2459,LeprechaunGaryInv,Kizoky,42,44,PARSED,DickGrowSound,"
+/** Sound to play when your dick grows */
+var sound DickGrowSound;","
+                                         
+var sound DickGrowSound;",
+2459,LeprechaunGaryInv,Kizoky,44,50,PARSED,InfernoDuration,"
+
+//-----------------------------------------------------------------------------
+// Hottest Person in Town Variables
+
+/** Time in seconds the Dude will stay as a human inferno */
+var float InfernoDuration;","
+
+                                                                               
+                                   
+
+                                                            
+var float InfernoDuration;",
+2459,LeprechaunGaryInv,Kizoky,50,52,PARSED,InfernoElapsedTime,"
+/** Time in seconds since the Dude has initiated his wish */
+var travel float InfernoElapsedTime;","
+                                                            
+var travel float InfernoElapsedTime;",travel
+2459,LeprechaunGaryInv,Kizoky,52,54,PARSED,InfernoExplosionInterval,"
+/** Time in seconds between inferno explosions */
+var float InfernoExplosionInterval;","
+                                                 
+var float InfernoExplosionInterval;",
+2459,LeprechaunGaryInv,Kizoky,54,60,PARSED,HotBitchesAttackDelay,"
+
+//-----------------------------------------------------------------------------
+// Hot Bitches Wish Variables
+
+/** Time in seconds after their spawn for them to turn on the Dude  */
+var float HotBitchesAttackDelay;","
+
+                                                                               
+                             
+
+                                                                      
+var float HotBitchesAttackDelay;",
+2459,LeprechaunGaryInv,Kizoky,60,62,PARSED,HotBitchesSpawnLocations,"
+/** Locations and by extent, the number of HotBitches to spawn */
+var array<vector> HotBitchesSpawnLocations;","
+                                                                 
+var array<vector> HotBitchesSpawnLocations;",
+2459,LeprechaunGaryInv,Kizoky,62,64,PARSED,HotBitches,"
+/** List of the hot bitches just spawned so we may make them go berserk */
+var array<DogPawn> HotBitches;","
+                                                                          
+var array<DogPawn> HotBitches;",
+2459,LeprechaunGaryInv,Kizoky,64,70,PARSED,MiniDudeThirdPersonViewTime,"
+
+//-----------------------------------------------------------------------------
+// Infinite Wishes Backfire Variables
+
+/** Time in seconds to view the Dude when he's turned into a leprechaun */
+var float MiniDudeThirdPersonViewTime;","
+
+                                                                               
+                                     
+
+                                                                          
+var float MiniDudeThirdPersonViewTime;",
+2459,LeprechaunGaryInv,Kizoky,70,72,PARSED,MiniDudeElapsedTime,"
+/** Time in seconds since the start of viewing the Dude in third person */
+var travel float MiniDudeElapsedTime;","
+                                                                          
+var travel float MiniDudeElapsedTime;",travel
+2459,LeprechaunGaryInv,Kizoky,72,74,PARSED,MiniDudeTransformCommentary,"
+/** Sound to play of the Dude saying ""You gotta be fucking kidding me"" */
+var sound MiniDudeTransformCommentary;","
+                                                                         
+var sound MiniDudeTransformCommentary;",
+2460,SkeletonKamikaze,Kizoky,12,15,PARSED,SuicideSound,"
+
+/** Various sounds we should play to signify us suicide bombing */
+var sound SuicideSound;","
+
+                                                                  
+var sound SuicideSound;",
+2460,SkeletonKamikaze,Kizoky,15,16,PARSED,BombBeepSound,"
+var sound BombBeepSound;","
+var sound BombBeepSound;",
+2460,SkeletonKamikaze,Kizoky,16,17,PARSED,OutOfTimeSounds,"
+var array<sound> OutOfTimeSounds;","
+var array<sound> OutOfTimeSounds;",
+2460,SkeletonKamikaze,Kizoky,17,19,PARSED,ExplosionEmitterClass,"
+
+var class<P2Emitter> ExplosionEmitterClass;","
+
+var class<P2Emitter> ExplosionEmitterClass;",
+2460,SkeletonKamikaze,Kizoky,19,21,PARSED,BombBeepMarker,"
+
+var class<TimedMarker> BombBeepMarker;","
+
+var class<TimedMarker> BombBeepMarker;",
+2461,PotOfGoldNode,Kizoky,7,10,PARSED,PotOfGoldGroundOffset,"
+
+/** Distance from the ground to move the pot of gold up */
+var float PotOfGoldGroundOffset;","
+
+                                                          
+var float PotOfGoldGroundOffset;",
+2465,SkeletonSwordShield,Kizoky,12,15,PARSED,ShieldStaticMesh,"
+
+/** StaticMesh to check for in a bolton to change the collision settings */
+var StaticMesh ShieldStaticMesh;","
+
+                                                                           
+var StaticMesh ShieldStaticMesh;",
+2467,GaryGhostController,Kizoky,7,10,PARSED,DestReachedRange,"
+
+/** Distance away from the MoveTarget that's considered reached */
+var float DestReachedRange;","
+
+                                                                  
+var float DestReachedRange;",
+2467,GaryGhostController,Kizoky,10,13,PARSED,IdleThinkInterval,"
+
+/** Time in econds before Gary Ghost ""thinks"" while Idle */
+var float IdleThinkInterval;","
+
+                                                           
+var float IdleThinkInterval;",
+2467,GaryGhostController,Kizoky,13,15,PARSED,WanderThinkInterval,"
+/** Time in seconds before Gary Ghost ""thinks"" while Wandering */
+var float WanderThinkInterval;","
+                                                                 
+var float WanderThinkInterval;",
+2467,GaryGhostController,Kizoky,15,16,PARSED,IdleSoundInterval,"
+var float IdleSoundInterval;","
+var float IdleSoundInterval;",
+2467,GaryGhostController,Kizoky,16,19,PARSED,IdleAnims,"
+
+/** List of idle animations for Gary Ghost */
+var array<AnimInfo> IdleAnims;","
+
+                                             
+var array<AnimInfo> IdleAnims;",
+2467,GaryGhostController,Kizoky,19,22,PARSED,FadeAnim,"
+
+/** Fade-out anim */
+var AnimInfo FadeAnim;","
+
+                    
+var AnimInfo FadeAnim;",
+2467,GaryGhostController,Kizoky,22,25,PARSED,FadeSounds,"
+
+/** Sound to play when fading out */
+var array<String> FadeSounds;","
+
+                                    
+var array<String> FadeSounds;",
+2467,GaryGhostController,Kizoky,25,28,PARSED,IdleSounds,"
+
+/** Sound to play when roaming */
+var array<String> IdleSounds;","
+
+                                 
+var array<String> IdleSounds;",
+2467,GaryGhostController,Kizoky,28,31,PARSED,WanderDest,"
+
+/** Random PathNode to walk to */
+var PathNode WanderDest;","
+
+                                 
+var PathNode WanderDest;",
+2467,GaryGhostController,Kizoky,31,34,PARSED,WalkSpeed,"
+
+/** Speed that Gary Ghost will move at when just wandering around */
+var float WalkSpeed;","
+
+                                                                    
+var float WalkSpeed;",
+2467,GaryGhostController,Kizoky,34,37,PARSED,FadeOutStartTime|FadeOutDuration,"
+
+/** Fadeout vars */
+var float FadeOutStartTime, FadeOutDuration;","
+
+                   
+var float FadeOutStartTime, FadeOutDuration;",
+2468,PotOfGoldBeacon,Kizoky,7,10,PARSED,bInitializeRainbow,"
+
+/** Whether or not the rainbow is gorwing */
+var bool bInitializeRainbow;","
+
+                                            
+var bool bInitializeRainbow;",
+2468,PotOfGoldBeacon,Kizoky,10,13,PARSED,RainbowInitElapsedTime,"
+
+/** Time in seconds since the rainbow has been initialized */
+var float RainbowInitElapsedTime;","
+
+                                                             
+var float RainbowInitElapsedTime;",
+2468,PotOfGoldBeacon,Kizoky,13,15,PARSED,RainbowInitTime,"
+/** Time in seconds for the rainbow to extend vertically to it's height */
+var float RainbowInitTime;","
+                                                                          
+var float RainbowInitTime;",
+2468,PotOfGoldBeacon,Kizoky,15,18,PARSED,RainbowRotationOffset,"
+
+/** Rotation offset to add to the player direction */
+var int RainbowRotationOffset;","
+
+                                                     
+var int RainbowRotationOffset;",
+2468,PotOfGoldBeacon,Kizoky,18,20,PARSED,RainbowGrowRadius,"
+/** Distance away from the rainbow will scale larger so the player can see */
+var float RainbowGrowRadius;","
+                                                                             
+var float RainbowGrowRadius;",
+2468,PotOfGoldBeacon,Kizoky,20,22,PARSED,RainbowGrowRatio,"
+/** Scale increase for every Unreal Unit the player is away from the beacon */
+var float RainbowGrowRatio;","
+                                                                              
+var float RainbowGrowRatio;",
+2468,PotOfGoldBeacon,Kizoky,22,25,PARSED,Player,"
+
+/** Pawn the player is currently using */
+var Pawn Player;","
+
+                                         
+var Pawn Player;",
+2469,EasterEggFragment,Kizoky,8,10,PARSED,BreakVelocity,"
+
+var float BreakVelocity;","
+
+var float BreakVelocity;",
+2469,EasterEggFragment,Kizoky,10,11,PARSED,FragmentLifespan,"
+var float FragmentLifespan;","
+var float FragmentLifespan;",
+2471,SkeletonExplosion,Kizoky,9,11,PARSED,SkeletonGibSound,"
+
+var sound SkeletonGibSound;","
+
+var sound SkeletonGibSound;",
+2476,SkeletonMace,Kizoky,12,14,PARSED,MeleeGroundHit,"
+
+var array<sound> MeleeGroundHit;","
+
+var array<sound> MeleeGroundHit;",
+2478,SkeletonSwordShieldController,Kizoky,10,12,PARSED,SkeletonShieldWalkAnim,"
+
+var AnimInfo SkeletonShieldWalkAnim;","
+
+var AnimInfo SkeletonShieldWalkAnim;",
+2479,BoneSplat,Kizoky,7,8,PARSED,TexSprites,"
+var() Texture TexSprites[SPLAT_NUM];","
+var() Texture TexSprites[SPLAT_NUM];",
+2479,BoneSplat,Kizoky,8,9,PARSED,sizerange,"
+var float sizerange;","
+var float sizerange;",
+2479,BoneSplat,Kizoky,9,10,PARSED,sizestart,"
+var float sizestart;","
+var float sizestart;",
+2494,EnemyHealthBarManager,Kizoky,1,3,PARSED,BackgroundSize,"
+
+var int BackgroundSize;","
+
+var int BackgroundSize;",
+2494,EnemyHealthBarManager,Kizoky,3,4,PARSED,BackgroundScale,"
+var float BackgroundScale;","
+var float BackgroundScale;",
+2494,EnemyHealthBarManager,Kizoky,4,5,PARSED,BackgroundPositionRatioX,"
+var float BackgroundPositionRatioX;","
+var float BackgroundPositionRatioX;",
+2494,EnemyHealthBarManager,Kizoky,5,6,PARSED,BackgroundPositionRatioY,"
+var float BackgroundPositionRatioY;","
+var float BackgroundPositionRatioY;",
+2494,EnemyHealthBarManager,Kizoky,6,7,PARSED,BackgroundTexture,"
+var Texture BackgroundTexture;","
+var Texture BackgroundTexture;",
+2494,EnemyHealthBarManager,Kizoky,7,9,PARSED,HeadSize,"
+
+var int HeadSize;","
+
+var int HeadSize;",
+2494,EnemyHealthBarManager,Kizoky,9,10,PARSED,HeadScale,"
+var float HeadScale;","
+var float HeadScale;",
+2494,EnemyHealthBarManager,Kizoky,10,11,PARSED,HeadPositionRatioX,"
+var float HeadPositionRatioX;","
+var float HeadPositionRatioX;",
+2494,EnemyHealthBarManager,Kizoky,11,12,PARSED,HeadPositionRatioY,"
+var float HeadPositionRatioY;","
+var float HeadPositionRatioY;",
+2494,EnemyHealthBarManager,Kizoky,12,13,PARSED,HeadTexture,"
+var Texture HeadTexture;","
+var Texture HeadTexture;",
+2494,EnemyHealthBarManager,Kizoky,13,15,PARSED,BarSize,"
+
+var int BarSize;","
+
+var int BarSize;",
+2494,EnemyHealthBarManager,Kizoky,15,16,PARSED,BarScale,"
+var float BarScale;","
+var float BarScale;",
+2494,EnemyHealthBarManager,Kizoky,16,17,PARSED,BarPositionRatioX,"
+var float BarPositionRatioX;","
+var float BarPositionRatioX;",
+2494,EnemyHealthBarManager,Kizoky,17,18,PARSED,BarPositionRatioY,"
+var float BarPositionRatioY;","
+var float BarPositionRatioY;",
+2494,EnemyHealthBarManager,Kizoky,18,19,PARSED,BarBackgroundPositionRatioX,"
+var float BarBackgroundPositionRatioX;","
+var float BarBackgroundPositionRatioX;",
+2494,EnemyHealthBarManager,Kizoky,19,20,PARSED,BarBackgroundPositionRatioY,"
+var float BarBackgroundPositionRatioY;","
+var float BarBackgroundPositionRatioY;",
+2494,EnemyHealthBarManager,Kizoky,20,21,PARSED,BarDrawLengthX,"
+var float BarDrawLengthX;","
+var float BarDrawLengthX;",
+2494,EnemyHealthBarManager,Kizoky,21,22,PARSED,BarDrawLengthY,"
+var float BarDrawLengthY;","
+var float BarDrawLengthY;",
+2494,EnemyHealthBarManager,Kizoky,22,23,PARSED,BarBackgroundDrawLengthX,"
+var float BarBackgroundDrawLengthX;","
+var float BarBackgroundDrawLengthX;",
+2494,EnemyHealthBarManager,Kizoky,23,24,PARSED,BarBackgroundDrawLengthY,"
+var float BarBackgroundDrawLengthY;","
+var float BarBackgroundDrawLengthY;",
+2494,EnemyHealthBarManager,Kizoky,24,25,PARSED,BarTexture,"
+var Texture BarTexture;","
+var Texture BarTexture;",
+2494,EnemyHealthBarManager,Kizoky,25,27,PARSED,bShowHealthBar,"
+
+var bool bShowHealthBar;","
+
+var bool bShowHealthBar;",
+2494,EnemyHealthBarManager,Kizoky,27,28,PARSED,Enemy,"
+var P2Pawn Enemy;","
+var P2Pawn Enemy;",
+2494,EnemyHealthBarManager,Kizoky,28,29,PARSED,Player,"
+var PlayerController Player;","
+var PlayerController Player;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,1,3,PARSED,BackgroundSize,"
+
+var(Action) int BackgroundSize;","
+
+var(Action) int BackgroundSize;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,3,4,PARSED,BackgroundScale,"
+var(Action) float BackgroundScale;","
+var(Action) float BackgroundScale;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,4,5,PARSED,BackgroundPositionRatioX,"
+var(Action) float BackgroundPositionRatioX;","
+var(Action) float BackgroundPositionRatioX;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,5,6,PARSED,BackgroundPositionRatioY,"
+var(Action) float BackgroundPositionRatioY;","
+var(Action) float BackgroundPositionRatioY;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,6,7,PARSED,BackgroundTexture,"
+var(Action) Texture BackgroundTexture;","
+var(Action) Texture BackgroundTexture;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,7,9,PARSED,HeadSize,"
+
+var(Action) int HeadSize;","
+
+var(Action) int HeadSize;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,9,10,PARSED,HeadScale,"
+var(Action) float HeadScale;","
+var(Action) float HeadScale;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,10,11,PARSED,HeadPositionRatioX,"
+var(Action) float HeadPositionRatioX;","
+var(Action) float HeadPositionRatioX;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,11,12,PARSED,HeadPositionRatioY,"
+var(Action) float HeadPositionRatioY;","
+var(Action) float HeadPositionRatioY;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,12,13,PARSED,HeadTexture,"
+var(Action) Texture HeadTexture;","
+var(Action) Texture HeadTexture;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,13,15,PARSED,BarSize,"
+
+var(Action) int BarSize;","
+
+var(Action) int BarSize;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,15,16,PARSED,BarScale,"
+var(Action) float BarScale;","
+var(Action) float BarScale;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,16,17,PARSED,BarPositionRatioX,"
+var(Action) float BarPositionRatioX;","
+var(Action) float BarPositionRatioX;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,17,18,PARSED,BarPositionRatioY,"
+var(Action) float BarPositionRatioY;","
+var(Action) float BarPositionRatioY;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,18,19,PARSED,BarBackgroundPositionRatioX,"
+var(Action) float BarBackgroundPositionRatioX;","
+var(Action) float BarBackgroundPositionRatioX;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,19,20,PARSED,BarBackgroundPositionRatioY,"
+var(Action) float BarBackgroundPositionRatioY;","
+var(Action) float BarBackgroundPositionRatioY;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,20,21,PARSED,BarDrawLengthX,"
+var(Action) float BarDrawLengthX;","
+var(Action) float BarDrawLengthX;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,21,22,PARSED,BarDrawLengthY,"
+var(Action) float BarDrawLengthY;","
+var(Action) float BarDrawLengthY;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,22,23,PARSED,BarBackgroundDrawLengthX,"
+var(Action) float BarBackgroundDrawLengthX;","
+var(Action) float BarBackgroundDrawLengthX;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,23,24,PARSED,BarBackgroundDrawLengthY,"
+var(Action) float BarBackgroundDrawLengthY;","
+var(Action) float BarBackgroundDrawLengthY;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,24,25,PARSED,BarTexture,"
+var(Action) Texture BarTexture;","
+var(Action) Texture BarTexture;",
+2495,ACTION_AddEnemyHealthBarInteraction,Kizoky,25,27,PARSED,EnemyTag,"
+
+var(Action) name EnemyTag;","
+
+var(Action) name EnemyTag;",
+2496,DisplayManager,Kizoky,27,29,PARSED,ActorInfo,"
+
+var() array<ActorStruct> ActorInfo;","
+
+var() array<ActorStruct> ActorInfo;",
+2497,ACTION_ChangeSkin,Kizoky,1,3,PARSED,ActorTag,"
+
+var(Action) name ActorTag;","
+
+var(Action) name ActorTag;",
+2497,ACTION_ChangeSkin,Kizoky,3,5,PARSED,NewBodySkins,"
+
+var(Action) array<Material> NewBodySkins;","
+
+var(Action) array<Material> NewBodySkins;",
+2497,ACTION_ChangeSkin,Kizoky,5,6,PARSED,NewHeadSkins,"
+var(Action) array<Material> NewHeadSkins;","
+var(Action) array<Material> NewHeadSkins;",
+2497,ACTION_ChangeSkin,Kizoky,6,7,PARSED,NewActorSkins,"
+var(Action) array<Material> NewActorSkins;","
+var(Action) array<Material> NewActorSkins;",
+2498,ACTION_FindTarget,Kizoky,1,3,PARSED,bRandomize,"
+
+var(Action) bool bRandomize;","
+
+var(Action) bool bRandomize;",
+2498,ACTION_FindTarget,Kizoky,3,4,PARSED,TargetTag,"
+var(Action) array<name> TargetTag;","
+var(Action) array<name> TargetTag;",
+2498,ACTION_FindTarget,Kizoky,4,6,PARSED,TargetIndex,"
+
+var int TargetIndex;","
+
+var int TargetIndex;",
+2498,ACTION_FindTarget,Kizoky,6,7,PARSED,Target,"
+var transient Pawn Target;","
+var transient Pawn Target;",transient
+2499,ACTION_ShootWeapon,Kizoky,1,3,PARSED,bPrimaryFire,"
+
+var(Action) bool bPrimaryFire;","
+
+var(Action) bool bPrimaryFire;",
+2499,ACTION_ShootWeapon,Kizoky,3,4,PARSED,bMustBeVisable,"
+var(Action) bool bMustBeVisable;","
+var(Action) bool bMustBeVisable;",
+2499,ACTION_ShootWeapon,Kizoky,4,5,PARSED,bAvoidsShootingPlayer,"
+var(Action) bool bAvoidsShootingPlayer;","
+var(Action) bool bAvoidsShootingPlayer;",
+2499,ACTION_ShootWeapon,Kizoky,5,6,PARSED,AvoidTag,"
+var(Action) name AvoidTag;","
+var(Action) name AvoidTag;",
+2499,ACTION_ShootWeapon,Kizoky,6,8,PARSED,AvoidActor,"
+
+var Actor AvoidActor;","
+
+var Actor AvoidActor;",
+2500,ACTION_SayList,Kizoky,1,3,PARSED,SoundList,"
+
+var(Action) array<sound> SoundList;","
+
+var(Action) array<sound> SoundList;",
+2500,ACTION_SayList,Kizoky,3,4,PARSED,Volume,"
+var(Action)	float Volume;","
+var(Action)	float Volume;",
+2500,ACTION_SayList,Kizoky,4,5,PARSED,bYell,"
+var(Action)	bool bYell;","
+var(Action)	bool bYell;",
+2500,ACTION_SayList,Kizoky,5,6,PARSED,bAllowRepeats,"
+var(Action) bool bAllowRepeats;","
+var(Action) bool bAllowRepeats;",
+2500,ACTION_SayList,Kizoky,6,7,PARSED,bWaitUntilFinished,"
+var(Action)	bool bWaitUntilFinished;","
+var(Action)	bool bWaitUntilFinished;",
+2500,ACTION_SayList,Kizoky,7,8,PARSED,bRandomizeSayList,"
+var(Action) bool bRandomizeSayList;","
+var(Action) bool bRandomizeSayList;",
+2500,ACTION_SayList,Kizoky,8,9,PARSED,Radius,"
+var(Action)	float Radius;","
+var(Action)	float Radius;",
+2500,ACTION_SayList,Kizoky,9,11,PARSED,bAttenuate,"
+
+var	bool bAttenuate;","
+
+var	bool bAttenuate;",
+2500,ACTION_SayList,Kizoky,11,12,PARSED,SoundListIndx,"
+var int SoundListIndx;","
+var int SoundListIndx;",
+2501,ArcadePawnSpawner,Kizoky,1,3,PARSED,InitDialogClass,"
+
+var(PawnSpawner) class<P2Dialog> InitDialogClass;","
+
+var(PawnSpawner) class<P2Dialog> InitDialogClass;",
+2501,ArcadePawnSpawner,Kizoky,3,4,UNPARSED,,"
+var(PawnSpawner) array< class<Inventory> > InitBaseEquipment;","
+var(PawnSpawner) array< class<Inventory> > InitBaseEquipment;",
+2501,ArcadePawnSpawner,Kizoky,4,6,PARSED,Player,"
+
+var P2Pawn Player;","
+
+var P2Pawn Player;",
+2502,ACTION_ChangePosition,Kizoky,1,3,PARSED,bShootWhileMove,"
+
+var/*(Action)*/ bool bShootWhileMove;","
+
+var             bool bShootWhileMove;",
+2502,ACTION_ChangePosition,Kizoky,3,4,PARSED,bFacePath,"		// Not functional
+var(Action) bool bFacePath;","		                 
+var(Action) bool bFacePath;",
+2502,ACTION_ChangePosition,Kizoky,4,5,PARSED,MoveChance,"					// Whether we should face our destination
+var(Action) float MoveChance;","					                                         
+var(Action) float MoveChance;",
+2502,ACTION_ChangePosition,Kizoky,5,6,PARSED,DestinationTags,"				// Chance to actually move, from 0.0 (no chance) to 1.0 (guaranteed).
+var(Action) array<name> DestinationTags;","				                                                                     
+var(Action) array<name> DestinationTags;",
+2502,ACTION_ChangePosition,Kizoky,6,8,PARSED,DestinationTag,"	// Picks a random destination from these points.
+
+var name DestinationTag;","	                                                
+
+var name DestinationTag;",
+2502,ACTION_ChangePosition,Kizoky,8,9,PARSED,MoveTarget,"
+var Actor MoveTarget;","
+var Actor MoveTarget;",
+2502,ACTION_ChangePosition,Kizoky,9,10,PARSED,MyPawn,"
+var transient Pawn MyPawn;","
+var transient Pawn MyPawn;",transient
+2502,ACTION_ChangePosition,Kizoky,10,11,PARSED,bDeterminedDestination,"
+var bool bDeterminedDestination;","
+var bool bDeterminedDestination;",
+2505,ArcadePointPlus,Kizoky,17,22,PARSED,TokensRequired,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Public vars
+///////////////////////////////////////////////////////////////////////////////
+var(Token) int TokensRequired;","
+
+                                                                               
+              
+                                                                               
+var(Token) int TokensRequired;",
+2505,ArcadePointPlus,Kizoky,22,23,PARSED,RequiredTokenClass,"				// Number of tokens needed to play
+var(Token) class<P2PowerupInv> RequiredTokenClass;","				                                  
+var(Token) class<P2PowerupInv> RequiredTokenClass;",
+2505,ArcadePointPlus,Kizoky,23,27,PARSED,URL,"
+											// Class of tokens required
+											// Some arcades may use different
+											// tokens
+var(ArcadeGame) string URL;","
+											                           
+											                                 
+											         
+var(ArcadeGame) string URL;",
+2505,ArcadePointPlus,Kizoky,27,28,PARSED,bTakeHisInventory,"					// Bonus level to send player to
+var(ArcadeGame) bool bTakeHisInventory;","					                                
+var(ArcadeGame) bool bTakeHisInventory;",
+2505,ArcadePointPlus,Kizoky,28,30,PARSED,bActive,"		// Whether to take the player's
+											// inventory at the new level
+var(ArcadeGame) bool bActive;","		                               
+											                             
+var(ArcadeGame) bool bActive;",
+2505,ArcadePointPlus,Kizoky,30,31,PARSED,bSetActiveOnTrigger,"				// Disabled if false
+var(ArcadeGame) bool bSetActiveOnTrigger;","				                    
+var(ArcadeGame) bool bSetActiveOnTrigger;",
+2505,ArcadePointPlus,Kizoky,31,33,PARSED,GimmeAToken,"	// Sets active when triggered
+
+var(ArcadeSounds) Sound GimmeAToken;","	                             
+
+var(ArcadeSounds) Sound GimmeAToken;",
+2505,ArcadePointPlus,Kizoky,33,35,PARSED,ReadyToPlay,"
+//var(ArcadeSounds) Sound TokenTaken;
+var(ArcadeSounds) Sound ReadyToPlay;","
+                                     
+var(ArcadeSounds) Sound ReadyToPlay;",
+2505,ArcadePointPlus,Kizoky,35,37,PARSED,InsertMoneyMessage,"
+
+var(Local) localized string InsertMoneyMessage;","
+
+var(Local) localized string InsertMoneyMessage;",localized
+2505,ArcadePointPlus,Kizoky,37,38,PARSED,NoMoneyMessage,"
+var(Local) localized string NoMoneyMessage;","
+var(Local) localized string NoMoneyMessage;",localized
+2505,ArcadePointPlus,Kizoky,38,39,PARSED,GetReadyMessage,"
+var(Local) localized string GetReadyMessage;","
+var(Local) localized string GetReadyMessage;",localized
+2505,ArcadePointPlus,Kizoky,39,50,PARSED,OurPlayer,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Internal
+///////////////////////////////////////////////////////////////////////////////
+//var int TokensNeeded;				// Number of tokens needed to play
+									// This is decreased when the player
+									// inserts tokens. When it reaches 0 we
+									// are satisfied and will allow the bonus
+									// stage to begin.
+
+var PlayerController OurPlayer;","
+
+                                                                               
+           
+                                                                               
+                                                             
+									                                    
+									                                       
+									                                         
+									                  
+
+var PlayerController OurPlayer;",
+2505,ArcadePointPlus,Kizoky,50,51,PARSED,bAlreadyPaid,"		// Player controller we're dealing with
+var bool bAlreadyPaid;","		                                       
+var bool bAlreadyPaid;",
+2508,ACTION_ChangeLoggingStatus,Kizoky,1,3,PARSED,bAllowLogging,"
+
+var(Action) bool bAllowLogging;","
+
+var(Action) bool bAllowLogging;",
+2509,ACTION_WaitForTimerVariable,Kizoky,1,3,PARSED,MinPauseTime,"
+
+var(Action) float MinPauseTime;","
+
+var(Action) float MinPauseTime;",
+2509,ACTION_WaitForTimerVariable,Kizoky,3,4,PARSED,MaxPauseTime,"
+var(Action) float MaxPauseTime;","
+var(Action) float MaxPauseTime;",
+2510,ACTION_Nothing,Kizoky,1,3,PARSED,ReasonForNothing,"
+
+var(Action) string ReasonForNothing;","
+
+var(Action) string ReasonForNothing;",
+2512,ArcadeURL,Kizoky,3,5,PARSED,RestartURL,"
+
+var(Arcade) string RestartURL;","
+
+var(Arcade) string RestartURL;",
+2515,ACTION_SetActorHidden,Kizoky,5,7,PARSED,ActorTag,"
+
+var(Action) Name ActorTag;","
+
+var(Action) Name ActorTag;",
+2515,ACTION_SetActorHidden,Kizoky,7,8,PARSED,bHidden,"
+var(Action) bool bHidden;","
+var(Action) bool bHidden;",
+2516,ACTION_LinkSkelAnim,Kizoky,5,7,PARSED,NewAnim,"
+
+var(Action) MeshAnimation NewAnim;","
+
+var(Action) MeshAnimation NewAnim;",
+2519,ShellRootWindow,STP,13,20,PARSED,MyMenu,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuCW					MyMenu;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var ShellMenuCW					MyMenu;",
+2519,ShellRootWindow,STP,20,21,PARSED,bShowedEULA,"
+var bool						bShowedEULA;","
+var bool						bShowedEULA;",
+2519,ShellRootWindow,STP,21,22,PARSED,bMainMenuShownViaESC,"
+var bool						bMainMenuShownViaESC;","
+var bool						bMainMenuShownViaESC;",
+2519,ShellRootWindow,STP,22,23,PARSED,bGameMenu,"
+var bool						bGameMenu;","
+var bool						bGameMenu;",
+2519,ShellRootWindow,STP,23,24,PARSED,bVirgin,"
+var bool						bVirgin;","
+var bool						bVirgin;",
+2519,ShellRootWindow,STP,24,25,PARSED,bPrecache,"
+var bool						bPrecache;","
+var bool						bPrecache;",
+2519,ShellRootWindow,STP,25,26,PARSED,bDidPrecache,"
+var bool						bDidPrecache;","
+var bool						bDidPrecache;",
+2519,ShellRootWindow,STP,26,27,PARSED,bLaunchedMultiplayer,"
+var bool						bLaunchedMultiplayer;","
+var bool						bLaunchedMultiplayer;",
+2519,ShellRootWindow,STP,27,29,PARSED,bDisabled,"
+// Disable the menu for level changes
+var bool						bDisabled;","
+                                      
+var bool						bDisabled;",
+2519,ShellRootWindow,STP,29,30,PARSED,DisableMenuTimer,"
+var float						DisableMenuTimer;","
+var float						DisableMenuTimer;",
+2519,ShellRootWindow,STP,31,33,PARSED,LoadingTexture,"
+
+var Texture						LoadingTexture;","
+
+var Texture						LoadingTexture;",
+2519,ShellRootWindow,STP,33,34,PARSED,ConnectingMessage,"
+var localized string			ConnectingMessage;","
+var localized string			ConnectingMessage;",localized
+2519,ShellRootWindow,STP,34,35,PARSED,LoadingMessage,"
+var localized string			LoadingMessage;","
+var localized string			LoadingMessage;",localized
+2519,ShellRootWindow,STP,35,36,PARSED,bShowedLoadTexture,"
+var bool						bShowedLoadTexture;","
+var bool						bShowedLoadTexture;",
+2519,ShellRootWindow,STP,36,37,PARSED,bLockErrorWindow,"
+var bool						bLockErrorWindow;","
+var bool						bLockErrorWindow;",
+2519,ShellRootWindow,STP,37,39,PARSED,FontInfoClass,"
+
+var string						FontInfoClass;","
+
+var string						FontInfoClass;",
+2519,ShellRootWindow,STP,39,40,PARSED,MyFont,"			// which FontInfo class to use
+var FontInfo					MyFont;","			                               
+var FontInfo					MyFont;",
+2519,ShellRootWindow,STP,40,42,PARSED,InstalledTitle,"					// current FontInfo (various sizes, etc)
+
+var globalconfig String			InstalledTitle;","					                                         
+
+var globalconfig String			InstalledTitle;",globalconfig
+2519,ShellRootWindow,STP,42,43,PARSED,InstalledType,"
+var globalconfig String			InstalledType;","
+var globalconfig String			InstalledType;",globalconfig
+2519,ShellRootWindow,STP,43,44,PARSED,InstalledCountry,"
+var globalconfig String			InstalledCountry;","
+var globalconfig String			InstalledCountry;",globalconfig
+2519,ShellRootWindow,STP,44,45,PARSED,InstalledVersion,"
+var globalconfig String			InstalledVersion;","
+var globalconfig String			InstalledVersion;",globalconfig
+2519,ShellRootWindow,STP,45,46,PARSED,InstalledDescription,"
+var String						InstalledDescription;","
+var String						InstalledDescription;",
+2519,ShellRootWindow,STP,46,48,PARSED,MinRes,"
+
+var globalconfig String			MinRes;","
+
+var globalconfig String			MinRes;",globalconfig
+2519,ShellRootWindow,STP,48,49,PARSED,LowGameRes,"					// Minimum res that menu system will fit into
+var String						LowGameRes;","					                                              
+var String						LowGameRes;",
+2519,ShellRootWindow,STP,49,51,UNPARSED,,"				// Res to use for game if less than MinRes
+
+var array<class<ShellMenuCW> >	BackStack;","				                                           
+
+var array<class<ShellMenuCW> >	BackStack;",
+2519,ShellRootWindow,STP,51,53,PARSED,BeatDemoMenu,"				// Stack used to implement ""go back"" functionality
+
+var class<ShellMenuCW>			BeatDemoMenu;","				                                                   
+
+var class<ShellMenuCW>			BeatDemoMenu;",
+2519,ShellRootWindow,STP,53,54,PARSED,TimedOutDemoMenu,"			// Menu you get to sent to when you beat the demo
+var class<ShellMenuCW>			TimedOutDemoMenu;","			                                                  
+var class<ShellMenuCW>			TimedOutDemoMenu;",
+2519,ShellRootWindow,STP,54,55,PARSED,ArrestedDemoMenu,"		// Menu you get when you just timed out the demo (didn't beat it)
+var class<ShellMenuCW>			ArrestedDemoMenu;","		                                                                  
+var class<ShellMenuCW>			ArrestedDemoMenu;",
+2519,ShellRootWindow,STP,55,56,PARSED,DifficultyPatchMenu,"		// Menu you get when you get arrested in demo.
+var class<ShellMenuCW>			DifficultyPatchMenu;","		                                               
+var class<ShellMenuCW>			DifficultyPatchMenu;",
+2519,ShellRootWindow,STP,56,58,PARSED,bVerified,"	// Menu letting you set difficulty on old saves.
+
+var bool						bVerified;","	                                                 
+
+var bool						bVerified;",
+2519,ShellRootWindow,STP,58,59,PARSED,bVerifiedPicked,"				// Good to go
+var bool						bVerifiedPicked;","				              
+var bool						bVerifiedPicked;",
+2519,ShellRootWindow,STP,59,61,PARSED,BlackBox,"		// picking it
+
+var Texture						BlackBox;","		              
+
+var Texture						BlackBox;",
+2519,ShellRootWindow,STP,61,63,PARSED,bFixSave,"				// Blacks out some screen for text to show up better
+
+var bool						bFixSave;","				                                                     
+
+var bool						bFixSave;",
+2519,ShellRootWindow,STP,63,65,PARSED,openWindow,"				// If true, we need to fix an old saved game
+
+var UWindowWindow				openWindow;","				                                             
+
+var UWindowWindow				openWindow;",
+2519,ShellRootWindow,STP,65,66,PARSED,bClosing,"				// Current Join Browser Window or Host Server Window
+var bool						bClosing;","				                                                     
+var bool						bClosing;",
+2519,ShellRootWindow,STP,66,68,PARSED,HelpText,"				// In middle of closing browser window
+
+var string HelpText;","				                                       
+
+var string HelpText;",
+2519,ShellRootWindow,STP,68,70,PARSED,PreMsgX,"
+
+var float						PreMsgX;","
+
+var float						PreMsgX;",
+2519,ShellRootWindow,STP,70,71,PARSED,PreMsgY,"
+var float						PreMsgY;","
+var float						PreMsgY;",
+2519,ShellRootWindow,STP,71,72,PARSED,PreMsgDX,"
+var float						PreMsgDX;","
+var float						PreMsgDX;",
+2519,ShellRootWindow,STP,72,73,PARSED,PreMsgDY,"
+var float						PreMsgDY;","
+var float						PreMsgDY;",
+2519,ShellRootWindow,Kizoky,14,21,PARSED,MyMenu,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuCW					MyMenu;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var ShellMenuCW					MyMenu;",
+2519,ShellRootWindow,Kizoky,21,22,PARSED,bShowedEULA,"
+var bool						bShowedEULA;","
+var bool						bShowedEULA;",
+2519,ShellRootWindow,Kizoky,22,23,PARSED,bMainMenuShownViaESC,"
+var bool						bMainMenuShownViaESC;","
+var bool						bMainMenuShownViaESC;",
+2519,ShellRootWindow,Kizoky,23,24,PARSED,bGameMenu,"
+var bool						bGameMenu;","
+var bool						bGameMenu;",
+2519,ShellRootWindow,Kizoky,24,25,PARSED,bVirgin,"
+var bool						bVirgin;","
+var bool						bVirgin;",
+2519,ShellRootWindow,Kizoky,25,26,PARSED,bPrecache,"
+var bool						bPrecache;","
+var bool						bPrecache;",
+2519,ShellRootWindow,Kizoky,26,27,PARSED,bDidPrecache,"
+var bool						bDidPrecache;","
+var bool						bDidPrecache;",
+2519,ShellRootWindow,Kizoky,27,28,PARSED,bLaunchedMultiplayer,"
+var bool						bLaunchedMultiplayer;","
+var bool						bLaunchedMultiplayer;",
+2519,ShellRootWindow,Kizoky,28,30,PARSED,bDisabled,"
+// Disable the menu for level changes
+var bool						bDisabled;","
+                                     
+var bool						bDisabled;",
+2519,ShellRootWindow,Kizoky,30,31,PARSED,DisableMenuTimer,"
+var float						DisableMenuTimer;","
+var float						DisableMenuTimer;",
+2519,ShellRootWindow,Kizoky,32,34,PARSED,LoadingTexture,"
+
+var Texture						LoadingTexture;","
+
+var Texture						LoadingTexture;",
+2519,ShellRootWindow,Kizoky,34,35,PARSED,ConnectingMessage,"
+var localized string			ConnectingMessage;","
+var localized string			ConnectingMessage;",localized
+2519,ShellRootWindow,Kizoky,35,36,PARSED,LoadingMessage,"
+var localized string			LoadingMessage;","
+var localized string			LoadingMessage;",localized
+2519,ShellRootWindow,Kizoky,36,37,PARSED,bShowedLoadTexture,"
+var bool						bShowedLoadTexture;","
+var bool						bShowedLoadTexture;",
+2519,ShellRootWindow,Kizoky,37,38,PARSED,bLockErrorWindow,"
+var bool						bLockErrorWindow;","
+var bool						bLockErrorWindow;",
+2519,ShellRootWindow,Kizoky,38,40,PARSED,FontInfoClass,"
+
+var string						FontInfoClass;","
+
+var string						FontInfoClass;",
+2519,ShellRootWindow,Kizoky,40,41,PARSED,MyFont,"			// which FontInfo class to use
+var FontInfo					MyFont;","			                              
+var FontInfo					MyFont;",
+2519,ShellRootWindow,Kizoky,41,43,PARSED,InstalledTitle,"					// current FontInfo (various sizes, etc)
+
+var globalconfig String			InstalledTitle;","					                                        
+
+var globalconfig String			InstalledTitle;",globalconfig
+2519,ShellRootWindow,Kizoky,43,44,PARSED,InstalledType,"
+var globalconfig String			InstalledType;","
+var globalconfig String			InstalledType;",globalconfig
+2519,ShellRootWindow,Kizoky,44,45,PARSED,InstalledCountry,"
+var globalconfig String			InstalledCountry;","
+var globalconfig String			InstalledCountry;",globalconfig
+2519,ShellRootWindow,Kizoky,45,46,PARSED,InstalledVersion,"
+var globalconfig String			InstalledVersion;","
+var globalconfig String			InstalledVersion;",globalconfig
+2519,ShellRootWindow,Kizoky,46,47,PARSED,EngineVersion,"
+var String						EngineVersion;","
+var String						EngineVersion;",
+2519,ShellRootWindow,Kizoky,47,48,PARSED,InstalledDescription,"
+var String						InstalledDescription;","
+var String						InstalledDescription;",
+2519,ShellRootWindow,Kizoky,48,49,PARSED,HotfixText,"
+var String						HotfixText;","
+var String						HotfixText;",
+2519,ShellRootWindow,Kizoky,49,50,PARSED,bBuildDateAsHotfixText,"
+var bool						bBuildDateAsHotfixText;","
+var bool						bBuildDateAsHotfixText;",
+2519,ShellRootWindow,Kizoky,50,52,PARSED,MinRes,"
+
+var /*globalconfig*/ String			MinRes;","
+
+var                  String			MinRes;",
+2519,ShellRootWindow,Kizoky,52,53,PARSED,LowGameRes,"					// Minimum res that menu system will fit into
+var String						LowGameRes;","					                                             
+var String						LowGameRes;",
+2519,ShellRootWindow,Kizoky,53,55,UNPARSED,,"				// Res to use for game if less than MinRes
+
+var array<class<ShellMenuCW> >	BackStack;","				                                          
+
+var array<class<ShellMenuCW> >	BackStack;",
+2519,ShellRootWindow,Kizoky,55,57,PARSED,BeatDemoMenu,"				// Stack used to implement ""go back"" functionality
+
+var class<ShellMenuCW>			BeatDemoMenu;","				                                                  
+
+var class<ShellMenuCW>			BeatDemoMenu;",
+2519,ShellRootWindow,Kizoky,57,58,PARSED,TimedOutDemoMenu,"			// Menu you get to sent to when you beat the demo
+var class<ShellMenuCW>			TimedOutDemoMenu;","			                                                 
+var class<ShellMenuCW>			TimedOutDemoMenu;",
+2519,ShellRootWindow,Kizoky,58,59,PARSED,ArrestedDemoMenu,"		// Menu you get when you just timed out the demo (didn't beat it)
+var class<ShellMenuCW>			ArrestedDemoMenu;","		                                                                 
+var class<ShellMenuCW>			ArrestedDemoMenu;",
+2519,ShellRootWindow,Kizoky,59,60,PARSED,DifficultyPatchMenu,"		// Menu you get when you get arrested in demo.
+var class<ShellMenuCW>			DifficultyPatchMenu;","		                                              
+var class<ShellMenuCW>			DifficultyPatchMenu;",
+2519,ShellRootWindow,Kizoky,60,62,PARSED,bVerified,"	// Menu letting you set difficulty on old saves.
+
+var bool						bVerified;","	                                                
+
+var bool						bVerified;",
+2519,ShellRootWindow,Kizoky,62,63,PARSED,bVerifiedPicked,"				// Good to go
+var bool						bVerifiedPicked;","				             
+var bool						bVerifiedPicked;",
+2519,ShellRootWindow,Kizoky,63,65,PARSED,BlackBox,"		// picking it
+
+var Texture						BlackBox;","		             
+
+var Texture						BlackBox;",
+2519,ShellRootWindow,Kizoky,65,67,PARSED,bFixSave,"				// Blacks out some screen for text to show up better
+
+var bool						bFixSave;","				                                                    
+
+var bool						bFixSave;",
+2519,ShellRootWindow,Kizoky,67,69,PARSED,openWindow,"				// If true, we need to fix an old saved game
+
+var UWindowWindow				openWindow;","				                                            
+
+var UWindowWindow				openWindow;",
+2519,ShellRootWindow,Kizoky,69,70,PARSED,bClosing,"				// Current Join Browser Window or Host Server Window
+var bool						bClosing;","				                                                    
+var bool						bClosing;",
+2519,ShellRootWindow,Kizoky,70,72,PARSED,HelpText,"				// In middle of closing browser window
+
+var string HelpText;","				                                      
+
+var string HelpText;",
+2519,ShellRootWindow,Kizoky,72,74,PARSED,PreMsgX,"
+
+var float						PreMsgX;","
+
+var float						PreMsgX;",
+2519,ShellRootWindow,Kizoky,74,75,PARSED,PreMsgY,"
+var float						PreMsgY;","
+var float						PreMsgY;",
+2519,ShellRootWindow,Kizoky,75,76,PARSED,PreMsgDX,"
+var float						PreMsgDX;","
+var float						PreMsgDX;",
+2519,ShellRootWindow,Kizoky,76,77,PARSED,PreMsgDY,"
+var float						PreMsgDY;","
+var float						PreMsgDY;",
+2519,ShellRootWindow,Kizoky,87,90,PARSED,bEnhancedMode,"
+
+// Backport from aw7
+var bool bEnhancedMode;","
+
+                    
+var bool bEnhancedMode;",
+2519,ShellRootWindow,Kizoky,90,91,PARSED,bNoHolidays,"
+var bool bNoHolidays;","
+var bool bNoHolidays;",
+2519,ShellRootWindow,Kizoky,91,92,PARSED,StartGameURL,"
+var string StartGameURL;","
+var string StartGameURL;",
+2519,ShellRootWindow,Kizoky,92,93,PARSED,DayToShowDuringLoad,"
+var int DayToShowDuringLoad;","
+var int DayToShowDuringLoad;",
+2519,ShellRootWindow,Kizoky,93,96,PARSED,bHandledConfirm,"
+
+// blah
+var bool bHandledConfirm;","
+
+       
+var bool bHandledConfirm;",
+2519,ShellRootWindow,Kizoky,96,98,PARSED,WorkshopStatus,"
+
+var localized string			WorkshopStatus;","
+
+var localized string			WorkshopStatus;",localized
+2519,ShellRootWindow,Kizoky,98,101,PARSED,DefaultStartupMapName,"
+
+// Change by NickP: MP fix
+var string DefaultStartupMapName;","
+
+                          
+var string DefaultStartupMapName;",
+2519,ShellRootWindow,Kizoky,101,105,PARSED,StartGameInfo,"
+// End
+
+// Added by Man Chrzan: xPatch 
+var class<P2GameInfoSingle> StartGameInfo;","
+      
+
+                               
+var class<P2GameInfoSingle> StartGameInfo;",
+2519,ShellRootWindow,Kizoky,105,106,PARSED,bNoEDWeapons,"
+var bool bNoEDWeapons;","
+var bool bNoEDWeapons;",
+2519,ShellRootWindow,Kizoky,106,107,PARSED,bForceMap,"
+var bool bForceMap;","
+var bool bForceMap;",

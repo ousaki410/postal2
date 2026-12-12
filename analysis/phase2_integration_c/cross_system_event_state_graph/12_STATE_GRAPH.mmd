@@ -1,0 +1,59 @@
+```mermaid
+graph TD
+    classDef SYSTEM fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef ENTITY fill:#bbf,stroke:#333,stroke-width:2px;
+    classDef EVENT fill:#bfb,stroke:#333,stroke-width:2px;
+    # Categories as per SYSTEM_REGISTRY: 27 nodes mapped to their categories
+    # Stabilize using categories from SYSTEM_REGISTRY instead of raw node strings
+
+    # node definitions
+    Phase 2D Global Closure_even_1["INPUT_PHASE2D"]::Phase 2D Global Closure:::Phase 2D Global Closure
+    Phase 2E NPC/AI Weapons/Combat_even_2["INPUT_PHASE2E"]::Phase 2E NPC/AI Weapons/Combat:::Phase 2E NPC/AI Weapons/Combat
+    Phase 2F World/Level/Day Travel_even_3["INPUT_PHASE2F"]::Phase 2F World/Level/Day Travel:::Phase 2F World/Level/Day Travel
+    Phase 2G Inventory/Economy/Combat_even_4["INPUT_PHASE2G"]::Phase 2G Inventory/Economy/Combat:::Phase 2G Inventory/Economy/Combat
+    Integration A Player Lifecycle_even_5["INPUT_INTEGRATION_A"]::Integration A Player Lifecycle:::Integration A Player Lifecycle
+    Integration B Player State Persistence_even_6["INPUT_INTEGRATION_B"]::Integration B Player State Persistence:::Integration B Player State Persistence
+    Death & Combat System_even_7["SYSTEM_DEATH"]::Death & Combat System:::Death & Combat System
+    Respawn System_even_8["SYSTEM_REPAWN"]::Respawn System:::Respawn System
+    Save/Load System_even_9["SYSTEM_SAVE_LOAD"]::Save/Load System:::Save/Load System
+    Day Transition System_even_10["SYSTEM_DAY_TRANSITION"]::Day Transition System:::Day Transition System
+    Level Transition System_even_11["SYSTEM_LEVEL_TRAVEL"]::Level Transition System:::Level Transition System
+    Inventory System_even_12["SYSTEM_INVENTORY"]::Inventory System:::Inventory System
+    Economy System_even_13["SYSTEM_ECONOMY"]::Economy System:::Economy System
+    Combat System_even_14["SYSTEM_COMBAT"]::Combat System:::Combat System
+    NPC AI System_even_15["SYSTEM_NPC_AI"]::NPC AI System:::NPC AI System
+    Player State Persistence_even_16["SYSTEM_PLAYER_STATE"]::Player State Persistence:::Player State Persistence
+    System Entities_even_17["ENTITY_CATEGORY_SYSTEM"]::System Entities:::System Entities
+    Actor Entities_even_18["ENTITY_CATEGORY_ACTOR"]::Actor Entities:::Actor Entities
+    Item Entities_even_19["ENTITY_CATEGORY_ITEM"]::Item Entities:::Item Entities
+    Weapon Entities_even_20["ENTITY_CATEGORY_WEAPON"]::Weapon Entities:::Weapon Entities
+    Player Entities_even_21["ENTITY_CATEGORY_PLAYER"]::Player Entities:::Player Entities
+    NPC Entities_even_22["ENTITY_CATEGORY_NPC"]::NPC Entities:::NPC Entities
+    Environment Entities_even_23["ENTITY_CATEGORY_ENVIRONMENT"]::Environment Entities:::Environment Entities
+    Pickup Entities_even_24["ENTITY_CATEGORY_PICKUP"]::Pickup Entities:::Pickup Entities
+    Direct Call Events_even_25["EVENT_CATEGORY_CALL"]::Direct Call Events:::Direct Call Events
+    Event Dispatch Events_even_26["EVENT_CATEGORY_DISPATCH"]::Event Dispatch Events:::Event Dispatch Events
+    Callback Events_even_27["EVENT_CATEGORY_CALLBACK"]::Callback Events:::Callback Events
+    Property State_even_28["STATE_CATEGORY_PROPERTY"]::Property State:::Property State
+    State Transition Events_even_29["STATE_CATEGORY_TRANSITION"]::State Transition Events:::State Transition Events
+    Controller State_even_30["STATE_CATEGORY_CONTROLLER"]::Controller State:::Controller State
+    Direct Call Edges_even_31["EDGE_CATEGORY_DIRECT_CALL"]::Direct Call Edges:::Direct Call Edges
+    Native Call Edges_even_32["EDGE_CATEGORY_NATIVE_CALL"]::Native Call Edges:::Native Call Edges
+    Event Dispatch Edges_even_33["EDGE_CATEGORY_EVENT_DISPATCH"]::Event Dispatch Edges:::Event Dispatch Edges
+    Callback Edges_even_34["EDGE_CATEGORY_CALLBACK"]::Callback Edges:::Callback Edges
+    State Read Edges_even_35["EDGE_CATEGORY_STATE_READ"]::State Read Edges:::State Read Edges
+    State Write Edges_even_36["EDGE_CATEGORY_STATE_WRITE"]::State Write Edges:::State Write Edges
+    State Transition Edges_even_37["EDGE_CATEGORY_STATE_TRANSITION"]::State Transition Edges:::State Transition Edges
+    Object Create Edges_even_38["EDGE_CATEGORY_OBJECT_CREATE"]::Object Create Edges:::Object Create Edges
+    Object Destroy Request Edges_even_39["EDGE_CATEGORY_OBJECT_DESTROY_REQUEST"]::Object Destroy Request Edges:::Object Destroy Request Edges
+    Reference Assignment Edges_even_40["EDGE_CATEGORY_REFERENCE_ASSIGNMENT"]::Reference Assignment Edges:::Reference Assignment Edges
+    Ownership Relation Edges_even_41["EDGE_CATEGORY_OWNERSHIP_RELATION"]::Ownership Relation Edges:::Ownership Relation Edges
+    Possession Edges_even_42["EDGE_CATEGORY_POSSESSION"]::Possession Edges:::Possession Edges
+    Replication Association Edges_even_43["EDGE_CATEGORY_REPLICATION_ASSOCIATION"]::Replication Association Edges:::Replication Association Edges
+    Inventory Transfer Edges_even_44["EDGE_CATEGORY_INVENTORY_TRANSFER"]::Inventory Transfer Edges:::Inventory Transfer Edges
+    Serialize Edges_even_45["EDGE_CATEGORY_SERIALIZE"]::Serialize Edges:::Serialize Edges
+    Deserialize Edges_even_46["EDGE_CATEGORY_DESERIALIZE"]::Deserialize Edges:::Deserialize Edges
+    Day Transition Edges_even_47["EDGE_CATEGORY_DAY_TRANSITION"]::Day Transition Edges:::Day Transition Edges
+    Level Travel Edges_even_48["EDGE_CATEGORY_LEVEL_TRAVEL"]::Level Travel Edges:::Level Travel Edges
+    Inferred Dependency Edges_even_49["EDGE_CATEGORY_INFERRED_DEPENDENCY"]::Inferred Dependency Edges:::Inferred Dependency Edges
+```

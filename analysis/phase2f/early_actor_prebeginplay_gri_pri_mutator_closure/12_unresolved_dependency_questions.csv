@@ -1,0 +1,8 @@
+unresolved_dependency_questions.csv
+question,evidence_status,proposed.resolution,reference_file,status
+__NFUN_130__ operator identity (AND vs OR),UNRESOLVED,Bits to reconstruct full guard expression; not enough info in restored script,V5100_DIRECT,SHORT_CIRCUIT_AMBIGUITY
+bGameRelevant default value manually,UNRESOLVED,null平整如果是缺少 property_defaults info; no defaultproperties block,V5100_DIRECT,UNRESOLVED_DATA
+PRI spawned before PostNetBeginPlay,UNRESOLVED,prior phase timing shows PRI spawns after InitGame; complete validation missing,V5100_CORROBORATED,TIMING_VALIDATION
+PRI spawned before GameInfo.Login,UNRESOLVED,Prior phase timing shows PRI spawns during controller PostBeginPlay, which is during Login,V5100_CORROBORATED,TIMING_READONLY
+baseMutator check guided expression,UNRESOLVED,Prior phase timing shows InitGame sets BaseMutator; prior roll-out truth checks missing,V5100_DIRECT,ROLLABLE_TRUTH
+baseGuard condition class,MUTUAL inherent,LATE珍化,nil checkout; Mutations in prior work did not change other levels,V5100_DIRECT,PRI_SPAWN_TIMING

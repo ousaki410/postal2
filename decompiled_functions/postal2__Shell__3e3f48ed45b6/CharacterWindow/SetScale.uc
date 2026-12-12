@@ -1,0 +1,37 @@
+Package Version:118/2
+Build:Unknown
+Branch:UELib.Branch.DefaultEngineBranch
+Package Flags:0x1:AllowDownload;0x4:ServerSideOnly;
+Names Count:3769 Names Offset:64 Exports Count:5641 Exports Offset:1367140 Imports Count:953 Imports Offset:1358603
+GUID:BF2D848840C2048D4C696786C6E5E1C8
+Generations Count:1
+Performing command: 'obj decompile Shell.CharacterWindow.SetScale'
+function SetScale()
+{
+	local float NewScale;
+
+	CharacterScale = NewScale;
+	// End:0x18
+	if(__NFUN_114__(Character, none))
+	{
+		return;
+	}
+	Character.SetDrawScale(CharacterScale);
+	Character.myHead.SetDrawScale(CharacterScale);
+	i = 0;
+	J0x50:
+
+	// End:0xCE [Loop If]
+	if(__NFUN_150__(i, 8))
+	{
+		// End:0xC4
+		if(__NFUN_130__(__NFUN_129__(Character.Boltons[i].bInActive), __NFUN_119__(Character.Boltons[i].part, none)))
+		{
+			Character.Boltons[i].part.SetDrawScale(CharacterScale);
+		}
+		__NFUN_165__(i);
+		// [Loop Continue]
+		goto J0x50;
+	}
+	return;
+}

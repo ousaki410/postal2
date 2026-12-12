@@ -1,0 +1,22 @@
+artifact_id,filename,description,file_type,size_bytes,sha256,status,notes
+174,174_batch07_worklist.csv,Batch 07 worklist (50 classes selected from 833 PENDING),CSV,13339,9bffd5245345bc0cc6d6e1ee8e66d2992a29c870d98d7038eab7beacd36b9322,FROZEN,Original artifact
+175,175_batch07_post_remaining_class_manifest.csv,Post-Batch 07 remaining class manifest (783 PENDING),CSV,164815,da230065baf2988515f849af04b55f29cbd5c824a0765150f13564ec4f5dcc26,FROZEN,Original artifact
+176,176_batch07_frozen_evidence_manifest.sha256,SHA-256 manifest for frozen evidence (174-182),SHA256,19194,b9dbe33a7f56c08533bacc0bf85aabd5cf338a4b1369cc659dc89444337426df,FROZEN,Original artifact
+177,177_batch07_source_resolution.csv,Source tree resolution for 50 classes (48 BOTH, 2 KIZOKY_ONLY),CSV,9161,9b54a96837ca15a0cd264b66d8fc47879be037d3cfc61c2f4932b4f766cc1d01,FROZEN,Original artifact
+178,178_batch07_parsed_properties.json,Parser V2.1 parsed properties JSON (98 entries),JSON,2434081,9dabd0feca816e21067c51a36bd2c6ead8aa9742bf240084c2f77d7253210b5d,FROZEN,Original artifact
+179,179_batch07_parsed_properties.csv,Parser V2.1 parsed properties CSV (99 rows),CSV,9148,570675a60e06b3bbd39681d8e05d9508966ac3adcde8b1c3722194ba62755654,FROZEN,Original artifact
+180,180_batch07_statement_evidence.csv,Statement evidence from parsing (1608 rows),CSV,286079,f5a2ee1b587d20c89bc6cfa6c8678210fe551a03d9974d07e39404b4c79fb0c8,FROZEN,Original artifact
+181,181_batch07_struct_member_evidence.csv,Struct member evidence (44 rows across 2 classes),CSV,4952,54ab3ecf6e1c9600ba6a09de788bb579b3a4e7b51872de407dcc3b638f773b4a,FROZEN,Original artifact
+182,182_batch07_consolidated_properties.csv,Consolidated properties (50 classes, 794 class-level, 16 struct members),CSV,21780,a56447f66d09e1d44df73efd71fcf9876439b920491c256bf1b769afe01616fa,FROZEN,Original artifact
+170,170_batch07_db_reconciliation.csv,DB reconciliation (legacy number, 50 classes, 793 class-level),CSV,5397,2e56092c88382656f7db8ef43319b81b5d2adef4d0db89869a392854328c5170,LEGACY,Legacy number collision with Batch 06
+171,171_batch07_property_detail.csv,Property detail (legacy number, 825 rows),CSV,35952,14e7917f2ad7830fdfa35d2464f0aea93ef33962eee29c48ca869d59fa204afa,LEGACY,Legacy number collision with Batch 06
+172,172_batch07_parent_declaration_evidence.csv,Parent declaration evidence (legacy number, 32 rows),CSV,2727,d45ba414ed96cf6b1c411bdb4d410f9e0ae0589a85adaa7616e62cbf22fdc1ad,LEGACY,Legacy number collision with Batch 06
+173,173_batch07_surplus_attribution.csv,Surplus attribution (legacy number, 32 rows),CSV,2600,c48a4400f9d8eda76edff54f3834d51d7fb7408e406968ee73ae1c965edf9eb9,LEGACY,Legacy number collision with Batch 06
+183,183_batch07_zoneinfo_cross_tree_resolution.md,ZoneInfo cross-tree semantic resolution report,MD,NEW,NEW,NEW,New supplementary output
+184,184_batch07_struct_member_evidence_mapping.md,Struct member evidence mapping (44 rows to 16 identities),MD,NEW,NEW,NEW,New supplementary output
+185,185_batch07_db_reconciliation.csv,Canonical DB reconciliation (copy of 170),CSV,5397,2e56092c88382656f7db8ef43319b81b5d2adef4d0db89869a392854328c5170,CANONICAL,Canonical copy of legacy 170
+186,186_batch07_property_detail.csv,Canonical property detail (copy of 171),CSV,35952,14e7917f2ad7830fdfa35d2464f0aea93ef33962eee29c48ca869d59fa204afa,CANONICAL,Canonical copy of legacy 171
+187,187_batch07_parent_declaration_evidence.csv,Canonical parent declaration evidence (copy of 172),CSV,2727,d45ba414ed96cf6b1c411bdb4d410f9e0ae0589a85adaa7616e62cbf22fdc1ad,CANONICAL,Canonical copy of legacy 172
+188,188_batch07_surplus_attribution.csv,Canonical surplus attribution (copy of 173),CSV,2600,c48a4400f9d8eda76edff54f3834d51d7fb7408e406968ee73ae1c965edf9eb9,CANONICAL,Canonical copy of legacy 173
+189,189_batch07_final_acceptance_matrix.csv,Final acceptance matrix (20 deliverables),CSV,NEW,NEW,NEW,New supplementary output
+190,190_batch07_final_artifact_inventory.csv,Final artifact inventory (this file),CSV,NEW,NEW,NEW,New supplementary output

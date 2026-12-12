@@ -1,0 +1,8 @@
+gri_creation_lifecycle_trace.csv
+location,action,actor_class,pre_state_after,post_state_after,level_game_state,base_mutator_state,timing_phase,evidence_grade,status
+GameInfo.PreBeginPlay line 13,spawn GameReplicationInfo using Spawn,GameReplicationInfo,???,??? engine,none,0,after InitGame prebeginplay,GameInfo creates first actor,V5100_DIRECT,GRI_INHERITS_ACTOR
+ULevel::SpawnActor internal hook,trigger Actor.PreBeginPlay,GameReplicationInfo,???,??? engine,none,0,after PreBeginPlay executes,GRI PreBeginPlay triggered,V5100_DIRECT,RRRRRONG call
+Engine.SpawnActor hook,generate Actor chain,GameReplicationInfo,???,??? engine,none,0,after Actor chain built,GRI generated as Actor,V5100_DIRECT,ASSET_SCOPE_CAN_VETO_RELEVANCE
+GameInfo.PreBeginPlay line 13 assign,assign GameReplicationInfo to GameInfo,GameReplicationInfo,??? engine,none,0,after assign completes,GameInfo holds GRI reference,V5100_DIRECT,ORDER_DIRECTLY_CONFIRMED
+InitGame (InitGame body),Set independent fields,GameReplicationInfo,bTeamGame false,bTeamGame true,none,none,0,pre InitGame completes,bTeamGame initialized in InitGameReplicationInfo,V5100_DIRECT,ORDER_CORROBORATED
+GameInfo.Login line 77,assign GRI to PlayerController,GameReplicationInfo,??? engine,none,0,post Login,controller references GRI,V5100_DIRECT,ORDER_DIRECTLY_CONFIRMED

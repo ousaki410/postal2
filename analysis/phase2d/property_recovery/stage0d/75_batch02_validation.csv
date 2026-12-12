@@ -1,0 +1,31 @@
+check_id,description,pass,details
+V75-001,Worklist row count == 50,PASS,got 50
+V75-002,Worklist has 17 unique packages,PASS,got 17
+V75-003,Worklist total source files <= 100,PASS,got 77
+V75-004,Reference resolution row count == 50,PASS,got 50
+V75-005,All 50 classes have verified source,PASS,got 50
+V75-006,Parsed properties row count == 50,PASS,got 50
+V75-007,Total V2.1 class-level properties == 1125,PASS,got 1125
+V75-008,Struct member evidence row count == 136,PASS,got 136
+V75-009,DB reconciliation row count == 50,PASS,got 50
+V75-010,Total DB properties == 1088,PASS,got 1088
+V75-011,Total exact matches == 994,PASS,got 994
+V75-012,Total DB surplus == 94,PASS,got 94
+V75-013,Total V2.1 surplus == 131,PASS,got 131
+V75-014,Property detail row count == 1219,PASS,got 1219
+V75-015,MATCH classification count == 994,PASS,got 994
+V75-016,DB_ONLY_UNEXPLAINED count == 94,PASS,got 94
+V75-017,V21_ONLY_UNEXPLAINED count == 131,PASS,got 131
+V75-018,Parent declaration evidence row count == 94,PASS,got 94
+V75-019,PARENT_DECLARED count == 8,PASS,got 8
+V75-020,UNEXPLAINED count == 86,PASS,got 86
+V75-021,Surplus attribution row count == 94,PASS,got 94
+V75-022,Classification report exists,PASS,
+V75-023,"Remaining manifest: 50 B02, 1033 PENDING",PASS,"B02=50, PENDING=1033"
+V75-024,Statement evidence row count == 1824,PASS,got 1824
+V75-025,Zero struct/class overlap,PASS,got 0 overlaps
+V75-026,46 classes have primary_tree assigned (4 have 0 props),PASS,got 46
+V75-027,"Ref status: 27 BOTH, 23 KIZOKY",PASS,"BOTH=27, KIZOKY=23"
+V75-028,Reconciliation status distribution matches,PASS,"got {'V21_HAS_SURPLUS': 15, 'BOTH_DIFFER': 8, 'EXACT_MATCH': 18, 'DB_HAS_SURPLUS': 9}"
+V75-029,Worklist class_ids == Reconciliation class_ids,PASS,diff=set()
+V75-030,Worklist class_ids == Parsed class_ids,PASS,diff=set()

@@ -1,0 +1,53 @@
+Resolving parent for 2641 classes across 49 packages
+  [1/2641] (name_conflict)_PLGame.PLStatsScreen ... RESOLVED parent=AWStatsScreen
+  [100/2641] PLFX.LavaSplashEmitter ... RESOLVED parent=P2Emitter
+  [200/2641] PLInventory.ToiletPaperPickup ... RESOLVED parent=OwnedPickup
+  [300/2641] PLPawns.SlimBitchArenaVolume ... RESOLVED parent=Volume
+  [400/2641] PLPawns.PartnerPawn_UncleDave ... RESOLVED parent=PartnerPawn
+  [500/2641] AIPack.GimpController ... RESOLVED parent=BystanderController
+  [600/2641] AWPStuff.MightyFootAmmoInv ... RESOLVED parent=InfiniteAmmoInv
+  [700/2641] AWPawns.StumpCow ... RESOLVED parent=PeoplePart
+  [800/2641] BaseFX.ShovelDamage ... RESOLVED parent=BludgeonDamage
+  [900/2641] BasePeople.DialogFemaleBlack ... RESOLVED parent=DialogFemale
+  [1000/2641] Engine.Actor ... RESOLVED parent=Object
+  [1100/2641] Engine.Fragment ... RESOLVED parent=Effects
+  [1200/2641] Engine.CameraOverlay ... RESOLVED parent=CameraEffect
+  [1300/2641] FPSGame.ACTION_StopShooting ... RESOLVED parent=ScriptedAction
+  [1400/2641] FX.UrineSplashEmitter ... RESOLVED parent=FluidSplashEmitter
+  [1500/2641] FX.PopEmitterBig ... RESOLVED parent=P2Emitter
+  [1600/2641] GameTypes.AWTrigger ... RESOLVED parent=TriggerSuper
+  [1700/2641] Inventory.GonorrheaAmmoInv ... RESOLVED parent=UrethraAmmoInv
+  [1800/2641] Inventory.PlagueAttachment ... RESOLVED parent=P2WeaponAttachment
+  [1900/2641] MoreGame.ChangeViewTrigger ... RESOLVED parent=Triggers
+  [2000/2641] MultiBase.CTFBase ... RESOLVED parent=GameObjective
+  [2100/2641] MultiStuff.MpUncleDave ... RESOLVED parent=xMpPawnSS
+  [2200/2641] Postal2Holidays.SkeletonControllerZombie ... RESOLVED parent=AWZombieController
+  [2300/2641] Shell.MenuError ... RESOLVED parent=ShellMenuCW
+  [2400/2641] Shell.DLCMainSC ... RESOLVED parent=UTMenuStartMatchSC
+  [2500/2641] UTBrowser.UTSettingsCWindow ... RESOLVED parent=UMenuGameSettingsBase
+  [2600/2641] UWindow.UWindowTabControlLeftButton ... RESOLVED parent=UWindowButton
+
+=== Phase 2C-1b Hierarchy Summary ===
+  total classes     : 2641
+  parent resolved   : 2623
+  root classes      : 1
+  no declaration    : 17
+  no package entry  : 0
+  time              : 498.7s
+
+  Top parent classes:
+    P2Emitter: 126
+    Actor: 78
+    ScriptedAction: 68
+    P2ScriptedAction: 57
+    Bystander: 55
+    ShellMenuCW: 55
+    P2WeaponAttachment: 48
+    Info: 43
+    P2WeaponPickup: 42
+    OwnedPickup: 41
+    OwnedInv: 40
+    Object: 40
+    P2AmmoInv: 28
+    LatentScriptedAction: 23
+    Keypoint: 21

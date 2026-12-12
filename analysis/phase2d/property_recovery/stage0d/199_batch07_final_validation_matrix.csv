@@ -1,0 +1,26 @@
+validation_id,validation_category,validation_item,expected_value,actual_value,status,evidence_file,notes
+V001,Global Totals,DB Total Properties,702,702,PASS,193_batch07_db_reconciliation_corrected.csv,Sum of db_property_count across 50 classes
+V002,Global Totals,Primary Tree Logical Population,794,794,PASS,193_batch07_db_reconciliation_corrected.csv,STP direct class-level declarations only
+V003,Global Totals,Exact Matches,672,672,PASS,193_batch07_db_reconciliation_corrected.csv,Corrected: +1 for bUseGlobalFog
+V004,Global Totals,DB Surplus,30,30,PASS,193_batch07_db_reconciliation_corrected.csv,Corrected: -1 for bUseGlobalFog
+V005,Global Totals,V2.1 Surplus,122,122,PASS,193_batch07_db_reconciliation_corrected.csv,Unchanged
+V006,Global Totals,Detail Rows,824,824,PASS,194_batch07_property_detail_corrected.csv,Corrected: -1 for bUseGlobalFog reclassification
+V007,ZoneInfo Specific,DB Properties,16,16,PASS,193_batch07_db_reconciliation_corrected.csv,From database query
+V008,ZoneInfo Specific,Exact Matches,16,16,PASS,193_batch07_db_reconciliation_corrected.csv,Corrected: was 14, now 16
+V009,ZoneInfo Specific,DB Surplus,1,1,PASS,193_batch07_db_reconciliation_corrected.csv,Corrected: was 2, now 1 (SkyZone only)
+V010,ZoneInfo Specific,V2.1 Surplus,5,5,PASS,193_batch07_db_reconciliation_corrected.csv,AmbientBrightness|AmbientHue|AmbientSaturation|TexUPanSpeed|TexVPanSpeed
+V011,ZoneInfo Specific,Reconciliation Status,EXACT_MATCH,EXACT_MATCH,PASS,193_batch07_db_reconciliation_corrected.csv,Corrected: was BOTH_DIFFER
+V012,bUseGlobalFog Classification,STP Class-Level Declaration,Y,Y,PASS,ref/v1407-stp/Engine/Classes/ZoneInfo.uc:52,var () bool bUseGlobalFog;
+V013,bUseGlobalFog Classification,Kizoky Native Struct Declaration,Y,Y,PASS,ref/v1407-kizoky/Engine/Classes/ZoneInfo.uc:66,var () bool bUseGlobalFog;
+V014,bUseGlobalFog Classification,STP Primary Tree Rule Applied,Y,Y,PASS,198_batch07_zoneinfo_cross_tree_resolution_corrected.md,STP class-level wins over Kizoky struct
+V015,bUseGlobalFog Classification,Final Classification,EXACT_MATCH,EXACT_MATCH,PASS,194_batch07_property_detail_corrected.csv,Corrected from DB_MATCHES_STRUCT_MEMBER
+V016,Struct Member Evidence,Total Evidence Rows,44,44,PASS,181_batch07_struct_member_evidence.csv,10 ZoneInfo + 17 HUD STP + 17 HUD Kizoky
+V017,Struct Member Evidence,HUD Primary Tree Identities,15,15,PASS,197_batch07_struct_member_evidence_mapping_corrected.md,All MATCH in DB
+V018,Struct Member Evidence,ZoneInfo Primary Tree Identities,0,0,PASS,197_batch07_struct_member_evidence_mapping_corrected.md,STP ZoneInfo has no structs
+V019,DB-Only Properties,Count,30,30,PASS,195_batch07_parent_declaration_evidence_corrected.csv,Corrected: was 31, bUseGlobalFog removed
+V020,DB-Only Properties,Attribution Rows,30,30,PASS,196_batch07_surplus_attribution_corrected.csv,Corrected: was 31, bUseGlobalFog removed
+V021,Historical Artifacts,118 Hash Verified,Y,Y,PASS,118_batch07_audit_manifest.sha256,All entries match
+V022,Historical Artifacts,174-192 Hashes Verified,Y,Y,PASS,192_batch07_supplementary_manifest.sha256,All 9 entries match
+V023,Artifact Numbers,193-202 Unused,Y,Y,PASS,Directory listing,No collisions
+V024,Cross-Tree Discrepancy,793 vs 794 Resolved,Y,Y,PASS,198_batch07_zoneinfo_cross_tree_resolution_corrected.md,794 authoritative (Primary Tree)
+V025,Acceptance Criteria,All 20 Deliverables PASS,Y,Y,PASS,189_batch07_final_acceptance_matrix.csv,Historical baseline maintained

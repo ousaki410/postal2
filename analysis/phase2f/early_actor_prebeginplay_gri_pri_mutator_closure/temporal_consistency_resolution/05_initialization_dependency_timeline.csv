@@ -1,0 +1,18 @@
+event_id,event_name,trigger_function,caller_context,level_game_state,base_mutator_state,mutator_chain_state,predecessor_event,successor_event,evidence_level,source_locator,notes
+EV001,GameInfo SpawnActor,ULevel::SpawnActor,UGameEngine::LoadMap,NULL,NULL,NULL,LoadMap start,GameInfo.PreBeginPlay,V5100_DIRECT,binary: LoadMap 0x81dd14e,GameInfo actor created
+EV002,GameInfo.PreBeginPlay,GameInfo.PreBeginPlay,GameInfo SpawnActor lifecycle,NULL,NULL,NULL,GameInfo SpawnActor,GameInfo.GRI spawn,V5100_DIRECT,decompiled: GameInfo/PreBeginPlay.uc,GameInfo lifecycle starts
+EV003,GRI SpawnActor (nested),ULevel::SpawnActor,GameInfo.PreBeginPlay,NULL,NULL,NULL,GameInfo.PreBeginPlay,GRI.PreBeginPlay,V5100_DIRECT,decompiled: GameInfo/PreBeginPlay.uc:13; binary: SpawnActor,GRI actor created via nested SpawnActor
+EV004,GRI.PreBeginPlay,Actor.PreBeginPlay,GRI SpawnActor lifecycle,NULL,NULL,NULL,GRI SpawnActor,GRI.BeginPlay,V5100_DIRECT,binary: SpawnActor 0x81f28bc-0x81f28f1,GRI executes Actor.PreBeginPlay with Level.Game == NULL
+EV005,GRI.BeginPlay,Actor.BeginPlay,GRI SpawnActor lifecycle,NULL,NULL,NULL,GRI.PreBeginPlay,GRI.PostBeginPlay,V5100_INFERRED,binary: SpawnActor lifecycle,Standard actor lifecycle
+EV006,GRI.PostBeginPlay,GameReplicationInfo.PostBeginPlay,GRI SpawnActor lifecycle,NULL,NULL,NULL,GRI.BeginPlay,GRI.PostNetBeginPlay,V5100_DIRECT,decompiled: GameReplicationInfo/PostBeginPlay.uc,GRI.PostBeginPlay clears server strings on client
+EV007,Level.Game assignment,LoadMap,UGameEngine::LoadMap,assigned (GameInfo ptr),NULL,NULL,GRI.PostBeginPlay (outer SpawnActor returns),eventInitGame,V5100_DIRECT,binary: LoadMap 0x81dd156,Level.Game written AFTER GameInfo SpawnActor returns
+EV008,eventInitGame,AGameInfo::eventInitGame,UGameEngine::LoadMap,assigned,NULL,NULL,Level.Game assignment,GameInfo.InitGame,V5100_DIRECT,binary: LoadMap 0x81db8aa,native eventInitGame calls script InitGame
+EV009,GameInfo.InitGame,GameInfo.InitGame,eventInitGame,assigned,NULL,building,eventInitGame,AddMutator calls,V5100_DIRECT,decompiled: GameInfo/InitGame.uc,InitGame begins mutator chain construction
+EV010,AddMutator (first),GameInfo.AddMutator,GameInfo.InitGame,assigned,first mutator,chain root,GameInfo.InitGame,AddMutator (subsequent),V5100_DIRECT,decompiled: GameInfo/AddMutator.uc:46-48,BaseMutator set to first spawned mutator
+EV011,AddMutator (subsequent),GameInfo.AddMutator,GameInfo.InitGame,assigned,ready,chain extended,AddMutator (previous),BaseMutator ready,V5100_DIRECT,decompiled: GameInfo/AddMutator.uc:50-52,Mutator chain fully built
+EV012,BaseMutator ready,mutator chain complete,GameInfo.InitGame end,assigned,ready,ready,AddMutator (last),Login/RestartPlayer,V5100_DIRECT,binary: LoadMap post-InitGame,BaseMutator available for Login/RestartPlayer
+EV013,Login,GameInfo.Login,SpawnPlayActor,assigned,ready,ready,BaseMutator ready,PlayerController spawn,V5100_DIRECT,decompiled: GameInfo/Login.uc; binary: SpawnPlayActor,Login reads BaseMutator.ModifyLogin
+EV014,PlayerController spawn,ULevel::SpawnActor,GameInfo.Login,assigned,ready,ready,Login,Controller.PostBeginPlay,V5100_DIRECT,binary: SpawnPlayActor 0x81f2c20,Controller spawns after InitGame
+EV015,Controller.PostBeginPlay,Controller.PostBeginPlay,PlayerController SpawnActor,assigned,ready,ready,PlayerController spawn,PRI spawn,V5100_DIRECT,decompiled: Controller/PostBeginPlay.uc,PRI spawned here
+EV016,PRI spawn,ULevel::SpawnActor,Controller.PostBeginPlay,assigned,ready,ready,Controller.PostBeginPlay,PRI.PreBeginPlay,V5100_DIRECT,binary: SpawnActor,PRI lifecycle after BaseMutator ready
+EV017,RestartPlayer,GameInfo.RestartPlayer,PostLogin/StartMatch,assigned,ready,ready,Login,PRI registration,V5100_DIRECT,decompiled: GameInfo/RestartPlayer.uc,RestartPlayer uses BaseMutator

@@ -1,0 +1,392 @@
+class_id,class_name,package,in_v1407_stp,in_v1407_kizoky,version_label,function_set_detail,function_delta,confidence
+2205,ACTION_AddTodaysHaters,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1576,ACTION_ChangeLevel,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+1555,ACTION_DestroyActor,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+1581,ACTION_DestroyPawn,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2171,ACTION_DoorMover,MoreGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2198,ACTION_Errand,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+1514,ACTION_ForceMoveToPoint,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1898,ACTION_ForceReload,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1510,ACTION_MoveToPoint,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=3 only_ref=0 only_v5100=1,only_ref=;only_v5100=InitActionFor,CONFIRMED
+1527,ACTION_NavigationPoint,FPSGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=4 only_ref=0 only_v5100=0,,CONFIRMED
+1899,ACTION_NextDayNoSend,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1869,ACTION_SaveGame,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2203,ACTION_SetSaveAllowed,MoreGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1525,ACTION_SpawnActor,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+1890,ACTION_StartCowHunting,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1891,ACTION_StartDudeHungry,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1883,ACTION_StartHeadInjury,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1536,ACTION_TeleportToPoint,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1561,ACTION_TriggerEvent,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2214,ACTION_VolumeTrigger,MoreGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+1608,ACTION_WaitAndTrigger,FPSGame,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1577,ACTION_WaitForUnTrigger,FPSGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+726,ActorVelTrigger,RevSkr02,NO,NO,V5100_ONLY,,,INFERRED
+1411,AIMarker,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1339,AIScript,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+1478,AmbientSound,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2232,AnimalAttackMarker,MoreGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1468,AnimNotify_DestroyEffect,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1398,AnimNotify_Trigger,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1700,AnthTrailEndPoint,FX,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=5 only_ref=0 only_v5100=1,only_ref=;only_v5100=RenderOverlays,CONFIRMED
+1748,AnthTrailMidPoint,FX,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1628,AnthTrailPoint,FX,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=13 only_ref=0 only_v5100=1,only_ref=;only_v5100=RenderOverlays,CONFIRMED
+1477,AntiPortalActor,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2501,ArcadePawnSpawner,PostalArcade,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+2505,ArcadePointPlus,PostalArcade,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=4,only_ref=;only_v5100=PostBeginPlay|Timer|Touch|Trigger,CONFIRMED
+2245,AssaultPath,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=1,only_ref=;only_v5100=Trigger,CONFIRMED
+2441,ATFRUSVendingMachine,Postal2Extras,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+3,ATMTrigger,Postal2Game,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2222,AuthorityOrderMarker,MoreGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1476,AutoDoor,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1475,AutoLadder,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1125,AWBasePawnSpawner,BasePeople,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+957,AWCowBossPawn,AWPawns,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=51 only_ref=14 only_v5100=2,only_ref=BeginCharge|EndCharge|FinishCharge|GetAnimKick|Notify_BigGroundHit|Notify_GoreLeft|Notify_GoreLeftFromStomp|Notify_GoreRight;only_v5100=AnimEnd|PostLoadGame,CONFIRMED
+1901,AWDoorMover,GameTypes,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+981,AWElephantShake,AWPawns,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+1865,AWGameSP,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=5 only_ref=1 only_v5100=0,only_ref=SendPlayerToNextDay;only_v5100=,CONFIRMED
+1866,AWGameSPFinal,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=1 only_v5100=2,only_ref=PickupQuery;only_v5100=PostLoadGame|PostTravel,CONFIRMED
+1851,AWGameState,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+1030,AWMenuStart,AWShell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+961,AWPawnSpawner,AWPawns,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+1875,AWPGameInfo,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=7 only_ref=1 only_v5100=0,only_ref=SendPlayerToNextDay;only_v5100=,CONFIRMED
+1872,AWTrigger,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2405,BackupSpawner,People,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2231,BadGuyYellMarker,MoreGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1474,Bitmap,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1286,BitmapMaterial,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+7,BlipMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=4 only_ref=0 only_v5100=0,,CONFIRMED
+1433,BlockingVolume,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1696,BloodTrailStarter,FX,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2346,BlueFlagBase,MultiGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+979,BossEarlyCheck,AWPawns,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+22,BulletHitMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+759,BuyerStandPoint,AIPack,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2230,CameraSpot,MoreGame,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+745,CashRegPoint,AIPack,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=7 only_ref=0 only_v5100=1,only_ref=;only_v5100=Trigger,CONFIRMED
+2229,CatnipMarker,MoreGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2172,ChangeViewTrigger,MoreGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=6 only_ref=0 only_v5100=4,only_ref=;only_v5100=PostBeginPlay|Timer|Touch|UnTouch,CONFIRMED
+1862,checkpoint,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2193,checkpoint,MoreGame,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1471,ClipMarker,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2438,CrackolaTrigger,Postal2Extras,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2439,CrackolaUseTrigger,Postal2Extras,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+290,CreditsGameInfo,(name_conflict)_PLGame,NO,NO,V5100_ONLY,,,INFERRED
+406,CreditsGameInfo,PLGame,NO,NO,V5100_ONLY,,,INFERRED
+1878,CreditsGameInfoP2,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+2272,CTFBase,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2251,CTFGame,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=8 only_ref=0 only_v5100=0,,CONFIRMED
+2283,CTFGameReplicationInfo,MultiBase,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2340,CTFMapList,MultiGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1460,Cubemap,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1346,CubemapMaker,Engine,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=1,only_ref=;only_v5100=PostBeginPlay,CONFIRMED
+1606,CullVolume,FPSGame,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+29,DayBase,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=26 only_ref=0 only_v5100=4,only_ref=;only_v5100=ActivateLocationTex|DeActivateErrand|DeActivateLocationTex|IsLocationTexActive,CONFIRMED
+30,DayBlocker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+31,DayTrigger,Postal2Game,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+32,DeadBodyMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+33,DeadCatHitGuyMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+34,DeadDudeMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+35,DeadHeadMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2240,DeathMatch,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=43 only_ref=1 only_v5100=4,only_ref=beginstate;only_v5100=InitGame|KillBots|Login|PostLogin,CONFIRMED
+2587,DebugShellMapListCW,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2586,DebugShellMapListCW_StartNew,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+2633,DebugShellMapListFrame,Shell,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+2624,DebugShellMapListFrame_StartNew,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1430,DecorationList,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1435,DecoVolumeObject,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1409,DefaultPhysicsVolume,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+36,DesiredThingMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1867,DialogLoader,GameTypes,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=1,only_ref=;only_v5100=GetDialogObj,CONFIRMED
+2335,DMMapList,MultiGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+37,DonutMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1331,Door,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=5 only_ref=0 only_v5100=1,only_ref=;only_v5100=SuggestMovePreparation,CONFIRMED
+38,DoorBoard,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+39,DoorBufferPoint,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=9 only_ref=0 only_v5100=0,,CONFIRMED
+944,DoorDestroyedMarker,AWPStuffToo,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+40,DoorMover,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=12 only_ref=2 only_v5100=3,only_ref=FinishedClosing|FinishedOpening;only_v5100=FitTheEffect|GetRandPitch|InvisDestroy,CONFIRMED
+41,DoorTravelInv,Postal2Game,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1897,DudeCowHunting,GameTypes,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+2210,DudeDoor,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+1896,DudeHungry,GameTypes,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1858,DudeTalkMarker,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1638,DynamicFireStarterRing,FX,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+946,DynamicFireStarterRingSmall,AWPStuffToo,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1059,EmitterTalkMP,BaseFX,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1803,EmitterToggleVolume,FX2,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=2,only_ref=;only_v5100=Touch|UnTouch,CONFIRMED
+1868,EmptyGameInfo,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=1,only_ref=;only_v5100=PostTravel,CONFIRMED
+439,EnsmallenTrigger,PLInventory,NO,NO,V5100_ONLY,,,INFERRED
+42,ErrandBase,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=13 only_ref=0 only_v5100=4,only_ref=;only_v5100=ActivateLocationTex|DeActivate|DeActivateLocationTex|IsLocationTexActive,CONFIRMED
+43,ErrandGoal,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+2189,ErrandGoalCompleteSuberrands,MoreGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2184,ErrandGoalDropOffPickup,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2179,ErrandGoalGetAmmoMax,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2178,ErrandGoalGetInvClass,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2207,ErrandGoalGetInvClassFromPerson,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2175,ErrandGoalGetPickup,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2196,ErrandGoalGiveInventory,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2194,ErrandGoalKillMe,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2217,ErrandGoalTag,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2212,ErrandGoalTalkTo,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2228,ErrandGoalTriggeredAction,MoreGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2215,ErrandGoalUrineQuotaMet,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2209,ErrandGoalUseUpInventory,MoreGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+2576,ExpansionMenuStart,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=4 only_ref=0 only_v5100=0,,CONFIRMED
+44,ExplosionMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2221,FaceToTalkTrigger,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=5 only_ref=0 only_v5100=0,,CONFIRMED
+729,FactorySpawner,RevSkr02,NO,NO,V5100_ONLY,,,INFERRED
+2442,FastFoodVendingMachine,Postal2Extras,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+45,FellOutOfMapVolume,Postal2Game,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1836,FireEmitterMap,FX2,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1060,FireEmitterTalk,BaseFX,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1656,FireStarterFeeder,FX,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=4 only_ref=0 only_v5100=0,,CONFIRMED
+1613,FireStarterFollow,FX,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=7 only_ref=0 only_v5100=0,,CONFIRMED
+1618,FireStarterRing,FX,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=7 only_ref=1 only_v5100=0,only_ref=HitWall;only_v5100=,CONFIRMED
+1615,FluidTrailStarter,FX,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=12 only_ref=2 only_v5100=1,only_ref=StopStarter|Timer;only_v5100=RenderOverlays,CONFIRMED
+1487,FPSGameInfo,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=26 only_ref=0 only_v5100=2,only_ref=;only_v5100=ModifyByFluidDetail|RenderOverlays,CONFIRMED
+1591,FPSGameState,FPSGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1482,FPSPawn,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=49 only_ref=1 only_v5100=17,only_ref=GetWeaponBoneFor;only_v5100=Bump|CopyAnimActionFrom|Destroyed|EndDeathCrawl|ExplodeHead|GetHandsClass|HitWall|IsRunning,CONFIRMED
+1604,FPSScriptedSequence,FPSGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+47,FunnyThingMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1428,GameEngine,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1290,GameInfo,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=60 only_ref=0 only_v5100=13,only_ref=;only_v5100=AcceptInventory|AdminSay|Broadcast|BroadcastLocalized|DeleteSave|DetailChange|GameEnding|GetBeaconText,CONFIRMED
+2236,GameObjective,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=13 only_ref=0 only_v5100=0,,CONFIRMED
+1308,GameReplicationInfo,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=6 only_ref=0 only_v5100=0,,CONFIRMED
+1859,GameSinglePlayer,GameTypes,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=3 only_ref=0 only_v5100=4,only_ref=;only_v5100=CheckDudeHeadskin|CrazyCats|PostLoadGame|PostTravel,CONFIRMED
+1877,GameSinglePlayerDemo,GameTypes,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=1 only_v5100=0,only_ref=CheckDisplayTime;only_v5100=,CONFIRMED
+48,GameState,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=24 only_ref=0 only_v5100=21,only_ref=;only_v5100=AddPersistentDoor|AddPersistentTrigger|AddPersistentWindow|ClearDailyDynamicVariables|CompareDynamicVariable|DidPlayerCheat|DidPlayerCheatCode|GetModList,CONFIRMED
+1702,GasTrailStarter,FX,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2330,GBMapList,MultiGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2121,GimpClothesInvErrand,Inventory,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1995,GimpClothesPickupErrand,Inventory,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2256,GrabBagGame,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=4 only_ref=1 only_v5100=0,only_ref=BroadcastDeathMessage;only_v5100=,CONFIRMED
+49,GrossThingMarker,Postal2Game,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1245,GSelectPickupReloadable,EDStuff,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1244,GSelectWeaponReloadable,EDStuff,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+50,GunfireMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+51,HeadExplodeMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+805,HeadStartBlast,AWEffects,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+289,HealthVendingMachine,(name_conflict)_PLGame,NO,NO,V5100_ONLY,,,INFERRED
+402,HealthVendingMachine,PLGame,NO,NO,V5100_ONLY,,,INFERRED
+1205,HelloWorldCommandlet,Core,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2263,HoldSpot,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2466,HolidaySpawner,Postal2Holidays,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+52,HolidaySpawnerBase,Postal2Game,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=2,only_ref=;only_v5100=PostBeginPlay|Timer,CONFIRMED
+1575,HomeNode,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2174,HungryTrigger,MoreGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1275,Info,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+809,InjuryStartEffects,AWEffects,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+53,InterestPoint,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=19 only_ref=0 only_v5100=2,only_ref=;only_v5100=AddToVisited|VisitedThisPoint,CONFIRMED
+54,InterestVolume,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=2,only_ref=;only_v5100=PawnEnteredVolume|PawnLeavingVolume,CONFIRMED
+1412,InterpolationPoint,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1379,InventorySpot,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1334,JumpDest,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=2,only_ref=;only_v5100=SpecialCost|SuggestMovePreparation,CONFIRMED
+1347,JumpPad,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+309,JumpSpot,PLBase,NO,NO,V5100_ONLY,,,INFERRED
+1602,KarmaBlockingVolume,FPSGame,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1387,KarmaParams,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1386,KarmaParamsCollision,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1431,KarmaParamsRBFull,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1432,KarmaParamsSkel,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1323,Keypoint,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+55,KickHitNothingMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+592,LabMonkeyReleaseVolume,PLPawns,NO,NO,V5100_ONLY,,,INFERRED
+1319,Ladder,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1335,LadderVolume,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=3,only_ref=;only_v5100=PawnEnteredVolume|PawnLeavingVolume|PhysicsChangedFor,CONFIRMED
+2308,LevelGamePlay,MultiGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2262,LevelGameRules,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=4 only_ref=0 only_v5100=0,,CONFIRMED
+1277,LevelInfo,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=7 only_ref=0 only_v5100=33,only_ref=;only_v5100=EvaluateAchievement|GetAchievementManager|GetMillisecondsFrom|GetMillisecondsNow|IsSteamBuild|IsSteamDeck|IsWorkshopBuild|LockAchievement,CONFIRMED
+1462,LevelLoadingView,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1410,LevelSummary,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1344,LiftCenter,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=4 only_ref=0 only_v5100=0,,CONFIRMED
+1363,LiftExit,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1393,LineOfSightTrigger,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=1,only_ref=;only_v5100=PlayerSeesMe,CONFIRMED
+57,Linkpad,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+58,LoadScreen,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=1,only_ref=;only_v5100=ForcedShow,CONFIRMED
+59,LoadScreenNoFade,Postal2Game,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1459,LookTarget,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1558,LoopPoint,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2007,MapInv,Inventory,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1361,MapList,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+60,MapPoint,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1392,MapPreviewPoint,Engine,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+61,MapScreen,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=41 only_ref=0 only_v5100=2,only_ref=;only_v5100=CheckWidescreenPreference|Initialized,CONFIRMED
+1368,MaterialTrigger,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+63,MeleeHitNothingMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2581,MenuHolidays,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+2640,MenuLoad,Shell,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2556,MenuLoadSave,Shell,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=11 only_ref=0 only_v5100=4,only_ref=;only_v5100=DeleteSlot|DeleteThisSlot|GetSlot|MessageBoxDone,CONFIRMED
+2613,MenuQuitExitConfirmation,Shell,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2632,MenuSave,Shell,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+2536,MenuStart,Shell,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=3 only_ref=0 only_v5100=10,only_ref=;only_v5100=DiffChanged|GetDayNumber|HandleSeekritCode|PossibleConvertToNightMode|PossibleConvertToSecondWeek|SeekritCodeAllowed|SeekritKodeEntered|StartGame2,CONFIRMED
+2643,MenuStart_AW,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2602,MenuStart_AWP,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=6 only_ref=0 only_v5100=0,,CONFIRMED
+2642,MenuStart_P2,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+1860,MeshLoader,GameTypes,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+64,MoneyMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+551,MonsterBitchEarlyCheck,PLPawns,NO,NO,V5100_ONLY,,,INFERRED
+441,MotherboardInstallPoint,PLInventory,NO,NO,V5100_ONLY,,,INFERRED
+287,MountedWeaponTrigger,(name_conflict)_PLGame,NO,NO,V5100_ONLY,,,INFERRED
+400,MountedWeaponTrigger,PLGame,NO,NO,V5100_ONLY,,,INFERRED
+2227,MoveablePhysicsVolume,MoreGame,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1242,MP5PickupReloadable,EDStuff,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1241,MP5WeaponReloadable,EDStuff,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2239,MPGameInfo,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=17 only_ref=0 only_v5100=0,,CONFIRMED
+2260,MPGameReplicationInfo,MultiBase,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2244,MpScriptedSequence,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=4 only_ref=0 only_v5100=0,,CONFIRMED
+1391,MusicTrigger,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2301,MutNoSavedHealth,MultiGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2085,NapalmPickupErrand,Inventory,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1739,NapalmStarterFollow,FX,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1296,NavigationPoint,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=3 only_ref=0 only_v5100=3,only_ref=;only_v5100=Accept|SpecialCost|SuggestMovePreparation,CONFIRMED
+2480,OnTopVolume,Postal2Holidays,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+744,OperateMePoint,AIPack,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+67,OtherFoodMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2427,P2EVendingMachineTrigger,Postal2Extras,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=9 only_ref=0 only_v5100=0,,CONFIRMED
+79,P2GameInfo,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=46 only_ref=0 only_v5100=21,only_ref=;only_v5100=ChamUsage|GetDialogObj|GetPlayer|GetScreenXOffset|GetScreenYOffset|GetWidescreenStretch|InHardLiebermode|InLudicrousMode,CONFIRMED
+80,P2GameInfoMulti,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=1,only_ref=;only_v5100=GetPlayer,CONFIRMED
+81,P2GameInfoSingle,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=82 only_ref=0 only_v5100=91,only_ref=;only_v5100=ActivateLocationTex|AddHolidayOverride|AddMutator|AllowedInClassicGame|ChangeDude|ChangeGameState|ChangeMenuBackground|ChangedMP1,CONFIRMED
+82,P2GameMod,Postal2Game,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=9 only_ref=0 only_v5100=1,only_ref=;only_v5100=PostBeginPlay,CONFIRMED
+84,P2HintPoint,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+94,P2ScriptedSequence,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+98,P2TriggerVolume,Postal2Game,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=17 only_ref=3 only_v5100=2,only_ref=ActorEnteredVolume|ActorLeavingVolume|PhysicsChangedFor;only_v5100=Touch|UnTouch,CONFIRMED
+102,P2WeaponPickupErrand,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+103,P2WeaponStreaming,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=16 only_ref=0 only_v5100=5,only_ref=;only_v5100=AltFire|ChangeSpeed|NextWeapon|PrevWeapon|WeaponChange,CONFIRMED
+104,PanicMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+105,ParadeMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1592,PathBlockingVolume,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1413,PathNode,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+106,PawnBeatenMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+432,PawnDildoedMarker,PLInventory,NO,NO,V5100_ONLY,,,INFERRED
+107,PawnShotMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1484,PawnSpawner,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=3 only_ref=0 only_v5100=1,only_ref=;only_v5100=PostBeginPlay,CONFIRMED
+108,PawnTravelInv,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1293,PhysicsVolume,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=7 only_ref=0 only_v5100=7,only_ref=;only_v5100=ActorEnteredVolume|ActorLeavingVolume|PawnEnteredVolume|PawnLeavingVolume|PhysicsChangedFor|Touch|UnTouch,CONFIRMED
+2183,PickupSpawner,MoreGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=5 only_ref=0 only_v5100=0,,CONFIRMED
+113,PickupTravelInv,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1357,PlayerStart,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+303,PLBaseGameInfo,PLBase,NO,NO,V5100_ONLY,,,INFERRED
+307,PLBaseGameState,PLBase,NO,NO,V5100_ONLY,,,INFERRED
+515,PLBossPawn,PLPawns,NO,NO,V5100_ONLY,,,INFERRED
+666,PLCowBossPawn,PLPawns,NO,NO,V5100_ONLY,,,INFERRED
+586,PLFormationBlockingVolume,PLPawns,NO,NO,V5100_ONLY,,,INFERRED
+276,PLGameInfo,(name_conflict)_PLGame,NO,NO,V5100_ONLY,,,INFERRED
+385,PLGameInfo,PLGame,NO,NO,V5100_ONLY,,,INFERRED
+274,PLGameState,(name_conflict)_PLGame,NO,NO,V5100_ONLY,,,INFERRED
+383,PLGameState,PLGame,NO,NO,V5100_ONLY,,,INFERRED
+510,PLMapInv,PLInventory,NO,NO,V5100_ONLY,,,INFERRED
+298,PLMapScreen,(name_conflict)_PLGame,NO,NO,V5100_ONLY,,,INFERRED
+413,PLMapScreen,PLGame,NO,NO,V5100_ONLY,,,INFERRED
+699,PLMenuStart,PLShell,NO,NO,V5100_ONLY,,,INFERRED
+710,PLMenuStart_TwoWeeks,PLShell,NO,NO,V5100_ONLY,,,INFERRED
+305,PLPointsKActor,PLBase,NO,NO,V5100_ONLY,,,INFERRED
+306,PLPointsKActorExplodable,PLBase,NO,NO,V5100_ONLY,,,INFERRED
+698,PLShellMapListCW,PLShell,NO,NO,V5100_ONLY,,,INFERRED
+709,PLShellMapListFrame,PLShell,NO,NO,V5100_ONLY,,,INFERRED
+1453,PolyMarker,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2461,PotOfGoldNode,Postal2Holidays,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+114,PowerupTravelInv,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1873,PreLoader,GameTypes,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1900,PreloaderEntry,GameTypes,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+846,ProjectileAlert,AWInventory,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1856,ProjSpawner,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+116,PropBreakMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1694,PukeTrailStarter,FX,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+118,QPathPoint,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+119,QPoint,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=18 only_ref=0 only_v5100=0,,CONFIRMED
+742,QStartPoint,AIPack,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=17 only_ref=0 only_v5100=2,only_ref=;only_v5100=CheckToAllow|StartMonitoring,CONFIRMED
+993,RandoPawnSpawner,AWPawns,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1354,ReachSpec,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2318,RedFlagBase,MultiGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1598,RemovePawnsCenter,FPSGame,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1452,RevLevelInfo,Engine,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+120,RobbedInv,Postal2Game,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+1289,SavedMove,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+1434,Scout,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1488,ScriptedSequence,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=6 only_ref=0 only_v5100=0,,CONFIRMED
+1531,ScriptedTrigger,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=5 only_ref=1 only_v5100=1,only_ref=StartUp;only_v5100=Startup,CONFIRMED
+1548,ScriptedTriggerController,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=8 only_ref=0 only_v5100=0,,CONFIRMED
+1451,ShadowBitmapMaterial,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2533,ShellBitmap,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2539,ShellBitmapAchievementIcon,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2523,ShellBitmapSocial,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+2545,ShellMapListBox,Shell,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2552,ShellMapListCW,Shell,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=5 only_ref=0 only_v5100=0,,CONFIRMED
+2668,ShellMapListFrame,Shell,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2529,ShellMapListItem,Shell,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2596,ShellMapListLoadButton,Shell,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2612,ShellTrigger,Shell,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2475,SkeletonSpawnEffect,Postal2Holidays,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1380,SkyZoneInfo,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+572,SlimBitchArenaVolume,PLPawns,NO,NO,V5100_ONLY,,,INFERRED
+1310,SmallNavigationPoint,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1832,SmokeEmitterMap,FX2,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+2269,SnipingVolume,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=1,only_ref=;only_v5100=Touch,CONFIRMED
+1511,SoundVolume,FPSGame,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1483,Spawner,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=9 only_ref=1 only_v5100=0,only_ref=Tick;only_v5100=,CONFIRMED
+124,StandHerePoint,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2271,StartupMessage,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+756,StolenPoint,AIPack,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=4 only_ref=0 only_v5100=0,,CONFIRMED
+126,StorePoint,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=5 only_ref=0 only_v5100=0,,CONFIRMED
+1443,SubActionTrigger,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1141,SuicideBomberMarker,BasePeople,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2320,TDMMapList,MultiGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2241,TeamGame,MultiBase,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=29 only_ref=0 only_v5100=2,only_ref=;only_v5100=InitGame|PostLogin,CONFIRMED
+127,Telemarketer,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+128,Telepad,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=5 only_ref=0 only_v5100=0,,CONFIRMED
+1311,Teleporter,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=6 only_ref=0 only_v5100=0,,CONFIRMED
+1422,TexEnvMap,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1861,TextureLoader,GameTypes,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+129,TimedMarker,Postal2Game,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+1594,TravelInv,FPSGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1342,Trigger,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=12 only_ref=0 only_v5100=0,,CONFIRMED
+2223,TriggerApocalypse,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1874,TriggerCounter,GameTypes,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2195,TriggeredBlockingVolume,MoreGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=3,only_ref=;only_v5100=BeginState|PostBeginPlay|Trigger,CONFIRMED
+1517,TriggeredCondition,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=1 only_v5100=1,only_ref=Untrigger;only_v5100=UnTrigger,CONFIRMED
+2182,TriggeredHint,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2191,TriggeredPopupMsg,MoreGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=4 only_ref=0 only_v5100=1,only_ref=;only_v5100=Destroyed,CONFIRMED
+2177,TriggeredProjector,MoreGame,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=4,only_ref=;only_v5100=PostBeginPlay|PostLoadGame|Trigger|UnTrigger,CONFIRMED
+1492,TriggerLight,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=5 only_ref=0 only_v5100=0,,CONFIRMED
+2200,TriggerMapReminder,MoreGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+1341,Triggers,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1554,TriggerStatic,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=1,only_ref=;only_v5100=TriggerEvent,CONFIRMED
+1557,TriggerSuper,FPSGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+130,TriggerTravelInv,Postal2Game,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+2511,TriggerVolume,PostalArcade,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+386,TWPGameInfo,PLGame,NO,NO,V5100_ONLY,,,INFERRED
+394,TWPGameState,PLGame,NO,NO,V5100_ONLY,,,INFERRED
+1621,UrineStreamMP,FX,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+1693,UrineTrailStarter,FX,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1349,UseTrigger,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=1 only_v5100=4,only_ref=Touch;only_v5100=PostBeginPlay|Reset|Timer|Trigger,CONFIRMED
+1292,Volume,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=4 only_ref=0 only_v5100=2,only_ref=;only_v5100=Touch|UnTouch,CONFIRMED
+1394,VolumeTimer,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+1318,WarpZoneInfo,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=4 only_ref=0 only_v5100=5,only_ref=;only_v5100=ActorLeaving|ForceGenerate|Generate|UnWarp|Warp,CONFIRMED
+1388,WarpZoneMarker,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=3 only_ref=0 only_v5100=0,,CONFIRMED
+1593,WaterVolume,FPSGame,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1437,WayBeacon,Engine,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+288,WeaponsVendingMachine,(name_conflict)_PLGame,NO,NO,V5100_ONLY,,,INFERRED
+401,WeaponsVendingMachine,PLGame,NO,NO,V5100_ONLY,,,INFERRED
+132,WeaponTravelInv,Postal2Game,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1835,WeatherZone,FX2,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+133,WindowTravelInv,Postal2Game,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+1112,WoodChunksDoor,BaseFX,NO,YES,KIZOKY_ONLY,,,CONFIRMED
+2569,WorkshopGameMapListCW,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=5 only_ref=0 only_v5100=0,,CONFIRMED
+2609,WorkshopGameMapListLoadButton,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2568,WorkshopGameMapListPage,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=5 only_ref=0 only_v5100=0,,CONFIRMED
+2577,WorkshopMapListCW,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=6 only_ref=0 only_v5100=0,,CONFIRMED
+2667,WorkshopMapListFrameCW,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=2 only_ref=0 only_v5100=0,,CONFIRMED
+2543,WorkshopStartGameCW,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=9 only_ref=0 only_v5100=1,only_ref=;only_v5100=GetGameSingle,CONFIRMED
+2670,WorkshopStartGameWindow,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2535,WorkshopStartMatchCW,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=10 only_ref=0 only_v5100=1,only_ref=;only_v5100=GetGameSingle,CONFIRMED
+2666,WorkshopStartMatchSC,Shell,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2428,xATFRUSVendingMachine,Postal2Extras,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2440,xCrackolaVendingMachine,Postal2Extras,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2307,xCTFBase,MultiGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=1,only_ref=;only_v5100=PostBeginPlay,CONFIRMED
+2306,xCTFGame,MultiGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2326,xDeathMatch,MultiGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+2293,xGrabBag,MultiGame,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=1 only_ref=0 only_v5100=0,,CONFIRMED
+2317,xTeamGame,MultiGame,YES,YES,VERIFIED_CONSERVED,,,CONFIRMED
+1142,ZFloatStart,BasePeople,NO,YES,KIZOKY_ONLY,v1407-kizoky: shared=4 only_ref=0 only_v5100=0,,CONFIRMED
+1276,ZoneInfo,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=3,only_ref=;only_v5100=ActorEntered|ActorLeaving|ZoneActors,CONFIRMED
+1390,ZoneTrigger,Engine,YES,YES,VERIFIED_CONSERVED,v1407-stp: shared=2 only_ref=0 only_v5100=0,,CONFIRMED

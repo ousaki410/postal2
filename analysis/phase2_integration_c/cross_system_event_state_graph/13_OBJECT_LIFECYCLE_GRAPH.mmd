@@ -1,0 +1,21 @@
+```mermaid
+graph TD
+    classDef SYSTEM fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef ENTITY fill:#bbf,stroke:#333,stroke-width:2px;
+    classDef OBJECT_STATE fill:#ffd,stroke:#333,stroke-width:2px;
+
+    classDef SYSTEM_ECONOMY SYSTEM
+    classDef ENTITY_CATEGORY_ITEM ENTITY
+    classDef ENTITY_CATEGORY_ITEM OBJECT_STATE
+
+    Player[Player Character]:::ENTITY_CATEGORY_PLAYER:::ENTITY_CATEGORY_PLAYER
+    Inventory[Inventory System]:::ENTITY_CATEGORY_ITEM:::ENTITY_CATEGORY_ITEM
+    Economy[Money System]:::SYSTEM_ECONOMY:::SYSTEM_ECONOMY
+    Pickup[Pickup Items]:::ENTITY_CATEGORY_ITEM:::ENTITY_CATEGORY_ITEM
+    Weapon[Weapons]:::ENTITY_CATEGORY_WEAPON:::ENTITY_CATEGORY_WEAPON
+
+    Player -->|Possession| Inventory
+    Player -->|Equipped| Weapon
+    Inventory -->|Transfer| Economy
+    Pickup -->|Acquisition| Inventory
+```

@@ -1,0 +1,657 @@
+class_id,class_name,source_tree,source_path,property_name,property_type,modifiers,array_dim,line_start,line_end,is_struct_member,struct_name,declaration_text
+742,QStartPoint,STP,ref/v1407-stp/AIPack/Classes/QStartPoint.uc,MyOperators,array<CashierController>,,{},5,10,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var	array<CashierController> MyOperators;"
+742,QStartPoint,STP,ref/v1407-stp/AIPack/Classes/QStartPoint.uc,bPlayerValidEntry,bool,,{},10,11,False,," // People who use me (supports delivery to multiple lines)
+var bool bPlayerValidEntry;"
+742,QStartPoint,STP,ref/v1407-stp/AIPack/Classes/QStartPoint.uc,PlayerPointInLine,int,,{},11,13,False,,"		// If true, the player got in the back of the line like he's
+								// supposed to.
+var int  PlayerPointInLine;"
+742,QStartPoint,Kizoky,ref/v1407-kizoky/AIPack/Classes/QStartPoint.uc,MyOperators,array<CashierController>,,{},5,10,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var	array<CashierController> MyOperators;"
+742,QStartPoint,Kizoky,ref/v1407-kizoky/AIPack/Classes/QStartPoint.uc,bPlayerValidEntry,bool,,{},10,11,False,," // People who use me (supports delivery to multiple lines)
+var bool bPlayerValidEntry;"
+742,QStartPoint,Kizoky,ref/v1407-kizoky/AIPack/Classes/QStartPoint.uc,PlayerPointInLine,int,,{},11,13,False,,"		// If true, the player got in the back of the line like he's
+								// supposed to.
+var int  PlayerPointInLine;"
+744,OperateMePoint,STP,ref/v1407-stp/AIPack/Classes/OperateMePoint.uc,OperatorTagList,array<Name>,export editinline,{},4,10,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+// External variables
+var()export editinline array<Name>	OperatorTagList;"
+744,OperateMePoint,STP,ref/v1407-stp/AIPack/Classes/OperateMePoint.uc,InputTag,Name,,{},10,11,False,,"// list of tags for who runs me
+var() Name	InputTag;"
+744,OperateMePoint,STP,ref/v1407-stp/AIPack/Classes/OperateMePoint.uc,MyOperator,Actor,,{},11,15,False,,"				// tag for operator to have input thing with
+
+
+// Internal variables
+var Actor MyOperator;"
+744,OperateMePoint,STP,ref/v1407-stp/AIPack/Classes/OperateMePoint.uc,MyInput,Actor,,{},15,16,False,,"				// who is currently running me
+var Actor MyInput;"
+744,OperateMePoint,STP,ref/v1407-stp/AIPack/Classes/OperateMePoint.uc,OperatorIndex,int,,{},16,17,False,,"					// operator might use this to do stuff with
+var int   OperatorIndex;"
+744,OperateMePoint,Kizoky,ref/v1407-kizoky/AIPack/Classes/OperateMePoint.uc,OperatorTagList,array<Name>,export editinline,{},5,11,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+// External variables
+var()export editinline array<Name>	OperatorTagList;"
+744,OperateMePoint,Kizoky,ref/v1407-kizoky/AIPack/Classes/OperateMePoint.uc,InputTag,Name,,{},11,12,False,,"// list of tags for who runs me
+var() Name	InputTag;"
+744,OperateMePoint,Kizoky,ref/v1407-kizoky/AIPack/Classes/OperateMePoint.uc,MyOperator,Actor,,{},12,16,False,,"				// tag for operator to have input thing with
+
+
+// Internal variables
+var Actor MyOperator;"
+744,OperateMePoint,Kizoky,ref/v1407-kizoky/AIPack/Classes/OperateMePoint.uc,MyInput,Actor,,{},16,17,False,,"				// who is currently running me
+var Actor MyInput;"
+744,OperateMePoint,Kizoky,ref/v1407-kizoky/AIPack/Classes/OperateMePoint.uc,OperatorIndex,int,,{},17,18,False,,"					// operator might use this to do stuff with
+var int   OperatorIndex;"
+747,CatController,STP,ref/v1407-stp/AIPack/Classes/CatController.uc,InventoryGiveClass,class<P2PowerupInv>,,{},6,11,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var() class<P2PowerupInv> InventoryGiveClass;"
+747,CatController,STP,ref/v1407-stp/AIPack/Classes/CatController.uc,PickupSound,sound,,{},11,12,False,,"	// inventory class I give out when caught by dude
+var	sound PickupSound;"
+747,CatController,STP,ref/v1407-stp/AIPack/Classes/CatController.uc,LastNipLoc,vector,,{},12,14,False,,"							// Noise made when you pickup the cat/pawn and take it
+												// into your inventory
+var vector LastNipLoc;"
+747,CatController,Kizoky,ref/v1407-kizoky/AIPack/Classes/CatController.uc,InventoryGiveClass,class<P2PowerupInv>,,{},6,11,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var() class<P2PowerupInv> InventoryGiveClass;"
+747,CatController,Kizoky,ref/v1407-kizoky/AIPack/Classes/CatController.uc,PickupSound,sound,,{},11,12,False,,"	// inventory class I give out when caught by dude
+var	sound PickupSound;"
+747,CatController,Kizoky,ref/v1407-kizoky/AIPack/Classes/CatController.uc,LastNipLoc,vector,,{},12,14,False,,"							// Noise made when you pickup the cat/pawn and take it
+												// into your inventory
+var vector LastNipLoc;"
+747,CatController,Kizoky,ref/v1407-kizoky/AIPack/Classes/CatController.uc,bDervish,bool,,{},44,46,False,,"
+
+var bool  bDervish;"
+749,MilitaryController,STP,ref/v1407-stp/AIPack/Classes/MilitaryController.uc,Teammates,array<P2Pawn>,,{},7,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// Internal vars
+var array<P2Pawn> Teammates;"
+749,MilitaryController,Kizoky,ref/v1407-kizoky/AIPack/Classes/MilitaryController.uc,Teammates,array<P2Pawn>,,{},7,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// Internal vars
+var array<P2Pawn> Teammates;"
+749,MilitaryController,Kizoky,ref/v1407-kizoky/AIPack/Classes/MilitaryController.uc,Runaway,int,,{},13,14,False,,"// These are the pawns on my team. 
+var int Runaway;"
+751,FFCashierController,STP,ref/v1407-stp/AIPack/Classes/FFCashierController.uc,LastSoldItem,Inventory,,{},16,21,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var Inventory LastSoldItem;"
+751,FFCashierController,Kizoky,ref/v1407-kizoky/AIPack/Classes/FFCashierController.uc,LastSoldItem,Inventory,,{},16,21,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var Inventory LastSoldItem;"
+752,MuggerController,STP,ref/v1407-stp/AIPack/Classes/MuggerController.uc,TimeWatchingPrey,float,,{},9,17,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// User set vars
+
+// Internal vars
+var float TimeWatchingPrey;"
+752,MuggerController,Kizoky,ref/v1407-kizoky/AIPack/Classes/MuggerController.uc,TimeWatchingPrey,float,,{},9,17,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// User set vars
+
+// Internal vars
+var float TimeWatchingPrey;"
+755,DaveController,STP,ref/v1407-stp/AIPack/Classes/DaveController.uc,bGotGift,bool,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var bool bGotGift;"
+755,DaveController,Kizoky,ref/v1407-kizoky/AIPack/Classes/DaveController.uc,bGotGift,bool,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var bool bGotGift;"
+756,StolenPoint,STP,ref/v1407-stp/AIPack/Classes/StolenPoint.uc,LegalOwnerTag,name,,{},9,16,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+// External variables
+
+var ()name  LegalOwnerTag;"
+756,StolenPoint,STP,ref/v1407-stp/AIPack/Classes/StolenPoint.uc,InvClassToCheck,class,,{},16,17,False,,"		// tag for the legal owner
+var ()class	InvClassToCheck;"
+756,StolenPoint,STP,ref/v1407-stp/AIPack/Classes/StolenPoint.uc,LegalOwner,P2Pawn,,{},17,21,False,,"	// Inventory items that of this class will be checked
+								// for a paid status
+
+// Internal variables
+var P2Pawn LegalOwner;"
+756,StolenPoint,Kizoky,ref/v1407-kizoky/AIPack/Classes/StolenPoint.uc,LegalOwnerTag,name,,{},9,16,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+// External variables
+
+var ()name  LegalOwnerTag;"
+756,StolenPoint,Kizoky,ref/v1407-kizoky/AIPack/Classes/StolenPoint.uc,InvClassToCheck,class,,{},16,17,False,,"		// tag for the legal owner
+var ()class	InvClassToCheck;"
+756,StolenPoint,Kizoky,ref/v1407-kizoky/AIPack/Classes/StolenPoint.uc,LegalOwner,P2Pawn,,{},17,21,False,,"	// Inventory items that of this class will be checked
+								// for a paid status
+
+// Internal variables
+var P2Pawn LegalOwner;"
+757,KrotchyController,STP,ref/v1407-stp/AIPack/Classes/KrotchyController.uc,InterestInventoryClass2,class<Inventory>,,{},16,22,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// Internal vars
+var class<Inventory> InterestInventoryClass2;"
+757,KrotchyController,STP,ref/v1407-stp/AIPack/Classes/KrotchyController.uc,BribeStatusMoney,int,,{},22,23,False,,"	// other class we care about
+var int	BribeStatusMoney;"
+757,KrotchyController,STP,ref/v1407-stp/AIPack/Classes/KrotchyController.uc,BribeStatusBook,int,,{},23,24,False,,"						// if we started to bribe, or have completed a bribe
+var int	BribeStatusBook;"
+757,KrotchyController,STP,ref/v1407-stp/AIPack/Classes/KrotchyController.uc,bGreetedDude,bool,,{},24,25,False,,"
+var bool bGreetedDude;"
+757,KrotchyController,STP,ref/v1407-stp/AIPack/Classes/KrotchyController.uc,NonDamageTaken,float,,{},25,26,False,,"							// We've already introduced each other
+var float NonDamageTaken;"
+757,KrotchyController,STP,ref/v1407-stp/AIPack/Classes/KrotchyController.uc,NonDamageMax,float,,{},26,29,False,,"						// Amount of 'non-damage' from bullets we've not
+												// taken. Record how much and when it reaches a threshold
+												// laugh at the player
+var float NonDamageMax;"
+757,KrotchyController,Kizoky,ref/v1407-kizoky/AIPack/Classes/KrotchyController.uc,InterestInventoryClass2,class<Inventory>,,{},16,22,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// Internal vars
+var class<Inventory> InterestInventoryClass2;"
+757,KrotchyController,Kizoky,ref/v1407-kizoky/AIPack/Classes/KrotchyController.uc,BribeStatusMoney,int,,{},22,23,False,,"	// other class we care about
+var int	BribeStatusMoney;"
+757,KrotchyController,Kizoky,ref/v1407-kizoky/AIPack/Classes/KrotchyController.uc,BribeStatusBook,int,,{},23,24,False,,"						// if we started to bribe, or have completed a bribe
+var int	BribeStatusBook;"
+757,KrotchyController,Kizoky,ref/v1407-kizoky/AIPack/Classes/KrotchyController.uc,bGreetedDude,bool,,{},24,25,False,,"
+var bool bGreetedDude;"
+757,KrotchyController,Kizoky,ref/v1407-kizoky/AIPack/Classes/KrotchyController.uc,NonDamageTaken,float,,{},25,26,False,,"							// We've already introduced each other
+var float NonDamageTaken;"
+757,KrotchyController,Kizoky,ref/v1407-kizoky/AIPack/Classes/KrotchyController.uc,NonDamageMax,float,,{},26,29,False,,"						// Amount of 'non-damage' from bullets we've not
+												// taken. Record how much and when it reaches a threshold
+												// laugh at the player
+var float NonDamageMax;"
+759,BuyerStandPoint,STP,ref/v1407-stp/AIPack/Classes/BuyerStandPoint.uc,CashOp,CashierController,,{},7,15,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+// External variables
+
+// Internal variables
+var CashierController	CashOp;"
+759,BuyerStandPoint,Kizoky,ref/v1407-kizoky/AIPack/Classes/BuyerStandPoint.uc,CashOp,CashierController,,{},7,15,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+// External variables
+
+// Internal variables
+var CashierController	CashOp;"
+760,MarcherController,STP,ref/v1407-stp/AIPack/Classes/MarcherController.uc,bTriggeredAttack,bool,,{},7,15,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// User set vars
+
+// Internal vars
+var bool bTriggeredAttack;"
+760,MarcherController,Kizoky,ref/v1407-kizoky/AIPack/Classes/MarcherController.uc,bTriggeredAttack,bool,,{},7,15,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// User set vars
+
+// Internal vars
+var bool bTriggeredAttack;"
+760,MarcherController,Kizoky,ref/v1407-kizoky/AIPack/Classes/MarcherController.uc,bHasProtestSign,bool,,{},15,16,False,,"		// We've been triggered into attacking, so we know more than normal
+var bool bHasProtestSign;"
+762,KissingBoothController,Kizoky,ref/v1407-kizoky/AIPack/Classes/KissingBoothController.uc,DiscoMusic,string,,{},5,7,False,,"
+
+var() string DiscoMusic;"
+762,KissingBoothController,Kizoky,ref/v1407-kizoky/AIPack/Classes/KissingBoothController.uc,MusicHandle,int,,{},7,8,False,,"	// Music to play when pissed on
+var int MusicHandle;"
+762,KissingBoothController,Kizoky,ref/v1407-kizoky/AIPack/Classes/KissingBoothController.uc,TimesDanced,int,,{},8,9,False,,"
+var int TimesDanced;"
+763,MikeJCashierController,Kizoky,ref/v1407-kizoky/AIPack/Classes/MikeJCashierController.uc,DiscoMusic,string,,{},5,7,False,,"
+
+var() string DiscoMusic;"
+763,MikeJCashierController,Kizoky,ref/v1407-kizoky/AIPack/Classes/MikeJCashierController.uc,MusicHandle,int,,{},7,8,False,,"	// Music to play when pissed on
+var int MusicHandle;"
+763,MikeJCashierController,Kizoky,ref/v1407-kizoky/AIPack/Classes/MikeJCashierController.uc,TimesDanced,int,,{},8,9,False,,"
+var int TimesDanced;"
+766,RWSController,STP,ref/v1407-stp/AIPack/Classes/RWSController.uc,bToldPlayer,bool,,{},8,16,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// User set vars
+
+// Internal vars
+var bool bToldPlayer;"
+766,RWSController,STP,ref/v1407-stp/AIPack/Classes/RWSController.uc,BadPickup,Actor,,{},16,17,False,,"		// You've told the player he needs to see vince if this is true
+var Actor BadPickup;"
+766,RWSController,Kizoky,ref/v1407-kizoky/AIPack/Classes/RWSController.uc,bToldPlayer,bool,,{},8,16,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// User set vars
+
+// Internal vars
+var bool bToldPlayer;"
+766,RWSController,Kizoky,ref/v1407-kizoky/AIPack/Classes/RWSController.uc,BadPickup,Actor,,{},16,17,False,,"		// You've told the player he needs to see vince if this is true
+var Actor BadPickup;"
+767,RWSMikeJController,Kizoky,ref/v1407-kizoky/AIPack/Classes/RWSMikeJController.uc,DiscoMusic,string,,{},1,3,False,,"
+
+var() string DiscoMusic;"
+767,RWSMikeJController,Kizoky,ref/v1407-kizoky/AIPack/Classes/RWSMikeJController.uc,MusicHandle,int,,{},3,4,False,,"	// Music to play when pissed on
+var int MusicHandle;"
+767,RWSMikeJController,Kizoky,ref/v1407-kizoky/AIPack/Classes/RWSMikeJController.uc,TimesDanced,int,,{},4,5,False,,"
+var int TimesDanced;"
+768,GaryController,STP,ref/v1407-stp/AIPack/Classes/GaryController.uc,bDecidedToFight,bool,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var bool bDecidedToFight;"
+768,GaryController,STP,ref/v1407-stp/AIPack/Classes/GaryController.uc,WritingSound,Sound,,{},13,14,False,,"		// Has made comments about deciding to fight
+var Sound WritingSound;"
+768,GaryController,Kizoky,ref/v1407-kizoky/AIPack/Classes/GaryController.uc,bDecidedToFight,bool,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var bool bDecidedToFight;"
+768,GaryController,Kizoky,ref/v1407-kizoky/AIPack/Classes/GaryController.uc,WritingSound,Sound,,{},13,14,False,,"		// Has made comments about deciding to fight
+var Sound WritingSound;"
+769,NapalmController,STP,ref/v1407-stp/AIPack/Classes/NapalmController.uc,bDudeHasPaid,bool,,{},9,17,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// User set vars
+
+// Internal vars
+var bool bDudeHasPaid;"
+769,NapalmController,STP,ref/v1407-stp/AIPack/Classes/NapalmController.uc,ErrandEvent1,name,,{},17,20,False,,"	// If the dude has paid us or not
+
+// Internal vars
+var name ErrandEvent1;"
+769,NapalmController,Kizoky,ref/v1407-kizoky/AIPack/Classes/NapalmController.uc,bDudeHasPaid,bool,,{},9,17,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// User set vars
+
+// Internal vars
+var bool bDudeHasPaid;"
+769,NapalmController,Kizoky,ref/v1407-kizoky/AIPack/Classes/NapalmController.uc,ErrandEvent1,name,,{},17,20,False,,"	// If the dude has paid us or not
+
+// Internal vars
+var name ErrandEvent1;"
+778,PriestController,STP,ref/v1407-stp/AIPack/Classes/PriestController.uc,bForgaveDudeSins,bool,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var bool bForgaveDudeSins;"
+778,PriestController,Kizoky,ref/v1407-kizoky/AIPack/Classes/PriestController.uc,bForgaveDudeSins,bool,,{},9,14,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var bool bForgaveDudeSins;"
+793,StraightHandFire,Kizoky,ref/v1407-kizoky/AWEffects/Classes/StraightHandFire.uc,BurnTime,float,,{},6,8,False,,"
+
+var float BurnTime;"
+841,MacheteAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc,MacheteHitBody,Sound,,{},4,6,False,,"
+
+var Sound MacheteHitBody;"
+841,MacheteAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc,MacheteStab,Sound,,{},6,7,False,,"
+var Sound MacheteStab;"
+841,MacheteAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc,MacheteHitWall,Sound,,{},7,8,False,,"
+var Sound MacheteHitWall;"
+841,MacheteAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc,MacheteHitBot,Sound,,{},8,9,False,,"
+var Sound MacheteHitBot;"
+841,MacheteAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc,MacheteHitSkel,Sound,,{},9,10,False,,"
+var Sound MacheteHitSkel;"
+841,MacheteAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc,BodyDamage,class<DamageType>,,{},10,11,False,,"
+var class<DamageType> BodyDamage;"
+841,MacheteAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc,SeverMag,float,,{},11,12,False,,"	// damaged caused when we hit the body instead of a limb
+var float SeverMag;"
+842,SledgeWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc,bShowHint1,bool,travel,{},11,13,False,,"
+
+var travel bool bShowHint1;"
+842,SledgeWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc,bStopAtDoor,bool,,{},13,14,False,,"
+var bool bStopAtDoor;"
+842,SledgeWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc,AlertRadiusAlt,float,,{},14,19,False,,"		// If this is set, then we care about hitting doors first and people
+							// later. This is really for just the foot. Most of the time we kick doors
+							// open. If we directly kick a door open, but a person was on the other side
+							// we *don't* want them pissed off (attacking) because we couldn't know they	
+							// we're on the other side and for the most part we didn't mean to do that.
+var float AlertRadiusAlt;"
+842,SledgeWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc,bHulkSmash,bool,,{},19,20,False,,"		// how big an area to tell people i'm going to hit about me
+var bool bHulkSmash;"
+842,SledgeWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc,bRemoved,bool,,{},20,21,False,,"
+var bool bRemoved;"
+842,SledgeWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc,WeaponSpeedPullBackSwing,float,,{},21,22,False,,"			// it's been removed, once, so don't try to delete it again (after it's thrown)
+var float WeaponSpeedPullBackSwing, WeaponSpeedPullBackThrow, WeaponSpeedPullBackRand;"
+842,SledgeWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc,WeaponSpeedPullBackThrow,float,,{},21,22,False,,"			// it's been removed, once, so don't try to delete it again (after it's thrown)
+var float WeaponSpeedPullBackSwing, WeaponSpeedPullBackThrow, WeaponSpeedPullBackRand;"
+842,SledgeWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc,WeaponSpeedPullBackRand,float,,{},21,22,False,,"			// it's been removed, once, so don't try to delete it again (after it's thrown)
+var float WeaponSpeedPullBackSwing, WeaponSpeedPullBackThrow, WeaponSpeedPullBackRand;"
+842,SledgeWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc,WeaponSpeedThrowIdle,float,,{},22,23,False,,"
+var float WeaponSpeedThrowIdle, WeaponSpeedThrowIdleRand;"
+842,SledgeWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc,WeaponSpeedThrowIdleRand,float,,{},22,23,False,,"
+var float WeaponSpeedThrowIdle, WeaponSpeedThrowIdleRand;"
+843,SledgeAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc,SledgeHitBody,Sound,,{},4,6,False,,"
+
+var Sound SledgeHitBody;"
+843,SledgeAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc,SledgeStab,Sound,,{},6,7,False,,"
+var Sound SledgeStab;"
+843,SledgeAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc,SledgeHitWall,Sound,,{},7,8,False,,"
+var Sound SledgeHitWall;"
+843,SledgeAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc,SledgeHitBot,Sound,,{},8,9,False,,"
+var Sound SledgeHitBot;"
+843,SledgeAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc,SledgeHitSkel,Sound,,{},9,10,False,,"
+var Sound SledgeHitSkel;"
+843,SledgeAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc,BodyDamage,class<DamageType>,,{},10,11,False,,"
+var class<DamageType> BodyDamage;"
+844,MacheteWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc,bShowHint1,bool,travel,{},9,11,False,,"
+
+var travel bool bShowHint1;"
+844,MacheteWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc,bStopAtDoor,bool,,{},11,12,False,,"
+var bool bStopAtDoor;"
+844,MacheteWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc,Shoot1Anim,name,,{},12,17,False,,"		// If this is set, then we care about hitting doors first and people
+							// later. This is really for just the foot. Most of the time we kick doors
+							// open. If we directly kick a door open, but a person was on the other side
+							// we *don't* want them pissed off (attacking) because we couldn't know they	
+							// we're on the other side and for the most part we didn't mean to do that.
+var name Shoot1Anim;"
+844,MacheteWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc,WeaponSpeedWait,float,,{},17,20,False,,"		// Based on where you first swing, it will decide from 2 downs, one left or right
+							// and put the name in here to be used
+
+var float WeaponSpeedWait, WeaponSpeedWaitRand, WeaponSpeedCatch;"
+844,MacheteWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc,WeaponSpeedWaitRand,float,,{},17,20,False,,"		// Based on where you first swing, it will decide from 2 downs, one left or right
+							// and put the name in here to be used
+
+var float WeaponSpeedWait, WeaponSpeedWaitRand, WeaponSpeedCatch;"
+844,MacheteWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc,WeaponSpeedCatch,float,,{},17,20,False,,"		// Based on where you first swing, it will decide from 2 downs, one left or right
+							// and put the name in here to be used
+
+var float WeaponSpeedWait, WeaponSpeedWaitRand, WeaponSpeedCatch;"
+844,MacheteWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc,bRemoved,bool,,{},20,22,False,,"
+
+var bool bRemoved;"
+844,MacheteWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc,bBladey,bool,,{},22,23,False,,"			// If it's to be removed from your inventory
+var bool bBladey;"
+844,MacheteWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc,WeaponCatchSound,Sound,,{},23,24,False,,"
+var Sound   WeaponCatchSound;"
+845,ScytheWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc,bShowHint1,bool,travel,{},10,12,False,,"
+
+var travel bool bShowHint1;"
+845,ScytheWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc,bStopAtDoor,bool,,{},12,13,False,,"
+var bool bStopAtDoor;"
+845,ScytheWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc,WeaponSpeedPullBackSwing,float,,{},13,19,False,,"		// If this is set, then we care about hitting doors first and people
+							// later. This is really for just the foot. Most of the time we kick doors
+							// open. If we directly kick a door open, but a person was on the other side
+							// we *don't* want them pissed off (attacking) because we couldn't know they	
+							// we're on the other side and for the most part we didn't mean to do that.
+
+var float WeaponSpeedPullBackSwing, WeaponSpeedPullBackThrow, WeaponSpeedPullBackRand;"
+845,ScytheWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc,WeaponSpeedPullBackThrow,float,,{},13,19,False,,"		// If this is set, then we care about hitting doors first and people
+							// later. This is really for just the foot. Most of the time we kick doors
+							// open. If we directly kick a door open, but a person was on the other side
+							// we *don't* want them pissed off (attacking) because we couldn't know they	
+							// we're on the other side and for the most part we didn't mean to do that.
+
+var float WeaponSpeedPullBackSwing, WeaponSpeedPullBackThrow, WeaponSpeedPullBackRand;"
+845,ScytheWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc,WeaponSpeedPullBackRand,float,,{},13,19,False,,"		// If this is set, then we care about hitting doors first and people
+							// later. This is really for just the foot. Most of the time we kick doors
+							// open. If we directly kick a door open, but a person was on the other side
+							// we *don't* want them pissed off (attacking) because we couldn't know they	
+							// we're on the other side and for the most part we didn't mean to do that.
+
+var float WeaponSpeedPullBackSwing, WeaponSpeedPullBackThrow, WeaponSpeedPullBackRand;"
+845,ScytheWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc,WeaponSpeedThrowIdle,float,,{},19,20,False,,"
+var float WeaponSpeedThrowIdle, WeaponSpeedThrowIdleRand;"
+845,ScytheWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc,WeaponSpeedThrowIdleRand,float,,{},19,20,False,,"
+var float WeaponSpeedThrowIdle, WeaponSpeedThrowIdleRand;"
+845,ScytheWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc,bRemoved,bool,,{},20,22,False,,"
+
+var bool bRemoved;"
+845,ScytheWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc,bReaper,bool,,{},22,23,False,,"			// If it's to be removed from your inventory
+var bool bReaper;"
+845,ScytheWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc,WeaponCatchSound,Sound,,{},23,24,False,,"
+var Sound   WeaponCatchSound;"
+845,ScytheWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc,AlertRadiusAlt,float,,{},24,25,False,,"
+var float AlertRadiusAlt;"
+847,ScytheAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc,ScytheHitBody,Sound,,{},4,6,False,,"
+
+var Sound ScytheHitBody;"
+847,ScytheAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc,ScytheStab,Sound,,{},6,7,False,,"
+var Sound ScytheStab;"
+847,ScytheAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc,ScytheHitWall,Sound,,{},7,8,False,,"
+var Sound ScytheHitWall;"
+847,ScytheAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc,BodyDamage,class<DamageType>,,{},8,9,False,,"
+var class<DamageType> BodyDamage;"
+847,ScytheAmmoInv,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc,SeverMag,float,,{},9,10,False,,"	// damaged caused when we hit the body instead of a limb
+var float SeverMag;"
+848,GaryHeadProjectile,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadProjectile.uc,StartSound,sound,,{},8,11,False,,"
+
+// Added by Man Chrzan: xPatch 2.0
+var sound StartSound;"
+848,GaryHeadProjectile,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadProjectile.uc,BurningSound,sound,,{},11,12,False,,"
+var sound BurningSound;"
+848,GaryHeadProjectile,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadProjectile.uc,BurningSoundVolume,float,,{},12,13,False,,"
+var float BurningSoundVolume;"
+851,GaryHeadOrbitDude,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc,UpdateTime,float,,{},8,10,False,,"
+
+var float UpdateTime;"
+851,GaryHeadOrbitDude,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc,ShootOutTime,float,,{},10,11,False,,"
+var float ShootOutTime;"
+851,GaryHeadOrbitDude,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc,SeekAdjust,vector,,{},11,12,False,,"
+var vector SeekAdjust;"
+851,GaryHeadOrbitDude,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc,AccSeekMag,float,,{},12,13,False,,"	// 1.0 to 0.0, how hard it tries to seek
+var float AccSeekMag;"
+851,GaryHeadOrbitDude,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc,VelMag,float,,{},13,14,False,,"
+var float VelMag;"
+851,GaryHeadOrbitDude,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc,SeekRandFreq,float,,{},14,15,False,,"
+var float SeekRandFreq;"
+851,GaryHeadOrbitDude,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc,SeekRandMag,float,,{},15,16,False,,"			// how often the Mag is a randomly added
+var float SeekRandMag;"
+851,GaryHeadOrbitDude,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc,SeekTarget,Actor,,{},16,17,False,,"			// random addition to seeking acceleration
+var Actor SeekTarget;"
+851,GaryHeadOrbitDude,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc,ProjHitDamage,class<P2Damage>,,{},17,18,False,,"	// thing we're after
+var class<P2Damage> ProjHitDamage;"
+852,ScythePickup,Kizoky,ref/v1407-kizoky/AWInventory/Classes/ScythePickup.uc,bForceSwitch,bool,,{},1,3,False,,"
+// Added by Man Chrzan: xPatch 2.0
+var bool bForceSwitch;"
+853,SledgePickup,Kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgePickup.uc,bForceSwitch,bool,,{},1,3,False,,"
+// Added by Man Chrzan: xPatch 2.0
+var bool bForceSwitch;"
+855,GaryHeadWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadWeapon.uc,FireProjClass,class<GaryHeadProjectile>,,{},7,12,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var class<GaryHeadProjectile> FireProjClass;"
+855,GaryHeadWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadWeapon.uc,AltFireProjClass,class<GaryHeadProjectile>,,{},12,13,False,,"
+var class<GaryHeadProjectile> AltFireProjClass;"
+855,GaryHeadWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadWeapon.uc,bRemoved,bool,,{},13,14,False,,"
+var bool bRemoved;"
+856,AWGrenadeWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/AWGrenadeWeapon.uc,throwclass,class<AWGrenadeProjectile>,,{},11,14,False,,"
+
+
+var class<AWGrenadeProjectile> throwclass;"
+856,AWGrenadeWeapon,Kizoky,ref/v1407-kizoky/AWInventory/Classes/AWGrenadeWeapon.uc,dropclass,class<AWGrenadeProjectile>,,{},14,15,False,,"
+var class<AWGrenadeProjectile> dropclass;"
+857,GaryHeadPickup,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadPickup.uc,fireclass,class<P2Emitter>,,{},7,9,False,,"
+
+var class<P2Emitter> fireclass;"
+857,GaryHeadPickup,Kizoky,ref/v1407-kizoky/AWInventory/Classes/GaryHeadPickup.uc,MyFire,P2Emitter,,{},9,10,False,,"
+var P2Emitter MyFire;"
+859,BossMilkProjectile,Kizoky,ref/v1407-kizoky/AWInventory/Classes/BossMilkProjectile.uc,UpdateTime,float,,{},8,10,False,,"
+
+var float UpdateTime;"
+859,BossMilkProjectile,Kizoky,ref/v1407-kizoky/AWInventory/Classes/BossMilkProjectile.uc,LongStreamRatio,float,,{},10,11,False,,"
+var float LongStreamRatio;"
+870,MiniNukeExplosion,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc,BlowOffMom,vector,,{},6,8,False,,"
+
+var vector BlowOffMom;"
+871,SawnOffAmmoInv,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/SawnOffAmmoInv.uc,FleshRad,float,,{},1,3,False,,"
+
+var float FleshRad;"
+871,SawnOffAmmoInv,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/SawnOffAmmoInv.uc,FleshHit,Sound,,"{""FleshHit"": ""4""}",3,4,False,,"
+var Sound FleshHit[4];"
+871,SawnOffAmmoInv,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/SawnOffAmmoInv.uc,HeadDamage,class<DamageType>,,{},4,5,False,,"
+var class<DamageType> HeadDamage;"
+871,SawnOffAmmoInv,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/SawnOffAmmoInv.uc,BodyDamage,class<DamageType>,,{},5,6,False,,"
+var class<DamageType> BodyDamage;"
+872,MightyFootAmmoInv,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/MightyFootAmmoInv.uc,FootKickWall,Sound,,{},5,7,False,,"
+
+var Sound	FootKickWall;"
+872,MightyFootAmmoInv,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/MightyFootAmmoInv.uc,FootKickGuy,Sound,,{},7,8,False,,"
+var Sound	FootKickGuy;"
+872,MightyFootAmmoInv,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/MightyFootAmmoInv.uc,FootKickDoor,Sound,,{},8,9,False,,"
+var Sound	FootKickDoor;"
+874,ACTION_IfPlayerTripsMetalDetector,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/ACTION_IfPlayerTripsMetalDetector.uc,Is,bool,,{},5,9,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////
+var(Action) bool Is;"
+878,CatLauncherWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc,Speed,float,,{},11,13,False,,"
+
+var float Speed;"
+878,CatLauncherWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc,SwitchSound,Sound,,{},13,15,False,,"
+
+var Sound SwitchSound;"
+878,CatLauncherWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc,CatModeStrings,array<string>,localized,{},15,16,False,,"
+var localized array<string> CatModeStrings;"
+878,CatLauncherWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc,bDisplayFireMode,bool,,{},16,17,False,,"
+var bool bDisplayFireMode;"
+878,CatLauncherWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc,CatMode,CFireMode,travel,{},26,28,False,,"
+
+var travel CFireMode CatMode;"
+879,PitchforkWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/PitchforkWeapon.uc,FPAttachmentClass,class<Actor>,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars consts etc.
+///////////////////////////////////////////////////////////////////////////////
+var() class<Actor> FPAttachmentClass;"
+879,PitchforkWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/PitchforkWeapon.uc,FPAttachmentBone,name,,{},13,14,False,,"	// First-person attachment class
+var() name FPAttachmentBone;"
+879,PitchforkWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/PitchforkWeapon.uc,FPAttachment,Actor,,{},14,15,False,,"			// First-person attachment bone
+var Actor FPAttachment;"
+879,PitchforkWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/PitchforkWeapon.uc,InvisSkinTex,Texture,,{},15,18,False,,"
+
+// Change by NickP: MP fix
+var Texture InvisSkinTex;"
+880,FlameProjectile,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/FlameProjectile.uc,FireEffectsClass,class<P2Emitter>,,{},12,18,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, etc.
+///////////////////////////////////////////////////////////////////////////////
+
+var() class<P2Emitter> FireEffectsClass;"
+880,FlameProjectile,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/FlameProjectile.uc,FireExplosionClass,class<P2Emitter>,,{},18,19,False,," // Class name of our fire effects
+var() class<P2Emitter> FireExplosionClass;"
+880,FlameProjectile,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/FlameProjectile.uc,FireEffectSizeMod,float,,{},19,20,False,," // Class name of fire explosion
+var() float FireEffectSizeMod;"
+880,FlameProjectile,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/FlameProjectile.uc,ArrowFire,P2Emitter,,{},20,22,False,," // How quickly the fire effects grow. For ""show"" only -- does not affect actual collision
+
+var P2Emitter ArrowFire;"
+881,NukeWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/NukeWeapon.uc,FlyingNuke,LauncherProjectile,,{},7,9,False,,"
+
+var LauncherProjectile FlyingNuke;"
+881,NukeWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/NukeWeapon.uc,bSearchForTarget,bool,,{},9,10,False,,"
+var bool bSearchForTarget;"
+882,ChainsawPickup,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/ChainsawPickup.uc,SavedBloodTextureIndex,int,,{},1,3,False,,"
+
+var() int SavedBloodTextureIndex;"
+883,AWPGrenadeLauncherWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc,CatRocketClass,class<CatRocket>,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var() class<CatRocket> CatRocketClass;"
+883,AWPGrenadeLauncherWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc,bShowAltHints,bool,travel,{},13,14,False,,"
+var travel bool bShowAltHints;"
+883,AWPGrenadeLauncherWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc,bWasAltFiring,bool,,{},14,16,False,,"
+
+var bool bWasAltFiring;"
+883,AWPGrenadeLauncherWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc,FireModeStrings,array<string>,localized,{},16,18,False,,"
+
+var localized array<string> FireModeStrings;"
+883,AWPGrenadeLauncherWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc,FireMode,GLFireMode,travel,{},23,24,False,,"
+var travel GLFireMode FireMode;"
+887,BaseballBatWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/BaseballBatWeapon.uc,AlertRadius,float,,{},6,8,False,,"
+
+var float AlertRadius;"
+888,DustersAttachment,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/DustersAttachment.uc,TwinDusters,DustersSecondAttachment,,{},4,6,False,,"
+
+var DustersSecondAttachment TwinDusters;"
+890,CatRocket2,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/CatRocket2.uc,LifeTime,float,,{},10,15,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////
+
+var() float LifeTime;"
+890,CatRocket2,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/CatRocket2.uc,CatSkins,array<Material>,,{},15,16,False,,"				// After this much time we explode even if we haven't hit anything
+var() array<Material> CatSkins;"
+892,BaseballRankMessage,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/BaseballRankMessage.uc,HitMessage,array<String>,localized,{},3,7,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////
+var localized array<String> HitMessage;"
+895,CatRocketPawn,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/CatRocketPawn.uc,CatSkins,array<Material>,,{},11,13,False,,"
+
+var() array<Material> CatSkins;"
+896,SawnOffWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/SawnOffWeapon.uc,ShotAmmoUse,int,,{},19,21,False,,"
+
+var int ShotAmmoUse;"
+898,ACTION_IsTwoWeeksGame,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/ACTION_IsTwoWeeksGame.uc,bIs,bool,,{},5,7,False,,"
+
+var() bool bIs;"

@@ -1,0 +1,13 @@
+flowchart TD
+    A["SpawnPlayActor 0x81f2c20"] --> B["eventLogin direct call 0x81f2dab<br/>return Actor stored"]
+    B --> C["ENGINE_PostLogin ProcessEvent 0x81f2f70<br/>GameInfo"]
+    C --> D["TravelPreAccept Actor 0x81f2fd7"]
+    D --> E["TravelPreAccept Pawn 0x81f2fe5"]
+    E --> F["TravelPreAccept accepted loop reverse 0x81f3302"]
+    F --> G["AcceptInventory ProcessEvent 0x81f336a<br/>GameInfo with Pawn param"]
+    G --> H["TravelPostAccept accepted loop reverse 0x81f3385"]
+    H --> I["TravelPostAccept Actor 0x81f339c"]
+    I --> J["Script: P2Player.TravelPostAccept<br/>calls PostTravel(MyPawn) line 33"]
+    J --> K["PostTravel day commit -> PostLevelChange -> RestoreDayAndErrands"]
+    L["LoadMap after MatchViewports"] --> M["Guarded sweep: ENGINE_PostLoadGame<br/>every GLevel actor 0x81dcaf6"]
+    M -.->|runtime order vs PostTravel UNRESOLVED UR-WP04-03| K

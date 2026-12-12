@@ -1,0 +1,392 @@
+class_id,class_name,package,category,discovery_route,parent_class,parent_source,function_count,functions_with_body,state_count,property_count,inheritance_chain,confidence
+2205,ACTION_AddTodaysHaters,MoreGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2ScriptedAction,DB,1,1,0,0,ACTION_AddTodaysHaters < P2ScriptedAction < ScriptedAction < Object,INFERRED
+1576,ACTION_ChangeLevel,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ScriptedAction,DB,2,2,0,2,ACTION_ChangeLevel < ScriptedAction < Object,INFERRED
+1555,ACTION_DestroyActor,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ScriptedAction,DB,2,2,0,1,ACTION_DestroyActor < ScriptedAction < Object,INFERRED
+1581,ACTION_DestroyPawn,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ScriptedAction,DB,1,1,0,0,ACTION_DestroyPawn < ScriptedAction < Object,INFERRED
+2171,ACTION_DoorMover,MoreGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2ScriptedAction,DB,1,1,0,4,ACTION_DoorMover < P2ScriptedAction < ScriptedAction < Object,INFERRED
+2198,ACTION_Errand,MoreGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2ScriptedAction,DB,2,2,0,3,ACTION_Errand < P2ScriptedAction < ScriptedAction < Object,INFERRED
+1514,ACTION_ForceMoveToPoint,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ScriptedAction,DB,1,1,0,2,ACTION_ForceMoveToPoint < ScriptedAction < Object,INFERRED
+1898,ACTION_ForceReload,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2ScriptedAction,DB,1,1,0,0,ACTION_ForceReload < P2ScriptedAction < ScriptedAction < Object,INFERRED
+1510,ACTION_MoveToPoint,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,LatentScriptedAction,DB,4,4,0,2,ACTION_MoveToPoint < LatentScriptedAction < ScriptedAction < Object,INFERRED
+1527,ACTION_NavigationPoint,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ScriptedAction,DB,4,4,0,2,ACTION_NavigationPoint < ScriptedAction < Object,INFERRED
+1899,ACTION_NextDayNoSend,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2ScriptedAction,DB,1,1,0,0,ACTION_NextDayNoSend < P2ScriptedAction < ScriptedAction < Object,INFERRED
+1869,ACTION_SaveGame,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2ScriptedAction,DB,2,2,0,1,ACTION_SaveGame < P2ScriptedAction < ScriptedAction < Object,INFERRED
+2203,ACTION_SetSaveAllowed,MoreGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2ScriptedAction,DB,1,1,0,1,ACTION_SetSaveAllowed < P2ScriptedAction < ScriptedAction < Object,INFERRED
+1525,ACTION_SpawnActor,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ScriptedAction,DB,2,2,0,5,ACTION_SpawnActor < ScriptedAction < Object,INFERRED
+1890,ACTION_StartCowHunting,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2ScriptedAction,DB,1,1,0,0,ACTION_StartCowHunting < P2ScriptedAction < ScriptedAction < Object,INFERRED
+1891,ACTION_StartDudeHungry,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2ScriptedAction,DB,1,1,0,0,ACTION_StartDudeHungry < P2ScriptedAction < ScriptedAction < Object,INFERRED
+1883,ACTION_StartHeadInjury,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2ScriptedAction,DB,1,1,0,0,ACTION_StartHeadInjury < P2ScriptedAction < ScriptedAction < Object,INFERRED
+1536,ACTION_TeleportToPoint,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,LatentScriptedAction,DB,1,1,0,1,ACTION_TeleportToPoint < LatentScriptedAction < ScriptedAction < Object,INFERRED
+1561,ACTION_TriggerEvent,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ScriptedAction,DB,2,2,0,1,ACTION_TriggerEvent < ScriptedAction < Object,INFERRED
+2214,ACTION_VolumeTrigger,MoreGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ScriptedAction,DB,2,2,0,1,ACTION_VolumeTrigger < ScriptedAction < Object,INFERRED
+1608,ACTION_WaitAndTrigger,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ACTION_WaitForTimer,DB,0,0,0,0,ACTION_WaitAndTrigger < ACTION_WaitForTimer < LatentScriptedAction < ScriptedAction < Object,INFERRED
+1577,ACTION_WaitForUnTrigger,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,LatentScriptedAction,DB,3,3,0,1,ACTION_WaitForUnTrigger < LatentScriptedAction < ScriptedAction < Object,INFERRED
+726,ActorVelTrigger,RevSkr02,TRIGGER,ROOT_DESCENDANT(Trigger),Trigger,DB,1,1,0,0,ActorVelTrigger < Trigger < Triggers < Actor < Object,CONFIRMED
+1411,AIMarker,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),SmallNavigationPoint,DB,0,0,0,1,AIMarker < SmallNavigationPoint < NavigationPoint < Actor < Object,CONFIRMED
+1339,AIScript,Engine,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,3,3,0,4,AIScript < Keypoint < Actor < Object,CONFIRMED
+1478,AmbientSound,Engine,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,0,0,0,0,AmbientSound < Keypoint < Actor < Object,CONFIRMED
+2232,AnimalAttackMarker,MoreGame,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DB,0,0,0,0,AnimalAttackMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+1468,AnimNotify_DestroyEffect,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,AnimNotify,DB,0,0,0,2,AnimNotify_DestroyEffect < AnimNotify < Object,INFERRED
+1398,AnimNotify_Trigger,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,AnimNotify_Scripted,DB,1,1,0,1,AnimNotify_Trigger < AnimNotify_Scripted < AnimNotify < Object,INFERRED
+1700,AnthTrailEndPoint,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,AnthTrailPoint,DB,6,6,2,0,AnthTrailEndPoint < AnthTrailPoint < Anth < Wemitter < P2Emitter < Emitter < Actor < Object,INFERRED
+1748,AnthTrailMidPoint,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,AnthTrailPoint,DB,1,1,0,0,AnthTrailMidPoint < AnthTrailPoint < Anth < Wemitter < P2Emitter < Emitter < Actor < Object,INFERRED
+1628,AnthTrailPoint,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Anth,DB,14,14,2,7,AnthTrailPoint < Anth < Wemitter < P2Emitter < Emitter < Actor < Object,INFERRED
+1477,AntiPortalActor,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Actor,DB,0,0,0,0,AntiPortalActor < Actor < Object,INFERRED
+2501,ArcadePawnSpawner,PostalArcade,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,AWPawnSpawner,DB,3,3,0,2,ArcadePawnSpawner < AWPawnSpawner < AWBasePawnSpawner < PawnSpawner < Spawner < Actor < Object,INFERRED
+2505,ArcadePointPlus,PostalArcade,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,5,5,0,13,ArcadePointPlus < Keypoint < Actor < Object,CONFIRMED
+2245,AssaultPath,MultiBase,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),NavigationPoint,DB,3,3,0,8,AssaultPath < NavigationPoint < Actor < Object,CONFIRMED
+2441,ATFRUSVendingMachine,Postal2Extras,TRIGGER,ROOT_DESCENDANT(UseTrigger),P2EVendingMachineTrigger,DB,0,0,0,0,ATFRUSVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,CONFIRMED
+3,ATMTrigger,Postal2Game,TRIGGER,ROOT_DESCENDANT(Trigger),TriggerSuper,DECLARATION,2,2,0,1,ATMTrigger < TriggerSuper < Trigger < Triggers < Actor < Object,CONFIRMED
+2222,AuthorityOrderMarker,MoreGame,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DB,0,0,0,0,AuthorityOrderMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+1476,AutoDoor,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),Door,DB,0,0,0,0,AutoDoor < Door < NavigationPoint < Actor < Object,CONFIRMED
+1475,AutoLadder,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),Ladder,DB,0,0,0,0,AutoLadder < Ladder < SmallNavigationPoint < NavigationPoint < Actor < Object,CONFIRMED
+1125,AWBasePawnSpawner,BasePeople,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,PawnSpawner,DB,0,0,0,3,AWBasePawnSpawner < PawnSpawner < Spawner < Actor < Object,INFERRED
+957,AWCowBossPawn,AWPawns,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,AnimalPawn,DB,53,53,0,32,AWCowBossPawn < AnimalPawn < FPSPawn < Pawn < Actor < Object,INFERRED
+1901,AWDoorMover,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,DoorMover,DB,0,0,0,0,AWDoorMover < DoorMover < SplitMover < Mover < Actor < Object,INFERRED
+981,AWElephantShake,AWPawns,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,2,2,0,3,AWElephantShake < Keypoint < Actor < Object,CONFIRMED
+1865,AWGameSP,GameTypes,GAMEINFO,ROOT_DESCENDANT(GameInfo),P2GameInfoSingle,DB,5,5,0,1,AWGameSP < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+1866,AWGameSPFinal,GameTypes,GAMEINFO,ROOT_DESCENDANT(GameInfo),AWGameSP,DB,3,3,0,0,AWGameSPFinal < AWGameSP < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+1851,AWGameState,GameTypes,GAMESTATE,ROOT_DESCENDANT(GameState),GameState,DB,3,3,0,18,AWGameState < GameState < FPSGameState < Inventory < Actor < Object,CONFIRMED
+1030,AWMenuStart,AWShell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MenuStart,DB,2,2,0,1,AWMenuStart < MenuStart < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+961,AWPawnSpawner,AWPawns,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,AWBasePawnSpawner,DB,3,3,0,4,AWPawnSpawner < AWBasePawnSpawner < PawnSpawner < Spawner < Actor < Object,INFERRED
+1875,AWPGameInfo,GameTypes,GAMEINFO,ROOT_DESCENDANT(GameInfo),GameSinglePlayer,DB,7,7,0,1,AWPGameInfo < GameSinglePlayer < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+1872,AWTrigger,GameTypes,TRIGGER,ROOT_DESCENDANT(Trigger),TriggerSuper,DB,1,1,1,4,AWTrigger < TriggerSuper < Trigger < Triggers < Actor < Object,CONFIRMED
+2405,BackupSpawner,People,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,PawnSpawner,DB,1,1,0,0,BackupSpawner < PawnSpawner < Spawner < Actor < Object,INFERRED
+2231,BadGuyYellMarker,MoreGame,MARKER,ROOT_DESCENDANT(Keypoint),AuthorityOrderMarker,DB,0,0,0,0,BadGuyYellMarker < AuthorityOrderMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+1474,Bitmap,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Object,DB,0,0,0,0,Bitmap < Object,INFERRED
+1286,BitmapMaterial,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,RenderedMaterial,REFERENCE,0,0,0,0,BitmapMaterial < RenderedMaterial < Material < Object,INFERRED
+7,BlipMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DECLARATION,4,4,1,3,BlipMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+1433,BlockingVolume,Engine,VOLUME,ROOT_DESCENDANT(Volume),Volume,DB,0,0,0,0,BlockingVolume < Volume < Brush < Actor < Object,CONFIRMED
+1696,BloodTrailStarter,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,FluidTrailStarter,DB,0,0,0,0,BloodTrailStarter < FluidTrailStarter < Fluid < P2Emitter < Emitter < Actor < Object,INFERRED
+2346,BlueFlagBase,MultiGame,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),xCTFBase,DB,0,0,0,0,BlueFlagBase < xCTFBase < CTFBase < GameObjective < NavigationPoint < Actor < Object,CONFIRMED
+979,BossEarlyCheck,AWPawns,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,1,1,0,0,BossEarlyCheck < Keypoint < Actor < Object,CONFIRMED
+22,BulletHitMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DECLARATION,0,0,0,0,BulletHitMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+759,BuyerStandPoint,AIPack,MARKER,ROOT_DESCENDANT(Keypoint),StandHerePoint,DB,2,2,0,1,BuyerStandPoint < StandHerePoint < Keypoint < Actor < Object,CONFIRMED
+2230,CameraSpot,MoreGame,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,0,0,0,0,CameraSpot < Keypoint < Actor < Object,CONFIRMED
+745,CashRegPoint,AIPack,MARKER,ROOT_DESCENDANT(Keypoint),OperateMePoint,DB,8,8,1,14,CashRegPoint < OperateMePoint < Keypoint < Actor < Object,CONFIRMED
+2229,CatnipMarker,MoreGame,MARKER,ROOT_DESCENDANT(Keypoint),DesiredThingMarker,DB,0,0,0,0,CatnipMarker < DesiredThingMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+2172,ChangeViewTrigger,MoreGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Triggers,DB,10,10,0,6,ChangeViewTrigger < Triggers < Actor < Object,INFERRED
+1862,checkpoint,GameTypes,TRIGGER,ROOT_DESCENDANT(Trigger),Trigger,DB,1,1,0,0,checkpoint < Trigger < Triggers < Actor < Object,CONFIRMED
+2193,checkpoint,MoreGame,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,1,1,0,0,checkpoint < Keypoint < Actor < Object,CONFIRMED
+1471,ClipMarker,Engine,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,0,0,0,0,ClipMarker < Keypoint < Actor < Object,CONFIRMED
+2438,CrackolaTrigger,Postal2Extras,TRIGGER,ROOT_DESCENDANT(Trigger),ATMTrigger,DB,2,2,0,2,CrackolaTrigger < ATMTrigger < TriggerSuper < Trigger < Triggers < Actor < Object,CONFIRMED
+2439,CrackolaUseTrigger,Postal2Extras,TRIGGER,ROOT_DESCENDANT(UseTrigger),UseTrigger,DB,3,3,0,5,CrackolaUseTrigger < UseTrigger < Triggers < Actor < Object,CONFIRMED
+290,CreditsGameInfo,(name_conflict)_PLGame,GAMEINFO,ROOT_DESCENDANT(GameInfo),PLGameInfo,DB,3,3,0,0,CreditsGameInfo < PLGameInfo < PLBaseGameInfo < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+406,CreditsGameInfo,PLGame,GAMEINFO,ROOT_DESCENDANT(GameInfo),PLGameInfo,DB,3,3,0,0,CreditsGameInfo < PLGameInfo < PLBaseGameInfo < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+1878,CreditsGameInfoP2,GameTypes,GAMEINFO,ROOT_DESCENDANT(GameInfo),GameSinglePlayer,DB,3,3,0,1,CreditsGameInfoP2 < GameSinglePlayer < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+2272,CTFBase,MultiBase,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),GameObjective,DB,1,1,0,2,CTFBase < GameObjective < NavigationPoint < Actor < Object,CONFIRMED
+2251,CTFGame,MultiBase,GAMEINFO,ROOT_DESCENDANT(GameInfo),TeamGame,DB,9,9,1,3,CTFGame < TeamGame < DeathMatch < MPGameInfo < P2GameInfoMulti < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+2283,CTFGameReplicationInfo,MultiBase,GAMESTATE,ROOT_DESCENDANT(GameReplicationInfo),MPGameReplicationInfo,DB,0,0,0,0,CTFGameReplicationInfo < MPGameReplicationInfo < GameReplicationInfo < ReplicationInfo < Info < Actor < Object,CONFIRMED
+2340,CTFMapList,MultiGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MapList,DB,0,0,0,0,CTFMapList < MapList < Info < Actor < Object,INFERRED
+1460,Cubemap,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Texture,DB,0,0,0,2,Cubemap < Texture < BitmapMaterial < RenderedMaterial < Material < Object,INFERRED
+1346,CubemapMaker,Engine,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,2,2,0,3,CubemapMaker < Keypoint < Actor < Object,CONFIRMED
+1606,CullVolume,FPSGame,VOLUME,ROOT_DESCENDANT(PhysicsVolume),PhysicsVolume,DB,0,0,0,0,CullVolume < PhysicsVolume < Volume < Brush < Actor < Object,CONFIRMED
+29,DayBase,Postal2Game,DAY,ROOT_DESCENDANT(DayBase),Object,DECLARATION,30,30,0,16,DayBase < Object,CONFIRMED
+30,DayBlocker,Postal2Game,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Prop,DECLARATION,0,0,0,0,DayBlocker < Prop < Actor < Object,INFERRED
+31,DayTrigger,Postal2Game,TRIGGER,ROOT_DESCENDANT(Trigger),TriggerSuper,DECLARATION,1,1,0,3,DayTrigger < TriggerSuper < Trigger < Triggers < Actor < Object,CONFIRMED
+32,DeadBodyMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),BlipMarker,DECLARATION,2,2,0,0,DeadBodyMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+33,DeadCatHitGuyMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DECLARATION,0,0,0,0,DeadCatHitGuyMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+34,DeadDudeMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),DeadBodyMarker,DECLARATION,0,0,0,0,DeadDudeMarker < DeadBodyMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+35,DeadHeadMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),DeadBodyMarker,DECLARATION,2,2,0,0,DeadHeadMarker < DeadBodyMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+2240,DeathMatch,MultiBase,GAMEINFO,ROOT_DESCENDANT(GameInfo),MPGameInfo,DB,57,57,3,49,DeathMatch < MPGameInfo < P2GameInfoMulti < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+2587,DebugShellMapListCW,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ShellMapListCW,DB,2,2,0,0,DebugShellMapListCW < ShellMapListCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2586,DebugShellMapListCW_StartNew,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ShellMapListCW,DB,3,3,0,1,DebugShellMapListCW_StartNew < ShellMapListCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2633,DebugShellMapListFrame,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UWindowFramedWindow,DB,0,0,0,0,DebugShellMapListFrame < UWindowFramedWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2624,DebugShellMapListFrame_StartNew,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UWindowFramedWindow,DB,1,1,0,0,DebugShellMapListFrame_StartNew < UWindowFramedWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+1430,DecorationList,Engine,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,0,0,0,8,DecorationList < Keypoint < Actor < Object,CONFIRMED
+1435,DecoVolumeObject,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Actor,DB,0,0,0,0,DecoVolumeObject < Actor < Object,INFERRED
+1409,DefaultPhysicsVolume,Engine,VOLUME,ROOT_DESCENDANT(PhysicsVolume),PhysicsVolume,DB,1,1,0,0,DefaultPhysicsVolume < PhysicsVolume < Volume < Brush < Actor < Object,CONFIRMED
+36,DesiredThingMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),BlipMarker,DECLARATION,0,0,0,1,DesiredThingMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+1867,DialogLoader,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Info,DB,3,3,0,3,DialogLoader < Info < Actor < Object,INFERRED
+2335,DMMapList,MultiGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MapList,DB,0,0,0,0,DMMapList < MapList < Info < Actor < Object,INFERRED
+37,DonutMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),DesiredThingMarker,DECLARATION,0,0,0,0,DonutMarker < DesiredThingMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+1331,Door,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),NavigationPoint,DB,6,6,0,8,Door < NavigationPoint < Actor < Object,CONFIRMED
+38,DoorBoard,Postal2Game,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Prop,DECLARATION,1,1,0,0,DoorBoard < Prop < Actor < Object,INFERRED
+39,DoorBufferPoint,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DECLARATION,9,9,1,5,DoorBufferPoint < Keypoint < Actor < Object,CONFIRMED
+944,DoorDestroyedMarker,AWPStuffToo,MARKER,ROOT_DESCENDANT(Keypoint),PawnBeatenMarker,DB,0,0,0,0,DoorDestroyedMarker < PawnBeatenMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+40,DoorMover,Postal2Game,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,SplitMover,DECLARATION,15,15,1,20,DoorMover < SplitMover < Mover < Actor < Object,INFERRED
+41,DoorTravelInv,Postal2Game,TRAVEL_INV,ROOT_DESCENDANT(TravelInv),TravelInv,DECLARATION,0,0,0,1,DoorTravelInv < TravelInv < Inventory < Actor < Object,CONFIRMED
+1897,DudeCowHunting,GameTypes,MARKER,ROOT_DESCENDANT(Keypoint),DudeTalkMarker,DB,0,0,0,0,DudeCowHunting < DudeTalkMarker < Keypoint < Actor < Object,CONFIRMED
+2210,DudeDoor,MoreGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,DoorMover,DB,2,2,0,0,DudeDoor < DoorMover < SplitMover < Mover < Actor < Object,INFERRED
+1896,DudeHungry,GameTypes,MARKER,ROOT_DESCENDANT(Keypoint),DudeTalkMarker,DB,0,0,0,0,DudeHungry < DudeTalkMarker < Keypoint < Actor < Object,CONFIRMED
+1858,DudeTalkMarker,GameTypes,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,1,1,1,6,DudeTalkMarker < Keypoint < Actor < Object,CONFIRMED
+1638,DynamicFireStarterRing,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,FireStarterRing,DB,3,3,1,5,DynamicFireStarterRing < FireStarterRing < P2Emitter < Emitter < Actor < Object,INFERRED
+946,DynamicFireStarterRingSmall,AWPStuffToo,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,DynamicFireStarterRing,DB,0,0,0,0,DynamicFireStarterRingSmall < DynamicFireStarterRing < FireStarterRing < P2Emitter < Emitter < Actor < Object,INFERRED
+1059,EmitterTalkMP,BaseFX,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,1,1,0,1,EmitterTalkMP < Keypoint < Actor < Object,CONFIRMED
+1803,EmitterToggleVolume,FX2,VOLUME,ROOT_DESCENDANT(Volume),Volume,DB,3,3,0,1,EmitterToggleVolume < Volume < Brush < Actor < Object,CONFIRMED
+1868,EmptyGameInfo,GameTypes,GAMEINFO,ROOT_DESCENDANT(GameInfo),P2GameInfoSingle,DB,3,3,0,0,EmptyGameInfo < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+439,EnsmallenTrigger,PLInventory,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Triggers,DB,1,1,0,0,EnsmallenTrigger < Triggers < Actor < Object,INFERRED
+42,ErrandBase,Postal2Game,ERRAND,ROOT_DESCENDANT(ErrandBase),Object,DECLARATION,17,17,0,19,ErrandBase < Object,CONFIRMED
+43,ErrandGoal,Postal2Game,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),Object,DECLARATION,3,3,0,5,ErrandGoal < Object,CONFIRMED
+2189,ErrandGoalCompleteSuberrands,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoal,DB,1,1,0,1,ErrandGoalCompleteSuberrands < ErrandGoal < Object,CONFIRMED
+2184,ErrandGoalDropOffPickup,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoalGetPickup,DB,2,2,0,0,ErrandGoalDropOffPickup < ErrandGoalGetPickup < ErrandGoal < Object,CONFIRMED
+2179,ErrandGoalGetAmmoMax,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoalGetInvClass,DB,2,2,0,0,ErrandGoalGetAmmoMax < ErrandGoalGetInvClass < ErrandGoal < Object,CONFIRMED
+2178,ErrandGoalGetInvClass,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoal,DB,1,1,0,1,ErrandGoalGetInvClass < ErrandGoal < Object,CONFIRMED
+2207,ErrandGoalGetInvClassFromPerson,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoalGetInvClass,DB,1,1,0,0,ErrandGoalGetInvClassFromPerson < ErrandGoalGetInvClass < ErrandGoal < Object,CONFIRMED
+2175,ErrandGoalGetPickup,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoal,DB,2,2,0,2,ErrandGoalGetPickup < ErrandGoal < Object,CONFIRMED
+2196,ErrandGoalGiveInventory,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoal,DB,2,2,0,2,ErrandGoalGiveInventory < ErrandGoal < Object,CONFIRMED
+2194,ErrandGoalKillMe,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoal,DB,1,1,0,0,ErrandGoalKillMe < ErrandGoal < Object,CONFIRMED
+2217,ErrandGoalTag,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoal,DB,1,1,0,1,ErrandGoalTag < ErrandGoal < Object,CONFIRMED
+2212,ErrandGoalTalkTo,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoal,DB,1,1,0,0,ErrandGoalTalkTo < ErrandGoal < Object,CONFIRMED
+2228,ErrandGoalTriggeredAction,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoal,DB,0,0,0,0,ErrandGoalTriggeredAction < ErrandGoal < Object,CONFIRMED
+2215,ErrandGoalUrineQuotaMet,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoal,DB,1,1,0,0,ErrandGoalUrineQuotaMet < ErrandGoal < Object,CONFIRMED
+2209,ErrandGoalUseUpInventory,MoreGame,ERRAND_GOAL,ROOT_DESCENDANT(ErrandGoal),ErrandGoal,DB,3,3,0,2,ErrandGoalUseUpInventory < ErrandGoal < Object,CONFIRMED
+2576,ExpansionMenuStart,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,BaseMenuBig,DB,4,4,0,5,ExpansionMenuStart < BaseMenuBig < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+44,ExplosionMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DECLARATION,0,0,0,0,ExplosionMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+2221,FaceToTalkTrigger,MoreGame,TRIGGER,ROOT_DESCENDANT(Trigger),Trigger,DB,5,5,1,0,FaceToTalkTrigger < Trigger < Triggers < Actor < Object,CONFIRMED
+729,FactorySpawner,RevSkr02,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Spawner,DB,2,2,0,0,FactorySpawner < Spawner < Actor < Object,INFERRED
+2442,FastFoodVendingMachine,Postal2Extras,TRIGGER,ROOT_DESCENDANT(UseTrigger),P2EVendingMachineTrigger,DB,0,0,0,0,FastFoodVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,CONFIRMED
+45,FellOutOfMapVolume,Postal2Game,VOLUME,ROOT_DESCENDANT(PhysicsVolume),PhysicsVolume,DECLARATION,1,1,0,0,FellOutOfMapVolume < PhysicsVolume < Volume < Brush < Actor < Object,CONFIRMED
+1836,FireEmitterMap,FX2,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,FireEmitter,DB,1,1,0,0,FireEmitterMap < FireEmitter < Wemitter < P2Emitter < Emitter < Actor < Object,INFERRED
+1060,FireEmitterTalk,BaseFX,MARKER,ROOT_DESCENDANT(Keypoint),EmitterTalkMP,DB,0,0,0,0,FireEmitterTalk < EmitterTalkMP < Keypoint < Actor < Object,CONFIRMED
+1656,FireStarterFeeder,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,FireStarterFollow,DB,4,4,0,1,FireStarterFeeder < FireStarterFollow < P2Emitter < Emitter < Actor < Object,INFERRED
+1613,FireStarterFollow,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2Emitter,DB,7,7,0,4,FireStarterFollow < P2Emitter < Emitter < Actor < Object,INFERRED
+1618,FireStarterRing,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2Emitter,DB,7,7,0,5,FireStarterRing < P2Emitter < Emitter < Actor < Object,INFERRED
+1615,FluidTrailStarter,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Fluid,DB,13,13,0,15,FluidTrailStarter < Fluid < P2Emitter < Emitter < Actor < Object,INFERRED
+1487,FPSGameInfo,FPSGame,GAMEINFO,ROOT_DESCENDANT(GameInfo),GameInfo,DB,28,26,0,22,FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+1591,FPSGameState,FPSGame,GAMEINFO,ROOT_DESCENDANT(FPSGameState),Inventory,DB,0,0,0,20,FPSGameState < Inventory < Actor < Object,CONFIRMED
+1482,FPSPawn,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Pawn,DB,66,66,0,65,FPSPawn < Pawn < Actor < Object,INFERRED
+1604,FPSScriptedSequence,FPSGame,MARKER,ROOT_DESCENDANT(Keypoint),ScriptedSequence,DB,0,0,0,0,FPSScriptedSequence < ScriptedSequence < AIScript < Keypoint < Actor < Object,CONFIRMED
+47,FunnyThingMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DECLARATION,0,0,0,0,FunnyThingMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+1428,GameEngine,Engine,GAMEINFO,ROOT_DESCENDANT(GameEngine),Engine,DB,0,0,0,18,GameEngine < Engine < Subsystem < Object,CONFIRMED
+1290,GameInfo,Engine,GAMEINFO,ROOT_DESCENDANT(GameInfo),Info,DB,73,73,0,63,GameInfo < Info < Actor < Object,CONFIRMED
+2236,GameObjective,MultiBase,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),NavigationPoint,DB,13,13,0,19,GameObjective < NavigationPoint < Actor < Object,CONFIRMED
+1308,GameReplicationInfo,Engine,GAMESTATE,ROOT_DESCENDANT(GameReplicationInfo),ReplicationInfo,DB,6,6,0,24,GameReplicationInfo < ReplicationInfo < Info < Actor < Object,CONFIRMED
+1859,GameSinglePlayer,GameTypes,GAMEINFO,ROOT_DESCENDANT(GameInfo),P2GameInfoSingle,DB,7,7,1,3,GameSinglePlayer < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+1877,GameSinglePlayerDemo,GameTypes,GAMEINFO,ROOT_DESCENDANT(GameInfo),P2GameInfoSingle,DB,2,2,1,5,GameSinglePlayerDemo < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+48,GameState,Postal2Game,GAMESTATE,ROOT_DESCENDANT(GameState),FPSGameState,DECLARATION,45,45,0,96,GameState < FPSGameState < Inventory < Actor < Object,CONFIRMED
+1702,GasTrailStarter,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,FluidTrailStarter,DB,0,0,0,0,GasTrailStarter < FluidTrailStarter < Fluid < P2Emitter < Emitter < Actor < Object,INFERRED
+2330,GBMapList,MultiGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MapList,DB,0,0,0,0,GBMapList < MapList < Info < Actor < Object,INFERRED
+2121,GimpClothesInvErrand,Inventory,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,GimpClothesInv,DB,0,0,0,0,GimpClothesInvErrand < GimpClothesInv < ClothesInv < OwnedInv < P2PowerupInv < Powerups < Inventory < Actor < Object,INFERRED
+1995,GimpClothesPickupErrand,Inventory,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,GimpClothesPickup,DB,1,1,1,0,GimpClothesPickupErrand < GimpClothesPickup < ClothesPickup < OwnedPickup < P2PowerupPickup < Pickup < Actor < Object,INFERRED
+2256,GrabBagGame,MultiBase,GAMEINFO,ROOT_DESCENDANT(GameInfo),DeathMatch,DB,4,4,1,0,GrabBagGame < DeathMatch < MPGameInfo < P2GameInfoMulti < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+49,GrossThingMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DECLARATION,0,0,0,0,GrossThingMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+1245,GSelectPickupReloadable,EDStuff,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,GSelectPickup,DB,0,0,0,0,GSelectPickupReloadable < GSelectPickup < P2DualWieldWeaponPickup < P2WeaponPickup < WeaponPickup < Pickup < Actor < Object,INFERRED
+1244,GSelectWeaponReloadable,EDStuff,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,GSelectWeapon,DB,1,1,0,0,GSelectWeaponReloadable < GSelectWeapon < EDWeapon < DualCatableWeapon < P2DualWieldWeapon < P2Weapon < Weapon < Inventory < Actor < Object,INFERRED
+50,GunfireMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DECLARATION,0,0,0,0,GunfireMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+51,HeadExplodeMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DECLARATION,0,0,0,0,HeadExplodeMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+805,HeadStartBlast,AWEffects,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2Emitter,DB,1,1,1,0,HeadStartBlast < P2Emitter < Emitter < Actor < Object,INFERRED
+289,HealthVendingMachine,(name_conflict)_PLGame,TRIGGER,ROOT_DESCENDANT(UseTrigger),P2EVendingMachineTrigger,DB,1,1,0,0,HealthVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,CONFIRMED
+402,HealthVendingMachine,PLGame,TRIGGER,ROOT_DESCENDANT(UseTrigger),P2EVendingMachineTrigger,DB,1,1,0,0,HealthVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,CONFIRMED
+1205,HelloWorldCommandlet,Core,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Commandlet,DB,1,1,0,2,HelloWorldCommandlet < Commandlet < Object,INFERRED
+2263,HoldSpot,MultiBase,MARKER,ROOT_DESCENDANT(Keypoint),MpScriptedSequence,DB,1,1,0,0,HoldSpot < MpScriptedSequence < ScriptedSequence < AIScript < Keypoint < Actor < Object,CONFIRMED
+2466,HolidaySpawner,Postal2Holidays,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,HolidaySpawnerBase,DB,1,1,0,0,HolidaySpawner < HolidaySpawnerBase < Info < Actor < Object,INFERRED
+52,HolidaySpawnerBase,Postal2Game,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Info,REFERENCE,4,4,0,16,HolidaySpawnerBase < Info < Actor < Object,INFERRED
+1575,HomeNode,FPSGame,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),PathNode,DB,1,1,0,0,HomeNode < PathNode < NavigationPoint < Actor < Object,CONFIRMED
+2174,HungryTrigger,MoreGame,TRIGGER,ROOT_DESCENDANT(Trigger),Trigger,DB,1,1,0,0,HungryTrigger < Trigger < Triggers < Actor < Object,CONFIRMED
+1275,Info,Engine,GAMEINFO,ROOT_DESCENDANT(Info),Actor,DB,0,0,0,0,Info < Actor < Object,CONFIRMED
+809,InjuryStartEffects,AWEffects,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2Emitter,DB,0,0,0,0,InjuryStartEffects < P2Emitter < Emitter < Actor < Object,INFERRED
+53,InterestPoint,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DECLARATION,21,21,1,6,InterestPoint < Keypoint < Actor < Object,CONFIRMED
+54,InterestVolume,Postal2Game,VOLUME,ROOT_DESCENDANT(PhysicsVolume),PhysicsVolume,DECLARATION,3,3,0,1,InterestVolume < PhysicsVolume < Volume < Brush < Actor < Object,CONFIRMED
+1412,InterpolationPoint,Engine,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,0,0,0,0,InterpolationPoint < Keypoint < Actor < Object,CONFIRMED
+1379,InventorySpot,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),SmallNavigationPoint,DB,1,1,0,1,InventorySpot < SmallNavigationPoint < NavigationPoint < Actor < Object,CONFIRMED
+1334,JumpDest,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),NavigationPoint,DB,3,3,0,3,JumpDest < NavigationPoint < Actor < Object,CONFIRMED
+1347,JumpPad,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),NavigationPoint,DB,2,2,0,3,JumpPad < NavigationPoint < Actor < Object,CONFIRMED
+309,JumpSpot,PLBase,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),JumpDest,DB,0,0,0,0,JumpSpot < JumpDest < NavigationPoint < Actor < Object,CONFIRMED
+1602,KarmaBlockingVolume,FPSGame,VOLUME,ROOT_DESCENDANT(Volume),BlockingVolume,DB,0,0,0,0,KarmaBlockingVolume < BlockingVolume < Volume < Brush < Actor < Object,CONFIRMED
+1387,KarmaParams,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,KarmaParamsCollision,DB,0,0,0,8,KarmaParams < KarmaParamsCollision < Object,INFERRED
+1386,KarmaParamsCollision,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Object,DB,0,0,0,5,KarmaParamsCollision < Object,INFERRED
+1431,KarmaParamsRBFull,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,KarmaParams,DB,0,0,0,2,KarmaParamsRBFull < KarmaParams < KarmaParamsCollision < Object,INFERRED
+1432,KarmaParamsSkel,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,KarmaParams,DB,0,0,0,1,KarmaParamsSkel < KarmaParams < KarmaParamsCollision < Object,INFERRED
+1323,Keypoint,Engine,MARKER,ROOT_DESCENDANT(Keypoint),Actor,DB,0,0,0,0,Keypoint < Actor < Object,CONFIRMED
+55,KickHitNothingMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),MeleeHitNothingMarker,DECLARATION,0,0,0,0,KickHitNothingMarker < MeleeHitNothingMarker < PawnBeatenMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+592,LabMonkeyReleaseVolume,PLPawns,VOLUME,ROOT_DESCENDANT(Volume),Volume,DB,2,2,0,0,LabMonkeyReleaseVolume < Volume < Brush < Actor < Object,CONFIRMED
+1319,Ladder,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),SmallNavigationPoint,DB,1,1,0,2,Ladder < SmallNavigationPoint < NavigationPoint < Actor < Object,CONFIRMED
+1335,LadderVolume,Engine,VOLUME,ROOT_DESCENDANT(PhysicsVolume),PhysicsVolume,DB,5,5,0,7,LadderVolume < PhysicsVolume < Volume < Brush < Actor < Object,CONFIRMED
+2308,LevelGamePlay,MultiGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,LevelGameRules,DB,0,0,0,0,LevelGamePlay < LevelGameRules < Info < Actor < Object,INFERRED
+2262,LevelGameRules,MultiBase,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Info,DB,4,4,0,6,LevelGameRules < Info < Actor < Object,INFERRED
+1277,LevelInfo,Engine,LEVELINFO,ROOT_DESCENDANT(LevelInfo),ZoneInfo,DB,40,38,0,63,LevelInfo < ZoneInfo < Info < Actor < Object,CONFIRMED
+1462,LevelLoadingView,Engine,LEVELINFO,ROOT_DESCENDANT(LevelLoadingView),SmallNavigationPoint,DB,0,0,0,0,LevelLoadingView < SmallNavigationPoint < NavigationPoint < Actor < Object,CONFIRMED
+1410,LevelSummary,Engine,LEVELINFO,ROOT_DESCENDANT(LevelSummary),Object,DB,0,0,0,11,LevelSummary < Object,CONFIRMED
+1344,LiftCenter,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),NavigationPoint,DB,4,4,0,6,LiftCenter < NavigationPoint < Actor < Object,CONFIRMED
+1363,LiftExit,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),NavigationPoint,DB,1,1,0,4,LiftExit < NavigationPoint < Actor < Object,CONFIRMED
+1393,LineOfSightTrigger,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Triggers,DB,3,3,0,8,LineOfSightTrigger < Triggers < Actor < Object,INFERRED
+57,Linkpad,Postal2Game,TRAVEL,ROOT_DESCENDANT(Teleporter),Telepad,DECLARATION,2,2,0,0,Linkpad < Telepad < Teleporter < SmallNavigationPoint < NavigationPoint < Actor < Object,CONFIRMED
+58,LoadScreen,Postal2Game,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2Screen,DECLARATION,6,6,4,1,LoadScreen < P2Screen < Interaction < Interactions < Object,INFERRED
+59,LoadScreenNoFade,Postal2Game,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,LoadScreen,DECLARATION,0,0,0,0,LoadScreenNoFade < LoadScreen < P2Screen < Interaction < Interactions < Object,INFERRED
+1459,LookTarget,Engine,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,0,0,0,0,LookTarget < Keypoint < Actor < Object,CONFIRMED
+1558,LoopPoint,FPSGame,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,2,2,1,1,LoopPoint < Keypoint < Actor < Object,CONFIRMED
+2007,MapInv,Inventory,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2PowerupInv,DB,1,1,1,0,MapInv < P2PowerupInv < Powerups < Inventory < Actor < Object,INFERRED
+1361,MapList,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Info,DB,1,1,0,2,MapList < Info < Actor < Object,INFERRED
+60,MapPoint,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DECLARATION,0,0,0,2,MapPoint < Keypoint < Actor < Object,CONFIRMED
+1392,MapPreviewPoint,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),PlayerStart,DB,0,0,0,0,MapPreviewPoint < PlayerStart < SmallNavigationPoint < NavigationPoint < Actor < Object,CONFIRMED
+61,MapScreen,Postal2Game,MAP_UI,ROOT_DESCENDANT(MapScreen),P2Screen,DECLARATION,66,66,24,95,MapScreen < P2Screen < Interaction < Interactions < Object,CONFIRMED
+1368,MaterialTrigger,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Triggers,DB,2,2,0,1,MaterialTrigger < Triggers < Actor < Object,INFERRED
+63,MeleeHitNothingMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),PawnBeatenMarker,DECLARATION,0,0,0,0,MeleeHitNothingMarker < PawnBeatenMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+2581,MenuHolidays,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ShellMenuCW,DB,3,3,0,3,MenuHolidays < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2640,MenuLoad,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MenuLoadSave,DB,1,1,0,0,MenuLoad < MenuLoadSave < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2556,MenuLoadSave,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ShellMenuCW,DB,15,15,0,8,MenuLoadSave < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2613,MenuQuitExitConfirmation,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ShellMenuCW,DB,2,2,0,5,MenuQuitExitConfirmation < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2632,MenuSave,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MenuLoadSave,DB,3,3,0,5,MenuSave < MenuLoadSave < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2536,MenuStart,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ShellMenuCW,DB,13,13,0,3,MenuStart < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2643,MenuStart_AW,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MenuStart_AWP,DB,2,2,0,0,MenuStart_AW < MenuStart_AWP < MenuStart < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2602,MenuStart_AWP,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MenuStart,DB,6,6,0,0,MenuStart_AWP < MenuStart < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2642,MenuStart_P2,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MenuStart_AWP,DB,2,2,0,0,MenuStart_P2 < MenuStart_AWP < MenuStart < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+1860,MeshLoader,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Info,DB,2,2,0,1,MeshLoader < Info < Actor < Object,INFERRED
+64,MoneyMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),DesiredThingMarker,DECLARATION,0,0,0,0,MoneyMarker < DesiredThingMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+551,MonsterBitchEarlyCheck,PLPawns,MARKER,ROOT_DESCENDANT(Keypoint),BossEarlyCheck,DB,2,2,0,0,MonsterBitchEarlyCheck < BossEarlyCheck < Keypoint < Actor < Object,CONFIRMED
+441,MotherboardInstallPoint,PLInventory,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Triggers,DB,3,3,0,0,MotherboardInstallPoint < Triggers < Actor < Object,INFERRED
+287,MountedWeaponTrigger,(name_conflict)_PLGame,TRIGGER,ROOT_DESCENDANT(UseTrigger),UseTrigger,DB,2,2,0,0,MountedWeaponTrigger < UseTrigger < Triggers < Actor < Object,CONFIRMED
+400,MountedWeaponTrigger,PLGame,TRIGGER,ROOT_DESCENDANT(UseTrigger),UseTrigger,DB,2,2,0,0,MountedWeaponTrigger < UseTrigger < Triggers < Actor < Object,CONFIRMED
+2227,MoveablePhysicsVolume,MoreGame,VOLUME,ROOT_DESCENDANT(PhysicsVolume),PhysicsVolume,DB,0,0,0,0,MoveablePhysicsVolume < PhysicsVolume < Volume < Brush < Actor < Object,CONFIRMED
+1242,MP5PickupReloadable,EDStuff,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MP5Pickup,DB,0,0,0,0,MP5PickupReloadable < MP5Pickup < P2DualWieldWeaponPickup < P2WeaponPickup < WeaponPickup < Pickup < Actor < Object,INFERRED
+1241,MP5WeaponReloadable,EDStuff,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MP5Weapon,DB,1,1,0,0,MP5WeaponReloadable < MP5Weapon < EDWeapon < DualCatableWeapon < P2DualWieldWeapon < P2Weapon < Weapon < Inventory < Actor < Object,INFERRED
+2239,MPGameInfo,MultiBase,GAMEINFO,ROOT_DESCENDANT(GameInfo),P2GameInfoMulti,DB,17,17,0,0,MPGameInfo < P2GameInfoMulti < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+2260,MPGameReplicationInfo,MultiBase,GAMESTATE,ROOT_DESCENDANT(GameReplicationInfo),GameReplicationInfo,DB,0,0,0,0,MPGameReplicationInfo < GameReplicationInfo < ReplicationInfo < Info < Actor < Object,CONFIRMED
+2244,MpScriptedSequence,MultiBase,MARKER,ROOT_DESCENDANT(Keypoint),ScriptedSequence,DB,4,4,0,15,MpScriptedSequence < ScriptedSequence < AIScript < Keypoint < Actor < Object,CONFIRMED
+1391,MusicTrigger,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Triggers,DB,1,1,0,6,MusicTrigger < Triggers < Actor < Object,INFERRED
+2301,MutNoSavedHealth,MultiGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Mutator,DB,2,2,0,0,MutNoSavedHealth < Mutator < Info < Actor < Object,INFERRED
+2085,NapalmPickupErrand,Inventory,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2WeaponPickupErrand,DB,0,0,0,0,NapalmPickupErrand < P2WeaponPickupErrand < P2WeaponPickup < WeaponPickup < Pickup < Actor < Object,INFERRED
+1739,NapalmStarterFollow,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,FireStarterFollow,DB,0,0,0,0,NapalmStarterFollow < FireStarterFollow < P2Emitter < Emitter < Actor < Object,INFERRED
+1296,NavigationPoint,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),Actor,DB,6,6,0,28,NavigationPoint < Actor < Object,CONFIRMED
+2480,OnTopVolume,Postal2Holidays,VOLUME,ROOT_DESCENDANT(Volume),Volume,DB,0,0,0,0,OnTopVolume < Volume < Brush < Actor < Object,CONFIRMED
+744,OperateMePoint,AIPack,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,2,2,0,4,OperateMePoint < Keypoint < Actor < Object,CONFIRMED
+67,OtherFoodMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),DesiredThingMarker,DECLARATION,0,0,0,0,OtherFoodMarker < DesiredThingMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+2427,P2EVendingMachineTrigger,Postal2Extras,TRIGGER,ROOT_DESCENDANT(UseTrigger),UseTrigger,DB,9,9,0,33,P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,CONFIRMED
+79,P2GameInfo,Postal2Game,GAMEINFO,ROOT_DESCENDANT(GameInfo),FPSGameInfo,DECLARATION,67,67,0,40,P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+80,P2GameInfoMulti,Postal2Game,GAMEINFO,ROOT_DESCENDANT(GameInfo),P2GameInfo,DECLARATION,2,2,0,0,P2GameInfoMulti < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+81,P2GameInfoSingle,Postal2Game,GAMEINFO,ROOT_DESCENDANT(GameInfo),P2GameInfo,DECLARATION,173,173,1,37,P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+82,P2GameMod,Postal2Game,GAMEINFO,ROOT_DESCENDANT(P2GameMod),Mutator,DECLARATION,10,10,0,0,P2GameMod < Mutator < Info < Actor < Object,CONFIRMED
+84,P2HintPoint,Postal2Game,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),NavigationPoint,DECLARATION,0,0,0,0,P2HintPoint < NavigationPoint < Actor < Object,CONFIRMED
+94,P2ScriptedSequence,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),FPSScriptedSequence,DECLARATION,0,0,0,0,P2ScriptedSequence < FPSScriptedSequence < ScriptedSequence < AIScript < Keypoint < Actor < Object,CONFIRMED
+98,P2TriggerVolume,Postal2Game,VOLUME,ROOT_DESCENDANT(PhysicsVolume),PhysicsVolume,DECLARATION,22,22,3,15,P2TriggerVolume < PhysicsVolume < Volume < Brush < Actor < Object,CONFIRMED
+102,P2WeaponPickupErrand,Postal2Game,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2WeaponPickup,DECLARATION,2,2,0,0,P2WeaponPickupErrand < P2WeaponPickup < WeaponPickup < Pickup < Actor < Object,INFERRED
+103,P2WeaponStreaming,Postal2Game,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2Weapon,DECLARATION,31,31,3,9,P2WeaponStreaming < P2Weapon < Weapon < Inventory < Actor < Object,INFERRED
+104,PanicMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DECLARATION,0,0,0,0,PanicMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+105,ParadeMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),BlipMarker,DECLARATION,0,0,0,0,ParadeMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+1592,PathBlockingVolume,FPSGame,VOLUME,ROOT_DESCENDANT(Volume),BlockingVolume,DB,1,1,0,0,PathBlockingVolume < BlockingVolume < Volume < Brush < Actor < Object,CONFIRMED
+1413,PathNode,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),NavigationPoint,DB,1,1,0,1,PathNode < NavigationPoint < Actor < Object,CONFIRMED
+106,PawnBeatenMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DECLARATION,2,2,0,0,PawnBeatenMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+432,PawnDildoedMarker,PLInventory,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DB,2,2,0,0,PawnDildoedMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+107,PawnShotMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DECLARATION,0,0,0,0,PawnShotMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+1484,PawnSpawner,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Spawner,DB,4,4,0,1,PawnSpawner < Spawner < Actor < Object,INFERRED
+108,PawnTravelInv,Postal2Game,TRAVEL_INV,ROOT_DESCENDANT(TravelInv),TravelInv,DECLARATION,0,0,0,0,PawnTravelInv < TravelInv < Inventory < Actor < Object,CONFIRMED
+1293,PhysicsVolume,Engine,VOLUME,ROOT_DESCENDANT(PhysicsVolume),Volume,DB,14,14,0,25,PhysicsVolume < Volume < Brush < Actor < Object,CONFIRMED
+2183,PickupSpawner,MoreGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Spawner,DB,5,5,0,9,PickupSpawner < Spawner < Actor < Object,INFERRED
+113,PickupTravelInv,Postal2Game,TRAVEL_INV,ROOT_DESCENDANT(TravelInv),TravelInv,DECLARATION,0,0,0,1,PickupTravelInv < TravelInv < Inventory < Actor < Object,CONFIRMED
+1357,PlayerStart,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),SmallNavigationPoint,DB,0,0,0,6,PlayerStart < SmallNavigationPoint < NavigationPoint < Actor < Object,CONFIRMED
+303,PLBaseGameInfo,PLBase,GAMEINFO,ROOT_DESCENDANT(GameInfo),P2GameInfoSingle,DB,5,5,0,0,PLBaseGameInfo < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+307,PLBaseGameState,PLBase,GAMESTATE,ROOT_DESCENDANT(GameState),AWGameState,DB,0,0,0,0,PLBaseGameState < AWGameState < GameState < FPSGameState < Inventory < Actor < Object,CONFIRMED
+515,PLBossPawn,PLPawns,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Bystander,DB,10,10,0,0,PLBossPawn < Bystander < AWPerson < PersonPawn < MpPawn < P2MoCapPawn < P2Pawn < FPSPawn < Pawn < Actor < Object,INFERRED
+666,PLCowBossPawn,PLPawns,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,AWCowBossPawn,DB,0,0,0,0,PLCowBossPawn < AWCowBossPawn < AnimalPawn < FPSPawn < Pawn < Actor < Object,INFERRED
+586,PLFormationBlockingVolume,PLPawns,VOLUME,ROOT_DESCENDANT(Volume),Volume,DB,1,1,0,0,PLFormationBlockingVolume < Volume < Brush < Actor < Object,CONFIRMED
+276,PLGameInfo,(name_conflict)_PLGame,GAMEINFO,ROOT_DESCENDANT(GameInfo),PLBaseGameInfo,DB,19,19,2,0,PLGameInfo < PLBaseGameInfo < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+385,PLGameInfo,PLGame,GAMEINFO,ROOT_DESCENDANT(GameInfo),PLBaseGameInfo,DB,20,20,2,0,PLGameInfo < PLBaseGameInfo < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+274,PLGameState,(name_conflict)_PLGame,GAMESTATE,ROOT_DESCENDANT(GameState),PLBaseGameState,DB,5,5,0,0,PLGameState < PLBaseGameState < AWGameState < GameState < FPSGameState < Inventory < Actor < Object,CONFIRMED
+383,PLGameState,PLGame,GAMESTATE,ROOT_DESCENDANT(GameState),PLBaseGameState,DB,5,5,0,0,PLGameState < PLBaseGameState < AWGameState < GameState < FPSGameState < Inventory < Actor < Object,CONFIRMED
+510,PLMapInv,PLInventory,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MapInv,DB,0,0,0,0,PLMapInv < MapInv < P2PowerupInv < Powerups < Inventory < Actor < Object,INFERRED
+298,PLMapScreen,(name_conflict)_PLGame,MAP_UI,ROOT_DESCENDANT(MapScreen),MapScreen,DB,0,0,0,0,PLMapScreen < MapScreen < P2Screen < Interaction < Interactions < Object,CONFIRMED
+413,PLMapScreen,PLGame,MAP_UI,ROOT_DESCENDANT(MapScreen),MapScreen,DB,0,0,0,0,PLMapScreen < MapScreen < P2Screen < Interaction < Interactions < Object,CONFIRMED
+699,PLMenuStart,PLShell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MenuStart,DB,5,5,0,0,PLMenuStart < MenuStart < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+710,PLMenuStart_TwoWeeks,PLShell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,PLMenuStart,DB,2,2,0,0,PLMenuStart_TwoWeeks < PLMenuStart < MenuStart < ShellMenuCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+305,PLPointsKActor,PLBase,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,KActor,DB,3,3,0,0,PLPointsKActor < KActor < Actor < Object,INFERRED
+306,PLPointsKActorExplodable,PLBase,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,KActorExplodable,DB,4,4,0,0,PLPointsKActorExplodable < KActorExplodable < KActor < Actor < Object,INFERRED
+698,PLShellMapListCW,PLShell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ShellMapListCW,DB,2,2,0,0,PLShellMapListCW < ShellMapListCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+709,PLShellMapListFrame,PLShell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UWindowFramedWindow,DB,0,0,0,0,PLShellMapListFrame < UWindowFramedWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+1453,PolyMarker,Engine,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,0,0,0,0,PolyMarker < Keypoint < Actor < Object,CONFIRMED
+2461,PotOfGoldNode,Postal2Holidays,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),PathNode,DB,1,1,0,1,PotOfGoldNode < PathNode < NavigationPoint < Actor < Object,CONFIRMED
+114,PowerupTravelInv,Postal2Game,TRAVEL_INV,ROOT_DESCENDANT(TravelInv),TravelInv,DECLARATION,0,0,0,0,PowerupTravelInv < TravelInv < Inventory < Actor < Object,CONFIRMED
+1873,PreLoader,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Info,DB,1,1,0,3,PreLoader < Info < Actor < Object,INFERRED
+1900,PreloaderEntry,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,PreLoader,DB,0,0,0,0,PreloaderEntry < PreLoader < Info < Actor < Object,INFERRED
+846,ProjectileAlert,AWInventory,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,1,1,0,0,ProjectileAlert < Keypoint < Actor < Object,CONFIRMED
+1856,ProjSpawner,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Spawner,DB,1,1,0,0,ProjSpawner < Spawner < Actor < Object,INFERRED
+116,PropBreakMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DECLARATION,0,0,0,0,PropBreakMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+1694,PukeTrailStarter,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,FluidTrailStarter,DB,0,0,0,0,PukeTrailStarter < FluidTrailStarter < Fluid < P2Emitter < Emitter < Actor < Object,INFERRED
+118,QPathPoint,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DECLARATION,0,0,0,0,QPathPoint < Keypoint < Actor < Object,CONFIRMED
+119,QPoint,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),InterestPoint,DECLARATION,21,21,3,10,QPoint < InterestPoint < Keypoint < Actor < Object,CONFIRMED
+742,QStartPoint,AIPack,MARKER,ROOT_DESCENDANT(Keypoint),QPoint,DB,19,19,2,3,QStartPoint < QPoint < InterestPoint < Keypoint < Actor < Object,CONFIRMED
+993,RandoPawnSpawner,AWPawns,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,AWPawnSpawner,DB,1,1,0,0,RandoPawnSpawner < AWPawnSpawner < AWBasePawnSpawner < PawnSpawner < Spawner < Actor < Object,INFERRED
+1354,ReachSpec,Engine,NAVIGATION,ROOT_DESCENDANT(ReachSpec),Object,DB,0,0,0,9,ReachSpec < Object,CONFIRMED
+2318,RedFlagBase,MultiGame,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),xCTFBase,DB,0,0,0,0,RedFlagBase < xCTFBase < CTFBase < GameObjective < NavigationPoint < Actor < Object,CONFIRMED
+1598,RemovePawnsCenter,FPSGame,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,0,0,0,0,RemovePawnsCenter < Keypoint < Actor < Object,CONFIRMED
+1452,RevLevelInfo,Engine,LEVELINFO,ROOT_DESCENDANT(RevLevelInfo),DynamicShadowInfo,DB,0,0,0,0,RevLevelInfo < DynamicShadowInfo < Info < Actor < Object,CONFIRMED
+120,RobbedInv,Postal2Game,TRAVEL_INV,ROOT_DESCENDANT(TravelInv),TravelInv,DECLARATION,2,2,0,6,RobbedInv < TravelInv < Inventory < Actor < Object,CONFIRMED
+1289,SavedMove,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Info,DB,2,2,0,7,SavedMove < Info < Actor < Object,INFERRED
+1434,Scout,Engine,NAVIGATION,ROOT_DESCENDANT(Scout),Pawn,DB,1,1,0,1,Scout < Pawn < Actor < Object,CONFIRMED
+1488,ScriptedSequence,FPSGame,MARKER,ROOT_DESCENDANT(Keypoint),AIScript,DB,6,6,0,3,ScriptedSequence < AIScript < Keypoint < Actor < Object,CONFIRMED
+1531,ScriptedTrigger,FPSGame,MARKER,ROOT_DESCENDANT(Keypoint),ScriptedSequence,DB,6,6,0,2,ScriptedTrigger < ScriptedSequence < AIScript < Keypoint < Actor < Object,CONFIRMED
+1548,ScriptedTriggerController,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ScriptedController,DB,8,8,1,0,ScriptedTriggerController < ScriptedController < AIController < Controller < Actor < Object,INFERRED
+1451,ShadowBitmapMaterial,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,BitmapMaterial,DB,0,0,0,6,ShadowBitmapMaterial < BitmapMaterial < RenderedMaterial < Material < Object,INFERRED
+2533,ShellBitmap,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UWindowBitmap,DB,1,1,0,1,ShellBitmap < UWindowBitmap < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2539,ShellBitmapAchievementIcon,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UWindowBitmap,DB,2,2,0,2,ShellBitmapAchievementIcon < UWindowBitmap < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2523,ShellBitmapSocial,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UWindowBitmap,DB,3,3,0,1,ShellBitmapSocial < UWindowBitmap < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2545,ShellMapListBox,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UWindowListBox,DB,2,2,0,0,ShellMapListBox < UWindowListBox < UWindowListControl < UWindowDialogControl < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2552,ShellMapListCW,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UWindowDialogClientWindow,DB,5,5,0,9,ShellMapListCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2668,ShellMapListFrame,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UWindowFramedWindow,DB,0,0,0,0,ShellMapListFrame < UWindowFramedWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2529,ShellMapListItem,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UWindowListBoxItem,DB,2,2,0,2,ShellMapListItem < UWindowListBoxItem < UWindowList < UWindowBase < Interaction < Interactions < Object,INFERRED
+2596,ShellMapListLoadButton,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UWindowSmallOKButton,DB,2,2,0,0,ShellMapListLoadButton < UWindowSmallOKButton < UWindowSmallCloseButton < UWindowSmallButton < UWindowButton < UWindowDialogControl < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2612,ShellTrigger,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Triggers,DB,1,1,0,1,ShellTrigger < Triggers < Actor < Object,INFERRED
+2475,SkeletonSpawnEffect,Postal2Holidays,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MolotovExplosion,DB,0,0,0,0,SkeletonSpawnEffect < MolotovExplosion < P2Explosion < Explosion < Wemitter < P2Emitter < Emitter < Actor < Object,INFERRED
+1380,SkyZoneInfo,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ZoneInfo,DB,0,0,0,0,SkyZoneInfo < ZoneInfo < Info < Actor < Object,INFERRED
+572,SlimBitchArenaVolume,PLPawns,VOLUME,ROOT_DESCENDANT(Volume),Volume,DB,0,0,0,0,SlimBitchArenaVolume < Volume < Brush < Actor < Object,CONFIRMED
+1310,SmallNavigationPoint,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),NavigationPoint,DB,0,0,0,0,SmallNavigationPoint < NavigationPoint < Actor < Object,CONFIRMED
+1832,SmokeEmitterMap,FX2,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Emitter,DB,0,0,0,0,SmokeEmitterMap < Emitter < Actor < Object,INFERRED
+2269,SnipingVolume,MultiBase,VOLUME,ROOT_DESCENDANT(Volume),Volume,DB,2,2,0,1,SnipingVolume < Volume < Brush < Actor < Object,CONFIRMED
+1511,SoundVolume,FPSGame,VOLUME,ROOT_DESCENDANT(PhysicsVolume),PhysicsVolume,DB,2,2,0,8,SoundVolume < PhysicsVolume < Volume < Brush < Actor < Object,CONFIRMED
+1483,Spawner,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Actor,DB,9,9,0,3,Spawner < Actor < Object,INFERRED
+124,StandHerePoint,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DECLARATION,0,0,0,0,StandHerePoint < Keypoint < Actor < Object,CONFIRMED
+2271,StartupMessage,MultiBase,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,GameEventPlus,DB,2,2,0,0,StartupMessage < GameEventPlus < LocalMessagePlus < LocalMessage < Info < Actor < Object,INFERRED
+756,StolenPoint,AIPack,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,4,4,1,1,StolenPoint < Keypoint < Actor < Object,CONFIRMED
+126,StorePoint,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),InterestPoint,DECLARATION,5,5,1,6,StorePoint < InterestPoint < Keypoint < Actor < Object,CONFIRMED
+1443,SubActionTrigger,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MatSubAction,DB,0,0,0,1,SubActionTrigger < MatSubAction < MatObject < Object,INFERRED
+1141,SuicideBomberMarker,BasePeople,MARKER,ROOT_DESCENDANT(Keypoint),TimedMarker,DB,2,2,0,0,SuicideBomberMarker < TimedMarker < Keypoint < Actor < Object,CONFIRMED
+2320,TDMMapList,MultiGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,MapList,DB,0,0,0,0,TDMMapList < MapList < Info < Actor < Object,INFERRED
+2241,TeamGame,MultiBase,GAMEINFO,ROOT_DESCENDANT(GameInfo),DeathMatch,DB,31,31,0,13,TeamGame < DeathMatch < MPGameInfo < P2GameInfoMulti < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+127,Telemarketer,Postal2Game,TRAVEL_ANCHOR,ROOT_DESCENDANT(Telemarketer),Keypoint,DECLARATION,0,0,0,0,Telemarketer < Keypoint < Actor < Object,CONFIRMED
+128,Telepad,Postal2Game,TRAVEL,ROOT_DESCENDANT(Teleporter),Teleporter,DECLARATION,5,5,0,6,Telepad < Teleporter < SmallNavigationPoint < NavigationPoint < Actor < Object,CONFIRMED
+1311,Teleporter,Engine,TRAVEL,ROOT_DESCENDANT(Teleporter),SmallNavigationPoint,DB,6,6,0,12,Teleporter < SmallNavigationPoint < NavigationPoint < Actor < Object,CONFIRMED
+1422,TexEnvMap,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,TexModifier,DB,0,0,0,0,TexEnvMap < TexModifier < Modifier < Material < Object,INFERRED
+1861,TextureLoader,GameTypes,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Info,DB,2,2,0,1,TextureLoader < Info < Actor < Object,INFERRED
+129,TimedMarker,Postal2Game,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DECLARATION,3,3,0,4,TimedMarker < Keypoint < Actor < Object,CONFIRMED
+1594,TravelInv,FPSGame,TRAVEL_INV,ROOT_DESCENDANT(TravelInv),Inventory,DB,0,0,0,0,TravelInv < Inventory < Actor < Object,CONFIRMED
+1342,Trigger,Engine,TRIGGER,ROOT_DESCENDANT(Trigger),Triggers,DB,14,14,3,12,Trigger < Triggers < Actor < Object,CONFIRMED
+2223,TriggerApocalypse,MoreGame,TRIGGER,ROOT_DESCENDANT(Trigger),Trigger,DB,1,1,0,0,TriggerApocalypse < Trigger < Triggers < Actor < Object,CONFIRMED
+1874,TriggerCounter,GameTypes,TRIGGER,ROOT_DESCENDANT(Trigger),TriggerSuper,DB,2,2,1,2,TriggerCounter < TriggerSuper < Trigger < Triggers < Actor < Object,CONFIRMED
+2195,TriggeredBlockingVolume,MoreGame,VOLUME,ROOT_DESCENDANT(Volume),BlockingVolume,DB,8,8,4,1,TriggeredBlockingVolume < BlockingVolume < Volume < Brush < Actor < Object,CONFIRMED
+1517,TriggeredCondition,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Triggers,DB,3,3,0,4,TriggeredCondition < Triggers < Actor < Object,INFERRED
+2182,TriggeredHint,MoreGame,TRIGGER,ROOT_DESCENDANT(Trigger),Trigger,DB,1,1,0,3,TriggeredHint < Trigger < Triggers < Actor < Object,CONFIRMED
+2191,TriggeredPopupMsg,MoreGame,TRIGGER,ROOT_DESCENDANT(Trigger),Trigger,DB,5,5,1,1,TriggeredPopupMsg < Trigger < Triggers < Actor < Object,CONFIRMED
+2177,TriggeredProjector,MoreGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Projector,DB,11,11,4,1,TriggeredProjector < Projector < Actor < Object,INFERRED
+1492,TriggerLight,FPSGame,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Light,DB,9,9,5,7,TriggerLight < Light < Actor < Object,INFERRED
+2200,TriggerMapReminder,MoreGame,TRIGGER,ROOT_DESCENDANT(Trigger),Trigger,DB,1,1,0,0,TriggerMapReminder < Trigger < Triggers < Actor < Object,CONFIRMED
+1341,Triggers,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Actor,DB,0,0,0,0,Triggers < Actor < Object,INFERRED
+1554,TriggerStatic,FPSGame,TRIGGER,ROOT_DESCENDANT(Trigger),Trigger,DB,2,2,0,0,TriggerStatic < Trigger < Triggers < Actor < Object,CONFIRMED
+1557,TriggerSuper,FPSGame,TRIGGER,ROOT_DESCENDANT(Trigger),Trigger,DB,2,2,0,2,TriggerSuper < Trigger < Triggers < Actor < Object,CONFIRMED
+130,TriggerTravelInv,Postal2Game,TRAVEL_INV,ROOT_DESCENDANT(TravelInv),TravelInv,DECLARATION,0,0,0,1,TriggerTravelInv < TravelInv < Inventory < Actor < Object,CONFIRMED
+2511,TriggerVolume,PostalArcade,TRIGGER_VOLUME,ROOT_DESCENDANT(TriggerVolume),P2TriggerVolume,DB,0,0,0,0,TriggerVolume < P2TriggerVolume < PhysicsVolume < Volume < Brush < Actor < Object,CONFIRMED
+386,TWPGameInfo,PLGame,GAMEINFO,ROOT_DESCENDANT(GameInfo),AWPGameInfo,DB,32,32,2,0,TWPGameInfo < AWPGameInfo < GameSinglePlayer < P2GameInfoSingle < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+394,TWPGameState,PLGame,GAMESTATE,ROOT_DESCENDANT(GameState),PLGameState,DB,2,2,0,0,TWPGameState < PLGameState < PLBaseGameState < AWGameState < GameState < FPSGameState < Inventory < Actor < Object,CONFIRMED
+1621,UrineStreamMP,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2Emitter,DB,2,2,0,1,UrineStreamMP < P2Emitter < Emitter < Actor < Object,INFERRED
+1693,UrineTrailStarter,FX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,FluidTrailStarter,DB,0,0,0,0,UrineTrailStarter < FluidTrailStarter < Fluid < P2Emitter < Emitter < Actor < Object,INFERRED
+1349,UseTrigger,Engine,TRIGGER,ROOT_DESCENDANT(UseTrigger),Triggers,DB,7,7,3,1,UseTrigger < Triggers < Actor < Object,CONFIRMED
+1292,Volume,Engine,VOLUME,ROOT_DESCENDANT(Volume),Brush,DB,6,6,1,5,Volume < Brush < Actor < Object,CONFIRMED
+1394,VolumeTimer,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Info,DB,2,2,0,1,VolumeTimer < Info < Actor < Object,INFERRED
+1318,WarpZoneInfo,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ZoneInfo,DB,9,9,1,9,WarpZoneInfo < ZoneInfo < Info < Actor < Object,INFERRED
+1388,WarpZoneMarker,Engine,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),SmallNavigationPoint,DB,3,3,0,3,WarpZoneMarker < SmallNavigationPoint < NavigationPoint < Actor < Object,CONFIRMED
+1593,WaterVolume,FPSGame,VOLUME,ROOT_DESCENDANT(PhysicsVolume),PhysicsVolume,DB,0,0,0,0,WaterVolume < PhysicsVolume < Volume < Brush < Actor < Object,CONFIRMED
+1437,WayBeacon,Engine,MARKER,ROOT_DESCENDANT(Keypoint),Keypoint,DB,0,0,0,0,WayBeacon < Keypoint < Actor < Object,CONFIRMED
+288,WeaponsVendingMachine,(name_conflict)_PLGame,TRIGGER,ROOT_DESCENDANT(UseTrigger),P2EVendingMachineTrigger,DB,1,1,0,0,WeaponsVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,CONFIRMED
+401,WeaponsVendingMachine,PLGame,TRIGGER,ROOT_DESCENDANT(UseTrigger),P2EVendingMachineTrigger,DB,1,1,0,0,WeaponsVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,CONFIRMED
+132,WeaponTravelInv,Postal2Game,TRAVEL_INV,ROOT_DESCENDANT(TravelInv),TravelInv,DECLARATION,0,0,0,0,WeaponTravelInv < TravelInv < Inventory < Actor < Object,CONFIRMED
+1835,WeatherZone,FX2,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ZoneInfo,DB,1,1,0,2,WeatherZone < ZoneInfo < Info < Actor < Object,INFERRED
+133,WindowTravelInv,Postal2Game,TRAVEL_INV,ROOT_DESCENDANT(TravelInv),TravelInv,DECLARATION,0,0,0,1,WindowTravelInv < TravelInv < Inventory < Actor < Object,CONFIRMED
+1112,WoodChunksDoor,BaseFX,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2Emitter,DB,0,0,0,0,WoodChunksDoor < P2Emitter < Emitter < Actor < Object,INFERRED
+2569,WorkshopGameMapListCW,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,ShellMapListCW,DB,5,5,0,3,WorkshopGameMapListCW < ShellMapListCW < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2609,WorkshopGameMapListLoadButton,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UWindowSmallOKButton,DB,2,2,0,0,WorkshopGameMapListLoadButton < UWindowSmallOKButton < UWindowSmallCloseButton < UWindowSmallButton < UWindowButton < UWindowDialogControl < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2568,WorkshopGameMapListPage,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UBrowserPageWindow,DB,5,5,0,5,WorkshopGameMapListPage < UBrowserPageWindow < UWindowPageWindow < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2577,WorkshopMapListCW,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UMenuMapListCW,DB,6,6,0,1,WorkshopMapListCW < UMenuMapListCW < UMenuDialogClientWindow < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2667,WorkshopMapListFrameCW,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UMenuMapListFrameCW,DB,2,2,0,1,WorkshopMapListFrameCW < UMenuMapListFrameCW < UMenuDialogClientWindow < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2543,WorkshopStartGameCW,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UTMenuBotmatchCW,DB,10,10,0,12,WorkshopStartGameCW < UTMenuBotmatchCW < UMenuBotmatchClientWindow < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2670,WorkshopStartGameWindow,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UMenuStartGameWindow,DB,1,1,0,0,WorkshopStartGameWindow < UMenuStartGameWindow < UMenuBotmatchWindow < UMenuFramedWindow < UWindowFramedWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2535,WorkshopStartMatchCW,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UTMenuStartMatchCW,DB,11,11,0,35,WorkshopStartMatchCW < UTMenuStartMatchCW < UMenuStartMatchClientWindow < UMenuPageWindow < UBrowserPageWindow < UWindowPageWindow < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2666,WorkshopStartMatchSC,Shell,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,UTMenuStartMatchSC,DB,1,1,0,0,WorkshopStartMatchSC < UTMenuStartMatchSC < UMenuStartMatchScrollClient < UWindowScrollingDialogClient < UWindowPageWindow < UWindowDialogClientWindow < UWindowClientWindow < UWindowWindow < UWindowBase < Interaction < Interactions < Object,INFERRED
+2428,xATFRUSVendingMachine,Postal2Extras,TRIGGER,ROOT_DESCENDANT(UseTrigger),P2EVendingMachineTrigger,DB,1,1,0,5,xATFRUSVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,CONFIRMED
+2440,xCrackolaVendingMachine,Postal2Extras,TRIGGER,ROOT_DESCENDANT(UseTrigger),P2EVendingMachineTrigger,DB,1,1,0,0,xCrackolaVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,CONFIRMED
+2307,xCTFBase,MultiGame,NAVIGATION,ROOT_DESCENDANT(NavigationPoint),CTFBase,DB,2,2,0,0,xCTFBase < CTFBase < GameObjective < NavigationPoint < Actor < Object,CONFIRMED
+2306,xCTFGame,MultiGame,GAMEINFO,ROOT_DESCENDANT(GameInfo),CTFGame,DB,1,1,1,2,xCTFGame < CTFGame < TeamGame < DeathMatch < MPGameInfo < P2GameInfoMulti < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+2326,xDeathMatch,MultiGame,GAMEINFO,ROOT_DESCENDANT(GameInfo),DeathMatch,DB,0,0,0,0,xDeathMatch < DeathMatch < MPGameInfo < P2GameInfoMulti < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+2293,xGrabBag,MultiGame,GAMEINFO,ROOT_DESCENDANT(GameInfo),GrabBagGame,DB,1,1,0,2,xGrabBag < GrabBagGame < DeathMatch < MPGameInfo < P2GameInfoMulti < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+2317,xTeamGame,MultiGame,GAMEINFO,ROOT_DESCENDANT(GameInfo),TeamGame,DB,0,0,0,0,xTeamGame < TeamGame < DeathMatch < MPGameInfo < P2GameInfoMulti < P2GameInfo < FPSGameInfo < GameInfo < Info < Actor < Object,CONFIRMED
+1142,ZFloatStart,BasePeople,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,P2Emitter,DB,4,4,1,1,ZFloatStart < P2Emitter < Emitter < Actor < Object,INFERRED
+1276,ZoneInfo,Engine,NAME_CANDIDATE,NAME_PATTERN_CANDIDATE,Info,DB,5,5,0,16,ZoneInfo < Info < Actor < Object,INFERRED
+1390,ZoneTrigger,Engine,TRIGGER,ROOT_DESCENDANT(Trigger),Trigger,DB,2,2,0,0,ZoneTrigger < Trigger < Triggers < Actor < Object,CONFIRMED

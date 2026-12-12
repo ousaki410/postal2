@@ -1,0 +1,9 @@
+diagram_file,diagram_nodes,diagram_edges,csv_nodes,csv_edges,diagram_only_nodes,diagram_only_edges,missing_csv_edges,status,notes
+08_EVENT_GRAPH.csv.mmd,1,11,10,10,Pub,1 malformed edge (concatenated labels); header row included as edge,0,FAIL,Diagram generation bug: edge labels concatenated without separators; includes header row as edge; 11 arrows vs 10 CSV edges
+12_STATE_GRAPH.mmd,49,0,49,0,0,0,0,PARTIAL,Node list only; no edges; not a graph
+13_OBJECT_LIFECYCLE_GRAPH.mmd,5,4,N/A,N/A,"Possession, Equipped, Transfer, Acquisition",4 edges not in canonical CSV,N/A,FAIL,Diagram-only edges without canonical CSV evidence
+14_CROSS_SYSTEM_ARCHITECTURE_GRAPH.mmd,16,10,N/A,N/A,0,10 edges not in canonical CSV,N/A,FAIL,10 diagram-only edges (phase-to-system links) without canonical CSV evidence
+25_EVENT_GRAPH_FULL.mmd,39,10,10,10,"Event names (PlayerDeath, RespawnInit, etc.) not matching CSV IDs (E-001..E-010)",0,0,PARTIAL,Edges match CSV semantically but use names not IDs; not mechanically reconcilable
+26_STATE_GRAPH_FULL.mmd,18,8,N/A,N/A,0,8 edges not in canonical CSV,N/A,FAIL,8 diagram-only hierarchy edges without canonical CSV evidence
+27_OBJECT_LIFECYCLE_FULL.mmd,10,12,N/A,N/A,"POSSESSION, OWNERSHIP_RELATION, REFERENCE_ASSIGNMENT, OBJECT_CREATE, INVENTORY_TRANSFER, SERIALIZE, DESERIALIZE, DAY_TRANSITION, LEVEL_TRAVEL",12 edges not in canonical CSV,N/A,FAIL,Diagram-only edges without canonical CSV evidence
+28_CROSS_SYSTEM_ARCHITECTURE_FULL.mmd,46,28,N/A,N/A,0,28 edges not in canonical CSV,N/A,FAIL,28 diagram-only edges (phase-to-system links) without canonical CSV evidence

@@ -1,0 +1,2552 @@
+class_id,class_name,source_tree,source_path,property_name,property_type,modifiers,array_dim,line_start,line_end,is_struct_member,struct_name,declaration_text
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,AfterFadeInScreen,Name,,{},10,17,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var() Name		AfterFadeInScreen;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,AfterStartupState,Name,,{},17,18,False,,"	// state to use after fading in screen
+var() Name		AfterStartupState;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bDontPauseGame,bool,,{},18,20,False,,"	// state to use after startup
+
+var() bool		bDontPauseGame;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bWantInputEvents,bool,,{},20,21,False,,"		// don't pause game while screen is running
+var() bool		bWantInputEvents;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bFadeGameInOut,bool,,{},21,23,False,,"	// true to get input events
+
+var() bool		bFadeGameInOut;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FadeInGameTime,float,,{},23,24,False,,"		// whether to fade game in/out
+var() float		FadeInGameTime;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FadeOutGameTime,float,,{},24,25,False,,"		// time for fading in game
+var() float		FadeOutGameTime;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bFadeScreenInOut,bool,,{},25,27,False,,"	// time for fading out game
+
+var() bool		bFadeScreenInOut;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FadeInScreenTime,float,,{},27,28,False,,"	// whether to fade screen in/out
+var() float		FadeInScreenTime;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FadeOutScreenTime,float,,{},28,29,False,,"
+var() float		FadeOutScreenTime;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FadeInSongTime,float,,{},29,31,False,,"
+
+var() float		FadeInSongTime;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FadeOutSongTime,float,,{},31,32,False,,"
+var() float		FadeOutSongTime;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bEndWhenTraveling,bool,,{},32,34,False,,"
+
+var() bool		bEndWhenTraveling;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bTraveling,bool,,{},34,35,False,,"	// whether to end screen when player travels
+var bool		bTraveling;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,Message,String,localized,{},35,37,False,,"			// whether screen was active during travel
+
+var() localized String	Message;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,MsgX,float,,{},37,38,False,,"	// message
+var() float		MsgX;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,MsgY,float,,{},38,39,False,,"				// message x position (% of screen width)
+var() float		MsgY;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,MsgFlashRate,float,,{},39,40,False,,"				// message y position (% of screen height)
+var() float		MsgFlashRate;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bShowMsg,bool,,{},40,41,False,,"		// message flag rate
+var bool		bShowMsg;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,Song,String,,{},41,43,False,,"			// whether to show message
+
+var() String	Song;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,SongHandle,int,transient,{},43,44,False,,"				// name of song to play
+var transient int	SongHandle;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FadeInScreenSound,Sound,,{},44,46,False,,"		// song handle
+
+var() Sound		FadeInScreenSound;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FadeOutScreenSound,Sound,,{},46,47,False,,"	// sound to play when screen fades in
+var() Sound		FadeOutScreenSound;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,BackgroundName,name,,{},47,49,False,,"	// sound to play when screen fades out
+
+var() name		BackgroundName;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,BackgroundTex,Texture,,{},49,50,False,,"		// name of background texture
+var() Texture	BackgroundTex;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bPlayerWantsToEnd,bool,,{},50,52,False,,"		// background texture (set directly or use BackgroundName for dynamic load)
+
+var bool		bPlayerWantsToEnd;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,ScaleX,float,,{},52,54,False,,"	// true if player wants to end
+
+var float		ScaleX;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,ScaleY,float,,{},54,55,False,,"				// scaling factor in X
+var float		ScaleY;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,OldPlayerFOV,float,,{},55,57,False,,"				// scaling factor in Y
+
+var float		OldPlayerFOV;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FadeAlpha,float,,{},57,60,False,,"		// FOV player was using on way in (abnormal if he was in 
+									// sniper mode, for instance)
+
+var float		FadeAlpha;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,MinRes,string,globalconfig,{},60,62,False,,"			// current fade alpha
+
+var globalconfig string MinRes;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,SavedRes,string,,{},62,63,False,,"		// minimum resolution
+var	string		SavedRes;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bIsRunning,bool,,{},63,67,False,,"			// saved resolution to restore after screen ends
+
+// The following vars shouldn't generally be used by derived classes
+
+var bool		bIsRunning;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bEndNow,bool,,{},67,68,False,,"			// whether screen is showing
+var bool		bEndNow;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FadeStartTime,float,,{},68,70,False,,"			// whether to end screen
+
+var float		FadeStartTime;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FadeDuration,float,,{},70,71,False,,"		// time at which fade was started
+var float		FadeDuration;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bFadeIn,bool,,{},71,72,False,,"		// how long fade should take
+var bool		bFadeIn;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bFadeScreen,bool,,{},72,73,False,,"			// true for fade-in, false for fade-out
+var bool		bFadeScreen;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FadeScreenMat,Material,,{},73,74,False,,"		// whether to fade the screen in/out
+var Material	FadeScreenMat;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,MsgFlashTime,float,,{},74,76,False,,"		// material used to fade screen
+
+var float		MsgFlashTime;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bMsgFlashOn,bool,,{},76,77,False,,"		// message flag time
+var bool		bMsgFlashOn;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FontInfoClass,string,,{},77,78,False,,"		// used to flash message on/off
+var string		FontInfoClass;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,MyFont,FontInfo,,{},78,79,False,,"		// which FontInfo class to use
+var FontInfo	MyFont;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bDelayedGoto,bool,,{},79,81,False,,"				// current FontInfo (various sizes, etc)
+
+var bool		bDelayedGoto;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,DelayedState,Name,,{},81,82,False,,"		// whether a delayed goto is being used
+var Name		DelayedState;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,DelayTime,float,,{},82,83,False,,"		// the state to goto after the delay
+var float		DelayTime;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bWaitForEnd,bool,,{},83,85,False,,"			// how long to delay the state
+
+var bool		bWaitForEnd;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,WaitState,Name,,{},85,86,False,,"		// whether waiting for end before going to state
+var Name		WaitState;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bTravelRenderMode,bool,,{},86,88,False,,"			// the state to goto afterwards
+
+var bool		bTravelRenderMode;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bEnableRender,bool,,{},88,89,False,,"
+var bool		bEnableRender;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,PostSendState,name,,{},89,90,False,,"
+var name		PostSendState;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,LastFrameTime,float,,{},90,91,False,,"
+var float		LastFrameTime;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,FirstFrameTime,float,,{},91,92,False,,"
+var float		FirstFrameTime;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,ConsecGoodFrames,int,,{},92,93,False,,"
+var int			ConsecGoodFrames;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,TravelRenderCount,int,,{},93,94,False,,"
+var int			TravelRenderCount;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,SendPlayerURL,string,,{},94,96,False,,"
+
+var string		SendPlayerURL;"
+92,P2Screen,STP,ref/v1407-stp/Postal2Game/Classes/P2Screen.uc,bEnableLogging,bool,,{},96,99,False,,"
+
+// For debugging
+var bool		bEnableLogging;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,AfterFadeInScreen,Name,,{},16,23,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var() Name		AfterFadeInScreen;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,AfterStartupState,Name,,{},23,24,False,,"	// state to use after fading in screen
+var() Name		AfterStartupState;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bDontPauseGame,bool,,{},24,26,False,,"	// state to use after startup
+
+var() bool		bDontPauseGame;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bWantInputEvents,bool,,{},26,27,False,,"		// don't pause game while screen is running
+var() bool		bWantInputEvents;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bFadeGameInOut,bool,,{},27,29,False,,"	// true to get input events
+
+var() bool		bFadeGameInOut;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FadeInGameTime,float,,{},29,30,False,,"		// whether to fade game in/out
+var() float		FadeInGameTime;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FadeOutGameTime,float,,{},30,31,False,,"		// time for fading in game
+var() float		FadeOutGameTime;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bFadeScreenInOut,bool,,{},31,33,False,,"	// time for fading out game
+
+var() bool		bFadeScreenInOut;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FadeInScreenTime,float,,{},33,34,False,,"	// whether to fade screen in/out
+var() float		FadeInScreenTime;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FadeOutScreenTime,float,,{},34,35,False,,"
+var() float		FadeOutScreenTime;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FadeInSongTime,float,,{},35,37,False,,"
+
+var() float		FadeInSongTime;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FadeOutSongTime,float,,{},37,38,False,,"
+var() float		FadeOutSongTime;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bEndWhenTraveling,bool,,{},38,40,False,,"
+
+var() bool		bEndWhenTraveling;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bTraveling,bool,,{},40,41,False,,"	// whether to end screen when player travels
+var bool		bTraveling;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,Message,String,localized,{},41,43,False,,"			// whether screen was active during travel
+
+var() localized String	Message;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,MsgX,float,,{},43,44,False,,"	// message
+var() float		MsgX;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,MsgY,float,,{},44,45,False,,"				// message x position (% of screen width)
+var() float		MsgY;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,MsgFlashRate,float,,{},45,46,False,,"				// message y position (% of screen height)
+var() float		MsgFlashRate;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bShowMsg,bool,,{},46,47,False,,"		// message flag rate
+var bool		bShowMsg;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,Song,String,,{},47,49,False,,"			// whether to show message
+
+var() String	Song;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,SongHandle,int,transient,{},49,50,False,,"				// name of song to play
+var transient int	SongHandle;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FadeInScreenSound,Sound,,{},50,52,False,,"		// song handle
+
+var() Sound		FadeInScreenSound;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FadeOutScreenSound,Sound,,{},52,53,False,,"	// sound to play when screen fades in
+var() Sound		FadeOutScreenSound;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,BackgroundName,name,,{},53,55,False,,"	// sound to play when screen fades out
+
+var() name		BackgroundName;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,BackgroundTex,Texture,,{},55,56,False,,"		// name of background texture
+var() Texture	BackgroundTex;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,TileName,name,,{},56,60,False,,"		// background texture (set directly or use BackgroundName for dynamic load)
+
+// 11/08/12 JWB Finally finished bloody tiling texture for widescreen
+// Now lets declare the thing, this will only be used if you're in a widescreen res.
+var() name		TileName;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,TileTex,Texture,,{},60,61,False,,"			// name of tiling texture
+var() Texture	TileTex;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bPlayerWantsToEnd,bool,,{},61,63,False,,"			// background tiling (set directly or use TileName for dynamic load)
+
+var bool		bPlayerWantsToEnd;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,ScaleX,float,,{},63,65,False,,"	// true if player wants to end
+
+var float		ScaleX;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,ScaleY,float,,{},65,66,False,,"				// scaling factor in X
+var float		ScaleY;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,OldPlayerFOV,float,,{},66,68,False,,"				// scaling factor in Y
+
+var float		OldPlayerFOV;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FadeAlpha,float,,{},68,71,False,,"		// FOV player was using on way in (abnormal if he was in
+									// sniper mode, for instance)
+
+var float		FadeAlpha;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,MinRes,string,globalconfig,{},71,73,False,,"			// current fade alpha
+
+var globalconfig string MinRes;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,SavedRes,string,,{},73,74,False,,"		// minimum resolution
+var	string		SavedRes;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bIsRunning,bool,,{},74,78,False,,"			// saved resolution to restore after screen ends
+
+// The following vars shouldn't generally be used by derived classes
+
+var bool		bIsRunning;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bEndNow,bool,,{},78,79,False,,"			// whether screen is showing
+var bool		bEndNow;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FadeStartTime,float,,{},79,81,False,,"			// whether to end screen
+
+var float		FadeStartTime;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FadeDuration,float,,{},81,82,False,,"		// time at which fade was started
+var float		FadeDuration;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bFadeIn,bool,,{},82,83,False,,"		// how long fade should take
+var bool		bFadeIn;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bFadeScreen,bool,,{},83,84,False,,"			// true for fade-in, false for fade-out
+var bool		bFadeScreen;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FadeScreenMat,Material,,{},84,85,False,,"		// whether to fade the screen in/out
+var Material	FadeScreenMat;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,MsgFlashTime,float,,{},85,87,False,,"		// material used to fade screen
+
+var float		MsgFlashTime;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bMsgFlashOn,bool,,{},87,88,False,,"		// message flag time
+var bool		bMsgFlashOn;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FontInfoClass,string,,{},88,89,False,,"		// used to flash message on/off
+var string		FontInfoClass;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,MyFont,FontInfo,,{},89,90,False,,"		// which FontInfo class to use
+var FontInfo	MyFont;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bDelayedGoto,bool,,{},90,92,False,,"				// current FontInfo (various sizes, etc)
+
+var bool		bDelayedGoto;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,DelayedState,Name,,{},92,93,False,,"		// whether a delayed goto is being used
+var Name		DelayedState;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,DelayTime,float,,{},93,94,False,,"		// the state to goto after the delay
+var float		DelayTime;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bWaitForEnd,bool,,{},94,96,False,,"			// how long to delay the state
+
+var bool		bWaitForEnd;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,WaitState,Name,,{},96,97,False,,"		// whether waiting for end before going to state
+var Name		WaitState;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bTravelRenderMode,bool,,{},97,99,False,,"			// the state to goto afterwards
+
+var bool		bTravelRenderMode;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bEnableRender,bool,,{},99,100,False,,"
+var bool		bEnableRender;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,PostSendState,name,,{},100,101,False,,"
+var name		PostSendState;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,LastFrameTime,float,,{},101,102,False,,"
+var float		LastFrameTime;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,FirstFrameTime,float,,{},102,103,False,,"
+var float		FirstFrameTime;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,ConsecGoodFrames,int,,{},103,104,False,,"
+var int			ConsecGoodFrames;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,TravelRenderCount,int,,{},104,105,False,,"
+var int			TravelRenderCount;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,SendPlayerURL,string,,{},105,107,False,,"
+
+var string		SendPlayerURL;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bEnableLogging,bool,,{},107,110,False,,"
+
+// For debugging
+var bool		bEnableLogging;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bStretch,bool,,{},110,114,False,,"
+
+// 11/12/12 JWB
+// Because fixing a bunch of screens isn't probably the best idea it's going to be a property
+var bool 		bStretch;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,bShowSubtitles,bool,,{},114,117,False,,"
+
+//ErikFOV Change: Subtitle system
+var bool 		bShowSubtitles;"
+92,P2Screen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Screen.uc,P2P,P2GameInfoSingle,,{},117,122,False,,"
+//end
+		
+// 11/12/12 JWB
+// Might cause some problems, but we need it to grab a few options.
+var P2GameInfoSingle P2P;"
+95,P2ShadowProjector,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2ShadowProjector.uc,ShadowActor,Actor,,{},6,8,False,,"
+
+var() Actor					ShadowActor;"
+95,P2ShadowProjector,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2ShadowProjector.uc,LightDirection,vector,,{},8,9,False,,"
+var() vector				LightDirection;"
+95,P2ShadowProjector,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2ShadowProjector.uc,LightDistance,float,,{},9,10,False,,"
+var() float					LightDistance;"
+95,P2ShadowProjector,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2ShadowProjector.uc,ShadowTexture,ShadowBitmapMaterial,,{},10,11,False,,"
+var ShadowBitmapMaterial	ShadowTexture;"
+96,P2ShellCase,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2ShellCase.uc,bHasBounced,bool,,{},5,7,False,,"
+
+var bool bHasBounced;"
+96,P2ShellCase,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2ShellCase.uc,numBounces,int,,{},7,8,False,,"
+var int  numBounces;"
+96,P2ShellCase,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2ShellCase.uc,HitSounds,array<Sound>,,{},8,9,False,,"
+var array<Sound> HitSounds;"
+96,P2ShellCase,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2ShellCase.uc,SoundVol,float,,{},9,11,False,,"
+//var Sound WaterHitSound;
+var() float SoundVol;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DayEvents,array<DayEvent>,,{},15,17,False,,"
+
+var(Days) array<DayEvent> DayEvents;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,TriggerType,"enumETriggerType{TT_PlayerProximity,TT_PawnProximity,TT_ClassProximity,TT_AnyProximity,TT_Shoot,TT_HumanPlayerProximity,}",,{},17,27,False,,"	// If set, activates certain Events on certain days.
+
+var() enum ETriggerType
+{
+	TT_PlayerProximity,	// Trigger is activated by player proximity.
+	TT_PawnProximity,	// Trigger is activated by any pawn's proximity
+	TT_ClassProximity,	// Trigger is activated by actor of ClassProximityType only
+	TT_AnyProximity,    // Trigger is activated by any actor in proximity.
+	TT_Shoot,		    // Trigger is activated by player shooting it.
+	TT_HumanPlayerProximity,	// Trigger activated by human player (not bot)
+} TriggerType;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,Message,string,localized,{},27,29,False,,"
+
+var() localized string Message;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,bTriggerOnceOnly,bool,,{},29,30,False,,"
+var() bool bTriggerOnceOnly;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,bInitiallyActive,bool,,{},30,31,False,,"
+var() bool bInitiallyActive;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,ClassProximityType,class<actor>,,{},31,32,False,,"
+var() class<actor> ClassProximityType;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,RepeatTriggerTime,float,,{},32,33,False,,"
+var() float RepeatTriggerTime;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,ReTriggerDelay,float,,{},33,34,False,," //if > 0, repeat trigger message at this interval is still touching other
+var() float ReTriggerDelay;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,DamageThreshold,float,,{},34,35,False,," //minimum time before trigger can be triggered again
+var() float DamageThreshold;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,TriggerTime,float,,{},35,37,False,," //minimum damage to trigger if TT_Shoot
+
+var float TriggerTime;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,TriggerActor,actor,,{},37,40,False,,"
+
+// AI vars
+var	actor TriggerActor;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,TriggerActor2,actor,,{},40,41,False,,"	// actor that triggers this trigger
+var actor TriggerActor2;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,bSavedInitialCollision,bool,,{},41,45,False,,"
+
+// store for reset
+
+var bool bSavedInitialCollision;"
+98,P2TriggerVolume,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc,bSavedInitialActive,bool,,{},45,46,False,,"
+var bool bSavedInitialActive;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bUsesAltFire,bool,,{},117,124,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+
+var bool		bUsesAltFire;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,ViolenceRank,byte,,{},124,125,False,,"				// This weapon has an alt fire
+var byte		ViolenceRank;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bArrestableWeapon,bool,,{},125,126,False,,"				// Larger number, more violent the weapon is
+var bool		bArrestableWeapon;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bJustMade,bool,,{},126,128,False,,"			// When the cops see this weapon, they don't mind arresting you
+											// like that (like you're hands or matches)
+var bool		bJustMade;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,RecognitionDist,float,,{},128,130,False,,"					// Someone just made me, so tell AmmoGetCount that you have ammo
+											// even if it looks like you don't.
+var float		RecognitionDist;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,HolsterSound,sound,,{},130,135,False,,"			// Closest distance before you can make out a certain weapon
+											// A bystander sees you aiming at them within this distance, 
+											// they'll run from you. A grenade will only cause this at a close
+											// distance, but a pistol will cause bystanders
+											// to run from you from a larger distance
+var sound		HolsterSound,ReloadSound;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,ReloadSound,sound,,{},130,135,False,,"			// Closest distance before you can make out a certain weapon
+											// A bystander sees you aiming at them within this distance, 
+											// they'll run from you. A grenade will only cause this at a close
+											// distance, but a pistol will cause bystanders
+											// to run from you from a larger distance
+var sound		HolsterSound,ReloadSound;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,ShotCount,int,,{},135,137,False,,"		
+
+var int			ShotCount;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,ShotCountMaxForNotify,int,,{},137,138,False,,"					// How many shots fired
+var int			ShotCountMaxForNotify;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,AI_BurstCountExtra,int,,{},138,141,False,,"		// Frequency for notifying people of the danger (when you shot)
+											// =3, every third shot they get notified, =1, every shot
+
+var int			AI_BurstCountExtra;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,AI_BurstCountMin,int,,{},141,142,False,,"			// for the AI, extra number of times passed the minimum to fire in a burst
+var int			AI_BurstCountMin;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,AI_BurstTime,float,,{},142,143,False,,"			// for the AI, min number of times to fire a weapon
+var float		AI_BurstTime;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,ShotMarkerMade,class<TimedMarker>,,{},143,145,False,,"				// for the AI, time in between which the AI waits before firing again
+
+var class<TimedMarker> ShotMarkerMade;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,BulletHitMarkerMade,class<TimedMarker>,,{},145,146,False,,"		// danger made when gun goes off
+var class<TimedMarker> BulletHitMarkerMade;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,PawnHitMarkerMade,class<TimedMarker>,,{},146,147,False,,"	// danger made when bullet hits 
+var class<TimedMarker> PawnHitMarkerMade;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,LastHitLocation,vector,,{},147,150,False,,"	// danger made when a pawn is hit by this weapon
+											// The collision for this must be smaller than ShotMarkerMade
+
+var vector		LastHitLocation;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,holdstyle,EWeaponHoldStyle,,{},150,152,False,,"			// Where the last trace fire shot hit
+
+var EWeaponHoldStyle	holdstyle;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,switchstyle,EWeaponHoldStyle,,{},152,153,False,,"			// How to hold this weapon
+var EWeaponHoldStyle	switchstyle;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,firingstyle,EWeaponHoldStyle,,{},153,154,False,,"		// How to holster/bring up this weapon
+var EWeaponHoldStyle	firingstyle;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,UseWaitTime,float,,{},154,156,False,,"		// How to shoot this weapon
+
+var float		UseWaitTime;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bMakeInfiniteForNPCs,bool,,{},156,158,False,,"				// Passed around to certain states during which they wait
+
+var bool		bMakeInfiniteForNPCs;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bThrownByFiring,bool,,{},158,161,False,,"		// Whether this weapon is infinite ammo for NPC's.
+											// Defaults to true, because most of the time, you want enemies
+											// to constantly shoot at you and not run out.
+var bool		bThrownByFiring;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,NoAmmoChangeState,name,,{},161,164,False,,"			// When you fire this weapon, you don't fire it, 
+											// you really toss it/throw it, like a grenade (if true)
+
+var name		NoAmmoChangeState;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bNoHudReticle,bool,,{},164,169,False,,"			// When the weapon is out of ammo, he will call this state.
+											// Defaults to DownWeapon, so a pistol will just be put away,
+											// but thrown/projectile weapons sometimes need to have an
+											// 'empty put away'.
+
+var bool		bNoHudReticle;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,ReticleTexture,Texture,,{},169,170,False,,"				// This doesn't want a reticle (like a melee weapon perhaps)
+var Texture		ReticleTexture;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,ReticleDefaultColor,Color,,{},170,171,False,,"				// Reticle texture
+var Color		ReticleDefaultColor;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,ReticleColor,Color,,{},171,172,False,,"		// Default reticle color
+var Color		ReticleColor;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,MinRange,float,,{},172,174,False,,"				// Current reticle color (can be modified by each weapon)
+
+var	float		MinRange;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,ShakeRollRate,float,,{},174,177,False,,"					// Minimum range of weapon--don't be any closer than this when
+											// when attacking with this weapon (opposite to Weapon::MaxRange)
+
+var float		ShakeRollRate;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,ShakeOffsetTime,float,,{},177,178,False,,"				// Use to shake the camera per shot
+var float		ShakeOffsetTime;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,ErrandPickupClass,class<P2WeaponPickupErrand>,,{},178,180,False,,"
+
+var class<P2WeaponPickupErrand>	ErrandPickupClass;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bAltFiring,bool,,{},180,191,False,,"	// Class of pickup type that we use for errand completion. 
+											// *Only* fill this in with the unique pickup class for this weapon that 
+											// will be used for an errand completion, if this weapon has a 
+											// pickup used to complete an errand. Defaults to None
+
+//var int			InventoryRank;				// Absolute rank of weapons in the characters inventory. If a group
+											// contains two weapons, the first is 1000, the next is 1001. If a group
+											// exists after the first group, the first weapon there is 2000. This is
+											// simply created from the InventoryGroup*INV_GROUP_FACTOR + GroupOffset.
+											// This is to allow a complete cycling through of the weapons
+											// rather than simply cycling through the groups.
+var bool		bAltFiring;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,PlayerMeleeDist,float,,{},191,193,False,,"					// Currently executing an alt fire
+
+var float		PlayerMeleeDist;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,NPCMeleeDist,float,,{},193,194,False,,"			// Player distance in melee attacks
+var float		NPCMeleeDist;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,UseMeleeDist,float,,{},194,195,False,,"				// distance within which NPCs hurt things with this melee weapon
+var float		UseMeleeDist;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,FlashMax,byte,,{},195,197,False,,"				// Distance (picked from two above) that we use in practice
+
+var byte		FlashMax;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bAllowDynamicLights,bool,,{},197,199,False,,"					// Number of frames to display a flash
+
+var bool		bAllowDynamicLights;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bAllowHints,bool,,{},199,202,False,,"		// If this weapon is allowed to use dyanmic lights.. saved from the
+											// game info on start up
+
+var bool		bAllowHints;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bShowHints,bool,,{},202,204,False,,"				// We're still at a point with the weapon where the player 
+											// needs hints -- permanent
+var bool		bShowHints;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,HudHint1,string,localized,{},204,205,False,,"					// Temporary, can be switched be back and forth
+var localized string HudHint1;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,HudHint2,string,localized,{},205,206,False,,"				// Generic hint to be displayed on HUD for this weapon
+var localized string HudHint2;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,HudHint3,string,localized,{},206,207,False,,"
+var localized string HudHint3;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,DropWeaponHint1,string,localized,{},207,208,False,,"
+var localized string DropWeaponHint1;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,DropWeaponHint2,string,localized,{},208,209,False,,"		// Police want you to drop your weapon
+var localized string DropWeaponHint2;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,StandStillHint,string,const localized,{},209,210,False,,"
+var const localized string StandStillHint;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,TooMuchAmmoHint,string,const localized,{},210,211,False,,"	// Stand still while they cuff you
+var const localized string TooMuchAmmoHint;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,TooManyOfTheseHint,string,const localized,{},211,212,False,,"
+var const localized string TooManyOfTheseHint;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bBumpStartsFight,bool,,{},212,214,False,,"
+
+var bool		bBumpStartsFight;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bHideFoot,bool,,{},214,219,False,,"			// If you have this weapon equipped and you bump into
+											// a person with it, then they consider that starting a fight
+											// with them. (You're aggressively holding the pistol, so if you
+											// walk behind someone and bump them with it, they'll know
+											// and start attacking you.)
+var bool		bHideFoot;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bLastSelected,bool,travel,{},219,222,False,,"					// If true, then the weapon is too big, and when you kick
+											// the foot isn't.
+
+var travel bool	bLastSelected;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,CombatRating,float,,{},222,227,False,,"				// Most recently selected weapon in subgroup.
+											// If you selected the molotov out of grenades and scissors
+											// then instead of picking the grenades when you pick
+											// '6', it will pick the molotov again for you.
+
+var float		CombatRating;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,FirstPersonMeshSuffix,string,,{},239,241,False,,"		// How much greater the Inventory grouping is, than the offset
+
+var() string	FirstPersonMeshSuffix;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,WeaponsPackageStr,string,,{},241,242,False,,"		// Suffix of first person mesh to be used
+var() string	WeaponsPackageStr;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedLoad,float,,{},242,244,False,,"		// Name of weapons anim package
+
+var() float		WeaponSpeedLoad;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedReload,float,,{},244,245,False,,"			// Speed of load animation (1.0 = normal)
+var() float		WeaponSpeedReload;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedHolster,float,,{},245,246,False,,"			// Speed of reload animation (1.0 = normal)
+var() float		WeaponSpeedHolster;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedShoot1,float,,{},246,247,False,,"			// Speed of holster animation (1.0 = normal)
+var() float		WeaponSpeedShoot1;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedShoot1Rand,float,,{},247,248,False,,"			// Speed of shoot1 animation (1.0 = normal)
+var() float		WeaponSpeedShoot1Rand;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedShoot2,float,,{},248,249,False,,"		// Extra randomized part that gets added to base speed
+var() float		WeaponSpeedShoot2;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedShoot2Rand,float,,{},249,250,False,,"			// Speed of shoot2 animation (1.0 = normal)
+var() float		WeaponSpeedShoot2Rand;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,WeaponFirePitchStart,float,,{},250,251,False,,"		// Extra randomized part that gets added to base speed
+var() float		WeaponFirePitchStart;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,WeaponFirePitchRand,float,,{},251,252,False,,"		// The weapon pitch for firing starts here...
+var() float		WeaponFirePitchRand;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedIdle,float,,{},252,253,False,,"		// and randomly adds some or all of this
+var() float		WeaponSpeedIdle;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,AltFireSound,Sound,,{},253,254,False,,"			// Speed of idle animation (1.0 = normal)
+var() Sound		AltFireSound;"
+99,P2Weapon,STP,ref/v1407-stp/Postal2Game/Classes/P2Weapon.uc,bCanThrowMP,bool,,{},254,255,False,,"				// Sound alt fire makes when you shoot it
+var() bool		bCanThrowMP;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bUsesAltFire,bool,,{},119,126,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+
+var bool		bUsesAltFire;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ViolenceRank,byte,,{},126,127,False,,"				// This weapon has an alt fire
+var byte		ViolenceRank;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bArrestableWeapon,bool,,{},127,128,False,,"				// Larger number, more violent the weapon is
+var bool		bArrestableWeapon;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bJustMade,bool,,{},128,130,False,,"			// When the cops see this weapon, they don't mind arresting you
+											// like that (like you're hands or matches)
+var bool		bJustMade;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,RecognitionDist,float,,{},130,132,False,,"					// Someone just made me, so tell AmmoGetCount that you have ammo
+											// even if it looks like you don't.
+var float		RecognitionDist;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,HolsterSound,sound,,{},132,137,False,,"			// Closest distance before you can make out a certain weapon
+											// A bystander sees you aiming at them within this distance,
+											// they'll run from you. A grenade will only cause this at a close
+											// distance, but a pistol will cause bystanders
+											// to run from you from a larger distance
+var sound		HolsterSound,ReloadSound;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ReloadSound,sound,,{},132,137,False,,"			// Closest distance before you can make out a certain weapon
+											// A bystander sees you aiming at them within this distance,
+											// they'll run from you. A grenade will only cause this at a close
+											// distance, but a pistol will cause bystanders
+											// to run from you from a larger distance
+var sound		HolsterSound,ReloadSound;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ShotCount,int,,{},137,139,False,,"
+
+var int			ShotCount;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ShotCountMaxForNotify,int,,{},139,140,False,,"					// How many shots fired
+var int			ShotCountMaxForNotify;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,AI_BurstCountExtra,int,,{},140,143,False,,"		// Frequency for notifying people of the danger (when you shot)
+											// =3, every third shot they get notified, =1, every shot
+
+var int			AI_BurstCountExtra;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,AI_BurstCountMin,int,,{},143,144,False,,"			// for the AI, extra number of times passed the minimum to fire in a burst
+var int			AI_BurstCountMin;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,AI_BurstTime,float,,{},144,145,False,,"			// for the AI, min number of times to fire a weapon
+var float		AI_BurstTime;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ShotMarkerMade,class<TimedMarker>,,{},145,147,False,,"				// for the AI, time in between which the AI waits before firing again
+
+var class<TimedMarker> ShotMarkerMade;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,BulletHitMarkerMade,class<TimedMarker>,,{},147,148,False,,"		// danger made when gun goes off
+var class<TimedMarker> BulletHitMarkerMade;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,PawnHitMarkerMade,class<TimedMarker>,,{},148,149,False,,"	// danger made when bullet hits
+var class<TimedMarker> PawnHitMarkerMade;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,LastHitLocation,vector,,{},149,152,False,,"	// danger made when a pawn is hit by this weapon
+											// The collision for this must be smaller than ShotMarkerMade
+
+var vector		LastHitLocation;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,holdstyle,EWeaponHoldStyle,,{},152,154,False,,"			// Where the last trace fire shot hit
+
+var EWeaponHoldStyle	holdstyle;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,switchstyle,EWeaponHoldStyle,,{},154,155,False,,"			// How to hold this weapon
+var EWeaponHoldStyle	switchstyle;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,firingstyle,EWeaponHoldStyle,,{},155,156,False,,"		// How to holster/bring up this weapon
+var EWeaponHoldStyle	firingstyle;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,UseWaitTime,float,,{},156,158,False,,"		// How to shoot this weapon
+
+var float		UseWaitTime;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bMakeInfiniteForNPCs,bool,,{},158,160,False,,"				// Passed around to certain states during which they wait
+
+var bool		bMakeInfiniteForNPCs;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bThrownByFiring,bool,,{},160,163,False,,"		// Whether this weapon is infinite ammo for NPC's.
+											// Defaults to true, because most of the time, you want enemies
+											// to constantly shoot at you and not run out.
+var bool		bThrownByFiring;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,NoAmmoChangeState,name,,{},163,166,False,,"			// When you fire this weapon, you don't fire it,
+											// you really toss it/throw it, like a grenade (if true)
+
+var name		NoAmmoChangeState;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bNoHudReticle,bool,,{},166,171,False,,"			// When the weapon is out of ammo, he will call this state.
+											// Defaults to DownWeapon, so a pistol will just be put away,
+											// but thrown/projectile weapons sometimes need to have an
+											// 'empty put away'.
+
+var bool		bNoHudReticle;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ReticleTexture,Texture,,{},171,172,False,,"				// This doesn't want a reticle (like a melee weapon perhaps)
+var Texture		ReticleTexture;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ReticleDefaultColor,Color,,{},172,173,False,,"				// Reticle texture
+var Color		ReticleDefaultColor;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ReticleColor,Color,,{},173,174,False,,"		// Default reticle color
+var Color		ReticleColor;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ReticleSize,float,,{},174,175,False,,"				// Current reticle color (can be modified by each weapon)
+var float 		ReticleSize;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MinRange,float,,{},175,177,False,,"				// xPatch: gets reticle scale from P2Player
+
+var	float		MinRange;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ShakeRollRate,float,,{},177,180,False,,"					// Minimum range of weapon--don't be any closer than this when
+											// when attacking with this weapon (opposite to Weapon::MaxRange)
+
+var float		ShakeRollRate;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ShakeOffsetTime,float,,{},180,181,False,,"				// Use to shake the camera per shot
+var float		ShakeOffsetTime;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ErrandPickupClass,class<P2WeaponPickupErrand>,,{},181,183,False,,"
+
+var class<P2WeaponPickupErrand>	ErrandPickupClass;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bAltFiring,bool,,{},183,194,False,,"	// Class of pickup type that we use for errand completion.
+											// *Only* fill this in with the unique pickup class for this weapon that
+											// will be used for an errand completion, if this weapon has a
+											// pickup used to complete an errand. Defaults to None
+
+//var int			InventoryRank;				// Absolute rank of weapons in the characters inventory. If a group
+											// contains two weapons, the first is 1000, the next is 1001. If a group
+											// exists after the first group, the first weapon there is 2000. This is
+											// simply created from the InventoryGroup*INV_GROUP_FACTOR + GroupOffset.
+											// This is to allow a complete cycling through of the weapons
+											// rather than simply cycling through the groups.
+var bool		bAltFiring;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,PlayerMeleeDist,float,,{},194,196,False,,"					// Currently executing an alt fire
+
+var float		PlayerMeleeDist;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,NPCMeleeDist,float,,{},196,197,False,,"			// Player distance in melee attacks
+var float		NPCMeleeDist;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,UseMeleeDist,float,,{},197,198,False,,"				// distance within which NPCs hurt things with this melee weapon
+var float		UseMeleeDist;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,FlashMax,byte,,{},198,200,False,,"				// Distance (picked from two above) that we use in practice
+
+var byte		FlashMax;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bAllowDynamicLights,bool,,{},200,202,False,,"					// Number of frames to display a flash
+
+var bool		bAllowDynamicLights;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bAllowHints,bool,,{},202,205,False,,"		// If this weapon is allowed to use dyanmic lights.. saved from the
+											// game info on start up
+
+var bool		bAllowHints;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bShowHints,bool,,{},205,207,False,,"				// We're still at a point with the weapon where the player
+											// needs hints -- permanent
+var bool		bShowHints;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,HudHint1,string,localized,{},207,208,False,,"					// Temporary, can be switched be back and forth
+var localized string HudHint1;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,HudHint2,string,localized,{},208,209,False,,"				// Generic hint to be displayed on HUD for this weapon
+var localized string HudHint2;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,HudHint3,string,localized,{},209,210,False,,"
+var localized string HudHint3;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,DropWeaponHint1,string,localized,{},210,211,False,,"
+var localized string DropWeaponHint1;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,DropWeaponHint2,string,localized,{},211,212,False,,"		// Police want you to drop your weapon
+var localized string DropWeaponHint2;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,StandStillHint,string,const localized,{},212,213,False,,"
+var const localized string StandStillHint;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,TooMuchAmmoHint,string,const localized,{},213,214,False,,"	// Stand still while they cuff you
+var const localized string TooMuchAmmoHint;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,TooManyOfTheseHint,string,const localized,{},214,215,False,,"
+var const localized string TooManyOfTheseHint;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,GroupFullMessage,string,localized,{},215,216,False,,"
+var localized string GroupFullMessage, GroupFullMessage2A, GroupFullMessage2B, MeleeModeMessage;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,GroupFullMessage2A,string,localized,{},215,216,False,,"
+var localized string GroupFullMessage, GroupFullMessage2A, GroupFullMessage2B, MeleeModeMessage;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,GroupFullMessage2B,string,localized,{},215,216,False,,"
+var localized string GroupFullMessage, GroupFullMessage2A, GroupFullMessage2B, MeleeModeMessage;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MeleeModeMessage,string,localized,{},215,216,False,,"
+var localized string GroupFullMessage, GroupFullMessage2A, GroupFullMessage2B, MeleeModeMessage;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bBumpStartsFight,bool,,{},216,218,False,,"	// xPatch
+
+var bool		bBumpStartsFight;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bHideFoot,bool,,{},218,223,False,,"			// If you have this weapon equipped and you bump into
+											// a person with it, then they consider that starting a fight
+											// with them. (You're aggressively holding the pistol, so if you
+											// walk behind someone and bump them with it, they'll know
+											// and start attacking you.)
+var bool		bHideFoot;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bLastSelected,bool,travel,{},223,226,False,,"					// If true, then the weapon is too big, and when you kick
+											// the foot isn't.
+
+var travel bool	bLastSelected;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,CombatRating,float,,{},226,231,False,,"				// Most recently selected weapon in subgroup.
+											// If you selected the molotov out of grenades and scissors
+											// then instead of picking the grenades when you pick
+											// '6', it will pick the molotov again for you.
+
+var float		CombatRating;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,FirstPersonMeshSuffix,string,,{},243,245,False,,"		// How much greater the Inventory grouping is, than the offset
+
+var() string	FirstPersonMeshSuffix;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,WeaponsPackageStr,string,,{},245,246,False,,"		// Suffix of first person mesh to be used
+var() string	WeaponsPackageStr;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedLoad,float,,{},246,248,False,,"		// Name of weapons anim package
+
+var() float		WeaponSpeedLoad;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedReload,float,,{},248,249,False,,"			// Speed of load animation (1.0 = normal)
+var() float		WeaponSpeedReload;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedHolster,float,,{},249,250,False,,"			// Speed of reload animation (1.0 = normal)
+var() float		WeaponSpeedHolster;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedShoot1,float,,{},250,251,False,,"			// Speed of holster animation (1.0 = normal)
+var() float		WeaponSpeedShoot1;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedShoot1Rand,float,,{},251,252,False,,"			// Speed of shoot1 animation (1.0 = normal)
+var() float		WeaponSpeedShoot1Rand;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedShoot2,float,,{},252,253,False,,"		// Extra randomized part that gets added to base speed
+var() float		WeaponSpeedShoot2;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedShoot2Rand,float,,{},253,254,False,,"			// Speed of shoot2 animation (1.0 = normal)
+var() float		WeaponSpeedShoot2Rand;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,WeaponFirePitchStart,float,,{},254,255,False,,"		// Extra randomized part that gets added to base speed
+var() float		WeaponFirePitchStart;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,WeaponFirePitchRand,float,,{},255,256,False,,"		// The weapon pitch for firing starts here...
+var() float		WeaponFirePitchRand;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,WeaponSpeedIdle,float,,{},256,257,False,,"		// and randomly adds some or all of this
+var() float		WeaponSpeedIdle;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,AltFireSound,Sound,,{},257,258,False,,"			// Speed of idle animation (1.0 = normal)
+var() Sound		AltFireSound;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bCanThrowMP,bool,,{},258,259,False,,"				// Sound alt fire makes when you shoot it
+var() bool		bCanThrowMP;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bCannotBeStolen,bool,,{},259,263,False,,"				// true for almost all weapons--only applicable during MP games
+											// use bCanThrow for all games. BatonWeapon blocks all your weapons
+											// from coming up in MP if you throw it, so don't allow it.
+
+var bool bCannotBeStolen;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bOverrideAutoFOV,bool,,{},267,270,False,,"
+
+// If they use SPH, use that instead of the auto fov in RenderOverlay
+var bool bOverrideAutoFOV;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,OverrideHUDIcon,Texture,,{},270,273,False,,"
+
+// Uses weapon-specific draw icon?
+var() Texture OverrideHUDIcon;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ControllerFOV,float,,{},273,276,False,,"
+
+// Holds playerfov
+var float ControllerFOV;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,LastFireTimeSeconds,float,,{},276,279,False,,"
+
+// Fix for double-fire glitch
+var float LastFireTimeSeconds;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bWeaponIsGross,bool,,{},279,281,False,,"
+
+var() bool bWeaponIsGross;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bAllowAimAssist,bool,,{},281,283,False,,"		// ""Gross"" weapon flag. Set true for the cow head
+
+var bool bAllowAimAssist;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bContextualFireSwap,bool,,{},283,285,False,,"		// True if we want to allow aiming assistance
+
+var() bool bContextualFireSwap;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bDropInVeteranMode,byte,,{},285,291,False,,"	// If the player has turned on ""dual wield swap"" and this is true, always swaps the Fire and AltFire functions.
+
+///////////////////////////////////////////////////////////////////////////////
+// Man Chrzan: xPatch 
+///////////////////////////////////////////////////////////////////////////////
+
+var byte bDropInVeteranMode;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,VeteranModeDropChance,float,,{},291,292,False,,"		// 0 - Ammo drop, 1 - weapon drop, 2 - randomly drop weapon or ammo.
+var float VeteranModeDropChance;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bAllowMiddleFinger,bool,,{},292,293,False,,"	// Chance for this weapon / it's ammo to drop.
+var bool bAllowMiddleFinger;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bReloadableWeapon,bool,,{},293,296,False,,"		// Thanks to this new bool we can show middle finger with any one-handed weapon. Like Glock for example.
+
+// Reloading
+var bool bReloadableWeapon;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bNoHudReticleReload,bool,,{},296,297,False,,"			// Set True if this weapon is ACTUAL reloadable weapon.
+var bool bNoHudReticleReload;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bHideReloadCount,bool,,{},297,298,False,,"		// Set True if you crosshair to disappear during reload.
+var bool bHideReloadCount;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bAllowReloadHints,bool,,{},298,299,False,,"			// Set True if you don't want ReloadCount to be displayed on HUD.
+var bool bAllowReloadHints;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bShowReloadHints,bool,travel,{},299,300,False,,"			// This decides if weapon is allowed to show reload hints or not (Permanent)
+var travel bool bShowReloadHints;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ReloadHint1,string,localized,{},300,302,False,,"	// This will show reload hint for all weapons extending this class. 
+									// Once player reloads manually (Reload function in P2Player) it gets disabled for all weapons.
+var localized string ReloadHint1;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bOldHands,bool,,{},302,305,False,,"
+
+// Oldskool Hands
+var bool bOldHands;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,OldMesh,Mesh,,{},305,306,False,,"					// For Debug 
+var Mesh OldMesh;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,OldHandsSkins,array<Texture>,,{},306,307,False,,"					// Old Mesh to use with the option enabled
+var array<Texture> OldHandsSkins;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,GimpHands,Texture,,{},307,308,False,,"	// Old skins we swap to
+var Texture GimpHands, CopHands;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,CopHands,Texture,,{},307,308,False,,"	// Old skins we swap to
+var Texture GimpHands, CopHands;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,xDisplayOverwrite,bool,,{},308,312,False,,"	// Supported new skins we can also swap from
+//var travel material	PreSwapTex;		// Keep pre-swap hands texture, for disabling the option.
+
+// Settings Override
+var bool xDisplayOverwrite;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,xPreviousFOV,float,,{},312,313,False,,"
+var float xPreviousFOV;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,xDisplayFOV,float,,{},313,314,False,,"		// to save calculated fov
+var float xDisplayFOV;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,xOffsetX,float,,{},314,315,False,,"
+var float xOffsetX;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,xOffsetY,float,,{},315,316,False,,"
+var float xOffsetY;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,xOffsetZ,float,,{},316,317,False,,"
+var float xOffsetZ;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bSpawnMuzzleFlash,bool,,{},317,320,False,,"
+
+// Customizable Muzzle Flash Emitter
+var bool bSpawnMuzzleFlash;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bSpawnMuzzleSmoke,bool,,{},320,321,False,,"		// Set True if you want to use new Emitter MF system.
+var bool bSpawnMuzzleSmoke;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bMFNoAttach,bool,,{},321,322,False,,"		// Set True if you want to use smoke effects.
+var bool bMFNoAttach;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bMFAlwaysSpawn,bool,,{},322,323,False,,"			// Doesn't attach to bone, just spawn in it's location
+var bool bMFAlwaysSpawn;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bNoMFSetup,bool,,{},323,324,False,,"		// Always spawns, even if previous effect still exists.
+var bool bNoMFSetup;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MFType,byte,,{},324,325,False,,"			// Spawns the emitter as it is, ignoring properties below.
+var byte MFType;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MF,P2Emitter,,{},325,326,False,,"				// 0 Default, 1 Alternative, 2 None
+var P2Emitter MF;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MFClass,class<P2Emitter>,,"{""MFClass"": ""3""}",326,328,False,,"
+// 0 Primary Fire, 1 Alt Fire, 2 Optional Alternative Effects
+var class<P2Emitter>  MFClass[3], SmokeClass;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,SmokeClass,class<P2Emitter>,,"{""MFClass"": ""3""}",326,328,False,,"
+// 0 Primary Fire, 1 Alt Fire, 2 Optional Alternative Effects
+var class<P2Emitter>  MFClass[3], SmokeClass;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MFBoneName,name,,{},328,329,False,,"
+var(MuzzleFlash) name MFBoneName;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MFRelativeLocation,vector,,{},329,330,False,,"
+var(MuzzleFlash) vector MFRelativeLocation;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MFRelativeRotation,rotator,,{},330,331,False,,"
+var(MuzzleFlash) rotator MFRelativeRotation;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MFTex,Texture,,"{""MFTex"": ""3""}",331,332,False,,"
+var(MuzzleFlash) Texture MFTex[3];"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MFScale,range,,"{""MFScale"": ""3""}",332,333,False,,"
+var(MuzzleFlash) range	MFScale[3];"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MFScaleTime,float,,"{""MFScaleTime"": ""3""}",333,334,False,,"
+var(MuzzleFlash) float	MFScaleTime[3];"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MFSizeRange,range,,"{""MFSizeRange"": ""3""}",334,335,False,,"
+var(MuzzleFlash) range	MFSizeRange[3];"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MFLifetime,range,,"{""MFLifetime"": ""3""}",335,336,False,,"
+var(MuzzleFlash) range	MFLifetime[3];"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MFSpinRan,range,,"{""MFSpinRan"": ""3"", ""MFSpinsPerSec"": ""3""}",336,337,False,,"
+var(MuzzleFlash) range	MFSpinRan[3], MFSpinsPerSec[3];"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,MFSpinsPerSec,range,,"{""MFSpinRan"": ""3"", ""MFSpinsPerSec"": ""3""}",336,337,False,,"
+var(MuzzleFlash) range	MFSpinRan[3], MFSpinsPerSec[3];"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,SM,P2ShellMaker,,{},337,340,False,,"
+
+// Shell
+var P2ShellMaker SM;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,shell,P2ShellCase,,{},340,341,False,,"
+var P2ShellCase shell;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ShellClass,class<P2ShellCase>,,{},341,342,False,,"
+var class<P2ShellCase> ShellClass;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ShellBoneName,name,,{},342,343,False,,"
+var() name ShellBoneName;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ShellRelativeLocation,vector,,{},343,344,False,,"
+var() vector ShellRelativeLocation;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ShellSpeedY,float,,{},344,345,False,,"
+var() float ShellSpeedY,ShellSpeedZ,ShellScale;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ShellSpeedZ,float,,{},344,345,False,,"
+var() float ShellSpeedY,ShellSpeedZ,ShellScale;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ShellScale,float,,{},344,345,False,,"
+var() float ShellSpeedY,ShellSpeedZ,ShellScale;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,InvShellTex,texture,,{},345,346,False,,"
+var texture InvShellTex, ShellTex;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,ShellTex,texture,,{},345,346,False,,"
+var texture InvShellTex, ShellTex;"
+99,P2Weapon,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2Weapon.uc,bCheckShell,bool,,{},346,347,False,,"
+var bool bCheckShell;"
+100,P2WeaponAttachment,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponAttachment.uc,MuzzleFlash3rd,MuzzleFlashAttachment,,{},11,13,False,,"
+
+var MuzzleFlashAttachment MuzzleFlash3rd;"
+100,P2WeaponAttachment,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponAttachment.uc,MuzzleFlashClass,class<MuzzleFlashAttachment>,,{},13,14,False,,"
+var class<MuzzleFlashAttachment> MuzzleFlashClass;"
+100,P2WeaponAttachment,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponAttachment.uc,MuzzleOffset,vector,,{},14,15,False,,"
+var vector MuzzleOffset;"
+100,P2WeaponAttachment,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponAttachment.uc,MuzzleRotationOffset,rotator,,{},15,16,False,,"
+var rotator MuzzleRotationOffset;"
+100,P2WeaponAttachment,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponAttachment.uc,WeapClass,class<P2Weapon>,,{},16,17,False,,"
+var class<P2Weapon> WeapClass;"
+100,P2WeaponAttachment,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponAttachment.uc,HitLoc,vector,,{},17,19,False,,"			// Type of weapon we represent
+
+var vector HitLoc;"
+100,P2WeaponAttachment,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponAttachment.uc,EffectLocationOffset,vector,,"{""EffectLocationOffset"": ""2""}",19,20,False,,"						// Used to say where a trace hit occured
+var vector EffectLocationOffset[2];"
+100,P2WeaponAttachment,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponAttachment.uc,FireSound,Sound,,{},20,27,False,,"		// Used for 1st person vs 3rd person Effects
+
+// Weapon attachment gets it's ThirdPersonEffects called on all remote
+// clients all the time when things are fired. Instead of having PlayOwnedSound
+// *also* getting replicated to all remote clients to play the firing sound
+// for fast-firing things like guns, I put it into here. It's messier, but
+// it saves bandwidth.
+var Sound FireSound;"
+100,P2WeaponAttachment,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponAttachment.uc,MuzzleFlash3rd,MuzzleFlashAttachment,,{},11,13,False,,"
+
+var MuzzleFlashAttachment MuzzleFlash3rd;"
+100,P2WeaponAttachment,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponAttachment.uc,MuzzleFlashClass,class<MuzzleFlashAttachment>,,{},13,14,False,,"
+var class<MuzzleFlashAttachment> MuzzleFlashClass;"
+100,P2WeaponAttachment,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponAttachment.uc,MuzzleOffset,vector,,{},14,15,False,,"
+var vector MuzzleOffset;"
+100,P2WeaponAttachment,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponAttachment.uc,MuzzleRotationOffset,rotator,,{},15,16,False,,"
+var rotator MuzzleRotationOffset;"
+100,P2WeaponAttachment,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponAttachment.uc,WeapClass,class<P2Weapon>,,{},16,17,False,,"
+var class<P2Weapon> WeapClass;"
+100,P2WeaponAttachment,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponAttachment.uc,HitLoc,vector,,{},17,19,False,,"			// Type of weapon we represent
+
+var vector HitLoc;"
+100,P2WeaponAttachment,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponAttachment.uc,EffectLocationOffset,vector,,"{""EffectLocationOffset"": ""2""}",19,20,False,,"						// Used to say where a trace hit occured
+var vector EffectLocationOffset[2];"
+100,P2WeaponAttachment,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponAttachment.uc,FireSound,Sound,,{},20,27,False,,"		// Used for 1st person vs 3rd person Effects
+
+// Weapon attachment gets it's ThirdPersonEffects called on all remote
+// clients all the time when things are fired. Instead of having PlayOwnedSound
+// *also* getting replicated to all remote clients to play the firing sound
+// for fast-firing things like guns, I put it into here. It's messier, but
+// it saves bandwidth.
+var Sound FireSound;"
+100,P2WeaponAttachment,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponAttachment.uc,CatSilencer3rd,xCatSilencer,,{},27,30,False,,"
+
+// xPatch: Cat Silencer in 3rd person baby!
+var xCatSilencer CatSilencer3rd;"
+100,P2WeaponAttachment,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponAttachment.uc,CatOffset,vector,,{},30,31,False,,"
+var() vector CatOffset;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,bPersistent,bool,,{},10,15,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars, const
+///////////////////////////////////////////////////////////////////////////////
+var (Pickup) bool	bPersistent;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,AmmoGiveCount,int,,{},15,16,False,,"		// whether this pickup will persist
+var (Pickup) int	AmmoGiveCount;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,bForTransferOnly,bool,,{},16,17,False,,"		// How much ammo this thing gives the weapon when you pick it up
+var() bool	bForTransferOnly;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,bDestroyAfterTransfer,bool,,{},17,22,False,,"	// Used when things have been taken from the dude on a level startup
+										// (such as getting put in jail). If this is true, then anything
+										// taken from the dude that matches this class type (like ShotgunWeapon)
+										// will go where this one is. If you enter a level without having things
+										// taken from you, these pickups are destroyed by the gameinfo.
+var() bool  bDestroyAfterTransfer;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,bRecordAfterPickup,bool,,{},22,26,False,,"	// If bForTransferOnly is set to true, and this is set, then
+								// when the dude comes through and finds this item, it's removed from
+								// his inventory, but then not put back (this pickup is deleted)
+
+var() bool	bRecordAfterPickup;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,bAllowMovement,bool,,{},26,31,False,,"	// Independent (possibly) of bPeristent, this defaults to true, meaning
+								// when a level designer places this, and a pawn comes across it and picks
+								// it up, it's rememebered that it's been picked up. If a pawn drops an
+								// item and makes a pickup, it's turned off, so dropped items are re-recorded
+								// after pickup
+var() bool	bAllowMovement;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,DeadNPCAmmoGiveRange,range,,{},31,35,False,,"		// True for most things.. means if you damage it, it will get moved.
+								// If it's false, you can't move it, until the player picks it up once
+								// and then drops it again
+
+var range DeadNPCAmmoGiveRange;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,BounceSound,Sound,,{},35,39,False,,"	// Range of ammo a weapon pickup gets when dropped from a dead NPC. Usually
+								// different (and less) than AmmoGiveCount default for the pickup placed
+								// in the level.
+
+var Sound BounceSound;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,bBounced,bool,,{},39,40,False,,"			// Noise to make as you hit the ground
+var bool bBounced;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,AnimalClassString,String,,{},40,43,False,,"				// If it's bounced yet or not
+
+// Special variables to attract animals
+var String	AnimalClassString;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,MyAnimalClass,class<AnimalPawn>,,{},43,44,False,,"
+var class<AnimalPawn>	MyAnimalClass;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,bAllowedToRespawn,bool,,{},44,46,False,,"
+
+var bool bAllowedToRespawn;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,MPAmmoGiveCount,int,,{},46,49,False,,"		// Instead of having gameinfo decide across the board, dropped
+								// pickups need to never respawn.
+
+var(Pickup) int MPAmmoGiveCount;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,bTossedOut,bool,,{},49,53,False,,"// How much ammo this thing gives the weapon when you pick it up
+								// but only for multiplayer games. Normal AmmoGiveCount is only for
+								// single player games.
+
+var bool bTossedOut;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,ShortSleeveType,class<Inventory>,,{},53,55,False,,"			// Because we sever the Inventory link in the pickup to make level transitions
+								// work in SP we need to set this variable independently when it's tossed out
+var class<Inventory> ShortSleeveType;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,bNoBotPickup,bool,,{},55,59,False,,"// If, in MP game, you need a short sleeve mesh, make the seperate weapon because
+								// changing the mesh on the weapon in PostNetBeginPlay doesn't work (the mesh
+								// remains the same. So we use a different (though inheriting) class to do it.
+
+var bool bNoBotPickup;"
+101,P2WeaponPickup,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponPickup.uc,DropperController,Controller,,{},59,62,False,,"			// If true, we don't want the bot/morons to pick this up during MP play (things
+								// that they can't use well, like grenades, usually)
+
+var Controller DropperController;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bPersistent,bool,,{},12,17,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars, const
+///////////////////////////////////////////////////////////////////////////////
+var (Pickup) bool	bPersistent;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,AmmoGiveCount,int,,{},17,18,False,,"		// whether this pickup will persist
+var (Pickup) int	AmmoGiveCount;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bForTransferOnly,bool,,{},18,19,False,,"		// How much ammo this thing gives the weapon when you pick it up
+var() bool	bForTransferOnly;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bDestroyAfterTransfer,bool,,{},19,24,False,,"	// Used when things have been taken from the dude on a level startup
+										// (such as getting put in jail). If this is true, then anything
+										// taken from the dude that matches this class type (like ShotgunWeapon)
+										// will go where this one is. If you enter a level without having things
+										// taken from you, these pickups are destroyed by the gameinfo.
+var() bool  bDestroyAfterTransfer;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bForRobberyOnly,bool,,{},24,27,False,,"	// If bForTransferOnly is set to true, and this is set, then
+								// when the dude comes through and finds this item, it's removed from
+								// his inventory, but then not put back (this pickup is deleted)
+var() bool	bForRobberyOnly;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bRecordAfterPickup,bool,,{},27,29,False,,"	// If set to true, this is where the Dude's stuff went after he got robbed.								
+
+var() bool	bRecordAfterPickup;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bAllowMovement,bool,,{},29,34,False,,"	// Independent (possibly) of bPeristent, this defaults to true, meaning
+								// when a level designer places this, and a pawn comes across it and picks
+								// it up, it's rememebered that it's been picked up. If a pawn drops an
+								// item and makes a pickup, it's turned off, so dropped items are re-recorded
+								// after pickup
+var() bool	bAllowMovement;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,DeadNPCAmmoGiveRange,range,,{},34,38,False,,"		// True for most things.. means if you damage it, it will get moved.
+								// If it's false, you can't move it, until the player picks it up once
+								// and then drops it again
+
+var range DeadNPCAmmoGiveRange;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,BounceSound,Sound,,{},38,42,False,,"	// Range of ammo a weapon pickup gets when dropped from a dead NPC. Usually
+								// different (and less) than AmmoGiveCount default for the pickup placed
+								// in the level.
+
+var Sound BounceSound;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bBounced,bool,,{},42,43,False,,"			// Noise to make as you hit the ground
+var bool bBounced;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,AnimalClassString,String,,{},43,46,False,,"				// If it's bounced yet or not
+
+// Special variables to attract animals
+var String	AnimalClassString;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,MyAnimalClass,class<AnimalPawn>,,{},46,47,False,,"
+var class<AnimalPawn>	MyAnimalClass;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bAllowedToRespawn,bool,,{},47,49,False,,"
+
+var bool bAllowedToRespawn;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,MPAmmoGiveCount,int,,{},49,52,False,,"		// Instead of having gameinfo decide across the board, dropped
+								// pickups need to never respawn.
+
+var(Pickup) int MPAmmoGiveCount;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bTossedOut,bool,,{},52,56,False,,"// How much ammo this thing gives the weapon when you pick it up
+								// but only for multiplayer games. Normal AmmoGiveCount is only for
+								// single player games.
+
+var bool bTossedOut;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,ShortSleeveType,class<Inventory>,,{},56,58,False,,"			// Because we sever the Inventory link in the pickup to make level transitions
+								// work in SP we need to set this variable independently when it's tossed out
+var class<Inventory> ShortSleeveType;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bNoBotPickup,bool,,{},58,62,False,,"// If, in MP game, you need a short sleeve mesh, make the seperate weapon because
+								// changing the mesh on the weapon in PostNetBeginPlay doesn't work (the mesh
+								// remains the same. So we use a different (though inheriting) class to do it.
+
+var bool bNoBotPickup;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,DropperController,Controller,,{},62,65,False,,"			// If true, we don't want the bot/morons to pick this up during MP play (things
+								// that they can't use well, like grenades, usually)
+
+var Controller DropperController;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,ZombieSearchFreq,float,,{},70,72,False,," // make sure it's a while and that people have had time to grab it (5 minutes)
+
+var(Zombie) float ZombieSearchFreq;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,ZombieCheckRad,float,,{},72,73,False,,"		// how often to look for zombies
+var float ZombieCheckRad;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,SaveReloadCount,byte,,{},80,83,False,,"
+
+// xPatch: Reload Support
+var byte SaveReloadCount;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bReloadableWeaponPickup,bool,,{},83,84,False,,"			// Keep reload count after you dropped reloadable guns
+var bool bReloadableWeaponPickup;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bAmmoDropped,bool,,{},84,85,False,,"	// Player will get full ReloadCount and 0 AmmoInv if this is true.
+var bool bAmmoDropped, bAmmoDroppedNPC;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,bAmmoDroppedNPC,bool,,{},84,85,False,,"	// Player will get full ReloadCount and 0 AmmoInv if this is true.
+var bool bAmmoDropped, bAmmoDroppedNPC;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,GroupFullMessage,string,localized,{},85,86,False,,"
+var localized string GroupFullMessage, GroupFullMessage2A, GroupFullMessage2B, MeleeModeMessage;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,GroupFullMessage2A,string,localized,{},85,86,False,,"
+var localized string GroupFullMessage, GroupFullMessage2A, GroupFullMessage2B, MeleeModeMessage;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,GroupFullMessage2B,string,localized,{},85,86,False,,"
+var localized string GroupFullMessage, GroupFullMessage2A, GroupFullMessage2B, MeleeModeMessage;"
+101,P2WeaponPickup,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponPickup.uc,MeleeModeMessage,string,localized,{},85,86,False,,"
+var localized string GroupFullMessage, GroupFullMessage2A, GroupFullMessage2B, MeleeModeMessage;"
+103,P2WeaponStreaming,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponStreaming.uc,soundStart,Sound,,{},14,21,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var Sound soundStart;"
+103,P2WeaponStreaming,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponStreaming.uc,soundLoop1,Sound,,{},21,22,False,,"
+var Sound soundLoop1;"
+103,P2WeaponStreaming,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponStreaming.uc,soundLoop2,Sound,,{},22,23,False,,"
+var Sound soundLoop2;"
+103,P2WeaponStreaming,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponStreaming.uc,soundEnd,Sound,,{},23,24,False,,"
+var Sound soundEnd;"
+103,P2WeaponStreaming,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponStreaming.uc,bRegainAmmo,bool,,{},24,25,False,,"
+var bool bRegainAmmo;"
+103,P2WeaponStreaming,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponStreaming.uc,AmmoRemainder,float,,{},25,26,False,,"		// Dynamically regains ammo based on time, when not shooting
+var float AmmoRemainder;"
+103,P2WeaponStreaming,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponStreaming.uc,AmmoUseRate,float,,{},26,28,False,,"	// float remainder for when the ammo is reduced in the tick
+
+var float AmmoUseRate;"
+103,P2WeaponStreaming,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponStreaming.uc,AmmoGainRate,float,,{},28,29,False,,"			// how fast the remainder is used up when firing
+var float AmmoGainRate;"
+103,P2WeaponStreaming,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponStreaming.uc,bDelayedStartSound,bool,,{},29,31,False,,"			// how fast the remainder is regained when not firing
+
+var bool bDelayedStartSound;"
+103,P2WeaponStreaming,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponStreaming.uc,WeaponSpeedPrep,float,,{},31,35,False,,"	// If false, play the start sound in the StartStream state,
+								// if not, wait and play it at the start of the Streaming state,
+								// then switch over to the normal looping sound
+
+var float WeaponSpeedPrep, WeaponSpeedEnd;"
+103,P2WeaponStreaming,STP,ref/v1407-stp/Postal2Game/Classes/P2WeaponStreaming.uc,WeaponSpeedEnd,float,,{},31,35,False,,"	// If false, play the start sound in the StartStream state,
+								// if not, wait and play it at the start of the Streaming state,
+								// then switch over to the normal looping sound
+
+var float WeaponSpeedPrep, WeaponSpeedEnd;"
+103,P2WeaponStreaming,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponStreaming.uc,soundStart,Sound,,{},15,22,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var Sound soundStart;"
+103,P2WeaponStreaming,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponStreaming.uc,soundLoop1,Sound,,{},22,23,False,,"
+var Sound soundLoop1;"
+103,P2WeaponStreaming,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponStreaming.uc,soundLoop2,Sound,,{},23,24,False,,"
+var Sound soundLoop2;"
+103,P2WeaponStreaming,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponStreaming.uc,soundEnd,Sound,,{},24,25,False,,"
+var Sound soundEnd;"
+103,P2WeaponStreaming,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponStreaming.uc,bRegainAmmo,bool,,{},25,26,False,,"
+var bool bRegainAmmo;"
+103,P2WeaponStreaming,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponStreaming.uc,AmmoRemainder,float,,{},26,27,False,,"		// Dynamically regains ammo based on time, when not shooting
+var float AmmoRemainder;"
+103,P2WeaponStreaming,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponStreaming.uc,AmmoUseRate,float,,{},27,29,False,,"	// float remainder for when the ammo is reduced in the tick
+
+var float AmmoUseRate;"
+103,P2WeaponStreaming,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponStreaming.uc,AmmoGainRate,float,,{},29,30,False,,"			// how fast the remainder is used up when firing
+var float AmmoGainRate;"
+103,P2WeaponStreaming,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponStreaming.uc,bDelayedStartSound,bool,,{},30,32,False,,"			// how fast the remainder is regained when not firing
+
+var bool bDelayedStartSound;"
+103,P2WeaponStreaming,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponStreaming.uc,WeaponSpeedPrep,float,,{},32,36,False,,"	// If false, play the start sound in the StartStream state,
+								// if not, wait and play it at the start of the Streaming state,
+								// then switch over to the normal looping sound
+
+var float WeaponSpeedPrep, WeaponSpeedEnd;"
+103,P2WeaponStreaming,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/P2WeaponStreaming.uc,WeaponSpeedEnd,float,,{},32,36,False,,"	// If false, play the start sound in the StartStream state,
+								// if not, wait and play it at the start of the Streaming state,
+								// then switch over to the normal looping sound
+
+var float WeaponSpeedPrep, WeaponSpeedEnd;"
+109,PeoplePart,STP,ref/v1407-stp/Postal2Game/Classes/PeoplePart.uc,SpinStartRate,float,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var float SpinStartRate;"
+109,PeoplePart,STP,ref/v1407-stp/Postal2Game/Classes/PeoplePart.uc,MyPartFire,FireEmitter,,{},13,14,False,,"
+var FireEmitter MyPartFire;"
+109,PeoplePart,STP,ref/v1407-stp/Postal2Game/Classes/PeoplePart.uc,MyPartChem,P2Emitter,,{},14,15,False,,"
+var P2Emitter	MyPartChem;"
+109,PeoplePart,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PeoplePart.uc,bStopsRifle,bool,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var() bool bStopsRifle;"
+109,PeoplePart,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PeoplePart.uc,SpinStartRate,float,,{},13,14,False,,"			// True if this should halt a rifle shot (still take damage)
+var float SpinStartRate;"
+109,PeoplePart,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PeoplePart.uc,MyPartFire,FireEmitter,,{},14,15,False,,"
+var FireEmitter MyPartFire;"
+109,PeoplePart,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PeoplePart.uc,MyPartChem,P2Emitter,,{},15,16,False,,"
+var P2Emitter	MyPartChem;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,MyPawn,P2MoCapPawn,,{},7,15,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// User set vars
+
+// Internal vars
+var P2MoCapPawn	MyPawn;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,OldAttacker,FPSPawn,,{},15,16,False,,"		// P2Pawn version of Pawn inside Controller.
+var	FPSPawn	OldAttacker;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,PlayerAttackedMe,FPSPawn,,{},16,17,False,,"	// Remember who last hurt you, even though you may be thinking
+var FPSPawn	PlayerAttackedMe;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,OldPlayerPos,vector,,{},17,19,False,,"// If the player attacked me, mark it in SetAttacker. Then look at this
+							// again, so we can go hunt him down, when we're done with our old attacker
+var vector  OldPlayerPos;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,PlayerAttackTime,float,,{},19,22,False,,"	// This corresponds to the last place we saw the player *before* we attacked
+							// someone else. So if we're using PlayerAttackedMe to reassign the player
+							// as our attacker, then we should use this.
+var float   PlayerAttackTime;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,AttackerLastTime,float,,{},22,24,False,,"// Last time we dealt with the player. Forget about attacking him if it's
+							// been too long (unless you see him again when you're done attacking)
+var float   AttackerLastTime;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,LastAttackerPos,vector,,{},24,26,False,," // Level time when our data was last updatted on our current attacker. Used
+							// for detecting him, if it's really close to the time we lost him.
+var vector	LastAttackerPos;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,LastAttackerDir,vector,,{},26,27,False,,"// Last place we thought the attacker was
+var vector  LastAttackerDir;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,InterestPawn2,FPSPawn,,{},27,29,False,,"// Last direction he was seen moving/point
+//var vector	MyOldPos;		// Last position for me (usually used with navigation)
+var FPSPawn  InterestPawn2;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,InterestVect,vector,,{},29,30,False,,"	// Same as InterestPawn
+var vector  InterestVect;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,InterestVect2,vector,,{},30,31,False,,"	// Junk vector used to say your interesting in this point or direction
+var vector  InterestVect2;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,InterestInventoryClass,class<Inventory>,,{},31,32,False,,"	// same as above
+var class<Inventory> InterestInventoryClass;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,UseReactivity,float,,{},32,37,False,,"	// class we're interested in, like money
+							// It's the inventory item we switch to when the dude shows up IF we're a
+							// cashier. Most people don't use this.
+//var bool	bFoundHideSpot;	// At my hide point
+//var bool	bFoundFleeSpot;	// At my hide point
+var float	UseReactivity;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,UsePatience,float,,{},37,38,False,,"	// Used all the time, this changes based on how scared you are.
+var float	UsePatience;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,bSaidGetDown,bool,,{},38,39,False,,"	// How patient we currently are
+var bool	bSaidGetDown;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,IgnoreBody,FPSPawn,,{},39,40,False,,"	// Already said this once
+var FPSPawn IgnoreBody;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,ToldGetDownCount,byte,,{},40,41,False,,"		// This is the pawn to ignore because we've already messed with it enough
+var byte	ToldGetDownCount;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,DonatedBotherCount,int,,{},41,42,False,,"	// How many times I've been told to get down and didn't (it wasn't real)
+var int		DonatedBotherCount;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,BeggedCount,byte,,{},42,46,False,,"	// -1 means you've donated money, otherwise it's the number of times you've
+							// been bothered to donate money. 
+//var vector  PossibleSafePoint;	// We've recently determined this could be a safe point to hide at
+							// but could easily have been invalidated.
+var byte	BeggedCount;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,ScreamState,byte,,{},46,48,False,,"	// How many times you've begged for your life, gotten up and run
+							// and begged again.
+var byte	ScreamState;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,bPanicked,bool,,{},48,49,False,,"	// If you've screamed in this state yet
+var bool	bPanicked;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,QLineStatus,"enumEQLineStatus{EQ_Nothing,EQ_Cutting,EQ_HoldingItUp}",,{},49,55,False,,"		// If you've panicked once or not
+var enum EQLineStatus
+{
+	EQ_Nothing,
+	EQ_Cutting,				// We're trying to cut in line
+	EQ_HoldingItUp			// We're idling or something stupid
+} QLineStatus;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,SayTime,float,,{},55,56,False,,"				// What we're doing in line (cutting, holding it up)
+var float	SayTime;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,CheckDoor,DoorBufferPoint,,{},56,57,False,,"		// how long you need to say something for (maybe sleep during this time)
+var DoorBufferPoint CheckDoor;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,BackToHandsFreq,float,,{},57,58,False,,"	// door buffer i'm currently waiting on
+var float	BackToHandsFreq;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,SwitchWeaponFreq,float,,{},58,60,False,,"// In their thinking state, how likely this guy will switch back
+							// to his hands, if he has a weapon out.
+var float	SwitchWeaponFreq;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,SafePointStatus,byte,,{},60,62,False,,"// Frequency with which you pull out your weapon when something crazy happens
+							// but you're not directly involved.
+var byte	SafePointStatus;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,SafePoint,vector,,{},62,65,False,,"// Used only in ShootAtAttacker, 0 is and invalid point, 1 means a safe point has been determined,
+							// and as far as we can tell, the attacker is still around the area that he was before.
+							// 2 supports crouching and more.. see SAFE_POINT consts below
+var vector  SafePoint;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,PlayerSightReaction,FPSPawn.EPawnInitialState,,{},65,66,False,,"		// Spot we last determined in combat that was safe from view of our attacker.
+var FPSPawn.EPawnInitialState PlayerSightReaction;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,DeadBodyMarkerHere,class<TimedMarker>,,{},66,68,False,,"	// Type of reaction the player inspires in NPCs when they see him.
+							// InterestVolume controls this.
+var class<TimedMarker> DeadBodyMarkerHere;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,bNewAttacker,bool,,{},68,69,False,,"
+var bool	bNewAttacker;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,DistanceRun,float,,{},69,70,False,,"	// If this is a new enemy, we may do special things when fighting him
+var float   DistanceRun;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,RunStartPoint,vector,,{},70,74,False,,"	// Distance we've run. Gets calculated through RunToTarget.
+							// Cumulative distance, gets added to more and more by runtotarget, till they 
+							// reset it through resting or through thinking. This is not perfectly
+							// accurate--it's usually less than the actual distance covered.
+var vector  RunStartPoint;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,WorkFloat,float,,{},74,76,False,,"	// Point in space where we started running. Could be used as a loose 'old position'
+							// variable but generally only updatted in RunToTarget to calc DistanceRun.
+var float	WorkFloat;"
+110,PersonController,STP,ref/v1407-stp/Postal2Game/Classes/PersonController.uc,bHiToCop,bool,,{},76,78,False,,"		// Generic float used for most anything in a state. ShootAtAttacker needs lots
+							// of these.
+var bool	bHiToCop;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,MyPawn,P2MoCapPawn,,{},11,19,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// User set vars
+
+// Internal vars
+var P2MoCapPawn	MyPawn;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,OldAttacker,FPSPawn,,{},19,20,False,,"		// P2Pawn version of Pawn inside Controller.
+var	FPSPawn	OldAttacker;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,PlayerAttackedMe,FPSPawn,,{},20,21,False,,"	// Remember who last hurt you, even though you may be thinking
+var FPSPawn	PlayerAttackedMe;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,OldPlayerPos,vector,,{},21,23,False,,"// If the player attacked me, mark it in SetAttacker. Then look at this
+							// again, so we can go hunt him down, when we're done with our old attacker
+var vector  OldPlayerPos;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,PlayerAttackTime,float,,{},23,26,False,,"	// This corresponds to the last place we saw the player *before* we attacked
+							// someone else. So if we're using PlayerAttackedMe to reassign the player
+							// as our attacker, then we should use this.
+var float   PlayerAttackTime;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,AttackerLastTime,float,,{},26,28,False,,"// Last time we dealt with the player. Forget about attacking him if it's
+							// been too long (unless you see him again when you're done attacking)
+var float   AttackerLastTime;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,LastAttackerPos,vector,,{},28,30,False,," // Level time when our data was last updatted on our current attacker. Used
+							// for detecting him, if it's really close to the time we lost him.
+var vector	LastAttackerPos;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,LastAttackerDir,vector,,{},30,31,False,,"// Last place we thought the attacker was
+var vector  LastAttackerDir;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,InterestPawn2,FPSPawn,,{},31,33,False,,"// Last direction he was seen moving/point
+//var vector	MyOldPos;		// Last position for me (usually used with navigation)
+var FPSPawn  InterestPawn2;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,InterestVect,vector,,{},33,34,False,,"	// Same as InterestPawn
+var vector  InterestVect;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,InterestVect2,vector,,{},34,35,False,,"	// Junk vector used to say your interesting in this point or direction
+var vector  InterestVect2;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,InterestInventoryClass,class<Inventory>,,{},35,36,False,,"	// same as above
+var class<Inventory> InterestInventoryClass;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,UseReactivity,float,,{},36,41,False,,"	// class we're interested in, like money
+							// It's the inventory item we switch to when the dude shows up IF we're a
+							// cashier. Most people don't use this.
+//var bool	bFoundHideSpot;	// At my hide point
+//var bool	bFoundFleeSpot;	// At my hide point
+var float	UseReactivity;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,UsePatience,float,,{},41,42,False,,"	// Used all the time, this changes based on how scared you are.
+var float	UsePatience;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,bSaidGetDown,bool,,{},42,43,False,,"	// How patient we currently are
+var bool	bSaidGetDown;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,IgnoreBody,FPSPawn,,{},43,44,False,,"	// Already said this once
+var FPSPawn IgnoreBody;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,ToldGetDownCount,byte,,{},44,45,False,,"		// This is the pawn to ignore because we've already messed with it enough
+var byte	ToldGetDownCount;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,ToldFuckYouCount,byte,,{},45,46,False,,"	// How many times I've been told to get down and didn't (it wasn't real)
+var byte	ToldFuckYouCount;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,DonatedBotherCount,int,,{},46,47,False,,"	// Number of times we've been told to fuck off by the player
+var int		DonatedBotherCount;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,PhotoBothered,int,,{},47,49,False,,"	// -1 means you've donated money, otherwise it's the number of times you've
+							// been bothered to donate money. 
+var int		PhotoBothered;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,BeggedCount,byte,,{},49,52,False,,"	// 1 if bothered by the champ photo already							
+//var vector  PossibleSafePoint;	// We've recently determined this could be a safe point to hide at
+							// but could easily have been invalidated.
+var byte	BeggedCount;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,ScreamState,byte,,{},52,54,False,,"	// How many times you've begged for your life, gotten up and run
+							// and begged again.
+var byte	ScreamState;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,bPanicked,bool,,{},54,55,False,,"	// If you've screamed in this state yet
+var bool	bPanicked;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,QLineStatus,"enumEQLineStatus{EQ_Nothing,EQ_Cutting,EQ_HoldingItUp}",,{},55,61,False,,"		// If you've panicked once or not
+var enum EQLineStatus
+{
+	EQ_Nothing,
+	EQ_Cutting,				// We're trying to cut in line
+	EQ_HoldingItUp			// We're idling or something stupid
+} QLineStatus;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,SayTime,float,,{},61,62,False,,"				// What we're doing in line (cutting, holding it up)
+var float	SayTime;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,CheckDoor,DoorBufferPoint,,{},62,63,False,,"		// how long you need to say something for (maybe sleep during this time)
+var DoorBufferPoint CheckDoor;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,BackToHandsFreq,float,,{},63,64,False,,"	// door buffer i'm currently waiting on
+var float	BackToHandsFreq;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,SwitchWeaponFreq,float,,{},64,66,False,,"// In their thinking state, how likely this guy will switch back
+							// to his hands, if he has a weapon out.
+var float	SwitchWeaponFreq;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,SafePointStatus,byte,,{},66,68,False,,"// Frequency with which you pull out your weapon when something crazy happens
+							// but you're not directly involved.
+var byte	SafePointStatus;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,SafePoint,vector,,{},68,71,False,,"// Used only in ShootAtAttacker, 0 is and invalid point, 1 means a safe point has been determined,
+							// and as far as we can tell, the attacker is still around the area that he was before.
+							// 2 supports crouching and more.. see SAFE_POINT consts below
+var vector  SafePoint;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,PlayerSightReaction,FPSPawn.EPawnInitialState,,{},71,72,False,,"		// Spot we last determined in combat that was safe from view of our attacker.
+var FPSPawn.EPawnInitialState PlayerSightReaction;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,DeadBodyMarkerHere,class<TimedMarker>,,{},72,74,False,,"	// Type of reaction the player inspires in NPCs when they see him.
+							// InterestVolume controls this.
+var class<TimedMarker> DeadBodyMarkerHere;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,bNewAttacker,bool,,{},74,75,False,,"
+var bool	bNewAttacker;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,DistanceRun,float,,{},75,76,False,,"	// If this is a new enemy, we may do special things when fighting him
+var float   DistanceRun;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,RunStartPoint,vector,,{},76,80,False,,"	// Distance we've run. Gets calculated through RunToTarget.
+							// Cumulative distance, gets added to more and more by runtotarget, till they
+							// reset it through resting or through thinking. This is not perfectly
+							// accurate--it's usually less than the actual distance covered.
+var vector  RunStartPoint;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,WorkFloat,float,,{},80,82,False,,"	// Point in space where we started running. Could be used as a loose 'old position'
+							// variable but generally only updatted in RunToTarget to calc DistanceRun.
+var float	WorkFloat;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,bHiToCop,bool,,{},82,84,False,,"		// Generic float used for most anything in a state. ShootAtAttacker needs lots
+							// of these.
+var bool	bHiToCop;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,bRefusedToDonate,bool,,{},84,89,False,,"		// Already talked to cop if true
+
+//var localized string GameHint;	// Usually simply an inventory item hint
+// Kamek 5-1 - save if we refuse to donate to someone
+// and if they kill us later, reward them!
+var bool bRefusedToDonate;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,MeleeBlocking,int,,{},89,90,False,,"
+var int MeleeBlocking;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,bRKellyTest,bool,,{},90,93,False,,"		// how many melee/projectile hits you need to block
+
+// Test for R. Kelly achievement
+var bool bRKellyTest;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,ClappingSound,sound,,{},93,95,False,,"
+
+var sound ClappingSound;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,ValentineVaseClass,class<Inventory>,,{},95,98,False,,"
+
+// Valentines Day flag
+var class<Inventory> ValentineVaseClass;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,KnockedOutTime,float,,{},98,101,False,,"	// Defined in subclasses where we have access to Inventory
+
+// Knock out stuff
+var float KnockedOutTime;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,CCurrentAction,int,,{},102,105,False,,"	// FIXME Increase after testing
+
+// custom anim vars
+var int CCurrentAction;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,CCurrentLoopCount,int,,{},105,106,False,,"					// Current custom action
+var int CCurrentLoopCount;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,CTotalLoopCount,int,,{},106,107,False,,"				// Current custom action loop count
+var int CTotalLoopCount;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,bCPreTrigger,bool,,{},107,108,False,,"				// Number of times we've looped the entire thing
+var bool bCPreTrigger, bCPostTrigger;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,bCPostTrigger,bool,,{},107,108,False,,"				// Number of times we've looped the entire thing
+var bool bCPreTrigger, bCPostTrigger;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,FlashbangStartTime,float,,{},108,110,False,,"	// Pre/post trigger
+
+var float FlashbangStartTime;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,LookZombieClass,class<Actor>,,{},110,112,False,,"
+
+var class<Actor> LookZombieClass;"
+110,PersonController,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PersonController.uc,InterestPointsVisited,Array<InterestPoint>,,{},112,114,False,,"	// zombies to look for
+
+var Array<InterestPoint> InterestPointsVisited;"
+111,PickScreen,STP,ref/v1407-stp/Postal2Game/Classes/PickScreen.uc,Cursor,Texture,,{},11,18,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var() Texture Cursor;"
+111,PickScreen,STP,ref/v1407-stp/Postal2Game/Classes/PickScreen.uc,PickedEvilSound,Sound,,{},18,19,False,,"
+var() Sound PickedEvilSound;"
+111,PickScreen,STP,ref/v1407-stp/Postal2Game/Classes/PickScreen.uc,PickedGoodSound,Sound,,{},19,20,False,,"
+var() Sound PickedGoodSound;"
+111,PickScreen,STP,ref/v1407-stp/Postal2Game/Classes/PickScreen.uc,PrePickDelay,float,,{},20,21,False,,"
+var() float PrePickDelay;"
+111,PickScreen,STP,ref/v1407-stp/Postal2Game/Classes/PickScreen.uc,FadeOutAllTime,float,,{},21,22,False,,"
+var() float FadeOutAllTime;"
+111,PickScreen,STP,ref/v1407-stp/Postal2Game/Classes/PickScreen.uc,bEndAfterActualTravel,bool,,{},22,24,False,,"
+
+var bool bEndAfterActualTravel;"
+111,PickScreen,STP,ref/v1407-stp/Postal2Game/Classes/PickScreen.uc,bOnLeft,bool,,{},24,26,False,,"
+
+var bool bOnLeft;"
+111,PickScreen,STP,ref/v1407-stp/Postal2Game/Classes/PickScreen.uc,bOnRight,bool,,{},26,27,False,,"
+var bool bOnRight;"
+111,PickScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PickScreen.uc,Cursor,Texture,,{},11,18,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var() Texture Cursor;"
+111,PickScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PickScreen.uc,PickedEvilSound,Sound,,{},18,19,False,,"
+var() Sound PickedEvilSound;"
+111,PickScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PickScreen.uc,PickedGoodSound,Sound,,{},19,20,False,,"
+var() Sound PickedGoodSound;"
+111,PickScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PickScreen.uc,PrePickDelay,float,,{},20,21,False,,"
+var() float PrePickDelay;"
+111,PickScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PickScreen.uc,FadeOutAllTime,float,,{},21,22,False,,"
+var() float FadeOutAllTime;"
+111,PickScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PickScreen.uc,bEndAfterActualTravel,bool,,{},22,24,False,,"
+
+var bool bEndAfterActualTravel;"
+111,PickScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PickScreen.uc,bOnLeft,bool,,{},24,26,False,,"
+
+var bool bOnLeft;"
+111,PickScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PickScreen.uc,bOnRight,bool,,{},26,27,False,,"
+var bool bOnRight;"
+113,PickupTravelInv,STP,ref/v1407-stp/Postal2Game/Classes/PickupTravelInv.uc,info,array<FPSGameState.RecordedPickupInfo>,travel,{},9,18,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars and consts
+///////////////////////////////////////////////////////////////////////////////
+// To just slightly limit the number of inventory items sent with this, each inventory of this
+// type can actually count up a certain number of these pickups and record them in an array.
+// This can't be too long though, because travel only supports a certain amount of data
+// per variables (arrays included)
+var travel array<FPSGameState.RecordedPickupInfo> info;"
+113,PickupTravelInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PickupTravelInv.uc,info,array<FPSGameState.RecordedPickupInfo>,travel,{},9,18,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars and consts
+///////////////////////////////////////////////////////////////////////////////
+// To just slightly limit the number of inventory items sent with this, each inventory of this
+// type can actually count up a certain number of these pickups and record them in an array.
+// This can't be too long though, because travel only supports a certain amount of data
+// per variables (arrays included)
+var travel array<FPSGameState.RecordedPickupInfo> info;"
+115,PropAnimated,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PropAnimated.uc,AnimAction,CustomAnimAction,export editinline,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, structs, enums, whatever
+///////////////////////////////////////////////////////////////////////////////
+var() export editinline CustomAnimAction AnimAction;"
+115,PropAnimated,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PropAnimated.uc,ExtraAnims,array<MeshAnimation>,,{},13,14,False,,"	// List of animations to use
+var() array<MeshAnimation> ExtraAnims;"
+115,PropAnimated,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PropAnimated.uc,bDestroyOnCompletion,bool,,{},14,15,False,,"					// These animation sets will be linked and available to AnimActions in addition to the mesh's default animations.
+var() bool bDestroyOnCompletion;"
+115,PropAnimated,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PropAnimated.uc,TempAnimAction,CustomAnimAction,,{},15,17,False,,"						// Destroy this actor if we run out of animations to play
+
+var CustomAnimAction TempAnimAction;"
+115,PropAnimated,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PropAnimated.uc,CCurrentAction,int,,{},17,19,False,,"
+
+var int CCurrentAction, CTotalLoopCount, CCurrentLoopCount, CurrentFloat;"
+115,PropAnimated,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PropAnimated.uc,CTotalLoopCount,int,,{},17,19,False,,"
+
+var int CCurrentAction, CTotalLoopCount, CCurrentLoopCount, CurrentFloat;"
+115,PropAnimated,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PropAnimated.uc,CCurrentLoopCount,int,,{},17,19,False,,"
+
+var int CCurrentAction, CTotalLoopCount, CCurrentLoopCount, CurrentFloat;"
+115,PropAnimated,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PropAnimated.uc,CurrentFloat,int,,{},17,19,False,,"
+
+var int CCurrentAction, CTotalLoopCount, CCurrentLoopCount, CurrentFloat;"
+115,PropAnimated,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PropAnimated.uc,DesiredLoopCount,int,,{},19,20,False,,"
+var int DesiredLoopCount, DesiredGlobalLoopCount;"
+115,PropAnimated,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/PropAnimated.uc,DesiredGlobalLoopCount,int,,{},19,20,False,,"
+var int DesiredLoopCount, DesiredGlobalLoopCount;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,PawnTagList,array<Name>,export editinline,{},14,19,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var ()export editinline array<Name> PawnTagList;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,FirstLoopPointTag,Name,,{},19,20,False,,"	// List of tags of protestors who use this
+var ()Name	FirstLoopPointTag;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,MoveReductionPct,float,,{},20,21,False,,"		// Tag of first loop point in path
+var ()float MoveReductionPct;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,Songs,array<SoundStruct>,export editinline,{},26,27,False,,"
+var ()export editinline array<SoundStruct> Songs;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,bRandomizeSongOrder,bool,,{},27,28,False,,"	// different chants
+var ()bool	bRandomizeSongOrder;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,TimesToLoopEachSong,int,,{},28,29,False,,"	// Randomize the order in which you play your songs (default)
+var ()int	TimesToLoopEachSong;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,CurrentSongIndex,int,,{},29,30,False,,"	// Number of times to loop a song before you play another
+var int CurrentSongIndex;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,LoopNum,int,,{},30,31,False,,"			// index in Songs, the one we're currently playing
+var int LoopNum;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,SongPlayTime,int,,{},31,32,False,,"					// how many times we've played this song
+var int SongPlayTime;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,Music,String,,{},32,34,False,,"				// how long the song will last
+
+var () String Music;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,MusicFadeInTime,float,,{},34,35,False,,"				// use this to play music
+var () float MusicFadeInTime;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,MusicFadeOutTime,float,,{},35,36,False,,"		// time (in seconds) to fade in music
+var () float MusicFadeOutTime;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,MusicVolume,float,,{},36,37,False,,"		// time (in seconds) to fade out music
+var () float MusicVolume;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,MusicRadius,float,,{},37,38,False,,"			// volume for music
+var () float MusicRadius;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,MusicHandle,int,,{},38,39,False,,"			// radius for music
+var int MusicHandle;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,bMusicStartsOff,bool,,{},39,41,False,,"				// Handle to currently playing music
+
+var () bool	bMusicStartsOff;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,FirstPoint,LoopPoint,,{},41,44,False,,"		// Set to true, to have the music off, then trigger it on (just for
+									// marcher info)
+
+var LoopPoint FirstPoint;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,LoopPoints,array<LoopPoint>,,{},44,45,False,,"			// First point in loop
+var array<LoopPoint> LoopPoints;"
+117,ProtestorInfo,STP,ref/v1407-stp/Postal2Game/Classes/ProtestorInfo.uc,PawnList,array<FPSPawn>,,{},45,46,False,,"	// List of loop points that protestors follow
+var array<FPSPawn>	PawnList;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,PawnTagList,array<Name>,export editinline,{},14,19,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var ()export editinline array<Name> PawnTagList;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,FirstLoopPointTag,Name,,{},19,20,False,,"	// List of tags of protestors who use this
+var ()Name	FirstLoopPointTag;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,MoveReductionPct,float,,{},20,21,False,,"		// Tag of first loop point in path
+var ()float MoveReductionPct;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,Songs,array<SoundStruct>,export editinline,{},26,27,False,,"
+var ()export editinline array<SoundStruct> Songs;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,bRandomizeSongOrder,bool,,{},27,28,False,,"	// different chants
+var ()bool	bRandomizeSongOrder;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,TimesToLoopEachSong,int,,{},28,29,False,,"	// Randomize the order in which you play your songs (default)
+var ()int	TimesToLoopEachSong;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,CurrentSongIndex,int,,{},29,30,False,,"	// Number of times to loop a song before you play another
+var int CurrentSongIndex;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,LoopNum,int,,{},30,31,False,,"			// index in Songs, the one we're currently playing
+var int LoopNum;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,SongPlayTime,int,,{},31,32,False,,"					// how many times we've played this song
+var int SongPlayTime;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,Music,String,,{},32,34,False,,"				// how long the song will last
+
+var () String Music;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,MusicFadeInTime,float,,{},34,35,False,,"				// use this to play music
+var () float MusicFadeInTime;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,MusicFadeOutTime,float,,{},35,36,False,,"		// time (in seconds) to fade in music
+var () float MusicFadeOutTime;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,MusicVolume,float,,{},36,37,False,,"		// time (in seconds) to fade out music
+var () float MusicVolume;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,MusicRadius,float,,{},37,38,False,,"			// volume for music
+var () float MusicRadius;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,MusicHandle,int,,{},38,39,False,,"			// radius for music
+var int MusicHandle;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,bMusicStartsOff,bool,,{},39,41,False,,"				// Handle to currently playing music
+
+var () bool	bMusicStartsOff;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,FirstPoint,LoopPoint,,{},41,44,False,,"		// Set to true, to have the music off, then trigger it on (just for
+									// marcher info)
+
+var LoopPoint FirstPoint;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,LoopPoints,array<LoopPoint>,,{},44,45,False,,"			// First point in loop
+var array<LoopPoint> LoopPoints;"
+117,ProtestorInfo,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ProtestorInfo.uc,PawnList,array<FPSPawn>,,{},45,46,False,,"	// List of loop points that protestors follow
+var array<FPSPawn>	PawnList;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,EndTag,Name,,{},5,11,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+// External variables
+var ()Name	EndTag;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,UpdateTime,float,,{},11,12,False,,"		// Tag for key point that marks the end of the queue
+var ()float	UpdateTime;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,DistToActive,float,,{},12,13,False,,"	// How quickly the line moves--how often you update the line
+var ()float DistToActive;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,CutterFrequency,float,,{},13,15,False,,"// How close the player needs to be before I become active--if I wasn't already
+						// active
+var ()float CutterFrequency;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,EndMarker,QPathPoint,,{},15,21,False,,"// 0 to 1 for how often people try to just go straight to the front
+							// of the line
+
+//var ()Name	SenderTag;	// Tag for actor that sent us the pawn in the first place.
+
+// Internal variables
+var QPathPoint	EndMarker;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,LastInLine,Actor,,{},21,25,False,,"	// Actor for EndTag.
+//var Actor		SenderActor;// Actor that sent us the pawn in the first place. If this is
+							// not None, then it means we require things sent to us 
+							// from this link. Otherwise
+var Actor		LastInLine;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,StartLoc,vector,,{},25,27,False,,"	// The last actor currently, validly in line.
+
+var vector		StartLoc;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,EndLoc,vector,,{},27,28,False,,"	// Nearest to cashier. Includes fuzz distance from marker radii
+var vector		EndLoc;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,LineDirection,vector,,{},28,29,False,,"		// Farthest from cashier. Includes fuzz distance from marker radii
+var vector		LineDirection;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,UseExtent,vector,,{},29,30,False,,"	// direction from start loc to end loc
+var vector		UseExtent;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,CounterFront,vector,,{},30,31,False,,"// Size inside with you consider people in this line
+var vector		CounterFront;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,CurrentOperatorI,int,,{},31,33,False,,"	// Front part of counter--as close as the customer can stand
+//var	array<CashierController> MyOperators; // People who use me (supports delivery to multiple lines)
+var int			CurrentOperatorI;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,UsingMeAsStand,int,,{},33,34,False,," // Index into MyOperators for the one I'm to use now.
+var int			UsingMeAsStand;"
+119,QPoint,STP,ref/v1407-stp/Postal2Game/Classes/QPoint.uc,MyPlayer,PlayerController,,{},34,35,False,,"	// Index to the operator using me as a stand point
+var PlayerController MyPlayer;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,EndTag,Name,,{},5,11,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+// External variables
+var ()Name	EndTag;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,UpdateTime,float,,{},11,12,False,,"		// Tag for key point that marks the end of the queue
+var ()float	UpdateTime;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,DistToActive,float,,{},12,13,False,,"	// How quickly the line moves--how often you update the line
+var ()float DistToActive;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,CutterFrequency,float,,{},13,15,False,,"// How close the player needs to be before I become active--if I wasn't already
+						// active
+var ()float CutterFrequency;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,EndMarker,QPathPoint,,{},15,21,False,,"// 0 to 1 for how often people try to just go straight to the front
+							// of the line
+
+//var ()Name	SenderTag;	// Tag for actor that sent us the pawn in the first place.
+
+// Internal variables
+var QPathPoint	EndMarker;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,LastInLine,Actor,,{},21,25,False,,"	// Actor for EndTag.
+//var Actor		SenderActor;// Actor that sent us the pawn in the first place. If this is
+							// not None, then it means we require things sent to us 
+							// from this link. Otherwise
+var Actor		LastInLine;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,StartLoc,vector,,{},25,27,False,,"	// The last actor currently, validly in line.
+
+var vector		StartLoc;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,EndLoc,vector,,{},27,28,False,,"	// Nearest to cashier. Includes fuzz distance from marker radii
+var vector		EndLoc;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,LineDirection,vector,,{},28,29,False,,"		// Farthest from cashier. Includes fuzz distance from marker radii
+var vector		LineDirection;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,UseExtent,vector,,{},29,30,False,,"	// direction from start loc to end loc
+var vector		UseExtent;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,CounterFront,vector,,{},30,31,False,,"// Size inside with you consider people in this line
+var vector		CounterFront;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,CurrentOperatorI,int,,{},31,33,False,,"	// Front part of counter--as close as the customer can stand
+//var	array<CashierController> MyOperators; // People who use me (supports delivery to multiple lines)
+var int			CurrentOperatorI;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,UsingMeAsStand,int,,{},33,34,False,," // Index into MyOperators for the one I'm to use now.
+var int			UsingMeAsStand;"
+119,QPoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/QPoint.uc,MyPlayer,PlayerController,,{},34,35,False,,"	// Index to the operator using me as a stand point
+var PlayerController MyPlayer;"
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenWeapons,array<StolenWeapon>,travel,{},21,23,False,,"
+
+var travel array<StolenWeapon> StolenWeapons;"
+120,RobbedInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc,StolenPowerups,array<StolenPowerup>,travel,{},23,24,False,,"	// Array of stolen weapons.
+var travel array<StolenPowerup> StolenPowerups;"
+122,ShortCircuitScanner,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ShortCircuitScanner.uc,ThreatPawn,Pawn,,{},11,14,False,,"
+
+/** Misc objects and values */
+var Pawn ThreatPawn;"
+122,ShortCircuitScanner,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ShortCircuitScanner.uc,Marker,TimedMarker,,{},14,16,False,,"
+
+var TimedMarker Marker;"
+122,ShortCircuitScanner,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ShortCircuitScanner.uc,MarkerClass,class<TimedMarker>,,{},16,17,False,,"
+var class<TimedMarker> MarkerClass;"
+122,ShortCircuitScanner,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ShortCircuitScanner.uc,MarkerCreatorPawn,FPSPawn,,{},17,18,False,,"
+var FPSPawn MarkerCreatorPawn;"
+122,ShortCircuitScanner,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ShortCircuitScanner.uc,MarkerOriginActor,Actor,,{},18,19,False,,"
+var Actor MarkerOriginActor;"
+122,ShortCircuitScanner,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ShortCircuitScanner.uc,MarkerLocation,vector,,{},19,20,False,,"
+var vector MarkerLocation;"
+122,ShortCircuitScanner,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ShortCircuitScanner.uc,MinViolenceRank,int,,{},20,22,False,,"
+
+var int MinViolenceRank;"
+122,ShortCircuitScanner,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ShortCircuitScanner.uc,CheckRadius,float,,{},22,23,False,,"
+var float CheckRadius, CheckAngle;"
+122,ShortCircuitScanner,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ShortCircuitScanner.uc,CheckAngle,float,,{},22,23,False,,"
+var float CheckRadius, CheckAngle;"
+122,ShortCircuitScanner,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ShortCircuitScanner.uc,Pawn,Pawn,,{},23,25,False,,"
+
+var Pawn Pawn;"
+122,ShortCircuitScanner,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ShortCircuitScanner.uc,ScriptedController,ScriptedController,,{},25,26,False,,"
+var ScriptedController ScriptedController;"
+122,ShortCircuitScanner,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/ShortCircuitScanner.uc,PendingController,Controller,,{},26,27,False,,"
+var Controller PendingController;"
+123,SitAssist,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/SitAssist.uc,DisabledMeshes,array<Actor>,,{},9,14,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc.
+///////////////////////////////////////////////////////////////////////////////
+var array<Actor> DisabledMeshes;"
+123,SitAssist,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/SitAssist.uc,SitPawn,Pawn,,{},14,15,False,,"			// List of static meshes we ""disable""
+var Pawn SitPawn;"
+123,SitAssist,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/SitAssist.uc,CheckRadius,float,,{},15,16,False,,"							// Pawn that's sitting on our disabled mesh/meshes
+var float CheckRadius;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,PeopleKilled,string,localized,{},13,19,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string PeopleKilled;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,CopsKilled,string,localized,{},19,20,False,,"
+var localized string CopsKilled;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,PeopleRoasted,string,localized,{},20,21,False,,"		
+var localized string PeopleRoasted;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,ElephantsKilled,string,localized,{},21,22,False,,"
+var localized string ElephantsKilled;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,DogsKilled,string,localized,{},22,23,False,,"	
+var localized string DogsKilled;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,CatsKilled,string,localized,{},23,24,False,,"		
+var localized string CatsKilled;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,PistolHeadShot,string,localized,{},24,25,False,,"		
+var localized string PistolHeadShot;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,ShotgunHeadShot,string,localized,{},25,26,False,,"	
+var localized string ShotgunHeadShot;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,RifleHeadShot,string,localized,{},26,27,False,,"	
+var localized string RifleHeadShot;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,CatsUsed,string,localized,{},27,28,False,,"	
+var localized string CatsUsed;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,MoneySpent,string,localized,{},28,29,False,,"		
+var localized string MoneySpent;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,PeeTotal,string,localized,{},29,30,False,,"		
+var localized string PeeTotal;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,DoorsKicked,string,localized,{},30,31,False,,"		
+var localized string DoorsKicked;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,TimesArrested,string,localized,{},31,32,False,,"		
+var localized string TimesArrested;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,DressedAsCop,string,localized,{},32,33,False,,"	
+var localized string DressedAsCop;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,DogsTrained,string,localized,{},33,34,False,,"	
+var localized string DogsTrained;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,CopsLuredByDonuts,string,localized,{},34,35,False,,"		
+var localized string CopsLuredByDonuts;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,Ranking,string,localized,{},35,36,False,,"		
+var localized string Ranking;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,PlayerRank,string,,{},36,37,False,,"
+var string PlayerRank;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,StatNum,int,,{},37,39,False,,"
+
+var int StatNum;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,StatMax,int,,{},39,40,False,,"
+var int StatMax;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,URL,String,,{},40,42,False,,"				// This must include all the localized strings above
+
+var String URL;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,gamest,GameState,,{},42,44,False,,"
+
+var GameState gamest;"
+125,StatsScreen,STP,ref/v1407-stp/Postal2Game/Classes/StatsScreen.uc,CheatsNow,string,localized,{},44,46,False,,"
+
+var localized string CheatsNow;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,PeopleKilled,string,localized,{},13,19,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string PeopleKilled;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,CopsKilled,string,localized,{},19,20,False,,"
+var localized string CopsKilled;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,PeopleRoasted,string,localized,{},20,21,False,,"		
+var localized string PeopleRoasted;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,ElephantsKilled,string,localized,{},21,22,False,,"
+var localized string ElephantsKilled;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,DogsKilled,string,localized,{},22,23,False,,"	
+var localized string DogsKilled;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,CatsKilled,string,localized,{},23,24,False,,"		
+var localized string CatsKilled;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,PistolHeadShot,string,localized,{},24,25,False,,"		
+var localized string PistolHeadShot;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,ShotgunHeadShot,string,localized,{},25,26,False,,"	
+var localized string ShotgunHeadShot;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,RifleHeadShot,string,localized,{},26,27,False,,"	
+var localized string RifleHeadShot;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,CatsUsed,string,localized,{},27,28,False,,"	
+var localized string CatsUsed;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,MoneySpent,string,localized,{},28,29,False,,"		
+var localized string MoneySpent;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,PeeTotal,string,localized,{},29,30,False,,"		
+var localized string PeeTotal;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,LimbsHacked,string,localized,{},30,31,False,,"		
+var localized string LimbsHacked;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,HeadsLopped,string,localized,{},31,32,False,,"			// Any limb (no heads) cut off
+var localized string HeadsLopped;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,HeadsBattedOff,string,localized,{},32,33,False,,"			// Any heads cut off (not exploded)
+var localized string HeadsBattedOff;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,ChainsawKills,string,localized,{},33,34,False,,"		// Heads knocked off with Baseball Bat
+var localized string ChainsawKills;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,DoorsKicked,string,localized,{},34,35,False,,"			// Kills made with Chainsaw
+var localized string DoorsKicked;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,TimesArrested,string,localized,{},35,36,False,,"		
+var localized string TimesArrested;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,DressedAsCop,string,localized,{},36,37,False,,"	
+var localized string DressedAsCop;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,DogsTrained,string,localized,{},37,38,False,,"	
+var localized string DogsTrained;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,CopsLuredByDonuts,string,localized,{},38,39,False,,"		
+var localized string CopsLuredByDonuts;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,TimeElapsed,string,localized,{},39,40,False,,"		
+var localized string TimeElapsed;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,Difficulty,string,localized,{},40,41,False,,"
+var localized string Difficulty;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,Ranking,string,localized,{},41,42,False,,"
+var localized string Ranking;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,GameMode,string,localized,{},42,43,False,,"
+var localized string GameMode;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,ModsUsed,string,localized,{},43,44,False,,"
+var localized string ModsUsed;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,StartDay,string,localized,{},44,45,False,,"
+var localized string StartDay;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,BaliStabs,string,localized,{},45,46,False,,"					// xPatch: Day we started game on
+var localized string BaliStabs;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,CheatsUsed,string,localized,{},46,47,False,,"					
+var localized string CheatsUsed;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,PlayerRank,string,,{},47,49,False,,"
+
+var string PlayerRank;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,StatNum,int,,{},49,51,False,,"
+
+var int StatNum;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,StatMax,int,,{},51,52,False,,"
+var int StatMax;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,classicmode,string,,{},52,54,False,,"				// This must include all the localized strings above
+
+var string classicmode, dayname;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,dayname,string,,{},52,54,False,,"				// This must include all the localized strings above
+
+var string classicmode, dayname;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,URL,String,,{},54,56,False,,"	// xPatch: new stuff
+
+var String URL;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,gamest,GameState,,{},56,58,False,,"
+
+var GameState gamest;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,CheatsNow,string,localized,{},58,60,False,,"
+
+var localized string CheatsNow;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,YellowC,Color,,{},60,62,False,,"
+
+var Color	YellowC;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,GreenC,Color,,{},62,63,False,,"
+var Color	GreenC;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,PinkC,Color,,{},63,64,False,,"
+var Color	PinkC;"
+125,StatsScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StatsScreen.uc,bTest,bool,,{},71,73,False,,"
+
+var bool bTest;"
+126,StorePoint,STP,ref/v1407-stp/Postal2Game/Classes/StorePoint.uc,MaxLinkActors,int,,{},4,26,False,,"
+
+/*
+
+
+delete array ? 
+
+
+  force link specify tag
+  zoning?
+
+
+
+
+
+
+*/
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+// External variables
+
+var() int MaxLinkActors;"
+126,StorePoint,STP,ref/v1407-stp/Postal2Game/Classes/StorePoint.uc,MaxInterestActors,int,,{},26,27,False,,"
+var() int MaxInterestActors;"
+126,StorePoint,STP,ref/v1407-stp/Postal2Game/Classes/StorePoint.uc,LinkActorList,array<LinkActorInfo>,,{},35,37,False,,"
+
+var array<LinkActorInfo>	LinkActorList;"
+126,StorePoint,STP,ref/v1407-stp/Postal2Game/Classes/StorePoint.uc,InterestActorList,array<LinkActorInfo>,,{},37,38,False,,"	// List of possible walk actors all matching the LinkToTag
+var array<LinkActorInfo>	InterestActorList;"
+126,StorePoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StorePoint.uc,MaxLinkActors,int,,{},4,26,False,,"
+
+/*
+
+
+delete array ? 
+
+
+  force link specify tag
+  zoning?
+
+
+
+
+
+
+*/
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+// External variables
+
+var() int MaxLinkActors;"
+126,StorePoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StorePoint.uc,MaxInterestActors,int,,{},26,27,False,,"
+var() int MaxInterestActors;"
+126,StorePoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StorePoint.uc,LinkActorList,array<LinkActorInfo>,,{},35,37,False,,"
+
+var array<LinkActorInfo>	LinkActorList;"
+126,StorePoint,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/StorePoint.uc,InterestActorList,array<LinkActorInfo>,,{},37,38,False,,"	// List of possible walk actors all matching the LinkToTag
+var array<LinkActorInfo>	InterestActorList;"
+128,Telepad,STP,ref/v1407-stp/Postal2Game/Classes/Telepad.uc,TelemarketerTag,name,,{},18,25,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var(Teleporter) name TelemarketerTag;"
+128,Telepad,STP,ref/v1407-stp/Postal2Game/Classes/Telepad.uc,TravelRadius,float,,{},25,26,False,,"	// Tag of the telemarketer associated with me
+var(Teleporter) float TravelRadius;"
+128,Telepad,STP,ref/v1407-stp/Postal2Game/Classes/Telepad.uc,LinkpadTag,name,,{},26,27,False,,"		// All pawns within this radius will travel with the player
+var(Teleporter) name LinkpadTag;"
+128,Telepad,STP,ref/v1407-stp/Postal2Game/Classes/Telepad.uc,bRealLevelExit,bool,,{},27,28,False,,"		// Linkpad I connect to. 
+var(Teleporter) bool bRealLevelExit;"
+128,Telepad,STP,ref/v1407-stp/Postal2Game/Classes/Telepad.uc,TMarker,Telemarketer,,{},28,31,False,,"	// Teleporter for a true level exit (things that link
+										// to building interiors would have this false)
+
+var Telemarketer TMarker;"
+128,Telepad,STP,ref/v1407-stp/Postal2Game/Classes/Telepad.uc,MyLinkpad,Linkpad,,{},31,32,False,,"				// Telemarketer associated with me
+var Linkpad	MyLinkpad;"
+128,Telepad,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/Telepad.uc,TelemarketerTag,name,,{},18,25,False,,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var(Teleporter) name TelemarketerTag;"
+128,Telepad,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/Telepad.uc,TravelRadius,float,,{},25,26,False,,"	// Tag of the telemarketer associated with me
+var(Teleporter) float TravelRadius;"
+128,Telepad,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/Telepad.uc,LinkpadTag,name,,{},26,27,False,,"		// All pawns within this radius will travel with the player
+var(Teleporter) name LinkpadTag;"
+128,Telepad,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/Telepad.uc,bRealLevelExit,bool,,{},27,28,False,,"		// Linkpad I connect to. 
+var(Teleporter) bool bRealLevelExit;"
+128,Telepad,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/Telepad.uc,TMarker,Telemarketer,,{},28,31,False,,"	// Teleporter for a true level exit (things that link
+										// to building interiors would have this false)
+
+var Telemarketer TMarker;"
+128,Telepad,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/Telepad.uc,MyLinkpad,Linkpad,,{},31,32,False,,"				// Telemarketer associated with me
+var Linkpad	MyLinkpad;"
+129,TimedMarker,STP,ref/v1407-stp/Postal2Game/Classes/TimedMarker.uc,Priority,int,,{},6,12,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+
+var int		Priority;"
+129,TimedMarker,STP,ref/v1407-stp/Postal2Game/Classes/TimedMarker.uc,bCreatorIsAttacker,bool,,{},12,13,False,,"			// How important you are
+var bool	bCreatorIsAttacker;"
+129,TimedMarker,STP,ref/v1407-stp/Postal2Game/Classes/TimedMarker.uc,CreatorPawn,FPSPawn,,{},13,14,False,,"	// The creator actually did something violent if this is set
+var FPSPawn	CreatorPawn;"
+129,TimedMarker,STP,ref/v1407-stp/Postal2Game/Classes/TimedMarker.uc,OriginActor,Actor,,{},14,15,False,,"	// Pawn that made this thing
+var Actor	OriginActor;"
+129,TimedMarker,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/TimedMarker.uc,Priority,int,,{},6,12,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+
+var int		Priority;"
+129,TimedMarker,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/TimedMarker.uc,bCreatorIsAttacker,bool,,{},12,13,False,,"			// How important you are
+var bool	bCreatorIsAttacker;"
+129,TimedMarker,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/TimedMarker.uc,CreatorPawn,FPSPawn,,{},13,14,False,,"	// The creator actually did something violent if this is set
+var FPSPawn	CreatorPawn;"
+129,TimedMarker,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/TimedMarker.uc,OriginActor,Actor,,{},14,15,False,,"	// Pawn that made this thing
+var Actor	OriginActor;"
+130,TriggerTravelInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/TriggerTravelInv.uc,info,array<GameState.PersistentTriggerInfo>,travel,{},9,14,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars and consts
+///////////////////////////////////////////////////////////////////////////////
+var travel array<GameState.PersistentTriggerInfo> info;"
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,Holes,array<SHole>,editinline,{},22,23,False,,"
+var() editinline array<SHole> Holes;"
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,Punches,array<SPunch>,editinline,{},30,31,False,,"
+var() editinline array<SPunch> Punches;"
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,PunchCount,int,,{},31,32,False,,"
+var int PunchCount;"
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,CursorName,name,,{},32,34,False,,"
+
+var() name CursorName;"
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,Cursor,Texture,,{},34,35,False,,"
+var Texture Cursor;"
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,PunchSoundName,name,,{},35,37,False,,"
+
+var() name PunchSoundName;"
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,PunchSound,Sound,,{},37,38,False,,"
+var Sound PunchSound;"
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,bButtonPressed,bool,,{},38,40,False,,"
+
+var bool bButtonPressed;"
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,bPunchedBallot,bool,,{},40,41,False,,"
+var bool bPunchedBallot;"
+131,VoteScreen,STP,ref/v1407-stp/Postal2Game/Classes/VoteScreen.uc,bAllowNextPunch,bool,,{},41,42,False,,"
+var bool bAllowNextPunch;"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,Holes,array<SHole>,editinline,{},22,23,False,,"
+var() editinline array<SHole> Holes;"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,Punches,array<SPunch>,editinline,{},30,31,False,,"
+var() editinline array<SPunch> Punches;"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,PunchCount,int,,{},31,32,False,,"
+var int PunchCount;"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,CursorName,name,,{},32,34,False,,"
+
+var() name CursorName;"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,Cursor,texture,,{},34,35,False,,"
+var texture Cursor;"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,PunchSoundName,name,,{},35,37,False,,"
+
+var() name PunchSoundName;"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,PunchSound,Sound,,{},37,38,False,,"
+var Sound PunchSound;"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,bButtonPressed,bool,,{},38,40,False,,"
+
+var bool bButtonPressed;"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,bPunchedBallot,bool,,{},40,41,False,,"
+var bool bPunchedBallot;"
+131,VoteScreen,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/VoteScreen.uc,bAllowNextPunch,bool,,{},41,42,False,,"
+var bool bAllowNextPunch;"
+133,WindowTravelInv,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/WindowTravelInv.uc,info,array<GameState.PersistentWindowInfo>,travel,{},9,14,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars and consts
+///////////////////////////////////////////////////////////////////////////////
+var travel array<GameState.PersistentWindowInfo> info;"
+134,xCatSilencer,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xCatSilencer.uc,MyAnims,MeshAnimation,,{},6,8,False,,"
+ 
+var MeshAnimation MyAnims;"
+134,xCatSilencer,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xCatSilencer.uc,bInitialized,bool,,{},8,9,False,,"
+var bool bInitialized;"
+134,xCatSilencer,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xCatSilencer.uc,bStateControl,bool,,{},9,10,False,,"
+var() bool bStateControl;"
+134,xCatSilencer,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xCatSilencer.uc,IdleAnim,Name,,{},10,11,False,,"
+var() Name IdleAnim;"
+135,xMuzzleFlashEmitter,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xMuzzleFlashEmitter.uc,TickCount,int,,{},7,12,False,,"
+
+/////////////////////////////////////////////////////////////////
+// Vars
+/////////////////////////////////////////////////////////////////
+var int TickCount;"
+135,xMuzzleFlashEmitter,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xMuzzleFlashEmitter.uc,MaxTickCount,int,,{},12,13,False,,"
+var int MaxTickCount;"
+135,xMuzzleFlashEmitter,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xMuzzleFlashEmitter.uc,FlashAmbientGlow,byte,,{},13,14,False,,"
+var byte FlashAmbientGlow;"
+135,xMuzzleFlashEmitter,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xMuzzleFlashEmitter.uc,FlashLightType,ELightType,,{},14,15,False,,"
+var ELightType FlashLightType;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bKeepBlood,bool,globalconfig,{},12,28,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Configs
+///////////////////////////////////////////////////////////////////////////////
+
+// General
+//var globalconfig bool 	bLocalizedDialog;
+//var globalconfig bool 	bHUDCrosshair;
+//var globalconfig bool 	bWSAchievements;	// NOTE: Mod-exclusive
+//var globalconfig bool 	bMarkSaves;			// NOTE: Mod-exclusive
+
+// Blood & Gore
+// NOTE: The rest is in BaseFX > xEffectMaker.uc
+//var globalconfig byte  GutsType;
+//var globalconfig byte  HeadEffectType;
+var globalconfig bool  bKeepBlood;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,iMFEffect,byte,globalconfig,{},28,32,False,,"		
+//var globalconfig bool  bExtraGore;		
+
+// Weapons
+var globalconfig byte 	iMFEffect;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,iGlockMode,byte,globalconfig,{},32,33,False,,"
+var globalconfig byte 	iGlockMode;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,iRevolverMode,byte,globalconfig,{},33,34,False,,"
+var globalconfig byte 	iRevolverMode;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bSuperRifle,bool,globalconfig,{},34,35,False,,"
+var globalconfig bool 	bSuperRifle;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bSteamGrenadeLauncher,bool,globalconfig,{},35,36,False,,"
+var globalconfig bool 	bSteamGrenadeLauncher;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bBaseballCounter,bool,globalconfig,{},36,37,False,,"
+var globalconfig bool 	bBaseballCounter;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bDynamicLights,bool,globalconfig,{},37,38,False,,"
+var globalconfig bool 	bDynamicLights;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bSPHeadshots,bool,globalconfig,{},38,39,False,,"
+var globalconfig bool 	bSPHeadshots;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bShellCases,bool,globalconfig,{},39,40,False,,"		// NOTE: Mod-exclusive 
+var globalconfig bool 	bShellCases;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,ShellSoundVol,float,globalconfig,{},40,41,False,,"	
+var globalconfig float 	ShellSoundVol;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,ShellLifetime,byte,globalconfig,{},41,42,False,,"	
+var globalconfig byte 	ShellLifetime;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bRandomGuns,bool,globalconfig,{},42,43,False,,"	
+var globalconfig bool 	bRandomGuns;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bEatEffect,bool,globalconfig,{},43,56,False,,"
+
+// Weapons Skins
+//var globalconfig bool 	bAltNapalmSkin;
+//var globalconfig bool 	bAltRifleSkin;
+//var globalconfig bool 	bAltBatSkin;
+//var globalconfig bool 	bAltChainsawSkin;
+//var globalconfig bool 	bAltFlameSkin;
+//var globalconfig bool 	bAltBetaShotgunSkin;
+//var globalconfig bool 	bHDDudeSkin;		
+//var globalconfig int 	iHandsSkin;
+
+// Player
+var globalconfig bool 	bEatEffect;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bDualEffect,bool,globalconfig,{},56,57,False,,"
+var globalconfig bool 	bDualEffect;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bCatnipEffect,bool,globalconfig,{},57,58,False,,"
+var globalconfig bool 	bCatnipEffect;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bOverwriteWeaponProperties,bool,globalconfig,{},58,61,False,,"
+
+// Viewmodels
+var globalconfig bool 	bOverwriteWeaponProperties;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,iWeaponBrightness,byte,globalconfig,{},61,62,False,,"
+var globalconfig byte 	iWeaponBrightness;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,fWeaponFOV,float,globalconfig,{},62,63,False,,"
+var globalconfig float 	fWeaponFOV;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,fWeaponBob,float,globalconfig,{},63,64,False,,"
+var globalconfig float 	fWeaponBob;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,fWeaponXoffset,float,globalconfig,{},64,65,False,,"
+var globalconfig float 	fWeaponXoffset;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,fWeaponYoffset,float,globalconfig,{},65,66,False,,"
+var globalconfig float 	fWeaponYoffset;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,fWeaponZoffset,float,globalconfig,{},66,67,False,,"
+var globalconfig float 	fWeaponZoffset;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicBackground,bool,globalconfig,{},67,72,False,,"
+
+// Menu
+//var globalconfig bool bHideParadiseLost;	// NOTE: Mod-exclusive
+//var globalconfig bool bUnlockHolidays;		// NOTE: Mod-exclusive
+var globalconfig bool bClassicBackground;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bMoveAchevements,bool,globalconfig,{},72,73,False,,"
+var globalconfig bool bMoveAchevements;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bAlwaysOGWeapons,bool,globalconfig,{},73,76,False,,"		
+
+// Classic Options
+var globalconfig bool	bAlwaysOGWeapons;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicLoadScreens,bool,globalconfig,{},76,77,False,,"
+var globalconfig bool 	bClassicLoadScreens;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicHands,bool,globalconfig,{},77,78,False,,"
+var globalconfig bool 	bClassicHands;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,ClassicModeExceptionList,array<string>,globalconfig,{},78,79,False,,"
+var globalconfig array<string> ClassicModeExceptionList;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bNoAWWeapons,bool,globalconfig,{},79,83,False,,"
+
+// Interchangeable Classic Options
+// RG - Regular Game
+var globalconfig bool 	bNoAWWeapons;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bNoAWWeaponsRG,bool,globalconfig,{},83,84,False,,"
+var globalconfig bool 	bNoAWWeaponsRG;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bAllowExceptions,bool,globalconfig,{},84,85,False,,"
+var globalconfig bool 	bAllowExceptions;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bAllowExceptionsRG,bool,globalconfig,{},85,86,False,,"
+var globalconfig bool 	bAllowExceptionsRG;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicAnimations,bool,globalconfig,{},86,87,False,,"
+var globalconfig bool 	bClassicAnimations;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicAnimationsRG,bool,globalconfig,{},87,88,False,,"
+var globalconfig bool 	bClassicAnimationsRG;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicHUDIcons,bool,globalconfig,{},88,89,False,,"
+var globalconfig bool 	bClassicHUDIcons;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicHUDIconsRG,bool,globalconfig,{},89,90,False,,"
+var globalconfig bool 	bClassicHUDIconsRG;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicZombies,bool,globalconfig,{},90,91,False,,"
+var globalconfig bool 	bClassicZombies;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicZombiesRG,bool,globalconfig,{},91,92,False,,"
+var globalconfig bool 	bClassicZombiesRG;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicMelee,bool,globalconfig,{},92,93,False,,"
+var globalconfig bool 	bClassicMelee;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicMeleeRG,bool,globalconfig,{},93,94,False,,"
+var globalconfig bool 	bClassicMeleeRG;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicCars,bool,globalconfig,{},94,95,False,,"
+var globalconfig bool 	bClassicCars;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicCarsRG,bool,globalconfig,{},95,96,False,,"
+var globalconfig bool 	bClassicCarsRG;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicDude,bool,globalconfig,{},96,97,False,,"
+var globalconfig bool 	bClassicDude;"
+136,xPatchManager,Kizoky,ref/v1407-kizoky/Postal2Game/Classes/xPatchManager.uc,bClassicDudeRG,bool,globalconfig,{},97,98,False,,"
+var globalconfig bool 	bClassicDudeRG;"
+900,ACTION_IsWeekendGame,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/ACTION_IsWeekendGame.uc,bIs,bool,,{},1,3,False,,"
+
+var() bool bIs;"
+901,FlameWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/FlameWeapon.uc,ProjClass,class<P2Projectile>,,{},11,16,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, etc.
+///////////////////////////////////////////////////////////////////////////////
+var() class<P2Projectile> ProjClass;"
+901,FlameWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/FlameWeapon.uc,bBotFiring,bool,,{},16,18,False,,"	// Class of projectile spawned
+
+var bool bBotFiring;"
+901,FlameWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/FlameWeapon.uc,bBotDone,bool,,{},18,19,False,,"
+var bool bBotDone;"
+901,FlameWeapon,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/FlameWeapon.uc,BotFireTime,float,,{},19,20,False,,"
+var() float BotFireTime;"
+904,MoverSuper,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/MoverSuper.uc,bOscillatingLoop,bool,,{},4,6,False,,"
+
+var(Mover) bool bOscillatingLoop;"
+904,MoverSuper,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/MoverSuper.uc,LoopEvent,name,,{},6,7,False,,"	// If we should loop back and forth between keyframes (1-2-3-2-1) instead of going back to frame 1 (1-2-3-1-2-3)
+var(Mover) name LoopEvent;"
+904,MoverSuper,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/MoverSuper.uc,LoopSound,sound,,{},7,8,False,,"			// Event triggered on each loop
+var(MoverSounds) sound LoopSound;"
+904,MoverSuper,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/MoverSuper.uc,StepDirection,int,,{},8,10,False,,"	// Sound Played on Loop
+
+var int StepDirection;"
+916,BaseballMessage,Kizoky,ref/v1407-kizoky/AWPStuff/Classes/BaseballMessage.uc,FeetStr,string,localized,{},3,7,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////
+var() localized string FeetStr;"
+959,AWHeadDogController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWHeadDogController.uc,HeadToEat,ZombieHead,,{},7,9,False,,"
+
+var ZombieHead HeadToEat;"
+959,AWHeadDogController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWHeadDogController.uc,EatHeadDamage,class<P2Damage>,,{},9,10,False,,"			// Head we'll eat
+var class<P2Damage> EatHeadDamage;"
+960,AWBossEye,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWBossEye.uc,HeadCount,int,,{},7,9,False,,"
+
+var int HeadCount;"
+960,AWBossEye,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWBossEye.uc,bDying,bool,,{},9,10,False,,"	// how many heads are feeding me
+var bool bDying;"
+960,AWBossEye,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWBossEye.uc,BossOffset,vector,,{},10,11,False,,"
+var vector BossOffset;"
+960,AWBossEye,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWBossEye.uc,dblastclass,class<P2Emitter>,,{},11,12,False,,"	// from boss below
+var class<P2Emitter> dblastclass;"
+960,AWBossEye,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWBossEye.uc,dblastexplclass,class<P2Emitter>,,{},12,13,False,,"
+var class<P2Emitter> dblastexplclass;"
+960,AWBossEye,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWBossEye.uc,UpdateTime,float,,{},13,14,False,,"
+var float UpdateTime;"
+960,AWBossEye,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWBossEye.uc,dzapclass,class<ProjectileZap>,,{},14,15,False,,"
+var class<ProjectileZap> dzapclass;"
+960,AWBossEye,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWBossEye.uc,BlastBlockSound,Sound,,{},15,17,False,,"
+
+var Sound BlastBlockSound;"
+960,AWBossEye,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWBossEye.uc,ZapSound,Sound,,{},17,18,False,," //reflector wave thing blocks damage
+var Sound ZapSound;"
+960,AWBossEye,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWBossEye.uc,ProjHitDamageClass,class<P2Damage>,,{},18,20,False,,"			// eye zapping projectile to fall to ground
+
+var class<P2Damage> ProjHitDamageClass;"
+960,AWBossEye,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWBossEye.uc,BigProjHitDamageClass,class<P2Damage>,,{},20,21,False,," // damage class to simulate a projectile hitting us
+var class<P2Damage> BigProjHitDamageClass;"
+961,AWPawnSpawner,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWPawnSpawner.uc,bHookedToTrigger,bool,,{},9,29,False,,"
+
+/*
+var ()float InitTakesSledgeDamage;
+var ()float InitTakesMacheteDamage;
+var ()float InitTakesScytheDamage;
+var (Dervish)float InitAttackFreq;
+var (Dervish)float InitDervishTimeMax;
+var ()int InitbStartMissingLegs;
+var ()float InitTimeTillDissolve;
+var (Zombie) float InitChargeFreq;
+var (Zombie) float InitVomitFreq;
+var (Zombie) float InitMoanFreq;
+var ()int InitbCheapBloodSpouts;
+var ()float InitTakesZombieSmashDamage;
+var ()int InitbLookForZombies;
+var ()Material SpawnHeadSkin;
+var (Dog)float InitCatchProjFreq;
+*/
+
+var bool bHookedToTrigger;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,UpdateTime,float,,{},8,10,False,,"
+
+var float UpdateTime;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,SpitOutTime,float,,{},10,11,False,,"
+var float SpitOutTime;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,SeekAdjust,vector,,{},11,12,False,,"
+var vector SeekAdjust;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,AccSeekMag,float,,{},12,13,False,,"	// 1.0 to 0.0, how hard it tries to seek
+var float AccSeekMag;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,VelMag,float,,{},13,14,False,,"
+var float VelMag;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,SeekRandFreq,float,,{},14,15,False,,"
+var float SeekRandFreq;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,SeekRandMag,float,,{},15,16,False,,"			// how often the Mag is a randomly added
+var float SeekRandMag;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,SeekTarget,Actor,,{},16,17,False,,"			// random addition to seeking acceleration
+var Actor SeekTarget;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,BossZapClass,class<P2Emitter>,,{},17,18,False,,"	// thing we're after
+var class<P2Emitter> BossZapClass;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,BossZapper,P2Emitter,,{},18,19,False,,"
+var P2Emitter BossZapper;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,bigeyeclass,class<AWBossEye>,,{},19,20,False,,"	// lightning effect aimed at owner
+var class<AWBossEye> bigeyeclass;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,BigEye,AWBossEye,,{},20,21,False,," // eye that eye link to (haha)
+var AWBossEye BigEye;"
+962,GaryHeadOrbit,Kizoky,ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc,ProjHitDamage,class<P2Damage>,,{},21,22,False,,"
+var class<P2Damage> ProjHitDamage;"
+963,AWElephantPawn,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc,CloserCutDamage,class<P2Damage>,,{},7,12,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var class<P2Damage> CloserCutDamage;"
+963,AWElephantPawn,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc,SprayBloodClass,class<SideSprayBlood>,,{},12,14,False,,"		// Damage that when hitting you, we need
+											// to reposition the blood that hits us
+var class<SideSprayBlood> SprayBloodClass;"
+963,AWElephantPawn,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc,SledgeDamageHealthRatio,float,,{},14,15,False,,"
+var (PawnAttributes) float SledgeDamageHealthRatio;"
+963,AWElephantPawn,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc,TakesFireDamage,float,,{},15,16,False,,"	// How health does the sledge take off, 1.0 for full health down to 0.0 for no health
+var (PawnAttributes) float TakesFireDamage;"
+963,AWElephantPawn,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc,bScytheStarter,bool,,{},16,17,False,,"
+var (PawnAttributes) bool	bScytheStarter;"
+963,AWElephantPawn,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc,bScreenShake,bool,,{},17,18,False,,"
+var (PawnAttributes) bool bScreenShake;"
+963,AWElephantPawn,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc,ChargingSound,Sound,,{},18,19,False,,"		// If true, shakes screen while stampeding
+var Sound ChargingSound;"
+963,AWElephantPawn,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc,ChargingVolume,float,,{},19,20,False,,"
+var float ChargingVolume, ChargingRadius;"
+963,AWElephantPawn,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc,ChargingRadius,float,,{},19,20,False,,"
+var float ChargingVolume, ChargingRadius;"
+964,AWCowController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc,RunDamage,float,,{},6,11,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var float RunDamage;"
+964,AWCowController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc,ChargeDamage,float,,{},11,12,False,,"		// damage inflicted in these states
+var float ChargeDamage;"
+964,AWCowController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc,bForceRun,bool,,{},12,14,False,,"
+
+var bool bForceRun;"
+965,AWMilitaryController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc,Teammates,array<P2Pawn>,,{},7,14,False,,"
+//PoliceController;
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+// Internal vars
+var array<P2Pawn> Teammates;"
+965,AWMilitaryController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc,MeleeBlocking,int,,{},14,15,False,,"// These are the pawns on my team. 
+var int MeleeBlocking;"
+967,AWCatInv,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWCatInv.uc,DropCatClassStr,string,,{},9,14,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars, consts
+///////////////////////////////////////////////////////////////////////////////
+var string DropCatClassStr;"
+968,AWGary,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWGary.uc,DissolveTime,float,,{},5,7,False,,"
+
+var float DissolveTime;"
+968,AWGary,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWGary.uc,DissolveRate,float,,{},7,8,False,,"				// Actual time we bubble for when dissolving
+var float DissolveRate;"
+968,AWGary,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWGary.uc,MinDissolveSize,float,,{},8,10,False,,"				// DissolveRate*DeltaTime is subtracted from the scale each time
+									// so have the time this takes be about the same as DissolveTime
+var float MinDissolveSize;"
+968,AWGary,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWGary.uc,dissolveclass,class<ZDissolvePuddle>,,{},10,11,False,,"
+var class<ZDissolvePuddle> dissolveclass;"
+968,AWGary,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWGary.uc,DissolveSound,Sound,,{},11,12,False,,"
+var Sound DissolveSound;"
+969,MadCowController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/MadCowController.uc,HateTillDeath,FPSPawn,,{},6,11,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var FPSPawn HateTillDeath;"
+969,MadCowController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/MadCowController.uc,ChargeTarget,Actor,,{},11,12,False,,"		// If this is set, this thing will get attacked till it death
+var Actor ChargeTarget;"
+969,MadCowController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/MadCowController.uc,ChargeStartTime,float,,{},12,13,False,,"			// actor we're running after
+var float ChargeStartTime;"
+969,MadCowController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/MadCowController.uc,MaxChargeTime,float,,{},13,14,False,,"		// level time we started charging
+var float MaxChargeTime;"
+970,AWHeadCow,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWHeadCow.uc,HeadExplodeClass,class<P2Emitter>,,{},7,9,False,,"
+
+var class<P2Emitter> HeadExplodeClass;"
+972,StumpCow,Kizoky,ref/v1407-kizoky/AWPawns/Classes/StumpCow.uc,bExploded,bool,,{},8,13,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var bool bExploded;"
+972,StumpCow,Kizoky,ref/v1407-kizoky/AWPawns/Classes/StumpCow.uc,ExplodedMesh,StaticMesh,,{},13,15,False,,"
+
+var StaticMesh ExplodedMesh;"
+973,TreeKActor,Kizoky,ref/v1407-kizoky/AWPawns/Classes/TreeKActor.uc,PawnBumpFilter,class<Pawn>,,{},6,8,False,,"
+
+var() class<Pawn> PawnBumpFilter;"
+973,TreeKActor,Kizoky,ref/v1407-kizoky/AWPawns/Classes/TreeKActor.uc,bBlockBumpFilter,bool,,{},8,9,False,,"	// Pawns we allow to bump us over.
+var() bool bBlockBumpFilter;"
+973,TreeKActor,Kizoky,ref/v1407-kizoky/AWPawns/Classes/TreeKActor.uc,DamageFilter,class<DamageType>,,{},9,11,False,,"		// True means you'll accept all pawns bumping you except PawnBumpFilter
+									// false means you'll only accept PawnBumpFilter bumping you.(default is false)
+var() class<DamageType> DamageFilter;"
+973,TreeKActor,Kizoky,ref/v1407-kizoky/AWPawns/Classes/TreeKActor.uc,bBlockDamageFilter,bool,,{},11,13,False,,"// Damage type we're concerned about.
+									// To allow all damage types, have this be none (default)
+var() bool bBlockDamageFilter;"
+973,TreeKActor,Kizoky,ref/v1407-kizoky/AWPawns/Classes/TreeKActor.uc,MomentumRatio,float,,{},13,15,False,,"		// True means you'll accept all damages except DamageFilter
+									// false means you'll only accept DamageFilter.(default is false)
+var() float MomentumRatio;"
+973,TreeKActor,Kizoky,ref/v1407-kizoky/AWPawns/Classes/TreeKActor.uc,FallSound,Sound,,{},15,17,False,,"			// 1.0 is whatever comes is stays the same, we lower it by 
+									// default to make explosions barely knock over trees
+var() Sound FallSound;"
+973,TreeKActor,Kizoky,ref/v1407-kizoky/AWPawns/Classes/TreeKActor.uc,bFallen,bool,,{},17,19,False,,"				// sound we make once as we crash to the ground.
+
+var bool bFallen;"
+974,ProjectileZap,Kizoky,ref/v1407-kizoky/AWPawns/Classes/ProjectileZap.uc,HitTime,float,,{},7,9,False,,"
+
+var float HitTime;"
+974,ProjectileZap,Kizoky,ref/v1407-kizoky/AWPawns/Classes/ProjectileZap.uc,HitRange,float,,{},9,10,False,,"
+var float HitRange;"
+976,AWElephantController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantController.uc,DPlayer,P2Player,,{},6,11,False,,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var P2Player DPlayer;"
+976,AWElephantController,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantController.uc,MyShaker,AWElephantShake,,{},11,12,False,,"		// Dude player in my area. Use it to shake his view as you run around
+var AWElephantShake MyShaker;"
+978,AWHeadMadCow,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWHeadMadCow.uc,MyZombie,AWCowPawn,,{},7,9,False,,"
+
+var AWCowPawn MyZombie;"
+978,AWHeadMadCow,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWHeadMadCow.uc,LastHurter,Pawn,,{},9,11,False,,"		// Same as MyBody but we keep it becuase
+							// zombie cows don't die till the head is dead (usually)
+var Pawn LastHurter;"
+981,AWElephantShake,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantShake.uc,ShakeWait,float,,{},8,10,False,,"
+
+var float			ShakeWait;"
+981,AWElephantShake,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantShake.uc,MyBeast,AWElephantPawn,,{},10,11,False,,"	// how long to wait in between trying to shake the player
+var AWElephantPawn	MyBeast;"
+981,AWElephantShake,Kizoky,ref/v1407-kizoky/AWPawns/Classes/AWElephantShake.uc,MyPlayer,P2Player,,{},11,12,False,,"
+var P2Player		MyPlayer;"

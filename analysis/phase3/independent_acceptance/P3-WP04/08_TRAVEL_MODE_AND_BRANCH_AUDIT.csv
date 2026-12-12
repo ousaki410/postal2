@@ -1,0 +1,11 @@
+scenario_id,travel_mode,audit_result,evidence,notes
+CS-01,standalone/single-player deferred-or-plain travel,PASS,SendPlayerTo chain; no NetConnection test in body; native chain AUD-N01..N07,"Same-day vs new-day depends on armed flag data, not this entry alone."
+CS-02,?load= and quit/game-over forced mode,PASS,P2GameInfoSingle.SendPlayerEx lines 14-18/36-41 literal writes verified,TravelType=0/Items=1 forced writes literal; destination validity not checked.
+CS-03,client travel with pawn; pawnless OPEN fallback,PASS,FPSGameInfo.SendPlayerEx lines 20-32 verified; fallback is distinct console path,OPEN fallback mode distinct from ClientTravel staging.
+CS-04,generic engine SendPlayer (items=true),PARTIAL,Body verified; Postal override reachability not located — WP04 correctly hedges,Do not assume Postal uses generic path.
+CS-05,server-initiated: remote ClientTravel vs local PreClientTravel; listen/dedicated countdown,PARTIAL,Script branches verified as text; branch labels depend on unmapped helpers (UR-WP04-11); remote delivery unresolved,Local PreClientTravel matches native dispatch; remote branch does not prove delivery.
+CS-06,server travel staging then ProcessServerTravel/countdown,PASS,LevelInfo.ServerTravel.uc lines 14-27 verified; engine countdown consumption not reconstructed,Invalid/empty NextURL guard line 14: staging skipped when NextURL non-empty (helper test).
+CS-07,admin/console/scripted ServerTravel callers,PASS,Grouped grep call sites recorded with locators in WP04 CS-07,Caller contexts vary; runtime invocation not asserted.
+CS-08,menu/browser/admin ClientTravel (TravelType 0 literals; RestartMap 2),PASS,Call sites are script-direct; enum semantics literal-only (UR-WP04-10),Modes do not share identical callbacks by assumption; each enters same exec handler when executed locally.
+CS-09,Tick staged special cases (?RESTART; pending items branch),PARTIAL,Audit extends WP04: ?RESTART compare + join to Browse path and +0x128 branch confirmed (AUD-N03/N04); full branch semantics partial,Restart is same-map staging value per string; consequences partial.
+CS-10,remote RPC delivery,NOT_VERIFIABLE,"Negative targeted search accurate (nm/tr-029); mechanism unlocated — correctly UNRESOLVED, not PASS",A static ClientTravel call does NOT prove remote RPC delivery.

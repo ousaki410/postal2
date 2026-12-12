@@ -1,0 +1,17 @@
+class_name,price_v5100_binary,price_numeric,package_file,price_ref_tree,ref_repo,evidence_source,confidence
+AlternatorPickup,400,400.0,Inventory.u,400,v1407-stp,v5100 shipped package obj get,CONFIRMED
+CitationPickup,300,300.0,Inventory.u,300,v1407-stp,v5100 shipped package obj get,CONFIRMED
+CopClothesPickup,20,20.0,Inventory.u,20,v1407-stp,v5100 shipped package obj get,CONFIRMED
+DudeClothesPickup,100,100.0,Inventory.u,100,v1407-stp,v5100 shipped package obj get,CONFIRMED
+GimpClothesPickup,20,20.0,Inventory.u,20,v1407-stp,v5100 shipped package obj get,CONFIRMED
+LibraryBookPickup,40,40.0,Inventory.u,40,v1407-stp,v5100 shipped package obj get,CONFIRMED
+MilkPickup,5,5.0,Inventory.u,5,v1407-stp,v5100 shipped package obj get,CONFIRMED
+ParcelPickup,20,20.0,Inventory.u,20,v1407-stp,v5100 shipped package obj get,CONFIRMED
+PaycheckPickup,150,150.0,Inventory.u,150,v1407-stp,v5100 shipped package obj get,CONFIRMED
+SteakPickup,100,100.0,Inventory.u,100,v1407-stp,v5100 shipped package obj get,CONFIRMED
+DudeClothesInv,100,100.0,Inventory.u,100,v1407-stp,v5100 shipped package obj get,CONFIRMED
+AlternatorInv,400,400.0,Inventory.u,400,v1407-stp,v5100 shipped package obj get,CONFIRMED
+CitationInv,300,300.0,Inventory.u,300,v1407-stp,v5100 shipped package obj get,CONFIRMED
+ParcelInv,20,20.0,Inventory.u,20,v1407-stp,v5100 shipped package obj get,CONFIRMED
+librarybookinv,40,40.0,Inventory.u,40,v1407-stp,v5100 shipped package obj get,CONFIRMED
+SteakInv,200,200.0,Inventory.u,200,v1407-stp,v5100 shipped package obj get,CONFIRMED

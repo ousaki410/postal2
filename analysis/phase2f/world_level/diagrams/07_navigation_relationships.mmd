@@ -1,0 +1,13 @@
+graph TD
+  NP["NavigationPoint<br/>path network"]
+  KP["Keypoint<br/>markers"]
+  IP["InterestPoint<br/>pawn interest"]
+  NP --> N1["33 navigation classes"]
+  KP --> N2["68 marker classes"]
+  IP --> N3["4 interest classes"]
+  IP --> I53["InterestPoint"]
+  IP --> I119["QPoint"]
+  IP --> I742["QStartPoint"]
+  IP --> I126["StorePoint"]
+  N2 --> MP["MapPoint: used only for map drawing"]
+  N2 --> MPX["marker position is NOT a destination"]

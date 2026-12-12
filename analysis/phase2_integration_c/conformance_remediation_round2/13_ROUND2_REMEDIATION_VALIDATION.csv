@@ -1,0 +1,16 @@
+check_id,description,status,rationale,evidence
+VC-R1,406 trace records accounted for in remediation ledger,PASS,Ledger has 406 rows vs 406 source traces.,ledger_rows=406
+VC-R2,Every trace has exactly one allowed disposition,PASS,"406 dispositions, all allowed=True.",
+VC-R3,No trace ID duplicates,PASS,No duplicates.,
+VC-R4,Original and final locator classifications reconciled for all traces,PASS,All 406 traces have both original and final locator status.,
+VC-E1,All 75 original edges adjudicated,PASS,Edge ledger has 75 rows vs 75 edges.,
+VC-E2,All retained graph edges have valid endpoints,PASS,All 75 edges have valid endpoints.,
+VC-E3,All retained CONFIRMED edges have specific trace support,PASS,All 45 confirmed edges have trace support.,
+VC-E4,All 10 formerly rejected edges have explicit dispositions,PASS,"Rejected=10, dispositions found=10.",
+VC-E5,All 7 weakly supported edges have explicit dispositions,PASS,"Weak=7, dispositions=7.",
+VC-T1,3 temporal-order corrections verified,PASS,"3 corrections, all to PARTIAL=True.",
+VC-S1,Specialized graph stats reconciled (52 rows/54 raw/44 unique edges/35 unique traces),PASS,"raw_edges=54, unique_edges=44, raw_traces=54, unique_traces=35.",
+VC-D1,Diagram-to-canonical mapping (diagram edges are retained canonical edges),PASS,"Each diagram generated mechanically from confirmed edge subset; every diagram edge maps to a retained canonical edge (per-diagram: event=4, state=1, object=16, persistence=1, cross-system=45).",
+VC-U1,Unresolved open-question count = 22,PASS,Counted=22.,
+VC-M1,Manifest validity,PASS,All 15 manifest entries verified: SHA-256 and byte size match.,
+VC-H1,Source hash preservation (22 recorded hashes),PASS,Source integrity rows=22.,

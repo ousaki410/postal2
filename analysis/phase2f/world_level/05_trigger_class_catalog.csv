@@ -1,0 +1,53 @@
+class_id,class_name,package,kind,parent_class,parent_source,inheritance_chain,function_count,handler_events,confidence
+726,ActorVelTrigger,RevSkr02,TRIGGER,Trigger,DB,ActorVelTrigger < Trigger < Triggers < Actor < Object,1,Touch,CONFIRMED
+2441,ATFRUSVendingMachine,Postal2Extras,TRIGGER,P2EVendingMachineTrigger,DB,ATFRUSVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,0,,CONFIRMED
+3,ATMTrigger,Postal2Game,TRIGGER,TriggerSuper,DECLARATION,ATMTrigger < TriggerSuper < Trigger < Triggers < Actor < Object,2,TakeDamage;Touch,CONFIRMED
+1872,AWTrigger,GameTypes,TRIGGER,TriggerSuper,DB,AWTrigger < TriggerSuper < Trigger < Triggers < Actor < Object,1,Trigger,CONFIRMED
+1433,BlockingVolume,Engine,VOLUME,Volume,DB,BlockingVolume < Volume < Brush < Actor < Object,0,,CONFIRMED
+1862,checkpoint,GameTypes,TRIGGER,Trigger,DB,checkpoint < Trigger < Triggers < Actor < Object,1,Touch,CONFIRMED
+2438,CrackolaTrigger,Postal2Extras,TRIGGER,ATMTrigger,DB,CrackolaTrigger < ATMTrigger < TriggerSuper < Trigger < Triggers < Actor < Object,2,TakeDamage;Touch,CONFIRMED
+2439,CrackolaUseTrigger,Postal2Extras,TRIGGER,UseTrigger,DB,CrackolaUseTrigger < UseTrigger < Triggers < Actor < Object,3,,CONFIRMED
+1606,CullVolume,FPSGame,VOLUME,PhysicsVolume,DB,CullVolume < PhysicsVolume < Volume < Brush < Actor < Object,0,,CONFIRMED
+31,DayTrigger,Postal2Game,TRIGGER,TriggerSuper,DECLARATION,DayTrigger < TriggerSuper < Trigger < Triggers < Actor < Object,1,,CONFIRMED
+1409,DefaultPhysicsVolume,Engine,VOLUME,PhysicsVolume,DB,DefaultPhysicsVolume < PhysicsVolume < Volume < Brush < Actor < Object,1,,CONFIRMED
+1803,EmitterToggleVolume,FX2,VOLUME,Volume,DB,EmitterToggleVolume < Volume < Brush < Actor < Object,3,Touch;UnTouch,CONFIRMED
+2221,FaceToTalkTrigger,MoreGame,TRIGGER,Trigger,DB,FaceToTalkTrigger < Trigger < Triggers < Actor < Object,5,Touch;UnTouch,CONFIRMED
+2442,FastFoodVendingMachine,Postal2Extras,TRIGGER,P2EVendingMachineTrigger,DB,FastFoodVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,0,,CONFIRMED
+45,FellOutOfMapVolume,Postal2Game,VOLUME,PhysicsVolume,DECLARATION,FellOutOfMapVolume < PhysicsVolume < Volume < Brush < Actor < Object,1,PawnEnteredVolume,CONFIRMED
+402,HealthVendingMachine,PLGame,TRIGGER,P2EVendingMachineTrigger,DB,HealthVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,1,,CONFIRMED
+289,HealthVendingMachine,(name_conflict)_PLGame,TRIGGER,P2EVendingMachineTrigger,DB,HealthVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,1,,CONFIRMED
+2174,HungryTrigger,MoreGame,TRIGGER,Trigger,DB,HungryTrigger < Trigger < Triggers < Actor < Object,1,Touch,CONFIRMED
+54,InterestVolume,Postal2Game,VOLUME,PhysicsVolume,DECLARATION,InterestVolume < PhysicsVolume < Volume < Brush < Actor < Object,3,PawnEnteredVolume;PawnLeavingVolume;Trigger,CONFIRMED
+1602,KarmaBlockingVolume,FPSGame,VOLUME,BlockingVolume,DB,KarmaBlockingVolume < BlockingVolume < Volume < Brush < Actor < Object,0,,CONFIRMED
+592,LabMonkeyReleaseVolume,PLPawns,VOLUME,Volume,DB,LabMonkeyReleaseVolume < Volume < Brush < Actor < Object,2,Touch,CONFIRMED
+1335,LadderVolume,Engine,VOLUME,PhysicsVolume,DB,LadderVolume < PhysicsVolume < Volume < Brush < Actor < Object,5,PawnEnteredVolume;PawnLeavingVolume,CONFIRMED
+400,MountedWeaponTrigger,PLGame,TRIGGER,UseTrigger,DB,MountedWeaponTrigger < UseTrigger < Triggers < Actor < Object,2,Touch,CONFIRMED
+287,MountedWeaponTrigger,(name_conflict)_PLGame,TRIGGER,UseTrigger,DB,MountedWeaponTrigger < UseTrigger < Triggers < Actor < Object,2,Touch,CONFIRMED
+2227,MoveablePhysicsVolume,MoreGame,VOLUME,PhysicsVolume,DB,MoveablePhysicsVolume < PhysicsVolume < Volume < Brush < Actor < Object,0,,CONFIRMED
+2480,OnTopVolume,Postal2Holidays,VOLUME,Volume,DB,OnTopVolume < Volume < Brush < Actor < Object,0,,CONFIRMED
+2427,P2EVendingMachineTrigger,Postal2Extras,TRIGGER,UseTrigger,DB,P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,9,,CONFIRMED
+98,P2TriggerVolume,Postal2Game,VOLUME,PhysicsVolume,DECLARATION,P2TriggerVolume < PhysicsVolume < Volume < Brush < Actor < Object,22,CheckTouchList;PawnEnteredVolume;PawnLeavingVolume;TakeDamage;Timer;TimerPop;Touch;Trigger;UnTouch,CONFIRMED
+1592,PathBlockingVolume,FPSGame,VOLUME,BlockingVolume,DB,PathBlockingVolume < BlockingVolume < Volume < Brush < Actor < Object,1,,CONFIRMED
+1293,PhysicsVolume,Engine,VOLUME,Volume,DB,PhysicsVolume < Volume < Brush < Actor < Object,14,PawnEnteredVolume;PawnLeavingVolume;TimerPop;Touch;Trigger;UnTouch,CONFIRMED
+586,PLFormationBlockingVolume,PLPawns,VOLUME,Volume,DB,PLFormationBlockingVolume < Volume < Brush < Actor < Object,1,,CONFIRMED
+572,SlimBitchArenaVolume,PLPawns,VOLUME,Volume,DB,SlimBitchArenaVolume < Volume < Brush < Actor < Object,0,,CONFIRMED
+2269,SnipingVolume,MultiBase,VOLUME,Volume,DB,SnipingVolume < Volume < Brush < Actor < Object,2,Touch,CONFIRMED
+1511,SoundVolume,FPSGame,VOLUME,PhysicsVolume,DB,SoundVolume < PhysicsVolume < Volume < Brush < Actor < Object,2,PawnEnteredVolume;PawnLeavingVolume,CONFIRMED
+1342,Trigger,Engine,TRIGGER,Triggers,DB,Trigger < Triggers < Actor < Object,14,CheckTouchList;TakeDamage;Timer;Touch;Trigger;UnTouch,CONFIRMED
+2223,TriggerApocalypse,MoreGame,TRIGGER,Trigger,DB,TriggerApocalypse < Trigger < Triggers < Actor < Object,1,Touch,CONFIRMED
+1874,TriggerCounter,GameTypes,TRIGGER,TriggerSuper,DB,TriggerCounter < TriggerSuper < Trigger < Triggers < Actor < Object,2,Trigger,CONFIRMED
+2195,TriggeredBlockingVolume,MoreGame,VOLUME,BlockingVolume,DB,TriggeredBlockingVolume < BlockingVolume < Volume < Brush < Actor < Object,8,Trigger,CONFIRMED
+2182,TriggeredHint,MoreGame,TRIGGER,Trigger,DB,TriggeredHint < Trigger < Triggers < Actor < Object,1,Touch,CONFIRMED
+2191,TriggeredPopupMsg,MoreGame,TRIGGER,Trigger,DB,TriggeredPopupMsg < Trigger < Triggers < Actor < Object,5,Touch;Trigger;UnTouch,CONFIRMED
+2200,TriggerMapReminder,MoreGame,TRIGGER,Trigger,DB,TriggerMapReminder < Trigger < Triggers < Actor < Object,1,Touch,CONFIRMED
+1554,TriggerStatic,FPSGame,TRIGGER,Trigger,DB,TriggerStatic < Trigger < Triggers < Actor < Object,2,,CONFIRMED
+1557,TriggerSuper,FPSGame,TRIGGER,Trigger,DB,TriggerSuper < Trigger < Triggers < Actor < Object,2,TakeDamage,CONFIRMED
+2511,TriggerVolume,PostalArcade,TRIGGER,P2TriggerVolume,DB,TriggerVolume < P2TriggerVolume < PhysicsVolume < Volume < Brush < Actor < Object,0,,CONFIRMED
+1349,UseTrigger,Engine,TRIGGER,Triggers,DB,UseTrigger < Triggers < Actor < Object,7,Timer;Trigger,CONFIRMED
+1292,Volume,Engine,VOLUME,Brush,DB,Volume < Brush < Actor < Object,6,Touch;UnTouch,CONFIRMED
+1593,WaterVolume,FPSGame,VOLUME,PhysicsVolume,DB,WaterVolume < PhysicsVolume < Volume < Brush < Actor < Object,0,,CONFIRMED
+401,WeaponsVendingMachine,PLGame,TRIGGER,P2EVendingMachineTrigger,DB,WeaponsVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,1,,CONFIRMED
+288,WeaponsVendingMachine,(name_conflict)_PLGame,TRIGGER,P2EVendingMachineTrigger,DB,WeaponsVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,1,,CONFIRMED
+2428,xATFRUSVendingMachine,Postal2Extras,TRIGGER,P2EVendingMachineTrigger,DB,xATFRUSVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,1,,CONFIRMED
+2440,xCrackolaVendingMachine,Postal2Extras,TRIGGER,P2EVendingMachineTrigger,DB,xCrackolaVendingMachine < P2EVendingMachineTrigger < UseTrigger < Triggers < Actor < Object,1,,CONFIRMED
+1390,ZoneTrigger,Engine,TRIGGER,Trigger,DB,ZoneTrigger < Trigger < Triggers < Actor < Object,2,Touch;UnTouch,CONFIRMED

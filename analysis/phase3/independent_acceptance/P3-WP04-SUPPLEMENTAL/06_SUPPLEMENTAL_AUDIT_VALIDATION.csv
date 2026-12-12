@@ -1,0 +1,19 @@
+check_id,validation_check,expected_result,actual_result,status,evidence_command,notes
+SV01,Errata inventory: 7 deliverables present,7 files,7 files present,PASS,Independent listdir,
+SV02,Errata manifest coverage/self-exclusion/hashes,"6 entries, self absent, hashes match",6/6 match; self absent,PASS,sha256 recompute + parse,
+SV03,Errata CSV structure and ID uniqueness,Headers unique; widths uniform; IDs unique,"Verified (01:10, 03:8 TB, 04:18 D unique)",PASS,python csv parse,
+SV04,Original WP03/WP04/audit unchanged,Hashes identical to errata-initial snapshot,Identical (31/23/15 files),PASS,Snapshot diff,
+SV05,Baselines DB/ELF/Parser/disassembly,Recorded hashes,All match,PASS,sha256sum,
+SV06,WP03 manifest internal consistency,30/30 entries verify,28/30; traceability + report entries stale (pre-reconciliation),FAIL,sha256sum -c in WP03 dir,Historical staleness from documented reconciliation appends; files themselves unchanged since WP04 generation. Not an errata defect.
+SV07,TriggersArr whole-file verification,Line16 + zero occurrences,Line16=WindowsArr.Remove; TriggersArr 0 hits; 27 lines,PASS,Direct file read/grep,
+SV08,Historical false-claim locations,Located verbatim,Rows 45/48 + 3 preflight docs located,PASS,grep,
+SV09,WP03 recount execution,Independent recount,47 rows / 44 unique / 34 groups / 0 empty / 040 absent,PASS,python csv recount,
+SV10,Historical 45 reproducible as distinct count,45 distinct trace IDs,44 distinct; 45 = max suffix only,FAIL,Recount + suffix analysis,Historical claim fails; measured governs.
+SV11,Historical 30 reproducible under documented rule,30 groups,34 measured; candidate filters undocumented,FAIL,Recount + rule search in sources,No documented rule; impossibility in principle not claimed.
+SV12,TB-01..TB-08 instruction locators,Every claimed address/mnemonic present,All 26 sampled instruction addresses verified verbatim; ELF vtable reads confirm targets,PASS,Disassembly address map + ELF reads,
+SV13,Errata TB-04 effect statement globally accurate,LoadMap only via Pending sub-path (global reading),True within Tick (single +0xdc site); Browse body has 2 internal LoadMap vcalls,FAIL,Tick-extent scan + Browse scan (TB-09),Scope wording defect in errata effect text; underlying instructions correct.
+SV14,Tick-wide LoadMap callsite uniqueness,Enumerate Tick +0xdc vcalls,Exactly 1 (0x81ddc52); whole-binary direct calls to LoadMap: none,PASS,Full disassembly scan,
+SV15,Disposition coverage/enums (18 items),"18 items, legal statuses",18/18; prohibited upgrades absent (D10/D11/D16/D17 NOT_VERIFIABLE),PASS,Enum/coverage scan,
+SV16,No unauthorized modification/runtime access,Static read-only only,Confirmed by method + invariant hashes,PASS,Snapshot diff; method attestation,
+SV17,Mermaid rendering,Rendered graphs,No approved renderer available/used,NOT_VERIFIABLE,Inherited limitation,
+SV18,Supplemental manifest,"7 entries excl. self, verifies",Generated from computed hashes; sha256sum -c exit 0 in session,PASS,sha256sum -c supplemental manifest,

@@ -1,0 +1,10 @@
+stateDiagram-v2
+  [*] --> WaitForCustomers
+  WaitForCustomers --> ExchangeWithDude: player approaches
+  ExchangeWithDude --> ExchangeGoodsAndServices: goods selected
+  ExchangeGoodsAndServices --> TakePaymentFromDude: funds sufficient
+  ExchangeGoodsAndServices --> DudeHasInsufficientFunds: funds short
+  DudeHasInsufficientFunds --> WaitForCustomers: transaction refused
+  TakePaymentFromDude --> ExchangeGoodsAndServices: FinishTransaction
+  ExchangeWithDude --> WaitForCustomers: player leaves
+  %% state names are the real CashierController state prefixes

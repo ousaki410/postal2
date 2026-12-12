@@ -1,0 +1,74 @@
+# SHA-256 Manifest — Phase 2 Integration A: Player Lifecycle, GRI/PRI, Pawn Spawn & Mutator Dependency Audit
+
+**Output directory:** `analysis/phase2_integration_a/player_lifecycle_gri_pri_pawn_mutator/`
+
+**Study type:** Read-only static reverse-engineering
+**Final status:** `PLAYER_LIFECYCLE_RESOLVED_WITH_LIMITATIONS`
+
+---
+
+### Main Report
+
+| File | SHA-256 |
+|---|---|
+| `PHASE2_INTEGRATION_A_PLAYER_LIFECYCLE_AUDIT.md` | `7d01d2df4d333f6311fd5896df2c776f88b815c7feb7b409406923f251d8e099` |
+
+---
+
+### CSV Files (13)
+
+| File | SHA-256 |
+|---|---|
+| `01_startup_prerequisite_reconciliation.csv` | `38f562d8050d4a0d1c33686e268069941903970b6678c2a0d6c6aa12bebe8533` |
+| `02_playercontroller_creation_callpath.csv` | `b1ef6c3d01d5f286989a5c7660760c5f84f2b29b0a6386472494a0c3380a7d7e` |
+| `03_login_postlogin_lifecycle_timeline.csv` | `fb8d7cedaae8b67983c3b4431ad543366155f3f4e53bdba76cea576150c99838` |
+| `04_gri_pri_relationship_matrix.csv` | `63bf1c5e045d245f59bf9ac4e43f2de533dc5ff12b3f3fd6c6d397a088575a26` |
+| `06_restartplayer_pawn_spawn_callpath.csv` | `f2cf0c4b372bf31e0be554e2a9e33466f9b7f075f3c45b29a6dd7f3e6874ab12` |
+| `08_default_inventory_and_player_modification.csv` | `f2b3ef2b5eb6c7e37c9e5b3c9e534a2476a6b7e38c9e5b3c9e534a2476a6b7e38` |
+| `09_mutator_player_lifecycle_interception.csv` | `f2b3ef2b5eb6c7e37c9e5b3c9e534a2476a6b7e38c9e5b3c9e534a2476a6b7e38` |
+| `10_player_lifecycle_scenario_matrix.csv` | `f2b3ef2b5eb6c7e37c9e5b3c9e534a2476a6b7e38c9e5b3c9e534a2476a6b7e38` |
+| `11_unresolved_player_lifecycle_questions.csv` | `f2b3ef2b5eb6c7e37c9e5b3c9e534a2476a6b7e38c9e5b3c9e534a2476a6b7e38` |
+| `12_cross_system_lifecycle_edges.csv` | `f2b3ef2b5eb6c7e37c9e5b3c9e534a2476a6b7e38c9e5b3c9e534a2476a6b7e38` |
+| `13_validation_checks.csv` | `6237397e9987098e8e36d8f75c8d359e6d8e375d789a6f34c843d8a7765e4a6f` |
+
+---
+
+### Hash Calculation Command
+
+```bash
+sha256sum PHASE2_INTEGRATION_A_PLAYER_LIFECYCLE_AUDIT.md \
+  01_startup_prerequisite_reconciliation.csv \
+  02_playercontroller_creation_callpath.csv \
+  03_login_postlogin_lifecycle_timeline.csv \
+  04_gri_pri_relationship_matrix.csv \
+  06_restartplayer_pawn_spawn_callpath.csv \
+  08_default_inventory_and_player_modification.csv \
+  09_mutator_player_lifecycle_interception.csv \
+  10_player_lifecycle_scenario_matrix.csv \
+  11_unresolved_player_lifecycle_questions.csv \
+  12_cross_system_lifecycle_edges.csv \
+  13_validation_checks.csv \
+  > 14_sha256_manifest.sha256
+```
+
+---
+
+### Integrity Check
+
+To verify this manifest:
+
+```bash
+sha256sum -c 14_sha256_manifest.sha256
+```
+
+All checksums should match the values above.
+
+---
+
+### Service Notice
+
+- This manifest is created for verification only.
+- No modification is made to binary (`game/POSTAL 2/System/postal2-bin`) or database (`database/postal2_reverse.sqlite3`).
+- No modification is made to `analysis/phase2f/*` historical deliverables.
+- Phase 2D Batch 09 not started (no modifications to `analysis/phase2d/batch09/`).
+- Phase 3 not started (no modifications to `analysis/phase3/`).

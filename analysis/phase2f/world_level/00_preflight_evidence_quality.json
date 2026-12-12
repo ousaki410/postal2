@@ -1,0 +1,59 @@
+{
+  "all_checks_reported": true,
+  "checks": [
+    {
+      "check": "artifact_reconciliation",
+      "destination_rows": 222,
+      "inventory_rows": 391,
+      "reconciles": true,
+      "transition_url_sum": 222
+    },
+    {
+      "check": "prior_phase_untouched",
+      "phase2e2_file_count": 35,
+      "phase2e2_present": true
+    },
+    {
+      "check": "inheritance_source_split",
+      "note": "Postal2Game has no class_inheritance rows; parents for it are recovered from declared class headers and reference sources",
+      "postal2game_classes": 136,
+      "postal2game_db_backed_parents": 0,
+      "sources": {
+        "DB": 2623,
+        "DECLARATION": 135,
+        "REFERENCE": 16,
+        "UNRESOLVED": 3
+      }
+    },
+    {
+      "check": "empty_tables",
+      "impact": "call graph and default values are parsed from source, not read from the database",
+      "row_counts": {
+        "extraction_runs": 0,
+        "function_calls": 0,
+        "property_defaults": 0
+      }
+    },
+    {
+      "check": "body_coverage",
+      "examples": [
+        "FPSGameInfo.BuildPathNodeLists",
+        "FPSGameInfo.BuildHomeNodeLists",
+        "LevelInfo.SteamRequestStats",
+        "LevelInfo.SteamPurgeWorkshop"
+      ],
+      "functions_total": 1728,
+      "functions_with_body": 1724,
+      "functions_without_body": 4
+    },
+    {
+      "check": "parameter_list_loss",
+      "cited_url_functions": 42,
+      "impact": "call arity and argument order for these functions come from reference sources only, never from the decompiled body",
+      "signature_lost": 20,
+      "signature_recovered": 22
+    }
+  ],
+  "generated_by": "tools/phase2f/world_preflight.py",
+  "phase": "2F-2 world_level"
+}

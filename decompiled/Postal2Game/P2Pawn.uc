@@ -1,0 +1,77 @@
+class P2Pawn extends FPSPawn
+	config(User)
+	hidecategories(Shadow);
+
+function ();
+
+defaultproperties
+{
+	bStartupRandomization=true
+	Psychic=0.0100000
+	Champ=0.3000000
+	Cajones=0.2000000
+	Temper=0.2000000
+	Glaucoma=0.9000000
+	Twitch=2.0000000
+	Rat=0.1000000
+	Compassion=0.4000000
+	WarnPeople=0.1000000
+	Conscience=0.5000000
+	Beg=0.1500000
+	PainThreshold=0.5000000
+	Reactivity=0.3500000
+	Confidence=0.1000000
+	Rebel=0.1000000
+	Curiosity=0.5000000
+	Patience=0.9000000
+	WillDodge=0.1000000
+	WillKneel=0.1000000
+	WillUseCover=0.4500000
+	Talkative=0.1500000
+	Stomach=0.8000000
+	ArmorMax=75.0000000
+	VoicePitch=1.0000000
+	Greed=0.5000000
+	TalkWhileFighting=0.0500000
+	bScaredOfPantsDown=true
+	TakesShotgunHeadShot=1.0000000
+	TakesRifleHeadShot=1.0000000
+	TakesShovelHeadShot=1.0000000
+	TakesOnFireDamage=1.0000000
+	TakesAnthraxDamage=1.0000000
+	TakesShockerDamage=0.8000000
+	TakesPistolHeadShot=1.0000000
+	TakesMachinegunDamage=1.0000000
+	TalkBeforeFighting=0.0500000
+	Fitness=0.4500000
+	TwitchFar=2.0000000
+	bHasHead=true
+	bHeadCanComeOff=true
+	CrackMaxHealthPercentage=1.2500000
+	BurnSkin=Texture'ChameleonSkins.Special.BurnVictim'
+	ReportLooksRadius=1024.0000000
+	StartWeapon_Offset=2
+	bHasRef=true
+	mood=2
+	LeaderSlowdown=1.0000000
+	ViolenceRankTolerance=2
+	FootKickHead=Sound'WeaponSounds.foot_kickhead'
+	FootKickBody=Sound'WeaponSounds.foot_kickbody'
+	ShovelHitHead=Sound'WeaponSounds.shovel_hithead'
+	ShovelCleaveHead=Sound'WeaponSounds.shovel_hithead'
+	ShovelHitBody=Sound'WeaponSounds.shovel_hitbody'
+	TakesChemDamage=1.0000000
+	DefaultHandsTexture=Texture'MP_FPArms.LS_arms.LS_hands_dude'
+	DudeSuicideSound=Sound'DudeDialog.dude_iregretnothing'
+	HEAD_RATIO_OF_FULL_HEIGHT=0.5000000
+	bCanTeleportWithPlayer=true
+	AttackRange=(Min=1024.0000000,Max=2048.0000000)
+	SafeRangeMin=512.0000000
+	bCanPickupInventory=false
+	GroundSpeed=450.0000000
+	WalkingPct=0.2500000
+	ControllerClass=Class'Postal2Game.PersonController'
+	BaseMovementRate=450.0000000
+	TransientSoundRadius=100.0000000
+	bActorShadows=true
+}

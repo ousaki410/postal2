@@ -1,0 +1,10 @@
+actor_lifecycle_guard_scenario_matrix.csv
+actor_class,spawn_timing,init_game_completed,level_game_state,base_mutator_state,guid_exposed_condition,pri_ready,pawn_ready,guid_exposure_status,evidence_grade,resolution_status
+GRITIME (GameReplicationInfo),GameInfo.PreBeginPlay,NO,none,none,Actor.PreBeginPlay runs guarding,NO,NO,EXPOSED,V5100_DIRECT,GRITIME EXPOSED
+Map author actors (pre-InitGame),Level.SpawnActor,NO,none,none,PreBeginPlay fallback call,V and,V,V5100_DIRECT,potential EXPOSURE
+P2GameInfo (PLGame),GameInfo.SpawnActor,NO,multiple,mutator,DLY Guard bypassed,V and,V,DLY Guardian,V5100_DIRECT,GRI inherits Actor
+FPSGameInfo,GameInfo.SpawnActor on gameplay,V5100_DIRECT,multiple,mutator,DLY Hidden,V and,V,DLY Confirmed,V5100_DIRECT,GRI inherits Actor
+Mutator (AddMutator),InitGame,part of InitGame,multiple,mutator建立,V5100_DIRECT,Found safe,FOUND safe,SAFE,V5100_DIRECT,MUTATOR_READY
+PlayerController,GameInfo.Login,YES,multiple,mutator,DLY Trick,V and,V,DLY Review,V5100_DIRECT,Safe
+PRI,Controller.PostBeginPlay,YES,multiple,mutator,DLY Bounds,V and,V,DLY Guidelines,V5100_DIRECT,PRI_SPAWN_TIMING
+Pawn,GameInfo.RestartPlayer,YES,multiple,mutator,DLY Foster,V and,V,DLY Login,V5100_DIRECT,PRI_SPAWN_TIMING

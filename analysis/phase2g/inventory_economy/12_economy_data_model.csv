@@ -1,0 +1,406 @@
+class_id,class_name,package,category,parent_class,price,amount_to_add,max_amount,inventory_type,pickup_class,desire_marker_class,b_paid_for,b_edible,b_cannot_be_stolen,b_auto_activate,declares_price_prop,evidence_source,confidence
+1294,Ammunition,Engine,AMMUNITION,Inventory,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1215,AxeAmmoInv,EDStuff,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1212,BaliAmmoInv,EDStuff,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+869,BaseballBatAmmoInv,AWPStuff,AMMUNITION,ShovelAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1933,BatonAmmoInv,Inventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+450,BeanBagGunAmmoInv,PLInventory,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,NONE,UNKNOWN
+1971,BoxLauncherAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,Class'BoxLauncherPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+626,BucketAmmoInv,PLPawns,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,NONE,UNKNOWN
+478,CanAmmoInv,PLInventory,AMMUNITION,ClipboardAmmoInv,,,,,,,,,,,NO,NONE,UNKNOWN
+917,CatAmmoInv,AWPStuff,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2142,CellPhoneAmmoInv,Inventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2042,ClipboardAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2134,CowHeadAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+897,DustersAmmoInv,AWPStuff,AMMUNITION,FistsAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1250,DynamiteAmmoInv,EDStuff,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+442,EnsmallenAmmoInv,PLInventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,NONE,UNKNOWN
+502,FGrenadeAmmoInv,PLInventory,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,NONE,UNKNOWN
+1906,FistsAmmoInv,Inventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+922,FlameAmmoInv,AWPStuff,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1917,FootAmmoInv,Inventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+864,GaryHeadAmmoInv,AWInventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2123,GasCanBulletAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1972,GonorrheaAmmoInv,Inventory,AMMUNITION,UrethraAmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2120,GrenadeAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1219,GSelectAmmoInv,EDStuff,AMMUNITION,P2AmmoInv,,,,,Class'GSelectAmmoPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+420,HammerAmmoInv,PLInventory,AMMUNITION,BatonAmmoInv,,,,,,,,,,,NO,NONE,UNKNOWN
+2117,HandCuffsAmmoInv,Inventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2043,HandsAmmoInv,Inventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1905,InfiniteAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2025,LauncherAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,class'LauncherAmmoPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+841,MacheteAmmoInv,AWInventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1928,MachineGunBulletAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,class'MachinegunAmmoPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2100,MatchesAmmoInv,Inventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+872,MightyFootAmmoInv,AWPStuff,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2096,MolotovAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1220,MP5AmmoInv,EDStuff,AMMUNITION,P2AmmoInv,,,,,class'MP5AmmoPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2091,MrDKNadeAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,Class'MrDKNadePickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2024,NapalmAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,class'NapalmAmmoPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+1218,NineAmmoInv,EDStuff,AMMUNITION,P2AmmoInv,,,,,Class'GSelectAmmoPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+910,NukeAmmoInv,AWPStuff,AMMUNITION,P2AmmoInv,,,,,Class'NukeAmmoPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+70,P2AmmoInv,Postal2Game,AMMUNITION,Ammunition,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+477,PhotoAmmoInv,PLInventory,AMMUNITION,ClipboardAmmoInv,,,,,,,,,,,NO,NONE,UNKNOWN
+1926,PistolBulletAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,class'PistolAmmoPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+423,PL_DildoAmmoInv,PLInventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,NONE,UNKNOWN
+2028,PlagueAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,class'PlagueAmmoPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+506,PLSwordAmmoInv,PLInventory,AMMUNITION,MacheteAmmoInv,,,,,,,,,,,NO,NONE,UNKNOWN
+2384,ProtestSignAmmoInv,P2R,AMMUNITION,ShovelAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+419,RevolverAmmoInv,PLInventory,AMMUNITION,PistolBulletAmmoInv,,,,,,,,,,,NO,NONE,UNKNOWN
+1932,RifleAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,class'RifleAmmoPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+871,SawnOffAmmoInv,AWPStuff,AMMUNITION,P2AmmoInv,,,,,Class'SawnOffAmmoPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2063,ScissorsAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+847,ScytheAmmoInv,AWInventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1211,ShearsAmmoInv,EDStuff,AMMUNITION,MacheteAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1959,ShockerAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1914,ShotGunBulletAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,class'ShotgunAmmoPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+1910,ShovelAmmoInv,Inventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+843,SledgeAmmoInv,AWInventory,AMMUNITION,InfiniteAmmoInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1907,UrethraAmmoInv,Inventory,AMMUNITION,P2AmmoInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+514,BeanBagGunAmmoPickup,PLInventory,AMMUNITION_PICKUP,P2AmmoPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+1234,GSelectAmmoPickup,EDStuff,AMMUNITION_PICKUP,P2AmmoPickup,,,,class'NineAmmoInv'  //Class'GSelectAmmoInv',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2110,LauncherAmmoPickup,Inventory,AMMUNITION_PICKUP,P2AmmoPickup,,,,class'LauncherAmmoInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+2504,MachineGunAmmoBox,PostalArcade,AMMUNITION_PICKUP,P2AmmoPickup,,,,Class'Inventory.MachineGunBulletAmmoInv',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2105,MachinegunAmmoPickup,Inventory,AMMUNITION_PICKUP,P2AmmoPickup,,,,class'MachinegunBulletAmmoInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+1235,MP5AmmoPickup,EDStuff,AMMUNITION_PICKUP,P2AmmoPickup,,,,class'NineAmmoInv' //class'MP5AmmoInv',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2088,NapalmAmmoPickup,Inventory,AMMUNITION_PICKUP,P2AmmoPickup,,,,class'NapalmAmmoInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+926,NukeAmmoPickup,AWPStuff,AMMUNITION_PICKUP,P2AmmoPickup,,,,Class'NukeAmmoInv',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2078,PistolAmmoPickup,Inventory,AMMUNITION_PICKUP,P2AmmoPickup,,,,class'PistolBulletAmmoInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+2073,PlagueAmmoPickup,Inventory,AMMUNITION_PICKUP,P2AmmoPickup,,,,class'PlagueAmmoInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+499,RevolverAmmoPickup,PLInventory,AMMUNITION_PICKUP,P2AmmoPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2070,RifleAmmoPickup,Inventory,AMMUNITION_PICKUP,P2AmmoPickup,,,,class'RifleAmmoInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+933,SawnOffAmmoPickup,AWPStuff,AMMUNITION_PICKUP,P2AmmoPickup,,,,Class'ShotGunBulletAmmoInv',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2057,ShotgunAmmoPickup,Inventory,AMMUNITION_PICKUP,P2AmmoPickup,,,,class'ShotgunBulletAmmoInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+3,ATMTrigger,Postal2Game,ATM,TriggerSuper,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+2438,CrackolaTrigger,Postal2Extras,ATM,ATMTrigger,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1282,Inventory,Engine,BASE_INVENTORY,Actor,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1968,MoneyInv,Inventory,CURRENCY,OwnedInv,,,,,class'MoneyPickup',,false,,,,NO,v1407-stp declaration,CORROBORATED
+2092,MoneyPickup,Inventory,CURRENCY_PICKUP,OwnedPickup,,10,,class'MoneyInv',,class'MoneyMarker',,,,,NO,v1407-stp declaration,CORROBORATED
+64,MoneyMarker,Postal2Game,ECONOMY_MARKER,DesiredThingMarker,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+2184,ErrandGoalDropOffPickup,MoreGame,ERRAND_ITEM,ErrandGoalGetPickup,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2179,ErrandGoalGetAmmoMax,MoreGame,ERRAND_ITEM,ErrandGoalGetInvClass,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2178,ErrandGoalGetInvClass,MoreGame,ERRAND_ITEM,ErrandGoal,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2207,ErrandGoalGetInvClassFromPerson,MoreGame,ERRAND_ITEM,ErrandGoalGetInvClass,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2175,ErrandGoalGetPickup,MoreGame,ERRAND_ITEM,ErrandGoal,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2196,ErrandGoalGiveInventory,MoreGame,ERRAND_ITEM,ErrandGoal,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2209,ErrandGoalUseUpInventory,MoreGame,ERRAND_ITEM,ErrandGoal,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1851,AWGameState,GameTypes,GAMESTATE_INVENTORY,GameState,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1591,FPSGameState,FPSGame,GAMESTATE_INVENTORY,Inventory,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+48,GameState,Postal2Game,GAMESTATE_INVENTORY,FPSGameState,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+307,PLBaseGameState,PLBase,GAMESTATE_INVENTORY,AWGameState,,,,,,,,,,,NO,NONE,UNKNOWN
+274,PLGameState,(name_conflict)_PLGame,GAMESTATE_INVENTORY,PLBaseGameState,,,,,,,,,,,NO,NONE,UNKNOWN
+383,PLGameState,PLGame,GAMESTATE_INVENTORY,PLBaseGameState,,,,,,,,,,,NO,NONE,UNKNOWN
+394,TWPGameState,PLGame,GAMESTATE_INVENTORY,PLGameState,,,,,,,,,,,NO,NONE,UNKNOWN
+426,ACPartInv,PLInventory,OWNED_ITEM,OwnedInv,,,,,,,,,,,NO,NONE,UNKNOWN
+2149,AlternatorInv,Inventory,OWNED_ITEM,OwnedInv,400,,,,class'AlternatorPickup',,true,,,,NO,v1407-stp declaration,CORROBORATED
+2507,ArcadeMoneyInv,PostalArcade,OWNED_ITEM,MoneyInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+867,AWNukeInv,AWInventory,OWNED_ITEM,OwnedInv,,,,,Class'AWInventory.AWNukePickup',,True,,,,NO,v1407-kizoky declaration,CORROBORATED
+476,BlastingCapInv,PLInventory,OWNED_ITEM,OwnedInv,,,,,,,,,,,NO,NONE,UNKNOWN
+2021,BodyArmorInv,Inventory,OWNED_ITEM,KevlarInv,,,,,class'BodyArmorPickup',,true,,,true,NO,v1407-stp declaration,CORROBORATED
+1975,BookInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'BookPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+459,C4Inv,PLInventory,OWNED_ITEM,OwnedInv,,,,,,,,,,,NO,NONE,UNKNOWN
+2026,CatnipInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'CatnipPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2139,CitationInv,Inventory,OWNED_ITEM,BookInv,300,,,,class'CitationPickup',,false,,,,NO,v1407-stp declaration,CORROBORATED
+1957,ClothesInv,Inventory,OWNED_ITEM,OwnedInv,,,1,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2020,CopClothesInv,Inventory,OWNED_ITEM,ClothesInv,0,,,,class'CopClothesPickup',,true,,,,NO,v1407-stp declaration,CORROBORATED
+2019,CopRadarPlugInv,Inventory,OWNED_ITEM,GunRadarPlugInv,,,,,class'CopRadarPlugPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2041,CrackColaInv,Inventory,OWNED_ITEM,OwnedInv,,,,,Class'CrackColaPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+494,CureInv,PLInventory,OWNED_ITEM,OwnedInv,,,,,,,,,,,NO,NONE,UNKNOWN
+2029,DogTreatInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'DogTreatPickup',,,true,,,NO,v1407-stp declaration,CORROBORATED
+1944,DonutInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'DonutPickup',,,true,,,NO,v1407-stp declaration,CORROBORATED
+2030,DonutInvAuto,Inventory,OWNED_ITEM,OwnedInv,,,,,Class'Inventory.DonutPickup',,True,,,True,NO,v1407-kizoky declaration,CORROBORATED
+464,DualWieldInv,PLInventory,OWNED_ITEM,OwnedInv,,,,,,,,,,,NO,NONE,UNKNOWN
+2129,DudeClothesInv,Inventory,OWNED_ITEM,ClothesInv,100,,,,class'DudeClothesPickup',,true,,,,NO,v1407-stp declaration,CORROBORATED
+2014,FastFoodInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'FastFoodPickup',,,true,,,NO,v1407-stp declaration,CORROBORATED
+2031,FastFoodInvAuto,Inventory,OWNED_ITEM,OwnedInv,,,,,Class'Inventory.FastFoodPickup',,True,,,True,NO,v1407-kizoky declaration,CORROBORATED
+1964,FlavinInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'FlavinPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2126,GaryBookInv,Inventory,OWNED_ITEM,BookInv,0,,,,class'GaryBookPickup',,true,,,,NO,v1407-stp declaration,CORROBORATED
+863,GaryHeadInv,AWInventory,OWNED_ITEM,OwnedInv,,,,,Class'AWInventory.GaryHeadPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2003,GiftInv,Inventory,OWNED_ITEM,KrotchyInv,,,,,class'GiftPickup',,false,,,,NO,v1407-stp declaration,CORROBORATED
+2017,GimpClothesInv,Inventory,OWNED_ITEM,ClothesInv,0,,,,class'GimpClothesPickup',,true,,,,NO,v1407-stp declaration,CORROBORATED
+2121,GimpClothesInvErrand,Inventory,OWNED_ITEM,GimpClothesInv,,,,,class'GimpClothesPickupErrand',,,,,,NO,v1407-stp declaration,CORROBORATED
+1988,GunRadarPlugInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'GunRadarPlugPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+458,JunkInv,PLInventory,OWNED_ITEM,OwnedInv,,,,,,,,,,,NO,NONE,UNKNOWN
+1955,KevlarInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'KevlarPickup',,true,,,true,NO,v1407-stp declaration,CORROBORATED
+2002,KrotchyInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'KrotchyPickup',,true,,,,NO,v1407-stp declaration,CORROBORATED
+446,LawmanClothesInv,PLInventory,OWNED_ITEM,ClothesInv,,,,,,,,,,,NO,NONE,UNKNOWN
+2459,LeprechaunGaryInv,Postal2Holidays,OWNED_ITEM,OwnedInv,,,,,class'LeprechaunGaryPickup',,false,,,,NO,v1407-kizoky declaration,CORROBORATED
+1999,librarybookinv,Inventory,OWNED_ITEM,BookInv,40,,,,class'LibraryBookPickup',,false,,,,NO,v1407-stp declaration,CORROBORATED
+2033,medkitinv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'MedKitPickup',,true,,,true,NO,v1407-stp declaration,CORROBORATED
+2098,MilkInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'MilkPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+430,MotherboardInv,PLInventory,OWNED_ITEM,OwnedInv,,,,,,,,,,,NO,NONE,UNKNOWN
+1991,NewspaperInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'NewspaperPickup',,,,,true,NO,v1407-stp declaration,CORROBORATED
+2083,ParcelInv,Inventory,OWNED_ITEM,OwnedInv,20,,,,class'ParcelPickup',,true,,,,NO,v1407-stp declaration,CORROBORATED
+547,PartnerRadioPowerupInv,PLPawns,OWNED_ITEM,OwnedInv,,,,,,,,,,,NO,NONE,UNKNOWN
+2081,paycheckinv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'PaycheckPickup',,false,,,,NO,v1407-stp declaration,CORROBORATED
+2035,PillsInv,Inventory,OWNED_ITEM,OwnedInv,0,,,,class'PillsPickup',,true,,,,NO,v1407-stp declaration,CORROBORATED
+2011,PizzaInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'PizzaPickup',,,true,,,NO,v1407-stp declaration,CORROBORATED
+2036,PizzaInvAuto,Inventory,OWNED_ITEM,OwnedInv,,,,,Class'Inventory.PizzaPickup',,True,,,True,NO,v1407-kizoky declaration,CORROBORATED
+497,PLNewspaperInv,PLInventory,OWNED_ITEM,NewspaperInv,,,,,,,,,,,NO,NONE,UNKNOWN
+505,PokerChipInv,PLInventory,OWNED_ITEM,JunkInv,,,,,,,,,,,NO,NONE,UNKNOWN
+1922,RadarInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'RadarPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2010,RadarTargetInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'RadarTargetPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2018,RocketCamInv,Inventory,OWNED_ITEM,GunRadarPlugInv,,,,,class'RocketCamPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2049,SteakInv,Inventory,OWNED_ITEM,OwnedInv,200,,,,class'SteakPickup',,true,,,,NO,v1407-stp declaration,CORROBORATED
+493,StiltsInv,PLInventory,OWNED_ITEM,OwnedInv,,,,,,,,,,,NO,NONE,UNKNOWN
+484,TicketInv,PLInventory,OWNED_ITEM,OwnedInv,,,,,,,,,,,NO,NONE,UNKNOWN
+474,ToiletPaperInv,PLInventory,OWNED_ITEM,OwnedInv,,,,,,,,,,,NO,NONE,UNKNOWN
+2047,TreeInv,Inventory,OWNED_ITEM,OwnedInv,0,,,,class'TreePickup',,true,,,,NO,v1407-stp declaration,CORROBORATED
+2009,VRReduxInv,Inventory,OWNED_ITEM,OwnedInv,,,,,class'VRReduxPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+433,WaterBottleInv,PLInventory,OWNED_ITEM,OwnedInv,,,,,,,,,,,NO,NONE,UNKNOWN
+454,ACPartPickup,PLInventory,PICKUP,OwnedPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2148,AlternatorPickup,Inventory,PICKUP,OwnedPickup,400,,,class'AlternatorInv',,,true,,,,NO,v1407-stp declaration,CORROBORATED
+1370,Ammo,Engine,PICKUP,Pickup,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2513,ArcadeMoneyPickup,PostalArcade,PICKUP,MoneyPickup,,,,Class'ArcadeMoneyInv',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1362,ArmorPickup,Engine,PICKUP,Pickup,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+865,AWNukePickup,AWInventory,PICKUP,OwnedPickup,,,,Class'AWInventory.AWNukeInv',,,True,,,,NO,v1407-kizoky declaration,CORROBORATED
+473,BlastingCapPickup,PLInventory,PICKUP,OwnedPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+1992,BodyArmorPickup,Inventory,PICKUP,KevlarPickup,,,,class'BodyArmorInv',,,true,,,,NO,v1407-stp declaration,CORROBORATED
+1973,BookPickup,Inventory,PICKUP,OwnedPickup,,,,class'BookInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+460,C4Pickup,PLInventory,PICKUP,OwnedPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+1931,CatnipPickup,Inventory,PICKUP,OwnedPickup,,,,class'CatnipInv',,class'CatnipMarker',,,,,NO,v1407-stp declaration,CORROBORATED
+2138,CitationPickup,Inventory,PICKUP,BookPickup,300,,,class'CitationInv',,,false,,,,NO,v1407-stp declaration,CORROBORATED
+1983,ClothesPickup,Inventory,PICKUP,OwnedPickup,,,,None,,,true,,,,NO,v1407-stp declaration,CORROBORATED
+2136,CopClothesPickup,Inventory,PICKUP,ClothesPickup,20,,,class'CopClothesInv',,,true,,,,NO,v1407-stp declaration,CORROBORATED
+2135,CopRadarPlugPickup,Inventory,PICKUP,GunRadarPlugPickup,,,,class'CopRadarPlugInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+2130,CrackColaPickup,Inventory,PICKUP,OwnedPickup,,,,Class'CrackColaInv',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+481,CurePickup,PLInventory,PICKUP,OwnedPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2159,DogTreatBoxPickup,Inventory,PICKUP,DogTreatPickup,,5,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2013,DogTreatPickup,Inventory,PICKUP,OwnedPickup,,,,class'DogTreatInv',,class'OtherFoodMarker',,true,,,NO,v1407-stp declaration,CORROBORATED
+2005,DonutPickup,Inventory,PICKUP,OwnedPickup,,,,class'DonutInv',,class'DonutMarker',,true,,,NO,v1407-stp declaration,CORROBORATED
+479,DualWieldPickup,PLInventory,PICKUP,OwnedPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2128,DudeClothesPickup,Inventory,PICKUP,ClothesPickup,100,,,class'DudeClothesInv',,,true,,,,NO,v1407-stp declaration,CORROBORATED
+2004,FastFoodPickup,Inventory,PICKUP,OwnedPickup,,,,class'FastFoodInv',,class'OtherFoodMarker',,true,,,NO,v1407-stp declaration,CORROBORATED
+1929,FlavinPickup,Inventory,PICKUP,OwnedPickup,,,,class'FlavinInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+2125,GaryBookPickup,Inventory,PICKUP,BookPickup,0,,,class'GaryBookInv',,,true,,,,NO,v1407-stp declaration,CORROBORATED
+857,GaryHeadPickup,AWInventory,PICKUP,OwnedPickup,,,,Class'AWInventory.GaryHeadInv',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2122,GiftPickup,Inventory,PICKUP,KrotchyPickup,0,,,class'GiftInv',,,false,,,,NO,v1407-stp declaration,CORROBORATED
+1994,GimpClothesPickup,Inventory,PICKUP,ClothesPickup,20,,,class'GimpClothesInv',,,true,,,,NO,v1407-stp declaration,CORROBORATED
+1995,GimpClothesPickupErrand,Inventory,PICKUP,GimpClothesPickup,,,,class'GimpClothesInvErrand',,,,,,,NO,v1407-stp declaration,CORROBORATED
+1989,GunRadarPlugPickup,Inventory,PICKUP,OwnedPickup,,,,class'GunRadarPlugInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+1966,KevlarPickup,Inventory,PICKUP,OwnedPickup,,,,class'KevlarInv',,,true,,,,NO,v1407-stp declaration,CORROBORATED
+2016,KrotchyPickup,Inventory,PICKUP,OwnedPickup,0,,,class'KrotchyInv',,,true,,,,NO,v1407-stp declaration,CORROBORATED
+468,LawmanClothesPickup,PLInventory,PICKUP,ClothesPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2488,LeprechaunGaryPickup,Postal2Holidays,PICKUP,OwnedPickup,0,,,class'LeprechaunGaryInv',,,false,,,,NO,v1407-kizoky declaration,CORROBORATED
+2106,LibraryBookPickup,Inventory,PICKUP,BookPickup,40,,,class'LibraryBookInv',,,false,,,,NO,v1407-stp declaration,CORROBORATED
+2012,MedKitPickup,Inventory,PICKUP,OwnedPickup,,,,,,,true,,,,NO,v1407-stp declaration,CORROBORATED
+2097,MilkPickup,Inventory,PICKUP,OwnedPickup,5,,,class'MilkInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+471,MotherboardPickup,PLInventory,PICKUP,OwnedPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2084,NewspaperPickup,Inventory,PICKUP,OwnedPickup,,,,class'NewspaperInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+71,P2AmmoPickup,Postal2Game,PICKUP,Ammo,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+89,P2PowerupPickup,Postal2Game,PICKUP,Pickup,,1.0000000,,,,,,,,,NO,v5100 declaration,CONFIRMED
+2082,ParcelPickup,Inventory,PICKUP,OwnedPickup,20,,,class'ParcelInv',,,true,,,,NO,v1407-stp declaration,CORROBORATED
+671,PartnerRadioPowerupPickup,PLPawns,PICKUP,OwnedPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2080,PaycheckPickup,Inventory,PICKUP,OwnedPickup,150,,,class'PaycheckInv',,,false,,,,NO,v1407-stp declaration,CORROBORATED
+1300,Pickup,Engine,PICKUP,Actor,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2183,PickupSpawner,MoreGame,PICKUP,Spawner,,0,,,class'Pickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2079,PillsPickup,Inventory,PICKUP,OwnedPickup,0,,,class'PillsInv',,,true,,,,NO,v1407-stp declaration,CORROBORATED
+2001,PizzaPickup,Inventory,PICKUP,OwnedPickup,,,,class'PizzaInv',,class'OtherFoodMarker',,true,,,NO,v1407-stp declaration,CORROBORATED
+503,PLNewspaperPickup,PLInventory,PICKUP,NewspaperPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+509,PokerChipPickup,PLInventory,PICKUP,OwnedPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2071,RadarPickup,Inventory,PICKUP,OwnedPickup,,60,,class'RadarInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+2034,RadarTargetPickup,Inventory,PICKUP,OwnedPickup,,,,class'RadarTargetInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+2064,RocketCamPickup,Inventory,PICKUP,GunRadarPlugPickup,,,,class'RocketCamInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+1403,StationaryWeapons,Engine,PICKUP,Pickup,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2154,StatPickup,Inventory,PICKUP,OwnedPickup,,,,class'StatInv',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2048,SteakPickup,Inventory,PICKUP,OwnedPickup,100,,,class'SteakInv',,,true,,,,NO,v1407-stp declaration,CORROBORATED
+491,StiltsPickup,PLInventory,PICKUP,OwnedPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+480,TicketPickup,PLInventory,PICKUP,OwnedPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+472,ToiletPaperPickup,PLInventory,PICKUP,OwnedPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2046,TreePickup,Inventory,PICKUP,OwnedPickup,0,,,class'TreeInv',,,true,,,,NO,v1407-stp declaration,CORROBORATED
+2044,VRReduxPickup,Inventory,PICKUP,OwnedPickup,,,,class'VRReduxInv',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+469,WaterBottlePickup,PLInventory,PICKUP,OwnedPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+1353,WeaponPickup,Engine,PICKUP,Pickup,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1313,Armor,Engine,POWERUP,Powerups,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+967,AWCatInv,AWPawns,POWERUP,catinv,,,,,Class'AWPawns.AWCatPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+999,BurnCatInv,AWPawns,POWERUP,AWCatInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1939,catinv,Inventory,POWERUP,P2PowerupInv,,,,,class'CatPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+1949,CrackInv,Inventory,POWERUP,P2PowerupInv,,,,,class'CrackPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2007,MapInv,Inventory,POWERUP,P2PowerupInv,,,,,None,,,,,,NO,v1407-stp declaration,CORROBORATED
+68,OwnedInv,Postal2Game,POWERUP,P2PowerupInv,,,,,,,,,,,YES,v5100 declaration,CONFIRMED
+88,P2PowerupInv,Postal2Game,POWERUP,Powerups,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+510,PLMapInv,PLInventory,POWERUP,MapInv,,,,,,,,,,,NO,NONE,UNKNOWN
+1312,Powerups,Engine,POWERUP,Inventory,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+2008,StatInv,Inventory,POWERUP,P2PowerupInv,,,,,,,,,true,,NO,v1407-kizoky declaration,CORROBORATED
+2152,VaseInv,Inventory,POWERUP,P2PowerupInv,,,,,class'VasePickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1003,AWCatPickup,AWPawns,POWERUP_PICKUP,CatPickup,,,,Class'AWPawns.AWCatInv',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2143,CatPickup,Inventory,POWERUP_PICKUP,P2PowerupPickup,,,,class'CatInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+1967,CrackPickup,Inventory,POWERUP_PICKUP,P2PowerupPickup,,,,class'CrackInv',,,,,,,NO,v1407-stp declaration,CORROBORATED
+1935,MultiPickup,Inventory,POWERUP_PICKUP,P2PowerupPickup,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+69,OwnedPickup,Postal2Game,POWERUP_PICKUP,P2PowerupPickup,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+2045,VasePickup,Inventory,POWERUP_PICKUP,P2PowerupPickup,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+120,RobbedInv,Postal2Game,SPECIAL_ITEM,TravelInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+126,StorePoint,Postal2Game,STORE,InterestPoint,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+41,DoorTravelInv,Postal2Game,TRAVEL_INV,TravelInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+108,PawnTravelInv,Postal2Game,TRAVEL_INV,TravelInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+113,PickupTravelInv,Postal2Game,TRAVEL_INV,TravelInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+114,PowerupTravelInv,Postal2Game,TRAVEL_INV,TravelInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1594,TravelInv,FPSGame,TRAVEL_INV,Inventory,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+130,TriggerTravelInv,Postal2Game,TRAVEL_INV,TravelInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+132,WeaponTravelInv,Postal2Game,TRAVEL_INV,TravelInv,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+133,WindowTravelInv,Postal2Game,TRAVEL_INV,TravelInv,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+856,AWGrenadeWeapon,AWInventory,WEAPON,GrenadeWeapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+883,AWPGrenadeLauncherWeapon,AWPStuff,WEAPON,LauncherWeapon,,,,,Class'AWPGrenadeLauncherPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1216,AxeWeapon,EDStuff,WEAPON,P2BloodWeapon,,,,,Class'AxePickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1213,BaliWeapon,EDStuff,WEAPON,P2BloodWeapon,,,,,Class'BaliPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+887,BaseballBatWeapon,AWPStuff,WEAPON,ShovelWeapon,,,,,Class'BaseballBatPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1950,BatonWeapon,Inventory,WEAPON,ShovelWeapon,,,,,class'BatonPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2145,BatonWeaponSS,Inventory,WEAPON,BatonWeapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+437,BeanBagWeapon,PLInventory,WEAPON,P2Weapon,,,,,,,,,,,NO,NONE,UNKNOWN
+1223,BetaShotgunWeapon,EDStuff,WEAPON,CatableWeapon,,,,,class'BetaShotgunPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1139,BloodWeapon,BasePeople,WEAPON,P2Weapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+416,BoltonEditor,PLInventory,WEAPON,P2Weapon,,,,,,,,,,,NO,NONE,UNKNOWN
+1954,BoxLauncherWeapon,Inventory,WEAPON,LauncherWeapon,,,,,Class'BoxLauncherPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+543,BucketWeapon,PLPawns,WEAPON,P2WeaponStreaming,,,,,,,,,,,NO,NONE,UNKNOWN
+427,CanWeapon,PLInventory,WEAPON,ClipboardWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+1903,CatableWeapon,Inventory,WEAPON,P2Weapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+878,CatLauncherWeapon,AWPStuff,WEAPON,LauncherWeapon,,,,,Class'CatLauncherPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2140,CellPhoneWeapon,Inventory,WEAPON,P2Weapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+873,ChainsawWeapon,AWPStuff,WEAPON,P2WeaponStreaming,,,,,class'ChainsawPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1986,ClipboardWeapon,Inventory,WEAPON,P2Weapon,,,,,class'ClipboardPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+1980,CowHeadBaseWeapon,Inventory,WEAPON,P2Weapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1981,CowHeadWeapon,Inventory,WEAPON,CowHeadBaseWeapon,,,,,class'CowHeadPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2131,CowHeadWeaponSS,Inventory,WEAPON,CowHeadWeapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1908,DualCatableWeapon,Inventory,WEAPON,P2DualWieldWeapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1915,DualGrenadeWeapon,Inventory,WEAPON,DualCatableWeapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+905,DustersWeapon,AWPStuff,WEAPON,FistsWeapon,,,,,class'DustersPickup',,,,false,,NO,v1407-kizoky declaration,CORROBORATED
+1224,DynamiteWeapon,EDStuff,WEAPON,GrenadeWeapon,,,,,class'DynamitePickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1210,EDWeapon,EDStuff,WEAPON,DualCatableWeapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+434,EnsmallenWeapon,PLInventory,WEAPON,P2Weapon,,,,,,,,,,,NO,NONE,UNKNOWN
+512,EnsmallenWeaponCheat,PLInventory,WEAPON,EnsmallenWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+490,FakeC4Weapon,PLInventory,WEAPON,CellPhoneWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+511,FakePhotoWeapon,PLInventory,WEAPON,CellPhoneWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+431,FGrenadeWeapon,PLInventory,WEAPON,GrenadeWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+1961,FistsWeapon,Inventory,WEAPON,ShovelWeapon,,,,,None,,,,true,,NO,v1407-kizoky declaration,CORROBORATED
+901,FlameWeapon,AWPStuff,WEAPON,P2WeaponStreaming,,,,,class'FlamePickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1993,FootWeapon,Inventory,WEAPON,ShovelWeapon,,,,,None // make sure not to inherit from shovel,,,,,,NO,v1407-stp declaration,CORROBORATED
+855,GaryHeadWeapon,AWInventory,WEAPON,P2Weapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1937,GasCanWeapon,Inventory,WEAPON,P2WeaponStreaming,,,,,class'GasCanPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+1209,GrenadeLauncherWeapon,EDStuff,WEAPON,DualCatableWeapon,,,,,Class'GrenadeLauncherPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1911,GrenadeWeapon,Inventory,WEAPON,CatableWeapon,,,,,class'GrenadePickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2118,GrenadeWeaponSS,Inventory,WEAPON,GrenadeWeapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1227,GSelectWeapon,EDStuff,WEAPON,EDWeapon,,,,,Class'GSelectPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1244,GSelectWeaponReloadable,EDStuff,WEAPON,GSelectWeapon,,,,,Class'GSelectPickupReloadable',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+475,HammerWeapon,PLInventory,WEAPON,BatonWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+2115,HandCuffsWeapon,Inventory,WEAPON,P2Weapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1934,HandsWeapon,Inventory,WEAPON,P2Weapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1982,HandsWeaponLeft,Inventory,WEAPON,HandsWeapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2157,HandsWeaponSS,Inventory,WEAPON,HandsWeapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1942,LauncherWeapon,Inventory,WEAPON,DualGrenadeWeapon,,,,,class'LauncherPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2107,LauncherWeaponSS,Inventory,WEAPON,LauncherWeapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+425,LeverActionShotgunWeapon,PLInventory,WEAPON,DualCatableWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+844,MacheteWeapon,AWInventory,WEAPON,P2BloodWeapon,,,,,Class'AWInventory.MachetePickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1985,MachineGunWeapon,Inventory,WEAPON,DualCatableWeapon,,,,,class'MachineGunPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2101,MachineGunWeaponSS,Inventory,WEAPON,MachineGunWeapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1974,MatchesWeapon,Inventory,WEAPON,P2Weapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+936,MightyFootWeapon,AWPStuff,WEAPON,FootWeapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1976,MolotovWeapon,Inventory,WEAPON,GrenadeWeapon,,,,,class'MolotovPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2093,MolotovWeaponSS,Inventory,WEAPON,MolotovWeapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1226,MP5Weapon,EDStuff,WEAPON,EDWeapon,,,,,Class'MP5Pickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1240,MP5Weapon_NPC,EDStuff,WEAPON,MachineGunWeapon,,,,,Class'MP5Pickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1241,MP5WeaponReloadable,EDStuff,WEAPON,MP5Weapon,,,,,Class'MP5PickupReloadable',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1930,MrDKNadeWeapon,Inventory,WEAPON,GrenadeWeapon,,,,,Class'MrDKNadePickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2089,MrDKNadeWeaponSS,Inventory,WEAPON,MrDKNadeWeapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1951,NapalmWeapon,Inventory,WEAPON,P2DualWieldWeapon,,,,,class'NapalmPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+1924,NPCUrethraWeapon,Inventory,WEAPON,P2WeaponStreaming,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+881,NukeWeapon,AWPStuff,WEAPON,LauncherWeapon,,,,,Class'NukePickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+72,P2BloodWeapon,Postal2Game,WEAPON,P2Weapon,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+76,P2DualWieldWeapon,Postal2Game,WEAPON,P2Weapon,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+2431,P2EHandsWeapon,Postal2Extras,WEAPON,HandsWeapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+99,P2Weapon,Postal2Game,WEAPON,Weapon,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+103,P2WeaponStreaming,Postal2Game,WEAPON,P2Weapon,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+527,PartnerRadioWeapon,PLPawns,WEAPON,P2Weapon,,,,,,,,,,,NO,NONE,UNKNOWN
+436,PhotoWeapon,PLInventory,WEAPON,ClipboardWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+1978,PistolWeapon,Inventory,WEAPON,DualCatableWeapon,,,,,class'PistolPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2074,PistolWeaponSS,Inventory,WEAPON,PistolWeapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+879,PitchforkWeapon,AWPStuff,WEAPON,ShovelWeapon,,,,,class'PitchforkPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+424,PL_DildoWeapon,PLInventory,WEAPON,BatonWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+1952,PlagueWeapon,Inventory,WEAPON,NapalmWeapon,,,,,class'PlaguePickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+428,PLDualWieldWeapon,PLInventory,WEAPON,P2DualWieldWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+508,PLHandsWeapon,PLInventory,WEAPON,HandsWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+440,PLHandsWeaponLeft,PLInventory,WEAPON,HandsWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+470,PLSwordWeapon,PLInventory,WEAPON,MacheteWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+2383,ProtestSignWeapon,P2R,WEAPON,ProtestSignWeaponBase,,,,,Class'ProtestSignPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2392,ProtestSignWeapon_NoDrop,P2R,WEAPON,ProtestSignWeapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2150,ProtestSignWeaponBase,Inventory,WEAPON,ShovelWeapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2391,ProtestSignWeaponSS,P2R,WEAPON,ProtestSignWeapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+418,RevolverWeapon,PLInventory,WEAPON,DualCatableWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+1904,RifleWeapon,Inventory,WEAPON,CatableWeapon,,,,,class'RiflePickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2065,RifleWeaponSS,Inventory,WEAPON,RifleWeapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+896,SawnOffWeapon,AWPStuff,WEAPON,DualCatableWeapon,,,,,class'SawnOffPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1958,ScissorsWeapon,Inventory,WEAPON,P2DualWieldWeapon,,,,,class'ScissorsPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2060,ScissorsWeaponSS,Inventory,WEAPON,ScissorsWeapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+845,ScytheWeapon,AWInventory,WEAPON,P2BloodWeapon,,,,,Class'AWInventory.ScythePickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1217,ShearsWeapon,EDStuff,WEAPON,P2BloodWeapon,,,,,Class'ShearsPickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1923,ShockerWeapon,Inventory,WEAPON,P2WeaponStreaming,,,,,class'ShockerPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+1984,ShotGunWeapon,Inventory,WEAPON,DualCatableWeapon,,,,,class'ShotGunPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2053,ShotGunWeaponSS,Inventory,WEAPON,ShotGunWeapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1916,ShovelWeapon,Inventory,WEAPON,P2BloodWeapon,,,,,class'ShovelPickup',,,,,,NO,v1407-stp declaration,CORROBORATED
+2050,ShovelWeaponSS,Inventory,WEAPON,ShovelWeapon,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+842,SledgeWeapon,AWInventory,WEAPON,P2BloodWeapon,,,,,Class'AWInventory.SledgePickup',,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1912,UrethraWeapon,Inventory,WEAPON,P2WeaponStreaming,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+1283,Weapon,Engine,WEAPON,Inventory,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+421,WeedWeapon,PLInventory,WEAPON,ChainsawWeapon,,,,,,,,,,,NO,NONE,UNKNOWN
+1997,xNPCUrethraWeapon,Inventory,WEAPON,UrethraWeapon,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+913,AWPGrenadeLauncherPickup,AWPStuff,WEAPON_PICKUP,P2WeaponPickup,,,,Class'AWPGrenadeLauncherWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1254,AxePickup,EDStuff,WEAPON_PICKUP,P2WeaponPickup,,,,Class'AxeWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1252,BaliPickup,EDStuff,WEAPON_PICKUP,P2WeaponPickup,,,,Class'BaliWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+915,BaseballBatPickup,AWPStuff,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2146,BatonPickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,class'BatonWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+456,BeanBagGunPickup,PLInventory,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+1237,BetaShotgunPickup,EDStuff,WEAPON_PICKUP,P2WeaponPickup,,,,class'BetaShotgunWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+465,BoltonEditorPickup,PLInventory,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2037,BoxLauncherPickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,Class'BoxLauncherWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+624,BucketPickup,PLPawns,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+492,CanPickup,PLInventory,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+919,CatLauncherPickup,AWPStuff,WEAPON_PICKUP,LauncherPickup,,,,Class'CatLauncherWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+882,ChainsawPickup,AWPStuff,WEAPON_PICKUP,P2WeaponPickup,,,,Class'ChainsawWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2038,ClipboardPickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,class'ClipboardWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+2132,CowHeadPickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,class'CowHeadWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+921,DustersPickup,AWPStuff,WEAPON_PICKUP,P2WeaponPickup,,,,class'DustersWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1222,DynamitePickup,EDStuff,WEAPON_PICKUP,P2WeaponPickup,,,,Class'DynamiteWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+486,EnsmallenPickup,PLInventory,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+495,FGrenadePickup,PLInventory,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+924,FlamePickup,AWPStuff,WEAPON_PICKUP,P2WeaponPickup,,,,class'FlameWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1965,GasCanPickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,class'GasCanWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+1247,GrenadeLauncherPickup,EDStuff,WEAPON_PICKUP,P2WeaponPickup,,,,Class'GrenadeLauncherWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1946,GrenadePickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,class'GrenadeWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+1232,GSelectPickup,EDStuff,WEAPON_PICKUP,P2DualWieldWeaponPickup,,,,class'GSelectWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1245,GSelectPickupReloadable,EDStuff,WEAPON_PICKUP,GSelectPickup,,,,Class'GSelectWeaponReloadable',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+483,HammerPickup,PLInventory,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2108,LauncherPickup,Inventory,WEAPON_PICKUP,P2DualWieldWeaponPickup,,,,class'LauncherWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+462,LeverActionShotgunPickup,PLInventory,WEAPON_PICKUP,P2DualWieldWeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+858,MachetePickup,AWInventory,WEAPON_PICKUP,P2BloodWeaponPickup,,,,Class'AWInventory.MacheteWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2102,MachineGunPickup,Inventory,WEAPON_PICKUP,P2DualWieldWeaponPickup,,,,class'MachineGunWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+2094,MolotovPickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,class'MolotovWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+1230,MP5Pickup,EDStuff,WEAPON_PICKUP,P2DualWieldWeaponPickup,,,,Class'MP5Weapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1242,MP5PickupReloadable,EDStuff,WEAPON_PICKUP,MP5Pickup,,,,Class'MP5WeaponReloadable',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1943,MrDKNadePickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,Class'MrDKNadeWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2086,NapalmPickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,class'NapalmWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+2085,NapalmPickupErrand,Inventory,WEAPON_PICKUP,P2WeaponPickupErrand,,,,class'NapalmWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+908,NukePickup,AWPStuff,WEAPON_PICKUP,P2WeaponPickup,,,,Class'NukeWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+73,P2BloodWeaponPickup,Postal2Game,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+77,P2DualWieldWeaponPickup,Postal2Game,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+101,P2WeaponPickup,Postal2Game,WEAPON_PICKUP,WeaponPickup,,,,,,,,,,,NO,v5100 declaration,CONFIRMED
+102,P2WeaponPickupErrand,Postal2Game,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+612,PartnerRadioPickup,PLPawns,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+482,PhotoPickup,PLInventory,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2075,PistolPickup,Inventory,WEAPON_PICKUP,P2DualWieldWeaponPickup,,,,class'PistolWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+934,PitchforkPickup,AWPStuff,WEAPON_PICKUP,P2WeaponPickup,,,,class'PitchforkWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+452,PL_DildoPickup,PLInventory,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2040,PlaguePickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,class'PlagueWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+451,PLSwordPickup,PLInventory,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2386,ProtestSignPickup,P2R,WEAPON_PICKUP,P2WeaponPickup,,,,Class'ProtestSignWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+443,RevolverPickup,PLInventory,WEAPON_PICKUP,P2DualWieldWeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN
+2067,RiflePickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,class'RifleWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+931,SawnOffPickup,AWPStuff,WEAPON_PICKUP,P2WeaponPickup,,,,Class'SawnOffWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1956,ScissorsPickup,Inventory,WEAPON_PICKUP,P2DualWieldWeaponPickup,,,,class'ScissorsWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+2061,ScissorsPickupSingle,Inventory,WEAPON_PICKUP,ScissorsPickup,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+852,ScythePickup,AWInventory,WEAPON_PICKUP,P2BloodWeaponPickup,,,,Class'AWInventory.ScytheWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1239,ShearsPickup,EDStuff,WEAPON_PICKUP,P2WeaponPickup,,,,Class'ShearsWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+1963,ShockerPickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,class'ShockerWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+2054,ShotGunPickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,class'ShotGunWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+2051,ShovelPickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,class'ShovelWeapon',,,,,,,NO,v1407-stp declaration,CORROBORATED
+853,SledgePickup,AWInventory,WEAPON_PICKUP,P2BloodWeaponPickup,,,,Class'AWInventory.SledgeWeapon',,,,,,,NO,v1407-kizoky declaration,CORROBORATED
+2153,TazerPickup,Inventory,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,v1407-stp declaration,CORROBORATED
+453,WeedPickup,PLInventory,WEAPON_PICKUP,P2WeaponPickup,,,,,,,,,,,NO,NONE,UNKNOWN

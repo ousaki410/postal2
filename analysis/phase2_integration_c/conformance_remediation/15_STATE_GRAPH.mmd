@@ -1,0 +1,46 @@
+%% State graph generated mechanically from 06_STATE_GRAPH.csv and 03_CANONICAL_GRAPH_NODES.csv
+%% Edge labels are property transition / edge_type / certainty.
+flowchart LR
+    OBJ_GAMEINFO_INSTANCE["GameInfo instance"]
+    OBJ_PAWN_INSTANCE["Pawn instance"]
+    FUN_GAMEINFO_POSTLOGIN["GameInfo.PostLogin"]
+    FUN_GAMEINFO_STARTMATCH["GameInfo.StartMatch"]
+    FUN_GAMEINFO_PROCESSSERVERTRAVEL["GameInfo.ProcessServerTravel"]
+    FUN_PAWN_PLAYDYING["Pawn.PlayDying"]
+    FUN_ACTION_NEXTDAY_INITACTIONFOR["ACTION_NextDayNoSend.InitActionFor"]
+    FUN_DUDEPLAYER_POSTLOADGAME["DudePlayer.PostLoadGame"]
+    FUN_DUDEPLAYER_TRAVELPOSTACCEPT["DudePlayer.TravelPostAccept"]
+    STA_GAMEINFO_WAITING_FOR_PLAYERS_FALSE["bWaitingToStartMatch=false"]
+    STA_GAMEINFO_MATCH_STARTED["bMatchHasBegun=true"]
+    STA_PAWN_DEATH_PLAYED["bPlayedDeath=true"]
+    STA_LOAD_RESTORED["Load-time appearance/loadout restored"]
+    STA_DAY_INCREMENTED["Day incremented"]
+    STA_TRAVEL_REQUESTED["Server travel requested"]
+    STA_BDELAYEDSTART_TRUE["bDelayedStart=true read in PostLogin"]
+    BND_DAY_WRITE_UNKNOWN["Unresolved day-write site"]
+    FUN_GAMEINFO_STARTMATCH -->|"bWaitingToStartMatch: true -> false / STATE_WRITE / CONFIRMED"| STA_GAMEINFO_WAITING_FOR_PLAYERS_FALSE
+    FUN_GAMEINFO_STARTMATCH -->|"bMatchHasBegun: false -> true / STATE_WRITE / CONFIRMED"| STA_GAMEINFO_MATCH_STARTED
+    OBJ_GAMEINFO_INSTANCE -->|"match lifecycle: not-started -> started / STATE_TRANSITION / CONFIRMED"| STA_GAMEINFO_MATCH_STARTED
+    FUN_PAWN_PLAYDYING -->|"bPlayedDeath: false -> true / STATE_WRITE / CONFIRMED"| STA_PAWN_DEATH_PLAYED
+    OBJ_PAWN_INSTANCE -->|"death animation state: not-played -> played / STATE_TRANSITION / CONFIRMED"| STA_PAWN_DEATH_PLAYED
+    FUN_DUDEPLAYER_POSTLOADGAME -->|"appearance/loadout: loaded -> restored / STATE_TRANSITION / CONFIRMED"| STA_LOAD_RESTORED
+    FUN_DUDEPLAYER_TRAVELPOSTACCEPT -->|"first-level-of-day load: normal travel -> full restore / STATE_TRANSITION / PARTIALLY_CONFIRMED"| STA_LOAD_RESTORED
+    FUN_ACTION_NEXTDAY_INITACTIONFOR -->|"day counter: day N -> day N+1 / DAY_TRANSITION / CONFIRMED"| STA_DAY_INCREMENTED
+    FUN_GAMEINFO_PROCESSSERVERTRAVEL -->|"server travel: stable -> requested / LEVEL_TRAVEL / CONFIRMED"| STA_TRAVEL_REQUESTED
+    BND_DAY_WRITE_UNKNOWN -->|"day-write coverage: unknown -> possibly more writes / STATE_WRITE / UNRESOLVED"| STA_DAY_INCREMENTED
+    FUN_GAMEINFO_POSTLOGIN -->|"bDelayedStart: unread -> true / STATE_READ / CONFIRMED"| STA_BDELAYEDSTART_TRUE
+    classDef confirmed fill:#d4edda,stroke:#28a745,color:#000;
+    classDef partial fill:#fff3cd,stroke:#ffc107,color:#000;
+    classDef inferred fill:#e2e3ff,stroke:#6c63ff,color:#000,stroke-dasharray: 5 5;
+    classDef unresolved fill:#f8d7da,stroke:#dc3545,color:#000,stroke-dasharray: 3 3;
+    class FUN_GAMEINFO_STARTMATCH,STA_GAMEINFO_WAITING_FOR_PLAYERS_FALSE confirmed;
+    class FUN_GAMEINFO_STARTMATCH,STA_GAMEINFO_MATCH_STARTED confirmed;
+    class OBJ_GAMEINFO_INSTANCE,STA_GAMEINFO_MATCH_STARTED confirmed;
+    class FUN_PAWN_PLAYDYING,STA_PAWN_DEATH_PLAYED confirmed;
+    class OBJ_PAWN_INSTANCE,STA_PAWN_DEATH_PLAYED confirmed;
+    class FUN_DUDEPLAYER_POSTLOADGAME,STA_LOAD_RESTORED confirmed;
+    class FUN_DUDEPLAYER_TRAVELPOSTACCEPT,STA_LOAD_RESTORED partial;
+    class FUN_ACTION_NEXTDAY_INITACTIONFOR,STA_DAY_INCREMENTED confirmed;
+    class FUN_GAMEINFO_PROCESSSERVERTRAVEL,STA_TRAVEL_REQUESTED confirmed;
+    class BND_DAY_WRITE_UNKNOWN,STA_DAY_INCREMENTED unresolved;
+    class FUN_GAMEINFO_POSTLOGIN,STA_BDELAYEDSTART_TRUE confirmed;

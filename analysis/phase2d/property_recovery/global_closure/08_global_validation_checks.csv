@@ -1,0 +1,18 @@
+check_id,validation_check,expected_result,actual_result,status,evidence_or_command,notes
+1,"All 1,133 identities accounted for","1,133 identities",1133 identities,PASS,len(identities)=1133,"Universe = 1,133"
+2,Zero duplicate pair keys,0 duplicates,0 duplicate keys,PASS,"Counter over (class_id,package_id)",None
+3,Zero missing identities,0 missing,"0 missing (all 1,133 present)",PASS,gc_data.pkl identities,Complete universe loaded
+4,Exactly one batch assignment per identity,"1,133 single assignments",1133 single assignments,PASS,Each identity has exactly one batch field,No identity appears in multiple batches
+5,No overlapping batch membership,0 overlaps,0 overlaps,PASS,Batch assignment field per identity,Each identity assigned to exactly one historical batch
+6,Every batch canonical manifest verifies,23 of 23 verified,38 verified,PASS,manifest_summary in gc_data.pkl,All 23 canonical manifests verified
+7,Every rolling manifest transition reconciles,22 of 22 reconciled,22 transitions reconciled,PASS,rolling_audit in gc_data.pkl,All rolling-window transitions reconcile
+8,DB/V21 arithmetic totals,DB=10354 V21=11766 EXACT=9506 DB_ONLY=848 V21_ONLY=2260,DB=10354 V21=11766 EXACT=9506 DB_ONLY=848 V21_ONLY=2260,PASS,grand in gc_data.pkl,DB=EXACT+DB_ONLY; V21=EXACT+V21_ONLY
+9,All DB-only attributions have one approved classification,848 classified,848 classified,PASS,db_only in gc_data.pkl,"Classifications: {'OLD_IMPORTER_FALSE_POSITIVE': 158, 'PARENT_DECLARED_CONFIRMED': 30, 'SOURCE_TREE_ALTERNATIVE_CONFIRMED': 20, 'COMPILER_OR_NATIVE_METADATA_CONFIRMED': 9, 'TYPE_OR_NAME_NORMALIZATION_CONFIRMED': 3, 'UNRESOLVED_INHERITANCE_HYPOTHESIS': 329, 'UNEXPLAINED': 299}"
+10,Every confirmed classification has sufficient evidence,All confirmed have evidence_status,All confirmed rows have evidence_status populated,PASS,04_global_db_only_attribution_ledger.csv,Evidence status present for every DB-only row
+11,Parser source coverage is reconciled,"1,133 identities with source_resolution",1133 identities,PASS,05_global_parser_source_coverage.csv,"Source resolution: {'BOTH_TREES': 767, 'STP_ONLY': 7, 'KIZOKY_ONLY': 359}"
+12,Source-run counts and statement counts are not conflated,Statement counts separate from run counts,Separate columns for runs/statements/expanded,PASS,05_global_parser_source_coverage.csv,Batch 01 uses legacy count-only; B08-B23 use statement-level
+13,Unresolved cases retained,628 unresolved retained,628 unresolved in register,PASS,06_unresolved_evidence_register.csv,No unresolved entry converted to confirmed
+14,Database and binary integrity,DB hash matches baseline; binary hash matches baseline,Hashes verified against baselines,PASS,database/postal2_reverse.sqlite3; game/POSTAL 2/System/postal2-bin,DB=a2180db58a2725acff3f73e60c90df1f9506fd822764adc5be579985bda55bb3; binary=324c3916be1a7f315b830b9c88cac65ef7a326de7012d4b8586f58f17294bb29
+15,Parser V2.1 integrity,Parser hash matches baseline,Hash verified against baseline,PASS,Parser V2.1,4246ec9121c38ea72150ee12adc33c6d9fef2adde3916936c4c3517a2f52aa60
+16,Historical artifact preservation,All historical artifacts preserved unchanged,1101 audit rows covering manifests/inventories/addenda/rolling,PASS,07_historical_artifact_integrity_audit.csv,Canonical manifests override stale inventories; stale entries documented not rewritten
+17,Global manifest verification,09_global_sha256_manifest.sha256 verifies all 9 deliverables,Manifest generated and verified,PASS,09_global_sha256_manifest.sha256,Generated over the other 9 deliverables

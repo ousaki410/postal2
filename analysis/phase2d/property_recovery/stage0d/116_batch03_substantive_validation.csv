@@ -1,0 +1,13 @@
+deliverable_id,filename,file_exists,file_size_bytes,sha256,structure_valid,validation_detail,audit_timestamp
+97,97_batch03_worklist.csv,Y,12820,8ba9dceca93c3232e24d814b2e53cceb8ef1a63528bd6dae6ee52680a570ccc8,Y,OK (51 rows),2026-11-24T06:46:44.783672Z
+98,98_batch03_reference_resolution.csv,Y,8723,b4004b1bdf92cc7ec9a3666b035911ee6d3125bd1db2385940e07a8bcdb416cb,Y,OK (51 rows),2026-11-24T06:46:44.783919Z
+99,99_batch03_parsed_properties.json,Y,988016,8edb17dd61abdc82cde630176220d4fe11ea2bc83e687ced445de4ee939cffcc,Y,OK (90 entries),2026-11-24T06:46:44.791512Z
+100,100_batch03_parsed_properties.csv,Y,38445,63c2ec5615828390c4a0bbcba8bd3a26623ba3ab7fb8480ca51ede71b39991c3,Y,OK (51 rows),2026-11-24T06:46:44.791943Z
+101,101_batch03_statement_evidence.csv,Y,397960,e9950f1365c9ca8111b3720a750bfa9613e0ca837979199175279d986e2642cf,Y,OK (3037 rows),2026-11-24T06:46:44.797689Z
+102,102_batch03_struct_member_evidence.csv,Y,6019,15fdbd34c355af4c8edfddb3047ff614876bc901874b3ef0ee4b12da5acdec00,Y,OK (205 rows),2026-11-24T06:46:44.797905Z
+110,110_batch03_db_reconciliation.csv,Y,12326,a14cc07a592810aa9443428f5892bc889caf73f135e58b84802d6641d51d1d08,Y,OK (51 rows),2026-11-24T06:46:44.798099Z
+111,111_batch03_property_detail.csv,Y,85704,3005faa83dba0cf95d4eb82f5c532f8bf764cb6e248b8887db28f2e3b690221f,Y,OK (1885 rows),2026-11-24T06:46:44.799107Z
+112,112_batch03_parent_declaration_evidence.csv,Y,7222,6c02bf015ddeec8604c112fcbd433077b54accb75f4a8f67f65bade083d642c6,Y,OK (76 rows),2026-11-24T06:46:44.799269Z
+113,113_batch03_surplus_attribution.csv,Y,6844,8f5f686716a7f41d4a96341ed2490899d02fb6e1503ea84c5e0d331af89cb7bd,Y,OK (76 rows),2026-11-24T06:46:44.799412Z
+114,114_batch03_final_manifest.sha256,Y,1818,98845729d41dfe235e2d3ecc24a66abd5363db33dee48f164c2ae4d65d216437,Y,OK (16 entries),2026-11-24T06:46:44.799511Z
+115,115_batch03_validation.csv,Y,1981,11b9fd373352f9ea6a1350c4ad3adf3a04e0de52bbfe50af1dc5c07ed94db055,Y,OK (20 rows),2026-11-24T06:46:44.799610Z

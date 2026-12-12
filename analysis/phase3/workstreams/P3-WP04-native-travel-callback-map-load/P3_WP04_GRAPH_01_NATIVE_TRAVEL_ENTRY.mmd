@@ -1,0 +1,14 @@
+flowchart TD
+    A["Script travel request<br/>SendPlayerTo / SendPlayerEx"] --> B["Player.ClientTravel(URL,2,bItems)<br/>FPSGameInfo.SendPlayerEx:27"]
+    B --> C["execClientTravel 0x827e5c0"]
+    C --> D["PreClientTravel<br/>FindFunctionChecked 0x827e6d7 + ProcessEvent 0x827e6f3"]
+    D --> E["SetClientTravel vtable+0xb0 call 0x827e737"]
+    E --> F["Stage in UViewport<br/>TravelType +0x118, TravelURL +0x11c, int +0x128"]
+    F --> G["Tick staged consumption + pending gate<br/>Success +0x8c, SentJoin +0x90, FilesNeeded +0x98"]
+    G --> H["LoadMap vcall +0xdc at 0x81ddc52<br/>URL=Pending+0x44, OutURL=null, TravelInfo=null"]
+    H --> I["IsServer select: GLevel +0x110 else GEntry +0x114"]
+    I --> J["MatchViewportsToActors 0x81dca15"]
+    J --> K["SpawnPlayActor vcall +0xc0 per Viewport"]
+    L["ProcessServerTravel remote branch<br/>P.ClientTravel(URL,2,bItems) script call"] -.->|UNRESOLVED native RPC delivery UR-WP04-04| C
+    M["ServerTravel staging<br/>bLevelChange, NextURL, countdown"] --> N["ProcessServerTravel local branch<br/>P.PreClientTravel() script call"]
+    N -.->|static script edge| D

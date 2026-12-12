@@ -1,0 +1,4 @@
+operator_macro,operator_identity,operand_types,native_registration,native_implementation,evidence_status,source_locator,notes
+__NFUN_129__,logical NOT (!),bool -> bool,native(129) in Core package,Not_PreBool preoperator !(),RESOLVED,decompiled_functions/postal2__Core__7b466767cc9a/Object/Not_PreBool.uc:1,Exact match: native index 129 = Not_PreBool
+__NFUN_130__,logical AND (&&) short-circuit,bool, bool -> bool,native(130) in Core package,AndAnd_BoolBool operator &&(),RESOLVED,decompiled_functions/postal2__Core__7b466767cc9a/Object/AndAnd_BoolBool.uc:1,Exact match: native index 130 = AndAnd_BoolBool; short-circuit proven by operator semantics
+__NFUN_155__,integer inequality (!=),int, int -> bool,native(155) in Core package,NotEqual_IntInt operator !=(),RESOLVED,decompiled_functions/postal2__Core__7b466767cc9a/Object/NotEqual_IntInt.uc:1,Exact match: native index 155 = NotEqual_IntInt

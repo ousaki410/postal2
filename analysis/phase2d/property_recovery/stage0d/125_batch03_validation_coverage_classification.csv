@@ -1,0 +1,13 @@
+deliverable_id,filename,file_existence,file_structure,file_hash,population_data,source_tree_data,property_reconciliation,attribution_evidence,frozen_input_integrity,validation_method,notes
+97,97_batch03_worklist.csv,Y,Y,Y,Y,N,N,N,N,"116: row count (51), SHA-256; 123: inventory entry","Tests worklist population (50 classes) and selection rationale"
+98,98_batch03_reference_resolution.csv,Y,Y,Y,N,Y,N,N,N,"116: row count (51), SHA-256; 121: primary tree selection evidence; 123: inventory entry","Tests reference resolution outcomes (40 BOTH_TREES, 10 KIZOKY_ONLY)"
+99,99_batch03_parsed_properties.json,Y,Y,Y,N,Y,N,N,N,"116: entry count (90), SHA-256; 123: inventory entry","Tests full parser output for 90 source files (40 STP + 50 Kizoky)"
+100,100_batch03_parsed_properties.csv,Y,Y,Y,N,Y,Y,N,N,"116: row count (51), SHA-256; 122: statistical index M02,M03; 123: inventory entry","Tests per-class parsed summary (class-level + struct member counts); NOTE: contains Primary Tree bug (MuzzleFlashAttachment)"
+101,101_batch03_statement_evidence.csv,Y,Y,Y,N,Y,N,N,N,"116: row count (3037), SHA-256; 122: statistical index M07; 123: inventory entry","Tests statement-level evidence (3,036 declaration statements)"
+102,102_batch03_struct_member_evidence.csv,Y,Y,Y,N,Y,N,N,N,"116: row count (205), SHA-256; 122: statistical index M08; 123: inventory entry","Tests struct member evidence (204 rows, both trees for BOTH_TREES classes)"
+110,110_batch03_db_reconciliation.csv,Y,Y,Y,N,N,Y,N,N,"116: row count (51), SHA-256; 122: statistical index M01,M04,M05,M06; 123: inventory entry","Tests per-class DB vs V2.1 reconciliation (1341 DB, 1809 V2.1, 1266 exact, 75 DB surplus, 543 V2.1 surplus)"
+111,111_batch03_property_detail.csv,Y,Y,Y,N,N,Y,N,N,"116: row count (1885), SHA-256; 122: statistical index M09; 123: inventory entry","Tests per-property classification (1,884 rows: EXACT_MATCH, DB_ONLY, V21_ONLY, STRUCT_MEMBER)"
+112,112_batch03_parent_declaration_evidence.csv,Y,Y,Y,N,N,N,Y,N,"116: row count (76), SHA-256; 123: inventory entry","Tests parent-chain declaration evidence (75 rows, 10 PARENT_DECLARED_CONFIRMED, 65 UNEXPLAINED)"
+113,113_batch03_surplus_attribution.csv,Y,Y,Y,N,N,N,Y,N,"116: row count (76), SHA-256; 122: statistical index M10; 123: inventory entry","Tests DB surplus attribution (75 rows, vocabulary: PARENT_DECLARED_CONFIRMED, UNEXPLAINED)"
+114,114_batch03_final_manifest.sha256,Y,Y,Y,N,N,N,N,Y,"116: entry count (16), SHA-256; 123: inventory entry","Tests SHA-256 manifest for deliverables 97-115 + frozen inputs (16 entries)"
+115,115_batch03_validation.csv,Y,Y,Y,N,N,N,N,N,"116: row count (20), SHA-256; 123: inventory entry","Tests file existence/size validation for 97-114 (20 rows)"

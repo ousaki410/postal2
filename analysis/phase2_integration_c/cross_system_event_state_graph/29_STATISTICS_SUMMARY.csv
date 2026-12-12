@@ -1,0 +1,48 @@
+category,metric,value,source
+Phase 2D,identities,1133,01_identity_universe_ledger.csv
+Phase 2D,db_properties,10354,03_global_property_reconciliation.csv
+Phase 2D,parser_v21_properties,11766,03_global_property_reconciliation.csv
+Phase 2D,db_only_properties,848,03_global_property_reconciliation.csv
+Phase 2D,unresolved_register_rows,647,06_unresolved_evidence_register.csv
+Phase 2E NPC,classes,374,01_npc_ai_class_inventory.csv
+Phase 2E NPC,functions,8628,02_npc_ai_function_inventory.csv
+Phase 2E NPC,unresolved_items,191,14_unresolved_items.csv
+Phase 2E Weapons,candidates,769,weapons_combat/01_weapon_candidate_inventory.csv
+Phase 2E Weapons,functions_with_bodies,2748,weapons_combat/02_weapon_function_inventory.csv
+Phase 2E Weapons,call_records,3631,weapons_combat/03_weapon_call_edges.csv
+Phase 2F,shipped_maps,109,02_map_level_catalog.csv
+Phase 2F,telepad_destinations,222,10_url_construction_evidence.csv
+Phase 2F,level_transition_edges,183,13_travel_call_edges.csv (Phase 2F reports 183)
+Phase 2F,confidence_claims,21,16_confidence_ledger.csv
+Phase 2G,inventory_classes,570,23_derived_counts.csv
+Phase 2G,pickup_matrix_rows,4740,23_derived_counts.csv
+Phase 2G,consumption_rows,405,23_derived_counts.csv
+Phase 2G,money_model_rows,13,23_derived_counts.csv
+Phase 2G,price_table_rows,16,23_derived_counts.csv
+Phase 2G,store_transaction_rows,11,23_derived_counts.csv
+Phase 2G,atm_theft_rows,12,23_derived_counts.csv
+Phase 2G,travel_save_rows,27,23_derived_counts.csv
+Phase 2G,unresolved_questions,8,19_unresolved_questions.csv
+Integration A,trace_records,58,REMEDIATION_EVIDENCE_TRACEABILITY.csv
+Integration A,confirmed,52,traceability certainty=CONFIRMED
+Integration A,partially_confirmed,5,traceability certainty=PARTIALLY_CONFIRMED
+Integration A,unresolved,5,"UQ-03,05,06,07,08"
+Integration B,trace_records,58,REMEDIATION_EVIDENCE_TRACEABILITY.csv
+Integration B,confirmed,42,traceability certainty=CONFIRMED
+Integration B,partially_confirmed,1,traceability certainty=PARTIALLY_CONFIRMED
+Integration B,unresolved,4,B-E041..044
+Integration B,validation_checks,11,INTEGRATION_B_VALIDATION_CHECKS.csv
+Integration B,validation_all_pass,True,all PASS
+Integration C,event_nodes,10,08_EVENT_GRAPH.csv
+Integration C,event_edges,10,09_EVENT_EDGE.csv
+Integration C,cross_system_dependencies,116,10_CROSS_SYSTEM_DEPENDENCY.csv
+Integration C,unresolved_register_entries,14,06_UNRESOLVED_REGISTER.csv
+Integration C,validation_checks_core,6,04_VALIDATION_CHECKS.csv
+Integration C,validation_checks_ext,26,05_VALIDATION_CHECKS_EXT.csv
+Integration C,validation_checks_total,32,24_VALIDATION_CHECKS_TOTAL.csv
+Integration C,mermaid_diagrams,8,"12,13,14,25,26,27,28 + 08.mmd"
+Graph Model,node_types,49,01_SYSTEM_REGISTRY.csv
+Graph Model,edge_types,19,taxonomy
+Graph Model,persistence_boundaries,7,21_C7_PERSISTENCE_BOUNDARY_MATRIX.csv
+Graph Model,certainty_levels,4,"CONFIRMED,PARTIALLY_CONFIRMED,INFERRED,UNRESOLVED"
+Graph Model,evidence_classes,14,"SCRIPT_DIRECT,BINARY_DIRECT,CALLSITE_DIRECT,..."

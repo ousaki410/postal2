@@ -1,0 +1,547 @@
+class_id,class_name,property_name,db_class_parent,batch,primary_attribution,evidence_notes
+20,BoltonDef,SpecialHoldStandAnim,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/BoltonDef.uc)
+20,BoltonDef,SpecialHoldWalkAnim,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/BoltonDef.uc)
+20,BoltonDef,Straight,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+20,BoltonDef,bCigarette,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/BoltonDef.uc)
+20,BoltonDef,bHalloween,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/BoltonDef.uc)
+20,BoltonDef,bIsHelmet,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/BoltonDef.uc)
+20,BoltonDef,bLargeAndBulky,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/BoltonDef.uc)
+20,BoltonDef,bValentine,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/BoltonDef.uc)
+20,BoltonDef,blunt,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+20,BoltonDef,cigar,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+20,BoltonDef,etc,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+20,BoltonDef,gender,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/BoltonDef.uc)
+20,BoltonDef,mesh,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+29,DayBase,GuyType,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct DayInventoryStruct in STP tree; missing class-level var in source
+29,DayBase,InvClassName,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct DayInventoryStruct in STP tree; missing class-level var in source
+29,DayBase,NeededAmount,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct DayInventoryStruct in STP tree; missing class-level var in source
+29,DayBase,bEnhancedOnly,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct DayInventoryStruct in STP tree; missing class-level var in source
+31,DayTrigger,DayName,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/DayTrigger.uc)
+31,DayTrigger,Event,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/DayTrigger.uc)
+48,GameState,ClassName,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SHater in STP tree; missing class-level var in source
+48,GameState,Comment,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SHater in STP tree; missing class-level var in source
+48,GameState,Day,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SErrand in STP tree; missing class-level var in source
+48,GameState,DesTex,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SHater in STP tree; missing class-level var in source
+48,GameState,Errand,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SErrand in STP tree; missing class-level var in source
+48,GameState,PicTex,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SHater in STP tree; missing class-level var in source
+48,GameState,Revealed,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SHater in STP tree; missing class-level var in source
+52,HolidaySpawnerBase,GangName,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/HolidaySpawnerBase.uc)
+52,HolidaySpawnerBase,HolidayName,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/HolidaySpawnerBase.uc)
+52,HolidaySpawnerBase,MaxSpawnedPerLevel,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/HolidaySpawnerBase.uc)
+52,HolidaySpawnerBase,NumSpawnedThisLevel,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/HolidaySpawnerBase.uc)
+52,HolidaySpawnerBase,SpawnChancePct,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/HolidaySpawnerBase.uc)
+52,HolidaySpawnerBase,SpawnEffect,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/HolidaySpawnerBase.uc)
+52,HolidaySpawnerBase,SpawnLocation,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/HolidaySpawnerBase.uc)
+52,HolidaySpawnerBase,SpawnMarker,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/HolidaySpawnerBase.uc)
+52,HolidaySpawnerBase,SpawnMarkerRadius,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/HolidaySpawnerBase.uc)
+52,HolidaySpawnerBase,SpawnRadiusMax,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/HolidaySpawnerBase.uc)
+52,HolidaySpawnerBase,SpawnRadiusMin,,Batch 03,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/HolidaySpawnerBase.uc)
+52,HolidaySpawnerBase,hellfire,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+60,MapPoint,Pos,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+61,MapScreen,Loc,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct STrailItem in STP tree; missing class-level var in source
+61,MapScreen,Pos,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SMapPos in STP tree; missing class-level var in source
+61,MapScreen,UniqueTag,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SMapPos in STP tree; missing class-level var in source
+61,MapScreen,Yaw,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct STrailItem in STP tree; missing class-level var in source
+61,MapScreen,status,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+61,MapScreen,tex,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+61,MapScreen,x,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+61,MapScreen,y,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+71,P2AmmoPickup,meaning,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+79,P2GameInfo,NewMat,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MatSwap in STP tree; missing class-level var in source
+79,P2GameInfo,OrigMat,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MatSwap in STP tree; missing class-level var in source
+79,P2GameInfo,dialog,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SDialogObjects in STP tree; missing class-level var in source
+79,P2GameInfo,strClass,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SDialogObjects in STP tree; missing class-level var in source
+83,P2HUD,FontSize,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct S_HudMsg in STP tree; missing class-level var in source
+83,P2HUD,Msg,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct S_HudMsg in STP tree; missing class-level var in source
+83,P2HUD,OurPlayer,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+83,P2HUD,X,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HudPos in STP tree; missing class-level var in source
+83,P2HUD,Y,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HudPos in STP tree; missing class-level var in source
+83,P2HUD,bPlain,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct S_HudMsg in STP tree; missing class-level var in source
+85,P2MoCapPawn,bAttachToHead,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SBoltOn in STP tree; missing class-level var in source
+85,P2MoCapPawn,bCanDrop,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SBoltOn in STP tree; missing class-level var in source
+85,P2MoCapPawn,bInActive,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SBoltOn in STP tree; missing class-level var in source
+85,P2MoCapPawn,bone,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SBoltOn in STP tree; missing class-level var in source
+85,P2MoCapPawn,female,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+85,P2MoCapPawn,mesh,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SBoltOn in STP tree; missing class-level var in source
+85,P2MoCapPawn,part,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SBoltOn in STP tree; missing class-level var in source
+85,P2MoCapPawn,random,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+85,P2MoCapPawn,skin,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SBoltOn in STP tree; missing class-level var in source
+85,P2MoCapPawn,staticmesh,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SBoltOn in STP tree; missing class-level var in source
+86,P2Pawn,and,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+86,P2Pawn,weaponclass,,Batch 03,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct PawnWeaponClassStruct in STP tree; missing class-level var in source
+87,P2Player,Weapon,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+88,P2PowerupInv,dropped,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+89,P2PowerupPickup,meaning,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+89,P2PowerupPickup,then,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+90,P2Projectile,keep,,Batch 03,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+98,P2TriggerVolume,ClassProximityType,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,DamageThreshold,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,DayEvents,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,DayName,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,Event,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,Message,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,ReTriggerDelay,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,RepeatTriggerTime,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,TriggerActor,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,TriggerActor2,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,TriggerTime,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,bInitiallyActive,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,bSavedInitialActive,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,bSavedInitialCollision,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+98,P2TriggerVolume,bTriggerOnceOnly,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/P2TriggerVolume.uc)
+101,P2WeaponPickup,dropped,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+101,P2WeaponPickup,meaning,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+101,P2WeaponPickup,then,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,CurrentSongIndex,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,FirstPoint,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,LoopNum,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,LoopPoints,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,Music,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,MusicFadeInTime,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,MusicFadeOutTime,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,MusicHandle,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,MusicRadius,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,MusicVolume,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,PawnList,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,SongPlayTime,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+117,ProtestorInfo,ThisSong,,Batch 05,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SoundStruct in STP tree; missing class-level var in source
+117,ProtestorInfo,bMusicStartsOff,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+120,RobbedInv,AmmoAmount,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc)
+120,RobbedInv,Amount,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc)
+120,RobbedInv,PowerupClass,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc)
+120,RobbedInv,StolenPowerups,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc)
+120,RobbedInv,StolenWeapons,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc)
+120,RobbedInv,WeaponClass,,Batch 05,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Game/Classes/RobbedInv.uc)
+126,StorePoint,InterestActorList,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+126,StorePoint,LinkActor,,Batch 05,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct LinkActorInfo in STP tree; missing class-level var in source
+126,StorePoint,LinkActorList,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+126,StorePoint,dist,,Batch 05,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct LinkActorInfo in STP tree; missing class-level var in source
+131,VoteScreen,Cursor,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+131,VoteScreen,CursorName,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+131,VoteScreen,Holes,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+131,VoteScreen,PunchCount,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+131,VoteScreen,PunchSound,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+131,VoteScreen,PunchSoundName,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+131,VoteScreen,Punches,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+131,VoteScreen,bAllowNextPunch,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+131,VoteScreen,bButtonPressed,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+131,VoteScreen,bPunchedBallot,,Batch 05,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+131,VoteScreen,hole,,Batch 05,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SPunch in STP tree; missing class-level var in source
+131,VoteScreen,snd,,Batch 05,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SPunch in STP tree; missing class-level var in source
+131,VoteScreen,tex,,Batch 05,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SPunch in STP tree; missing class-level var in source
+131,VoteScreen,x,,Batch 05,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SHole in STP tree; missing class-level var in source
+131,VoteScreen,y,,Batch 05,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SHole in STP tree; missing class-level var in source
+741,CashierController,interestpawn,BystanderController,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+741,CashierController,then,BystanderController,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+741,CashierController,we,BystanderController,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+742,QStartPoint,PlayerPointInLine,QPoint,Batch 04,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+744,OperateMePoint,MyOperator,Keypoint,Batch 04,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+748,DogController,run,AnimalController,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+748,DogController,trot,AnimalController,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+755,DaveController,bGotGift,BankTellerController,Batch 04,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+757,KrotchyController,BribeStatusBook,FFCashierController,Batch 04,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+762,KissingBoothController,MusicHandle,FFCashierController,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AIPack/Classes/KissingBoothController.uc)
+762,KissingBoothController,TimesDanced,FFCashierController,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AIPack/Classes/KissingBoothController.uc)
+763,MikeJCashierController,MusicHandle,FFCashierController,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AIPack/Classes/MikeJCashierController.uc)
+763,MikeJCashierController,TimesDanced,FFCashierController,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AIPack/Classes/MikeJCashierController.uc)
+767,RWSMikeJController,MusicHandle,RWSController,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AIPack/Classes/RWSMikeJController.uc)
+767,RWSMikeJController,TimesDanced,RWSController,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AIPack/Classes/RWSMikeJController.uc)
+778,PriestController,bForgaveDudeSins,FFCashierController,Batch 04,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+784,ZDissolvePuddle,randsizepct,P2Emitter,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWEffects/Classes/ZDissolvePuddle.uc)
+793,StraightHandFire,BurnTime,P2Emitter,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWEffects/Classes/StraightHandFire.uc)
+838,SledgeProjectile,that,P2Projectile,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+839,ScytheProjectile,that,P2Projectile,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+840,MacheteProjectile,that,P2Projectile,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+841,MacheteAmmoInv,MacheteHitBody,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc)
+841,MacheteAmmoInv,MacheteHitBot,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc)
+841,MacheteAmmoInv,MacheteHitSkel,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc)
+841,MacheteAmmoInv,MacheteHitWall,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc)
+841,MacheteAmmoInv,MacheteStab,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc)
+841,MacheteAmmoInv,SeverMag,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc)
+842,SledgeWeapon,bHulkSmash,P2BloodWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc)
+842,SledgeWeapon,bShowHint1,P2BloodWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc)
+842,SledgeWeapon,once,P2BloodWeapon,Batch 04,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+843,SledgeAmmoInv,SledgeHitBody,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc)
+843,SledgeAmmoInv,SledgeHitBot,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc)
+843,SledgeAmmoInv,SledgeHitSkel,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc)
+843,SledgeAmmoInv,SledgeHitWall,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc)
+843,SledgeAmmoInv,SledgeStab,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc)
+844,MacheteWeapon,WeaponCatchSound,,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc)
+844,MacheteWeapon,bBladey,,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc)
+844,MacheteWeapon,bShowHint1,,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc)
+845,ScytheWeapon,WeaponCatchSound,P2BloodWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc)
+845,ScytheWeapon,bReaper,P2BloodWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc)
+845,ScytheWeapon,bShowHint1,P2BloodWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc)
+847,ScytheAmmoInv,ScytheHitBody,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc)
+847,ScytheAmmoInv,ScytheHitWall,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc)
+847,ScytheAmmoInv,ScytheStab,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc)
+847,ScytheAmmoInv,SeverMag,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc)
+848,GaryHeadProjectile,BurningSound,VomitProjectile,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadProjectile.uc)
+848,GaryHeadProjectile,BurningSoundVolume,VomitProjectile,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadProjectile.uc)
+848,GaryHeadProjectile,StartSound,VomitProjectile,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadProjectile.uc)
+851,GaryHeadOrbitDude,AccSeekMag,GaryHeadProjectile,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc)
+851,GaryHeadOrbitDude,ProjHitDamage,GaryHeadProjectile,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc)
+851,GaryHeadOrbitDude,ShootOutTime,GaryHeadProjectile,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc)
+851,GaryHeadOrbitDude,UpdateTime,GaryHeadProjectile,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc)
+851,GaryHeadOrbitDude,VelMag,GaryHeadProjectile,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc)
+852,ScythePickup,bForceSwitch,P2BloodWeaponPickup,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/ScythePickup.uc)
+853,SledgePickup,bForceSwitch,P2BloodWeaponPickup,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/SledgePickup.uc)
+855,GaryHeadWeapon,AltFireProjClass,P2Weapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadWeapon.uc)
+855,GaryHeadWeapon,FireProjClass,P2Weapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadWeapon.uc)
+855,GaryHeadWeapon,bRemoved,P2Weapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadWeapon.uc)
+856,AWGrenadeWeapon,dropclass,GrenadeWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/AWGrenadeWeapon.uc)
+856,AWGrenadeWeapon,throwclass,GrenadeWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/AWGrenadeWeapon.uc)
+857,GaryHeadPickup,MyFire,OwnedPickup,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadPickup.uc)
+857,GaryHeadPickup,fireclass,OwnedPickup,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/GaryHeadPickup.uc)
+859,BossMilkProjectile,UpdateTime,VomitProjectile,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWInventory/Classes/BossMilkProjectile.uc)
+870,MiniNukeExplosion,BlowOffMom,RocketExplosion,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc)
+871,SawnOffAmmoInv,BodyDamage,P2AmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/SawnOffAmmoInv.uc)
+871,SawnOffAmmoInv,FleshHit,P2AmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/SawnOffAmmoInv.uc)
+871,SawnOffAmmoInv,FleshRad,P2AmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/SawnOffAmmoInv.uc)
+871,SawnOffAmmoInv,HeadDamage,P2AmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/SawnOffAmmoInv.uc)
+872,MightyFootAmmoInv,FootKickDoor,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/MightyFootAmmoInv.uc)
+872,MightyFootAmmoInv,FootKickGuy,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/MightyFootAmmoInv.uc)
+872,MightyFootAmmoInv,FootKickWall,InfiniteAmmoInv,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/MightyFootAmmoInv.uc)
+878,CatLauncherWeapon,CatMode,LauncherWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc)
+878,CatLauncherWeapon,CatModeStrings,LauncherWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc)
+878,CatLauncherWeapon,Speed,LauncherWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc)
+878,CatLauncherWeapon,SwitchSound,LauncherWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc)
+878,CatLauncherWeapon,bDisplayFireMode,LauncherWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc)
+879,PitchforkWeapon,FPAttachment,ShovelWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/PitchforkWeapon.uc)
+879,PitchforkWeapon,InvisSkinTex,ShovelWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/PitchforkWeapon.uc)
+880,FlameProjectile,ArrowFire,P2Projectile,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/FlameProjectile.uc)
+881,NukeWeapon,FlyingNuke,LauncherWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/NukeWeapon.uc)
+881,NukeWeapon,bSearchForTarget,LauncherWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/NukeWeapon.uc)
+883,AWPGrenadeLauncherWeapon,CatRocketClass,LauncherWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc)
+883,AWPGrenadeLauncherWeapon,FireMode,LauncherWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc)
+883,AWPGrenadeLauncherWeapon,FireModeStrings,LauncherWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc)
+883,AWPGrenadeLauncherWeapon,bShowAltHints,LauncherWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc)
+883,AWPGrenadeLauncherWeapon,bWasAltFiring,LauncherWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc)
+887,BaseballBatWeapon,AlertRadius,ShovelWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/BaseballBatWeapon.uc)
+888,DustersAttachment,TwinDusters,FistsAttachment,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/DustersAttachment.uc)
+890,CatRocket2,CatSkins,CatRocket,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/CatRocket2.uc)
+892,BaseballRankMessage,HitMessage,CriticalEventPlus,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/BaseballRankMessage.uc)
+895,CatRocketPawn,CatSkins,AWCatPawn,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/CatRocketPawn.uc)
+896,SawnOffWeapon,ShotAmmoUse,DualCatableWeapon,Batch 04,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/AWPStuff/Classes/SawnOffWeapon.uc)
+905,DustersWeapon,FistBloodSkinIndex,FistsWeapon,Batch 05,PARENT_DECLARED_CONFIRMED,Declared in ancestor class FistsWeapon in Kizoky source tree
+940,AW7PropExplosionBase,damage,P2Explosion,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+949,HolyExplosion,BlowOffMom,GrenadeExplosion,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+951,NukeExplosion,BlowOffMom,RocketExplosion,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+961,AWPawnSpawner,InitChargeFreq,AWBasePawnSpawner,Batch 05,PARENT_DECLARED_CONFIRMED,Declared in ancestor class AWBasePawnSpawner in Kizoky source tree
+961,AWPawnSpawner,InitMoanFreq,AWBasePawnSpawner,Batch 05,PARENT_DECLARED_CONFIRMED,Declared in ancestor class AWBasePawnSpawner in Kizoky source tree
+961,AWPawnSpawner,InitVomitFreq,AWBasePawnSpawner,Batch 05,PARENT_DECLARED_CONFIRMED,Declared in ancestor class AWBasePawnSpawner in Kizoky source tree
+1046,Explosion,damage,Wemitter,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1046,Explosion,keep,Wemitter,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1096,CigaretteSmoke,SizeChange,P2Emitter,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+1115,Head,notice,BodyPart,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1121,Limb,notice,BodyPart,Batch 06,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1127,ZombieHead,undisturbed,AWHead,Batch 06,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1136,TorsoGuts,scale,Stump,Batch 06,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1202,Object,InVal,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct InterpCurvePoint in STP tree; missing class-level var in source
+1202,Object,IsValid,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Box in STP tree; missing class-level var in source
+1202,Object,Max,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Range in STP tree; missing class-level var in source
+1202,Object,Min,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Range in STP tree; missing class-level var in source
+1202,Object,OutVal,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct InterpCurvePoint in STP tree; missing class-level var in source
+1202,Object,Points,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct InterpCurve in STP tree; missing class-level var in source
+1202,Object,Scale,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Scale in STP tree; missing class-level var in source
+1202,Object,SheerRate,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Scale in STP tree; missing class-level var in source
+1202,Object,Sphere,,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+1202,Object,W,,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+1202,Object,WPlane,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Matrix in STP tree; missing class-level var in source
+1202,Object,X,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct RangeVector in STP tree; missing class-level var in source
+1202,Object,XPlane,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Matrix in STP tree; missing class-level var in source
+1202,Object,Y,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct RangeVector in STP tree; missing class-level var in source
+1202,Object,YPlane,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Matrix in STP tree; missing class-level var in source
+1202,Object,Z,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Vector in STP tree; missing class-level var in source
+1202,Object,ZPlane,,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Matrix in STP tree; missing class-level var in source
+1208,Locale,AMPM,Object,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1208,Locale,DateFormat,Object,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1208,Locale,DaysOfWeek,Object,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1208,Locale,DecimalCount,Object,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1208,Locale,DisplayLanguage,Object,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1208,Locale,EditableTimeFields,Object,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1208,Locale,ISO3Language,Object,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1208,Locale,Months,Object,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1208,Locale,PercentScaler,Object,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1208,Locale,ShowAMPM,Object,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1256,BrushBuilder,Direction,Object,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct BuilderPoly in STP tree; missing class-level var in source
+1256,BrushBuilder,Item,Object,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct BuilderPoly in STP tree; missing class-level var in source
+1256,BrushBuilder,PolyFlags,Object,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct BuilderPoly in STP tree; missing class-level var in source
+1256,BrushBuilder,VertexIndices,Object,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct BuilderPoly in STP tree; missing class-level var in source
+1271,EditorEngine,Level,Engine,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1272,Actor,AnimFrame,Object,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct AnimRep in STP tree; missing class-level var in source
+1272,Actor,AnimRate,Object,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct AnimRep in STP tree; missing class-level var in source
+1272,Actor,AnimSequence,Object,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct AnimRep in STP tree; missing class-level var in source
+1272,Actor,TweenRate,Object,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct AnimRep in STP tree; missing class-level var in source
+1272,Actor,Zone,Object,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct PointRegion in STP tree; missing class-level var in source
+1272,Actor,ZoneNumber,Object,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct PointRegion in STP tree; missing class-level var in source
+1272,Actor,and,Object,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+1272,Actor,bAnimLoop,Object,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct AnimRep in STP tree; missing class-level var in source
+1272,Actor,bStatic,Object,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+1272,Actor,iLeaf,Object,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct PointRegion in STP tree; missing class-level var in source
+1273,Pawn,Back,Actor,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1273,Pawn,Controller,Actor,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1273,Pawn,Left,Actor,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1273,Pawn,Right,Actor,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1276,ZoneInfo,SkyZone,Info,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1277,LevelInfo,TimeDilation,ZoneInfo,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1282,Inventory,InventoryGroup,Actor,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1283,Weapon,AmmoName,Inventory,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1283,Weapon,ShakeMag,Inventory,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1283,Weapon,ShakeSpeed,Inventory,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1283,Weapon,ShakeTime,Inventory,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1283,Weapon,ShakeVert,Inventory,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1284,Material,FallbackMaterial,Object,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1288,AchievementManager,APIName,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,DefaultValue_float,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,DefaultValue_int,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,Description,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,DisplayName,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,Float,Info,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+1288,AchievementManager,LockedTex,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,MaxChange_float,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,MaxChange_int,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,MaxValue_float,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,MaxValue_int,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,MinValue_float,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,MinValue_int,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,ProgressStat,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,RelatedAchievementName,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,StatType,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,StatValue_float,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,StatValue_int,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,UnlockValue_float,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,UnlockValue_int,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,UnlockedTex,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,Window,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,bGrindy,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,bHidden,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,bIgnore,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,bIncrementOnly,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,bNoComment,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1288,AchievementManager,bUnlocked,Info,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/AchievementManager.uc)
+1296,NavigationPoint,PathList,Actor,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1306,HUD,DrawColor,Actor,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HUDLocalizedMessage in STP tree; missing class-level var in source
+1306,HUD,EndOfLife,Actor,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HUDLocalizedMessage in STP tree; missing class-level var in source
+1306,HUD,LifeTime,Actor,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HUDLocalizedMessage in STP tree; missing class-level var in source
+1306,HUD,Message,Actor,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HUDLocalizedMessage in STP tree; missing class-level var in source
+1306,HUD,MessageLife,Actor,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1306,HUD,OptionalObject,Actor,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HUDLocalizedMessage in STP tree; missing class-level var in source
+1306,HUD,RelatedPRI,Actor,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HUDLocalizedMessage in STP tree; missing class-level var in source
+1306,HUD,SmallFont,Actor,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1306,HUD,StringFont,Actor,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HUDLocalizedMessage in STP tree; missing class-level var in source
+1306,HUD,StringMessage,Actor,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HUDLocalizedMessage in STP tree; missing class-level var in source
+1306,HUD,Switch,Actor,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HUDLocalizedMessage in STP tree; missing class-level var in source
+1306,HUD,TextMessages,Actor,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1306,HUD,YPos,Actor,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HUDLocalizedMessage in STP tree; missing class-level var in source
+1306,HUD,bDrawing,Actor,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HUDLocalizedMessage in STP tree; missing class-level var in source
+1306,HUD,numLines,Actor,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HUDLocalizedMessage in STP tree; missing class-level var in source
+1307,TestInfo,b1,Info,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct STest in STP tree; missing class-level var in source
+1307,TestInfo,b2,Info,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct STest in STP tree; missing class-level var in source
+1307,TestInfo,b3,Info,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct STest in STP tree; missing class-level var in source
+1307,TestInfo,i,Info,Batch 07,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct STest in STP tree; missing class-level var in source
+1311,Teleporter,URL,SmallNavigationPoint,Batch 07,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1319,Ladder,MyLadder,SmallNavigationPoint,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,
+1321,MatObject,CamOrientation,Object,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1321,MatObject,EaseIntime,Object,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1321,MatObject,LookAt,Object,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1321,MatObject,LookAtTag,Object,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1321,MatObject,MA,Object,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1321,MatObject,StartingRotation,Object,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1321,MatObject,bReversePitch,Object,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1321,MatObject,bReverseRoll,Object,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1321,MatObject,bReverseYaw,Object,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1329,SceneManager,EaseIntime,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1329,SceneManager,LookAt,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1329,SceneManager,LookAtTag,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1329,SceneManager,MA,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1329,SceneManager,StartingRotation,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1329,SceneManager,_acceleration,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Interpolator in STP tree; missing class-level var in source
+1329,SceneManager,_remainingTime,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Interpolator in STP tree; missing class-level var in source
+1329,SceneManager,_speed,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Interpolator in STP tree; missing class-level var in source
+1329,SceneManager,_totalTime,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Interpolator in STP tree; missing class-level var in source
+1329,SceneManager,_value,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Interpolator in STP tree; missing class-level var in source
+1329,SceneManager,bDone,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Interpolator in STP tree; missing class-level var in source
+1329,SceneManager,bReversePitch,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1329,SceneManager,bReverseRoll,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1329,SceneManager,bReverseYaw,Info,Batch 08,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Orientation in STP tree; missing class-level var in source
+1331,Door,DoorTag,NavigationPoint,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,
+1344,LiftCenter,LiftTag,NavigationPoint,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,
+1348,ParticleEmitter,Color,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ParticleColorScale in STP tree; missing class-level var in source
+1348,ParticleEmitter,ColorMultiplier,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,Flags,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,HitCount,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,Location,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,Mass,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,MaxLifetime,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,OldLocation,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,Pitch,Object,Batch 02,PARENT_DECLARED_CONFIRMED,Declared in ancestor class Object in STP source tree
+1348,ParticleEmitter,Probability,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ParticleSound in STP tree; missing class-level var in source
+1348,ParticleEmitter,Radius,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ParticleSound in STP tree; missing class-level var in source
+1348,ParticleEmitter,RelativeSize,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ParticleTimeScale in STP tree; missing class-level var in source
+1348,ParticleEmitter,RelativeTime,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ParticleTimeScale in STP tree; missing class-level var in source
+1348,ParticleEmitter,Size,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,Sound,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ParticleSound in STP tree; missing class-level var in source
+1348,ParticleEmitter,SpinsPerSecond,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,StartLocation,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,StartSize,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,StartSpin,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,Subdivision,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,Time,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,Velocity,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Particle in STP tree; missing class-level var in source
+1348,ParticleEmitter,Volume,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ParticleSound in STP tree; missing class-level var in source
+1348,ParticleEmitter,Weight,Object,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ParticleSound in STP tree; missing class-level var in source
+1351,KConstraint,KConstraintData,KActor,Batch 08,COMPILER_OR_NATIVE_METADATA_CONFIRMED,"Compiler/Native metadata property (type=int, flags=transient const)"
+1357,PlayerStart,TeamNumber,SmallNavigationPoint,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,
+1363,LiftExit,LiftTag,NavigationPoint,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,
+1368,MaterialTrigger,MaterialsToTrigger,Triggers,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,
+1370,Ammo,AmmoAmount,Pickup,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,
+1371,Emitter,Emitters,Actor,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,
+1377,SubtitleManager,Actor,Actor,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc)
+1377,SubtitleManager,Aindex,Actor,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc)
+1377,SubtitleManager,Sound,Actor,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc)
+1377,SubtitleManager,Text,Actor,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc)
+1377,SubtitleManager,Time,Actor,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc)
+1377,SubtitleManager,index,Actor,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc)
+1377,SubtitleManager,time,Actor,Batch 08,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc)
+1482,FPSPawn,and,Pawn,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1486,FPSHUD,Color,HUD,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MessageFormat in STP tree; missing class-level var in source
+1486,FPSHUD,DrawColor,HUD,Batch 02,PARENT_DECLARED_CONFIRMED,Declared in ancestor class HUD in STP source tree
+1486,FPSHUD,EndOfLife,HUD,Batch 02,PARENT_DECLARED_CONFIRMED,Declared in ancestor class HUD in STP source tree
+1486,FPSHUD,FontSize,HUD,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MessageFormat in STP tree; missing class-level var in source
+1486,FPSHUD,HAlign,HUD,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MessageFormat in STP tree; missing class-level var in source
+1486,FPSHUD,LifeTime,HUD,Batch 02,PARENT_DECLARED_CONFIRMED,Declared in ancestor class HUD in STP source tree
+1486,FPSHUD,Message,HUD,Batch 02,PARENT_DECLARED_CONFIRMED,Declared in ancestor class HUD in STP source tree
+1486,FPSHUD,OptionalObject,HUD,Batch 02,PARENT_DECLARED_CONFIRMED,Declared in ancestor class HUD in STP source tree
+1486,FPSHUD,RelatedPRI_1,HUD,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct NewHUDLocalizedMessage in STP tree; missing class-level var in source
+1486,FPSHUD,RelatedPRI_2,HUD,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct NewHUDLocalizedMessage in STP tree; missing class-level var in source
+1486,FPSHUD,Stack,HUD,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MessageFormat in STP tree; missing class-level var in source
+1486,FPSHUD,StringMessage,HUD,Batch 02,PARENT_DECLARED_CONFIRMED,Declared in ancestor class HUD in STP source tree
+1486,FPSHUD,Switch,HUD,Batch 02,PARENT_DECLARED_CONFIRMED,Declared in ancestor class HUD in STP source tree
+1486,FPSHUD,VAlign,HUD,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MessageFormat in STP tree; missing class-level var in source
+1486,FPSHUD,XP,HUD,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MessageFormat in STP tree; missing class-level var in source
+1486,FPSHUD,YP,HUD,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MessageFormat in STP tree; missing class-level var in source
+1486,FPSHUD,bAlwaysUseColor,HUD,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MessageFormat in STP tree; missing class-level var in source
+1486,FPSHUD,bDrawn,HUD,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct NewHUDLocalizedMessage in STP tree; missing class-level var in source
+1486,FPSHUD,bPlainFont,HUD,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MessageFormat in STP tree; missing class-level var in source
+1487,FPSGameInfo,Actor,GameInfo,Batch 02,PARENT_DECLARED_CONFIRMED,Declared in ancestor class Actor in Kizoky source tree
+1487,FPSGameInfo,Length,GameInfo,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HomeListInfo in STP tree; missing class-level var in source
+1487,FPSGameInfo,Pitch,GameInfo,Batch 02,PARENT_DECLARED_CONFIRMED,Declared in ancestor class Object in STP source tree
+1487,FPSGameInfo,Radius,GameInfo,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SongInfo in STP tree; missing class-level var in source
+1487,FPSGameInfo,RealHandle,GameInfo,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SongInfo in STP tree; missing class-level var in source
+1487,FPSGameInfo,Song,GameInfo,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SongInfo in STP tree; missing class-level var in source
+1487,FPSGameInfo,Volume,GameInfo,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct SongInfo in STP tree; missing class-level var in source
+1487,FPSGameInfo,node,GameInfo,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HomeListInfo in STP tree; missing class-level var in source
+1489,CustomAnimAction,AnimName,Object,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc)
+1489,CustomAnimAction,AnimRate,Object,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc)
+1489,CustomAnimAction,DrawScale,Object,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc)
+1489,CustomAnimAction,Duration,Object,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc)
+1489,CustomAnimAction,TweenTime,Object,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc)
+1489,CustomAnimAction,bAddBolton,Object,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc)
+1489,CustomAnimAction,bAttachToHead,Object,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc)
+1489,CustomAnimAction,bDestroyBolton,Object,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc)
+1489,CustomAnimAction,bone,Object,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc)
+1489,CustomAnimAction,mesh,Object,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc)
+1489,CustomAnimAction,skin,Object,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc)
+1489,CustomAnimAction,staticmesh,Object,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc)
+1835,WeatherZone,MyWeather,ZoneInfo,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1835,WeatherZone,ViewOffset,ZoneInfo,Batch 02,UNEXPLAINED,"Database surplus property with no source declaration, parent match, or struct member match found"
+1840,WaterTexture,ByteA,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ADrop in STP tree; missing class-level var in source
+1840,WaterTexture,ByteB,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ADrop in STP tree; missing class-level var in source
+1840,WaterTexture,ByteC,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ADrop in STP tree; missing class-level var in source
+1840,WaterTexture,ByteD,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ADrop in STP tree; missing class-level var in source
+1840,WaterTexture,Depth,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ADrop in STP tree; missing class-level var in source
+1840,WaterTexture,Type,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ADrop in STP tree; missing class-level var in source
+1840,WaterTexture,X,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ADrop in STP tree; missing class-level var in source
+1840,WaterTexture,Y,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct ADrop in STP tree; missing class-level var in source
+1841,FireTexture,ByteA,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Spark in STP tree; missing class-level var in source
+1841,FireTexture,ByteB,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Spark in STP tree; missing class-level var in source
+1841,FireTexture,ByteC,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Spark in STP tree; missing class-level var in source
+1841,FireTexture,ByteD,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Spark in STP tree; missing class-level var in source
+1841,FireTexture,Heat,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Spark in STP tree; missing class-level var in source
+1841,FireTexture,Type,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Spark in STP tree; missing class-level var in source
+1841,FireTexture,X,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Spark in STP tree; missing class-level var in source
+1841,FireTexture,Y,FractalTexture,Batch 02,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Spark in STP tree; missing class-level var in source
+1846,ChameleonPlus,NewMesh,Chameleon,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/GameTypes/Classes/ChameleonPlus.uc)
+1846,ChameleonPlus,OldMesh,Chameleon,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/GameTypes/Classes/ChameleonPlus.uc)
+1846,ChameleonPlus,SwapRate,Chameleon,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/GameTypes/Classes/ChameleonPlus.uc)
+2160,InternetLink,Addr,InternetInfo,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct IpAddr in STP tree; missing class-level var in source
+2427,P2EVendingMachineTrigger,ItemAmount,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2427,P2EVendingMachineTrigger,ItemBuyRate,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2427,P2EVendingMachineTrigger,ItemDescription,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2427,P2EVendingMachineTrigger,ItemIcon,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2427,P2EVendingMachineTrigger,ItemIconName,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2427,P2EVendingMachineTrigger,ItemName,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2427,P2EVendingMachineTrigger,ItemPickup,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2427,P2EVendingMachineTrigger,ItemPickupName,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2427,P2EVendingMachineTrigger,ItemPrice,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2427,P2EVendingMachineTrigger,ItemSellRate,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2427,P2EVendingMachineTrigger,PriceIncreasePerDay,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2427,P2EVendingMachineTrigger,QuantityAvailable,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2427,P2EVendingMachineTrigger,bWeaponIsAlsoAmmo,UseTrigger,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc)
+2443,EasterBunnyController,AttackTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,CancelTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,CloneDamageCoef,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,Damage,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,DamageType,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,DiveSpeed,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,DownPunchDamage,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,DownPunchDamageType,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,DownPunchTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,EndTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,FallDownDamage,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,FallDownTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,FlurryPunchDamage,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,FlurryPunchDamageType,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,FlurryPunchTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,FlurryViewPitch,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,FlurryViewYaw,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,FlyDir,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,FlyVelocity,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,GetUpTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,ItemDropCount,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,ItemPickup,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,JumpExponent,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,JumpHeight,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,JumpTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,LandingTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,MoveTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,PrepTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,PunchDamage,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,PunchDamageType,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,PunchViewPitch,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,PunchViewYaw,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,Radius,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,Range,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,ReuseTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,RunSpeed,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,Speed,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,StartTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,UppercutDamage,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,UppercutDamageType,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,UppercutHeight,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,UppercutTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,UseRange,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,WallPushoffTime,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2443,EasterBunnyController,WallPushoffVelocity,P2EAIController,Batch 01,SOURCE_TREE_ALTERNATIVE_CONFIRMED,Declared as class-level var in Kizoky alternate tree (ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc)
+2518,ShellMenuCW,Height,UWindowDialogClientWindow,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MenuItem in STP tree; missing class-level var in source
+2518,ShellMenuCW,PosY,UWindowDialogClientWindow,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MenuItem in STP tree; missing class-level var in source
+2518,ShellMenuCW,Window,UWindowDialogClientWindow,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct MenuItem in STP tree; missing class-level var in source
+2518,ShellMenuCW,bInDemo,UWindowDialogClientWindow,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+2739,UDebugBlueLookAndFeel,SBUpUp,UWindowLookAndFeel,Batch 01,OLD_IMPORTER_FALSE_POSITIVE,Legacy importer artifact present in database without corresponding UnrealScript source declaration
+2826,UWindowBase,BGColor,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HTMLStyle in STP tree; missing class-level var in source
+2826,UWindowBase,BulletLevel,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HTMLStyle in STP tree; missing class-level var in source
+2826,UWindowBase,H,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Region in STP tree; missing class-level var in source
+2826,UWindowBase,LinkDestination,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HTMLStyle in STP tree; missing class-level var in source
+2826,UWindowBase,T,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct TexRegion in STP tree; missing class-level var in source
+2826,UWindowBase,TextColor,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HTMLStyle in STP tree; missing class-level var in source
+2826,UWindowBase,W,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Region in STP tree; missing class-level var in source
+2826,UWindowBase,X,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Region in STP tree; missing class-level var in source
+2826,UWindowBase,Y,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct Region in STP tree; missing class-level var in source
+2826,UWindowBase,bBlink,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HTMLStyle in STP tree; missing class-level var in source
+2826,UWindowBase,bBold,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HTMLStyle in STP tree; missing class-level var in source
+2826,UWindowBase,bCenter,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HTMLStyle in STP tree; missing class-level var in source
+2826,UWindowBase,bHeading,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HTMLStyle in STP tree; missing class-level var in source
+2826,UWindowBase,bLink,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HTMLStyle in STP tree; missing class-level var in source
+2826,UWindowBase,bNoBR,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HTMLStyle in STP tree; missing class-level var in source
+2826,UWindowBase,bUnderline,Interaction,Batch 01,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member inside struct HTMLStyle in STP tree; missing class-level var in source

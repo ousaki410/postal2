@@ -1,0 +1,31 @@
+trace_id,source_exists,source_sha256_match,locator_resolves,locator_supports_claim,evidence_category_appropriate,certainty_appropriate,graph_edge_exists,classification,notes
+TR-WP04-001,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-002,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-003,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-004,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-005,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-006,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-007,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-008,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,"FName address 0x86372b0 resolves via nm symbol, not instruction-address set; combined with callsite 0x81f2f70 resolves."
+TR-WP04-009,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-010,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-011,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,FName 0x8637320 resolves via nm; identity supported by load at 0x81f333a.
+TR-WP04-012,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-013,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,FName 0x86371b4 resolves via nm; guard naming unresolved separately (UR-WP04-07).
+TR-WP04-014,YES,YES,YES,YES,YES,YES,PARTIAL,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-015,YES,YES,YES,YES,YES,YES,NO,CLAIM_SUPPORTED,"All eight FName globals resolve via nm symbol table (existence only, as claimed)."
+TR-WP04-016,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-017,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-018,YES,YES,YES,PARTIAL,YES,YES,NO,PARTIAL,Locator resolves (line16 + tokens present); exact predicate NOT established — PARTIAL correct.
+TR-WP04-019,YES,YES,YES,PARTIAL,YES,YES,YES,PARTIAL,Locator resolves; branch reachability unresolved — PARTIAL correct.
+TR-WP04-020,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,"Body fact verified incl. TriggersArr token absent; supports WP04 body claim, contradicts preflight (AUD-BASE01)."
+TR-WP04-021,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-022,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-023,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-024,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,"Negative checks pass: no CurrentDay write, no .PostTravel( call in body."
+TR-WP04-025,YES,YES,YES,PARTIAL,YES,YES,YES,PARTIAL,Text/branches resolve; helper-dependent labels + remote delivery GAP — PARTIAL correct.
+TR-WP04-026,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-027,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-028,YES,YES,YES,YES,YES,YES,YES,CLAIM_SUPPORTED,Source hash recomputed; locator address/line verified against disassembly or script file.
+TR-WP04-029,YES,YES,YES,PARTIAL,YES,YES,YES,NOT_VERIFIABLE,"Negative nm/disassembly search reproduced; claim is correctly UNRESOLVED/NOT_VERIFIABLE, not support."
+TR-WP04-030,YES,YES,YES,YES,YES,YES,NO,CLAIM_SUPPORTED,Recount numbers reproduced exactly (47/44/34...); headline 45/30 literal reproducibility FAILs separately (AUD-BASE05/06).

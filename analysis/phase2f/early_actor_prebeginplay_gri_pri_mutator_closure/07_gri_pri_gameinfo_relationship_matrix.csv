@@ -1,0 +1,13 @@
+gri_pri_gameinfo_relationship_matrix.csv
+relationship,grid_ref,data_point,timing,evidence_grade,status
+GRI,0,GameInfo.PreBeginPlay GRI spawn,Late InitGame,V5100_DIRECT,GRI inherits Actor
+GRI,1,Actor.PreBeginPlay guard check,GRI PreBeginPlay,V5100_DIRECT,GRITIME EXPOSED
+GRI,2,GameInfo.GameReplicationInfo assignment,GameInfo.Login line 77,Login,V5100_DIRECT,ORDER_DIRECTLY_CONFIRMED
+PRI,0,Controller.PostBeginPlay PRI spawn,Prior Login,V5100_DIRECT,PRI spawn timing
+PRI,1,InitPlayerReplicationInfo PRI init,PRI spawn,V5100_DIRECT,PRI spawn timing
+PRI,2,GameInfo.GameReplicationInfo assignment,PRI Register,Login,V5100_DIRECT,PRI_REGISTRATION
+PRI combat,0,GRI.PRIArray adds PRI,PRI PostNetBeginPlay,V5100_CORROBORATED,PRI_REGISTRATION
+PRI combat,1,PRI.playerReplicationInfo = PRI,PRI spawned in Login,Login,V5100_DIRECT,PRI_REGISTRATION
+Mutator,0,GameInfo.InitGame mutator chain,InitGame,V5100_DIRECT,MUTATOR_READY
+Mutator,1,BaseMutator link,AddMutator,V5100_DIRECT,DEPENDENCY_CONFIRMED
+Mutator,2,BaseMutator accessed in Login,ModifyLogin,Login,V5100_DIRECT,MUTATOR_READY

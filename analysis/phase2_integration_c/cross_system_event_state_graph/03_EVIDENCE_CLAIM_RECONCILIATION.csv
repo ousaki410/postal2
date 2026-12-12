@@ -1,0 +1,11 @@
+evidence_claim,SRC,A_PHASE_ID,B_PHASE_ID,PHASE2D_OBJ,PHASE2E_OBJ,PHASE2F_OBJ,PHASE2G_OBJ,EVIDENCESUMER,EVIDENCE_BASE,EVIDENCE_CLASS,CERTAINTY,RESTRICTIONS,NOTES
+WORKLOAD_INTEGRATION,cross_system,,,,,,,traceability and inventory,,SCRIPT_DIRECT,CONFIRMED,No runtime ordering claims,
+DEATH_PAWN_DESTRUCTION,player_lifecycle,UQ-03,,,,,,traceability,SCRIPT_DIRECT,CALLSITE_DIRECT,CONFIRMED,Native lifecycle dispatch not re-traced,
+REPAWN,player_lifecycle,UQ-07,,,,,,traceability,CALLSITE_DIRECT,EVENT_DISPATCH,CONFIRMED,Null receiver semantics unresolved,
+SAVE_LOAD,player_lifecycle,UQ-05,,,,,,traceability,SERIALIZATION,EVENT_DISPATCH,CONFIRMED,NetMode init not re-traced,
+DAY_TRANSITION,gri_pri_mutator_closure,,,,,,,traceability,SERIALIZATION,EVENT_DISPATCH,CONFIRMED,Day-write sites not fully enumerated,
+LEVEL_TRAVEL,world_level,,B-E045,,,,,traceability,CALLSITE_DIRECT,EVENT_DISPATCH,CONFIRMED,Travel call edges derived from decoded functions,
+INVENTORY_SYSTEM,inventory_economy,UQ-09,,,,,,traceability,SCRIPT_DIRECT,PROPERTY_DECLARATION,CONFIRMED,No item-drop edge deflaw,
+ECONOMY_MODEL,inventory_economy,UQ-10,,,,,,traceability,SCRIPT_DIRECT,STATE_READONLY,CONFIRMED,Agent-clock property not vulnerable in PickupConfig,
+COMBAT_FLOW,npc_ai,,,,,,,traceability,SCRIPT_DIRECT,CALLSITE_DIRECT,CONFIRMED,Weapon pickup/weapon-folder and use track weapon classes,
+NPC_AI,npc_ai,UQ-11,,,,,,traceability,CALLSITE_DIRECT,STATE_DISPATCH,CONFIRMED,AI state machine and decision not re-traceable beyond name-level,

@@ -1,0 +1,12 @@
+# Stage 0D-2A — Batch 01 DB Surplus Attribution Audit — SHA-256 Manifest
+# Date: 2026-11-23
+# Database: database/postal2_reverse.sqlite3 (read-only, mode=ro)
+# Scope: 74 Batch 01 classes, 215 DB-only property records, 0 unexplained
+
+aa5ff1812372f3a7ae3fa4e061e96abf67b3c4ce483668ab0dbe9737d37453e7  39_batch01_db_surplus_detail.csv
+101b825580b14c1a63c060f9e201e2309279c727c5da701b4506de1ef473c7a0  40_batch01_db_surplus_class_summary.csv
+e9e4b7200dedfe37466b36b5479501a7e00c878d90b69272f160aeb00ff468b6  41_batch01_parent_declaration_evidence.csv
+8bd7e353f5e5d917290d51adc887fd5ded0fd0fbad8a143a9c4e2e2307596cb7  42_batch01_old_importer_false_positive_evidence.csv
+ada2f970cda3478bf5ea7bddba63b6d910f2c94c6e4f74b82a96d2076d38260b  43_batch01_v21_parse_miss_evidence.csv
+a5b9eb5eb75069687ceb0366f5bdb6432638bfa57609c4cddad35f4c560bdcc7  44_batch01_db_surplus_attribution_report.md
+ebb4c478ecd9494adc932b4479b6068373bbf7a7b13794191b8205923b96692f  45_batch01_db_surplus_validation.csv

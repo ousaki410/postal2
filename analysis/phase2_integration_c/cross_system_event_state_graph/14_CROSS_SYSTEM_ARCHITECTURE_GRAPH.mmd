@@ -1,0 +1,45 @@
+```mermaid
+graph TD
+    classDef SYSTEM fill:#f9f,stroke:#333,stroke-width:2px,color:black
+    classDef ENTITY fill:#bbf,stroke:#333,stroke-width:2px,color:black
+    classDef COMPONENT fill:#eee,stroke:#ccc,stroke-width:1px
+
+    classDef INPUT_PHASE2D SYSTEM
+    classDef INPUT_PHASE2E SYSTEM
+    classDef INPUT_PHASE2F SYSTEM
+    classDef INPUT_PHASE2G SYSTEM
+    classDef INPUT_INTEGRATION_A SYSTEM
+    classDef INPUT_INTEGRATION_B SYSTEM
+
+    classDef SYSTEM_DEATH SYSTEM
+    classDef SYSTEM_REPAWN SYSTEM
+    classDef SYSTEM_DAY_TRANSITION SYSTEM
+    classDef SYSTEM_LEVEL_TRAVEL SYSTEM
+    classDef SYSTEM_INVENTORY SYSTEM
+    classDef SYSTEM_ECONOMY SYSTEM
+    classDef SYSTEM_COMBAT SYSTEM
+    classDef SYSTEM_NPC_AI SYSTEM
+    classDef SYSTEM_PLAYER_STATE SYSTEM
+
+    # Inputs block
+    subgraph Phase2D_Phase2E_Phase2F_Phase2G_IntegrationA_IntegrationB
+        D[Phase 2D]:::INPUT_PHASE2D:::INPUT_PHASE2D
+        E[Phase 2E]:::INPUT_PHASE2E:::INPUT_PHASE2E
+        F[Phase 2F]:::INPUT_PHASE2F:::INPUT_PHASE2F
+        G[Phase 2G]:::INPUT_PHASE2G:::INPUT_PHASE2G
+        AI[Integration A]:::INPUT_INTEGRATION_A:::INPUT_INTEGRATION_A
+        BI[Integration B]:::INPUT_INTEGRATION_B:::INPUT_INTEGRATION_B
+    end
+
+    D --> Death[Death System]:::SYSTEM_DEATH:::SYSTEM_DEATH
+    E --> Respawn[Respawn System]:::SYSTEM_REPAWN:::SYSTEM_REPAWN
+    B --> SaveLoad[SaveLoad System]:::SYSTEM_SAVE_LOAD:::SYSTEM_SAVE_LOAD
+    F --> Travel[Level Travel]:::SYSTEM_LEVEL_TRAVEL:::SYSTEM_LEVEL_TRAVEL
+    F --> DayTD[DayTransition]:::SYSTEM_DAY_TRANSITION:::SYSTEM_DAY_TRANSITION
+    G --> Inventory[Inventory System]:::SYSTEM_INVENTORY:::SYSTEM_INVENTORY
+    G --> Money[Economy System]:::SYSTEM_ECONOMY:::SYSTEM_ECONOMY
+    E --> Combat[Combat System]:::SYSTEM_COMBAT:::SYSTEM_COMBAT
+    E --> NPC[AI NPC System]:::SYSTEM_NPC_AI:::SYSTEM_NPC_AI
+    AI --> StateP[Player State]:::SYSTEM_PLAYER_STATE:::SYSTEM_PLAYER_STATE
+
+```

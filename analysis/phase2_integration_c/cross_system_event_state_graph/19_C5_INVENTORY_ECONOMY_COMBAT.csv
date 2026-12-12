@@ -1,0 +1,11 @@
+metric,value,source,certainty
+pickup_matrix_rows,4740,04_pickup_lifecycle_matrix.csv,CONFIRMED
+consumption_rows,405,05_consumption_classification.csv,CONFIRMED
+money_model_rows,13,06_money_model.csv,CONFIRMED
+price_table_rows,16,07_price_table.csv,CONFIRMED
+store_transaction_rows,11,08_store_transactions.csv,CONFIRMED
+atm_theft_rows,12,09_atm_theft.csv,CONFIRMED
+weapon_ammo_integration_rows,11,15_weapon_ammo_integration.csv,CONFIRMED
+npc_inventory_rows,8,11_npc_inventory.csv,CONFIRMED
+errand_inventory_link_rows,13,13_errand_inventory_link.csv,CONFIRMED
+economy_data_model_rows,405,12_economy_data_model.csv,CONFIRMED

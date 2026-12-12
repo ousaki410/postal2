@@ -1,0 +1,22 @@
+{
+  "all_other_nfun_excluded": true,
+  "catalogued_without_body": 0,
+  "class_count": 2777,
+  "db_connection_mode": "read-only URI mode=ro",
+  "db_path": "database/postal2_reverse.sqlite3",
+  "decompiled_files_not_found": 0,
+  "discovered_weapon_combat_classes": 769,
+  "discovered_weapon_combat_functions": 2748,
+  "function_call_table_rows": 0,
+  "function_calls_db_modified": false,
+  "function_count": 18965,
+  "literal_calls_parsed": 2122,
+  "nfun_goto_mapping_status": "CORROBORATED",
+  "nfun_goto_validation_artifact": "00_nfun_goto_validation.json",
+  "package_count": 50,
+  "phase2e1_artifacts_modified": false,
+  "reference_case_only_mismatches_kizoky": 14,
+  "reference_case_only_mismatches_stp": 12,
+  "reference_lookup_case_insensitive": true,
+  "virtual_calls_parsed": 1509
+}

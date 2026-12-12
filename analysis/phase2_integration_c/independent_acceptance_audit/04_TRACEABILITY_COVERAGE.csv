@@ -1,0 +1,22 @@
+denominator_id,description,numerator,denominator,percentage,status,notes
+T-001,Unique trace records across A and B,215,215,100.0%,COMPLETE,"A=169, B=46, total=215"
+T-002,Integration A trace records,169,215,78.6%,COMPLETE,
+T-003,Integration B trace records,46,215,21.4%,COMPLETE,
+T-004,Phase 2D trace records,0,215,0.0%,MISSING,No Phase 2D-specific trace IDs in A/B/C traceability
+T-005,Phase 2E trace records,0,215,0.0%,MISSING,No Phase 2E-specific trace IDs
+T-006,Phase 2F trace records,0,215,0.0%,MISSING,No Phase 2F-specific trace IDs
+T-007,Phase 2G trace records,0,215,0.0%,MISSING,No Phase 2G-specific trace IDs
+T-008,Canonical event edges with specific trace ID,0,10,0.0%,MISSING,"0 specific, 10 generic, 0 missing"
+T-009,Canonical event edges with generic evidence only,10,10,100.0%,PARTIAL,No trace IDs
+T-010,Canonical event nodes with specific trace ID,0,10,0.0%,MISSING,"input_artifacts column contains artifact names, not trace IDs"
+T-011,C_AB_MAPPING records,215,215,100.0%,COMPLETE,One record per A/B trace
+T-012,TRACEABILITY_DEPTH records,215,215,100.0%,COMPLETE,One record per A/B trace
+T-013,Substantive claims with valid evidence,203,215,94.4%,PARTIAL,12 unresolved locators (8 A + 4 B); canonical edges cite none
+T-014,Trace records resolvable to source artifacts,203,215,94.4%,PARTIAL,161/169 A resolvable; 42/46 B resolvable; 12 unresolved
+T-015,Edges with COMPLETE traceability,0,10,0.0%,MISSING,No edges have specific trace IDs
+T-016,Edges with PARTIAL traceability,10,10,100.0%,PARTIAL,Generic evidence references only
+T-017,Edges with MISSING traceability,0,10,0.0%,MISSING,
+T-018,Edges with NOT_VERIFIABLE traceability,0,10,0.0%,MISSING,
+T-019,Integration A trace records with NONE/LOW confidence,9,169,5.3%,PARTIAL,8 NONE + 1 LOW
+T-020,Integration A trace records with unresolved locator,8,169,4.7%,UNRESOLVED,source_file_status=UNRESOLVED_NO_DIRECT_LOCATOR
+T-021,Integration B trace records with UNRESOLVED certainty,4,46,8.7%,UNRESOLVED,certainty=UNRESOLVED

@@ -1,0 +1,1579 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+1938,PlagueProjectile,STP,10,15,PARSED,Trail,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars and Consts
+///////////////////////////////////////////////////////////////////////////////
+var P2Emitter Trail;","
+
+                                                                                
+                   
+                                                                                
+var P2Emitter Trail;",
+1938,PlagueProjectile,STP,15,17,PARSED,ForwardAccelerationMag,"					// smoke trail
+
+var float	ForwardAccelerationMag;","					               
+
+var float	ForwardAccelerationMag;",
+1938,PlagueProjectile,STP,17,18,PARSED,DefaultFuelTime,"		// how much acceleration mag after you've gotten going
+var float	DefaultFuelTime;","		                                                       
+var float	DefaultFuelTime;",
+1938,PlagueProjectile,STP,18,19,PARSED,FallAfterNoFuelTime,"			// How much flying fuel you get to start
+var float	FallAfterNoFuelTime;","			                                         
+var float	FallAfterNoFuelTime;",
+1938,PlagueProjectile,STP,19,20,PARSED,BlastOffVelMag,"		// How long you fall for, after you're out of fuel
+var float	BlastOffVelMag;","		                                                   
+var float	BlastOffVelMag;",
+1938,PlagueProjectile,STP,20,21,PARSED,RocketFlying,"				// Addition to velocity once you take off
+var Sound   RocketFlying;","				                                          
+var Sound   RocketFlying;",
+1938,PlagueProjectile,STP,21,22,PARSED,RocketBounce,"
+var Sound	RocketBounce;","
+var Sound	RocketBounce;",
+1938,PlagueProjectile,STP,22,23,PARSED,RocketLaunch,"
+var Sound	RocketLaunch;","
+var Sound	RocketLaunch;",
+1938,PlagueProjectile,STP,23,24,PARSED,NoDamageTime,"
+var float   NoDamageTime;","
+var float   NoDamageTime;",
+1938,PlagueProjectile,STP,24,26,PARSED,StartFlyTime,"				// Let them get going at least a little before you allow
+										// them to be shot
+var float   StartFlyTime;","				                                                         
+										                   
+var float   StartFlyTime;",
+1938,PlagueProjectile,STP,26,29,PARSED,ControlMult,"				// Time after eject that we started flying
+
+// When you're being controlled
+var int		ControlMult;","				                                           
+
+                                
+var int		ControlMult;",
+1938,PlagueProjectile,STP,29,31,PARSED,GravAccZ,"				// How touchy the controls are, higher, the more you
+										// move with each touch of the player.
+var float	GravAccZ;","				                                                     
+										                                       
+var float	GravAccZ;",
+1938,PlagueProjectile,Kizoky,10,15,PARSED,Trail,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars and Consts
+///////////////////////////////////////////////////////////////////////////////
+var P2Emitter Trail;","
+
+                                                                               
+                  
+                                                                               
+var P2Emitter Trail;",
+1938,PlagueProjectile,Kizoky,15,17,PARSED,ForwardAccelerationMag,"					// smoke trail
+
+var float	ForwardAccelerationMag;","					              
+
+var float	ForwardAccelerationMag;",
+1938,PlagueProjectile,Kizoky,17,18,PARSED,DefaultFuelTime,"		// how much acceleration mag after you've gotten going
+var float	DefaultFuelTime;","		                                                      
+var float	DefaultFuelTime;",
+1938,PlagueProjectile,Kizoky,18,19,PARSED,FallAfterNoFuelTime,"			// How much flying fuel you get to start
+var float	FallAfterNoFuelTime;","			                                        
+var float	FallAfterNoFuelTime;",
+1938,PlagueProjectile,Kizoky,19,20,PARSED,BlastOffVelMag,"		// How long you fall for, after you're out of fuel
+var float	BlastOffVelMag;","		                                                  
+var float	BlastOffVelMag;",
+1938,PlagueProjectile,Kizoky,20,21,PARSED,RocketFlying,"				// Addition to velocity once you take off
+var Sound   RocketFlying;","				                                         
+var Sound   RocketFlying;",
+1938,PlagueProjectile,Kizoky,21,22,PARSED,RocketBounce,"
+var Sound	RocketBounce;","
+var Sound	RocketBounce;",
+1938,PlagueProjectile,Kizoky,22,23,PARSED,RocketLaunch,"
+var Sound	RocketLaunch;","
+var Sound	RocketLaunch;",
+1938,PlagueProjectile,Kizoky,23,24,PARSED,NoDamageTime,"
+var float   NoDamageTime;","
+var float   NoDamageTime;",
+1938,PlagueProjectile,Kizoky,24,26,PARSED,StartFlyTime,"				// Let them get going at least a little before you allow
+										// them to be shot
+var float   StartFlyTime;","				                                                        
+										                  
+var float   StartFlyTime;",
+1938,PlagueProjectile,Kizoky,26,29,PARSED,ControlMult,"				// Time after eject that we started flying
+
+// When you're being controlled
+var int		ControlMult;","				                                          
+
+                               
+var int		ControlMult;",
+1938,PlagueProjectile,Kizoky,29,31,PARSED,GravAccZ,"				// How touchy the controls are, higher, the more you
+										// move with each touch of the player.
+var float	GravAccZ;","				                                                    
+										                                      
+var float	GravAccZ;",
+1940,LauncherSeekingProjectile,STP,15,20,PARSED,SeekingTarget,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars and Consts
+///////////////////////////////////////////////////////////////////////////////
+var Actor SeekingTarget;","
+
+                                                                                
+                   
+                                                                                
+var Actor SeekingTarget;",
+1940,LauncherSeekingProjectile,STP,20,21,PARSED,DirectionTarget,"	// What we're targetting (we want to kill this thing)
+var Actor DirectionTarget;","	                                                      
+var Actor DirectionTarget;",
+1940,LauncherSeekingProjectile,STP,21,24,PARSED,TargetRadius,"	// Target we're currently aiming towards (usually seekingtarget, but
+							// sometimes a pathnode to help us steer towards our target better)
+
+var float TargetRadius;","	                                                                     
+							                                                                    
+
+var float TargetRadius;",
+1940,LauncherSeekingProjectile,STP,24,25,PARSED,BounceCount,"		// Radius inside which you can target something
+var int   BounceCount;","		                                                
+var int   BounceCount;",
+1940,LauncherSeekingProjectile,STP,25,26,PARSED,BounceMax,"		// How many bounces we've had
+var int   BounceMax;","		                              
+var int   BounceMax;",
+1940,LauncherSeekingProjectile,STP,26,28,PARSED,WallBounceCount,"		// How many bounces we can sustain, at max or more bounces
+							// the rocket will finally detonate.
+var int	  WallBounceCount;","		                                                           
+							                                     
+var int	  WallBounceCount;",
+1940,LauncherSeekingProjectile,STP,28,29,PARSED,SeekReadjustFreq,"	// How many times we've bounce a wall consectively
+var float SeekReadjustFreq;","	                                                   
+var float SeekReadjustFreq;",
+1940,LauncherSeekingProjectile,STP,29,30,PARSED,BumpReadjustFreq," // This is for how often it tries to reorient to find it's Seeking target
+var float BumpReadjustFreq;","                                                                           
+var float BumpReadjustFreq;",
+1940,LauncherSeekingProjectile,STP,30,31,PARSED,ControlledReadjustFreq," // Time we take to readjust after a bump
+var float ControlledReadjustFreq;","                                          
+var float ControlledReadjustFreq;",
+1940,LauncherSeekingProjectile,STP,31,33,PARSED,SeekingAccelerationMag,"	// If the player starts the controlling the rocket, we let him
+									// and we wait this long to start recontrolling the rocket
+var float SeekingAccelerationMag;","	                                                               
+									                                                           
+var float SeekingAccelerationMag;",
+1940,LauncherSeekingProjectile,STP,33,34,PARSED,GravAccZ," // how much acceleration mag you're getting towards your SeekingTarget
+var float GravAccZ;","                                                                        
+var float GravAccZ;",
+1940,LauncherSeekingProjectile,STP,34,35,PARSED,ReadjustSpeed,"			// How much to factor in for gravity
+var float ReadjustSpeed;","			                                     
+var float ReadjustSpeed;",
+1940,LauncherSeekingProjectile,STP,35,36,PARSED,VelDampenThink,"	// The closer to 0 (from 1) this is, the faster it will reorient
+var float VelDampenThink;","	                                                                 
+var float VelDampenThink;",
+1940,LauncherSeekingProjectile,STP,36,37,PARSED,JumpstartMag,"	// Factor you slow down by when you want to readjust after a bounce.
+var float JumpstartMag;","	                                                                     
+var float JumpstartMag;",
+1940,LauncherSeekingProjectile,STP,37,38,PARSED,SeekingDot,"		// How much to add on to the velocity when you start really seeking again
+var float SeekingDot;","		                                                                          
+var float SeekingDot;",
+1940,LauncherSeekingProjectile,STP,38,41,PARSED,LastBounceTime,"		// Dot product value inside which the seeking direction and vector between
+							// me and my target must form before I start seeking again. Randomly picked
+							// each time it bounces.
+var float LastBounceTime;","		                                                                           
+							                                                                            
+							                         
+var float LastBounceTime;",
+1940,LauncherSeekingProjectile,STP,41,42,PARSED,bNeedsToThink,"	// Last level time you bounced and set bNeedsToThink to true.
+var bool  bNeedsToThink;","	                                                              
+var bool  bNeedsToThink;",
+1940,LauncherSeekingProjectile,STP,42,43,PARSED,HoldTime,"	// Gets set when you bounce, so you'll eventually slow and readjust.
+var float HoldTime;","	                                                                     
+var float HoldTime;",
+1940,LauncherSeekingProjectile,STP,43,44,PARSED,bHolding,"			// Level time when you started trying to hold your view on your target
+var bool  bHolding;","			                                                                       
+var bool  bHolding;",
+1940,LauncherSeekingProjectile,Kizoky,15,20,PARSED,SeekingTarget,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars and Consts
+///////////////////////////////////////////////////////////////////////////////
+var Actor SeekingTarget;","
+
+                                                                               
+                  
+                                                                               
+var Actor SeekingTarget;",
+1940,LauncherSeekingProjectile,Kizoky,20,21,PARSED,DirectionTarget,"	// What we're targetting (we want to kill this thing)
+var Actor DirectionTarget;","	                                                     
+var Actor DirectionTarget;",
+1940,LauncherSeekingProjectile,Kizoky,21,24,PARSED,TargetRadius,"	// Target we're currently aiming towards (usually seekingtarget, but
+							// sometimes a pathnode to help us steer towards our target better)
+
+var float TargetRadius;","	                                                                    
+							                                                                   
+
+var float TargetRadius;",
+1940,LauncherSeekingProjectile,Kizoky,24,25,PARSED,BounceCount,"		// Radius inside which you can target something
+var int   BounceCount;","		                                               
+var int   BounceCount;",
+1940,LauncherSeekingProjectile,Kizoky,25,26,PARSED,BounceMax,"		// How many bounces we've had
+var int   BounceMax;","		                             
+var int   BounceMax;",
+1940,LauncherSeekingProjectile,Kizoky,26,28,PARSED,WallBounceCount,"		// How many bounces we can sustain, at max or more bounces
+							// the rocket will finally detonate.
+var int	  WallBounceCount;","		                                                          
+							                                    
+var int	  WallBounceCount;",
+1940,LauncherSeekingProjectile,Kizoky,28,29,PARSED,SeekReadjustFreq,"	// How many times we've bounce a wall consectively
+var float SeekReadjustFreq;","	                                                  
+var float SeekReadjustFreq;",
+1940,LauncherSeekingProjectile,Kizoky,29,30,PARSED,BumpReadjustFreq," // This is for how often it tries to reorient to find it's Seeking target
+var float BumpReadjustFreq;","                                                                          
+var float BumpReadjustFreq;",
+1940,LauncherSeekingProjectile,Kizoky,30,31,PARSED,ControlledReadjustFreq," // Time we take to readjust after a bump
+var float ControlledReadjustFreq;","                                         
+var float ControlledReadjustFreq;",
+1940,LauncherSeekingProjectile,Kizoky,31,33,PARSED,SeekingAccelerationMag,"	// If the player starts the controlling the rocket, we let him
+									// and we wait this long to start recontrolling the rocket
+var float SeekingAccelerationMag;","	                                                              
+									                                                          
+var float SeekingAccelerationMag;",
+1940,LauncherSeekingProjectile,Kizoky,33,34,PARSED,GravAccZ," // how much acceleration mag you're getting towards your SeekingTarget
+var float GravAccZ;","                                                                       
+var float GravAccZ;",
+1940,LauncherSeekingProjectile,Kizoky,34,35,PARSED,ReadjustSpeed,"			// How much to factor in for gravity
+var float ReadjustSpeed;","			                                    
+var float ReadjustSpeed;",
+1940,LauncherSeekingProjectile,Kizoky,35,36,PARSED,VelDampenThink,"	// The closer to 0 (from 1) this is, the faster it will reorient
+var float VelDampenThink;","	                                                                
+var float VelDampenThink;",
+1940,LauncherSeekingProjectile,Kizoky,36,37,PARSED,JumpstartMag,"	// Factor you slow down by when you want to readjust after a bounce.
+var float JumpstartMag;","	                                                                    
+var float JumpstartMag;",
+1940,LauncherSeekingProjectile,Kizoky,37,38,PARSED,SeekingDot,"		// How much to add on to the velocity when you start really seeking again
+var float SeekingDot;","		                                                                         
+var float SeekingDot;",
+1940,LauncherSeekingProjectile,Kizoky,38,41,PARSED,LastBounceTime,"		// Dot product value inside which the seeking direction and vector between
+							// me and my target must form before I start seeking again. Randomly picked
+							// each time it bounces.
+var float LastBounceTime;","		                                                                          
+							                                                                           
+							                        
+var float LastBounceTime;",
+1940,LauncherSeekingProjectile,Kizoky,41,42,PARSED,bNeedsToThink,"	// Last level time you bounced and set bNeedsToThink to true.
+var bool  bNeedsToThink;","	                                                             
+var bool  bNeedsToThink;",
+1940,LauncherSeekingProjectile,Kizoky,42,43,PARSED,HoldTime,"	// Gets set when you bounce, so you'll eventually slow and readjust.
+var float HoldTime;","	                                                                    
+var float HoldTime;",
+1940,LauncherSeekingProjectile,Kizoky,43,44,PARSED,bHolding,"			// Level time when you started trying to hold your view on your target
+var bool  bHolding;","			                                                                      
+var bool  bHolding;",
+1942,LauncherWeapon,STP,16,21,PARSED,bZoomed,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var bool bZoomed;","
+
+                                                                                
+                         
+                                                                                
+var bool bZoomed;",
+1942,LauncherWeapon,STP,21,22,PARSED,SniperReticleCorner,"
+var Texture SniperReticleCorner;","
+var Texture SniperReticleCorner;",
+1942,LauncherWeapon,STP,22,23,PARSED,SniperReticleCenter,"
+var Texture SniperReticleCenter;","
+var Texture SniperReticleCenter;",
+1942,LauncherWeapon,STP,23,25,PARSED,bSeeking,"
+
+var bool	bSeeking;","
+
+var bool	bSeeking;",
+1942,LauncherWeapon,STP,25,26,PARSED,SeekingChargeMultiplier,"		// if you shoot seeking rockets... changes with each fire.
+var int SeekingChargeMultiplier;","		                                                           
+var int SeekingChargeMultiplier;",
+1942,LauncherWeapon,STP,26,28,PARSED,AmmoRemainder,"	// how much more fuel/charge time seeking rockets get
+
+var float   AmmoRemainder;","	                                                      
+
+var float   AmmoRemainder;",
+1942,LauncherWeapon,STP,28,29,PARSED,AmmoUseRate,"	// float remainder for when the ammo is reduced in the tick
+var float	AmmoUseRate;","	                                                            
+var float	AmmoUseRate;",
+1942,LauncherWeapon,STP,29,30,PARSED,InitialAmmoCost,"	// How fast to take ammo for a rocket (to give it fuel)
+var float   InitialAmmoCost;","	                                                        
+var float   InitialAmmoCost;",
+1942,LauncherWeapon,STP,30,32,PARSED,CurrentTarget,"// How much ammo it takes just to start a rocket fueling
+
+var Actor	CurrentTarget;","                                                         
+
+var Actor	CurrentTarget;",
+1942,LauncherWeapon,STP,32,35,PARSED,CurrentTargetPickTime,"	// What we're going to shoot with our seeking rocket
+							// Try to wait a little while to give them some lee-way when aiming
+							// at a target.
+var float   CurrentTargetPickTime;","	                                                     
+							                                                                    
+							                
+var float   CurrentTargetPickTime;",
+1942,LauncherWeapon,STP,35,36,PARSED,ProjectedHitLoc,"	// When we started aiming at this guy.
+var vector  ProjectedHitLoc;","	                                       
+var vector  ProjectedHitLoc;",
+1942,LauncherWeapon,STP,36,37,PARSED,ChargeStartAmmo,"// Point on a wall we'we aiming at--use if CurrentTarget is none.
+var float   ChargeStartAmmo;","                                                                  
+var float   ChargeStartAmmo;",
+1942,LauncherWeapon,STP,37,38,PARSED,bShootTradSeeker,"// Ammo amount we had before we started to charge a rocket
+var travel bool	bShootTradSeeker;","                                                           
+var travel bool	bShootTradSeeker;",travel
+1942,LauncherWeapon,STP,38,39,PARSED,ShootStyleChanger,"// Shoot out a traditional seeking rocket (defaults to new seeker style)
+var int		ShootStyleChanger;","                                                                         
+var int		ShootStyleChanger;",
+1942,LauncherWeapon,STP,39,42,PARSED,bPressedAltFire," // Count the number of times you press AltFire while holding Fire
+							// and only change styles when you reach a certain point. Before, when you
+							// only had to click it once, it was too easy for people to accidentally do it.
+var bool	bPressedAltFire;","                                                                   
+							                                                                           
+							                                                                                
+var bool	bPressedAltFire;",
+1942,LauncherWeapon,STP,42,43,PARSED,FuelingSound," // To know if he pressed it and we cared
+var Sound FuelingSound;","                                          
+var Sound FuelingSound;",
+1942,LauncherWeapon,STP,43,44,PARSED,SeekerSound,"
+var Sound SeekerSound;","
+var Sound SeekerSound;",
+1942,LauncherWeapon,STP,44,45,PARSED,TradSwitchSound,"
+var Sound TradSwitchSound;","
+var Sound TradSwitchSound;",
+1942,LauncherWeapon,STP,45,46,PARSED,NewSwitchSound,"
+var Sound NewSwitchSound;","
+var Sound NewSwitchSound;",
+1942,LauncherWeapon,Kizoky,16,21,PARSED,bZoomed,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var bool bZoomed;","
+
+                                                                               
+                        
+                                                                               
+var bool bZoomed;",
+1942,LauncherWeapon,Kizoky,21,22,PARSED,SniperReticleCorner,"
+var Texture SniperReticleCorner;","
+var Texture SniperReticleCorner;",
+1942,LauncherWeapon,Kizoky,22,23,PARSED,SniperReticleCenter,"
+var Texture SniperReticleCenter;","
+var Texture SniperReticleCenter;",
+1942,LauncherWeapon,Kizoky,23,25,PARSED,bSeeking,"
+
+var bool	bSeeking;","
+
+var bool	bSeeking;",
+1942,LauncherWeapon,Kizoky,25,26,PARSED,SeekingChargeMultiplier,"		// if you shoot seeking rockets... changes with each fire.
+var int SeekingChargeMultiplier;","		                                                          
+var int SeekingChargeMultiplier;",
+1942,LauncherWeapon,Kizoky,26,28,PARSED,AmmoRemainder,"	// how much more fuel/charge time seeking rockets get
+
+var float   AmmoRemainder;","	                                                     
+
+var float   AmmoRemainder;",
+1942,LauncherWeapon,Kizoky,28,29,PARSED,AmmoUseRate,"	// float remainder for when the ammo is reduced in the tick
+var float	AmmoUseRate;","	                                                           
+var float	AmmoUseRate;",
+1942,LauncherWeapon,Kizoky,29,30,PARSED,InitialAmmoCost,"	// How fast to take ammo for a rocket (to give it fuel)
+var float   InitialAmmoCost;","	                                                       
+var float   InitialAmmoCost;",
+1942,LauncherWeapon,Kizoky,30,32,PARSED,CurrentTarget,"// How much ammo it takes just to start a rocket fueling
+
+var Actor	CurrentTarget;","                                                        
+
+var Actor	CurrentTarget;",
+1942,LauncherWeapon,Kizoky,32,35,PARSED,CurrentTargetPickTime,"	// What we're going to shoot with our seeking rocket
+							// Try to wait a little while to give them some lee-way when aiming
+							// at a target.
+var float   CurrentTargetPickTime;","	                                                    
+							                                                                   
+							               
+var float   CurrentTargetPickTime;",
+1942,LauncherWeapon,Kizoky,35,36,PARSED,ProjectedHitLoc,"	// When we started aiming at this guy.
+var vector  ProjectedHitLoc;","	                                      
+var vector  ProjectedHitLoc;",
+1942,LauncherWeapon,Kizoky,36,37,PARSED,ChargeStartAmmo,"// Point on a wall we'we aiming at--use if CurrentTarget is none.
+var float   ChargeStartAmmo;","                                                                 
+var float   ChargeStartAmmo;",
+1942,LauncherWeapon,Kizoky,37,38,PARSED,bShootTradSeeker,"// Ammo amount we had before we started to charge a rocket
+var travel bool	bShootTradSeeker;","                                                          
+var travel bool	bShootTradSeeker;",travel
+1942,LauncherWeapon,Kizoky,38,39,PARSED,ShootStyleChanger,"// Shoot out a traditional seeking rocket (defaults to new seeker style)
+var int		ShootStyleChanger;","                                                                        
+var int		ShootStyleChanger;",
+1942,LauncherWeapon,Kizoky,39,42,PARSED,bPressedAltFire," // Count the number of times you press AltFire while holding Fire
+							// and only change styles when you reach a certain point. Before, when you
+							// only had to click it once, it was too easy for people to accidentally do it.
+var bool	bPressedAltFire;","                                                                  
+							                                                                          
+							                                                                               
+var bool	bPressedAltFire;",
+1942,LauncherWeapon,Kizoky,42,43,PARSED,FuelingSound," // To know if he pressed it and we cared
+var Sound FuelingSound;","                                         
+var Sound FuelingSound;",
+1942,LauncherWeapon,Kizoky,43,44,PARSED,SeekerSound,"
+var Sound SeekerSound;","
+var Sound SeekerSound;",
+1942,LauncherWeapon,Kizoky,44,45,PARSED,TradSwitchSound,"
+var Sound TradSwitchSound;","
+var Sound TradSwitchSound;",
+1942,LauncherWeapon,Kizoky,45,46,PARSED,NewSwitchSound,"
+var Sound NewSwitchSound;","
+var Sound NewSwitchSound;",
+1942,LauncherWeapon,Kizoky,46,48,PARSED,bCatWasOnGun,"
+
+var bool bCatWasOnGun;","
+
+var bool bCatWasOnGun;",
+1944,DonutInv,STP,12,21,PARSED,DonutMeshes,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+// This is a stack of static meshes for the visual display of each donut we've
+// picked up. We'll transfer this back to the pickup we drop, so it looks
+// like we dropped the same donut we picked up. It's a stack so first doughnut
+// in, will be last doughnut out.
+var travel array<StaticMesh> DonutMeshes;","
+
+                                                                                
+        
+                                                                                
+                                                                               
+                                                                          
+                                                                               
+                                  
+var travel array<StaticMesh> DonutMeshes;",travel
+1944,DonutInv,STP,21,22,PARSED,TaintedOnes,"
+var travel array<int> TaintedOnes;","
+var travel array<int> TaintedOnes;",travel
+1944,DonutInv,STP,22,23,PARSED,HealingPct,"
+var float HealingPct;","
+var float HealingPct;",
+1944,DonutInv,Kizoky,12,21,PARSED,DonutMeshes,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+// This is a stack of static meshes for the visual display of each donut we've
+// picked up. We'll transfer this back to the pickup we drop, so it looks
+// like we dropped the same donut we picked up. It's a stack so first doughnut
+// in, will be last doughnut out.
+var /*travel*/ array<StaticMesh> DonutMeshes;","
+
+                                                                               
+       
+                                                                               
+                                                                              
+                                                                         
+                                                                              
+                                 
+var            array<StaticMesh> DonutMeshes;",
+1944,DonutInv,Kizoky,21,22,PARSED,TaintedOnes,"
+var travel array<int> TaintedOnes;","
+var travel array<int> TaintedOnes;",travel
+1944,DonutInv,Kizoky,22,23,PARSED,HealingPct,"
+var float HealingPct;","
+var float HealingPct;",
+1945,BoxLauncherProjectile,Kizoky,1,3,PARSED,bMadeContact,"
+///////////////////////////////////////////////////////////////////////////////
+var bool bMadeContact;","
+                                                                               
+var bool bMadeContact;",
+1945,BoxLauncherProjectile,Kizoky,3,4,PARSED,BounceSound,"
+var sound BounceSound;","
+var sound BounceSound;",
+1945,BoxLauncherProjectile,Kizoky,4,5,PARSED,HitPawn,"
+var P2MoCapPawn HitPawn;","
+var P2MoCapPawn HitPawn;",
+1945,BoxLauncherProjectile,Kizoky,5,6,PARSED,UseSkin,"
+var Texture UseSkin;","
+var Texture UseSkin;",
+1945,BoxLauncherProjectile,Kizoky,6,7,PARSED,Launcher,"
+var BoxLauncherWeapon Launcher;","
+var BoxLauncherWeapon Launcher;",
+1947,ScissorsProjectile,STP,18,20,PARSED,bIsSpinner,"
+
+var bool    bIsSpinner;","
+
+var bool    bIsSpinner;",
+1947,ScissorsProjectile,STP,20,21,PARSED,BounceCount,"			// Allowed to spin and bounce off things
+var byte	BounceCount;","			                                         
+var byte	BounceCount;",
+1947,ScissorsProjectile,STP,21,22,PARSED,BounceMax,"		// Times you've bounced, and it's counted
+var byte	BounceMax;","		                                          
+var byte	BounceMax;",
+1947,ScissorsProjectile,STP,22,23,PARSED,ScissorsWallStick,"			// Max times to bounce till you stick. You'll stick on this number bounce
+var Sound	ScissorsWallStick;","			                                                                          
+var Sound	ScissorsWallStick;",
+1947,ScissorsProjectile,STP,23,24,PARSED,ScissorsBodyStick,"
+var Sound	ScissorsBodyStick;","
+var Sound	ScissorsBodyStick;",
+1947,ScissorsProjectile,STP,24,25,PARSED,ScissorsBounce,"
+var Sound	ScissorsBounce;","
+var Sound	ScissorsBounce;",
+1947,ScissorsProjectile,STP,25,26,PARSED,swake,"
+var ScissorsWake swake;","
+var ScissorsWake swake;",
+1947,ScissorsProjectile,STP,26,27,PARSED,bRecordBounce,"
+var bool	bRecordBounce;","
+var bool	bRecordBounce;",
+1947,ScissorsProjectile,Kizoky,18,20,PARSED,bIsSpinner,"
+
+var bool    bIsSpinner;","
+
+var bool    bIsSpinner;",
+1947,ScissorsProjectile,Kizoky,20,21,PARSED,BounceCount,"			// Allowed to spin and bounce off things
+var byte	BounceCount;","			                                        
+var byte	BounceCount;",
+1947,ScissorsProjectile,Kizoky,21,22,PARSED,BounceMax,"		// Times you've bounced, and it's counted
+var byte	BounceMax;","		                                         
+var byte	BounceMax;",
+1947,ScissorsProjectile,Kizoky,22,23,PARSED,ScissorsWallStick,"			// Max times to bounce till you stick. You'll stick on this number bounce
+var Sound	ScissorsWallStick;","			                                                                         
+var Sound	ScissorsWallStick;",
+1947,ScissorsProjectile,Kizoky,23,24,PARSED,ScissorsBodyStick,"
+var Sound	ScissorsBodyStick;","
+var Sound	ScissorsBodyStick;",
+1947,ScissorsProjectile,Kizoky,24,25,PARSED,ScissorsBounce,"
+var Sound	ScissorsBounce;","
+var Sound	ScissorsBounce;",
+1947,ScissorsProjectile,Kizoky,25,26,PARSED,swake,"
+var ScissorsWake swake;","
+var ScissorsWake swake;",
+1947,ScissorsProjectile,Kizoky,26,27,PARSED,bRecordBounce,"
+var bool	bRecordBounce;","
+var bool	bRecordBounce;",
+1947,ScissorsProjectile,Kizoky,33,34,PARSED,TimeCreated,"
+var float TimeCreated;","
+var float TimeCreated;",
+1949,CrackInv,STP,9,11,PARSED,InhaleSound,"
+
+var Sound InhaleSound;","
+
+var Sound InhaleSound;",
+1949,CrackInv,STP,11,12,PARSED,ExhaleSound,"
+var Sound ExhaleSound;","
+var Sound ExhaleSound;",
+1949,CrackInv,STP,12,13,PARSED,bWorked,"	// sounds for smokin'!
+var bool bWorked;","	                       
+var bool bWorked;",
+1949,CrackInv,STP,13,14,PARSED,SmokeColor,"
+var vector SmokeColor;","
+var vector SmokeColor;",
+1949,CrackInv,Kizoky,9,11,PARSED,InhaleSound,"
+
+var Sound InhaleSound;","
+
+var Sound InhaleSound;",
+1949,CrackInv,Kizoky,11,12,PARSED,ExhaleSound,"
+var Sound ExhaleSound;","
+var Sound ExhaleSound;",
+1949,CrackInv,Kizoky,12,13,PARSED,bWorked,"	// sounds for smokin'!
+var bool bWorked;","	                      
+var bool bWorked;",
+1949,CrackInv,Kizoky,13,14,PARSED,SmokeColor,"
+var vector SmokeColor;","
+var vector SmokeColor;",
+1949,CrackInv,Kizoky,14,15,PARSED,AltHealingPct,"
+var float AltHealingPct;","
+var float AltHealingPct;",
+1951,NapalmWeapon,STP,9,14,PARSED,bShowHint1,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var travel bool bShowHint1;","
+
+                                                                                
+                         
+                                                                                
+var travel bool bShowHint1;",travel
+1951,NapalmWeapon,STP,14,15,PARSED,bAltFired,"
+var bool bAltFired;","
+var bool bAltFired;",
+1951,NapalmWeapon,Kizoky,9,14,PARSED,bShowHint1," //P2Weapon;
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var travel bool bShowHint1;","            
+
+                                                                               
+                        
+                                                                               
+var travel bool bShowHint1;",travel
+1951,NapalmWeapon,Kizoky,14,15,PARSED,bAltFired,"
+var bool bAltFired;","
+var bool bAltFired;",
+1951,NapalmWeapon,Kizoky,15,17,PARSED,HandleSound,"
+
+var sound HandleSound;","
+
+var sound HandleSound;",
+1951,NapalmWeapon,Kizoky,17,18,PARSED,CanisterSound,"
+var sound CanisterSound;","
+var sound CanisterSound;",
+1952,PlagueWeapon,STP,10,12,PARSED,SqueakSound,"
+
+var Sound SqueakSound;","
+
+var Sound SqueakSound;",
+1952,PlagueWeapon,Kizoky,10,12,PARSED,SqueakSound,"
+
+var Sound SqueakSound;","
+
+var Sound SqueakSound;",
+1953,MolotovProjectile,STP,8,10,PARSED,wickfire,"
+
+var MolotovWickFire	wickfire;","
+
+var MolotovWickFire	wickfire;",
+1953,MolotovProjectile,STP,10,12,PARSED,MaxSafeBounceSpeed,"		// Fire on the cloth hanging out of bottle
+
+var float MaxSafeBounceSpeed;","		                                           
+
+var float MaxSafeBounceSpeed;",
+1953,MolotovProjectile,Kizoky,8,10,PARSED,wickfire,"
+
+var MolotovWickFire	wickfire;","
+
+var MolotovWickFire	wickfire;",
+1953,MolotovProjectile,Kizoky,10,12,PARSED,MaxSafeBounceSpeed,"		// Fire on the cloth hanging out of bottle
+
+var float MaxSafeBounceSpeed;","		                                          
+
+var float MaxSafeBounceSpeed;",
+1954,BoxLauncherWeapon,Kizoky,1,3,PARSED,RedIcon,"
+///////////////////////////////////////////////////////////////////////////////
+var texture RedIcon;","
+                                                                               
+var texture RedIcon;",
+1954,BoxLauncherWeapon,Kizoky,3,4,PARSED,ColorCount,"
+var int ColorCount;","
+var int ColorCount;",
+1954,BoxLauncherWeapon,Kizoky,4,5,PARSED,DudeCommentaryFire|DudeCommentaryHit,"   
+var array<Sound> DudeCommentaryFire, DudeCommentaryHit;","   
+var array<Sound> DudeCommentaryFire, DudeCommentaryHit;",
+1954,BoxLauncherWeapon,Kizoky,5,6,PARSED,bCommentedOnFire|bCommentedOnHit,"
+var travel bool bCommentedOnFire, bCommentedOnHit;","
+var travel bool bCommentedOnFire, bCommentedOnHit;",travel
+1954,BoxLauncherWeapon,Kizoky,6,7,PARSED,CurrentColor,"
+var ConstantColor CurrentColor;","
+var ConstantColor CurrentColor;",
+1954,BoxLauncherWeapon,Kizoky,7,8,PARSED,SwitchSound,"
+var Sound SwitchSound;","
+var Sound SwitchSound;",
+1955,KevlarInv,STP,9,11,PARSED,ArmorMeshClassClean,"
+
+var class<KevlarMesh> ArmorMeshClassClean;","
+
+var class<KevlarMesh> ArmorMeshClassClean;",
+1955,KevlarInv,STP,11,12,PARSED,ArmorMeshClassDam1,"	// class of kevlar mesh we use
+var class<KevlarMesh> ArmorMeshClassDam1;","	                               
+var class<KevlarMesh> ArmorMeshClassDam1;",
+1955,KevlarInv,STP,12,13,PARSED,ArmorMeshClassDam2,"
+var class<KevlarMesh> ArmorMeshClassDam2;","
+var class<KevlarMesh> ArmorMeshClassDam2;",
+1955,KevlarInv,STP,13,14,PARSED,EffectClass,"
+var class<P2Emitter>	EffectClass;","
+var class<P2Emitter>	EffectClass;",
+1955,KevlarInv,STP,14,15,PARSED,ArmorAmount,"		// effect made by it when it's shot/hurt
+var float ArmorAmount;","		                                         
+var float ArmorAmount;",
+1955,KevlarInv,Kizoky,9,11,PARSED,ArmorMeshClassClean,"
+
+var class<KevlarMesh> ArmorMeshClassClean;","
+
+var class<KevlarMesh> ArmorMeshClassClean;",
+1955,KevlarInv,Kizoky,11,12,PARSED,ArmorMeshClassDam1,"	// class of kevlar mesh we use
+var class<KevlarMesh> ArmorMeshClassDam1;","	                              
+var class<KevlarMesh> ArmorMeshClassDam1;",
+1955,KevlarInv,Kizoky,12,13,PARSED,ArmorMeshClassDam2,"
+var class<KevlarMesh> ArmorMeshClassDam2;","
+var class<KevlarMesh> ArmorMeshClassDam2;",
+1955,KevlarInv,Kizoky,13,14,PARSED,EffectClass,"
+var class<P2Emitter>	EffectClass;","
+var class<P2Emitter>	EffectClass;",
+1955,KevlarInv,Kizoky,14,15,PARSED,ArmorAmount,"		// effect made by it when it's shot/hurt
+var float ArmorAmount;","		                                        
+var float ArmorAmount;",
+1957,ClothesInv,STP,10,12,PARSED,HandsTexture,"
+
+var Texture HandsTexture;","
+
+var Texture HandsTexture;",
+1957,ClothesInv,STP,12,14,PARSED,FootTexture,"	// Texture for the dudes hand's when he's wearing this outfit
+							// in 1st person mode
+var Texture	FootTexture;","	                                                              
+							                      
+var Texture	FootTexture;",
+1957,ClothesInv,STP,14,15,PARSED,BodyMesh,"	// New skin for foot in fps mode with these clothes
+var Mesh	BodyMesh;","	                                                    
+var Mesh	BodyMesh;",
+1957,ClothesInv,STP,15,16,PARSED,BodySkin,"		// New mesh for the body that has these clothes on in 3rd person mode
+var Texture	BodySkin;","		                                                                      
+var Texture	BodySkin;",
+1957,ClothesInv,STP,16,17,PARSED,HeadMesh,"		// Skin for BodyMesh
+var Mesh	HeadMesh;","		                     
+var Mesh	HeadMesh;",
+1957,ClothesInv,STP,17,18,PARSED,HeadSkin,"		// New mesh for the head that has these clothes on in 3rd person mode
+var Texture	HeadSkin;","		                                                                      
+var Texture	HeadSkin;",
+1957,ClothesInv,STP,18,19,PARSED,HudSplats,"		// Skin for HeadMesh
+var array<Material> HudSplats;","		                     
+var array<Material> HudSplats;",
+1957,ClothesInv,STP,19,21,PARSED,bAllowSwap,"		// Array of backer images for hud categories like health and weapons.
+							// This changes to different images to let you know easier, what outfit you have on.
+var bool	bAllowSwap;","		                                                                      
+							                                                                                     
+var bool	bAllowSwap;",
+1957,ClothesInv,STP,21,23,PARSED,bAllowKeep,"		// If this is true, when the player uses this outfit, they'll
+							// have their old one put back into their inventory 
+var bool	bAllowKeep;","		                                                              
+							                                                     
+var bool	bAllowKeep;",
+1957,ClothesInv,STP,23,26,PARSED,WaitTime,"		// If this is true, when the player changes outfits, if the
+							// first one has AllowSwap set to true, then it has to check
+							// this to see if it can actually put this outfit back
+var float	WaitTime;","		                                                            
+							                                                             
+							                                                       
+var float	WaitTime;",
+1957,ClothesInv,Kizoky,10,12,PARSED,HandsTexture,"
+
+var Texture HandsTexture;","
+
+var Texture HandsTexture;",
+1957,ClothesInv,Kizoky,12,14,PARSED,FootTexture,"	// Texture for the dudes hand's when he's wearing this outfit
+							// in 1st person mode
+var Texture	FootTexture;","	                                                             
+							                     
+var Texture	FootTexture;",
+1957,ClothesInv,Kizoky,14,15,PARSED,BodyMesh,"	// New skin for foot in fps mode with these clothes
+var Mesh	BodyMesh;","	                                                   
+var Mesh	BodyMesh;",
+1957,ClothesInv,Kizoky,15,16,PARSED,BodySkin,"		// New mesh for the body that has these clothes on in 3rd person mode
+var Texture	BodySkin;","		                                                                     
+var Texture	BodySkin;",
+1957,ClothesInv,Kizoky,16,17,PARSED,HeadMesh,"		// Skin for BodyMesh
+var Mesh	HeadMesh;","		                    
+var Mesh	HeadMesh;",
+1957,ClothesInv,Kizoky,17,18,PARSED,HeadSkin,"		// New mesh for the head that has these clothes on in 3rd person mode
+var Texture	HeadSkin;","		                                                                     
+var Texture	HeadSkin;",
+1957,ClothesInv,Kizoky,18,19,PARSED,HudSplats,"		// Skin for HeadMesh
+var array<Material> HudSplats;","		                    
+var array<Material> HudSplats;",
+1957,ClothesInv,Kizoky,19,21,PARSED,bAllowSwap,"		// Array of backer images for hud categories like health and weapons.
+							// This changes to different images to let you know easier, what outfit you have on.
+var bool	bAllowSwap;","		                                                                     
+							                                                                                    
+var bool	bAllowSwap;",
+1957,ClothesInv,Kizoky,21,23,PARSED,bAllowKeep,"		// If this is true, when the player uses this outfit, they'll
+							// have their old one put back into their inventory 
+var bool	bAllowKeep;","		                                                             
+							                                                    
+var bool	bAllowKeep;",
+1957,ClothesInv,Kizoky,23,26,PARSED,bIsCopUniform,"		// If this is true, when the player changes outfits, if the
+							// first one has AllowSwap set to true, then it has to check
+							// this to see if it can actually put this outfit back
+var bool	bIsCopUniform;","		                                                           
+							                                                            
+							                                                      
+var bool	bIsCopUniform;",
+1957,ClothesInv,Kizoky,26,27,PARSED,WaitTime,"	// If true, game considers this a police outfit.							
+var float	WaitTime;","	                                                       
+var float	WaitTime;",
+1957,ClothesInv,Kizoky,27,29,PARSED,Bolton,"		// Time before actual change (in case dude is talking)
+
+var P2MoCapPawn.SBoltOn	Bolton;","		                                                      
+
+var P2MoCapPawn.SBoltOn	Bolton;",
+1957,ClothesInv,Kizoky,29,31,PARSED,BoltonRelativeLocation,"	// Optional bolton to set. Always goes in slot 7
+								// (dude doesn't have any boltons so it could probably go anywhere, but choosing 7 in case modders want to add boltons to their player pawns)
+var Vector BoltonRelativeLocation;","	                                                
+								                                                                                                                                             
+var Vector BoltonRelativeLocation;",
+1957,ClothesInv,Kizoky,31,33,PARSED,xBoltons,"	// Relative location for bolton		
+
+var array<P2MoCapPawn.SBoltOn>	xBoltons;","	                                 
+
+var array<P2MoCapPawn.SBoltOn>	xBoltons;",
+1957,ClothesInv,Kizoky,33,34,PARSED,xBoltonsRelativeLocation,"		// Array of boltons to set, we can set more than one this way. 
+var array<Vector> xBoltonsRelativeLocation;","		                                                               
+var array<Vector> xBoltonsRelativeLocation;",
+1958,ScissorsWeapon,STP,9,15,PARSED,WeaponSpeedShoot1MP,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var float WeaponSpeedShoot1MP;","
+
+                                                                                
+                         
+                                                                                
+
+var float WeaponSpeedShoot1MP;",
+1958,ScissorsWeapon,STP,15,16,PARSED,WeaponSpeedShoot2MP,"	// Allow faster shooting in multiplayer.
+var float WeaponSpeedShoot2MP;","	                                         
+var float WeaponSpeedShoot2MP;",
+1958,ScissorsWeapon,Kizoky,9,15,PARSED,WeaponSpeedShoot1MP,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var float WeaponSpeedShoot1MP;","
+
+                                                                               
+                        
+                                                                               
+
+var float WeaponSpeedShoot1MP;",
+1958,ScissorsWeapon,Kizoky,15,16,PARSED,WeaponSpeedShoot2MP,"	// Allow faster shooting in multiplayer.
+var float WeaponSpeedShoot2MP;","	                                        
+var float WeaponSpeedShoot2MP;",
+1958,ScissorsWeapon,Kizoky,19,20,PARSED,LastLocation,"	// How many UU's in a mile
+var vector LastLocation;","	                          
+var vector LastLocation;",
+1958,ScissorsWeapon,Kizoky,20,22,PARSED,EnhancedSpeedMult,"				// Last location of our pawn
+
+var float EnhancedSpeedMult;","				                            
+
+var float EnhancedSpeedMult;",
+1959,ShockerAmmoInv,STP,7,9,PARSED,ShockerHit,"
+
+var Sound ShockerHit;","
+
+var Sound ShockerHit;",
+1959,ShockerAmmoInv,Kizoky,7,9,PARSED,ShockerHit,"
+
+var Sound ShockerHit;","
+
+var Sound ShockerHit;",
+1960,BoxLauncherProjectile2,Kizoky,1,3,PARSED,ControlMult,"
+// When you're being controlled
+var int		ControlMult;","
+                               
+var int		ControlMult;",
+1961,FistsWeapon,Kizoky,2,4,PARSED,ThirdAnimUsed,"
+
+var int ThirdAnimUsed;","
+
+var int ThirdAnimUsed;",
+1961,FistsWeapon,Kizoky,4,5,PARSED,AnimPlayed,"
+var int AnimPlayed;","
+var int AnimPlayed;",
+1961,FistsWeapon,Kizoky,5,6,PARSED,bRightFist,"
+var bool bRightFist;","
+var bool bRightFist;",
+1961,FistsWeapon,Kizoky,6,9,PARSED,FistsBloodTextureIndex,"
+
+// Added by Man Chrzan: xPatch 2.0
+var travel int FistsBloodTextureIndex;","
+
+                                  
+var travel int FistsBloodTextureIndex;",travel
+1961,FistsWeapon,Kizoky,9,10,PARSED,FistsBloodTextures,"			   // index into following array
+var array<Material> FistsBloodTextures;","			                                
+var array<Material> FistsBloodTextures;",
+1961,FistsWeapon,Kizoky,10,11,PARSED,FistBloodSkinIndex,"    // bloodier versions of this weapon skin
+var() int FistBloodSkinIndex;","                                            
+var() int FistBloodSkinIndex;",
+1961,FistsWeapon,Kizoky,11,12,PARSED,CurrentHandsTex,"			   // Index of hands model that gets more and more bloody.
+var Texture CurrentHandsTex;","			                                                          
+var Texture CurrentHandsTex;",
+1962,PlagueBounceProjectile,STP,10,15,PARSED,VelDampenAdd,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars and Consts
+///////////////////////////////////////////////////////////////////////////////
+var float VelDampenAdd;","
+
+                                                                                
+                   
+                                                                                
+var float VelDampenAdd;",
+1962,PlagueBounceProjectile,Kizoky,10,15,PARSED,VelDampenAdd,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars and Consts
+///////////////////////////////////////////////////////////////////////////////
+var float VelDampenAdd;","
+
+                                                                               
+                  
+                                                                               
+var float VelDampenAdd;",
+1966,KevlarPickup,STP,11,13,PARSED,ArmorAmount,"
+
+var float ArmorAmount;","
+
+var float ArmorAmount;",
+1966,KevlarPickup,Kizoky,11,13,PARSED,ArmorAmount,"
+
+var float ArmorAmount;","
+
+var float ArmorAmount;",
+1969,MrDKNade,Kizoky,6,8,PARSED,MyAnims,"
+ 
+var MeshAnimation MyAnims;","
+ 
+var MeshAnimation MyAnims;",
+1969,MrDKNade,Kizoky,8,9,PARSED,bInitialized,"
+var bool bInitialized;","
+var bool bInitialized;",
+1969,MrDKNade,Kizoky,9,10,PARSED,FreezeFrame,"
+var float FreezeFrame;","
+var float FreezeFrame;",
+1974,MatchesWeapon,STP,13,20,PARSED,soundMatchStrike,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var Sound	soundMatchStrike;","
+
+
+                                                                                
+                         
+                                                                                
+
+var Sound	soundMatchStrike;",
+1974,MatchesWeapon,Kizoky,13,20,PARSED,soundMatchStrike,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var Sound	soundMatchStrike;","
+
+
+                                                                               
+                        
+                                                                               
+
+var Sound	soundMatchStrike;",
+1974,MatchesWeapon,Kizoky,20,21,PARSED,bAltFiring,"
+var bool bAltFiring;","
+var bool bAltFiring;",
+1978,PistolWeapon,STP,23,26,PARSED,bCanFireAgain,"
+
+
+var bool bCanFireAgain;","
+
+
+var bool bCanFireAgain;",
+1978,PistolWeapon,STP,26,29,PARSED,WeaponSpeedShoot1MP,"		// If you're the player and this is set to true, then you
+							// shoot again if even you're still in NormalFire
+
+var float WeaponSpeedShoot1MP;","		                                                          
+							                                                  
+
+var float WeaponSpeedShoot1MP;",
+1978,PistolWeapon,STP,29,30,PARSED,SPAccuracy,"	// Allow faster shooting in multiplayer.
+var float SPAccuracy;","	                                         
+var float SPAccuracy;",
+1978,PistolWeapon,Kizoky,23,27,PARSED,bCanFireAgain,"
+//P2DualWieldWeapon;
+
+
+var bool bCanFireAgain;","
+                    
+
+
+var bool bCanFireAgain;",
+1978,PistolWeapon,Kizoky,27,30,PARSED,WeaponSpeedShoot1MP,"		// If you're the player and this is set to true, then you
+							// shoot again if even you're still in NormalFire
+
+var float WeaponSpeedShoot1MP;","		                                                         
+							                                                 
+
+var float WeaponSpeedShoot1MP;",
+1978,PistolWeapon,Kizoky,30,31,PARSED,SPAccuracy,"	// Allow faster shooting in multiplayer.
+var float SPAccuracy;","	                                        
+var float SPAccuracy;",
+1981,CowHeadWeapon,STP,9,15,PARSED,BuzzingSound,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var Sound BuzzingSound;","
+
+                                                                                
+                         
+                                                                                
+
+var Sound BuzzingSound;",
+1981,CowHeadWeapon,Kizoky,9,15,PARSED,BuzzingSound,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var Sound BuzzingSound;","
+
+                                                                               
+                        
+                                                                               
+
+var Sound BuzzingSound;",
+1982,HandsWeaponLeft,Kizoky,9,11,PARSED,bDraw,"
+
+var bool bDraw;","
+
+var bool bDraw;",
+1984,ShotGunWeapon,STP,17,23,PARSED,SPAccuracy,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var float SPAccuracy;","
+
+                                                                                
+                         
+                                                                                
+
+var float SPAccuracy;",
+1984,ShotGunWeapon,Kizoky,17,23,PARSED,SPAccuracy,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+
+var float SPAccuracy;","
+
+                                                                               
+                        
+                                                                               
+
+var float SPAccuracy;",
+1984,ShotGunWeapon,Kizoky,29,31,PARSED,PumpSound,"
+
+var sound PumpSound;","
+
+var sound PumpSound;",
+1985,MachineGunWeapon,STP,16,21,PARSED,ShootScissors,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var travel byte ShootScissors;","
+
+                                                                                
+                         
+                                                                                
+var travel byte ShootScissors;",travel
+1985,MachineGunWeapon,STP,21,22,PARSED,SPAccuracy,"		// Cheat that makes you shoot bouncing scissors instead
+var float SPAccuracy;","		                                                        
+var float SPAccuracy;",
+1985,MachineGunWeapon,Kizoky,16,21,PARSED,ShootScissors,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts
+///////////////////////////////////////////////////////////////////////////////
+var travel byte ShootScissors;","
+
+                                                                               
+                        
+                                                                               
+var travel byte ShootScissors;",travel
+1985,MachineGunWeapon,Kizoky,21,22,PARSED,SPAccuracy,"		// Cheat that makes you shoot bouncing scissors instead
+var float SPAccuracy;","		                                                       
+var float SPAccuracy;",
+1985,MachineGunWeapon,Kizoky,22,23,PARSED,ActualFireRate,"				// How accurate we are in single player games.
+var float ActualFireRate;","				                                              
+var float ActualFireRate;",
+1986,ClipboardWeapon,STP,13,15,PARSED,bMoneyGoesToCharity,"
+
+var ()bool bMoneyGoesToCharity;","
+
+var ()bool bMoneyGoesToCharity;",
+1986,ClipboardWeapon,STP,15,17,PARSED,AskRadius,"		// Defaults true. This means the money goes to an errand and
+									// not to your wallet.
+var float	AskRadius;","		                                                             
+									                       
+var float	AskRadius;",
+1986,ClipboardWeapon,STP,17,18,PARSED,PendingMoney,"				// Radius in which people could hear you ask for money
+var int     PendingMoney;","				                                                       
+var int     PendingMoney;",
+1986,ClipboardWeapon,STP,18,19,PARSED,AskingState,"			// How much money someone is going to give us
+var int     AskingState;","			                                              
+var int     AskingState;",
+1986,ClipboardWeapon,STP,19,20,PARSED,NameTextures,"			// Where we're at in the asking process
+var Texture NameTextures[3];","			                                        
+var Texture NameTextures[3];",
+1986,ClipboardWeapon,STP,20,21,PARSED,WritingSound,"		// Textures of names to be written on the clipboard
+var Sound   WritingSound;","		                                                    
+var Sound   WritingSound;",
+1986,ClipboardWeapon,STP,21,22,PARSED,bSwappedBack,"			// Sound for when things are signed
+var bool    bSwappedBack;","			                                    
+var bool    bSwappedBack;",
+1986,ClipboardWeapon,Kizoky,13,15,PARSED,bMoneyGoesToCharity,"
+
+var ()bool bMoneyGoesToCharity;","
+
+var ()bool bMoneyGoesToCharity;",
+1986,ClipboardWeapon,Kizoky,15,17,PARSED,AskRadius,"		// Defaults true. This means the money goes to an errand and
+									// not to your wallet.
+var float	AskRadius;","		                                                            
+									                      
+var float	AskRadius;",
+1986,ClipboardWeapon,Kizoky,17,18,PARSED,PendingMoney,"				// Radius in which people could hear you ask for money
+var int     PendingMoney;","				                                                      
+var int     PendingMoney;",
+1986,ClipboardWeapon,Kizoky,18,19,PARSED,AskingState,"			// How much money someone is going to give us
+var int     AskingState;","			                                             
+var int     AskingState;",
+1986,ClipboardWeapon,Kizoky,19,20,PARSED,NameTextures,"			// Where we're at in the asking process
+var Texture NameTextures[3];","			                                       
+var Texture NameTextures[3];",
+1986,ClipboardWeapon,Kizoky,20,21,PARSED,WritingSound,"		// Textures of names to be written on the clipboard
+var Sound   WritingSound;","		                                                   
+var Sound   WritingSound;",
+1986,ClipboardWeapon,Kizoky,21,22,PARSED,bSwappedBack,"			// Sound for when things are signed
+var bool    bSwappedBack;","			                                   
+var bool    bSwappedBack;",
+1987,RocketBeeper,STP,10,13,PARSED,RocketOwner,"
+
+
+var LauncherSeekingProjectileTrad RocketOwner;","
+
+
+var LauncherSeekingProjectileTrad RocketOwner;",
+1987,RocketBeeper,STP,13,14,PARSED,RocketBeeping,"	// Rocket I beep with
+var Sound RocketBeeping;","	                      
+var Sound RocketBeeping;",
+1987,RocketBeeper,Kizoky,10,13,PARSED,RocketOwner,"
+
+
+var LauncherSeekingProjectileTrad RocketOwner;","
+
+
+var LauncherSeekingProjectileTrad RocketOwner;",
+1987,RocketBeeper,Kizoky,13,14,PARSED,RocketBeeping,"	// Rocket I beep with
+var Sound RocketBeeping;","	                     
+var Sound RocketBeeping;",
+1988,GunRadarPlugInv,STP,12,17,PARSED,Hint4,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var localized string Hint4;","
+
+                                                                                
+        
+                                                                                
+var localized string Hint4;",localized
+1988,GunRadarPlugInv,Kizoky,12,17,PARSED,Hint4,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var localized string Hint4;","
+
+                                                                               
+       
+                                                                               
+var localized string Hint4;",localized
+1993,FootWeapon,STP,20,22,PARSED,bDraw,"
+
+var bool bDraw;","
+
+var bool bDraw;",
+1993,FootWeapon,STP,22,23,PARSED,NoHitMarkerMade,"			// Allow to be drawn during fire only
+var class<TimedMarker> NoHitMarkerMade;","			                                      
+var class<TimedMarker> NoHitMarkerMade;",
+1993,FootWeapon,Kizoky,20,22,PARSED,bDraw,"
+
+var bool bDraw;","
+
+var bool bDraw;",
+1993,FootWeapon,Kizoky,22,23,PARSED,NoHitMarkerMade,"			// Allow to be drawn during fire only
+var class<TimedMarker> NoHitMarkerMade;","			                                     
+var class<TimedMarker> NoHitMarkerMade;",
+1993,FootWeapon,Kizoky,23,24,PARSED,CleanBloodTime,"
+var() float CleanBloodTime;","
+var() float CleanBloodTime;",
+1993,FootWeapon,Kizoky,24,25,PARSED,LastKickTime,"	// How long between kicks for any blood skins to clean off
+var float LastKickTime;","	                                                          
+var float LastKickTime;",
+1996,ShotGunProjectile,Kizoky,5,7,PARSED,bBlownUp,"
+
+var bool bBlownUp;","
+
+var bool bBlownUp;",
+2001,PizzaPickup,STP,9,12,PARSED,HealingPctMP,"
+
+
+var float HealingPctMP;","
+
+
+var float HealingPctMP;",
+2001,PizzaPickup,Kizoky,9,12,PARSED,HealingPctMP,"
+
+
+var float HealingPctMP;","
+
+
+var float HealingPctMP;",
+2002,KrotchyInv,STP,9,12,PARSED,KrotchyToyVoice,"
+//////////
+// vars
+var array<Sound> KrotchyToyVoice;","
+           
+        
+var array<Sound> KrotchyToyVoice;",
+2002,KrotchyInv,Kizoky,9,12,PARSED,KrotchyToyVoice,"
+//////////
+// vars
+var array<Sound> KrotchyToyVoice;","
+          
+       
+var array<Sound> KrotchyToyVoice;",
+2005,DonutPickup,STP,10,12,PARSED,HealingPctMP,"
+
+var float HealingPctMP;","
+
+var float HealingPctMP;",
+2005,DonutPickup,Kizoky,10,12,PARSED,HealingPctMP,"
+
+var float HealingPctMP;","
+
+var float HealingPctMP;",
+2006,ACTION_Piss,Kizoky,1,3,PARSED,bGonorrhea,"
+
+var(Action) bool bGonorrhea;","
+
+var(Action) bool bGonorrhea;",
+2006,ACTION_Piss,Kizoky,3,4,PARSED,PissTime,"
+var(Action) float PissTime;","
+var(Action) float PissTime;",
+2006,ACTION_Piss,Kizoky,4,5,PARSED,bWaitUntilFinished,"
+var(Action) bool bWaitUntilFinished;","
+var(Action) bool bWaitUntilFinished;",
+2009,VRReduxInv,Kizoky,9,13,PARSED,DudeReduxVoice,"
+
+//////////
+// vars
+var array<Sound> DudeReduxVoice;","
+
+          
+       
+var array<Sound> DudeReduxVoice;",
+2011,PizzaInv,STP,11,16,PARSED,HealingPct,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var float HealingPct;","
+
+                                                                                
+        
+                                                                                
+var float HealingPct;",
+2011,PizzaInv,Kizoky,11,16,PARSED,HealingPct,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var float HealingPct;","
+
+                                                                               
+       
+                                                                               
+var float HealingPct;",
+2012,MedKitPickup,STP,10,13,PARSED,HealingPct,"
+
+
+var() float HealingPct;","
+
+
+var() float HealingPct;",
+2012,MedKitPickup,Kizoky,10,13,PARSED,HealingPct,"
+
+
+var() float HealingPct;","
+
+
+var() float HealingPct;",
+2014,FastFoodInv,STP,11,16,PARSED,HealingPct,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var float HealingPct;","
+
+                                                                                
+        
+                                                                                
+var float HealingPct;",
+2014,FastFoodInv,Kizoky,11,16,PARSED,HealingPct,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var float HealingPct;","
+
+                                                                               
+       
+                                                                               
+var float HealingPct;",
+2026,CatnipInv,STP,13,18,PARSED,InhaleSound,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars/consts
+///////////////////////////////////////////////////////////////////////////////
+var Sound InhaleSound;","
+
+                                                                                
+               
+                                                                                
+var Sound InhaleSound;",
+2026,CatnipInv,STP,18,19,PARSED,ExhaleSound,"
+var Sound ExhaleSound;","
+var Sound ExhaleSound;",
+2026,CatnipInv,STP,19,20,PARSED,SmokeColor,"	// sounds for smokin'!
+var vector SmokeColor;","	                       
+var vector SmokeColor;",
+2026,CatnipInv,Kizoky,13,18,PARSED,InhaleSound,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars/consts
+///////////////////////////////////////////////////////////////////////////////
+var Sound InhaleSound;","
+
+                                                                               
+              
+                                                                               
+var Sound InhaleSound;",
+2026,CatnipInv,Kizoky,18,19,PARSED,ExhaleSound,"
+var Sound ExhaleSound;","
+var Sound ExhaleSound;",
+2026,CatnipInv,Kizoky,19,20,PARSED,SmokeColor,"	// sounds for smokin'!
+var vector SmokeColor;","	                      
+var vector SmokeColor;",
+2029,DogTreatInv,STP,11,16,PARSED,HealingPct,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars/consts
+///////////////////////////////////////////////////////////////////////////////
+var float HealingPct;","
+
+                                                                                
+               
+                                                                                
+var float HealingPct;",
+2029,DogTreatInv,Kizoky,11,16,PARSED,HealingPct,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars/consts
+///////////////////////////////////////////////////////////////////////////////
+var float HealingPct;","
+
+                                                                               
+              
+                                                                               
+var float HealingPct;",
+2039,xLauncherCatSilencer,Kizoky,11,13,PARSED,bStateControl,"
+
+var() bool bStateControl;","
+
+var() bool bStateControl;",
+2039,xLauncherCatSilencer,Kizoky,13,15,PARSED,IdleAnim,"
+
+var() Name IdleAnim;","
+
+var() Name IdleAnim;",
+2041,CrackColaInv,Kizoky,6,11,PARSED,DrinkSound,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc.
+///////////////////////////////////////////////////////////////////////////////
+var() Sound DrinkSound;","
+
+                                                                               
+                            
+                                                                               
+var() Sound DrinkSound;",
+2150,ProtestSignWeaponBase,Kizoky,1,3,PARSED,ProtestSkin,"
+
+var travel Material ProtestSkin;","
+
+var travel Material ProtestSkin;",travel
+2161,UdpLink,STP,15,20,PARSED,BroadcastAddr,"
+
+//-----------------------------------------------------------------------------
+// Variables.
+
+var() const int BroadcastAddr;","
+
+                                                                                
+              
+
+var() const int BroadcastAddr;",const
+2162,UdpServerQuery,STP,16,19,PARSED,QueryName,"
+
+// Game Server Config.
+var() name					QueryName;","
+
+                       
+var() name					QueryName;",
+2162,UdpServerQuery,STP,19,20,PARSED,CurrentQueryNum,"			// Name to set this object's Tag to.
+var int					    CurrentQueryNum;","			                                     
+var int					    CurrentQueryNum;",
+2162,UdpServerQuery,STP,20,22,PARSED,ReplyData,"	// Query ID Number.
+//crt
+var string ReplyData;","	                    
+      
+var string ReplyData;",
+2162,UdpServerQuery,STP,22,24,PARSED,MinNetVer,"
+
+var globalconfig int		MinNetVer;","
+
+var globalconfig int		MinNetVer;",globalconfig
+2162,UdpServerQuery,STP,24,27,PARSED,OldQueryPortNumber,"
+
+//!! Hack to prevent port swapping
+var globalconfig int		OldQueryPortNumber;","
+
+                                   
+var globalconfig int		OldQueryPortNumber;",globalconfig
+2162,UdpServerQuery,STP,27,28,PARSED,bRestartServerOnPortSwap,"
+var globalconfig bool		bRestartServerOnPortSwap;","
+var globalconfig bool		bRestartServerOnPortSwap;",globalconfig
+2163,UdpBeacon,STP,6,8,PARSED,DoBeacon,"
+
+var() globalconfig bool       DoBeacon;","
+
+var() globalconfig bool       DoBeacon;",globalconfig
+2163,UdpBeacon,STP,8,9,PARSED,ServerBeaconPort,"
+var() globalconfig int        ServerBeaconPort;","
+var() globalconfig int        ServerBeaconPort;",globalconfig
+2163,UdpBeacon,STP,9,10,PARSED,BeaconPort,"		// Listen port
+var() globalconfig int        BeaconPort;","		               
+var() globalconfig int        BeaconPort;",globalconfig
+2163,UdpBeacon,STP,10,11,PARSED,BeaconTimeout,"			// Reply port
+var() globalconfig float      BeaconTimeout;","			              
+var() globalconfig float      BeaconTimeout;",globalconfig
+2163,UdpBeacon,STP,11,12,PARSED,BeaconProduct,"
+var() globalconfig string     BeaconProduct;","
+var() globalconfig string     BeaconProduct;",globalconfig
+2163,UdpBeacon,STP,12,14,PARSED,UdpServerQueryPort,"
+
+var int	UdpServerQueryPort;","
+
+var int	UdpServerQueryPort;",
+2163,UdpBeacon,STP,14,15,PARSED,boundport,"
+var int boundport;","
+var int boundport;",
+2164,ClientBeaconReceiver,STP,7,14,UNPARSED,,"
+
+var struct BeaconInfo
+{
+	var IpAddr      Addr;
+	var float       Time;
+	var string      Text;
+} Beacons[32];","
+
+var struct BeaconInfo
+{
+	var IpAddr      Addr;
+	var float       Time;
+	var string      Text;
+} Beacons[32];",
+2165,UdpServerUplink,STP,18,21,PARSED,DoUplink,"
+
+// Master Uplink Config.
+var() config bool		DoUplink;","
+
+                         
+var() config bool		DoUplink;",config
+2165,UdpServerUplink,STP,21,22,PARSED,UpdateMinutes,"				// If true, do the uplink
+var() config int		UpdateMinutes;","				                          
+var() config int		UpdateMinutes;",config
+2165,UdpServerUplink,STP,22,23,PARSED,MasterServerAddress,"			// Period of update (in minutes)
+var() config string     MasterServerAddress;","			                                 
+var() config string     MasterServerAddress;",config
+2165,UdpServerUplink,STP,23,24,PARSED,MasterServerPort,"	// Address of the master server
+var() config int		MasterServerPort;","	                                
+var() config int		MasterServerPort;",config
+2165,UdpServerUplink,STP,24,25,PARSED,ServerRegion,"		// Optional port that the master server is listening on
+var() config int 		ServerRegion;","		                                                        
+var() config int 		ServerRegion;",config
+2165,UdpServerUplink,STP,25,26,PARSED,TargetQueryName,"			// Region of the game server
+var() name				TargetQueryName;","			                             
+var() name				TargetQueryName;",
+2165,UdpServerUplink,STP,26,27,PARSED,MasterServerIpAddr,"		// Name of the query server object to use.
+var IpAddr				MasterServerIpAddr;","		                                           
+var IpAddr				MasterServerIpAddr;",
+2165,UdpServerUplink,STP,27,28,PARSED,HeartbeatMessage,"		// Master server's address.
+var string		        HeartbeatMessage;","		                            
+var string		        HeartbeatMessage;",
+2165,UdpServerUplink,STP,28,29,PARSED,Query,"		// The message that is sent to the master server.
+var UdpServerQuery      Query;","		                                                  
+var UdpServerQuery      Query;",
+2165,UdpServerUplink,STP,29,30,PARSED,CurrentQueryNum,"					// The query object.
+var int				    CurrentQueryNum;","					                     
+var int				    CurrentQueryNum;",
+2166,TcpLink,STP,20,37,PARSED,LinkState,"
+
+//-----------------------------------------------------------------------------
+// Variables.
+
+// LinkState is only valid for TcpLink at this time.
+var enum ELinkState
+{
+	STATE_Initialized,		// Sockets is initialized
+	STATE_Ready,			// Port bound, ready for activity
+	STATE_Listening,		// Listening for connections
+	STATE_Connecting,		// Attempting to connect
+	STATE_Connected,		// Open and connected
+	STATE_ListenClosePending,// Socket in process of closing
+	STATE_ConnectClosePending,// Socket in process of closing
+	STATE_ListenClosing,	// Socket in process of closing
+	STATE_ConnectClosing	// Socket in process of closing
+} LinkState;","
+
+                                                                                
+              
+
+                                                     
+var enum ELinkState
+{
+	STATE_Initialized,		                          
+	STATE_Ready,			                                  
+	STATE_Listening,		                             
+	STATE_Connecting,		                         
+	STATE_Connected,		                      
+	STATE_ListenClosePending,                                
+	STATE_ConnectClosePending,                                
+	STATE_ListenClosing,	                                
+	STATE_ConnectClosing	                                
+} LinkState;",
+2166,TcpLink,STP,37,39,PARSED,RemoteAddr,"
+
+var IpAddr	  RemoteAddr;","
+
+var IpAddr	  RemoteAddr;",
+2166,TcpLink,STP,39,45,PARSED,AcceptClass,"	// Contains address of peer connected to from a Listen()
+
+// If AcceptClass is not None, an actor of class AcceptClass will be spawned when an
+// incoming connecting is accepted, leaving the listener open to accept more connections.
+// Accepted() is called only in the child class.  You can use the LostChild() and GainedChild()
+// events to track your children.
+var class<TcpLink> AcceptClass;","	                                                         
+
+                                                                                     
+                                                                                          
+                                                                                                
+                                  
+var class<TcpLink> AcceptClass;",
+2166,TcpLink,STP,45,46,PARSED,SendFIFO,"
+var const Array<byte> SendFIFO;","
+var const Array<byte> SendFIFO;",const

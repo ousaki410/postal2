@@ -1,0 +1,14 @@
+check,result,detail,confidence
+database_integrity,PASS,PRAGMA integrity_check = ok,CONFIRMED
+table_packages,PASS,50 rows,CONFIRMED
+table_classes,PASS,2777 rows,CONFIRMED
+table_class_inheritance,PASS,2623 rows,CONFIRMED
+table_states,PASS,1404 rows,CONFIRMED
+table_functions,PASS,18965 rows,CONFIRMED
+table_properties,PASS,10354 rows,CONFIRMED
+functions.function_name_populated,FAIL,function_name is empty for all rows; the name is recovered from full_path (see inv_common.fname_of),CONFIRMED
+property_defaults_table,EMPTY,0 rows; default values cannot be read from the database and are taken from declarations instead,CONFIRMED
+function_calls_table,EMPTY,0 rows; call edges are not available and are not claimed,CONFIRMED
+inventory_package_property_coverage,GAP,294 Inventory-package classes have zero property rows in the database; presence of a property is therefore never inferred from the database alone,CONFIRMED
+postal2game_inheritance_rows,GAP,"Postal2Game has 0 class_inheritance rows; parents are recovered from declarations and the reference trees, and every edge records which source produced it",CONFIRMED
+decompiled_body_coverage,PARTIAL,decompiled_functions holds bodies for the analysed classes; a class without a body is reported NOT_FOUND rather than assumed,CONFIRMED

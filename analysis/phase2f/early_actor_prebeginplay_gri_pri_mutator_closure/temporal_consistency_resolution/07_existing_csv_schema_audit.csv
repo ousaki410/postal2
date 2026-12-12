@@ -1,0 +1,14 @@
+file_name,actual_header,expected_header,schema_status,row_count,parse_status,row_width_consistency,notes
+01_actor_prebeginplay_guard_trace.csv,actor_prebeginplay_guard_trace.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,6,PASS,YES,Filename used as header; original task schema not recoverable for audit
+02_gri_creation_lifecycle_trace.csv,gri_creation_lifecycle_trace.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,6,PASS,YES,Filename used as header; original task schema not recoverable for audit
+03_pri_creation_assignment_trace.csv,pri_creation_assignment_trace.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,6,PASS,YES,Filename used as header; original task schema not recoverable for audit
+04_mutator_prebeginplay_dependency_trace.csv,mutator_prebeginplay_dependency_trace.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,7,PASS,YES,Filename used as header; original task schema not recoverable for audit
+05_actor_lifecycle_guard_scenario_matrix.csv,actor_lifecycle_guard_scenario_matrix.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,8,PASS,YES,Filename used as header; original task schema not recoverable for audit
+06_playercontroller_pawn_pri_startup_timeline.csv,playercontroller_pawn_pri_startup_timeline.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,9,PASS,YES,Filename used as header; original task schema not recoverable for audit
+07_gri_pri_gameinfo_relationship_matrix.csv,gri_pri_gameinfo_relationship_matrix.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,11,PASS,YES,Filename used as header; original task schema not recoverable for audit
+08_null_receiver_semantics_evidence.csv,null_receiver_semantics_evidence.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,6,PASS,YES,Filename used as header; original task schema not recoverable for audit
+09_twp_initgame_super_chain.csv,twp_initgame_super_chain.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,6,PASS,YES,Filename used as header; original task schema not recoverable for audit
+10_native_function_xref_evidence.csv,native_function_xref_evidence.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,9,PASS,YES,Filename used as header; original task schema not recoverable for audit
+11_prior_validation_reconciliation.csv,prior_validation_reconciliation.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,11,PASS,YES,Filename used as header; original task schema not recoverable for audit
+12_unresolved_dependency_questions.csv,unresolved_dependency_questions.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,6,PASS,YES,Filename used as header; original task schema not recoverable for audit
+13_validation_checks.csv,validation_checks.csv,SPEC_UNAVAILABLE,SPEC_UNAVAILABLE,45,PASS,YES,Filename used as header; original task schema not recoverable for audit

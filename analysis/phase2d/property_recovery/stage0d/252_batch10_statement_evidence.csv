@@ -1,0 +1,2438 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+1450,SubActionCameraEffect,STP,4,6,PARSED,CameraEffect,"
+
+var() editinline CameraEffect	CameraEffect;","
+
+var() editinline CameraEffect	CameraEffect;",editinline
+1450,SubActionCameraEffect,STP,6,8,PARSED,StartAlpha|EndAlpha,"
+var() float						StartAlpha,
+								EndAlpha;","
+var() float						StartAlpha,
+								EndAlpha;",
+1450,SubActionCameraEffect,STP,8,9,PARSED,DisableAfterDuration,"
+var() bool						DisableAfterDuration;","
+var() bool						DisableAfterDuration;",
+1450,SubActionCameraEffect,Kizoky,4,6,PARSED,CameraEffect,"
+
+var() editinline CameraEffect	CameraEffect;","
+
+var() editinline CameraEffect	CameraEffect;",editinline
+1450,SubActionCameraEffect,Kizoky,6,8,PARSED,StartAlpha|EndAlpha,"
+var() float						StartAlpha,
+								EndAlpha;","
+var() float						StartAlpha,
+								EndAlpha;",
+1450,SubActionCameraEffect,Kizoky,8,9,PARSED,DisableAfterDuration,"
+var() bool						DisableAfterDuration;","
+var() bool						DisableAfterDuration;",
+1451,ShadowBitmapMaterial,STP,6,8,PARSED,ShadowActor,"
+
+var Actor	ShadowActor;","
+
+var Actor	ShadowActor;",
+1451,ShadowBitmapMaterial,STP,8,9,PARSED,LightDirection,"
+var vector	LightDirection;","
+var vector	LightDirection;",
+1451,ShadowBitmapMaterial,STP,9,11,PARSED,LightDistance|LightFOV,"
+var float	LightDistance,
+			LightFOV;","
+var float	LightDistance,
+			LightFOV;",
+1451,ShadowBitmapMaterial,STP,11,14,PARSED,Dirty|Invalid|bBlobShadow,"
+var bool	Dirty,
+			Invalid,
+			bBlobShadow;","
+var bool	Dirty,
+			Invalid,
+			bBlobShadow;",
+1451,ShadowBitmapMaterial,STP,14,15,PARSED,CullDistance,"
+var float   CullDistance;","
+var float   CullDistance;",
+1451,ShadowBitmapMaterial,STP,15,16,PARSED,ShadowDarkness,"
+var byte	ShadowDarkness;","
+var byte	ShadowDarkness;",
+1451,ShadowBitmapMaterial,STP,16,18,PARSED,BlobShadow,"
+
+var BitmapMaterial	BlobShadow;","
+
+var BitmapMaterial	BlobShadow;",
+1451,ShadowBitmapMaterial,Kizoky,6,8,PARSED,ShadowActor,"
+
+var Actor	ShadowActor;","
+
+var Actor	ShadowActor;",
+1451,ShadowBitmapMaterial,Kizoky,8,9,PARSED,LightDirection,"
+var vector	LightDirection;","
+var vector	LightDirection;",
+1451,ShadowBitmapMaterial,Kizoky,9,11,PARSED,LightDistance|LightFOV,"
+var float	LightDistance,
+			LightFOV;","
+var float	LightDistance,
+			LightFOV;",
+1451,ShadowBitmapMaterial,Kizoky,11,14,PARSED,Dirty|Invalid|bBlobShadow,"
+var bool	Dirty,
+			Invalid,
+			bBlobShadow;","
+var bool	Dirty,
+			Invalid,
+			bBlobShadow;",
+1451,ShadowBitmapMaterial,Kizoky,14,15,PARSED,CullDistance,"
+var float   CullDistance;","
+var float   CullDistance;",
+1451,ShadowBitmapMaterial,Kizoky,15,16,PARSED,ShadowDarkness,"
+var byte	ShadowDarkness;","
+var byte	ShadowDarkness;",
+1451,ShadowBitmapMaterial,Kizoky,16,18,PARSED,BlobShadow,"
+
+var BitmapMaterial	BlobShadow;","
+
+var BitmapMaterial	BlobShadow;",
+1454,OpacityModifier,STP,6,8,PARSED,Opacity,"
+
+var Material Opacity;","
+
+var Material Opacity;",
+1454,OpacityModifier,STP,8,9,PARSED,bOverrideTexModifier,"
+var bool bOverrideTexModifier;","
+var bool bOverrideTexModifier;",
+1454,OpacityModifier,Kizoky,6,8,PARSED,Opacity,"
+
+var Material Opacity;","
+
+var Material Opacity;",
+1454,OpacityModifier,Kizoky,8,9,PARSED,bOverrideTexModifier,"
+var bool bOverrideTexModifier;","
+var bool bOverrideTexModifier;",
+1455,KTire,STP,3,5,PARSED,WheelJoint,"
+
+var KCarWheelJoint  WheelJoint;","
+
+var KCarWheelJoint  WheelJoint;",
+1455,KTire,STP,5,10,PARSED,RollFriction,"         // joint holding this wheel to chassis etc.
+
+// TYRE MODEL
+
+// FRICTION
+var float           RollFriction;","                                                     
+
+              
+
+            
+var float           RollFriction;",
+1455,KTire,STP,10,11,PARSED,LateralFriction,"       // friction coeff. in tyre direction
+var float           LateralFriction;","                                            
+var float           LateralFriction;",
+1455,KTire,STP,11,15,PARSED,RollSlip,"    // friction coeff. in sideways direction
+
+// SLIP
+// slip = min(maxSlip, minSlip + (slipRate * angular vel))
+var float           RollSlip;","                                             
+
+        
+                                                           
+var float           RollSlip;",
+1455,KTire,STP,15,16,PARSED,LateralSlip,"           // max first-order (force ~ vel) slip in tyre direction
+var float           LateralSlip;","                                                                   
+var float           LateralSlip;",
+1455,KTire,STP,16,17,PARSED,MinSlip,"        // max first-order (force ~ vel) slip in sideways direction
+var float           MinSlip;","                                                                    
+var float           MinSlip;",
+1455,KTire,STP,17,18,PARSED,SlipRate,"            // minimum slip (both directions)
+var float           SlipRate;","                                              
+var float           SlipRate;",
+1455,KTire,STP,18,21,PARSED,Softness,"           // amount of extra slip per unit velocity
+
+// NORMAL
+var float           Softness;","                                                     
+
+          
+var float           Softness;",
+1455,KTire,STP,21,22,PARSED,Adhesion,"           // 'softness' in the normal dir
+var float           Adhesion;","                                           
+var float           Adhesion;",
+1455,KTire,STP,22,23,PARSED,Restitution,"           // 'stickyness' in the normal dir
+var float           Restitution;","                                             
+var float           Restitution;",
+1455,KTire,STP,23,26,PARSED,GroundSlipVel,"        // 'bouncyness' in the normal dir
+
+// Other Output information
+var const float     GroundSlipVel;","                                          
+
+                            
+var const float     GroundSlipVel;",const
+1455,KTire,STP,26,28,PARSED,GroundSlipVec,"      // relative tangential velocity of wheel against ground (0 for static, >0 for slipping)
+                                        // could use this to trigger squeeling noises/smoke
+var const vector	GroundSlipVec;","                                                                                              
+                                                                                            
+var const vector	GroundSlipVec;",const
+1455,KTire,STP,28,30,PARSED,SpinSpeed,"		// full vector version of above (ie GroundSlipVel is magnitude of this vector).
+
+var const float     SpinSpeed;","		                                                                                
+
+var const float     SpinSpeed;",const
+1455,KTire,Kizoky,3,5,PARSED,WheelJoint,"
+
+var KCarWheelJoint  WheelJoint;","
+
+var KCarWheelJoint  WheelJoint;",
+1455,KTire,Kizoky,5,10,PARSED,RollFriction,"         // joint holding this wheel to chassis etc.
+
+// TYRE MODEL
+
+// FRICTION
+var float           RollFriction;","                                                    
+
+             
+
+           
+var float           RollFriction;",
+1455,KTire,Kizoky,10,11,PARSED,LateralFriction,"       // friction coeff. in tyre direction
+var float           LateralFriction;","                                           
+var float           LateralFriction;",
+1455,KTire,Kizoky,11,15,PARSED,RollSlip,"    // friction coeff. in sideways direction
+
+// SLIP
+// slip = min(maxSlip, minSlip + (slipRate * angular vel))
+var float           RollSlip;","                                            
+
+       
+                                                          
+var float           RollSlip;",
+1455,KTire,Kizoky,15,16,PARSED,LateralSlip,"           // max first-order (force ~ vel) slip in tyre direction
+var float           LateralSlip;","                                                                  
+var float           LateralSlip;",
+1455,KTire,Kizoky,16,17,PARSED,MinSlip,"        // max first-order (force ~ vel) slip in sideways direction
+var float           MinSlip;","                                                                   
+var float           MinSlip;",
+1455,KTire,Kizoky,17,18,PARSED,SlipRate,"            // minimum slip (both directions)
+var float           SlipRate;","                                             
+var float           SlipRate;",
+1455,KTire,Kizoky,18,21,PARSED,Softness,"           // amount of extra slip per unit velocity
+
+// NORMAL
+var float           Softness;","                                                    
+
+         
+var float           Softness;",
+1455,KTire,Kizoky,21,22,PARSED,Adhesion,"           // 'softness' in the normal dir
+var float           Adhesion;","                                          
+var float           Adhesion;",
+1455,KTire,Kizoky,22,23,PARSED,Restitution,"           // 'stickyness' in the normal dir
+var float           Restitution;","                                            
+var float           Restitution;",
+1455,KTire,Kizoky,23,26,PARSED,GroundSlipVel,"        // 'bouncyness' in the normal dir
+
+// Other Output information
+var const float     GroundSlipVel;","                                         
+
+                           
+var const float     GroundSlipVel;",const
+1455,KTire,Kizoky,26,28,PARSED,GroundSlipVec,"      // relative tangential velocity of wheel against ground (0 for static, >0 for slipping)
+                                        // could use this to trigger squeeling noises/smoke
+var const vector	GroundSlipVec;","                                                                                             
+                                                                                           
+var const vector	GroundSlipVec;",const
+1455,KTire,Kizoky,28,30,PARSED,SpinSpeed,"		// full vector version of above (ie GroundSlipVel is magnitude of this vector).
+
+var const float     SpinSpeed;","		                                                                               
+
+var const float     SpinSpeed;",const
+1456,MotionBlur,STP,5,7,PARSED,BlurAlpha,"
+
+var() byte		BlurAlpha;","
+
+var() byte		BlurAlpha;",
+1456,MotionBlur,STP,7,9,PARSED,RenderTargets,"
+
+var const int	RenderTargets[2];","
+
+var const int	RenderTargets[2];",const
+1456,MotionBlur,STP,9,10,PARSED,LastFrameTime,"
+var const float	LastFrameTime;","
+var const float	LastFrameTime;",const
+1456,MotionBlur,Kizoky,5,7,PARSED,BlurAlpha,"
+
+var() byte		BlurAlpha;","
+
+var() byte		BlurAlpha;",
+1456,MotionBlur,Kizoky,7,9,PARSED,RenderTargets,"
+
+var const int	RenderTargets[2];","
+
+var const int	RenderTargets[2];",const
+1456,MotionBlur,Kizoky,9,10,PARSED,LastFrameTime,"
+var const float	LastFrameTime;","
+var const float	LastFrameTime;",const
+1457,KConeLimit,STP,9,11,PARSED,KHalfAngle,"
+
+var(KarmaConstraint) float KHalfAngle;","
+
+var(KarmaConstraint) float KHalfAngle;",
+1457,KConeLimit,STP,11,12,PARSED,KStiffness," // ( 65535 = 360 deg )
+var(KarmaConstraint) float KStiffness;","                        
+var(KarmaConstraint) float KStiffness;",
+1457,KConeLimit,STP,12,13,PARSED,KDamping,"
+var(KarmaConstraint) float KDamping;","
+var(KarmaConstraint) float KDamping;",
+1457,KConeLimit,Kizoky,9,11,PARSED,KHalfAngle,"
+
+var(KarmaConstraint) float KHalfAngle;","
+
+var(KarmaConstraint) float KHalfAngle;",
+1457,KConeLimit,Kizoky,11,12,PARSED,KStiffness," // ( 65535 = 360 deg )
+var(KarmaConstraint) float KStiffness;","                       
+var(KarmaConstraint) float KStiffness;",
+1457,KConeLimit,Kizoky,12,13,PARSED,KDamping,"
+var(KarmaConstraint) float KDamping;","
+var(KarmaConstraint) float KDamping;",
+1458,MeshEmitter,STP,5,8,PARSED,StaticMesh,"
+
+
+var (Mesh)		staticmesh		StaticMesh;","
+
+
+var (Mesh)		staticmesh		StaticMesh;",
+1458,MeshEmitter,STP,8,9,PARSED,UseMeshBlendMode,"
+var (Mesh)		bool			UseMeshBlendMode;","
+var (Mesh)		bool			UseMeshBlendMode;",
+1458,MeshEmitter,STP,9,10,PARSED,RenderTwoSided,"
+var (Mesh)		bool			RenderTwoSided;","
+var (Mesh)		bool			RenderTwoSided;",
+1458,MeshEmitter,STP,10,11,PARSED,UseParticleColor,"
+var (Mesh)		bool			UseParticleColor;","
+var (Mesh)		bool			UseParticleColor;",
+1458,MeshEmitter,STP,11,13,PARSED,MeshExtent,"
+
+var	transient	vector			MeshExtent;","
+
+var	transient	vector			MeshExtent;",transient
+1458,MeshEmitter,Kizoky,5,8,PARSED,StaticMesh,"
+
+
+var (Mesh)		staticmesh		StaticMesh;","
+
+
+var (Mesh)		staticmesh		StaticMesh;",
+1458,MeshEmitter,Kizoky,8,9,PARSED,UseMeshBlendMode,"
+var (Mesh)		bool			UseMeshBlendMode;","
+var (Mesh)		bool			UseMeshBlendMode;",
+1458,MeshEmitter,Kizoky,9,10,PARSED,RenderTwoSided,"
+var (Mesh)		bool			RenderTwoSided;","
+var (Mesh)		bool			RenderTwoSided;",
+1458,MeshEmitter,Kizoky,10,11,PARSED,UseParticleColor,"
+var (Mesh)		bool			UseParticleColor;","
+var (Mesh)		bool			UseParticleColor;",
+1458,MeshEmitter,Kizoky,11,13,PARSED,MeshExtent,"
+
+var	transient	vector			MeshExtent;","
+
+var	transient	vector			MeshExtent;",transient
+1460,Cubemap,STP,3,5,PARSED,Faces,"
+
+var() Texture Faces[6];","
+
+var() Texture Faces[6];",
+1460,Cubemap,STP,5,8,PARSED,CubemapRenderInterface,"
+
+
+var transient int	CubemapRenderInterface;","
+
+
+var transient int	CubemapRenderInterface;",transient
+1460,Cubemap,Kizoky,3,5,PARSED,Faces,"
+
+var() Texture Faces[6];","
+
+var() Texture Faces[6];",
+1460,Cubemap,Kizoky,5,8,PARSED,CubemapRenderInterface,"
+
+
+var transient int	CubemapRenderInterface;","
+
+
+var transient int	CubemapRenderInterface;",transient
+1461,ConstantColor,STP,11,13,PARSED,Color,"
+
+var() Color Color;","
+
+var() Color Color;",
+1461,ConstantColor,Kizoky,11,13,PARSED,Color,"
+
+var() Color Color;","
+
+var() Color Color;",
+1464,ColorModifier,STP,3,5,PARSED,Color,"
+
+var() color Color;","
+
+var() color Color;",
+1464,ColorModifier,STP,5,6,PARSED,RenderTwoSided,"
+var() bool	RenderTwoSided;","
+var() bool	RenderTwoSided;",
+1464,ColorModifier,STP,6,7,PARSED,AlphaBlend,"
+var() bool	AlphaBlend;","
+var() bool	AlphaBlend;",
+1464,ColorModifier,Kizoky,3,5,PARSED,Color,"
+
+var() color Color;","
+
+var() color Color;",
+1464,ColorModifier,Kizoky,5,6,PARSED,RenderTwoSided,"
+var() bool	RenderTwoSided;","
+var() bool	RenderTwoSided;",
+1464,ColorModifier,Kizoky,6,7,PARSED,AlphaBlend,"
+var() bool	AlphaBlend;","
+var() bool	AlphaBlend;",
+1465,AnimNotify_MatSubAction,STP,2,4,PARSED,SubAction,"
+
+var() editinline MatSubAction	SubAction;","
+
+var() editinline MatSubAction	SubAction;",editinline
+1465,AnimNotify_MatSubAction,Kizoky,2,4,PARSED,SubAction,"
+
+var() editinline MatSubAction	SubAction;","
+
+var() editinline MatSubAction	SubAction;",editinline
+1466,AnimNotify_Script,STP,2,4,PARSED,NotifyName,"
+
+var() name NotifyName;","
+
+var() name NotifyName;",
+1466,AnimNotify_Script,Kizoky,2,4,PARSED,NotifyName,"
+
+var() name NotifyName;","
+
+var() name NotifyName;",
+1467,AnimNotify_Sound,STP,2,4,PARSED,Sound,"
+
+var() sound Sound;","
+
+var() sound Sound;",
+1467,AnimNotify_Sound,STP,4,5,PARSED,Volume,"
+var() float Volume;","
+var() float Volume;",
+1467,AnimNotify_Sound,STP,5,6,PARSED,Radius,"
+var() int Radius;","
+var() int Radius;",
+1467,AnimNotify_Sound,Kizoky,2,4,PARSED,Sound,"
+
+var() sound Sound;","
+
+var() sound Sound;",
+1467,AnimNotify_Sound,Kizoky,4,5,PARSED,Volume,"
+var() float Volume;","
+var() float Volume;",
+1467,AnimNotify_Sound,Kizoky,5,6,PARSED,Radius,"
+var() int Radius;","
+var() int Radius;",
+1468,AnimNotify_DestroyEffect,STP,2,4,PARSED,DestroyTag,"
+
+var() name DestroyTag;","
+
+var() name DestroyTag;",
+1468,AnimNotify_DestroyEffect,STP,4,5,PARSED,bExpireParticles,"
+var() bool bExpireParticles;","
+var() bool bExpireParticles;",
+1468,AnimNotify_DestroyEffect,Kizoky,2,4,PARSED,DestroyTag,"
+
+var() name DestroyTag;","
+
+var() name DestroyTag;",
+1468,AnimNotify_DestroyEffect,Kizoky,4,5,PARSED,bExpireParticles,"			// Tag of effect to destroy
+var() bool bExpireParticles;","			                           
+var() bool bExpireParticles;",
+1469,AnimNotify_Effect,STP,2,4,PARSED,EffectClass,"
+
+var() class<Actor> EffectClass;","
+
+var() class<Actor> EffectClass;",
+1469,AnimNotify_Effect,STP,4,5,PARSED,Bone,"
+var() name Bone;","
+var() name Bone;",
+1469,AnimNotify_Effect,STP,5,6,PARSED,OffsetLocation,"
+var() vector OffsetLocation;","
+var() vector OffsetLocation;",
+1469,AnimNotify_Effect,STP,6,7,PARSED,OffsetRotation,"
+var() rotator OffsetRotation;","
+var() rotator OffsetRotation;",
+1469,AnimNotify_Effect,STP,7,8,PARSED,Attach,"
+var() bool Attach;","
+var() bool Attach;",
+1469,AnimNotify_Effect,STP,8,9,PARSED,Tag,"
+var() name Tag;","
+var() name Tag;",
+1469,AnimNotify_Effect,STP,9,10,PARSED,DrawScale,"
+var() float DrawScale;","
+var() float DrawScale;",
+1469,AnimNotify_Effect,STP,10,11,PARSED,DrawScale3D,"
+var() vector DrawScale3D;","
+var() vector DrawScale3D;",
+1469,AnimNotify_Effect,STP,11,13,PARSED,LastSpawnedEffect,"
+
+var private transient Actor LastSpawnedEffect;","
+
+var private transient Actor LastSpawnedEffect;",private|transient
+1469,AnimNotify_Effect,Kizoky,2,4,PARSED,EffectClass,"
+
+var() class<Actor> EffectClass;","
+
+var() class<Actor> EffectClass;",
+1469,AnimNotify_Effect,Kizoky,4,5,PARSED,Bone,"
+var() name Bone;","
+var() name Bone;",
+1469,AnimNotify_Effect,Kizoky,5,6,PARSED,OffsetLocation,"
+var() vector OffsetLocation;","
+var() vector OffsetLocation;",
+1469,AnimNotify_Effect,Kizoky,6,7,PARSED,OffsetRotation,"
+var() rotator OffsetRotation;","
+var() rotator OffsetRotation;",
+1469,AnimNotify_Effect,Kizoky,7,8,PARSED,Attach,"
+var() bool Attach;","
+var() bool Attach;",
+1469,AnimNotify_Effect,Kizoky,8,9,PARSED,Tag,"
+var() name Tag;","
+var() name Tag;",
+1469,AnimNotify_Effect,Kizoky,9,10,PARSED,DrawScale,"
+var() float DrawScale;","
+var() float DrawScale;",
+1469,AnimNotify_Effect,Kizoky,10,11,PARSED,DrawScale3D,"
+var() vector DrawScale3D;","
+var() vector DrawScale3D;",
+1469,AnimNotify_Effect,Kizoky,11,13,PARSED,LastSpawnedEffect,"
+
+var private transient Actor LastSpawnedEffect;","
+
+var private transient Actor LastSpawnedEffect;",private|transient
+1472,CameraOverlay,STP,5,7,PARSED,OverlayColor,"
+
+var() color		OverlayColor;","
+
+var() color		OverlayColor;",
+1472,CameraOverlay,STP,7,8,PARSED,OverlayMaterial,"
+var() Material	OverlayMaterial;","
+var() Material	OverlayMaterial;",
+1472,CameraOverlay,Kizoky,5,7,PARSED,OverlayColor,"
+
+var() color		OverlayColor;","
+
+var() color		OverlayColor;",
+1472,CameraOverlay,Kizoky,7,8,PARSED,OverlayMaterial,"				// Color of overlay
+var() Material	OverlayMaterial;","				                   
+var() Material	OverlayMaterial;",
+1481,ScriptedAction,STP,27,29,PARSED,ActionString,"
+
+var localized string ActionString;","
+
+var localized string ActionString;",localized
+1481,ScriptedAction,STP,29,30,PARSED,bValidForTrigger,"
+var bool bValidForTrigger;","
+var bool bValidForTrigger;",
+1481,ScriptedAction,STP,30,32,PARSED,bRequiresValidGameInfo,"
+// RWS Change: some actions need a valid GameInfo to work properly
+var bool bRequiresValidGameInfo;","
+                                                                   
+var bool bRequiresValidGameInfo;",
+1481,ScriptedAction,Kizoky,33,35,PARSED,ActionString,"
+
+var localized string ActionString;","
+
+var localized string ActionString;",localized
+1481,ScriptedAction,Kizoky,35,36,PARSED,bValidForTrigger,"
+var bool bValidForTrigger;","
+var bool bValidForTrigger;",
+1481,ScriptedAction,Kizoky,36,38,PARSED,bRequiresValidGameInfo,"
+// RWS Change: some actions need a valid GameInfo to work properly
+var bool bRequiresValidGameInfo;","
+                                                                  
+var bool bRequiresValidGameInfo;",
+1483,Spawner,STP,10,12,PARSED,SpawnRate,"
+
+var ()float SpawnRate;","
+
+var ()float SpawnRate;",
+1483,Spawner,STP,12,14,PARSED,SpawnClass,"			// How often to spawn. Set SpawnRate to 0 to not spawn automatically
+								// but to still allow spawns via a Trigger
+var ()class<Actor> SpawnClass;","			                                                                     
+								                                           
+var ()class<Actor> SpawnClass;",
+1483,Spawner,STP,14,15,PARSED,SpawnTag,"	// Class to be spawned
+var ()Name SpawnTag;","	                       
+var ()Name SpawnTag;",
+1483,Spawner,STP,15,16,PARSED,MaxSpawned,"			// Tag to give to spawnee
+var ()int  MaxSpawned;","			                          
+var ()int  MaxSpawned;",
+1483,Spawner,STP,16,19,PARSED,NumToKeepAlive,"			// Total number of this that you spawn
+								// When TotalSpawned reaches this, this is destroyed.
+								// 0 is default and means an infinite amount
+var ()int  NumToKeepAlive;","			                                       
+								                                                      
+								                                             
+var ()int  NumToKeepAlive;",
+1483,Spawner,STP,19,21,PARSED,bSpawnWhenNotSeen,"		// How many to make sure are alive in the world
+								// 0 means you don't care
+var ()bool bSpawnWhenNotSeen;","		                                                
+								                          
+var ()bool bSpawnWhenNotSeen;",
+1483,Spawner,STP,21,22,PARSED,bRandomizeRate,"	// spawn only when you can't be seen
+var ()bool bRandomizeRate;","	                                     
+var ()bool bRandomizeRate;",
+1483,Spawner,STP,22,23,PARSED,bActive,"		// Goes from SpawnRate/2 to 3*SpawnRate/2
+var ()bool bActive;","		                                          
+var ()bool bActive;",
+1483,Spawner,STP,23,24,PARSED,UseStaticMesh,"				// Really just to be used by LD's when testing things. False means nothing spawns
+var ()StaticMesh UseStaticMesh;","				                                                                                  
+var ()StaticMesh UseStaticMesh;",
+1483,Spawner,STP,24,25,PARSED,bSetActiveAfterTrigger,"	// What gets used as the static mesh for the thing we're spawning
+var ()bool bSetActiveAfterTrigger;","	                                                                  
+var ()bool bSetActiveAfterTrigger;",
+1483,Spawner,STP,25,27,PARSED,bMonitorWorld,"// If true, then all a Trigger call does set bActive to false so it starts spawning
+								// before we spawn a new actor.
+var ()bool bMonitorWorld;","                                                                                    
+								                                
+var ()bool bMonitorWorld;",
+1483,Spawner,STP,27,32,PARSED,PostTriggerStartTime,"		// If true, then use NumToKeepAlive to monitor all the things with the same tag
+								// as SpawnTag. So if there's already a few of this thing in the world, still alive
+								// then don't make any more till they are gone. If it's false, then NumToKeepAlive
+								// applies only locally, in that, that number are made for this spawner, then it waits
+								// till those die to make more.
+var ()float PostTriggerStartTime;","		                                                                                
+								                                                                                    
+								                                                                                   
+								                                                                                       
+								                                
+var ()float PostTriggerStartTime;",
+1483,Spawner,STP,32,34,PARSED,SpawnSkin,"// Time we wait before we start normal spawning, after a trigger has turned
+								// us on.
+var ()Material SpawnSkin;","                                                                            
+								          
+var ()Material SpawnSkin;",
+1483,Spawner,STP,34,37,PARSED,TotalSpawned,"		// Skin given to the thing just spawned
+
+// Internal
+var int  TotalSpawned;","		                                        
+
+            
+var int  TotalSpawned;",
+1483,Spawner,STP,37,38,PARSED,TotalAlive,"			// Total number spawned
+var int  TotalAlive;","			                        
+var int  TotalAlive;",
+1483,Spawner,STP,38,39,PARSED,LocalTime,"			// Total number still alived (<=TotalSpawned)
+var float LocalTime;","			                                              
+var float LocalTime;",
+1483,Spawner,Kizoky,11,13,PARSED,SpawnRate,"
+
+var ()float SpawnRate;","
+
+var ()float SpawnRate;",
+1483,Spawner,Kizoky,13,15,PARSED,SpawnClass,"			// How often to spawn. Set SpawnRate to 0 to not spawn automatically
+								// but to still allow spawns via a Trigger
+var ()class<Actor> SpawnClass;","			                                                                    
+								                                          
+var ()class<Actor> SpawnClass;",
+1483,Spawner,Kizoky,15,16,PARSED,SpawnTag,"	// Class to be spawned
+var ()Name SpawnTag;","	                      
+var ()Name SpawnTag;",
+1483,Spawner,Kizoky,16,17,PARSED,MaxSpawned,"			// Tag to give to spawnee
+var ()int  MaxSpawned;","			                         
+var ()int  MaxSpawned;",
+1483,Spawner,Kizoky,17,20,PARSED,NumToKeepAlive,"			// Total number of this that you spawn
+								// When TotalSpawned reaches this, this is destroyed.
+								// 0 is default and means an infinite amount
+var ()int  NumToKeepAlive;","			                                      
+								                                                     
+								                                            
+var ()int  NumToKeepAlive;",
+1483,Spawner,Kizoky,20,22,PARSED,bSpawnWhenNotSeen,"		// How many to make sure are alive in the world
+								// 0 means you don't care
+var ()bool bSpawnWhenNotSeen;","		                                               
+								                         
+var ()bool bSpawnWhenNotSeen;",
+1483,Spawner,Kizoky,22,23,PARSED,bRandomizeRate,"	// spawn only when you can't be seen
+var ()bool bRandomizeRate;","	                                    
+var ()bool bRandomizeRate;",
+1483,Spawner,Kizoky,23,24,PARSED,bActive,"		// Goes from SpawnRate/2 to 3*SpawnRate/2
+var ()bool bActive;","		                                         
+var ()bool bActive;",
+1483,Spawner,Kizoky,24,25,PARSED,UseStaticMesh,"				// Really just to be used by LD's when testing things. False means nothing spawns
+var ()StaticMesh UseStaticMesh;","				                                                                                 
+var ()StaticMesh UseStaticMesh;",
+1483,Spawner,Kizoky,25,26,PARSED,bSetActiveAfterTrigger,"	// What gets used as the static mesh for the thing we're spawning
+var ()bool bSetActiveAfterTrigger;","	                                                                 
+var ()bool bSetActiveAfterTrigger;",
+1483,Spawner,Kizoky,26,28,PARSED,bMonitorWorld,"// If true, then all a Trigger call does set bActive to false so it starts spawning
+								// before we spawn a new actor.
+var ()bool bMonitorWorld;","                                                                                   
+								                               
+var ()bool bMonitorWorld;",
+1483,Spawner,Kizoky,28,33,PARSED,PostTriggerStartTime,"		// If true, then use NumToKeepAlive to monitor all the things with the same tag
+								// as SpawnTag. So if there's already a few of this thing in the world, still alive
+								// then don't make any more till they are gone. If it's false, then NumToKeepAlive
+								// applies only locally, in that, that number are made for this spawner, then it waits
+								// till those die to make more.
+var ()float PostTriggerStartTime;","		                                                                               
+								                                                                                   
+								                                                                                  
+								                                                                                      
+								                               
+var ()float PostTriggerStartTime;",
+1483,Spawner,Kizoky,33,35,PARSED,SpawnSkin,"// Time we wait before we start normal spawning, after a trigger has turned
+								// us on.
+var ()Material SpawnSkin;","                                                                           
+								         
+var ()Material SpawnSkin;",
+1483,Spawner,Kizoky,35,38,PARSED,TotalSpawned,"		// Skin given to the thing just spawned
+
+// Internal
+var int  TotalSpawned;","		                                       
+
+           
+var int  TotalSpawned;",
+1483,Spawner,Kizoky,38,39,PARSED,TotalAlive,"			// Total number spawned
+var int  TotalAlive;","			                       
+var int  TotalAlive;",
+1483,Spawner,Kizoky,39,40,PARSED,LocalTime,"			// Total number still alived (<=TotalSpawned)
+var float LocalTime;","			                                             
+var float LocalTime;",
+1483,Spawner,Kizoky,40,41,PARSED,bDisabled,"			// Time since last spawn when auto spawning
+var bool bDisabled;","			                                           
+var bool bDisabled;",
+1484,PawnSpawner,STP,14,27,PARSED,PawnInitialState,"
+
+// What a pawn does after he spawns
+var() enum ESpawnerPawnInitialState
+{
+	SE_Think,				// Drops down and starts living his life
+	SE_AttackPlayer,		// Hunts down player to attack him
+	SE_Panic,				// Runs away from spawn point, scared
+	SE_ScaredOfPlayer,		// Runs away from player, screaming
+	SE_AttackTag,			// Attacks nearest pawn of this tag
+	SE_ScaredOfTag,			// Scared of nearest pawn of this tag
+	SE_Turret,				// Stands still and attacks if necessary
+	SE_Dead					// Starts dead
+} PawnInitialState;","
+
+                                    
+var() enum ESpawnerPawnInitialState
+{
+	SE_Think,				                                         
+	SE_AttackPlayer,		                                   
+	SE_Panic,				                                      
+	SE_ScaredOfPlayer,		                                    
+	SE_AttackTag,			                                    
+	SE_ScaredOfTag,			                                      
+	SE_Turret,				                                         
+	SE_Dead					               
+} PawnInitialState;",
+1484,PawnSpawner,STP,27,29,PARSED,InitTimeTillStasis,"
+
+var ()float	InitTimeTillStasis;","
+
+var ()float	InitTimeTillStasis;",
+1484,PawnSpawner,STP,29,30,PARSED,InitbCanEnterHomes," // TimeTillStasis to deliver to the pawn when it starts
+var ()int	InitbCanEnterHomes;","                                                         
+var ()int	InitbCanEnterHomes;",
+1484,PawnSpawner,STP,30,31,PARSED,InitHomeTag," // bCanEnterHomes to deliver to the pawn when it starts
+var () Name InitHomeTag;","                                                         
+var () Name InitHomeTag;",
+1484,PawnSpawner,STP,31,32,PARSED,InitGang,"		// give to pawn on start, Tag of group of home nodes I consider my home, or use for other things
+var ()String InitGang;","		                                                                                                 
+var ()String InitGang;",
+1484,PawnSpawner,STP,32,33,PARSED,InitbPlayerIsFriend,"			// Gang they're associated with when they're spawned.
+var ()int	InitbPlayerIsFriend;","			                                                      
+var ()int	InitbPlayerIsFriend;",
+1484,PawnSpawner,STP,33,34,PARSED,InitbPlayerIsEnemy,"// They will fight along side you, unless you shoot them
+var ()int	InitbPlayerIsEnemy;","                                                         
+var ()int	InitbPlayerIsEnemy;",
+1484,PawnSpawner,STP,34,35,PARSED,InitControllerClass,"	// They will attack you on sight if they have a weapon, 
+var ()class<AIController> InitControllerClass;","	                                                         
+var ()class<AIController> InitControllerClass;",
+1484,PawnSpawner,STP,35,36,PARSED,InitInventoryClass," // What controller class to give him instead of his usual one
+var ()class<Inventory> InitInventoryClass;","                                                               
+var ()class<Inventory> InitInventoryClass;",
+1484,PawnSpawner,STP,36,37,PARSED,UseTag,"	// One more thing to give him when he starts (like a weapon)
+var ()Name  UseTag;","	                                                             
+var ()Name  UseTag;",
+1484,PawnSpawner,STP,37,38,PARSED,InitAIScriptTag,"				// Used for the various initial states
+var ()Name  InitAIScriptTag;","				                                       
+var ()Name  InitAIScriptTag;",
+1484,PawnSpawner,STP,38,39,PARSED,InitVoicePitch,"	// AIScript that drives me
+var ()float InitVoicePitch;","	                           
+var ()float InitVoicePitch;",
+1484,PawnSpawner,STP,39,40,PARSED,InitStartAnimation,"		// Specific voice pitch to use
+var ()name  InitStartAnimation;","		                               
+var ()name  InitStartAnimation;",
+1484,PawnSpawner,STP,40,41,PARSED,InitTwitch,"	// Dead animation to play
+var ()float InitTwitch;","	                          
+var ()float InitTwitch;",
+1484,PawnSpawner,STP,41,42,PARSED,InitbKeepForMovie,"			// initial twitch between 
+var ()int   InitbKeepForMovie;","			                           
+var ()int   InitbKeepForMovie;",
+1484,PawnSpawner,STP,42,48,PARSED,InitPsychic,"	// whether to keep for a movie or not
+// Check P2Pawn for explanations on all these variables.
+// This should have been done at the C level in such a way that any actor could be placed
+// and then marked as a 'spawner'. That way you could modify every single thing and have it
+// spawn exactly that. It's too late for that (2/25/03), so I'm cramming some things in for
+// the end modders.
+var ()float InitPsychic;","	                                      
+                                                         
+                                                                                          
+                                                                                            
+                                                                                            
+                    
+var ()float InitPsychic;",
+1484,PawnSpawner,STP,48,49,PARSED,InitChamp,"
+var ()float InitChamp;","
+var ()float InitChamp;",
+1484,PawnSpawner,STP,49,50,PARSED,InitCajones,"
+var ()float InitCajones;","
+var ()float InitCajones;",
+1484,PawnSpawner,STP,50,51,PARSED,InitTemper,"
+var ()float InitTemper;","
+var ()float InitTemper;",
+1484,PawnSpawner,STP,51,52,PARSED,InitGlaucoma,"
+var ()float InitGlaucoma;","
+var ()float InitGlaucoma;",
+1484,PawnSpawner,STP,52,53,PARSED,InitRat,"
+var ()float InitRat;","
+var ()float InitRat;",
+1484,PawnSpawner,STP,53,54,PARSED,InitCompassion,"
+var ()float InitCompassion;","
+var ()float InitCompassion;",
+1484,PawnSpawner,STP,54,55,PARSED,InitWarnPeople,"
+var ()float InitWarnPeople;","
+var ()float InitWarnPeople;",
+1484,PawnSpawner,STP,55,56,PARSED,InitConscience,"
+var ()float InitConscience;","
+var ()float InitConscience;",
+1484,PawnSpawner,STP,56,57,PARSED,InitBeg,"
+var ()float InitBeg;","
+var ()float InitBeg;",
+1484,PawnSpawner,STP,57,58,PARSED,InitPainThreshold,"
+var ()float InitPainThreshold;","
+var ()float InitPainThreshold;",
+1484,PawnSpawner,STP,58,59,PARSED,InitReactivity,"
+var ()float InitReactivity;","
+var ()float InitReactivity;",
+1484,PawnSpawner,STP,59,60,PARSED,InitConfidence,"
+var ()float InitConfidence;","
+var ()float InitConfidence;",
+1484,PawnSpawner,STP,60,61,PARSED,InitRebel,"
+var ()float InitRebel;","
+var ()float InitRebel;",
+1484,PawnSpawner,STP,61,62,PARSED,InitCuriosity,"
+var ()float InitCuriosity;","
+var ()float InitCuriosity;",
+1484,PawnSpawner,STP,62,63,PARSED,InitPatience,"
+var ()float InitPatience;","
+var ()float InitPatience;",
+1484,PawnSpawner,STP,63,64,PARSED,InitWillDodge,"
+var ()float InitWillDodge;","
+var ()float InitWillDodge;",
+1484,PawnSpawner,STP,64,65,PARSED,InitWillKneel,"
+var ()float InitWillKneel;","
+var ()float InitWillKneel;",
+1484,PawnSpawner,STP,65,66,PARSED,InitWillUseCover,"
+var ()float InitWillUseCover;","
+var ()float InitWillUseCover;",
+1484,PawnSpawner,STP,66,67,PARSED,InitTalkative,"
+var ()float InitTalkative;","
+var ()float InitTalkative;",
+1484,PawnSpawner,STP,67,68,PARSED,InitStomach,"
+var ()float InitStomach;","
+var ()float InitStomach;",
+1484,PawnSpawner,STP,68,69,PARSED,InitArmor,"
+var ()float InitArmor;","
+var ()float InitArmor;",
+1484,PawnSpawner,STP,69,70,PARSED,InitArmorMax,"
+var ()float InitArmorMax;","
+var ()float InitArmorMax;",
+1484,PawnSpawner,STP,70,71,PARSED,InitGreed,"
+var ()float InitGreed;","
+var ()float InitGreed;",
+1484,PawnSpawner,STP,71,72,PARSED,InitTalkWhileFighting,"
+var ()float InitTalkWhileFighting;","
+var ()float InitTalkWhileFighting;",
+1484,PawnSpawner,STP,72,73,PARSED,InitMaxMoneyToStart,"
+var ()int   InitMaxMoneyToStart;","
+var ()int   InitMaxMoneyToStart;",
+1484,PawnSpawner,STP,73,74,PARSED,InitbScaredOfPantsDown,"
+var ()int   InitbScaredOfPantsDown;","
+var ()int   InitbScaredOfPantsDown;",
+1484,PawnSpawner,STP,74,75,PARSED,InitbTeamLeader,"
+var ()int   InitbTeamLeader;","
+var ()int   InitbTeamLeader;",
+1484,PawnSpawner,STP,75,76,PARSED,InitTakesShotgunHeadShot,"
+var ()float InitTakesShotgunHeadShot;","
+var ()float InitTakesShotgunHeadShot;",
+1484,PawnSpawner,STP,76,77,PARSED,InitTakesRifleHeadShot,"
+var ()float InitTakesRifleHeadShot;","
+var ()float InitTakesRifleHeadShot;",
+1484,PawnSpawner,STP,77,78,PARSED,InitTakesShovelHeadShot,"	
+var ()float InitTakesShovelHeadShot;","	
+var ()float InitTakesShovelHeadShot;",
+1484,PawnSpawner,STP,78,79,PARSED,InitTakesOnFireDamage,"	
+var ()float InitTakesOnFireDamage;","	
+var ()float InitTakesOnFireDamage;",
+1484,PawnSpawner,STP,79,80,PARSED,InitTakesAnthraxDamage,"	
+var ()float InitTakesAnthraxDamage;","	
+var ()float InitTakesAnthraxDamage;",
+1484,PawnSpawner,STP,80,81,PARSED,InitTakesShockerDamage,"	
+var ()float InitTakesShockerDamage;","	
+var ()float InitTakesShockerDamage;",
+1484,PawnSpawner,STP,81,82,PARSED,InitbGunCrazy,"	
+var ()int   InitbGunCrazy;","	
+var ()int   InitbGunCrazy;",
+1484,PawnSpawner,STP,82,83,PARSED,InitStartInterest,"
+var ()name  InitStartInterest;","
+var ()name  InitStartInterest;",
+1484,PawnSpawner,STP,83,84,PARSED,InitTakesPistolHeadShot,"
+var ()float InitTakesPistolHeadShot;","
+var ()float InitTakesPistolHeadShot;",
+1484,PawnSpawner,STP,84,85,PARSED,InitTakesMachinegunDamage,"
+var ()float InitTakesMachinegunDamage;","
+var ()float InitTakesMachinegunDamage;",
+1484,PawnSpawner,STP,85,86,PARSED,InitTalkBeforeFighting,"
+var ()float InitTalkBeforeFighting;","
+var ()float InitTalkBeforeFighting;",
+1484,PawnSpawner,STP,86,87,PARSED,InitWeapChangeDist,"	
+var ()float InitWeapChangeDist;","	
+var ()float InitWeapChangeDist;",
+1484,PawnSpawner,STP,87,88,PARSED,InitFitness,"
+var ()float InitFitness;","
+var ()float InitFitness;",
+1484,PawnSpawner,STP,88,89,PARSED,InitbAdvancedFiring,"
+var ()int   InitbAdvancedFiring;","
+var ()int   InitbAdvancedFiring;",
+1484,PawnSpawner,STP,89,95,PARSED,InitHealthMax,"
+// Can't reach from fpsgame, define higher
+//var ()class<P2Dialog> InitDialogClass;
+
+// These are the other variables from FPSPawn that I quickly moved over.
+// Read comments above on P2Pawn ones.
+var ()float	InitHealthMax;","
+                                           
+                                         
+
+                                                                         
+                                       
+var ()float	InitHealthMax;",
+1484,PawnSpawner,STP,95,96,PARSED,InitbIgnoresSenses,"
+var ()int	InitbIgnoresSenses;","
+var ()int	InitbIgnoresSenses;",
+1484,PawnSpawner,STP,96,97,PARSED,InitDonutLove,"
+var ()float	InitDonutLove;","
+var ()float	InitDonutLove;",
+1484,PawnSpawner,STP,97,98,PARSED,InitbAngryWithHomeInvaders,"
+var ()int	InitbAngryWithHomeInvaders;","
+var ()int	InitbAngryWithHomeInvaders;",
+1484,PawnSpawner,STP,98,99,PARSED,InitDamageMult,"
+var ()float	InitDamageMult;","
+var ()float	InitDamageMult;",
+1484,PawnSpawner,STP,99,100,PARSED,InitHeroTag,"			
+var ()name	InitHeroTag;","			
+var ()name	InitHeroTag;",
+1484,PawnSpawner,STP,100,101,PARSED,InitFriendDamageThreshold,"			
+var ()float	InitFriendDamageThreshold;","			
+var ()float	InitFriendDamageThreshold;",
+1484,PawnSpawner,STP,101,102,PARSED,InitbBodyDisappears,"
+var ()int	InitbBodyDisappears;","
+var ()int	InitbBodyDisappears;",
+1484,PawnSpawner,STP,102,103,PARSED,InitbReportDeath,"	
+var ()int   InitbReportDeath;","	
+var ()int   InitbReportDeath;",
+1484,PawnSpawner,STP,103,104,PARSED,InitbIgnoresHearing,"		
+var ()int   InitbIgnoresHearing;","		
+var ()int   InitbIgnoresHearing;",
+1484,PawnSpawner,STP,104,105,PARSED,InitbUsePawnSlider,"	
+var ()int	InitbUsePawnSlider;","	
+var ()int	InitbUsePawnSlider;",
+1484,PawnSpawner,STP,105,106,PARSED,InitbUseForErrands,"		
+var ()int	InitbUseForErrands;","		
+var ()int	InitbUseForErrands;",
+1484,PawnSpawner,STP,106,107,PARSED,InitbNoTriggerAttackPlayer,"		
+var ()int	InitbNoTriggerAttackPlayer;","		
+var ()int	InitbNoTriggerAttackPlayer;",
+1484,PawnSpawner,STP,107,108,PARSED,InitbPersistent,"
+var ()int	InitbPersistent;","
+var ()int	InitbPersistent;",
+1484,PawnSpawner,STP,108,109,PARSED,InitbCanTeleportWithPlayer,"		
+var ()int	InitbCanTeleportWithPlayer;","		
+var ()int	InitbCanTeleportWithPlayer;",
+1484,PawnSpawner,STP,109,110,PARSED,InitSeeViewCone,"
+var ()float	InitSeeViewCone;","
+var ()float	InitSeeViewCone;",
+1484,PawnSpawner,STP,110,111,PARSED,InitbFriendWithAuthority,"		
+var ()int	InitbFriendWithAuthority;","		
+var ()int	InitbFriendWithAuthority;",
+1484,PawnSpawner,STP,111,112,PARSED,InitbRiotMode,"
+var ()int   InitbRiotMode;","
+var ()int   InitbRiotMode;",
+1484,PawnSpawner,Kizoky,15,28,PARSED,PawnInitialState,"
+
+// What a pawn does after he spawns
+var() enum ESpawnerPawnInitialState
+{
+	SE_Think,				// Drops down and starts living his life
+	SE_AttackPlayer,		// Hunts down player to attack him
+	SE_Panic,				// Runs away from spawn point, scared
+	SE_ScaredOfPlayer,		// Runs away from player, screaming
+	SE_AttackTag,			// Attacks nearest pawn of this tag
+	SE_ScaredOfTag,			// Scared of nearest pawn of this tag
+	SE_Turret,				// Stands still and attacks if necessary
+	SE_Dead					// Starts dead
+} PawnInitialState;","
+
+                                   
+var() enum ESpawnerPawnInitialState
+{
+	SE_Think,				                                        
+	SE_AttackPlayer,		                                  
+	SE_Panic,				                                     
+	SE_ScaredOfPlayer,		                                   
+	SE_AttackTag,			                                   
+	SE_ScaredOfTag,			                                     
+	SE_Turret,				                                        
+	SE_Dead					              
+} PawnInitialState;",
+1484,PawnSpawner,Kizoky,28,30,PARSED,InitTimeTillStasis,"
+
+var ()float	InitTimeTillStasis;","
+
+var ()float	InitTimeTillStasis;",
+1484,PawnSpawner,Kizoky,30,31,PARSED,InitbCanEnterHomes," // TimeTillStasis to deliver to the pawn when it starts
+var ()int	InitbCanEnterHomes;","                                                        
+var ()int	InitbCanEnterHomes;",
+1484,PawnSpawner,Kizoky,31,32,PARSED,InitHomeTag," // bCanEnterHomes to deliver to the pawn when it starts
+var () Name InitHomeTag;","                                                        
+var () Name InitHomeTag;",
+1484,PawnSpawner,Kizoky,32,33,PARSED,InitGang,"		// give to pawn on start, Tag of group of home nodes I consider my home, or use for other things
+var ()String InitGang;","		                                                                                                
+var ()String InitGang;",
+1484,PawnSpawner,Kizoky,33,34,PARSED,InitbPlayerIsFriend,"			// Gang they're associated with when they're spawned.
+var ()int	InitbPlayerIsFriend;","			                                                     
+var ()int	InitbPlayerIsFriend;",
+1484,PawnSpawner,Kizoky,34,35,PARSED,InitbPlayerIsEnemy,"// They will fight along side you, unless you shoot them
+var ()int	InitbPlayerIsEnemy;","                                                        
+var ()int	InitbPlayerIsEnemy;",
+1484,PawnSpawner,Kizoky,35,36,PARSED,InitControllerClass,"	// They will attack you on sight if they have a weapon, 
+var ()class<AIController> InitControllerClass;","	                                                        
+var ()class<AIController> InitControllerClass;",
+1484,PawnSpawner,Kizoky,36,37,PARSED,InitInventoryClass," // What controller class to give him instead of his usual one
+var ()class<Inventory> InitInventoryClass;","                                                              
+var ()class<Inventory> InitInventoryClass;",
+1484,PawnSpawner,Kizoky,37,38,PARSED,UseTag,"	// One more thing to give him when he starts (like a weapon)
+var ()Name  UseTag;","	                                                            
+var ()Name  UseTag;",
+1484,PawnSpawner,Kizoky,38,39,PARSED,InitAIScriptTag,"				// Used for the various initial states
+var ()Name  InitAIScriptTag;","				                                      
+var ()Name  InitAIScriptTag;",
+1484,PawnSpawner,Kizoky,39,40,PARSED,InitVoicePitch,"	// AIScript that drives me
+var ()float InitVoicePitch;","	                          
+var ()float InitVoicePitch;",
+1484,PawnSpawner,Kizoky,40,41,PARSED,InitStartAnimation,"		// Specific voice pitch to use
+var ()name  InitStartAnimation;","		                              
+var ()name  InitStartAnimation;",
+1484,PawnSpawner,Kizoky,41,42,PARSED,InitTwitch,"	// Dead animation to play
+var ()float InitTwitch;","	                         
+var ()float InitTwitch;",
+1484,PawnSpawner,Kizoky,42,43,PARSED,InitbKeepForMovie,"			// initial twitch between 
+var ()int   InitbKeepForMovie;","			                          
+var ()int   InitbKeepForMovie;",
+1484,PawnSpawner,Kizoky,43,49,PARSED,InitPsychic,"	// whether to keep for a movie or not
+// Check P2Pawn for explanations on all these variables.
+// This should have been done at the C level in such a way that any actor could be placed
+// and then marked as a 'spawner'. That way you could modify every single thing and have it
+// spawn exactly that. It's too late for that (2/25/03), so I'm cramming some things in for
+// the end modders.
+var ()float InitPsychic;","	                                     
+                                                        
+                                                                                         
+                                                                                           
+                                                                                           
+                   
+var ()float InitPsychic;",
+1484,PawnSpawner,Kizoky,49,50,PARSED,InitChamp,"
+var ()float InitChamp;","
+var ()float InitChamp;",
+1484,PawnSpawner,Kizoky,50,51,PARSED,InitCajones,"
+var ()float InitCajones;","
+var ()float InitCajones;",
+1484,PawnSpawner,Kizoky,51,52,PARSED,InitTemper,"
+var ()float InitTemper;","
+var ()float InitTemper;",
+1484,PawnSpawner,Kizoky,52,53,PARSED,InitGlaucoma,"
+var ()float InitGlaucoma;","
+var ()float InitGlaucoma;",
+1484,PawnSpawner,Kizoky,53,54,PARSED,InitRat,"
+var ()float InitRat;","
+var ()float InitRat;",
+1484,PawnSpawner,Kizoky,54,55,PARSED,InitCompassion,"
+var ()float InitCompassion;","
+var ()float InitCompassion;",
+1484,PawnSpawner,Kizoky,55,56,PARSED,InitWarnPeople,"
+var ()float InitWarnPeople;","
+var ()float InitWarnPeople;",
+1484,PawnSpawner,Kizoky,56,57,PARSED,InitConscience,"
+var ()float InitConscience;","
+var ()float InitConscience;",
+1484,PawnSpawner,Kizoky,57,58,PARSED,InitBeg,"
+var ()float InitBeg;","
+var ()float InitBeg;",
+1484,PawnSpawner,Kizoky,58,59,PARSED,InitPainThreshold,"
+var ()float InitPainThreshold;","
+var ()float InitPainThreshold;",
+1484,PawnSpawner,Kizoky,59,60,PARSED,InitReactivity,"
+var ()float InitReactivity;","
+var ()float InitReactivity;",
+1484,PawnSpawner,Kizoky,60,61,PARSED,InitConfidence,"
+var ()float InitConfidence;","
+var ()float InitConfidence;",
+1484,PawnSpawner,Kizoky,61,62,PARSED,InitRebel,"
+var ()float InitRebel;","
+var ()float InitRebel;",
+1484,PawnSpawner,Kizoky,62,63,PARSED,InitCuriosity,"
+var ()float InitCuriosity;","
+var ()float InitCuriosity;",
+1484,PawnSpawner,Kizoky,63,64,PARSED,InitPatience,"
+var ()float InitPatience;","
+var ()float InitPatience;",
+1484,PawnSpawner,Kizoky,64,65,PARSED,InitWillDodge,"
+var ()float InitWillDodge;","
+var ()float InitWillDodge;",
+1484,PawnSpawner,Kizoky,65,66,PARSED,InitWillKneel,"
+var ()float InitWillKneel;","
+var ()float InitWillKneel;",
+1484,PawnSpawner,Kizoky,66,67,PARSED,InitWillUseCover,"
+var ()float InitWillUseCover;","
+var ()float InitWillUseCover;",
+1484,PawnSpawner,Kizoky,67,68,PARSED,InitTalkative,"
+var ()float InitTalkative;","
+var ()float InitTalkative;",
+1484,PawnSpawner,Kizoky,68,69,PARSED,InitStomach,"
+var ()float InitStomach;","
+var ()float InitStomach;",
+1484,PawnSpawner,Kizoky,69,70,PARSED,InitArmor,"
+var ()float InitArmor;","
+var ()float InitArmor;",
+1484,PawnSpawner,Kizoky,70,71,PARSED,InitArmorMax,"
+var ()float InitArmorMax;","
+var ()float InitArmorMax;",
+1484,PawnSpawner,Kizoky,71,72,PARSED,InitGreed,"
+var ()float InitGreed;","
+var ()float InitGreed;",
+1484,PawnSpawner,Kizoky,72,73,PARSED,InitTalkWhileFighting,"
+var ()float InitTalkWhileFighting;","
+var ()float InitTalkWhileFighting;",
+1484,PawnSpawner,Kizoky,73,74,PARSED,InitMaxMoneyToStart,"
+var ()int   InitMaxMoneyToStart;","
+var ()int   InitMaxMoneyToStart;",
+1484,PawnSpawner,Kizoky,74,75,PARSED,InitbScaredOfPantsDown,"
+var ()int   InitbScaredOfPantsDown;","
+var ()int   InitbScaredOfPantsDown;",
+1484,PawnSpawner,Kizoky,75,76,PARSED,InitbTeamLeader,"
+var ()int   InitbTeamLeader;","
+var ()int   InitbTeamLeader;",
+1484,PawnSpawner,Kizoky,76,77,PARSED,InitTakesShotgunHeadShot,"
+var ()float InitTakesShotgunHeadShot;","
+var ()float InitTakesShotgunHeadShot;",
+1484,PawnSpawner,Kizoky,77,78,PARSED,InitTakesRifleHeadShot,"
+var ()float InitTakesRifleHeadShot;","
+var ()float InitTakesRifleHeadShot;",
+1484,PawnSpawner,Kizoky,78,79,PARSED,InitTakesShovelHeadShot,"	
+var ()float InitTakesShovelHeadShot;","	
+var ()float InitTakesShovelHeadShot;",
+1484,PawnSpawner,Kizoky,79,80,PARSED,InitTakesOnFireDamage,"	
+var ()float InitTakesOnFireDamage;","	
+var ()float InitTakesOnFireDamage;",
+1484,PawnSpawner,Kizoky,80,81,PARSED,InitTakesAnthraxDamage,"	
+var ()float InitTakesAnthraxDamage;","	
+var ()float InitTakesAnthraxDamage;",
+1484,PawnSpawner,Kizoky,81,82,PARSED,InitTakesShockerDamage,"	
+var ()float InitTakesShockerDamage;","	
+var ()float InitTakesShockerDamage;",
+1484,PawnSpawner,Kizoky,82,83,PARSED,InitbGunCrazy,"	
+var ()int   InitbGunCrazy;","	
+var ()int   InitbGunCrazy;",
+1484,PawnSpawner,Kizoky,83,84,PARSED,InitStartInterest,"
+var ()name  InitStartInterest;","
+var ()name  InitStartInterest;",
+1484,PawnSpawner,Kizoky,84,85,PARSED,InitTakesPistolHeadShot,"
+var ()float InitTakesPistolHeadShot;","
+var ()float InitTakesPistolHeadShot;",
+1484,PawnSpawner,Kizoky,85,86,PARSED,InitTakesMachinegunDamage,"
+var ()float InitTakesMachinegunDamage;","
+var ()float InitTakesMachinegunDamage;",
+1484,PawnSpawner,Kizoky,86,87,PARSED,InitTalkBeforeFighting,"
+var ()float InitTalkBeforeFighting;","
+var ()float InitTalkBeforeFighting;",
+1484,PawnSpawner,Kizoky,87,88,PARSED,InitWeapChangeDist,"	
+var ()float InitWeapChangeDist;","	
+var ()float InitWeapChangeDist;",
+1484,PawnSpawner,Kizoky,88,89,PARSED,InitFitness,"
+var ()float InitFitness;","
+var ()float InitFitness;",
+1484,PawnSpawner,Kizoky,89,90,PARSED,InitbAdvancedFiring,"
+var ()int   InitbAdvancedFiring;","
+var ()int   InitbAdvancedFiring;",
+1484,PawnSpawner,Kizoky,90,96,PARSED,InitHealthMax,"
+// Can't reach from fpsgame, define higher
+//var ()class<P2Dialog> InitDialogClass;
+
+// These are the other variables from FPSPawn that I quickly moved over.
+// Read comments above on P2Pawn ones.
+var ()float	InitHealthMax;","
+                                          
+                                        
+
+                                                                        
+                                      
+var ()float	InitHealthMax;",
+1484,PawnSpawner,Kizoky,96,97,PARSED,InitbIgnoresSenses,"
+var ()int	InitbIgnoresSenses;","
+var ()int	InitbIgnoresSenses;",
+1484,PawnSpawner,Kizoky,97,98,PARSED,InitDonutLove,"
+var ()float	InitDonutLove;","
+var ()float	InitDonutLove;",
+1484,PawnSpawner,Kizoky,98,99,PARSED,InitbAngryWithHomeInvaders,"
+var ()int	InitbAngryWithHomeInvaders;","
+var ()int	InitbAngryWithHomeInvaders;",
+1484,PawnSpawner,Kizoky,99,100,PARSED,InitDamageMult,"
+var ()float	InitDamageMult;","
+var ()float	InitDamageMult;",
+1484,PawnSpawner,Kizoky,100,101,PARSED,InitHeroTag,"			
+var ()name	InitHeroTag;","			
+var ()name	InitHeroTag;",
+1484,PawnSpawner,Kizoky,101,102,PARSED,InitFriendDamageThreshold,"			
+var ()float	InitFriendDamageThreshold;","			
+var ()float	InitFriendDamageThreshold;",
+1484,PawnSpawner,Kizoky,102,103,PARSED,InitbBodyDisappears,"
+var ()int	InitbBodyDisappears;","
+var ()int	InitbBodyDisappears;",
+1484,PawnSpawner,Kizoky,103,104,PARSED,InitbReportDeath,"	
+var ()int   InitbReportDeath;","	
+var ()int   InitbReportDeath;",
+1484,PawnSpawner,Kizoky,104,105,PARSED,InitbIgnoresHearing,"		
+var ()int   InitbIgnoresHearing;","		
+var ()int   InitbIgnoresHearing;",
+1484,PawnSpawner,Kizoky,105,106,PARSED,InitbUsePawnSlider,"	
+var ()int	InitbUsePawnSlider;","	
+var ()int	InitbUsePawnSlider;",
+1484,PawnSpawner,Kizoky,106,107,PARSED,InitbUseForErrands,"		
+var ()int	InitbUseForErrands;","		
+var ()int	InitbUseForErrands;",
+1484,PawnSpawner,Kizoky,107,108,PARSED,InitbNoTriggerAttackPlayer,"		
+var ()int	InitbNoTriggerAttackPlayer;","		
+var ()int	InitbNoTriggerAttackPlayer;",
+1484,PawnSpawner,Kizoky,108,109,PARSED,InitbPersistent,"
+var ()int	InitbPersistent;","
+var ()int	InitbPersistent;",
+1484,PawnSpawner,Kizoky,109,110,PARSED,InitbCanTeleportWithPlayer,"		
+var ()int	InitbCanTeleportWithPlayer;","		
+var ()int	InitbCanTeleportWithPlayer;",
+1484,PawnSpawner,Kizoky,110,111,PARSED,InitSeeViewCone,"
+var ()float	InitSeeViewCone;","
+var ()float	InitSeeViewCone;",
+1484,PawnSpawner,Kizoky,111,112,PARSED,InitbFriendWithAuthority,"		
+var ()int	InitbFriendWithAuthority;","		
+var ()int	InitbFriendWithAuthority;",
+1484,PawnSpawner,Kizoky,112,113,PARSED,InitbRiotMode,"
+var ()int   InitbRiotMode;","
+var ()int   InitbRiotMode;",
+1484,PawnSpawner,Kizoky,113,114,PARSED,InitPatrolTag,"
+var() name	InitPatrolTag;","
+var() name	InitPatrolTag;",
+1484,PawnSpawner,Kizoky,114,123,UNPARSED,,"
+
+// Steven: Adding in a new var for better alteration of base equipment.
+
+// An array of new inventory classes to replace in the pawn's BaseEquipment array.
+// If this has at least one element, the pawn's old base equipment array will be
+// emptied and all inventory items that match the classes in the old array will be
+// deleted. Then InitBySpawner() in P2Pawn will give the pawn the new inventory items
+// from this array.
+var() array< class<Inventory> >	InitBaseEquipment;","
+
+                                                                       
+
+                                                                                  
+                                                                                
+                                                                                  
+                                                                                     
+                   
+var() array< class<Inventory> >	InitBaseEquipment;",
+1488,ScriptedSequence,STP,6,8,PARSED,Actions,"
+
+var(AIScript) export editinline Array<ScriptedAction> Actions;","
+
+var(AIScript) export editinline Array<ScriptedAction> Actions;",export|editinline
+1488,ScriptedSequence,STP,8,9,PARSED,ScriptControllerClass,"
+var class<ScriptedController>  ScriptControllerClass;","
+var class<ScriptedController>  ScriptControllerClass;",
+1488,ScriptedSequence,STP,9,11,PARSED,bRequiresValidGameInfo,"
+// RWS CHANGE - flag indicates that one or more actions require a valid GameInfo
+var bool bRequiresValidGameInfo;","
+                                                                                 
+var bool bRequiresValidGameInfo;",
+1488,ScriptedSequence,Kizoky,13,15,PARSED,Actions,"
+
+var(AIScript) export editinline Array<ScriptedAction> Actions;","
+
+var(AIScript) export editinline Array<ScriptedAction> Actions;",export|editinline
+1488,ScriptedSequence,Kizoky,15,16,PARSED,ScriptControllerClass,"
+var class<ScriptedController>  ScriptControllerClass;","
+var class<ScriptedController>  ScriptControllerClass;",
+1488,ScriptedSequence,Kizoky,16,18,PARSED,bRequiresValidGameInfo,"
+// RWS CHANGE - flag indicates that one or more actions require a valid GameInfo
+var bool bRequiresValidGameInfo;","
+                                                                                
+var bool bRequiresValidGameInfo;",
+1490,FPSController,STP,7,9,PARSED,TargetRadius,"
+
+var float TargetRadius;","
+
+var float TargetRadius;",
+1490,FPSController,STP,9,10,PARSED,bPendingStasis,"		// How close to go to your target
+var bool    bPendingStasis;","		                                  
+var bool    bPendingStasis;",
+1490,FPSController,Kizoky,7,9,PARSED,TargetRadius,"
+
+var float TargetRadius;","
+
+var float TargetRadius;",
+1490,FPSController,Kizoky,9,10,PARSED,bPendingStasis,"		// How close to go to your target
+var bool    bPendingStasis;","		                                 
+var bool    bPendingStasis;",
+1491,FontInfo,STP,88,90,PARSED,TextColor,"
+
+var Color					TextColor;","
+
+var Color					TextColor;",
+1491,FontInfo,STP,90,91,PARSED,ShadowColor,"				
+var Color					ShadowColor;","				
+var Color					ShadowColor;",
+1491,FontInfo,STP,91,93,PARSED,FontNames,"
+
+var name					FontNames[TOTAL_FONTS];","
+
+var name					FontNames[TOTAL_FONTS];",
+1491,FontInfo,STP,93,94,PARSED,ShadowOffsets,"
+var vector					ShadowOffsets[TOTAL_FONTS];","
+var vector					ShadowOffsets[TOTAL_FONTS];",
+1491,FontInfo,STP,94,95,PARSED,CachedFonts,"
+var Font					CachedFonts[TOTAL_FONTS];","
+var Font					CachedFonts[TOTAL_FONTS];",
+1491,FontInfo,STP,95,97,PARSED,ResWidth,"
+
+var private float			ResWidth;","
+
+var private float			ResWidth;",private
+1491,FontInfo,STP,97,98,PARSED,ResAdjustment,"
+var private float			ResAdjustment;","
+var private float			ResAdjustment;",private
+1491,FontInfo,STP,98,99,PARSED,LatestFontIndex,"
+var private int				LatestFontIndex;","
+var private int				LatestFontIndex;",private
+1491,FontInfo,Kizoky,88,90,PARSED,TextColor,"
+
+var Color					TextColor;","
+
+var Color					TextColor;",
+1491,FontInfo,Kizoky,90,91,PARSED,ShadowColor,"				
+var Color					ShadowColor;","				
+var Color					ShadowColor;",
+1491,FontInfo,Kizoky,91,93,PARSED,FontNames,"
+
+var name					FontNames[TOTAL_FONTS];","
+
+var name					FontNames[TOTAL_FONTS];",
+1491,FontInfo,Kizoky,93,94,PARSED,ShadowOffsets,"
+var vector					ShadowOffsets[TOTAL_FONTS];","
+var vector					ShadowOffsets[TOTAL_FONTS];",
+1491,FontInfo,Kizoky,94,95,PARSED,CachedFonts,"
+var Font					CachedFonts[TOTAL_FONTS];","
+var Font					CachedFonts[TOTAL_FONTS];",
+1491,FontInfo,Kizoky,95,97,PARSED,ResWidth,"
+
+var private float			ResWidth;","
+
+var private float			ResWidth;",private
+1491,FontInfo,Kizoky,97,98,PARSED,ResAdjustment,"
+var private float			ResAdjustment;","
+var private float			ResAdjustment;",private
+1491,FontInfo,Kizoky,98,99,PARSED,LatestFontIndex,"
+var private int				LatestFontIndex;","
+var private int				LatestFontIndex;",private
+1491,FontInfo,Kizoky,99,101,PARSED,MyHUD,"
+
+var FPSHud					MyHUD;","
+
+var FPSHud					MyHUD;",
+1491,FontInfo,Kizoky,101,104,PARSED,ButtonPos,"
+
+// Temp variables to hold data for button icons
+var array<String> ButtonPos;","
+
+                                               
+var array<String> ButtonPos;",
+1491,FontInfo,Kizoky,104,105,PARSED,ButtonVec,"
+var array<Vector> ButtonVec;","
+var array<Vector> ButtonVec;",
+1491,FontInfo,Kizoky,105,106,PARSED,ButtonTex,"
+var array<Texture> ButtonTex;","
+var array<Texture> ButtonTex;",
+1492,TriggerLight,STP,5,10,PARSED,ChangeTime,"
+
+//-----------------------------------------------------------------------------
+// Variables.
+
+var() float ChangeTime;","
+
+                                                                                
+              
+
+var() float ChangeTime;",
+1492,TriggerLight,STP,10,11,PARSED,bInitiallyOn,"        // Time light takes to change from on to off.
+var() bool  bInitiallyOn;","                                                      
+var() bool  bInitiallyOn;",
+1492,TriggerLight,STP,11,12,PARSED,bDelayFullOn,"      // Whether it's initially on.
+var() bool  bDelayFullOn;","                                    
+var() bool  bDelayFullOn;",
+1492,TriggerLight,STP,12,13,PARSED,RemainOnTime,"      // Delay then go full-on.
+var() float RemainOnTime;","                                
+var() float RemainOnTime;",
+1492,TriggerLight,STP,13,15,PARSED,InitialBrightness,"      // How long the TriggerPound effect lasts
+
+var   float InitialBrightness;","                                                
+
+var   float InitialBrightness;",
+1492,TriggerLight,STP,15,16,PARSED,Alpha|Direction," // Initial brightness.
+var   float Alpha, Direction;","                        
+var   float Alpha, Direction;",
+1492,TriggerLight,STP,16,17,PARSED,SavedTrigger,"
+var   actor SavedTrigger;","
+var   actor SavedTrigger;",
+1492,TriggerLight,STP,17,18,PARSED,poundTime,"
+var   float poundTime;","
+var   float poundTime;",
+1492,TriggerLight,Kizoky,5,10,PARSED,ChangeTime,"
+
+//-----------------------------------------------------------------------------
+// Variables.
+
+var() float ChangeTime;","
+
+                                                                               
+             
+
+var() float ChangeTime;",
+1492,TriggerLight,Kizoky,10,11,PARSED,bInitiallyOn,"        // Time light takes to change from on to off.
+var() bool  bInitiallyOn;","                                                     
+var() bool  bInitiallyOn;",
+1492,TriggerLight,Kizoky,11,12,PARSED,bDelayFullOn,"      // Whether it's initially on.
+var() bool  bDelayFullOn;","                                   
+var() bool  bDelayFullOn;",
+1492,TriggerLight,Kizoky,12,13,PARSED,RemainOnTime,"      // Delay then go full-on.
+var() float RemainOnTime;","                               
+var() float RemainOnTime;",
+1492,TriggerLight,Kizoky,13,15,PARSED,InitialBrightness,"      // How long the TriggerPound effect lasts
+
+var   float InitialBrightness;","                                               
+
+var   float InitialBrightness;",
+1492,TriggerLight,Kizoky,15,16,PARSED,Alpha|Direction," // Initial brightness.
+var   float Alpha, Direction;","                       
+var   float Alpha, Direction;",
+1492,TriggerLight,Kizoky,16,17,PARSED,SavedTrigger,"
+var   actor SavedTrigger;","
+var   actor SavedTrigger;",
+1492,TriggerLight,Kizoky,17,18,PARSED,poundTime,"
+var   float poundTime;","
+var   float poundTime;",
+1493,FPSButtonInfo,Kizoky,37,39,PARSED,bTestLoad,"
+
+var bool bTestLoad;","
+
+var bool bTestLoad;",
+1493,FPSButtonInfo,Kizoky,39,41,PARSED,JoystickType,"								// If true, logs all errors when loading textures
+
+var config int JoystickType;","								                                                 
+
+var config int JoystickType;",config
+1493,FPSButtonInfo,Kizoky,41,42,PARSED,JoyIcons,"							// Defines the currently-used input scheme
+var array<SJoyIcon> JoyIcons;","							                                          
+var array<SJoyIcon> JoyIcons;",
+1493,FPSButtonInfo,Kizoky,42,43,PARSED,JoystickName,"					// Defines all button icons
+var localized string JoystickName[MAX_JOYSTICK_TYPES];","					                           
+var localized string JoystickName[MAX_JOYSTICK_TYPES];",localized
+1493,FPSButtonInfo,Kizoky,43,44,PARSED,MissingButton,"	// Defines names of input schemes
+var Texture MissingButton;","	                                 
+var Texture MissingButton;",
+1493,FPSButtonInfo,Kizoky,44,45,PARSED,MissingBinding,"								// Placeholder for missing buttons
+var Texture MissingBinding;","								                                  
+var Texture MissingBinding;",
+1493,FPSButtonInfo,Kizoky,45,47,PARSED,ButtonIcons,"								// Indicates no binding for this input
+
+var Texture ButtonIcons[MAX_BUTTONS];","								                                      
+
+var Texture ButtonIcons[MAX_BUTTONS];",
+1493,FPSButtonInfo,Kizoky,47,48,PARSED,MyHUD,"					// Icons for currently-loaded input scheme
+var FPSHud MyHUD;","					                                          
+var FPSHud MyHUD;",
+1493,FPSButtonInfo,Kizoky,48,49,PARSED,bSteamDeckFirstRun,"										// Pointer back to our HUD
+var config bool bSteamDeckFirstRun;","										                          
+var config bool bSteamDeckFirstRun;",config
+1494,SoundThing,STP,92,94,PARSED,bInitiallyTurnedOn,"
+
+var() bool							bInitiallyTurnedOn;","
+
+var() bool							bInitiallyTurnedOn;",
+1494,SoundThing,STP,94,95,PARSED,Settings,"
+var(SoundThingSettings) SSettings	Settings;","
+var(SoundThingSettings) SSettings	Settings;",
+1494,SoundThing,STP,95,96,PARSED,ThisAmbientSound,"
+var() Sound							ThisAmbientSound;","
+var() Sound							ThisAmbientSound;",
+1494,SoundThing,STP,96,97,PARSED,bPickRandomSound,"
+var() bool							bPickRandomSound;","
+var() bool							bPickRandomSound;",
+1494,SoundThing,STP,97,99,PARSED,bRunning,"
+
+var bool							bRunning;","
+
+var bool							bRunning;",
+1494,SoundThing,STP,99,100,PARSED,bFirstTime,"
+var bool							bFirstTime;","
+var bool							bFirstTime;",
+1494,SoundThing,STP,100,101,PARSED,DelayBetweenRepeats,"
+var float							DelayBetweenRepeats;","
+var float							DelayBetweenRepeats;",
+1494,SoundThing,STP,101,102,PARSED,RepeatCount,"
+var int								RepeatCount;","
+var int								RepeatCount;",
+1494,SoundThing,STP,102,103,PARSED,SoundIndex,"
+var int								SoundIndex;","
+var int								SoundIndex;",
+1494,SoundThing,Kizoky,93,95,PARSED,bInitiallyTurnedOn,"
+
+var() bool							bInitiallyTurnedOn;","
+
+var() bool							bInitiallyTurnedOn;",
+1494,SoundThing,Kizoky,95,96,PARSED,Settings,"
+var(SoundThingSettings) SSettings	Settings;","
+var(SoundThingSettings) SSettings	Settings;",
+1494,SoundThing,Kizoky,96,97,PARSED,ThisAmbientSound,"
+var() Sound							ThisAmbientSound;","
+var() Sound							ThisAmbientSound;",
+1494,SoundThing,Kizoky,97,98,PARSED,bPickRandomSound,"
+var() bool							bPickRandomSound;","
+var() bool							bPickRandomSound;",
+1494,SoundThing,Kizoky,98,100,PARSED,bRunning,"
+
+var bool							bRunning;","
+
+var bool							bRunning;",
+1494,SoundThing,Kizoky,100,101,PARSED,bFirstTime,"
+var bool							bFirstTime;","
+var bool							bFirstTime;",
+1494,SoundThing,Kizoky,101,102,PARSED,DelayBetweenRepeats,"
+var float							DelayBetweenRepeats;","
+var float							DelayBetweenRepeats;",
+1494,SoundThing,Kizoky,102,103,PARSED,RepeatCount,"
+var int								RepeatCount;","
+var int								RepeatCount;",
+1494,SoundThing,Kizoky,103,104,PARSED,SoundIndex,"
+var int								SoundIndex;","
+var int								SoundIndex;",
+1495,FPSConsole,STP,8,15,PARSED,SlideUp,"
+	
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var float			SlideUp;","
+	
+
+                                                                                
+                                   
+                                                                                
+
+var float			SlideUp;",
+1495,FPSConsole,Kizoky,8,15,PARSED,SlideUp,"
+	
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var float			SlideUp;","
+	
+
+                                                                               
+                                  
+                                                                               
+
+var float			SlideUp;",
+1496,FPSConsoleExt,STP,8,15,PARSED,MaxScrollbackSize,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var globalconfig int			MaxScrollbackSize;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var globalconfig int			MaxScrollbackSize;",globalconfig
+1496,FPSConsoleExt,STP,15,17,PARSED,Scrollback,"
+
+var array<string>				Scrollback;","
+
+var array<string>				Scrollback;",
+1496,FPSConsoleExt,STP,17,18,PARSED,SBHead,"
+var int							SBHead;","
+var int							SBHead;",
+1496,FPSConsoleExt,STP,18,19,PARSED,SBPos,"
+var int							SBPos;","
+var int							SBPos;",
+1496,FPSConsoleExt,STP,19,20,PARSED,bCtrl,"
+var bool						bCtrl;","
+var bool						bCtrl;",
+1496,FPSConsoleExt,STP,20,21,PARSED,bConsoleKey,"
+var bool						bConsoleKey;","
+var bool						bConsoleKey;",
+1496,FPSConsoleExt,Kizoky,8,15,PARSED,MaxScrollbackSize,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var globalconfig int			MaxScrollbackSize;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var globalconfig int			MaxScrollbackSize;",globalconfig
+1496,FPSConsoleExt,Kizoky,15,17,PARSED,Scrollback,"
+
+var array<string>				Scrollback;","
+
+var array<string>				Scrollback;",
+1496,FPSConsoleExt,Kizoky,17,18,PARSED,SBHead,"
+var int							SBHead;","
+var int							SBHead;",
+1496,FPSConsoleExt,Kizoky,18,19,PARSED,SBPos,"
+var int							SBPos;","
+var int							SBPos;",
+1496,FPSConsoleExt,Kizoky,19,20,PARSED,bCtrl,"
+var bool						bCtrl;","
+var bool						bCtrl;",
+1496,FPSConsoleExt,Kizoky,20,21,PARSED,bConsoleKey,"
+var bool						bConsoleKey;","
+var bool						bConsoleKey;",
+1497,FPSPlayer,STP,13,14,PARSED,bEnableDebugMenu," // ini path
+var globalconfig bool bEnableDebugMenu;","             
+var globalconfig bool bEnableDebugMenu;",globalconfig
+1497,FPSPlayer,Kizoky,13,14,PARSED,bEnableDebugMenu," // ini path
+var globalconfig bool bEnableDebugMenu;","            
+var globalconfig bool bEnableDebugMenu;",globalconfig
+1497,FPSPlayer,Kizoky,14,16,PARSED,DefEmptySay,"	// Whether to enable the debug menu
+
+var globalconfig string DefEmptySay;","	                                   
+
+var globalconfig string DefEmptySay;",globalconfig
+1497,FPSPlayer,Kizoky,16,17,PARSED,DefEmptyTeamSay,"	// What you say when you just press enter with no string in it
+var globalconfig string DefEmptyTeamSay;","	                                                              
+var globalconfig string DefEmptyTeamSay;",globalconfig
+1497,FPSPlayer,Kizoky,17,19,PARSED,EmptySayDone,"// What you say when you just press enter with no string in it
+
+var localized string EmptySayDone;","                                                              
+
+var localized string EmptySayDone;",localized
+1497,FPSPlayer,Kizoky,19,20,PARSED,EmptyTeamSayDone," 
+var localized string EmptyTeamSayDone;"," 
+var localized string EmptyTeamSayDone;",localized
+1497,FPSPlayer,Kizoky,20,21,PARSED,SayDoneStart," 
+var localized string SayDoneStart;"," 
+var localized string SayDoneStart;",localized
+1497,FPSPlayer,Kizoky,21,22,PARSED,SayDoneEnd," 
+var localized string SayDoneEnd;"," 
+var localized string SayDoneEnd;",localized
+1497,FPSPlayer,Kizoky,22,23,PARSED,TeamSayDoneStart," 
+var localized string TeamSayDoneStart;"," 
+var localized string TeamSayDoneStart;",localized
+1497,FPSPlayer,Kizoky,23,24,PARSED,TeamSayDoneEnd," 
+var localized string TeamSayDoneEnd;"," 
+var localized string TeamSayDoneEnd;",localized
+1497,FPSPlayer,Kizoky,24,27,PARSED,SExtra," 
+
+// Preset Say and TeamSay messages
+var globalconfig string SExtra[8];"," 
+
+                                  
+var globalconfig string SExtra[8];",globalconfig
+1497,FPSPlayer,Kizoky,27,28,PARSED,TSExtra,"
+var globalconfig string TSExtra[8];","
+var globalconfig string TSExtra[8];",globalconfig
+1497,FPSPlayer,Kizoky,33,39,PARSED,JoyMouseInteractionClass,"
+// This HAS to match FPSConsoleExt's also!
+
+///////////////////////////////////////////////////////////////////////////////
+// Joystick input crap
+///////////////////////////////////////////////////////////////////////////////
+var() class<JoyMouseInteraction> 		JoyMouseInteractionClass;","
+                                          
+
+                                                                               
+                      
+                                                                               
+var() class<JoyMouseInteraction> 		JoyMouseInteractionClass;",
+1497,FPSPlayer,Kizoky,39,40,PARSED,InputTrackerInteractionClass,"			// Class of JoyMouseInteraction to use
+var() class<InputTrackerInteraction> 	InputTrackerInteractionClass;","			                                      
+var() class<InputTrackerInteraction> 	InputTrackerInteractionClass;",
+1497,FPSPlayer,Kizoky,40,42,PARSED,JoyMouse,"	// Class of InputTrackerInteraction to use
+
+var transient JoyMouseInteraction		JoyMouse;","	                                          
+
+var transient JoyMouseInteraction		JoyMouse;",transient
+1497,FPSPlayer,Kizoky,42,43,PARSED,InputTracker,"
+var transient InputTrackerInteraction 	InputTracker;","
+var transient InputTrackerInteraction 	InputTracker;",transient
+1498,SplitMover,STP,7,11,PARSED,SecondPathKeyNum,"
+
+//-----------------------------------------------------------------------------
+// External
+var () byte		SecondPathKeyNum;","
+
+                                                                                
+            
+var () byte		SecondPathKeyNum;",
+1498,SplitMover,STP,11,13,PARSED,bUsedAsDoor,"		// Key num index that signifies the second path
+										// To get half of 8 keys, use 4, so it'll be 0-3, and 4-7.
+var () bool		bUsedAsDoor;","		                                                
+										                                                           
+var () bool		bUsedAsDoor;",
+1498,SplitMover,STP,13,16,PARSED,bFaceToOpen,"			// Defaults to true, so it's a door, which means it can be damaged
+										// and opened by certain things
+
+var () bool		bFaceToOpen;","			                                                                   
+										                                
+
+var () bool		bFaceToOpen;",
+1498,SplitMover,STP,16,22,PARSED,bOpen,"			// Defaults to false. If true, you have to be facing the door
+										// to try to open it.
+
+// Internal.
+// Highest key frame yet edited. 
+//var byte HighestKeyFrame;
+var bool bOpen;","			                                                              
+										                      
+
+             
+                                  
+                            
+var bool bOpen;",
+1498,SplitMover,STP,22,23,PARSED,KeyUseMin,"		// if the door is completely open
+var byte KeyUseMin;","		                                  
+var byte KeyUseMin;",
+1498,SplitMover,STP,23,24,PARSED,KeyUseMax,"	// current min used for second paths
+var byte KeyUseMax;","	                                     
+var byte KeyUseMax;",
+1498,SplitMover,STP,24,25,PARSED,UseStayOpenTime," // current max
+var float UseStayOpenTime;","                
+var float UseStayOpenTime;",
+1498,SplitMover,Kizoky,7,11,PARSED,SecondPathKeyNum,"
+
+//-----------------------------------------------------------------------------
+// External
+var () byte		SecondPathKeyNum;","
+
+                                                                               
+           
+var () byte		SecondPathKeyNum;",
+1498,SplitMover,Kizoky,11,13,PARSED,bUsedAsDoor,"		// Key num index that signifies the second path
+										// To get half of 8 keys, use 4, so it'll be 0-3, and 4-7.
+var () bool		bUsedAsDoor;","		                                               
+										                                                          
+var () bool		bUsedAsDoor;",
+1498,SplitMover,Kizoky,13,16,PARSED,bFaceToOpen,"			// Defaults to true, so it's a door, which means it can be damaged
+										// and opened by certain things
+
+var () bool		bFaceToOpen;","			                                                                  
+										                               
+
+var () bool		bFaceToOpen;",
+1498,SplitMover,Kizoky,16,22,PARSED,bOpen,"			// Defaults to false. If true, you have to be facing the door
+										// to try to open it.
+
+// Internal.
+// Highest key frame yet edited. 
+//var byte HighestKeyFrame;
+var bool bOpen;","			                                                             
+										                     
+
+            
+                                 
+                           
+var bool bOpen;",
+1498,SplitMover,Kizoky,22,23,PARSED,KeyUseMin,"		// if the door is completely open
+var byte KeyUseMin;","		                                 
+var byte KeyUseMin;",
+1498,SplitMover,Kizoky,23,24,PARSED,KeyUseMax,"	// current min used for second paths
+var byte KeyUseMax;","	                                    
+var byte KeyUseMax;",
+1498,SplitMover,Kizoky,24,25,PARSED,UseStayOpenTime," // current max
+var float UseStayOpenTime;","               
+var float UseStayOpenTime;",
+1499,ACTION_MoveStaticMesh,STP,11,13,PARSED,TargetTag,"
+
+var(Action) name			TargetTag;","
+
+var(Action) name			TargetTag;",
+1499,ACTION_MoveStaticMesh,STP,13,14,PARSED,Keys,"
+var(Action) array<SKey>		Keys;","
+var(Action) array<SKey>		Keys;",
+1499,ACTION_MoveStaticMesh,STP,14,15,PARSED,bRestoreOriginalInfoAtEnd,"
+var(Action) bool			bRestoreOriginalInfoAtEnd;","
+var(Action) bool			bRestoreOriginalInfoAtEnd;",
+1499,ACTION_MoveStaticMesh,STP,15,17,PARSED,MSMA,"
+
+var transient MoveableStaticMeshActor	MSMA;","
+
+var transient MoveableStaticMeshActor	MSMA;",transient
+1499,ACTION_MoveStaticMesh,STP,17,18,PARSED,OriginalLoc,"
+var vector					OriginalLoc;","
+var vector					OriginalLoc;",
+1499,ACTION_MoveStaticMesh,STP,18,19,PARSED,OriginalRot,"
+var rotator					OriginalRot;","
+var rotator					OriginalRot;",
+1499,ACTION_MoveStaticMesh,STP,19,20,PARSED,TotalTime,"
+var float					TotalTime;","
+var float					TotalTime;",
+1499,ACTION_MoveStaticMesh,STP,20,21,PARSED,ElapsedTime,"
+var float					ElapsedTime;","
+var float					ElapsedTime;",
+1499,ACTION_MoveStaticMesh,STP,21,22,PARSED,KeyNum,"
+var int						KeyNum;","
+var int						KeyNum;",
+1499,ACTION_MoveStaticMesh,STP,22,23,PARSED,bFinished,"
+var bool					bFinished;","
+var bool					bFinished;",
+1499,ACTION_MoveStaticMesh,Kizoky,11,13,PARSED,TargetTag,"
+
+var(Action) name			TargetTag;","
+
+var(Action) name			TargetTag;",
+1499,ACTION_MoveStaticMesh,Kizoky,13,14,PARSED,Keys,"
+var(Action) array<SKey>		Keys;","
+var(Action) array<SKey>		Keys;",
+1499,ACTION_MoveStaticMesh,Kizoky,14,15,PARSED,bRestoreOriginalInfoAtEnd,"
+var(Action) bool			bRestoreOriginalInfoAtEnd;","
+var(Action) bool			bRestoreOriginalInfoAtEnd;",
+1499,ACTION_MoveStaticMesh,Kizoky,15,17,PARSED,MSMA,"
+
+var transient MoveableStaticMeshActor	MSMA;","
+
+var transient MoveableStaticMeshActor	MSMA;",transient
+1499,ACTION_MoveStaticMesh,Kizoky,17,18,PARSED,OriginalLoc,"
+var vector					OriginalLoc;","
+var vector					OriginalLoc;",
+1499,ACTION_MoveStaticMesh,Kizoky,18,19,PARSED,OriginalRot,"
+var rotator					OriginalRot;","
+var rotator					OriginalRot;",
+1499,ACTION_MoveStaticMesh,Kizoky,19,20,PARSED,TotalTime,"
+var float					TotalTime;","
+var float					TotalTime;",
+1499,ACTION_MoveStaticMesh,Kizoky,20,21,PARSED,ElapsedTime,"
+var float					ElapsedTime;","
+var float					ElapsedTime;",
+1499,ACTION_MoveStaticMesh,Kizoky,21,22,PARSED,KeyNum,"
+var int						KeyNum;","
+var int						KeyNum;",
+1499,ACTION_MoveStaticMesh,Kizoky,22,23,PARSED,bFinished,"
+var bool					bFinished;","
+var bool					bFinished;",
+1500,ACTION_ForceMoveLatent,Kizoky,7,12,PARSED,MoveTime,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars, consts enums other bullshit
+///////////////////////////////////////////////////////////////////////////////
+var(Action) float MoveTime;","
+
+                                                                               
+                                    
+                                                                               
+var(Action) float MoveTime;",
+1500,ACTION_ForceMoveLatent,Kizoky,12,13,PARSED,Velocity,"			// amount of time to move
+var(Action) float Velocity;","			                         
+var(Action) float Velocity;",
+1500,ACTION_ForceMoveLatent,Kizoky,13,15,PARSED,TimeElapsed,"			// Forward velocity to apply, UU/sec
+
+var float TimeElapsed;","			                                    
+
+var float TimeElapsed;",
+1502,SunCorona,Kizoky,26,28,PARSED,Coronas,"
+
+var() array<LensFlare> Coronas;","
+
+var() array<LensFlare> Coronas;",
+1502,SunCorona,Kizoky,28,29,PARSED,SunDist,"					// List of sun coronas to render
+var() float SunDist;","					                                
+var() float SunDist;",
+1502,SunCorona,Kizoky,29,30,PARSED,bActive,"							// Distance of main sun corona from player viewpoint
+var() bool bActive;","							                                                    
+var() bool bActive;",
+1506,ACTION_StopMusic,STP,1,6,PARSED,bAffectAllPlayers,"
+
+// Make sure to call StopMusic within the same ScriptedSequence as the PlayMusic that started
+// this because PlayMusic gets the songhandle we need to stop the music.
+
+var(Action) bool				bAffectAllPlayers;","
+
+                                                                                              
+                                                                         
+
+var(Action) bool				bAffectAllPlayers;",
+1506,ACTION_StopMusic,STP,6,7,PARSED,FadeOutSongTime,"
+var(Action) float				FadeOutSongTime;","
+var(Action) float				FadeOutSongTime;",
+1506,ACTION_StopMusic,Kizoky,1,6,PARSED,bAffectAllPlayers,"
+
+// Make sure to call StopMusic within the same ScriptedSequence as the PlayMusic that started
+// this because PlayMusic gets the songhandle we need to stop the music.
+
+var(Action) bool				bAffectAllPlayers;","
+
+                                                                                             
+                                                                        
+
+var(Action) bool				bAffectAllPlayers;",
+1506,ACTION_StopMusic,Kizoky,6,7,PARSED,bStopAllMusic,"		// Whether to affect all players or just the instigating player
+var(Action) bool				bStopAllMusic;","		                                                               
+var(Action) bool				bStopAllMusic;",
+1506,ACTION_StopMusic,Kizoky,7,8,PARSED,FadeOutSongTime,"			// Stops ALL music. Useful for stopping music created by another scripted controller
+var(Action) float				FadeOutSongTime;","			                                                                                    
+var(Action) float				FadeOutSongTime;",
+1507,ACTION_ShakeCamera,STP,1,4,PARSED,ShakeOffsetMag,"
+
+// Check out weapon and explosion shakes in script for tips on number useage
+var(Action) vector ShakeOffsetMag;","
+
+                                                                             
+var(Action) vector ShakeOffsetMag;",
+1507,ACTION_ShakeCamera,STP,4,5,PARSED,ShakeOffsetRate,"
+var(Action) vector ShakeOffsetRate;","
+var(Action) vector ShakeOffsetRate;",
+1507,ACTION_ShakeCamera,STP,5,6,PARSED,ShakeOffsetTime,"
+var(Action) float  ShakeOffsetTime;","
+var(Action) float  ShakeOffsetTime;",
+1507,ACTION_ShakeCamera,STP,6,7,PARSED,ShakeRotMag,"
+var(Action) vector ShakeRotMag;","
+var(Action) vector ShakeRotMag;",
+1507,ACTION_ShakeCamera,STP,7,8,PARSED,ShakeRotRate,"
+var(Action) vector ShakeRotRate;","
+var(Action) vector ShakeRotRate;",
+1507,ACTION_ShakeCamera,STP,8,9,PARSED,ShakeRotTime,"
+var(Action) float  ShakeRotTime;","
+var(Action) float  ShakeRotTime;",
+1507,ACTION_ShakeCamera,STP,9,10,PARSED,ShakeHereTag,"
+var(Action) name   ShakeHereTag;","
+var(Action) name   ShakeHereTag;",
+1507,ACTION_ShakeCamera,STP,10,14,PARSED,MaxShakeDistance,"		// Tag for actor to shake from. Shake the camera from this point
+										// so the close you are, the more it will shake.
+										// Otherwise, it always shakes the camera by the amount you say
+										// no matter where the player is.
+var(Action) float  MaxShakeDistance;","		                                                                 
+										                                                 
+										                                                                
+										                                  
+var(Action) float  MaxShakeDistance;",
+1507,ACTION_ShakeCamera,Kizoky,1,4,PARSED,ShakeOffsetMag,"
+
+// Check out weapon and explosion shakes in script for tips on number useage
+var(Action) vector ShakeOffsetMag;","
+
+                                                                            
+var(Action) vector ShakeOffsetMag;",
+1507,ACTION_ShakeCamera,Kizoky,4,5,PARSED,ShakeOffsetRate,"
+var(Action) vector ShakeOffsetRate;","
+var(Action) vector ShakeOffsetRate;",
+1507,ACTION_ShakeCamera,Kizoky,5,6,PARSED,ShakeOffsetTime,"
+var(Action) float  ShakeOffsetTime;","
+var(Action) float  ShakeOffsetTime;",
+1507,ACTION_ShakeCamera,Kizoky,6,7,PARSED,ShakeRotMag,"
+var(Action) vector ShakeRotMag;","
+var(Action) vector ShakeRotMag;",
+1507,ACTION_ShakeCamera,Kizoky,7,8,PARSED,ShakeRotRate,"
+var(Action) vector ShakeRotRate;","
+var(Action) vector ShakeRotRate;",
+1507,ACTION_ShakeCamera,Kizoky,8,9,PARSED,ShakeRotTime,"
+var(Action) float  ShakeRotTime;","
+var(Action) float  ShakeRotTime;",
+1507,ACTION_ShakeCamera,Kizoky,9,10,PARSED,ShakeHereTag,"
+var(Action) name   ShakeHereTag;","
+var(Action) name   ShakeHereTag;",
+1507,ACTION_ShakeCamera,Kizoky,10,14,PARSED,MaxShakeDistance,"		// Tag for actor to shake from. Shake the camera from this point
+										// so the close you are, the more it will shake.
+										// Otherwise, it always shakes the camera by the amount you say
+										// no matter where the player is.
+var(Action) float  MaxShakeDistance;","		                                                                
+										                                                
+										                                                               
+										                                 
+var(Action) float  MaxShakeDistance;",
+1508,ShadowProjector,STP,5,7,PARSED,ShadowActor,"
+
+var() Actor					ShadowActor;","
+
+var() Actor					ShadowActor;",
+1508,ShadowProjector,STP,7,8,PARSED,LightDirection,"
+var() vector				LightDirection;","
+var() vector				LightDirection;",
+1508,ShadowProjector,STP,8,9,PARSED,LightDistance,"
+var() float					LightDistance;","
+var() float					LightDistance;",
+1508,ShadowProjector,STP,9,10,PARSED,ShadowTexture,"
+var ShadowBitmapMaterial	ShadowTexture;","
+var ShadowBitmapMaterial	ShadowTexture;",
+1508,ShadowProjector,Kizoky,5,7,PARSED,ShadowActor,"
+
+var() Actor					ShadowActor;","
+
+var() Actor					ShadowActor;",
+1508,ShadowProjector,Kizoky,7,8,PARSED,LightDirection,"
+var() vector				LightDirection;","
+var() vector				LightDirection;",
+1508,ShadowProjector,Kizoky,8,9,PARSED,LightDistance,"
+var() float					LightDistance;","
+var() float					LightDistance;",
+1508,ShadowProjector,Kizoky,9,10,PARSED,ShadowTexture,"
+var ShadowBitmapMaterial	ShadowTexture;","
+var ShadowBitmapMaterial	ShadowTexture;",
+1509,SlotInfoMgr,STP,24,26,PARSED,Slots,"
+
+var globalconfig array<SlotInfo> Slots;","
+
+var globalconfig array<SlotInfo> Slots;",globalconfig
+1509,SlotInfoMgr,Kizoky,25,27,PARSED,Slots,"
+
+var globalconfig array<SlotInfo> Slots;","
+
+var globalconfig array<SlotInfo> Slots;",globalconfig
+1510,ACTION_MoveToPoint,STP,6,8,PARSED,DestinationTag,"
+
+var(Action) name DestinationTag;","
+
+var(Action) name DestinationTag;",
+1510,ACTION_MoveToPoint,STP,8,9,PARSED,Movetarget,"	// tag of destination - if none, then use the ScriptedSequence
+var transient Actor Movetarget;","	                                                               
+var transient Actor Movetarget;",transient
+1510,ACTION_MoveToPoint,Kizoky,6,8,PARSED,DestinationTag,"
+
+var(Action) name DestinationTag;","
+
+var(Action) name DestinationTag;",
+1510,ACTION_MoveToPoint,Kizoky,8,9,PARSED,bLookAtDestination,"	// tag of destination - if none, then use the ScriptedSequence
+var(Action) bool bLookAtDestination;","	                                                              
+var(Action) bool bLookAtDestination;",
+1510,ACTION_MoveToPoint,Kizoky,9,10,PARSED,Movetarget,"// true if we want to focus on the destination
+var transient Actor Movetarget;","                                              
+var transient Actor Movetarget;",transient
+1511,SoundVolume,Kizoky,18,20,PARSED,Sounds,"
+
+var(Sound) array<SoundDef> Sounds;","
+
+var(Sound) array<SoundDef> Sounds;",
+1511,SoundVolume,Kizoky,20,21,PARSED,SoundActors,"		// Definition of sounds
+var array<SoundActor> SoundActors;","		                       
+var array<SoundActor> SoundActors;",
+1512,ACTION_ChangeWeapon,STP,1,3,PARSED,NewWeapon,"
+
+var(Action) class<Weapon> NewWeapon;","
+
+var(Action) class<Weapon> NewWeapon;",
+1512,ACTION_ChangeWeapon,Kizoky,1,3,PARSED,NewWeapon,"
+
+var(Action) class<Weapon> NewWeapon;","
+
+var(Action) class<Weapon> NewWeapon;",
+1512,ACTION_ChangeWeapon,Kizoky,3,4,PARSED,bWaitUntilReady,"	// Class of weapon to switch to
+var(Action) bool bWaitUntilReady;","	                               
+var(Action) bool bWaitUntilReady;",
+1512,ACTION_ChangeWeapon,Kizoky,4,5,PARSED,bSwitchToHands,"		// If true, don't advance to the next action until the new weapon is up and ready
+var(Action) bool bSwitchToHands;","		                                                                                 
+var(Action) bool bSwitchToHands;",
+1513,ACTION_FadeView,STP,1,3,PARSED,FadeTime,"
+
+var(Action) float FadeTime;","
+
+var(Action) float FadeTime;",
+1513,ACTION_FadeView,STP,3,4,PARSED,TargetFlash,"
+var(Action) vector TargetFlash;","
+var(Action) vector TargetFlash;",
+1513,ACTION_FadeView,Kizoky,1,3,PARSED,FadeTime,"
+
+var(Action) float FadeTime;","
+
+var(Action) float FadeTime;",
+1513,ACTION_FadeView,Kizoky,3,4,PARSED,TargetFlash,"
+var(Action) vector TargetFlash;","
+var(Action) vector TargetFlash;",
+1514,ACTION_ForceMoveToPoint,STP,1,3,PARSED,DestinationTag,"
+
+var(Action) name DestinationTag;","
+
+var(Action) name DestinationTag;",
+1514,ACTION_ForceMoveToPoint,STP,3,4,PARSED,originalPhys,"	// tag of destination - if none, then use the ScriptedSequence
+var byte originalPhys;","	                                                               
+var byte originalPhys;",
+1514,ACTION_ForceMoveToPoint,Kizoky,1,3,PARSED,DestinationTag,"
+
+var(Action) name DestinationTag;","
+
+var(Action) name DestinationTag;",
+1514,ACTION_ForceMoveToPoint,Kizoky,3,4,PARSED,originalPhys,"	// tag of destination - if none, then use the ScriptedSequence
+var byte originalPhys;","	                                                              
+var byte originalPhys;",
+1515,ACTION_PlaySound,STP,1,3,PARSED,Sound,"
+
+var(Action)		sound	Sound;","
+
+var(Action)		sound	Sound;",
+1515,ACTION_PlaySound,STP,3,4,PARSED,Volume,"
+var(Action)		float	Volume;","
+var(Action)		float	Volume;",
+1515,ACTION_PlaySound,STP,4,5,PARSED,Pitch,"
+var(Action)		float	Pitch;","
+var(Action)		float	Pitch;",
+1515,ACTION_PlaySound,STP,5,6,PARSED,bAttenuate,"
+var(Action)		bool	bAttenuate;","
+var(Action)		bool	bAttenuate;",
+1515,ACTION_PlaySound,STP,6,7,PARSED,bNoOverride,"
+var(Action)		bool	bNoOverride;","
+var(Action)		bool	bNoOverride;",
+1515,ACTION_PlaySound,Kizoky,1,3,PARSED,Sound,"
+
+var(Action)		sound	Sound;","
+
+var(Action)		sound	Sound;",
+1515,ACTION_PlaySound,Kizoky,3,4,PARSED,SoundList,"				// Sound to play
+var(Action)		array<Sound>	SoundList;","				                
+var(Action)		array<Sound>	SoundList;",
+1515,ACTION_PlaySound,Kizoky,4,5,PARSED,Volume,"	// Picks a random sound to play
+var(Action)		float	Volume;","	                               
+var(Action)		float	Volume;",
+1515,ACTION_PlaySound,Kizoky,5,6,PARSED,Pitch,"				// Sound volume
+var(Action)		float	Pitch;","				               
+var(Action)		float	Pitch;",
+1515,ACTION_PlaySound,Kizoky,6,7,PARSED,Radius,"				// Sound pitch
+var(Action)		float	Radius;","				              
+var(Action)		float	Radius;",
+1515,ACTION_PlaySound,Kizoky,7,8,PARSED,bAttenuate,"				// Playback radius
+var(Action)		bool	bAttenuate;","				                  
+var(Action)		bool	bAttenuate;",
+1515,ACTION_PlaySound,Kizoky,8,9,PARSED,bNoOverride,"			// Whether to attenuate sound
+var(Action)		bool	bNoOverride;","			                             
+var(Action)		bool	bNoOverride;",
+1515,ACTION_PlaySound,Kizoky,9,10,PARSED,bRandomizeSounds,"		// If true, prevents other sounds from overriding this one
+var(Action)		bool	bRandomizeSounds;","		                                                          
+var(Action)		bool	bRandomizeSounds;",
+1515,ACTION_PlaySound,Kizoky,10,11,PARSED,bPlayHere,"	// If true, randomizes SoundList if non-empty, otherwise plays them sequentially.
+var(Action)		bool	bPlayHere;","	                                                                                 
+var(Action)		bool	bPlayHere;",
+1515,ACTION_PlaySound,Kizoky,11,13,PARSED,UseSound,"			// If true, sound played on scripted sequence location, else sound played on pawn location.
+
+var Sound UseSound;","			                                                                                           
+
+var Sound UseSound;",
+1515,ACTION_PlaySound,Kizoky,13,14,PARSED,SoundIndex,"
+var int SoundIndex;","
+var int SoundIndex;",
+1516,SongThing,STP,34,36,PARSED,SongName,"		// Don't expose in editor until code uses it (see explanation elsewhere)
+
+var() String						SongName;","		                                                                         
+
+var() String						SongName;",
+1516,SongThing,STP,36,37,PARSED,FadeInTime,"				// song (ex: ""MySong.ogg"")
+var() float							FadeInTime;","				                           
+var() float							FadeInTime;",
+1516,SongThing,STP,37,38,PARSED,FadeOutTime,"				// time (in seconds) to fade in song
+var() float							FadeOutTime;","				                                     
+var() float							FadeOutTime;",
+1516,SongThing,STP,38,39,PARSED,bAttenuate,"			// time (in seconds) to fade out song
+var() bool							bAttenuate;","			                                      
+var() bool							bAttenuate;",
+1516,SongThing,STP,39,40,PARSED,AttenuateVolume,"				// whether to attenuate song
+var() float							AttenuateVolume;","				                             
+var() float							AttenuateVolume;",
+1516,SongThing,STP,40,41,PARSED,AttenuateRadius,"		// volume for song
+var() float							AttenuateRadius;","		                   
+var() float							AttenuateRadius;",
+1516,SongThing,STP,41,43,PARSED,MusicHandle,"		// radius for song
+
+var int								MusicHandle;","		                   
+
+var int								MusicHandle;",
+1516,SongThing,STP,43,44,PARSED,bChannelInUse,"			// Handle to currently playing music
+var bool							bChannelInUse;","			                                     
+var bool							bChannelInUse;",
+1516,SongThing,STP,44,46,PARSED,bTurnedOn,"			// Whether music is using a channel
+
+var bool							bTurnedOn;","			                                    
+
+var bool							bTurnedOn;",
+1516,SongThing,STP,46,47,PARSED,bDelayedStart,"
+var bool							bDelayedStart;","
+var bool							bDelayedStart;",
+1516,SongThing,STP,47,49,PARSED,NumTriesToStart,"
+
+var int								NumTriesToStart;","
+
+var int								NumTriesToStart;",
+1516,SongThing,Kizoky,36,38,PARSED,SongName,"		// If true, starts up automatically.
+
+var() String						SongName;","		                                    
+
+var() String						SongName;",
+1516,SongThing,Kizoky,38,39,PARSED,FadeInTime,"				// song (ex: ""MySong.ogg"")
+var() float							FadeInTime;","				                          
+var() float							FadeInTime;",
+1516,SongThing,Kizoky,39,40,PARSED,FadeOutTime,"				// time (in seconds) to fade in song
+var() float							FadeOutTime;","				                                    
+var() float							FadeOutTime;",
+1516,SongThing,Kizoky,40,41,PARSED,bAttenuate,"			// time (in seconds) to fade out song
+var() bool							bAttenuate;","			                                     
+var() bool							bAttenuate;",
+1516,SongThing,Kizoky,41,42,PARSED,AttenuateVolume,"				// whether to attenuate song
+var() float							AttenuateVolume;","				                            
+var() float							AttenuateVolume;",
+1516,SongThing,Kizoky,42,43,PARSED,AttenuateRadius,"		// volume for song
+var() float							AttenuateRadius;","		                  
+var() float							AttenuateRadius;",
+1516,SongThing,Kizoky,43,44,PARSED,VolumeOverride,"		// radius for song
+var() float							VolumeOverride;","		                  
+var() float							VolumeOverride;",
+1516,SongThing,Kizoky,44,46,PARSED,bLegacy,"			// If nonzero, overrides user's music volume setting with this value.
+
+var() bool							bLegacy;","			                                                                     
+
+var() bool							bLegacy;",
+1516,SongThing,Kizoky,46,48,PARSED,MusicHandle,"				// If true, uses old broken legacy behavior for SongThing
+
+var int								MusicHandle;","				                                                         
+
+var int								MusicHandle;",
+1516,SongThing,Kizoky,48,49,PARSED,bChannelInUse,"			// Handle to currently playing music
+var bool							bChannelInUse;","			                                    
+var bool							bChannelInUse;",
+1516,SongThing,Kizoky,49,51,PARSED,bTurnedOn,"			// Whether music is using a channel
+
+var bool							bTurnedOn;","			                                   
+
+var bool							bTurnedOn;",
+1516,SongThing,Kizoky,51,52,PARSED,bDelayedStart,"
+var bool							bDelayedStart;","
+var bool							bDelayedStart;",
+1516,SongThing,Kizoky,52,54,PARSED,NumTriesToStart,"
+
+var int								NumTriesToStart;","
+
+var int								NumTriesToStart;",
+1517,TriggeredCondition,STP,1,3,PARSED,bToggled,"
+
+var()	bool	bToggled;","
+
+var()	bool	bToggled;",
+1517,TriggeredCondition,STP,3,4,PARSED,bEnabled,"
+var()	bool	bEnabled;","
+var()	bool	bEnabled;",
+1517,TriggeredCondition,STP,4,5,PARSED,bTriggerControlled,"
+var()	bool	bTriggerControlled;","
+var()	bool	bTriggerControlled;",
+1517,TriggeredCondition,STP,5,6,PARSED,bInitialValue,"	// false if untriggered
+var		bool	bInitialValue;","	                        
+var		bool	bInitialValue;",
+1517,TriggeredCondition,Kizoky,2,4,PARSED,bToggled,"
+
+var()	bool	bToggled;","
+
+var()	bool	bToggled;",
+1517,TriggeredCondition,Kizoky,4,5,PARSED,bEnabled,"			// If true, value can be flipped back and forth with each trigger, otherwise triggers once
+var()	bool	bEnabled;","			                                                                                          
+var()	bool	bEnabled;",
+1517,TriggeredCondition,Kizoky,5,6,PARSED,bTriggerControlled,"			// Whether or not this condition is currently enabled.
+var()	bool	bTriggerControlled;","			                                                      
+var()	bool	bTriggerControlled;",
+1517,TriggeredCondition,Kizoky,6,7,PARSED,bInitialValue,"	// If true, an UnTrigger event will set this to false.
+var		bool	bInitialValue;","	                                                      
+var		bool	bInitialValue;",
+1519,InputTrackerInteraction,Kizoky,8,13,PARSED,bUsingJoystick,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc
+///////////////////////////////////////////////////////////////////////////////
+var bool bUsingJoystick;","
+
+                                                                               
+                           
+                                                                               
+var bool bUsingJoystick;",
+1522,ACTION_PlayMusic,STP,1,7,PARSED,Song,"
+
+// Use ACTION_StopMusic to stop this song with this handle
+// but be sure to call it before any other songs get played, so the songhandle will still be valid
+// in the scripted controller.
+
+var(Action) string				Song;","
+
+                                                           
+                                                                                                   
+                               
+
+var(Action) string				Song;",
+1522,ACTION_PlayMusic,STP,7,8,PARSED,Transition,"
+var(Action) Actor.EMusicTransition	Transition;","
+var(Action) Actor.EMusicTransition	Transition;",
+1522,ACTION_PlayMusic,STP,8,9,PARSED,bAffectAllPlayers,"	// UNUSED now that we're calling PlayMusicExt instead of ClientSetMusic
+var(Action) bool				bAffectAllPlayers;","	                                                                        
+var(Action) bool				bAffectAllPlayers;",
+1522,ACTION_PlayMusic,STP,9,10,PARSED,FadeInSongTime,"
+var(Action) float				FadeInSongTime;","
+var(Action) float				FadeInSongTime;",
+1522,ACTION_PlayMusic,Kizoky,1,7,PARSED,Song,"
+
+// Use ACTION_StopMusic to stop this song with this handle
+// but be sure to call it before any other songs get played, so the songhandle will still be valid
+// in the scripted controller.
+
+var(Action) string				Song;","
+
+                                                          
+                                                                                                  
+                              
+
+var(Action) string				Song;",
+1522,ACTION_PlayMusic,Kizoky,7,8,PARSED,Transition,"					// Filename of song to play
+var Actor.EMusicTransition	Transition;","					                           
+var Actor.EMusicTransition	Transition;",
+1522,ACTION_PlayMusic,Kizoky,8,9,PARSED,bAffectAllPlayers,"	// UNUSED now that we're calling PlayMusicExt instead of ClientSetMusic
+var(Action) bool				bAffectAllPlayers;","	                                                                       
+var(Action) bool				bAffectAllPlayers;",
+1522,ACTION_PlayMusic,Kizoky,9,10,PARSED,FadeInSongTime,"		// Whether to affect all players or just the instigating player
+var(Action) float				FadeInSongTime;","		                                                               
+var(Action) float				FadeInSongTime;",
+1525,ACTION_SpawnActor,STP,1,3,PARSED,ActorClass,"
+
+var(Action)		class<Actor>	ActorClass;","
+
+var(Action)		class<Actor>	ActorClass;",
+1525,ACTION_SpawnActor,STP,3,4,PARSED,LocationOffset,"
+var(Action)		vector			LocationOffset;","
+var(Action)		vector			LocationOffset;",
+1525,ACTION_SpawnActor,STP,4,5,PARSED,RotationOffset,"
+var(Action)		rotator			RotationOffset;","
+var(Action)		rotator			RotationOffset;",
+1525,ACTION_SpawnActor,STP,5,6,PARSED,bOffsetFromScriptedPawn,"
+var(Action)		bool			bOffsetFromScriptedPawn;","
+var(Action)		bool			bOffsetFromScriptedPawn;",
+1525,ACTION_SpawnActor,STP,6,7,PARSED,ActorTag,"
+var(Action)		name			ActorTag;","
+var(Action)		name			ActorTag;",
+1525,ACTION_SpawnActor,Kizoky,1,3,PARSED,ActorClass,"
+
+var(Action)		class<Actor>	ActorClass;","
+
+var(Action)		class<Actor>	ActorClass;",
+1525,ACTION_SpawnActor,Kizoky,3,4,PARSED,LocationOffset,"
+var(Action)		vector			LocationOffset;","
+var(Action)		vector			LocationOffset;",
+1525,ACTION_SpawnActor,Kizoky,4,5,PARSED,RotationOffset,"
+var(Action)		rotator			RotationOffset;","
+var(Action)		rotator			RotationOffset;",
+1525,ACTION_SpawnActor,Kizoky,5,6,PARSED,bOffsetFromScriptedPawn,"
+var(Action)		bool			bOffsetFromScriptedPawn;","
+var(Action)		bool			bOffsetFromScriptedPawn;",
+1525,ACTION_SpawnActor,Kizoky,6,7,PARSED,ActorTag,"
+var(Action)		name			ActorTag;","
+var(Action)		name			ActorTag;",
+1525,ACTION_SpawnActor,Kizoky,7,8,PARSED,ActorEvent,"
+var(Action)		name			ActorEvent;","
+var(Action)		name			ActorEvent;",
+1526,ACTION_SetViewTarget,STP,1,3,PARSED,ViewTargetTag,"
+
+var(Action) name ViewTargetTag;","
+
+var(Action) name ViewTargetTag;",
+1526,ACTION_SetViewTarget,STP,3,4,PARSED,ViewTarget,"
+var transient Actor ViewTarget;","
+var transient Actor ViewTarget;",transient
+1526,ACTION_SetViewTarget,Kizoky,1,3,PARSED,ViewTargetTag,"
+
+var(Action) name ViewTargetTag;","
+
+var(Action) name ViewTargetTag;",
+1527,ACTION_NavigationPoint,Kizoky,14,19,PARSED,UseTag,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc.
+///////////////////////////////////////////////////////////////////////////////
+var(Action) name UseTag;","
+
+                                                                               
+                            
+                                                                               
+var(Action) name UseTag;",
+1527,ACTION_NavigationPoint,Kizoky,19,26,PARSED,Action,"		// Any NavigationPoints with this tag will be affected
+var(Action) enum ENavPointAction
+{
+	ENP_None,			// No action, only log
+	ENP_SetBlocked,		// Sets whether the navpoint is blocked or not.
+	ENP_SetOneWay,		// Sets whether the navpoint is one-way or not.
+	ENP_AdjustCost		// Adjusts ExtraCost value
+} Action;","		                                                      
+var(Action) enum ENavPointAction
+{
+	ENP_None,			                      
+	ENP_SetBlocked,		                                               
+	ENP_SetOneWay,		                                               
+	ENP_AdjustCost		                          
+} Action;",
+1527,ACTION_NavigationPoint,Kizoky,26,35,PARSED,ActionValue,"				// Defines which action to take with said navigation points
+var(Action) enum ENavPointActionValue
+{
+	ENPV_False,			// Sets to false
+	ENPV_True,			// Sets to true
+	ENPV_Toggle,		// Toggles current setting
+	ENPV_Set,			// Sets value to ActionValueNum
+	ENPV_Add,			// Adds ActionValueNum to current value to get new value
+	ENPV_Multiply		// Multiplies ActionValueNum with current value to get new value
+} ActionValue;","				                                                           
+var(Action) enum ENavPointActionValue
+{
+	ENPV_False,			                
+	ENPV_True,			               
+	ENPV_Toggle,		                          
+	ENPV_Set,			                               
+	ENPV_Add,			                                                        
+	ENPV_Multiply		                                                                
+} ActionValue;",
+1527,ACTION_NavigationPoint,Kizoky,35,36,PARSED,ActionValueNum,"
+var(Action) float ActionValueNum;","
+var(Action) float ActionValueNum;",
+1528,ACTION_Loop,STP,30,32,PARSED,LoopCount,"
+
+var(Action) int LoopCount;","
+
+var(Action) int LoopCount;",
+1528,ACTION_Loop,Kizoky,30,32,PARSED,LoopCount,"
+
+var(Action) int LoopCount;","
+
+var(Action) int LoopCount;",

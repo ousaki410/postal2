@@ -1,0 +1,13 @@
+graph TD
+  A["Player / pawn enters volume"] --> B["PawnEnteredVolume / Touch"]
+  B --> C{"IsRelevant: TriggerType"}
+  C -->|"case 5: human pawn"| D["ReTriggerDelay gate"]
+  C -->|"case 0: player pawn"| D
+  D --> E["TriggerEvent(Event, self, Instigator)"]
+  E --> F["FIRE_EVENT (13 handlers)"]
+  E --> G["LEVEL_TRANSITION (0 handlers)"]
+  E --> H["STATE_CHANGE (2 handlers)"]
+  E --> I["DESTROY (6 handlers)"]
+  B --> J["PawnLeavingVolume -> UntriggerEvent"]
+  J --> K["UNTIGGER_EVENT (3 handlers)"]
+  D --> L["bTriggerOnceOnly / RepeatTriggerTime"]

@@ -1,0 +1,8 @@
+PropertyTag value size error for 'Postal2Game.P2GameInfoSingle.HolidayDisplayName: Expected: 93, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2GameInfoSingle.HolidayDescription: Expected: 216, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2GameInfoSingle.Holidays: Expected: 639, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2GameInfoSingle.DayNames: Expected: 65, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2GameInfoSingle.LoadingScreens: Expected: 15, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2GameInfoSingle.ClassicLoadTex: Expected: 15, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2GameInfoSingle.ClassicModeReplace: Expected: 933, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2GameInfoSingle.NonClassicPickupList: Expected: 624, Actual: 1

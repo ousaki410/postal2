@@ -1,0 +1,12 @@
+statistic_id,unit_type,phases_included,raw_total,unique_total,independent_issue_total,accepted_as_valid_statistic,rationale,source_artifacts
+ST-0001,UNIQUE_OPEN_QUESTION_ID,Integration A + B + C-only + Phase 2G,22,22,22,YES,Deduplicated by stable question ID; C overlap with A/B removed,Unresolved registers
+ST-0002,UNRESOLVED_REGISTER_ROW,Phase 2D,647,647,0,YES_AS_REGISTER_ROWS,"Property-level records, not independent questions",06_unresolved_evidence_register.csv
+ST-0003,UNRESOLVED_PROPERTY_RECORD,Phase 2D,647,647,0,YES_AS_PROPERTY_RECORDS,632 unique class/property pairs; 15 duplicate pairs,06_unresolved_evidence_register.csv
+ST-0004,PROPERTY_IDENTITY_PAIR,Phase 2D,632,632,0,YES_AS_PROPERTY_RECORDS,Deduplicated property identities,06_unresolved_evidence_register.csv
+ST-0005,UNRESOLVED_FUNCTION,Phase 2E NPC/AI,9,9,0,YES_AS_FUNCTION_RECORDS,Subset of 191 NPC/AI items,14_unresolved_items.csv
+ST-0006,UNRESOLVED_EVIDENCE_CLAIM,Phase 2F,15,15,0,YES_AS_CLAIMS,Not unresolved questions,16_confidence_ledger.csv
+ST-0007,UNRESOLVED_MACRO_TOKEN,Phase 2E Weapons + Phase 2F,143,143,0,YES_AS_TOKEN_ROWS,Union of 119 + 135 - 111 overlap,Unresolved items
+ST-0008,UNSUPPORTED_GRAPH_EDGE,Integration C original,10,10,0,YES_AS_UNSUPPORTED_ROWS,0 valid endpoints,09_EVENT_EDGE.csv
+ST-0009,MIXED_AGGREGATE_855,Cross-phase historical,855,855,0,NO,Mixed units; explicitly rejected,Historical report
+ST-0010,MIXED_AGGREGATE_860,Cross-phase historical,860,860,0,NO,Mixed units; explicitly rejected,Historical report
+ST-0011,MIXED_AGGREGATE_836,Cross-phase historical,836,836,0,NO,Mixed units; explicitly rejected,Historical report

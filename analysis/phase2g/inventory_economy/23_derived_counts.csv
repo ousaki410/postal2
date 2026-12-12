@@ -1,0 +1,83 @@
+metric,value,source_artifact,source_column,derivation
+pickup_rows_total,4740,04_pickup_lifecycle_matrix.csv,*,row count
+pickup_classes,395,04_pickup_lifecycle_matrix.csv,class_id,distinct class_id
+pickup_implementations_inherited,3054,04_pickup_lifecycle_matrix.csv,implementation,count where implementation='INHERITED'
+pickup_implementations_own,167,04_pickup_lifecycle_matrix.csv,implementation,count where implementation='OWN'
+pickup_implementations_not_found,1519,04_pickup_lifecycle_matrix.csv,implementation,count where implementation='NOT_FOUND'
+pickup_resolved_implementations,3221,04_pickup_lifecycle_matrix.csv,implementation,INHERITED + OWN
+pickup_stage_count,12,04_pickup_lifecycle_matrix.csv,stage,distinct stage values
+pickup_rows_inventory_item,2976,04_pickup_lifecycle_matrix.csv,lifecycle_role,count where lifecycle_role='INVENTORY_ITEM'
+pickup_rows_world_pickup,1740,04_pickup_lifecycle_matrix.csv,lifecycle_role,count where lifecycle_role='WORLD_PICKUP'
+pickup_rows_hook_only,24,04_pickup_lifecycle_matrix.csv,lifecycle_role,count where lifecycle_role='HOOK_ONLY'
+consumption_rows_total,405,05_consumption_classification.csv,*,row count
+consumption_decrements_NO,181,05_consumption_classification.csv,decrements_on_use,count where decrements_on_use='NO'
+consumption_decrements_blank,156,05_consumption_classification.csv,decrements_on_use,count where decrements_on_use='blank'
+consumption_decrements_YES,68,05_consumption_classification.csv,decrements_on_use,count where decrements_on_use='YES'
+consumption_destroy_NO,179,05_consumption_classification.csv,destroy_path,count where destroy_path='NO'
+consumption_destroy_blank,156,05_consumption_classification.csv,destroy_path,count where destroy_path='blank'
+consumption_destroy_WHEN_EXHAUSTED,67,05_consumption_classification.csv,destroy_path,count where destroy_path='WHEN_EXHAUSTED'
+consumption_destroy_IMMEDIATE,1,05_consumption_classification.csv,destroy_path,count where destroy_path='IMMEDIATE'
+consumption_destroy_REACHABLE,2,05_consumption_classification.csv,destroy_path,count where destroy_path='REACHABLE'
+crossver_rows_total,405,14_cross_version_comparison.csv,*,row count
+crossver_status_AMBIGUOUS,24,14_cross_version_comparison.csv,status,count where status='AMBIGUOUS'
+crossver_status_UNCOMPARABLE,183,14_cross_version_comparison.csv,status,count where status='UNCOMPARABLE'
+crossver_status_V5100_ONLY,80,14_cross_version_comparison.csv,status,count where status='V5100_ONLY'
+crossver_status_VERIFIED_CHANGED,15,14_cross_version_comparison.csv,status,count where status='VERIFIED_CHANGED'
+crossver_status_VERIFIED_CONSERVED,103,14_cross_version_comparison.csv,status,count where status='VERIFIED_CONSERVED'
+crossver_mode_declaration_defaults,289,14_cross_version_comparison.csv,comparison_mode,count where comparison_mode='declaration+defaults'
+crossver_mode_property_names_types,116,14_cross_version_comparison.csv,comparison_mode,count where comparison_mode='property_names+types'
+crossver_v5100_only_coverage_gaps,80,14_cross_version_comparison.csv,note,count where status='V5100_ONLY' and note mentions 'coverage gap'
+catalog_rows_total,570,01_inventory_class_inventory.csv,*,row count
+catalog_structural_classes,481,01_inventory_class_inventory.csv,discovery_route,count where discovery_route='ROOT_DESCENDANT'
+catalog_name_pattern_candidates,89,01_inventory_class_inventory.csv,discovery_route,count where discovery_route='NAME_PATTERN_CANDIDATE'
+catalog_structural_packages,21,01_inventory_class_inventory.csv,package,distinct package over ROOT_DESCENDANT rows
+catalog_packages_all,30,01_inventory_class_inventory.csv,package,distinct package
+catalog_gameplay_classes,405,01_inventory_class_inventory.csv,gameplay_role,count where gameplay_role='GAMEPLAY'
+catalog_cosmetic_classes,76,01_inventory_class_inventory.csv,gameplay_role,count where gameplay_role='COSMETIC'
+taxonomy_rows_total,481,02_item_taxonomy.csv,*,row count
+taxonomy_quantity_AMMO,74,02_item_taxonomy.csv,quantity_type,count where quantity_type='AMMO'
+taxonomy_quantity_blank,267,02_item_taxonomy.csv,quantity_type,count where quantity_type='blank'
+taxonomy_quantity_CAPPED,68,02_item_taxonomy.csv,quantity_type,count where quantity_type='CAPPED'
+taxonomy_quantity_PICKUP_DELTA,71,02_item_taxonomy.csv,quantity_type,count where quantity_type='PICKUP_DELTA'
+taxonomy_quantity_UNBOUNDED,1,02_item_taxonomy.csv,quantity_type,count where quantity_type='UNBOUNDED'
+taxonomy_with_travel_fields,253,02_item_taxonomy.csv,travel_fields,count where travel_fields is non-empty
+taxonomy_with_economy_props,116,02_item_taxonomy.csv,economy_props,count where economy_props is non-empty
+taxonomy_edible_true,8,02_item_taxonomy.csv,edible,count where edible='true'
+taxonomy_auto_activate_true,7,02_item_taxonomy.csv,auto_activate,count where auto_activate='true'
+functions_rows_total,2224,03_inventory_function_inventory.csv,*,row count
+functions_state_scoped,595,03_inventory_function_inventory.csv,is_state_scoped,count where is_state_scoped='1'
+functions_family_OTHER,1791,03_inventory_function_inventory.csv,function_family,count where function_family='OTHER'
+functions_family_PICKUP_FLOW,167,03_inventory_function_inventory.csv,function_family,count where function_family='PICKUP_FLOW'
+functions_family_STATE,110,03_inventory_function_inventory.csv,function_family,count where function_family='STATE'
+functions_family_DROPPING,31,03_inventory_function_inventory.csv,function_family,count where function_family='DROPPING'
+functions_family_ECONOMY,30,03_inventory_function_inventory.csv,function_family,count where function_family='ECONOMY'
+functions_family_CONSUMPTION,29,03_inventory_function_inventory.csv,function_family,count where function_family='CONSUMPTION'
+functions_family_AMMO,18,03_inventory_function_inventory.csv,function_family,count where function_family='AMMO'
+functions_family_TRAVEL,18,03_inventory_function_inventory.csv,function_family,count where function_family='TRAVEL'
+functions_family_QUANTITY,14,03_inventory_function_inventory.csv,function_family,count where function_family='QUANTITY'
+functions_family_OWNERSHIP,12,03_inventory_function_inventory.csv,function_family,count where function_family='OWNERSHIP'
+functions_family_ATTACHMENT,4,03_inventory_function_inventory.csv,function_family,count where function_family='ATTACHMENT'
+travel_rows_total,27,10_travel_save_integration.csv,*,row count
+travel_mechanism_LEVEL_TRAVEL,16,10_travel_save_integration.csv,mechanism,count where mechanism='LEVEL_TRAVEL'
+travel_mechanism_DAY_PROGRESSION,4,10_travel_save_integration.csv,mechanism,count where mechanism='DAY_PROGRESSION'
+travel_mechanism_DEATH_RESPAWN,3,10_travel_save_integration.csv,mechanism,count where mechanism='DEATH_RESPAWN'
+travel_mechanism_SAVE_LOAD,2,10_travel_save_integration.csv,mechanism,count where mechanism='SAVE_LOAD'
+travel_mechanism_EXCLUDED,2,10_travel_save_integration.csv,mechanism,count where mechanism='EXCLUDED'
+db_inventory_classes_without_properties,294,database/postal2_reverse.sqlite3,properties.class_id,Inventory-package classes with no property rows
+db_inventory_package_classes,387,database/postal2_reverse.sqlite3,classes.package_id,classes in Inventory-matching packages
+db_functions_total,18965,database/postal2_reverse.sqlite3,functions,row count
+db_classes_total,2777,database/postal2_reverse.sqlite3,classes,row count
+db_properties_total,10354,database/postal2_reverse.sqlite3,properties,row count
+limitations_count,10,22_limitations.csv,*,row count
+unresolved_count,8,19_unresolved_questions.csv,*,row count
+evidence_ledger_claims,24,16_evidence_ledger.csv,*,row count
+validation_checks,17,18_quality_validation.csv,*,row count
+cross_system_rows,9,21_cross_system_integration.csv,*,row count
+npc_inventory_claims,8,11_npc_inventory.csv,*,row count
+errand_link_rows,13,13_errand_inventory_link.csv,*,row count
+weapon_ammo_claims,11,15_weapon_ammo_integration.csv,*,row count
+money_model_claims,13,06_money_model.csv,*,row count
+store_transaction_stages,11,08_store_transactions.csv,*,row count
+price_rows,16,07_price_table.csv,*,row count
+atm_theft_rows,12,09_atm_theft.csv,*,row count
+economy_model_rows,405,12_economy_data_model.csv,*,row count

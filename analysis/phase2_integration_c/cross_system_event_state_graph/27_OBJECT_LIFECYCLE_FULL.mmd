@@ -1,0 +1,32 @@
+```mermaid
+graph TD
+    classDef PLAYER fill:#f9f,stroke:#333,stroke-width:2px
+    classDef ITEM fill:#bbf,stroke:#333,stroke-width:2px
+    classDef WEAPON fill:#bfb,stroke:#333,stroke-width:2px
+    classDef ECONOMY fill:#fbf,stroke:#333,stroke-width:2px
+    classDef SYSTEM fill:#eef,stroke:#333,stroke-width:2px
+
+    Player[Player Character]:::PLAYER
+    Inventory[Inventory System]:::SYSTEM
+    Pickup[World Pickup Items]:::ITEM
+    Weapon[Equipped Weapons]:::WEAPON
+    Ammo[Ammunition]:::ITEM
+    Money[Money/Cash]:::ECONOMY
+    Store[Store Transactions]:::ECONOMY
+    ATM[ATM/Theft]:::ECONOMY
+    TravelInv[Travel Inventory]:::ITEM
+    DayState[Day State]:::SYSTEM
+
+    Player -->|POSSESSION| Inventory
+    Player -->|OWNERSHIP_RELATION| Weapon
+    Player -->|REFERENCE_ASSIGNMENT| Ammo
+    Pickup -->|OBJECT_CREATE| Inventory
+    Inventory -->|INVENTORY_TRANSFER| Money
+    Inventory -->|INVENTORY_TRANSFER| Store
+    Inventory -->|SERIALIZE| TravelInv
+    TravelInv -->|DESERIALIZE| Inventory
+    Inventory -->|DAY_TRANSITION| DayState
+    DayState -->|LEVEL_TRAVEL| TravelInv
+    Money -->|INVENTORY_TRANSFER| ATM
+    Weapon -->|INVENTORY_TRANSFER| Ammo
+```

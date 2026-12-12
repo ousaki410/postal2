@@ -1,0 +1,14 @@
+unresolved_id,wp04_status,independent_assessment,preserved,notes
+UR-WP04-01,OPEN_BLOCKED_BY_DECOMPILER,PRESERVED,YES,Audit agrees: helper polarity unmapped; both branch bodies recorded without reachability claim.
+UR-WP04-02,OPEN_BLOCKED_BY_DECOMPILER,PRESERVED,YES,Audit agrees: predicate tokens literal only (TR-WP04-018 PARTIAL).
+UR-WP04-03,OPEN_BLOCKED_BY_NATIVE,PRESERVED,YES,Audit agrees: static LoadMap position recorded; runtime order not established (AUD-N14).
+UR-WP04-04,OPEN_BLOCKED_BY_NATIVE,PRESERVED,YES,Audit reproduced negative search (nm + FName refs); delivery mechanism unlocated.
+UR-WP04-05,NOT_VERIFIABLE_WITHOUT_RUNTIME,PRESERVED,YES,Runtime success correctly NOT_VERIFIABLE_WITHOUT_RUNTIME.
+UR-WP04-06,OPEN_BLOCKED_BY_NATIVE,PRESERVED,YES,PendingLevel construction/inventory transfer not reconstructed by WP04 or this audit (targeted scope).
+UR-WP04-07,OPEN_BLOCKED_BY_DATA,PRESERVED,YES,Guard cited by stack slot; DWARF alias ambiguity confirmed in WP04 evidence.
+UR-WP04-08,OPEN,PRESERVED,YES,Joint IncrementDay+PostTravel firing unknown; separate scenarios verified.
+UR-WP04-09,OPEN_DOCUMENTATION_DISCREPANCY,PRESERVED_AND_CONFIRMED,YES,Independent audit CONFIRMS discrepancy vs preflight (AUD-BASE01 FAIL). WP04 resolution (verified body governs; erratum needed) accepted.
+UR-WP04-10,OPEN_BLOCKED_BY_DATA,PRESERVED,YES,Enum-literal equivalence not established; literals recorded only.
+UR-WP04-11,OPEN_BLOCKED_BY_DECOMPILER,PRESERVED,YES,Helper mapping absent; audit extends evidence on Tick branches but token semantics remain unmapped.
+UR-WP04-12,OPEN_BLOCKED_BY_NATIVE,PRESERVED,YES,No identity evidence; key-based reconstruction only.
+UR-WP04-13,OPEN_BLOCKED_BY_NATIVE,PRESERVED,YES,Loop mechanism confirmed; membership rules session-dependent.

@@ -1,0 +1,216 @@
+C_EVIDENCE_ID,A_TRACE_ID,B_TRACE_ID,TOPIC,SYSTEM,EVIDENCE_CLASS,CERTAINTY,C_RESTRICTION
+C-A-TR-01-PR001,TR-01-PR001,,Engine.ULevel / Engine.AGameInfo,0x81f20a0,UGameEngine::LoadMap,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-01-PR002,TR-01-PR002,,Engine.AGameInfo,N/A,UGameEngine::LoadMap class selection,analysis/phase2f/gameinfo_init_dependency_startup_integration/01_level_startup_phase_timeline.csv,MEDIUM
+C-A-TR-01-PR003,TR-01-PR003,,Engine.ALevelInfo / Engine.AGameInfo,0x81f20a0,UGameEngine::LoadMap,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-01-PR004,TR-01-PR004,,Engine.AGameInfo,0x81e0720,AGameInfo::eventInitGame,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-01-PR005,TR-01-PR005,,Engine.AGameInfo,0x81e0720,GameInfo.InitGame,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/InitGame.uc,HIGH
+C-A-TR-01-PR006,TR-01-PR006,,Engine.AGameInfo,N/A,GameInfo.InitGame,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/InitGame.uc,HIGH
+C-A-TR-01-PR007,TR-01-PR007,,Engine.AGameInfo,N/A,GameInfo.AddMutator,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddMutator.uc,HIGH
+C-A-TR-01-PR008,TR-01-PR008,,Engine.AGameInfo,N/A,GameInfo.InitGame,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/InitGame.uc,HIGH
+C-A-TR-01-PR009,TR-01-PR009,,Engine.AGameInfo,0x8281090,GameInfo.PreBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PreBeginPlay.uc,HIGH
+C-A-TR-01-PR010,TR-01-PR010,,Engine.AGameInfo / Engine.AGameReplicationInfo,0x81f20a0,GameInfo.PreBeginPlay / ULevel::SpawnActor,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PreBeginPlay.uc,MEDIUM
+C-A-TR-01-PR011,TR-01-PR011,,Engine.AGameInfo / Engine.AActor,0x81f20a0,GameInfo.InitGame / Actor.PreBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/Actor/PreBeginPlay.uc,HIGH
+C-A-TR-01-PR012,TR-01-PR012,,Engine.AGameInfo,0x81e0720,UGameEngine::LoadMap / GameInfo.Login,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,MEDIUM
+C-A-TR-02-PC001,TR-02-PC001,,Engine.ULevel,0x81f2c20,ULevel::SpawnPlayActor,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-02-PC002,TR-02-PC002,,Engine.ULevel / Engine.AGameInfo,0x81f2c20,ULevel::SpawnPlayActor,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-02-PC003,TR-02-PC003,,Engine.ULevel / Engine.AGameInfo,0x81f3e90,ULevel::SpawnPlayActor,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-02-PC004,TR-02-PC004,,Engine.AGameInfo,0x81f3e90,GameInfo.Login,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-02-PC005,TR-02-PC005,,Engine.AGameInfo,N/A,GameInfo.Login,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-02-PC006,TR-02-PC006,,Engine.AGameInfo,N/A,GameInfo.Login,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-02-PC007,TR-02-PC007,,Engine.AGameInfo / Engine.AActor,0x8281090,GameInfo.Login / Actor.Spawn,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-02-PC008,TR-02-PC008,,Engine.ULevel / Engine.AController,0x81f20a0,ULevel::SpawnActor lifecycle dispatch,game/POSTAL 2/System/postal2-bin,MEDIUM
+C-A-TR-02-PC009,TR-02-PC009,,Engine.AGameInfo / Engine.APlayerController,N/A,GameInfo.Login,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-02-PC010,TR-02-PC010,,Engine.AGameInfo,N/A,GameInfo.Login,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-02-PC011,TR-02-PC011,,Engine.ULevel / Engine.APlayerController,0x819c2b0,ULevel::SpawnPlayActor,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-02-PC012,TR-02-PC012,,Engine.ULevel / Engine.AGameInfo,0x86372b0 (FName slot),ULevel::SpawnPlayActor,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-02-PC013,TR-02-PC013,,Engine.AGameInfo,0x86372b0 (FName slot),GameInfo.PostLogin,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PostLogin.uc,HIGH
+C-A-TR-02-PC014,TR-02-PC014,,Engine.AGameInfo,N/A,GameInfo.PostLogin,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PostLogin.uc,HIGH
+C-A-TR-02-PC015,TR-02-PC015,,Engine.AGameInfo,N/A,GameInfo.PostLogin,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PostLogin.uc,HIGH
+C-A-TR-03-LP001,TR-03-LP001,,Engine.ULevel / Engine.AGameInfo,0x81f9430,ULevel::NotifyReceivedText / AGameInfo::eventPreLogin,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-03-LP002,TR-03-LP002,,Engine.AGameInfo,0x81f9430,GameInfo.PreLogin,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PreLogin.uc,HIGH
+C-A-TR-03-LP003,TR-03-LP003,,Engine.ULevel,0x81f2c20,ULevel::SpawnPlayActor,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-03-LP004,TR-03-LP004,,Engine.ULevel,0x81e0380,ULevel::SpawnPlayActor,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-03-LP005,TR-03-LP005,,Engine.AGameInfo,0x81f3e90,AGameInfo::eventLogin,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-03-LP006,TR-03-LP006,,Engine.AGameInfo,N/A,GameInfo.Login,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-03-LP007,TR-03-LP007,,Engine.AGameInfo,N/A,GameInfo.Login,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-03-LP008,TR-03-LP008,,Engine.AGameInfo / Engine.AActor,0x8281090,GameInfo.Login / Actor.Spawn,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-03-LP009,TR-03-LP009,,Engine.AController / Engine.APlayerReplicationInfo,0x8281090,Controller.PostBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/Controller/PostBeginPlay.uc,HIGH
+C-A-TR-03-LP010,TR-03-LP010,,Engine.AController / Engine.APlayerReplicationInfo,N/A,Controller.InitPlayerReplicationInfo,decompiled_functions/postal2__Engine__892b95e71d76/Controller/InitPlayerReplicationInfo.uc,HIGH
+C-A-TR-03-LP011,TR-03-LP011,,Engine.AGameInfo / Engine.APlayerController,N/A,GameInfo.Login,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-03-LP012,TR-03-LP012,,Engine.AGameInfo,N/A,GameInfo.Login,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-03-LP013,TR-03-LP013,,Engine.ULevel / Engine.APlayerController,0x819c2b0,ULevel::SpawnPlayActor,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-03-LP014,TR-03-LP014,,Engine.ULevel / Engine.AGameInfo,0x86372b0 (FName slot),ULevel::SpawnPlayActor,game/POSTAL 2/System/postal2-bin,HIGH
+C-A-TR-03-LP015,TR-03-LP015,,Engine.AGameInfo,N/A,GameInfo.PostLogin,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PostLogin.uc,HIGH
+C-A-TR-03-LP016,TR-03-LP016,,Engine.AGameInfo,N/A,GameInfo.PostLogin,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PostLogin.uc,HIGH
+C-A-TR-03-LP017,TR-03-LP017,,Engine.AGameInfo,N/A,GameInfo.PostLogin,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PostLogin.uc,HIGH
+C-A-TR-03-LP018,TR-03-LP018,,Engine.AGameInfo / Engine.APlayerController,N/A,GameInfo.PostLogin,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PostLogin.uc,HIGH
+C-A-TR-04-GPA001,TR-04-GPA001,,Engine.AGameInfo / Engine.AGameReplicationInfo,0x8281090,GameInfo.PreBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PreBeginPlay.uc,HIGH
+C-A-TR-04-GPA002,TR-04-GPA002,,Engine.AGameInfo,N/A,GameInfo.PreBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PreBeginPlay.uc,HIGH
+C-A-TR-04-GPA003,TR-04-GPA003,,Engine.AGameInfo / Engine.APlayerController,N/A,GameInfo.Login,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-04-GPA004,TR-04-GPA004,,Engine.AController / Engine.APlayerReplicationInfo,0x8281090,Controller.PostBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/Controller/PostBeginPlay.uc,HIGH
+C-A-TR-04-GPA005,TR-04-GPA005,,Engine.AController,N/A,Controller.PostBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/Controller/PostBeginPlay.uc,HIGH
+C-A-TR-04-GPA006,TR-04-GPA006,,Engine.AController / Engine.APlayerReplicationInfo,N/A,Controller.InitPlayerReplicationInfo,decompiled_functions/postal2__Engine__892b95e71d76/Controller/InitPlayerReplicationInfo.uc,HIGH
+C-A-TR-04-GPA007,TR-04-GPA007,,Engine.APlayerReplicationInfo / Engine.AGameReplicationInfo,N/A,PlayerReplicationInfo.PostNetBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/PlayerReplicationInfo/PostNetBeginPlay.uc,HIGH
+C-A-TR-04-GPA008,TR-04-GPA008,,Engine.AGameReplicationInfo / Engine.APlayerReplicationInfo,N/A,GameReplicationInfo.PostNetBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/GameReplicationInfo/PostNetBeginPlay.uc,HIGH
+C-A-TR-04-GPA009,TR-04-GPA009,,Engine.AGameReplicationInfo,N/A,GameReplicationInfo.AddPRI,decompiled_functions/postal2__Engine__892b95e71d76/GameReplicationInfo/AddPRI.uc,HIGH
+C-A-TR-04-GPA010,TR-04-GPA010,,Engine.APlayerReplicationInfo / Engine.AGameReplicationInfo,N/A,PlayerReplicationInfo.Destroyed,decompiled_functions/postal2__Engine__892b95e71d76/PlayerReplicationInfo/Destroyed.uc,HIGH
+C-A-TR-04-GPA011,TR-04-GPA011,,Engine.AGameReplicationInfo,N/A,GameReplicationInfo.RemovePRI,decompiled_functions/postal2__Engine__892b95e71d76/GameReplicationInfo/RemovePRI.uc,HIGH
+C-A-TR-04-GPA012,TR-04-GPA012,,Engine.AController / Engine.APlayerReplicationInfo,N/A,Controller.PostBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/Controller/PostBeginPlay.uc,MEDIUM
+C-A-TR-04-GPA013,TR-04-GPA013,,Engine.APlayerReplicationInfo,N/A,PlayerReplicationInfo property set,database/postal2_reverse.sqlite3,HIGH
+C-A-TR-04-GPA014,TR-04-GPA014,,Engine.AGameReplicationInfo,N/A,GameReplicationInfo.AddPRI/RemovePRI,decompiled_functions/postal2__Engine__892b95e71d76/GameReplicationInfo/AddPRI.uc,MEDIUM
+C-A-TR-04-GPA015,TR-04-GPA015,,Engine.AGameReplicationInfo / Engine.APlayerReplicationInfo,N/A,PostNetBeginPlay registration paths,decompiled_functions/postal2__Engine__892b95e71d76/GameReplicationInfo/PostNetBeginPlay.uc,LOW
+C-A-TR-05-PC051,TR-05-PC051,,Engine.AController,N/A,Controller.PostBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/Controller/PostBeginPlay.uc,HIGH
+C-A-TR-05-PC052,TR-05-PC052,,Engine.AController / Engine.AActor,0x8281090,Controller.PostBeginPlay / Actor.Spawn,decompiled_functions/postal2__Engine__892b95e71d76/Controller/PostBeginPlay.uc,HIGH
+C-A-TR-05-PC053,TR-05-PC053,,Engine.AController,N/A,Controller.PostBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/Controller/PostBeginPlay.uc,HIGH
+C-A-TR-05-PC054,TR-05-PC054,,Engine.AController,N/A,Controller.InitPlayerReplicationInfo,decompiled_functions/postal2__Engine__892b95e71d76/Controller/InitPlayerReplicationInfo.uc,HIGH
+C-A-TR-05-PC055,TR-05-PC055,,Engine.ULevel / Engine.APlayerReplicationInfo,0x81f20a0,ULevel::SpawnActor lifecycle,game/POSTAL 2/System/postal2-bin,MEDIUM
+C-A-TR-05-PC056,TR-05-PC056,,Engine.APlayerReplicationInfo,N/A,PRI BeginPlay,UNRESOLVED,NONE
+C-A-TR-05-PC057,TR-05-PC057,,Engine.APlayerReplicationInfo,N/A,PRI PostBeginPlay,UNRESOLVED,NONE
+C-A-TR-05-PC058,TR-05-PC058,,Engine.APlayerReplicationInfo / Engine.AGameReplicationInfo,N/A,PlayerReplicationInfo.PostNetBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/PlayerReplicationInfo/PostNetBeginPlay.uc,HIGH
+C-A-TR-05-PC059,TR-05-PC059,,Engine.AGameReplicationInfo / Engine.APlayerReplicationInfo,N/A,GameReplicationInfo.PostNetBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/GameReplicationInfo/PostNetBeginPlay.uc,HIGH
+C-A-TR-05-PC060,TR-05-PC060,,Engine.APlayerReplicationInfo / Engine.AGameReplicationInfo,N/A,PlayerReplicationInfo.Destroyed,decompiled_functions/postal2__Engine__892b95e71d76/PlayerReplicationInfo/Destroyed.uc,HIGH
+C-A-TR-05-PC061,TR-05-PC061,,Engine.APlayerReplicationInfo,N/A,PlayerReplicationInfo property set,database/postal2_reverse.sqlite3,HIGH
+C-A-TR-05-PC062,TR-05-PC062,,Engine.AController / Engine.APlayerReplicationInfo,N/A,Controller.PostBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/Controller/PostBeginPlay.uc,MEDIUM
+C-A-TR-06-SX001,TR-06-SX001,,Engine.AGameInfo,N/A,GameInfo.PostLogin,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PostLogin.uc,HIGH
+C-A-TR-06-SX002,TR-06-SX002,,Engine.AGameInfo,N/A,GameInfo.StartMatch,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/StartMatch.uc,HIGH
+C-A-TR-06-SX003,TR-06-SX003,,Engine.AGameInfo,N/A,GameInfo.StartMatch,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/StartMatch.uc,HIGH
+C-A-TR-06-SX004,TR-06-SX004,,Engine.AGameInfo,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-06-SX005,TR-06-SX005,,Engine.AGameInfo,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-06-SX006,TR-06-SX006,,Engine.AGameInfo,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-06-SX007,TR-06-SX007,,Engine.AGameInfo,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-06-SX008,TR-06-SX008,,Engine.AGameInfo / Engine.Mutator,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-06-SX009,TR-06-SX009,,Engine.AGameInfo / Engine.AActor,0x8281090,GameInfo.RestartPlayer / Actor.Spawn,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-06-SX010,TR-06-SX010,,Engine.AGameInfo / Engine.AActor,0x8281090,GameInfo.RestartPlayer / GameInfo.GetDefaultPlayerClass,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-06-SX011,TR-06-SX011,,Engine.AGameInfo,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-06-SX012,TR-06-SX012,,Engine.AGameInfo / Engine.APawn,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-06-SX013,TR-06-SX013,,Engine.AGameInfo / Engine.APlayerController,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-06-SX014,TR-06-SX014,,Engine.AGameInfo / Engine.APawn / Engine.APlayerController,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-06-SX015,TR-06-SX015,,Engine.AGameInfo,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-06-SX016,TR-06-SX016,,Engine.AGameInfo,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-07-SX071,TR-07-SX071,,Engine.AGameInfo / Engine.APawn,0x8281090,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-07-SX072,TR-07-SX072,,Engine.AGameInfo / Engine.APawn,0x8281090,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-07-SX073,TR-07-SX073,,Engine.AGameInfo / Engine.APlayerController,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-07-SX074,TR-07-SX074,,Engine.AController / Engine.APawn,N/A,Controller.Possess,decompiled_functions/postal2__Engine__892b95e71d76/Controller/Possess.uc,HIGH
+C-A-TR-07-SX075,TR-07-SX075,,Engine.APawn,N/A,Pawn.PossessedBy,decompiled_functions/postal2__Engine__892b95e71d76/Pawn/PossessedBy.uc,HIGH
+C-A-TR-07-SX076,TR-07-SX076,,Engine.APawn / Engine.APlayerReplicationInfo,N/A,Pawn.PossessedBy,decompiled_functions/postal2__Engine__892b95e71d76/Pawn/PossessedBy.uc,HIGH
+C-A-TR-07-SX077,TR-07-SX077,,Engine.AController,N/A,Controller.Possess,decompiled_functions/postal2__Engine__892b95e71d76/Controller/Possess.uc,HIGH
+C-A-TR-07-SX078,TR-07-SX078,,Engine.AController / Engine.APlayerReplicationInfo,N/A,Controller.Possess,decompiled_functions/postal2__Engine__892b95e71d76/Controller/Possess.uc,HIGH
+C-A-TR-07-SX079,TR-07-SX079,,Engine.AController,N/A,Controller.Possess,decompiled_functions/postal2__Engine__892b95e71d76/Controller/Possess.uc,HIGH
+C-A-TR-07-SX080,TR-07-SX080,,Engine.APawn / Engine.APlayerController,N/A,Pawn.PossessedBy,decompiled_functions/postal2__Engine__892b95e71d76/Pawn/PossessedBy.uc,HIGH
+C-A-TR-07-SX081,TR-07-SX081,,Engine.APawn,N/A,Pawn.PossessedBy,decompiled_functions/postal2__Engine__892b95e71d76/Pawn/PossessedBy.uc,NONE
+C-A-TR-07-SX082,TR-07-SX082,,Engine.APawn,N/A,Pawn.PossessedBy,decompiled_functions/postal2__Engine__892b95e71d76/Pawn/PossessedBy.uc,HIGH
+C-A-TR-07-SX083,TR-07-SX083,,Engine.AController / Engine.APawn,N/A,Controller.Possess / Pawn.PossessedBy,decompiled_functions/postal2__Engine__892b95e71d76/Controller/Possess.uc,HIGH
+C-A-TR-07-SX084,TR-07-SX084,,Engine.AGameInfo / Engine.APawn,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-07-SX085,TR-07-SX085,,Engine.AGameInfo / Engine.APawn / Engine.APlayerController,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-08-IV001,TR-08-IV001,,Engine.AGameInfo,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-08-IV002,TR-08-IV002,,Engine.AGameInfo / Engine.Mutator,N/A,GameInfo.AddDefaultInventory,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddDefaultInventory.uc,HIGH
+C-A-TR-08-IV003,TR-08-IV003,,Engine.AGameInfo,N/A,GameInfo.AddDefaultInventory,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddDefaultInventory.uc,HIGH
+C-A-TR-08-IV004,TR-08-IV004,,Engine.AGameInfo / Engine.AActor,0x8281090,GameInfo.AddDefaultInventory / Actor.Spawn,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddDefaultInventory.uc,HIGH
+C-A-TR-08-IV005,TR-08-IV005,,Engine.AGameInfo / Engine.AWeapon,N/A,GameInfo.AddDefaultInventory,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddDefaultInventory.uc,HIGH
+C-A-TR-08-IV006,TR-08-IV006,,Engine.AGameInfo / Engine.AWeapon,N/A,GameInfo.AddDefaultInventory,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddDefaultInventory.uc,HIGH
+C-A-TR-08-IV007,TR-08-IV007,,Engine.AGameInfo / Engine.AWeapon,N/A,GameInfo.AddDefaultInventory,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddDefaultInventory.uc,HIGH
+C-A-TR-08-IV008,TR-08-IV008,,Engine.AGameInfo,N/A,GameInfo.AddDefaultInventory,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddDefaultInventory.uc,HIGH
+C-A-TR-08-IV009,TR-08-IV009,,Engine.AGameInfo / Engine.APawn,N/A,GameInfo.SetPlayerDefaults,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/SetPlayerDefaults.uc,HIGH
+C-A-TR-08-IV010,TR-08-IV010,,Engine.AGameInfo / Engine.Mutator,N/A,GameInfo.SetPlayerDefaults,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/SetPlayerDefaults.uc,HIGH
+C-A-TR-08-IV011,TR-08-IV011,,Engine.AGameInfo / Engine.APawn,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-08-IV012,TR-08-IV012,,Engine.AGameInfo / Engine.APlayerController,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-08-IV013,TR-08-IV013,,Engine.Mutator,N/A,Mutator.GetDefaultWeapon,decompiled_functions/postal2__Engine__892b95e71d76/Mutator/GetDefaultWeapon.uc,HIGH
+C-A-TR-08-IV014,TR-08-IV014,,Engine.Mutator,N/A,Mutator.ModifyPlayer,decompiled_functions/postal2__Engine__892b95e71d76/Mutator/ModifyPlayer.uc,HIGH
+C-A-TR-08-IV015,TR-08-IV015,,Engine.AGameInfo / Engine.Mutator,N/A,GameInfo.AddDefaultInventory,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddDefaultInventory.uc,HIGH
+C-A-TR-09-MI001,TR-09-MI001,,Engine.AGameInfo / Engine.Mutator,N/A,GameInfo.Login / Mutator.ModifyLogin,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-09-MI002,TR-09-MI002,,Engine.AGameInfo / Engine.Mutator,N/A,GameInfo.RestartPlayer / Mutator.PlayerChangedClass,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-09-MI003,TR-09-MI003,,Engine.AGameInfo / Engine.Mutator,N/A,GameInfo.AddDefaultInventory / Mutator.GetDefaultWeapon,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddDefaultInventory.uc,HIGH
+C-A-TR-09-MI004,TR-09-MI004,,Engine.AActor / Engine.Mutator,N/A,Actor.PreBeginPlay / Mutator.CheckRelevance,decompiled_functions/postal2__Engine__892b95e71d76/Actor/PreBeginPlay.uc,HIGH
+C-A-TR-09-MI005,TR-09-MI005,,Engine.Mutator,N/A,Mutator.IsRelevant / Mutator.CheckReplacement,decompiled_functions/postal2__Engine__892b95e71d76/Mutator/IsRelevant.uc,HIGH
+C-A-TR-09-MI006,TR-09-MI006,,Engine.AGameInfo / Engine.Mutator,N/A,GameInfo.SetPlayerDefaults / Mutator.ModifyPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/SetPlayerDefaults.uc,HIGH
+C-A-TR-09-MI007,TR-09-MI007,,Engine.Mutator,N/A,Mutator.PlayerChangedClass,decompiled_functions/postal2__Engine__892b95e71d76/Mutator/PlayerChangedClass.uc,HIGH
+C-A-TR-09-MI008,TR-09-MI008,,Engine.Mutator,N/A,Mutator.AddMutator,decompiled_functions/postal2__Engine__892b95e71d76/Mutator/AddMutator.uc,HIGH
+C-A-TR-09-MI009,TR-09-MI009,,Engine.Mutator,N/A,Mutator.Destroyed,decompiled_functions/postal2__Engine__892b95e71d76/Mutator/Destroyed.uc,HIGH
+C-A-TR-09-MI010,TR-09-MI010,,Engine.AGameInfo,N/A,GameInfo.InitGame / GameInfo.AddMutator,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddMutator.uc,HIGH
+C-A-TR-09-MI011,TR-09-MI011,,Engine.AActor,N/A,Actor.PreBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/Actor/PreBeginPlay.uc,HIGH
+C-A-TR-09-MI012,TR-09-MI012,,Engine.Mutator,N/A,Mutator.CheckRelevance / Mutator.AlwaysKeep,decompiled_functions/postal2__Engine__892b95e71d76/Mutator/CheckRelevance.uc,HIGH
+C-A-TR-09-MI013,TR-09-MI013,,Engine.Mutator,N/A,Mutator.CheckRelevance / Mutator.IsRelevant,decompiled_functions/postal2__Engine__892b95e71d76/Mutator/IsRelevant.uc,HIGH
+C-A-TR-09-MI014,TR-09-MI014,,Engine.Mutator,N/A,Mutator.CheckReplacement,decompiled_functions/postal2__Engine__892b95e71d76/Mutator/CheckReplacement.uc,HIGH
+C-A-TR-09-MI015,TR-09-MI015,,Engine.Mutator,N/A,Mutator.ModifyPlayer,decompiled_functions/postal2__Engine__892b95e71d76/Mutator/ModifyPlayer.uc,HIGH
+C-A-TR-10-SC001,TR-10-SC001,,Engine.AGameInfo / Engine.APlayerController / Engine.APawn,N/A,Lifecycle scenario branch set,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,MEDIUM
+C-A-TR-10-SC002,TR-10-SC002,,Engine.AGameInfo / Engine.APlayerController / Engine.APawn,N/A,Lifecycle scenario branch set,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,MEDIUM
+C-A-TR-10-SC003,TR-10-SC003,,Engine.AGameInfo,N/A,PostLogin.StartMatch branch,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PostLogin.uc,MEDIUM
+C-A-TR-10-SC004,TR-10-SC004,,Engine.AGameInfo,N/A,PostLogin.RestartPlayer branch,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PostLogin.uc,MEDIUM
+C-A-TR-10-SC005,TR-10-SC005,,Engine.AGameInfo / Engine.Mutator,N/A,RestartPlayer.PlayerChangedClass branch,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,MEDIUM
+C-A-TR-10-SC006,TR-10-SC006,,Engine.AGameInfo / Engine.APawn,N/A,RestartPlayer Pawn spawn branch,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,MEDIUM
+C-A-TR-10-SC007,TR-10-SC007,,Engine.AGameInfo / Engine.Mutator,N/A,AddDefaultInventory / SetPlayerDefaults,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddDefaultInventory.uc,MEDIUM
+C-A-TR-11-UQ-01,TR-11-UQ-01,,Engine.APlayerReplicationInfo / Engine.APlayerController,N/A,PlayerReplicationInfo property set,database/postal2_reverse.sqlite3,HIGH
+C-A-TR-11-UQ-02,TR-11-UQ-02,,Engine.APlayerReplicationInfo / Engine.AGameReplicationInfo,N/A,PlayerReplicationInfo.Destroyed,decompiled_functions/postal2__Engine__892b95e71d76/PlayerReplicationInfo/Destroyed.uc,HIGH
+C-A-TR-11-UQ-03,TR-11-UQ-03,,Engine.APlayerController / Engine.AController,N/A,PreBeginPlay coverage,decompiled_functions/postal2__Engine__892b95e71d76/Controller/PreBeginPlay.uc,NONE
+C-A-TR-11-UQ-04,TR-11-UQ-04,,Engine.AGameInfo / Engine.Mutator,N/A,SetPlayerDefaults / RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/SetPlayerDefaults.uc,HIGH
+C-A-TR-11-UQ-05,TR-11-UQ-05,,Engine.ULevel,0x81dae7f,Level.NetMode initialization,game/POSTAL 2/System/postal2-bin,NONE
+C-A-TR-11-UQ-06,TR-11-UQ-06,,Engine.AActor,N/A,bGameRelevant default,database/postal2_reverse.sqlite3,NONE
+C-A-TR-11-UQ-07,TR-11-UQ-07,,Engine.AActor / Engine.AGameInfo / Engine.Mutator,N/A,Actor.PreBeginPlay guard,decompiled_functions/postal2__Engine__892b95e71d76/Actor/PreBeginPlay.uc,NONE
+C-A-TR-11-UQ-08,TR-11-UQ-08,,Engine.AGameInfo / Engine.APlayerController,N/A,late-join coverage,UNRESOLVED,NONE
+C-A-TR-12-XS001,TR-12-XS001,,Engine.AGameInfo / Engine.AGameReplicationInfo,0x8281090,GameInfo.PreBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PreBeginPlay.uc,HIGH
+C-A-TR-12-XS002,TR-12-XS002,,Engine.AGameInfo,N/A,GameInfo.PreBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PreBeginPlay.uc,HIGH
+C-A-TR-12-XS003,TR-12-XS003,,Engine.AGameInfo / Engine.APlayerController,N/A,GameInfo.Login,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/Login.uc,HIGH
+C-A-TR-12-XS004,TR-12-XS004,,Engine.AController / Engine.APlayerReplicationInfo,0x8281090,Controller.PostBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/Controller/PostBeginPlay.uc,HIGH
+C-A-TR-12-XS005,TR-12-XS005,,Engine.AController,N/A,Controller.PostBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/Controller/PostBeginPlay.uc,HIGH
+C-A-TR-12-XS006,TR-12-XS006,,Engine.AController / Engine.APlayerReplicationInfo,N/A,Controller.InitPlayerReplicationInfo,decompiled_functions/postal2__Engine__892b95e71d76/Controller/InitPlayerReplicationInfo.uc,HIGH
+C-A-TR-12-XS007,TR-12-XS007,,Engine.APlayerReplicationInfo / Engine.AGameReplicationInfo,N/A,PlayerReplicationInfo.PostNetBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/PlayerReplicationInfo/PostNetBeginPlay.uc,HIGH
+C-A-TR-12-XS008,TR-12-XS008,,Engine.AGameReplicationInfo / Engine.APlayerReplicationInfo,N/A,GameReplicationInfo.PostNetBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/GameReplicationInfo/PostNetBeginPlay.uc,HIGH
+C-A-TR-12-XS009,TR-12-XS009,,Engine.APlayerReplicationInfo / Engine.AGameReplicationInfo,N/A,PlayerReplicationInfo.Destroyed,decompiled_functions/postal2__Engine__892b95e71d76/PlayerReplicationInfo/Destroyed.uc,HIGH
+C-A-TR-12-XS010,TR-12-XS010,,Engine.AGameInfo,N/A,GameInfo.PostLogin,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/PostLogin.uc,HIGH
+C-A-TR-12-XS011,TR-12-XS011,,Engine.AGameInfo,N/A,GameInfo.StartMatch,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/StartMatch.uc,HIGH
+C-A-TR-12-XS012,TR-12-XS012,,Engine.AGameInfo / Engine.APawn,0x8281090,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-12-XS013,TR-12-XS013,,Engine.AGameInfo / Engine.APlayerController,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-12-XS014,TR-12-XS014,,Engine.AController / Engine.APawn,N/A,Controller.Possess,decompiled_functions/postal2__Engine__892b95e71d76/Controller/Possess.uc,HIGH
+C-A-TR-12-XS015,TR-12-XS015,,Engine.APawn,N/A,Pawn.PossessedBy,decompiled_functions/postal2__Engine__892b95e71d76/Pawn/PossessedBy.uc,HIGH
+C-A-TR-12-XS016,TR-12-XS016,,Engine.APawn / Engine.APlayerReplicationInfo,N/A,Pawn.PossessedBy,decompiled_functions/postal2__Engine__892b95e71d76/Pawn/PossessedBy.uc,HIGH
+C-A-TR-12-XS017,TR-12-XS017,,Engine.AGameInfo,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-12-XS018,TR-12-XS018,,Engine.AGameInfo / Engine.Mutator,N/A,GameInfo.AddDefaultInventory,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/AddDefaultInventory.uc,HIGH
+C-A-TR-12-XS019,TR-12-XS019,,Engine.AGameInfo / Engine.Mutator,N/A,GameInfo.SetPlayerDefaults,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/SetPlayerDefaults.uc,HIGH
+C-A-TR-12-XS020,TR-12-XS020,,Engine.AGameInfo / Engine.Mutator,N/A,GameInfo.RestartPlayer,decompiled_functions/postal2__Engine__892b95e71d76/GameInfo/RestartPlayer.uc,HIGH
+C-A-TR-12-XS021,TR-12-XS021,,Engine.AActor / Engine.AGameInfo / Engine.Mutator,N/A,Actor.PreBeginPlay,decompiled_functions/postal2__Engine__892b95e71d76/Actor/PreBeginPlay.uc,HIGH
+C-B-T001,,T001,death,"Health<=0 branch -> Died(Killer,DamageType,HitLocation)",SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T002,,T002,pawn_destruction,"Health=0; Killer=EventInstigator.Controller; Died(Killer,Suicided,Location)",SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T003,,T003,death,"PreventDeath guard; Level.Game.Killed(Killer,Controller,self,DamageType); TriggerEvent; ForceDeathUpdate; gib/PlayDying",SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T004,,T004,pawn_destruction,Shadow cleanup; Controller.PawnDied(self); Role==Authority early return; Inventory chain Destroy(); super.Destroyed(),SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T005,,T005,death,SetAnim(Dying); bReplicateMovement=false; bTearOff=true; bPlayedDeath=true,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T006,,T006,death,"Controller.ClientDying(DamageType,HitLocation)",SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T007,,T007,pawn_destruction,Controller==none && Controller.bIsPlayer -> Destroyed(),SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T008,,T008,pawn_destruction,Actor.Destroyed simulated event (native Destroyed dispatch),INFERRED_DEPENDENCY,PARTIALLY_CONFIRMED,N/A
+C-B-T009,,T009,death,Deaths++ via Killed.PlayerReplicationInfo; BroadcastDeathMessage; KillEvent; ScoreKill; DiscardInventory; NotifyKilled,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T010,,T010,death,GameRulesModifiers==none -> false; else GameRulesModifiers.PreventDeath,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T011,,T011,respawn,NM_Standalone -> false; else Other.RespawnTime==0,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T012,,T012,respawn,FindPlayerStart; Spawn Pawn (PreviousPawnClass / PawnClass / DefaultPlayerClass); Possess; AddDefaultInventory; PlayTeleportEffect; ClientSetRotation,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T013,,T013,respawn,NM_Client guard return; else Level.Game.RestartPlayer(self),SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T014,,T014,pawn_destruction,Pawn!=P return; Pawn==none -> UnPossessed; Pawn=none; bIsPlayer && GameEnded -> Dead state; else Destroyed(),SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T015,,T015,respawn,loop controllers: CanRestartPlayer -> RestartPlayer + SendStartMessage; NM_Standalone -> RestartPlayer else state Dead; bWaitingToStartMatch=false; bMatchHasBegun=true,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T016,,T016,save,"GetAnimParams(0,SaveAnim,SaveFrame,SaveRate); clamp SaveFrame to [0,1]",SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T017,,T017,save,empty return,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T018,,T018,load,empty return,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T019,,T019,load,"SaveAnim != None -> PlayAnimAt(SaveAnim,SaveRate,,,SaveFrame)",SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T020,,T020,save,SaveSlot 0->TryAutoSave; 1->TryQuickSave; else TryCheckpointSave on P2GameInfoSingle(Level.Game),SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T021,,T021,load,super PostLoadGame; SetClothes(CurrentClothes); bBehindView=ThirdPersonView; weapon/inventory selector RefreshSelector,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T022,,T022,load,bFirstLevelOfDay && bLoadedSavedGame -> weapon switch + Health=HealthMax; else restore LastSelectedInventoryGroup/Offset; cheats restored; bPlayerStarting=false,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T023,,T023,day_transition,P2GameInfoSingle(C.Level.Game).IncrementDay(),SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T024,,T024,day_transition,GameState.CurrentDay; GameState.ErrandsCompletedToday; GameState.Day; GameState.NextDay,PROPERTY_DECLARATION,CONFIRMED,N/A
+C-B-T025,,T025,day_transition,return CurrentDay >= 5,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T026,,T026,day_transition,IsWeekend? Day=1 : Day=CurrentDay; MaterialTrigger.SetCurrentMaterialSwitch,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T027,,T027,day_transition,CurrentDay==4 && ErrandsCompletedToday >= Days[CurrentDay].NumActiveErrands(),SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T028,,T028,level_travel,EndLogging(mapchange); foreach PlayerController -> ClientTravel(URL); Level.NextURL; NM_Dedicated/Listen -> NextSwitchCountdown=0,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T029,,T029,level_travel,empty return,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T030,,T030,level_travel,empty return,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T031,,T031,level_travel,super PostTravel; nightmare+veteran RadarInv amount 2000; bFirstLevelOfDay -> Activate,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T032,,T032,level_travel,TheyHateMeMode Days[1]=DayBase37; RadarInv create/amount; veteran Chompy cleanup; CheckDudeHeadskin,SCRIPT_DIRECT,CONFIRMED,N/A
+C-B-T033,,T033,cross_reference,"Level.Game.Killed(Killer,Controller,self,DamageType) call site",CALLSITE_DIRECT,CONFIRMED,N/A
+C-B-T034,,T034,cross_reference,Controller.PawnDied(self) call site,CALLSITE_DIRECT,CONFIRMED,N/A
+C-B-T035,,T035,cross_reference,Level.Game.RestartPlayer(self) call site,CALLSITE_DIRECT,CONFIRMED,N/A
+C-B-T036,,T036,cross_reference,P2GameInfoSingle(Level.Game).TryAutoSave/QuickSave/CheckpointSave call sites,CALLSITE_DIRECT,CONFIRMED,N/A
+C-B-T037,,T037,state_transition,bWaitingToStartMatch=false; bMatchHasBegun=true,STATE_TRANSITION_DIRECT,CONFIRMED,N/A
+C-B-T038,,T038,state_transition,bPlayedDeath=true,STATE_TRANSITION_DIRECT,CONFIRMED,N/A
+C-B-T039,,T039,player_state,Pawn.Health; Pawn.bPlayedDeath; Pawn.Controller; Pawn.PlayerReplicationInfo,PROPERTY_DECLARATION,CONFIRMED,N/A
+C-B-T040,,T040,player_state,PlayerReplicationInfo.Deaths; .Kills; .NumLives; .bOutOfLives,PROPERTY_DECLARATION,CONFIRMED,N/A
+C-B-T041,,T041,player_state,GameInfo.bGameEnded; bWaitingToStartMatch; bRestartLevel; GameReplicationInfo; GameReplicationInfo.bMatchHasBegun; .PRIArray,PROPERTY_DECLARATION,CONFIRMED,N/A
+C-B-T042,,T042,player_state,PlayerController.GameReplicationInfo; Actor.SaveAnim; SaveFrame; SaveRate,PROPERTY_DECLARATION,CONFIRMED,N/A
+C-B-T043,,T043,unresolved,Native Destroyed dispatch timing; Actor.Destroyed native call,UNRESOLVED,UNRESOLVED,N/A
+C-B-T044,,T044,unresolved,P2GameInfoSingle.TryAutoSave / TryQuickSave / TryCheckpointSave / IncrementDay bodies; save file format,UNRESOLVED,UNRESOLVED,N/A
+C-B-T045,,T045,unresolved,Runtime ordering: death -> respawn -> save -> day transition across sessions,UNRESOLVED,UNRESOLVED,N/A
+C-B-T046,,T046,unresolved,TheGameState (AWGameState) properties not fully confirmed for bChangeDayPostTravel/bFirstLevelOfDay writes,UNRESOLVED,UNRESOLVED,N/A

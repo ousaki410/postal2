@@ -1,0 +1,13 @@
+# Stage 0D-2A — Batch 01 Final Statistical Reconciliation Manifest
+# SHA-256 hashes of deliverables 57-62 (deliverable 63 is self-referential)
+# Verify with: sha256sum -c 63_batch01_final_statistical_reconciliation_manifest.sha256
+
+8a732c415debb1a4ed24fdc160a91f0becfc75d823e80573fd20b8fa64596989  57_batch01_struct_record_reconciliation.csv
+1296a85dde1fabe2d7c13d10f000e8260fdbd4a8d475e232bad47f74bb52f137  58_batch01_db_property_identity_reconciliation.csv
+00bf9f7d09bba02837b15c31ee6bd2b95de472a1c344eaf5346336e5ab26fa0a  59_batch01_class_metric_reconciliation.csv
+62462f9087f910bfdd38fab4db6d92b502073dcc180880a8c5a4802618552fd1  60_batch01_primary_attribution_identity_totals.csv
+99b120b03d4963b14f0116ada2eff0da9725f963eadfc557362d4a656eca06b7  61_batch01_final_statistical_reconciliation_report.md
+ef3dafe7bb3f5ce7a2ff8250edf78fd59f66173fe5d789c74b0c87c90907ac29  62_batch01_final_statistical_reconciliation_validation.csv
+
+# Note: deliverable 63 (this manifest) cannot contain its own hash.
+# It is verified by recomputing hashes of 57-62 against the values above.

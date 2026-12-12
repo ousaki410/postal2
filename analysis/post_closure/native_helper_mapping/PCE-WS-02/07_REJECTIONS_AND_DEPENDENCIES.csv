@@ -1,0 +1,19 @@
+row_id,row_type,claim_or_candidate,reason,evidence_ref,disposition
+REJ-01,REJECTION,Suffix-only identity for __NFUN_* tokens outside the 14-token family,The numeric suffix equals the native index only where a native(N) declaration and a GNatives registration both agree; no global decompiler rule is established.,03; 05; CW-12,REJECTED
+REJ-02,REJECTION,Merge 114/119/154/155 by numeric similarity,Each operator has a distinct declaration and registration; 155 is outside the target token union and was not mapped.,03; 05,REJECTED
+REJ-03,REJECTION,__NFUN_132__ is equality or boolean AND,132 registers UObject::execOrOr_BoolBool (||).,03 REG-007; 05 HELP-007,REJECTED
+REJ-04,REJECTION,__NFUN_150__ is > or <=,150 registers UObject::execLess_IntInt (<).,03 REG-008; 05 HELP-008,REJECTED
+REJ-05,REJECTION,__NFUN_279__ is spawn or a generic helper,279 registers AActor::execDestroy.,03 REG-011; 05 HELP-011,REJECTED
+REJ-06,REJECTION,AActor::Destroy performs a Touching-reference cleanup loop,The decoded loop walks Projectors at AActor+0x13c/+0x140; no +0xbc (Touching) access occurs in the body.,CW-04; CW-05,REJECTED
+REJ-07,REJECTION,0x0818c3bb is a second cleanup loop,0x0818c3bb is a GMalloc vtable+8 free of [Actor+0xd4]; it is not a loop.,CW-05,REJECTED
+REJ-08,REJECTION,LoadMap guard [ebp-0x48bc] is definitively bLoadedSavedGame or MapParent,The DWARF location aliases both names at fbreg -18628; only the stack-slot semantics are provable.,CW-10; CW-11,REJECTED
+REJ-09,REJECTION,Native inventory transfer is established by PostTravel script carriers,PostTravel script occurrences are adjacent context only; the native transfer path was not traced.,CW-07..CW-09; 06 GUR-061,REJECTED
+REJ-10,REJECTION,"Static mapping establishes runtime order, branch reachability or load success",No runtime or .usa evidence was used or authorized.,Scope; CW-06; CW-10,REJECTED
+REJ-11,REJECTION,"Fresh UELib extraction, full CFG rebuild or whole-ELF disassembly dump is authorized",The workstream is bounded to existing decompiled sources and targeted ELF windows.,Scope; CW-12,REJECTED
+REJ-12,REJECTION,"Any Phase 3, WP01-WP04, 89-entry register, PCE-01 or PCE-WS-01 record may be edited",All such records are protected; PCE-WS-02 is evidence-only.,08; 09,REJECTED
+DEP-01,DEPENDENCY,Token identity,Requires agreement between the v5100 native(N) declaration and the GNatives index registration pointing to the same exec function.,03; 05,ACCEPTED_DEPENDENCY
+DEP-02,DEPENDENCY,GUR-029/GUR-057 predicate,"Depends on 114, 129, 130 and 132 plus the left-associative nesting of the two 132 calls.",HELP-001; HELP-005; HELP-006; HELP-007; CW-06,ACCEPTED_DEPENDENCY
+DEP-03,DEPENDENCY,GUR-019 controller sequence,Depends on 530 registration plus 150/279 context for the authority guard and PRI destruction.,HELP-008; HELP-011; HELP-014; CW-01; CW-02,ACCEPTED_DEPENDENCY
+DEP-04,DEPENDENCY,GUR-061/GUR-062 pending-level and LoadMap boundary,Both depend on the same LoadMap/pending-level native path; neither closes the other.,CW-07..CW-11,ACCEPTED_DEPENDENCY
+DEP-05,DEPENDENCY,GUR-066/GUR-086 family scope,Both depend on the same bounded 14-token family; no inference to the remaining token space is permitted.,05; 03; CW-12,ACCEPTED_DEPENDENCY
+DEP-06,DEPENDENCY,Phase impact,Any status or register change requires separate closure-review authorization; this workstream supplies evidence only.,08,ACCEPTED_DEPENDENCY

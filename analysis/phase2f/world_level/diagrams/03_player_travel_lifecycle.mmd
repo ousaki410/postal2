@@ -1,0 +1,17 @@
+stateDiagram-v2
+  [*] --> InLevel
+  InLevel: playing in current level
+  PadTouched: Telepad.Touch: bEnabled, bCanTeleport, PreTeleport
+  Validated: URL has / or #, ROLE_Authority, human controlled
+  InventorySaved: SaveNearbyPawns + SaveAnimalFriends + Linkpad chain
+  LevelChange: SendPlayerLevelTransition -> SendPlayerTo -> SendPlayerEx
+  ArrivalInit: PostTravel -> PostLevelChange -> RestoreAllTeleportedPawns
+  InLevelNew: playing in destination level
+  InLevel --> PadTouched
+  PadTouched --> Validated
+  Validated --> InventorySaved
+  InventorySaved --> LevelChange
+  LevelChange --> ArrivalInit
+  ArrivalInit --> InLevelNew
+  Validated --> InLevel: rejected (not authority / not player)
+  InLevelNew --> [*]

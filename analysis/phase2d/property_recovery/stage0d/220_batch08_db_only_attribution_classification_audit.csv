@@ -1,0 +1,40 @@
+class_id,class_name,property_name,db_class_parent,primary_attribution,evidence_notes
+1319,Ladder,MyLadder,SmallNavigationPoint,SOURCE_TREE_ALTERNATIVE_CONFIRMED,var LadderVolume MyLadder declared at class level in Kizoky tree (ref/v1407-kizoky/Engine/Classes/Ladder.uc:13)
+1321,MatObject,CamOrientation,Object,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/MatObject.uc); not a class-level var in alternate tree
+1321,MatObject,EaseIntime,Object,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/MatObject.uc); not a class-level var in alternate tree
+1321,MatObject,LookAt,Object,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/MatObject.uc); not a class-level var in alternate tree
+1321,MatObject,LookAtTag,Object,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/MatObject.uc); not a class-level var in alternate tree
+1321,MatObject,MA,Object,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/MatObject.uc); not a class-level var in alternate tree
+1321,MatObject,StartingRotation,Object,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/MatObject.uc); not a class-level var in alternate tree
+1321,MatObject,bReversePitch,Object,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/MatObject.uc); not a class-level var in alternate tree
+1321,MatObject,bReverseRoll,Object,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/MatObject.uc); not a class-level var in alternate tree
+1321,MatObject,bReverseYaw,Object,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/MatObject.uc); not a class-level var in alternate tree
+1329,SceneManager,EaseIntime,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,LookAt,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,LookAtTag,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,MA,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,StartingRotation,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,_acceleration,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Interpolator (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,_remainingTime,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Interpolator (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,_speed,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Interpolator (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,_totalTime,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Interpolator (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,_value,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Interpolator (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,bDone,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Interpolator (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,bReversePitch,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,bReverseRoll,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1329,SceneManager,bReverseYaw,Info,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct Orientation (ref/v1407-kizoky/Engine/Classes/SceneManager.uc); not a class-level var in alternate tree
+1331,Door,DoorTag,NavigationPoint,SOURCE_TREE_ALTERNATIVE_CONFIRMED,var() name DoorTag declared at class level in Kizoky tree (ref/v1407-kizoky/Engine/Classes/Door.uc:13)
+1344,LiftCenter,LiftTag,NavigationPoint,SOURCE_TREE_ALTERNATIVE_CONFIRMED,var() name LiftTag declared at class level in Kizoky tree (ref/v1407-kizoky/Engine/Classes/LiftCenter.uc:10)
+1351,KConstraint,KConstraintData,KActor,COMPILER_OR_NATIVE_METADATA_CONFIRMED,var transient const int KConstraintData declared in KConstraint.uc (ref/v1407-stp/Engine/Classes/KConstraint.uc:22) - C++ Karma physics engine metadata pointer
+1357,PlayerStart,TeamNumber,SmallNavigationPoint,SOURCE_TREE_ALTERNATIVE_CONFIRMED,var() byte TeamNumber declared at class level in Kizoky tree (ref/v1407-kizoky/Engine/Classes/PlayerStart.uc:13)
+1363,LiftExit,LiftTag,NavigationPoint,SOURCE_TREE_ALTERNATIVE_CONFIRMED,var() name LiftTag declared at class level in Kizoky tree (ref/v1407-kizoky/Engine/Classes/LiftExit.uc:10)
+1368,MaterialTrigger,MaterialsToTrigger,Triggers,SOURCE_TREE_ALTERNATIVE_CONFIRMED,var() array<Material> MaterialsToTrigger declared at class level in Kizoky tree (ref/v1407-kizoky/Engine/Classes/MaterialTrigger.uc:5)
+1370,Ammo,AmmoAmount,Pickup,SOURCE_TREE_ALTERNATIVE_CONFIRMED,var() int AmmoAmount declared at class level in Kizoky tree (ref/v1407-kizoky/Engine/Classes/Ammo.uc:10)
+1371,Emitter,Emitters,Actor,SOURCE_TREE_ALTERNATIVE_CONFIRMED,var() export editinline array<ParticleEmitter> Emitters declared at class level in Kizoky tree (ref/v1407-kizoky/Engine/Classes/Emitter.uc:11)
+1377,SubtitleManager,Actor,Actor,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct PendingSound (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc:55); not a class-level var
+1377,SubtitleManager,Aindex,Actor,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct PendingSound (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc:58); not a class-level var
+1377,SubtitleManager,Sound,Actor,UNRESOLVED_INHERITANCE_HYPOTHESIS,"Struct member in struct SoundFilter / PendingSound (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc:45,54); not a class-level var"
+1377,SubtitleManager,Text,Actor,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct SubT (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc:11); not a class-level var
+1377,SubtitleManager,Time,Actor,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct DispT (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc:16); not a class-level var
+1377,SubtitleManager,index,Actor,UNRESOLVED_INHERITANCE_HYPOTHESIS,Struct member in struct PendingSound (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc:57); not a class-level var
+1377,SubtitleManager,time,Actor,UNRESOLVED_INHERITANCE_HYPOTHESIS,"Struct member in struct SoundFilter / PendingSound (ref/v1407-kizoky/Engine/Classes/SubtitleManager.uc:46,56); not a class-level var"

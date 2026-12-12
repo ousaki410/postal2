@@ -1,0 +1,106 @@
+class_id,class_name,package,kind,parent_class,parent_source,inheritance_chain,function_count,property_count,reaches_player_travel,confidence
+1411,AIMarker,Engine,NAVIGATION,SmallNavigationPoint,DB,AIMarker < SmallNavigationPoint < NavigationPoint < Actor < Object,0,1,NO,CONFIRMED
+1339,AIScript,Engine,MARKER,Keypoint,DB,AIScript < Keypoint < Actor < Object,3,4,NO,CONFIRMED
+1478,AmbientSound,Engine,MARKER,Keypoint,DB,AmbientSound < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+2232,AnimalAttackMarker,MoreGame,MARKER,TimedMarker,DB,AnimalAttackMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+2505,ArcadePointPlus,PostalArcade,MARKER,Keypoint,DB,ArcadePointPlus < Keypoint < Actor < Object,5,13,YES,CONFIRMED
+2245,AssaultPath,MultiBase,NAVIGATION,NavigationPoint,DB,AssaultPath < NavigationPoint < Actor < Object,3,8,NO,CONFIRMED
+2222,AuthorityOrderMarker,MoreGame,MARKER,TimedMarker,DB,AuthorityOrderMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1476,AutoDoor,Engine,NAVIGATION,Door,DB,AutoDoor < Door < NavigationPoint < Actor < Object,0,0,NO,CONFIRMED
+1475,AutoLadder,Engine,NAVIGATION,Ladder,DB,AutoLadder < Ladder < SmallNavigationPoint < NavigationPoint < Actor < Object,0,0,NO,CONFIRMED
+981,AWElephantShake,AWPawns,MARKER,Keypoint,DB,AWElephantShake < Keypoint < Actor < Object,2,3,NO,CONFIRMED
+2231,BadGuyYellMarker,MoreGame,MARKER,AuthorityOrderMarker,DB,BadGuyYellMarker < AuthorityOrderMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+7,BlipMarker,Postal2Game,MARKER,TimedMarker,DECLARATION,BlipMarker < TimedMarker < Keypoint < Actor < Object,4,3,NO,CONFIRMED
+2346,BlueFlagBase,MultiGame,NAVIGATION,xCTFBase,DB,BlueFlagBase < xCTFBase < CTFBase < GameObjective < NavigationPoint < Actor < Object,0,0,NO,CONFIRMED
+979,BossEarlyCheck,AWPawns,MARKER,Keypoint,DB,BossEarlyCheck < Keypoint < Actor < Object,1,0,NO,CONFIRMED
+22,BulletHitMarker,Postal2Game,MARKER,TimedMarker,DECLARATION,BulletHitMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+759,BuyerStandPoint,AIPack,MARKER,StandHerePoint,DB,BuyerStandPoint < StandHerePoint < Keypoint < Actor < Object,2,1,NO,CONFIRMED
+2230,CameraSpot,MoreGame,MARKER,Keypoint,DB,CameraSpot < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+745,CashRegPoint,AIPack,MARKER,OperateMePoint,DB,CashRegPoint < OperateMePoint < Keypoint < Actor < Object,8,14,NO,CONFIRMED
+2229,CatnipMarker,MoreGame,MARKER,DesiredThingMarker,DB,CatnipMarker < DesiredThingMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+2193,checkpoint,MoreGame,MARKER,Keypoint,DB,checkpoint < Keypoint < Actor < Object,1,0,NO,CONFIRMED
+1471,ClipMarker,Engine,MARKER,Keypoint,DB,ClipMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+2272,CTFBase,MultiBase,NAVIGATION,GameObjective,DB,CTFBase < GameObjective < NavigationPoint < Actor < Object,1,2,NO,CONFIRMED
+1346,CubemapMaker,Engine,MARKER,Keypoint,DB,CubemapMaker < Keypoint < Actor < Object,2,3,NO,CONFIRMED
+32,DeadBodyMarker,Postal2Game,MARKER,BlipMarker,DECLARATION,DeadBodyMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,2,0,NO,CONFIRMED
+33,DeadCatHitGuyMarker,Postal2Game,MARKER,TimedMarker,DECLARATION,DeadCatHitGuyMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+34,DeadDudeMarker,Postal2Game,MARKER,DeadBodyMarker,DECLARATION,DeadDudeMarker < DeadBodyMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+35,DeadHeadMarker,Postal2Game,MARKER,DeadBodyMarker,DECLARATION,DeadHeadMarker < DeadBodyMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,2,0,NO,CONFIRMED
+1430,DecorationList,Engine,MARKER,Keypoint,DB,DecorationList < Keypoint < Actor < Object,0,8,NO,CONFIRMED
+36,DesiredThingMarker,Postal2Game,MARKER,BlipMarker,DECLARATION,DesiredThingMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,0,1,NO,CONFIRMED
+37,DonutMarker,Postal2Game,MARKER,DesiredThingMarker,DECLARATION,DonutMarker < DesiredThingMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1331,Door,Engine,NAVIGATION,NavigationPoint,DB,Door < NavigationPoint < Actor < Object,6,8,NO,CONFIRMED
+39,DoorBufferPoint,Postal2Game,MARKER,Keypoint,DECLARATION,DoorBufferPoint < Keypoint < Actor < Object,9,5,NO,CONFIRMED
+944,DoorDestroyedMarker,AWPStuffToo,MARKER,PawnBeatenMarker,DB,DoorDestroyedMarker < PawnBeatenMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1897,DudeCowHunting,GameTypes,MARKER,DudeTalkMarker,DB,DudeCowHunting < DudeTalkMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1896,DudeHungry,GameTypes,MARKER,DudeTalkMarker,DB,DudeHungry < DudeTalkMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1858,DudeTalkMarker,GameTypes,MARKER,Keypoint,DB,DudeTalkMarker < Keypoint < Actor < Object,1,6,NO,CONFIRMED
+1059,EmitterTalkMP,BaseFX,MARKER,Keypoint,DB,EmitterTalkMP < Keypoint < Actor < Object,1,1,NO,CONFIRMED
+44,ExplosionMarker,Postal2Game,MARKER,TimedMarker,DECLARATION,ExplosionMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1060,FireEmitterTalk,BaseFX,MARKER,EmitterTalkMP,DB,FireEmitterTalk < EmitterTalkMP < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1604,FPSScriptedSequence,FPSGame,MARKER,ScriptedSequence,DB,FPSScriptedSequence < ScriptedSequence < AIScript < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+47,FunnyThingMarker,Postal2Game,MARKER,TimedMarker,DECLARATION,FunnyThingMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+2236,GameObjective,MultiBase,NAVIGATION,NavigationPoint,DB,GameObjective < NavigationPoint < Actor < Object,13,19,NO,CONFIRMED
+49,GrossThingMarker,Postal2Game,MARKER,TimedMarker,DECLARATION,GrossThingMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+50,GunfireMarker,Postal2Game,MARKER,TimedMarker,DECLARATION,GunfireMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+51,HeadExplodeMarker,Postal2Game,MARKER,TimedMarker,DECLARATION,HeadExplodeMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+2263,HoldSpot,MultiBase,MARKER,MpScriptedSequence,DB,HoldSpot < MpScriptedSequence < ScriptedSequence < AIScript < Keypoint < Actor < Object,1,0,NO,CONFIRMED
+1575,HomeNode,FPSGame,NAVIGATION,PathNode,DB,HomeNode < PathNode < NavigationPoint < Actor < Object,1,0,NO,CONFIRMED
+53,InterestPoint,Postal2Game,INTEREST,Keypoint,DECLARATION,InterestPoint < Keypoint < Actor < Object,21,6,NO,CONFIRMED
+1412,InterpolationPoint,Engine,MARKER,Keypoint,DB,InterpolationPoint < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1379,InventorySpot,Engine,NAVIGATION,SmallNavigationPoint,DB,InventorySpot < SmallNavigationPoint < NavigationPoint < Actor < Object,1,1,NO,CONFIRMED
+1334,JumpDest,Engine,NAVIGATION,NavigationPoint,DB,JumpDest < NavigationPoint < Actor < Object,3,3,NO,CONFIRMED
+1347,JumpPad,Engine,NAVIGATION,NavigationPoint,DB,JumpPad < NavigationPoint < Actor < Object,2,3,NO,CONFIRMED
+309,JumpSpot,PLBase,NAVIGATION,JumpDest,DB,JumpSpot < JumpDest < NavigationPoint < Actor < Object,0,0,NO,CONFIRMED
+1323,Keypoint,Engine,MARKER,Actor,DB,Keypoint < Actor < Object,0,0,NO,CONFIRMED
+55,KickHitNothingMarker,Postal2Game,MARKER,MeleeHitNothingMarker,DECLARATION,KickHitNothingMarker < MeleeHitNothingMarker < PawnBeatenMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1319,Ladder,Engine,NAVIGATION,SmallNavigationPoint,DB,Ladder < SmallNavigationPoint < NavigationPoint < Actor < Object,1,2,NO,CONFIRMED
+1462,LevelLoadingView,Engine,NAVIGATION,SmallNavigationPoint,DB,LevelLoadingView < SmallNavigationPoint < NavigationPoint < Actor < Object,0,0,NO,CONFIRMED
+1344,LiftCenter,Engine,NAVIGATION,NavigationPoint,DB,LiftCenter < NavigationPoint < Actor < Object,4,6,NO,CONFIRMED
+1363,LiftExit,Engine,NAVIGATION,NavigationPoint,DB,LiftExit < NavigationPoint < Actor < Object,1,4,NO,CONFIRMED
+57,Linkpad,Postal2Game,NAVIGATION,Telepad,DECLARATION,Linkpad < Telepad < Teleporter < SmallNavigationPoint < NavigationPoint < Actor < Object,2,0,NO,CONFIRMED
+1459,LookTarget,Engine,MARKER,Keypoint,DB,LookTarget < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1558,LoopPoint,FPSGame,MARKER,Keypoint,DB,LoopPoint < Keypoint < Actor < Object,2,1,NO,CONFIRMED
+60,MapPoint,Postal2Game,MARKER,Keypoint,DECLARATION,MapPoint < Keypoint < Actor < Object,0,2,NO,CONFIRMED
+1392,MapPreviewPoint,Engine,NAVIGATION,PlayerStart,DB,MapPreviewPoint < PlayerStart < SmallNavigationPoint < NavigationPoint < Actor < Object,0,0,NO,CONFIRMED
+63,MeleeHitNothingMarker,Postal2Game,MARKER,PawnBeatenMarker,DECLARATION,MeleeHitNothingMarker < PawnBeatenMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+64,MoneyMarker,Postal2Game,MARKER,DesiredThingMarker,DECLARATION,MoneyMarker < DesiredThingMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+551,MonsterBitchEarlyCheck,PLPawns,MARKER,BossEarlyCheck,DB,MonsterBitchEarlyCheck < BossEarlyCheck < Keypoint < Actor < Object,2,0,NO,CONFIRMED
+2244,MpScriptedSequence,MultiBase,MARKER,ScriptedSequence,DB,MpScriptedSequence < ScriptedSequence < AIScript < Keypoint < Actor < Object,4,15,NO,CONFIRMED
+1296,NavigationPoint,Engine,NAVIGATION,Actor,DB,NavigationPoint < Actor < Object,6,28,NO,CONFIRMED
+744,OperateMePoint,AIPack,MARKER,Keypoint,DB,OperateMePoint < Keypoint < Actor < Object,2,4,NO,CONFIRMED
+67,OtherFoodMarker,Postal2Game,MARKER,DesiredThingMarker,DECLARATION,OtherFoodMarker < DesiredThingMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+84,P2HintPoint,Postal2Game,NAVIGATION,NavigationPoint,DECLARATION,P2HintPoint < NavigationPoint < Actor < Object,0,0,NO,CONFIRMED
+94,P2ScriptedSequence,Postal2Game,MARKER,FPSScriptedSequence,DECLARATION,P2ScriptedSequence < FPSScriptedSequence < ScriptedSequence < AIScript < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+104,PanicMarker,Postal2Game,MARKER,TimedMarker,DECLARATION,PanicMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+105,ParadeMarker,Postal2Game,MARKER,BlipMarker,DECLARATION,ParadeMarker < BlipMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1413,PathNode,Engine,NAVIGATION,NavigationPoint,DB,PathNode < NavigationPoint < Actor < Object,1,1,NO,CONFIRMED
+106,PawnBeatenMarker,Postal2Game,MARKER,TimedMarker,DECLARATION,PawnBeatenMarker < TimedMarker < Keypoint < Actor < Object,2,0,NO,CONFIRMED
+432,PawnDildoedMarker,PLInventory,MARKER,TimedMarker,DB,PawnDildoedMarker < TimedMarker < Keypoint < Actor < Object,2,0,NO,CONFIRMED
+107,PawnShotMarker,Postal2Game,MARKER,TimedMarker,DECLARATION,PawnShotMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1357,PlayerStart,Engine,NAVIGATION,SmallNavigationPoint,DB,PlayerStart < SmallNavigationPoint < NavigationPoint < Actor < Object,0,6,NO,CONFIRMED
+1453,PolyMarker,Engine,MARKER,Keypoint,DB,PolyMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+2461,PotOfGoldNode,Postal2Holidays,NAVIGATION,PathNode,DB,PotOfGoldNode < PathNode < NavigationPoint < Actor < Object,1,1,NO,CONFIRMED
+846,ProjectileAlert,AWInventory,MARKER,Keypoint,DB,ProjectileAlert < Keypoint < Actor < Object,1,0,NO,CONFIRMED
+116,PropBreakMarker,Postal2Game,MARKER,TimedMarker,DECLARATION,PropBreakMarker < TimedMarker < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+118,QPathPoint,Postal2Game,MARKER,Keypoint,DECLARATION,QPathPoint < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+119,QPoint,Postal2Game,INTEREST,InterestPoint,DECLARATION,QPoint < InterestPoint < Keypoint < Actor < Object,21,10,NO,CONFIRMED
+742,QStartPoint,AIPack,INTEREST,QPoint,DB,QStartPoint < QPoint < InterestPoint < Keypoint < Actor < Object,19,3,NO,CONFIRMED
+1354,ReachSpec,Engine,NAVIGATION,Object,DB,ReachSpec < Object,0,9,NO,CONFIRMED
+2318,RedFlagBase,MultiGame,NAVIGATION,xCTFBase,DB,RedFlagBase < xCTFBase < CTFBase < GameObjective < NavigationPoint < Actor < Object,0,0,NO,CONFIRMED
+1598,RemovePawnsCenter,FPSGame,MARKER,Keypoint,DB,RemovePawnsCenter < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+1434,Scout,Engine,NAVIGATION,Pawn,DB,Scout < Pawn < Actor < Object,1,1,NO,CONFIRMED
+1488,ScriptedSequence,FPSGame,MARKER,AIScript,DB,ScriptedSequence < AIScript < Keypoint < Actor < Object,6,3,NO,CONFIRMED
+1531,ScriptedTrigger,FPSGame,MARKER,ScriptedSequence,DB,ScriptedTrigger < ScriptedSequence < AIScript < Keypoint < Actor < Object,6,2,NO,CONFIRMED
+1310,SmallNavigationPoint,Engine,NAVIGATION,NavigationPoint,DB,SmallNavigationPoint < NavigationPoint < Actor < Object,0,0,NO,CONFIRMED
+124,StandHerePoint,Postal2Game,MARKER,Keypoint,DECLARATION,StandHerePoint < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+756,StolenPoint,AIPack,MARKER,Keypoint,DB,StolenPoint < Keypoint < Actor < Object,4,1,NO,CONFIRMED
+126,StorePoint,Postal2Game,INTEREST,InterestPoint,DECLARATION,StorePoint < InterestPoint < Keypoint < Actor < Object,5,6,NO,CONFIRMED
+1141,SuicideBomberMarker,BasePeople,MARKER,TimedMarker,DB,SuicideBomberMarker < TimedMarker < Keypoint < Actor < Object,2,0,NO,CONFIRMED
+127,Telemarketer,Postal2Game,MARKER,Keypoint,DECLARATION,Telemarketer < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+128,Telepad,Postal2Game,NAVIGATION,Teleporter,DECLARATION,Telepad < Teleporter < SmallNavigationPoint < NavigationPoint < Actor < Object,5,6,YES,CONFIRMED
+1311,Teleporter,Engine,NAVIGATION,SmallNavigationPoint,DB,Teleporter < SmallNavigationPoint < NavigationPoint < Actor < Object,6,12,NO,CONFIRMED
+129,TimedMarker,Postal2Game,MARKER,Keypoint,DECLARATION,TimedMarker < Keypoint < Actor < Object,3,4,NO,CONFIRMED
+1388,WarpZoneMarker,Engine,NAVIGATION,SmallNavigationPoint,DB,WarpZoneMarker < SmallNavigationPoint < NavigationPoint < Actor < Object,3,3,NO,CONFIRMED
+1437,WayBeacon,Engine,NAVIGATION,Keypoint,DB,WayBeacon < Keypoint < Actor < Object,0,0,NO,CONFIRMED
+2307,xCTFBase,MultiGame,NAVIGATION,CTFBase,DB,xCTFBase < CTFBase < GameObjective < NavigationPoint < Actor < Object,2,0,NO,CONFIRMED

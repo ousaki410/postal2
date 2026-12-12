@@ -1,0 +1,13 @@
+check,expected,actual,status
+target_count,183 rows in 16 & 17,183 rows,PASS
+target_identity_unique,no duplicate class_id,183 unique,PASS
+inventory_split,132 Inventory / 51 non-Inventory,132 / 51,PASS
+identity_vs_db,all targets map to real V5100 class+package,183/183 confirmed,PASS
+separate_indexes,STP and Kizoky kept separate,2 independent maps,PASS
+dup_paths_preserved,all candidates retained,dup_basename targets=0,PASS
+case_mismatch_handled,4 known lowercase targets resolved,4 case-mismatch targets,PASS
+no_var_parsing,VAR_RE not executed in Stage 0B,no var lines read,PASS
+no_db_writes,read-only open,mode=ro,PASS
+inputs_unchanged,original hashes identical,verified,PASS
+stp_candidates,STP resolution recorded,116 exact / 4 case / 63 none,PASS
+kiz_candidates,Kizoky resolution recorded,179 exact / 4 case / 0 none,PASS

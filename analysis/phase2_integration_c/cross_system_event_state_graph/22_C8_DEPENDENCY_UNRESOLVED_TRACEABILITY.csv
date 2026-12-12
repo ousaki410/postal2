@@ -1,0 +1,16 @@
+UQ_ID,SYSTEM,TOPIC,EVIDENCE_REQUIRED,MISSING_EVIDENCE,JUSTIFICATION,RECOMMENDED_FUTURE,BLOCKING
+UQ-03,DEATH,PC.PreBeginPlay guard access BaseMutator,Code assertion body,PreBeginPlay body absent,Script stub prevents guard analysis,Runtime instrumentation or disassembly,YES
+UQ-05,SAVE_LOAD,NetMode init on non-client paths,NetMode property write,No pre-spawn write observed,Static analysis cannot observe init path,Runtime observation with property mirroring,YES
+UQ-06,RESPAWN,bGameRelevant CDO init,Property defaults table,property_defaults 0 rows,Parsing limitation prevents CDO init inference,Runtime session snapshot,YES
+UQ-07,RESPAWN,Actor.PreBeginPlay null receiver,Actor immediate call semantics,No decompiled body,Empty decompiled functions,Runtime instrumentation with hierarchy mirroring,YES
+UQ-08,RESPAWN,Late-join player path,Specialized spawn path,Not found in subset,Scoping limitation,Broader decompilation of P2GameInfoSingle,YES
+UQ-09,INVENTORY,Item-drop explicit edge,Inventory.ItemDropped event,No trace record,Negative finding limited to subset,Runtime observation of drop events,UNKNOWN
+UQ-10,INVENTORY,Agent-clock property vulnerability,Agent-clock effect on PickupConfig,Not found in PickupConfig,Unknown property attribute,Runtime observation of Agent-clock,UNKNOWN
+UQ-11,NPC_AI,AI state machine re-traceability,AI decision logic body,Name-level stubs only,Negative finding limited to subset,Runtime AI controller observation,UNKNOWN
+B-E041,PAWN_DESTRUCTION,Actor.Destroyed native dispatch timing,Native call/dispatch trace,Not re-traced,Static scope prohibits runtime dispatch,Native hooks or disassembly,YES
+B-E042,SAVE_LOAD,Save serialization routine bodies & format,"Save routine bodies, file format",Absent from scripts,Save details unresolved,Runtime save/load observation,YES
+B-E043,ALL,Cross-session persistence ordering,Runtime death→respawn→save→day,Cannot be established,Runtime observation prohibited,Standardized save/load events,YES
+B-E044,DAY_TRANSITION,Day-transition write-site coverage,Write sites beyond IsWeekend/ChangeSkyByDay,Negative finding,Not proof of absence,Runtime Day/AWGameState monitoring,UNKNOWN
+2D-UNRES,PHASE2D,848 DB-only properties,Inheritance chain declaration,Parent-chain missing,329 inheritance hypotheses,STP/Kizoky source or compiler metadata,YES
+2E-UNRES,PHASE2E,191 NPC unresolved items,"Function bodies, class refs","Native stubs, name conflicts",No decompilable bodies,Disassembly or broader source,YES
+2G-UNRES,PHASE2G,8 inventory/economy unresolved,"Cross-version gaps, edge cases","80 V5100-only, ambiguous",Reference tree absence,Broader source comparison,UNKNOWN

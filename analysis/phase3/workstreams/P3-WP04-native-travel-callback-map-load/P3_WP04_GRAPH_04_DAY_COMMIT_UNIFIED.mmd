@@ -1,0 +1,21 @@
+flowchart TD
+    subgraph DEFERRED["Deferred commit paths (travel)"]
+        A["SendPlayerToNextDay / FirstDay<br/>StartGame / SetDay / WarpToDay"]
+        A --> B["bChangeDayPostTravel=true<br/>NextDay armed, CurrentDay untouched"]
+    end
+    subgraph IMMEDIATE["Immediate commit (no travel)"]
+        C["IncrementDay<br/>ACTION_NextDayNoSend caller"]
+        C --> D["bChangeDayPostTravel=false<br/>NextDay=Current+1, CurrentDay=NextDay"]
+    end
+    B --> E["SendPlayerTo -> SendPlayerEx -> ClientTravel"]
+    E --> F["Native chain: staging -> Tick -> LoadMap -> SpawnPlayActor"]
+    F --> G["TravelPostAccept -> script PostTravel"]
+    G --> H{"bChangeDayPostTravel gate line109?"}
+    H -->|"yes"| I["CurrentDay=NextDay() line214<br/>flags reset lines215-218"]
+    H -->|"no: e.g. after IncrementDay"| J["bFirstLevelOfDay=false line222<br/>no recommit"]
+    I --> K["PostLevelChange line231"]
+    J --> K
+    K --> L["RestoreDayAndErrands line233<br/>first-level inventory if flagged"]
+    D -.->|joint firing for one request UNRESOLVED UR-WP04-08| H
+    M["LoadGame ?load= Slot line65<br/>no day write in body"] --> E
+    N["PostLoadGame sweep<br/>RestoreDayAndErrands, no day commit"] -.->|order UNRESOLVED UR-WP04-03| G

@@ -1,0 +1,22 @@
+Package Version:118/2
+Build:Unknown
+Branch:UELib.Branch.DefaultEngineBranch
+Package Flags:0x1:AllowDownload;0x4:ServerSideOnly;
+Names Count:3769 Names Offset:64 Exports Count:5641 Exports Offset:1367140 Imports Count:953 Imports Offset:1358603
+GUID:BF2D848840C2048D4C696786C6E5E1C8
+Generations Count:1
+Performing command: 'obj decompile Shell.CharacterWindow.PlayNextAnim'
+function PlayNextAnim()
+{
+	local name NewAnimName;
+
+	// End:0x1B
+	if(__NFUN_132__(__NFUN_114__(Character, none), __NFUN_154__(AnimNames.Length, 0)))
+	{
+		return;
+	}
+	NewAnimName = AnimNames[__NFUN_167__(AnimNames.Length)];
+	Character.__NFUN_259__(NewAnimName, 1.0000000, 0.2500000);
+	NextAnimTime = __NFUN_174__(CurrentTime, AnimChangeInterval);
+	return;
+}

@@ -1,0 +1,1690 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+1625,Bottle,STP,6,8,PARSED,ParticleColor,"
+
+var() color ParticleColor;","
+
+var() color ParticleColor;",
+1625,Bottle,Kizoky,6,8,PARSED,ParticleColor,"
+
+var() color ParticleColor;","
+
+var() color ParticleColor;",
+1627,FireStreak,STP,4,7,PARSED,RightDir,"
+
+//var vector UseNormal;
+var vector RightDir;","
+
+                        
+var vector RightDir;",
+1627,FireStreak,STP,7,8,PARSED,HitStart,"
+var vector HitStart;","
+var vector HitStart;",
+1627,FireStreak,STP,8,9,PARSED,HitEnd,"
+var vector HitEnd;","
+var vector HitEnd;",
+1627,FireStreak,STP,9,10,PARSED,UseNormal,"
+var vector UseNormal;","
+var vector UseNormal;",
+1627,FireStreak,STP,10,11,PARSED,DistToParticleRatio,"
+var float DistToParticleRatio;","
+var float DistToParticleRatio;",
+1627,FireStreak,Kizoky,4,7,PARSED,RightDir,"
+
+//var vector UseNormal;
+var vector RightDir;","
+
+                       
+var vector RightDir;",
+1627,FireStreak,Kizoky,7,8,PARSED,HitStart,"
+var vector HitStart;","
+var vector HitStart;",
+1627,FireStreak,Kizoky,8,9,PARSED,HitEnd,"
+var vector HitEnd;","
+var vector HitEnd;",
+1627,FireStreak,Kizoky,9,10,PARSED,UseNormal,"
+var vector UseNormal;","
+var vector UseNormal;",
+1627,FireStreak,Kizoky,10,11,PARSED,DistToParticleRatio,"
+var float DistToParticleRatio;","
+var float DistToParticleRatio;",
+1628,AnthTrailPoint,STP,4,6,PARSED,RadVel,"
+
+var	float RadVel;","
+
+var	float RadVel;",
+1628,AnthTrailPoint,STP,6,7,PARSED,MainAcc,"
+var	vector MainAcc;","
+var	vector MainAcc;",
+1628,AnthTrailPoint,STP,7,8,PARSED,Velocity,"
+var	vector Velocity;","
+var	vector Velocity;",
+1628,AnthTrailPoint,STP,8,9,PARSED,RightDir,"
+var vector RightDir;","
+var vector RightDir;",
+1628,AnthTrailPoint,STP,9,10,PARSED,HitStart|HitEnd,"
+var	vector HitStart, HitEnd;","
+var	vector HitStart, HitEnd;",
+1628,AnthTrailPoint,STP,10,11,PARSED,colpt1|colpt2,"
+var vector colpt1, colpt2;","
+var vector colpt1, colpt2;",
+1628,AnthTrailPoint,STP,11,12,PARSED,CollisionTime,"
+var	float CollisionTime;","
+var	float CollisionTime;",
+1628,AnthTrailPoint,STP,12,13,PARSED,VelocityMax,"
+var vector VelocityMax;","
+var vector VelocityMax;",
+1628,AnthTrailPoint,STP,13,14,PARSED,Next,"
+var AnthTrailPoint Next;","
+var AnthTrailPoint Next;",
+1628,AnthTrailPoint,Kizoky,4,6,PARSED,RadVel,"
+
+var	float RadVel;","
+
+var	float RadVel;",
+1628,AnthTrailPoint,Kizoky,6,7,PARSED,MainAcc,"
+var	vector MainAcc;","
+var	vector MainAcc;",
+1628,AnthTrailPoint,Kizoky,7,8,PARSED,Velocity,"
+var	vector Velocity;","
+var	vector Velocity;",
+1628,AnthTrailPoint,Kizoky,8,9,PARSED,RightDir,"
+var vector RightDir;","
+var vector RightDir;",
+1628,AnthTrailPoint,Kizoky,9,10,PARSED,HitStart|HitEnd,"
+var	vector HitStart, HitEnd;","
+var	vector HitStart, HitEnd;",
+1628,AnthTrailPoint,Kizoky,10,11,PARSED,colpt1|colpt2,"
+var vector colpt1, colpt2;","
+var vector colpt1, colpt2;",
+1628,AnthTrailPoint,Kizoky,11,12,PARSED,CollisionTime,"
+var	float CollisionTime;","
+var	float CollisionTime;",
+1628,AnthTrailPoint,Kizoky,12,13,PARSED,VelocityMax,"
+var vector VelocityMax;","
+var vector VelocityMax;",
+1628,AnthTrailPoint,Kizoky,13,14,PARSED,Next,"
+var AnthTrailPoint Next;","
+var AnthTrailPoint Next;",
+1630,AnthTrailList,STP,4,6,PARSED,LastTrailLocation,"
+
+var vector LastTrailLocation;","
+
+var vector LastTrailLocation;",
+1630,AnthTrailList,STP,6,7,PARSED,trailcount,"
+var int trailcount;","
+var int trailcount;",
+1630,AnthTrailList,STP,7,8,PARSED,atrails,"
+var AnthTrailPoint atrails[8];","
+var AnthTrailPoint atrails[8];",
+1630,AnthTrailList,Kizoky,4,6,PARSED,LastTrailLocation,"
+
+var vector LastTrailLocation;","
+
+var vector LastTrailLocation;",
+1630,AnthTrailList,Kizoky,6,7,PARSED,trailcount,"
+var int trailcount;","
+var int trailcount;",
+1630,AnthTrailList,Kizoky,7,8,PARSED,atrails,"
+var AnthTrailPoint atrails[8];","
+var AnthTrailPoint atrails[8];",
+1632,UrinePourFeeder,STP,4,6,PARSED,CurrentSteamAttach,"
+
+var Actor CurrentSteamAttach;","
+
+var Actor CurrentSteamAttach;",
+1632,UrinePourFeeder,Kizoky,4,6,PARSED,CurrentSteamAttach,"//FluidPourFeeder; // Change by NickP: MP fix
+
+var Actor CurrentSteamAttach;","                                             
+
+var Actor CurrentSteamAttach;",
+1633,FireHeadEmitter,STP,4,6,PARSED,MyHead,"
+
+var PeoplePart MyHead;","
+
+var PeoplePart MyHead;",
+1633,FireHeadEmitter,STP,6,8,PARSED,bIsNapalm,"
+
+var bool bIsNapalm;","
+
+var bool bIsNapalm;",
+1633,FireHeadEmitter,STP,8,9,PARSED,NapalmSpeedRatio,"				// Whether this is napalm fire or not
+var float NapalmSpeedRatio;","				                                      
+var float NapalmSpeedRatio;",
+1633,FireHeadEmitter,STP,9,10,PARSED,NapalmTexture,"		// how much faster this fire moves
+var Texture NapalmTexture;","		                                   
+var Texture NapalmTexture;",
+1633,FireHeadEmitter,Kizoky,4,6,PARSED,MyHead,"
+
+var PeoplePart MyHead;","
+
+var PeoplePart MyHead;",
+1633,FireHeadEmitter,Kizoky,6,8,PARSED,bIsNapalm,"
+
+var bool bIsNapalm;","
+
+var bool bIsNapalm;",
+1633,FireHeadEmitter,Kizoky,8,9,PARSED,NapalmSpeedRatio,"				// Whether this is napalm fire or not
+var float NapalmSpeedRatio;","				                                     
+var float NapalmSpeedRatio;",
+1633,FireHeadEmitter,Kizoky,9,10,PARSED,NapalmTexture,"		// how much faster this fire moves
+var Texture NapalmTexture;","		                                  
+var Texture NapalmTexture;",
+1635,SteamEmitter,STP,6,8,PARSED,SteamSound,"
+
+var Sound SteamSound;","
+
+var Sound SteamSound;",
+1635,SteamEmitter,Kizoky,6,8,PARSED,SteamSound,"
+
+var Sound SteamSound;","
+
+var Sound SteamSound;",
+1637,PukePourFeeder,STP,4,6,PARSED,SplashingSound,"
+
+var Sound SplashingSound;","
+
+var Sound SplashingSound;",
+1637,PukePourFeeder,Kizoky,4,6,PARSED,SplashingSound,"
+
+var Sound SplashingSound;","
+
+var Sound SplashingSound;",
+1637,PukePourFeeder,Kizoky,6,7,PARSED,HeadOwner,"
+var BodyPart HeadOwner;","
+var BodyPart HeadOwner;",
+1638,DynamicFireStarterRing,STP,7,9,PARSED,UseRadius,"
+
+var float UseRadius;","
+
+var float UseRadius;",
+1638,DynamicFireStarterRing,STP,9,10,PARSED,GrowTime,"
+var float GrowTime;","
+var float GrowTime;",
+1638,DynamicFireStarterRing,STP,10,11,PARSED,CheckTime,"
+var float CheckTime;","
+var float CheckTime;",
+1638,DynamicFireStarterRing,STP,11,12,PARSED,CheckPoint,"
+var vector CheckPoint;","
+var vector CheckPoint;",
+1638,DynamicFireStarterRing,STP,12,13,PARSED,FirePuddleTime,"
+var float FirePuddleTime;","
+var float FirePuddleTime;",
+1638,DynamicFireStarterRing,Kizoky,7,9,PARSED,UseRadius,"
+
+var float UseRadius;","
+
+var float UseRadius;",
+1638,DynamicFireStarterRing,Kizoky,9,10,PARSED,GrowTime,"
+var float GrowTime;","
+var float GrowTime;",
+1638,DynamicFireStarterRing,Kizoky,10,11,PARSED,CheckTime,"
+var float CheckTime;","
+var float CheckTime;",
+1638,DynamicFireStarterRing,Kizoky,11,12,PARSED,CheckPoint,"
+var vector CheckPoint;","
+var vector CheckPoint;",
+1638,DynamicFireStarterRing,Kizoky,12,13,PARSED,FirePuddleTime,"
+var float FirePuddleTime;","
+var float FirePuddleTime;",
+1641,SmokeHitPuff,STP,4,6,PARSED,velmax,"
+
+var float velmax;","
+
+var float velmax;",
+1641,SmokeHitPuff,STP,6,7,PARSED,velloss,"
+var float velloss;","
+var float velloss;",
+1641,SmokeHitPuff,STP,7,8,PARSED,timemax,"
+var float timemax;","
+var float timemax;",
+1641,SmokeHitPuff,STP,8,9,PARSED,timediv,"
+var float timediv;","
+var float timediv;",
+1641,SmokeHitPuff,STP,9,10,PARSED,timeminratio,"
+var float timeminratio;","
+var float timeminratio;",
+1641,SmokeHitPuff,Kizoky,4,6,PARSED,velmax,"
+
+var float velmax;","
+
+var float velmax;",
+1641,SmokeHitPuff,Kizoky,6,7,PARSED,velloss,"
+var float velloss;","
+var float velloss;",
+1641,SmokeHitPuff,Kizoky,7,8,PARSED,timemax,"
+var float timemax;","
+var float timemax;",
+1641,SmokeHitPuff,Kizoky,8,9,PARSED,timediv,"
+var float timediv;","
+var float timediv;",
+1641,SmokeHitPuff,Kizoky,9,10,PARSED,timeminratio,"
+var float timeminratio;","
+var float timeminratio;",
+1642,SmokeStreak,STP,4,6,PARSED,OrigLifeSpan,"
+
+var	int		OrigLifeSpan;","
+
+var	int		OrigLifeSpan;",
+1642,SmokeStreak,Kizoky,4,6,PARSED,OrigLifeSpan,"
+
+var	int		OrigLifeSpan;","
+
+var	int		OrigLifeSpan;",
+1646,Wind,STP,5,8,PARSED,UpdateFreqTime,"
+
+// external
+var() int UpdateFreqTime;","
+
+            
+var() int UpdateFreqTime;",
+1646,Wind,STP,8,9,PARSED,MagMax,"
+var() int MagMax;","
+var() int MagMax;",
+1646,Wind,STP,9,10,PARSED,MagMin,"
+var() int MagMin;","
+var() int MagMin;",
+1646,Wind,STP,10,11,PARSED,StartAngle,"
+var() int StartAngle;","
+var() int StartAngle;",
+1646,Wind,STP,11,12,PARSED,AngleChangeMax,"
+var() int AngleChangeMax;","
+var() int AngleChangeMax;",
+1646,Wind,STP,12,13,PARSED,AngleChangeMin,"
+var() int AngleChangeMin;","
+var() int AngleChangeMin;",
+1646,Wind,STP,13,16,PARSED,Angle,"
+
+// internal
+var float Angle;","
+
+            
+var float Angle;",
+1646,Wind,STP,16,17,PARSED,Acc,"
+var vector Acc;","
+var vector Acc;",
+1646,Wind,STP,17,18,PARSED,OldAcc," // acceleration applied by the wind
+var vector OldAcc;","                                     
+var vector OldAcc;",
+1646,Wind,STP,18,19,PARSED,UseMag,"
+var int UseMag;","
+var int UseMag;",
+1646,Wind,Kizoky,5,8,PARSED,UpdateFreqTime,"
+
+// external
+var() int UpdateFreqTime;","
+
+           
+var() int UpdateFreqTime;",
+1646,Wind,Kizoky,8,9,PARSED,MagMax,"
+var() int MagMax;","
+var() int MagMax;",
+1646,Wind,Kizoky,9,10,PARSED,MagMin,"
+var() int MagMin;","
+var() int MagMin;",
+1646,Wind,Kizoky,10,11,PARSED,StartAngle,"
+var() int StartAngle;","
+var() int StartAngle;",
+1646,Wind,Kizoky,11,12,PARSED,AngleChangeMax,"
+var() int AngleChangeMax;","
+var() int AngleChangeMax;",
+1646,Wind,Kizoky,12,13,PARSED,AngleChangeMin,"
+var() int AngleChangeMin;","
+var() int AngleChangeMin;",
+1646,Wind,Kizoky,13,16,PARSED,Angle,"
+
+// internal
+var float Angle;","
+
+           
+var float Angle;",
+1646,Wind,Kizoky,16,17,PARSED,Acc,"
+var vector Acc;","
+var vector Acc;",
+1646,Wind,Kizoky,17,18,PARSED,OldAcc," // acceleration applied by the wind
+var vector OldAcc;","                                    
+var vector OldAcc;",
+1646,Wind,Kizoky,18,19,PARSED,UseMag,"
+var int UseMag;","
+var int UseMag;",
+1647,AnthCloud,STP,4,6,PARSED,RadVel,"
+
+var	float RadVel;","
+
+var	float RadVel;",
+1647,AnthCloud,STP,6,7,PARSED,MainAcc,"
+var	vector MainAcc;","
+var	vector MainAcc;",
+1647,AnthCloud,STP,7,8,PARSED,Velocity,"
+var	vector Velocity;","
+var	vector Velocity;",
+1647,AnthCloud,STP,8,9,PARSED,colpt1|colpt2,"
+var	vector colpt1, colpt2;","
+var	vector colpt1, colpt2;",
+1647,AnthCloud,STP,9,10,PARSED,CollisionTime,"
+var	float CollisionTime;","
+var	float CollisionTime;",
+1647,AnthCloud,STP,10,11,PARSED,VelocityMax,"
+var vector VelocityMax;","
+var vector VelocityMax;",
+1647,AnthCloud,Kizoky,4,6,PARSED,RadVel,"
+
+var	float RadVel;","
+
+var	float RadVel;",
+1647,AnthCloud,Kizoky,6,7,PARSED,MainAcc,"
+var	vector MainAcc;","
+var	vector MainAcc;",
+1647,AnthCloud,Kizoky,7,8,PARSED,Velocity,"
+var	vector Velocity;","
+var	vector Velocity;",
+1647,AnthCloud,Kizoky,8,9,PARSED,colpt1|colpt2,"
+var	vector colpt1, colpt2;","
+var	vector colpt1, colpt2;",
+1647,AnthCloud,Kizoky,9,10,PARSED,CollisionTime,"
+var	float CollisionTime;","
+var	float CollisionTime;",
+1647,AnthCloud,Kizoky,10,11,PARSED,VelocityMax,"
+var vector VelocityMax;","
+var vector VelocityMax;",
+1651,CarExplodable,STP,11,16,PARSED,bCanHurtAgain,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var bool bCanHurtAgain;","
+
+                                                                                
+        
+                                                                                
+var bool bCanHurtAgain;",
+1651,CarExplodable,STP,16,17,PARSED,SmashingDamage,"		// Gets reset if he's hurt something recently
+var class<DamageType> SmashingDamage;","		                                              
+var class<DamageType> SmashingDamage;",
+1651,CarExplodable,Kizoky,11,16,PARSED,bCanHurtAgain,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var bool bCanHurtAgain;","
+
+                                                                               
+       
+                                                                               
+var bool bCanHurtAgain;",
+1651,CarExplodable,Kizoky,16,17,PARSED,SmashingDamage,"		// Gets reset if he's hurt something recently
+var class<DamageType> SmashingDamage;","		                                             
+var class<DamageType> SmashingDamage;",
+1651,CarExplodable,Kizoky,17,20,PARSED,PoliceStaticMesh|PoliceStaticMeshToo,"
+
+// xPatch: Classic Stuff
+var StaticMesh PoliceStaticMesh, PoliceStaticMeshToo;","
+
+                        
+var StaticMesh PoliceStaticMesh, PoliceStaticMeshToo;",
+1651,CarExplodable,Kizoky,20,21,PARSED,OldStaticMesh|OldBrokenStaticMesh,"
+var StaticMesh OldStaticMesh, OldBrokenStaticMesh;","
+var StaticMesh OldStaticMesh, OldBrokenStaticMesh;",
+1651,CarExplodable,Kizoky,27,28,PARSED,ReplaceSkins,"
+var array<ReplaceSkinsStr> ReplaceSkins;","
+var array<ReplaceSkinsStr> ReplaceSkins;",
+1651,CarExplodable,Kizoky,34,35,PARSED,ReplaceDamagedSkins,"
+var array<ReplaceDamagedSkinsStr> ReplaceDamagedSkins;","
+var array<ReplaceDamagedSkinsStr> ReplaceDamagedSkins;",
+1652,FireMatch,STP,4,6,PARSED,Acc,"
+
+var vector Acc;","
+
+var vector Acc;",
+1652,FireMatch,STP,6,7,PARSED,UseColRad,"
+var float UseColRad;","
+var float UseColRad;",
+1652,FireMatch,STP,7,8,PARSED,bFluidBeenHurt,"
+var bool bFluidBeenHurt;","
+var bool bFluidBeenHurt;",
+1652,FireMatch,STP,8,9,PARSED,bPawnBeenHurt,"
+var bool bPawnBeenHurt;","
+var bool bPawnBeenHurt;",
+1652,FireMatch,STP,9,10,PARSED,bHitSomething,"
+var bool bHitSomething;","
+var bool bHitSomething;",
+1652,FireMatch,Kizoky,4,6,PARSED,Acc,"
+
+var vector Acc;","
+
+var vector Acc;",
+1652,FireMatch,Kizoky,6,7,PARSED,UseColRad,"
+var float UseColRad;","
+var float UseColRad;",
+1652,FireMatch,Kizoky,7,8,PARSED,bFluidBeenHurt,"
+var bool bFluidBeenHurt;","
+var bool bFluidBeenHurt;",
+1652,FireMatch,Kizoky,8,9,PARSED,bPawnBeenHurt,"
+var bool bPawnBeenHurt;","
+var bool bPawnBeenHurt;",
+1652,FireMatch,Kizoky,9,10,PARSED,bHitSomething,"
+var bool bHitSomething;","
+var bool bHitSomething;",
+1652,FireMatch,Kizoky,10,11,PARSED,StartLightRadius|StartLightBrightness,"
+var float StartLightRadius, StartLightBrightness;","
+var float StartLightRadius, StartLightBrightness;",
+1654,Flies,STP,4,6,PARSED,AccDir,"
+
+var vector AccDir;","
+
+var vector AccDir;",
+1654,Flies,STP,6,7,PARSED,dir1,"
+var float dir1;","
+var float dir1;",
+1654,Flies,Kizoky,4,6,PARSED,AccDir,"
+
+var vector AccDir;","
+
+var vector AccDir;",
+1654,Flies,Kizoky,6,7,PARSED,dir1,"
+var float dir1;","
+var float dir1;",
+1655,SmokePuddle,STP,4,6,PARSED,MyCeilingEmitter,"
+
+var SmokePuddleCeiling MyCeilingEmitter;","
+
+var SmokePuddleCeiling MyCeilingEmitter;",
+1655,SmokePuddle,Kizoky,4,6,PARSED,MyCeilingEmitter,"
+
+var SmokePuddleCeiling MyCeilingEmitter;","
+
+var SmokePuddleCeiling MyCeilingEmitter;",
+1656,FireStarterFeeder,STP,4,7,PARSED,ArcIndex,"
+// Fire starter specifically for a feeder
+
+var int ArcIndex;","
+                                          
+
+var int ArcIndex;",
+1656,FireStarterFeeder,Kizoky,4,7,PARSED,ArcIndex,"
+// Fire starter specifically for a feeder
+
+var int ArcIndex;","
+                                         
+
+var int ArcIndex;",
+1658,BodyEffects,STP,4,6,PARSED,ImpactRatio,"
+
+var float ImpactRatio;","
+
+var float ImpactRatio;",
+1658,BodyEffects,Kizoky,4,6,PARSED,ImpactRatio,"
+
+var float ImpactRatio;","
+
+var float ImpactRatio;",
+1659,MolotovExplosion,STP,7,9,PARSED,BallPoint,"
+
+var vector BallPoint;","
+
+var vector BallPoint;",
+1659,MolotovExplosion,STP,9,10,PARSED,UseNormal,"
+var vector UseNormal;","
+var vector UseNormal;",
+1659,MolotovExplosion,STP,10,11,PARSED,ImpactActor,"
+var Actor  ImpactActor;","
+var Actor  ImpactActor;",
+1659,MolotovExplosion,STP,11,12,PARSED,puddclass,"
+var class<FirePuddle> puddclass;","
+var class<FirePuddle> puddclass;",
+1659,MolotovExplosion,STP,12,13,PARSED,pillclass,"
+var class<FirePillar> pillclass;","
+var class<FirePillar> pillclass;",
+1659,MolotovExplosion,STP,13,14,PARSED,ballclass,"
+var class<FireBall>   ballclass;","
+var class<FireBall>   ballclass;",
+1659,MolotovExplosion,STP,14,15,PARSED,breakclass,"
+var class<MolotovBreak> breakclass;","
+var class<MolotovBreak> breakclass;",
+1659,MolotovExplosion,Kizoky,7,9,PARSED,BallPoint,"
+
+var vector BallPoint;","
+
+var vector BallPoint;",
+1659,MolotovExplosion,Kizoky,9,10,PARSED,UseNormal,"
+var vector UseNormal;","
+var vector UseNormal;",
+1659,MolotovExplosion,Kizoky,10,11,PARSED,ImpactActor,"
+var Actor  ImpactActor;","
+var Actor  ImpactActor;",
+1659,MolotovExplosion,Kizoky,11,12,PARSED,puddclass,"
+var class<FirePuddle> puddclass;","
+var class<FirePuddle> puddclass;",
+1659,MolotovExplosion,Kizoky,12,13,PARSED,pillclass,"
+var class<FirePillar> pillclass;","
+var class<FirePillar> pillclass;",
+1659,MolotovExplosion,Kizoky,13,14,PARSED,ballclass,"
+var class<FireBall>   ballclass;","
+var class<FireBall>   ballclass;",
+1659,MolotovExplosion,Kizoky,14,15,PARSED,breakclass,"
+var class<MolotovBreak> breakclass;","
+var class<MolotovBreak> breakclass;",
+1661,FirePillar,STP,7,9,PARSED,BallHeight,"
+
+var float BallHeight;","
+
+var float BallHeight;",
+1661,FirePillar,Kizoky,7,9,PARSED,BallHeight,"
+
+var float BallHeight;","
+
+var float BallHeight;",
+1662,ChemHeadEmitter,STP,4,6,PARSED,MyHead,"
+
+var PeoplePart MyHead;","
+
+var PeoplePart MyHead;",
+1662,ChemHeadEmitter,STP,6,8,PARSED,Damage,"
+
+var float Damage;","
+
+var float Damage;",
+1662,ChemHeadEmitter,STP,8,9,PARSED,MyDamageType,"
+var class<P2Damage> MyDamageType;","
+var class<P2Damage> MyDamageType;",
+1662,ChemHeadEmitter,STP,9,10,PARSED,HurtTime,"
+var float HurtTime;","
+var float HurtTime;",
+1662,ChemHeadEmitter,Kizoky,4,6,PARSED,MyHead,"
+
+var PeoplePart MyHead;","
+
+var PeoplePart MyHead;",
+1662,ChemHeadEmitter,Kizoky,6,8,PARSED,Damage,"
+
+var float Damage;","
+
+var float Damage;",
+1662,ChemHeadEmitter,Kizoky,8,9,PARSED,MyDamageType,"
+var class<P2Damage> MyDamageType;","
+var class<P2Damage> MyDamageType;",
+1662,ChemHeadEmitter,Kizoky,9,10,PARSED,HurtTime,"
+var float HurtTime;","
+var float HurtTime;",
+1666,SmokePuddleCeiling,STP,5,7,PARSED,OrigLifeSpan,"
+
+var	int		OrigLifeSpan;","
+
+var	int		OrigLifeSpan;",
+1666,SmokePuddleCeiling,Kizoky,5,7,PARSED,OrigLifeSpan,"
+
+var	int		OrigLifeSpan;","
+
+var	int		OrigLifeSpan;",
+1673,UrineBucket,STP,17,22,PARSED,VolumeNeededInSecs,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var ()float VolumeNeededInSecs;","
+
+                                                                                
+        
+                                                                                
+var ()float VolumeNeededInSecs;",
+1673,UrineBucket,STP,22,25,PARSED,CurrentVolume,"	// How much volume you need to trigger your event.
+							// This is how many second you'll have to pee on it
+							// consistently to trigger it
+var float	CurrentVolume;","	                                                   
+							                                                    
+							                              
+var float	CurrentVolume;",
+1673,UrineBucket,STP,25,27,PARSED,bTriggerErrands,"	// How much we currently have.
+
+var ()bool	bTriggerErrands;","	                               
+
+var ()bool	bTriggerErrands;",
+1673,UrineBucket,STP,27,32,PARSED,TimesToUse,"// Defaults to true, saying we'll use this to trigger
+							// an errand. If it's true, it will only
+							// cause the event to be triggered, if the errand 
+							// was completed. If false, it will trigger the
+							// event based solely on if it has hit the volume needed.
+var ()int  TimesToUse;","                                                      
+							                                         
+							                                                   
+							                                                
+							                                                          
+var ()int  TimesToUse;",
+1673,UrineBucket,STP,32,36,PARSED,SavedDeltaTime,"		// 0 for infinite, defaults to 1. If over 0, then
+							// each time it's used the thing is reset until the
+							// count is 0.
+
+var float SavedDeltaTime;","		                                                  
+							                                                    
+							               
+
+var float SavedDeltaTime;",
+1673,UrineBucket,Kizoky,17,22,PARSED,VolumeNeededInSecs,"
+
+///////////////////////////////////////////////////////////////////////////////
+// vars
+///////////////////////////////////////////////////////////////////////////////
+var ()float VolumeNeededInSecs;","
+
+                                                                               
+       
+                                                                               
+var ()float VolumeNeededInSecs;",
+1673,UrineBucket,Kizoky,22,25,PARSED,CurrentVolume,"	// How much volume you need to trigger your event.
+							// This is how many second you'll have to pee on it
+							// consistently to trigger it
+var float	CurrentVolume;","	                                                  
+							                                                   
+							                             
+var float	CurrentVolume;",
+1673,UrineBucket,Kizoky,25,27,PARSED,bTriggerErrands,"	// How much we currently have.
+
+var ()bool	bTriggerErrands;","	                              
+
+var ()bool	bTriggerErrands;",
+1673,UrineBucket,Kizoky,27,32,PARSED,TimesToUse,"// Defaults to true, saying we'll use this to trigger
+							// an errand. If it's true, it will only
+							// cause the event to be triggered, if the errand 
+							// was completed. If false, it will trigger the
+							// event based solely on if it has hit the volume needed.
+var ()int  TimesToUse;","                                                     
+							                                        
+							                                                  
+							                                               
+							                                                         
+var ()int  TimesToUse;",
+1673,UrineBucket,Kizoky,32,36,PARSED,SavedDeltaTime,"		// 0 for infinite, defaults to 1. If over 0, then
+							// each time it's used the thing is reset until the
+							// count is 0.
+
+var float SavedDeltaTime;","		                                                 
+							                                                   
+							              
+
+var float SavedDeltaTime;",
+1676,SparkHit,STP,5,7,PARSED,velmax,"
+
+var float velmax;","
+
+var float velmax;",
+1676,SparkHit,Kizoky,5,7,PARSED,velmax,"
+
+var float velmax;","
+
+var float velmax;",
+1682,UrinePuddle,STP,4,7,PARSED,LifeLeft,"
+
+
+var float LifeLeft;","
+
+
+var float LifeLeft;",
+1682,UrinePuddle,Kizoky,4,7,PARSED,LifeLeft,"
+
+
+var float LifeLeft;","
+
+
+var float LifeLeft;",
+1687,BloodPuddle,STP,4,7,PARSED,LifeLeft,"
+
+
+var float LifeLeft;","
+
+
+var float LifeLeft;",
+1687,BloodPuddle,Kizoky,4,7,PARSED,LifeLeft,"
+
+
+var float LifeLeft;","
+
+
+var float LifeLeft;",
+1699,GrenadeExplosion,STP,6,8,PARSED,bGroundHit,"
+
+var bool bGroundHit;","
+
+var bool bGroundHit;",
+1699,GrenadeExplosion,STP,12,13,PARSED,GrenadeExplodeAir,"
+var Sound  GrenadeExplodeAir;","
+var Sound  GrenadeExplodeAir;",
+1699,GrenadeExplosion,STP,13,14,PARSED,GrenadeExplodeGround,"
+var Sound  GrenadeExplodeGround;","
+var Sound  GrenadeExplodeGround;",
+1699,GrenadeExplosion,Kizoky,6,8,PARSED,bGroundHit,"
+
+var bool bGroundHit;","
+
+var bool bGroundHit;",
+1699,GrenadeExplosion,Kizoky,12,13,PARSED,GrenadeExplodeAir,"
+var Sound  GrenadeExplodeAir;","
+var Sound  GrenadeExplodeAir;",
+1699,GrenadeExplosion,Kizoky,13,14,PARSED,GrenadeExplodeGround,"
+var Sound  GrenadeExplodeGround;","
+var Sound  GrenadeExplodeGround;",
+1703,SmokeFireMatch,STP,4,6,PARSED,SizeChange,"
+
+var float SizeChange;","
+
+var float SizeChange;",
+1703,SmokeFireMatch,Kizoky,4,6,PARSED,SizeChange,"
+
+var float SizeChange;","
+
+var float SizeChange;",
+1705,artery,STP,4,7,PARSED,NumPumps,"
+
+// external 
+var() int NumPumps;","
+
+             
+var() int NumPumps;",
+1705,artery,STP,7,10,PARSED,StartZRangeMax," // 0 for infinite pumps
+
+// internal
+var int StartZRangeMax;","                         
+
+            
+var int StartZRangeMax;",
+1705,artery,STP,10,11,PARSED,StartZRangeMin,"
+var int StartZRangeMin;","
+var int StartZRangeMin;",
+1705,artery,STP,11,12,PARSED,StartMaxParticles,"
+var int StartMaxParticles;","
+var int StartMaxParticles;",
+1705,artery,STP,12,13,PARSED,StartParticlesPerSecond,"
+var int StartParticlesPerSecond;","
+var int StartParticlesPerSecond;",
+1705,artery,STP,13,14,PARSED,ZRangeDelta,"
+var int ZRangeDelta;","
+var int ZRangeDelta;",
+1705,artery,STP,14,15,PARSED,ZRangeMinBeforeChange,"
+var int ZRangeMinBeforeChange;","
+var int ZRangeMinBeforeChange;",
+1705,artery,Kizoky,4,7,PARSED,NumPumps,"
+
+// external 
+var() int NumPumps;","
+
+            
+var() int NumPumps;",
+1705,artery,Kizoky,7,10,PARSED,StartZRangeMax," // 0 for infinite pumps
+
+// internal
+var int StartZRangeMax;","                        
+
+           
+var int StartZRangeMax;",
+1705,artery,Kizoky,10,11,PARSED,StartZRangeMin,"
+var int StartZRangeMin;","
+var int StartZRangeMin;",
+1705,artery,Kizoky,11,12,PARSED,StartMaxParticles,"
+var int StartMaxParticles;","
+var int StartMaxParticles;",
+1705,artery,Kizoky,12,13,PARSED,StartParticlesPerSecond,"
+var int StartParticlesPerSecond;","
+var int StartParticlesPerSecond;",
+1705,artery,Kizoky,13,14,PARSED,ZRangeDelta,"
+var int ZRangeDelta;","
+var int ZRangeDelta;",
+1705,artery,Kizoky,14,15,PARSED,ZRangeMinBeforeChange,"
+var int ZRangeMinBeforeChange;","
+var int ZRangeMinBeforeChange;",
+1708,PlagueExplosion,STP,7,10,PARSED,GasRadius,"
+
+// Special vars for the gas effects.
+var float GasRadius;","
+
+                                     
+var float GasRadius;",
+1708,PlagueExplosion,STP,10,11,PARSED,GasDamage,"
+var float GasDamage;","
+var float GasDamage;",
+1708,PlagueExplosion,STP,11,12,PARSED,GasDamageType,"
+var class<P2Damage> GasDamageType;","
+var class<P2Damage> GasDamageType;",
+1708,PlagueExplosion,Kizoky,7,10,PARSED,GasRadius,"
+
+// Special vars for the gas effects.
+var float GasRadius;","
+
+                                    
+var float GasRadius;",
+1708,PlagueExplosion,Kizoky,10,11,PARSED,GasDamage,"
+var float GasDamage;","
+var float GasDamage;",
+1708,PlagueExplosion,Kizoky,11,12,PARSED,GasDamageType,"
+var class<P2Damage> GasDamageType;","
+var class<P2Damage> GasDamageType;",
+1721,ChemPillar,STP,7,9,PARSED,bStopped,"
+
+var bool bStopped;","
+
+var bool bStopped;",
+1721,ChemPillar,Kizoky,7,9,PARSED,bStopped,"
+
+var bool bStopped;","
+
+var bool bStopped;",
+1726,BabeExplosion,STP,7,9,PARSED,ExplodingSound,"
+
+var Sound ExplodingSound;","
+
+var Sound ExplodingSound;",
+1726,BabeExplosion,Kizoky,7,9,PARSED,ExplodingSound,"
+
+var Sound ExplodingSound;","
+
+var Sound ExplodingSound;",
+1737,SparkHitScissors,STP,6,8,PARSED,ScissorsBounce,"
+
+var Sound	ScissorsBounce;","
+
+var Sound	ScissorsBounce;",
+1737,SparkHitScissors,Kizoky,6,8,PARSED,ScissorsBounce,"
+
+var Sound	ScissorsBounce;","
+
+var Sound	ScissorsBounce;",
+1738,NapalmTrail,STP,10,12,PARSED,HealthReduction,"
+
+var float HealthReduction;","
+
+var float HealthReduction;",
+1738,NapalmTrail,Kizoky,10,12,PARSED,HealthReduction,"
+
+var float HealthReduction;","
+
+var float HealthReduction;",
+1807,EmitterMuzzleFlash,Kizoky,4,6,PARSED,ThirdPersonMuzzleFlashClass,"
+
+var class<Emitter> ThirdPersonMuzzleFlashClass;","
+
+var class<Emitter> ThirdPersonMuzzleFlashClass;",
+1843,WaveTexture,STP,8,10,PARSED,BumpMapLight,"
+
+var(WaterPaint)			byte   BumpMapLight;","
+
+var(WaterPaint)			byte   BumpMapLight;",
+1843,WaveTexture,STP,10,11,PARSED,BumpMapAngle,"
+var(WaterPaint)			byte   BumpMapAngle;","
+var(WaterPaint)			byte   BumpMapAngle;",
+1843,WaveTexture,STP,11,12,PARSED,PhongRange,"
+var(WaterPaint)			byte   PhongRange;","
+var(WaterPaint)			byte   PhongRange;",
+1843,WaveTexture,STP,12,13,PARSED,PhongSize,"
+var(WaterPaint)			byte   PhongSize;","
+var(WaterPaint)			byte   PhongSize;",
+1843,WaveTexture,Kizoky,8,10,PARSED,BumpMapLight,"
+
+var(WaterPaint)			byte   BumpMapLight;","
+
+var(WaterPaint)			byte   BumpMapLight;",
+1843,WaveTexture,Kizoky,10,11,PARSED,BumpMapAngle,"
+var(WaterPaint)			byte   BumpMapAngle;","
+var(WaterPaint)			byte   BumpMapAngle;",
+1843,WaveTexture,Kizoky,11,12,PARSED,PhongRange,"
+var(WaterPaint)			byte   PhongRange;","
+var(WaterPaint)			byte   PhongRange;",
+1843,WaveTexture,Kizoky,12,13,PARSED,PhongSize,"
+var(WaterPaint)			byte   PhongSize;","
+var(WaterPaint)			byte   PhongSize;",
+1844,WetTexture,STP,8,10,PARSED,SourceTexture,"
+
+var(WaterPaint)				texture     SourceTexture;","
+
+var(WaterPaint)				texture     SourceTexture;",
+1844,WetTexture,STP,10,11,PARSED,OldSourceTex,"
+var              transient  texture     OldSourceTex;","
+var              transient  texture     OldSourceTex;",transient
+1844,WetTexture,STP,11,12,PARSED,LocalSourceBitmap,"
+var transient int LocalSourceBitmap;","
+var transient int LocalSourceBitmap;",transient
+1844,WetTexture,Kizoky,8,10,PARSED,SourceTexture,"
+
+var(WaterPaint)				texture     SourceTexture;","
+
+var(WaterPaint)				texture     SourceTexture;",
+1844,WetTexture,Kizoky,10,11,PARSED,OldSourceTex,"
+var              transient  texture     OldSourceTex;","
+var              transient  texture     OldSourceTex;",transient
+1844,WetTexture,Kizoky,11,12,PARSED,LocalSourceBitmap,"
+var transient int LocalSourceBitmap;","
+var transient int LocalSourceBitmap;",transient
+1847,AWStatsScreen,Kizoky,6,12,PARSED,ZombiesKilledOverall,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string ZombiesKilledOverall;","
+
+
+                                                                               
+                                  
+                                                                               
+var localized string ZombiesKilledOverall;",localized
+1847,AWStatsScreen,Kizoky,12,13,PARSED,BryanSurvived,"
+var localized string BryanSurvived;","
+var localized string BryanSurvived;",localized
+1847,AWStatsScreen,Kizoky,13,14,PARSED,LostSledgeInCow,"
+var localized string LostSledgeInCow;","
+var localized string LostSledgeInCow;",localized
+1847,AWStatsScreen,Kizoky,14,15,PARSED,KillElephantsScythe,"
+var localized string KillElephantsScythe;","
+var localized string KillElephantsScythe;",localized
+1847,AWStatsScreen,Kizoky,15,16,PARSED,FanaticsKilled,"
+var localized string FanaticsKilled;","
+var localized string FanaticsKilled;",localized
+1847,AWStatsScreen,Kizoky,16,17,PARSED,ArmyKilled,"
+var localized string ArmyKilled;","
+var localized string ArmyKilled;",localized
+1847,AWStatsScreen,Kizoky,17,20,PARSED,ZombiesResurrected,"
+//var localized string LimbsHacked;			// Any limb (no heads) cut off
+//var localized string HeadsLopped;			// Any heads cut off (not exploded)
+var localized string ZombiesResurrected;","
+                                                                    
+                                                                         
+var localized string ZombiesResurrected;",localized
+1847,AWStatsScreen,Kizoky,20,21,PARSED,NewC1,"
+var localized string NewC1;","
+var localized string NewC1;",localized
+1847,AWStatsScreen,Kizoky,21,22,PARSED,NewC2,"
+var localized string NewC2;","
+var localized string NewC2;",localized
+1847,AWStatsScreen,Kizoky,22,23,PARSED,NewC3,"
+var localized string NewC3;","
+var localized string NewC3;",localized
+1847,AWStatsScreen,Kizoky,23,24,PARSED,NewItemNow,"
+var localized string NewItemNow;","
+var localized string NewItemNow;",localized
+1847,AWStatsScreen,Kizoky,24,26,PARSED,YesStr,"
+
+var localized string YesStr;","
+
+var localized string YesStr;",localized
+1847,AWStatsScreen,Kizoky,26,27,PARSED,NoStr,"
+var localized string NoStr;","
+var localized string NoStr;",localized
+1847,AWStatsScreen,Kizoky,27,29,PARSED,bMPupdate,"
+
+var bool bMPupdate;","
+
+var bool bMPupdate;",
+1847,AWStatsScreen,Kizoky,29,30,PARSED,bMP1|bMP2|bMP3,"
+var bool bMP1, bMP2, bMP3;","
+var bool bMP1, bMP2, bMP3;",
+1849,P2WeaponSelector,Kizoky,20,30,PARSED,AmmoBarColor|AmmoBarBGColor|NormalGroupElementColor|SelectedGroupElementColor|NormalWeaponElementColor|SelectedWeaponElementColor|NoAmmoWeaponColor|GroupCellColor,"
+
+// Configurable HUD variables.
+var() Color AmmoBarColor,
+					AmmoBarBGColor,
+					NormalGroupElementColor,
+					SelectedGroupElementColor,
+					NormalWeaponElementColor,
+					SelectedWeaponElementColor,
+					NoAmmoWeaponColor,
+					GroupCellColor;","
+
+                              
+var() Color AmmoBarColor,
+					AmmoBarBGColor,
+					NormalGroupElementColor,
+					SelectedGroupElementColor,
+					NormalWeaponElementColor,
+					SelectedWeaponElementColor,
+					NoAmmoWeaponColor,
+					GroupCellColor;",
+1849,P2WeaponSelector,Kizoky,30,35,PARSED,SelectorType,"
+
+var() enum ESelectorType {
+	STYPE_Normal,
+	STYPE_Carousel,
+}	SelectorType;","
+
+var() enum ESelectorType {
+	STYPE_Normal,
+	STYPE_Carousel,
+}	SelectorType;",
+1849,P2WeaponSelector,Kizoky,35,37,PARSED,GroupFont|GroupWNameFont,"
+
+var() Font				GroupFont, GroupWNameFont;","
+
+var() Font				GroupFont, GroupWNameFont;",
+1849,P2WeaponSelector,Kizoky,37,42,PARSED,AmmoBarHeightFact|GroupCellBorder|WeaponListIconScale|GroupBarWNameSpacing,"
+
+var() float				AmmoBarHeightFact,
+					GroupCellBorder,
+					WeaponListIconScale,
+					GroupBarWNameSpacing;","
+
+var() float				AmmoBarHeightFact,
+					GroupCellBorder,
+					WeaponListIconScale,
+					GroupBarWNameSpacing;",
+1849,P2WeaponSelector,Kizoky,42,44,PARSED,GroupFontSize|GroupWNameFontSize,"
+
+var() int				GroupFontSize, GroupWNameFontSize;","
+
+var() int				GroupFontSize, GroupWNameFontSize;",
+1849,P2WeaponSelector,Kizoky,44,45,PARSED,GroupBarPos,"
+var() P2EUtils.FloatRegion		GroupBarPos;","
+var() P2EUtils.FloatRegion		GroupBarPos;",
+1849,P2WeaponSelector,Kizoky,45,46,PARSED,ScrollingThruGroupSound|SelectedWeaponSound|BadWeaponSound,"
+var() Sound				ScrollingThruGroupSound, SelectedWeaponSound, BadWeaponSound;","
+var() Sound				ScrollingThruGroupSound, SelectedWeaponSound, BadWeaponSound;",
+1849,P2WeaponSelector,Kizoky,46,47,PARSED,GroupCellTex|SelectedGroupCellTex,"
+var() Texture				GroupCellTex, SelectedGroupCellTex;","
+var() Texture				GroupCellTex, SelectedGroupCellTex;",
+1849,P2WeaponSelector,Kizoky,47,48,PARSED,GroupCellScale,"
+var() vector				GroupCellScale;","
+var() vector				GroupCellScale;",
+1849,P2WeaponSelector,Kizoky,48,51,PARSED,CarouselRadius,"
+
+// Carousel-related vars.
+var() float				CarouselRadius;","
+
+                         
+var() float				CarouselRadius;",
+1849,P2WeaponSelector,Kizoky,51,52,PARSED,CarouselPos,"
+var() vector				CarouselPos;","
+var() vector				CarouselPos;",
+1849,P2WeaponSelector,Kizoky,52,54,PARSED,CarouselWBarSpacing|CarouselWNameSpacing,"
+
+var() float				CarouselWBarSpacing, CarouselWNameSpacing;","
+
+var() float				CarouselWBarSpacing, CarouselWNameSpacing;",
+1849,P2WeaponSelector,Kizoky,54,57,PARSED,WeaponGroups,"
+
+// Internal.
+var protected array<SInvGroupInfo>	WeaponGroups;","
+
+            
+var protected array<SInvGroupInfo>	WeaponGroups;",protected
+1849,P2WeaponSelector,Kizoky,57,62,PARSED,bHasErrandWeapon,"
+
+// All errand weapons are in group 0 and have a higher offset than the hands.
+// So all we would need is to check if the player has an errand weapon if he's
+// trying to switch to hands.
+var bool				bHasErrandWeapon;","
+
+                                                                             
+                                                                              
+                             
+var bool				bHasErrandWeapon;",
+1849,P2WeaponSelector,Kizoky,62,64,PARSED,SelectedGroupIndex|SelectedWListIndex,"
+
+var protected int			SelectedGroupIndex, SelectedWListIndex;","
+
+var protected int			SelectedGroupIndex, SelectedWListIndex;",protected
+1849,P2WeaponSelector,Kizoky,64,67,PARSED,WeaponGroupAngles,"
+
+// Array MUST match the length of WeaponGroups!!!
+var protected array<float>		WeaponGroupAngles;","
+
+                                                 
+var protected array<float>		WeaponGroupAngles;",protected
+1849,P2WeaponSelector,Kizoky,67,71,PARSED,CarouselAngle|CurCarouselRadius|DesCarouselAngle|WeaponAngle,"
+var protected float			CarouselAngle,
+					CurCarouselRadius,
+					DesCarouselAngle,
+					WeaponAngle;","
+var protected float			CarouselAngle,
+					CurCarouselRadius,
+					DesCarouselAngle,
+					WeaponAngle;",protected
+1849,P2WeaponSelector,Kizoky,71,74,PARSED,DesCarouselWLOffset|CurCarouselWLOffset,"
+
+// Internal HUD stuff. Primarily stuff that changes often.
+var protected float			DesCarouselWLOffset, CurCarouselWLOffset;","
+
+                                                          
+var protected float			DesCarouselWLOffset, CurCarouselWLOffset;",protected
+1849,P2WeaponSelector,Kizoky,74,75,PARSED,CurGroupWLPos|DesGroupWLPos,"
+var protected float			CurGroupWLPos, DesGroupWLPos;","
+var protected float			CurGroupWLPos, DesGroupWLPos;",protected
+1849,P2WeaponSelector,Kizoky,75,77,PARSED,CurCarouselPos|DesCarouselPos,"
+
+var protected vector			CurCarouselPos, DesCarouselPos;","
+
+var protected vector			CurCarouselPos, DesCarouselPos;",protected
+1849,P2WeaponSelector,Kizoky,77,78,PARSED,CurGroupCellSize|CurGroupRowPos|DesGroupRowPos,"
+var protected vector			CurGroupCellSize, CurGroupRowPos, DesGroupRowPos;","
+var protected vector			CurGroupCellSize, CurGroupRowPos, DesGroupRowPos;",protected
+1849,P2WeaponSelector,Kizoky,78,80,PARSED,CannotEmptyHandsNowMsg,"
+
+var localized string			CannotEmptyHandsNowMsg;","
+
+var localized string			CannotEmptyHandsNowMsg;",localized
+1849,P2WeaponSelector,Kizoky,80,82,PARSED,bFullScreen,"
+
+var globalconfig bool	bFullScreen;","
+
+var globalconfig bool	bFullScreen;",globalconfig
+1849,P2WeaponSelector,Kizoky,82,83,PARSED,TimeoutDelayNormal,"			// If true, draws the weapon selector on the entire screen instead of confining it
+var globalconfig float	TimeoutDelayNormal;","			                                                                                  
+var globalconfig float	TimeoutDelayNormal;",globalconfig
+1849,P2WeaponSelector,Kizoky,83,84,PARSED,TimeoutDelayAuto,"		// Auto-timeout delay (normal mode)
+var globalconfig float	TimeoutDelayAuto;","		                                   
+var globalconfig float	TimeoutDelayAuto;",globalconfig
+1849,P2WeaponSelector,Kizoky,84,85,PARSED,SelectorIdleTime,"		// Auto-timeout delay (auto-swap mode)
+var float SelectorIdleTime;","		                                      
+var float SelectorIdleTime;",
+1849,P2WeaponSelector,Kizoky,85,88,PARSED,bCarouselSelector,"						// Amount of time the weapon selector has been idle
+
+// xPatch: Customization
+var globalconfig bool bCarouselSelector;","						                                                   
+
+                        
+var globalconfig bool bCarouselSelector;",globalconfig
+1849,P2WeaponSelector,Kizoky,88,89,PARSED,bRememberLastWeapon,"
+var globalconfig bool bRememberLastWeapon;","
+var globalconfig bool bRememberLastWeapon;",globalconfig
+1849,P2WeaponSelector,Kizoky,89,90,PARSED,MyGroupCellTex,"
+var globalconfig Texture MyGroupCellTex;","
+var globalconfig Texture MyGroupCellTex;",globalconfig
+1849,P2WeaponSelector,Kizoky,90,92,PARSED,MyGroupCellColor|MySelectedGroupElementColor|MySelectedWeaponElementColor|MyAmmoBarBGColor|MyAmmoBarColor|MyNoAmmoWeaponColor,"
+var globalconfig Color MyGroupCellColor, MySelectedGroupElementColor, MySelectedWeaponElementColor,
+						MyAmmoBarBGColor, MyAmmoBarColor, MyNoAmmoWeaponColor;","
+var globalconfig Color MyGroupCellColor, MySelectedGroupElementColor, MySelectedWeaponElementColor,
+						MyAmmoBarBGColor, MyAmmoBarColor, MyNoAmmoWeaponColor;",globalconfig
+1850,P2InventorySelector,Kizoky,28,33,PARSED,MenuDrawInfo,"					// Miscellaneous items. Also, anything that doesn't match any of the above inventory groups goes into this one (mod items)
+
+///////////////////////////////////////////////////////////////////////////////
+// Properties
+///////////////////////////////////////////////////////////////////////////////
+var() DrawInfo MenuDrawInfo;","					                                                                                                                          
+
+                                                                               
+             
+                                                                               
+var() DrawInfo MenuDrawInfo;",
+1850,P2InventorySelector,Kizoky,33,34,PARSED,InvDescDrawInfo,"				// Where to draw the menu (as a function of Canvas 4:3 size)
+var() DrawInfo InvDescDrawInfo;","				                                                            
+var() DrawInfo InvDescDrawInfo;",
+1850,P2InventorySelector,Kizoky,34,35,PARSED,InvCountDrawInfo,"				// Where to draw the selected inventory description (as a function of Canvas 4:3 size)
+var() DrawInfo InvCountDrawInfo;","				                                                                                      
+var() DrawInfo InvCountDrawInfo;",
+1850,P2InventorySelector,Kizoky,35,36,PARSED,IconsPerRow,"			// Where to draw the inventory count (as a function of the inventory icon size). Lower-right corner.
+var() int IconsPerRow;","			                                                                                                    
+var() int IconsPerRow;",
+1850,P2InventorySelector,Kizoky,36,37,PARSED,InvInfoFont,"						// Number of inventory icons to draw per row
+var() Font InvInfoFont;","						                                            
+var() Font InvInfoFont;",
+1850,P2InventorySelector,Kizoky,37,38,PARSED,RowHeaderFont,"						// Font to use for drawing
+var() Font RowHeaderFont;","						                          
+var() Font RowHeaderFont;",
+1850,P2InventorySelector,Kizoky,38,39,PARSED,InvCountFont,"					
+var() Font InvCountFont;","					
+var() Font InvCountFont;",
+1850,P2InventorySelector,Kizoky,39,40,PARSED,BackgroundTex,"					
+var() Texture BackgroundTex;","					
+var() Texture BackgroundTex;",
+1850,P2InventorySelector,Kizoky,40,41,PARSED,BackgroundAlpha,"				// Texture of background
+var() float BackgroundAlpha;","				                        
+var() float BackgroundAlpha;",
+1850,P2InventorySelector,Kizoky,41,42,PARSED,LeftArrow,"				// Alpha of background
+var() Texture LeftArrow;","				                      
+var() Texture LeftArrow;",
+1850,P2InventorySelector,Kizoky,42,43,PARSED,RightArrow,"						// Left arrow (duh)
+var() Texture RightArrow;","						                   
+var() Texture RightArrow;",
+1850,P2InventorySelector,Kizoky,43,44,PARSED,RowHeader,"					// Right arrow (duh)
+var() Texture RowHeader[INV_GROUP_COUNT];","					                    
+var() Texture RowHeader[INV_GROUP_COUNT];",
+1850,P2InventorySelector,Kizoky,44,45,PARSED,RowTitle,"	// Row header
+var() localized string RowTitle[INV_GROUP_COUNT];","	             
+var() localized string RowTitle[INV_GROUP_COUNT];",localized
+1850,P2InventorySelector,Kizoky,45,46,PARSED,BadClickSound,"	// Row titles
+var() Sound BadClickSound;","	             
+var() Sound BadClickSound;",
+1850,P2InventorySelector,Kizoky,46,47,PARSED,GoodClickSound,"					// Sound played when clicking a disabled arrow
+var() Sound GoodClickSound;","					                                              
+var() Sound GoodClickSound;",
+1850,P2InventorySelector,Kizoky,47,48,PARSED,InventorySelectSound,"					// Sound played when clicking an enabled arrow
+var() Sound InventorySelectSound;","					                                              
+var() Sound InventorySelectSound;",
+1850,P2InventorySelector,Kizoky,48,49,PARSED,SelectChangeSound,"			// Sound made when selecting an inventory item and leaving menu
+var() Sound SelectChangeSound;","			                                                               
+var() Sound SelectChangeSound;",
+1850,P2InventorySelector,Kizoky,49,50,PARSED,BackgroundColor|SelectedColor|LockedArrowColor|UnlockedArrowColor|BorderColor,"				// Sound made when selection changes		
+var() Color BackgroundColor, SelectedColor, LockedArrowColor, UnlockedArrowColor, BorderColor;","				                                      
+var() Color BackgroundColor, SelectedColor, LockedArrowColor, UnlockedArrowColor, BorderColor;",
+1850,P2InventorySelector,Kizoky,50,51,PARSED,oldInvInfoFont|oldRowHeaderFont|oldInvCountFont,"	// xPatch: Colors are now properties
+var() Font oldInvInfoFont, oldRowHeaderFont, oldInvCountFont;","	                                    
+var() Font oldInvInfoFont, oldRowHeaderFont, oldInvCountFont;",
+1850,P2InventorySelector,Kizoky,51,56,PARSED,bMenuVisible,"									// xPatch: old plain fonts
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var bool bMenuVisible;","									                          
+
+                                                                               
+       
+                                                                               
+var bool bMenuVisible;",
+1850,P2InventorySelector,Kizoky,56,57,PARSED,DisplayItems,"						// True if we're in the menu
+var array<DisplayItem> DisplayItems;","						                            
+var array<DisplayItem> DisplayItems;",
+1850,P2InventorySelector,Kizoky,57,58,PARSED,SelectOffset,"		// List of items we should draw
+var int SelectOffset[INV_GROUP_COUNT];","		                               
+var int SelectOffset[INV_GROUP_COUNT];",
+1850,P2InventorySelector,Kizoky,58,59,PARSED,ItemCount,"		// Offset of current icon selections
+var int ItemCount[INV_GROUP_COUNT];","		                                    
+var int ItemCount[INV_GROUP_COUNT];",
+1850,P2InventorySelector,Kizoky,59,60,PARSED,bLockLeftArrow,"		// Count of items per row, so we don't have to parse the entire array every frame
+var byte bLockLeftArrow[INV_GROUP_COUNT];","		                                                                                 
+var byte bLockLeftArrow[INV_GROUP_COUNT];",
+1850,P2InventorySelector,Kizoky,60,61,PARSED,bLockRightArrow,"
+var byte bLockRightArrow[INV_GROUP_COUNT];","
+var byte bLockRightArrow[INV_GROUP_COUNT];",
+1850,P2InventorySelector,Kizoky,61,62,PARSED,HelpTitle|HelpText,"
+var string HelpTitle, HelpText;","
+var string HelpTitle, HelpText;",
+1850,P2InventorySelector,Kizoky,62,63,PARSED,SelectedItem,"				// Inventory information
+var int SelectedItem;","				                        
+var int SelectedItem;",
+1850,P2InventorySelector,Kizoky,63,64,PARSED,SelectedLeftArrow,"						// Which item we have selected, -1 for none
+var int SelectedLeftArrow;","						                                           
+var int SelectedLeftArrow;",
+1850,P2InventorySelector,Kizoky,64,65,PARSED,SelectedRightArrow,"					// Which left arrow we have selected, -1 for none
+var int SelectedRightArrow;","					                                                 
+var int SelectedRightArrow;",
+1850,P2InventorySelector,Kizoky,65,66,PARSED,bUpdateMouseSelection,"					// Which right arrow we have selected, -1 for none
+var bool bUpdateMouseSelection;","					                                                  
+var bool bUpdateMouseSelection;",
+1850,P2InventorySelector,Kizoky,66,67,PARSED,SetMouseX|SetMouseY,"				// True if we should update the mouse selection
+var int SetMouseX, SetMouseY;","				                                               
+var int SetMouseX, SetMouseY;",
+1850,P2InventorySelector,Kizoky,67,72,PARSED,FancyFont,"
+
+///////////////////////////////////////////////////////////////////////////////
+// xPatch: Customization
+///////////////////////////////////////////////////////////////////////////////
+var globalconfig bool FancyFont;","
+
+                                                                               
+                        
+                                                                               
+var globalconfig bool FancyFont;",globalconfig
+1850,P2InventorySelector,Kizoky,72,73,PARSED,MyLeftArrow,"
+var globalconfig Texture MyLeftArrow;","
+var globalconfig Texture MyLeftArrow;",globalconfig
+1850,P2InventorySelector,Kizoky,73,74,PARSED,MyRightArrow,"							// Left arrow (duh)
+var globalconfig Texture MyRightArrow;","							                   
+var globalconfig Texture MyRightArrow;",globalconfig
+1850,P2InventorySelector,Kizoky,74,75,PARSED,MyBackgroundColor|MySelectedColor|MyLockedArrowColor|MyUnlockedArrowColor|MyBorderColor,"						// Right arrow (duh)
+var globalconfig Color MyBackgroundColor, MySelectedColor, MyLockedArrowColor, MyUnlockedArrowColor, MyBorderColor;","						                    
+var globalconfig Color MyBackgroundColor, MySelectedColor, MyLockedArrowColor, MyUnlockedArrowColor, MyBorderColor;",globalconfig
+1850,P2InventorySelector,Kizoky,75,76,PARSED,bReady,"
+var bool bReady;","
+var bool bReady;",
+1851,AWGameState,Kizoky,8,13,PARSED,BryanSurvived,"
+
+// Stats for AW
+//var travel int ZombiesKilledOverall;	// Total zombies killed in game
+//var travel int ZombiesResurrected;		// total number of zombies brought back to 'life'
+var travel int BryanSurvived;","
+
+               
+                                                                      
+                                                                                       
+var travel int BryanSurvived;",travel
+1851,AWGameState,Kizoky,13,18,PARSED,KillElephantsScythe,"			// If RWS Bryan doesn't get killed in the Vince House level
+										// defaults to 1.0, which says he's alive. When he dies
+										// he tells the player about it so he can count it up.
+//var travel int KillCowsTime;			// Time it took player to kill all the cows
+//var travel int KillPigeonsTime;		// Time it took player to kill all the pigeons
+var travel int KillElephantsScythe;","			                                                           
+										                                                       
+										                                                      
+                                                                            
+                                                                                 
+var travel int KillElephantsScythe;",travel
+1851,AWGameState,Kizoky,18,23,PARSED,LostSledgeInCow,"	// If all the elephants were killed with the scythe
+										// When an elephant is killed by anything other than the scythe
+										// this is set to 0.0
+//var travel int LimbsHacked;			// Any limb (no heads) cut off
+//var travel int HeadsLopped;			// Any heads cut off (not exploded)
+var travel int LostSledgeInCow;","	                                                   
+										                                                               
+										                     
+                                                              
+                                                                   
+var travel int LostSledgeInCow;",travel
+1851,AWGameState,Kizoky,23,30,PARSED,Killed0,"		// Number of sledges lost in the butts of cows
+
+// Tags for unique events in game--correspond to in game AWTrigger tags for these jobs
+//var name CowKillTag;
+//var name ElephantsKillTag;
+
+// Stat nums
+var int Killed0;","		                                              
+
+                                                                                      
+                      
+                            
+
+            
+var int Killed0;",
+1851,AWGameState,Kizoky,30,31,PARSED,Killed1,"
+var int Killed1;","
+var int Killed1;",
+1851,AWGameState,Kizoky,31,32,PARSED,Killed2,"
+var int Killed2;","
+var int Killed2;",
+1851,AWGameState,Kizoky,32,33,PARSED,Killed3,"
+var int Killed3;","
+var int Killed3;",
+1851,AWGameState,Kizoky,33,34,PARSED,Killed4,"
+var int Killed4;","
+var int Killed4;",
+1851,AWGameState,Kizoky,34,35,PARSED,Killed5,"
+var int Killed5;","
+var int Killed5;",
+1851,AWGameState,Kizoky,35,36,PARSED,Killed6,"
+var int Killed6;","
+var int Killed6;",
+1851,AWGameState,Kizoky,36,37,PARSED,Killed7,"
+var int Killed7;","
+var int Killed7;",
+1851,AWGameState,Kizoky,37,38,PARSED,Killed8,"
+var int Killed8;","
+var int Killed8;",
+1851,AWGameState,Kizoky,38,39,PARSED,Killed9,"
+var int Killed9;","
+var int Killed9;",
+1851,AWGameState,Kizoky,39,40,PARSED,Killed10,"
+var int Killed10;","
+var int Killed10;",
+1851,AWGameState,Kizoky,40,41,PARSED,SledgesLostMax,"
+var int SledgesLostMax;","
+var int SledgesLostMax;",
+1851,AWGameState,Kizoky,41,42,PARSED,LimbCutRatio,"
+var int LimbCutRatio;","
+var int LimbCutRatio;",
+1851,AWGameState,Kizoky,42,43,PARSED,LimbCutMin,"
+var int LimbCutMin;","
+var int LimbCutMin;",
+1851,AWGameState,Kizoky,43,45,PARSED,CowSledgeRanking,"
+// New stat rankings
+var localized string CowSledgeRanking;","
+                    
+var localized string CowSledgeRanking;",localized
+1854,P2CheatManager,STP,8,11,PARSED,FanaticsTalking,"
+
+
+var Sound FanaticsTalking;","
+
+
+var Sound FanaticsTalking;",
+1854,P2CheatManager,Kizoky,10,13,PARSED,BulletEffect,"
+
+
+var() CameraEffect BulletEffect;","
+
+
+var() CameraEffect BulletEffect;",
+1854,P2CheatManager,Kizoky,13,14,PARSED,FanaticsTalking|KrotchyTalking|MikeJTalking|ZombieTalking|DudeTalking,"
+var Sound FanaticsTalking, KrotchyTalking, MikeJTalking, ZombieTalking, DudeTalking;","
+var Sound FanaticsTalking, KrotchyTalking, MikeJTalking, ZombieTalking, DudeTalking;",
+1854,P2CheatManager,Kizoky,14,15,PARSED,WrongItemSound,"
+var array<Sound> WrongItemSound;","
+var array<Sound> WrongItemSound;",
+1854,P2CheatManager,Kizoky,15,16,PARSED,bts|bte,"
+var sound bts, bte;","
+var sound bts, bte;",
+1854,P2CheatManager,Kizoky,16,17,PARSED,DogSkins,"
+var array<Material> DogSkins;","
+var array<Material> DogSkins;",
+1854,P2CheatManager,Kizoky,17,18,PARSED,CatSkins,"
+var array<Material> CatSkins;","
+var array<Material> CatSkins;",
+1854,P2CheatManager,Kizoky,18,20,PARSED,ValidMailDrops,"
+
+var array<NavigationPoint> ValidMailDrops;","
+
+var array<NavigationPoint> ValidMailDrops;",
+1854,P2CheatManager,Kizoky,20,22,PARSED,EarthGravity|MoonGravity,"
+
+var Vector EarthGravity, MoonGravity;","
+
+var Vector EarthGravity, MoonGravity;",
+1854,P2CheatManager,Kizoky,22,24,PARSED,bPeeAll,"
+
+var bool bPeeAll;","
+
+var bool bPeeAll;",
+1854,P2CheatManager,Kizoky,36,38,PARSED,LoadoutDays,"
+
+var() array<LoadoutList> LoadoutDays;","
+
+var() array<LoadoutList> LoadoutDays;",
+1854,P2CheatManager,Kizoky,38,40,PARSED,NoSkeletonsText,"	// List of items per day
+
+var const localized string	NoSkeletonsText;","	                        
+
+var const localized string	NoSkeletonsText;",const|localized
+1854,P2CheatManager,Kizoky,40,41,PARSED,NightModeOffText,"
+var const localized string	NightModeOffText;","
+var const localized string	NightModeOffText;",const|localized
+1855,P2AchievementManager,Kizoky,8,10,PARSED,bDisplayAchievements,"
+
+var globalconfig bool bDisplayAchievements;","
+
+var globalconfig bool bDisplayAchievements;",globalconfig
+1855,P2AchievementManager,Kizoky,10,11,PARSED,HiddenAchievementString,"
+var localized string HiddenAchievementString;","
+var localized string HiddenAchievementString;",localized
+1857,AWPostalDude,Kizoky,7,12,PARSED,PreInjuryHeadSkin,"
+	
+///////////////////////////////////////////////////////////////////////////////
+// Public vars
+///////////////////////////////////////////////////////////////////////////////
+var() Material PreInjuryHeadSkin;","
+	
+                                                                               
+              
+                                                                               
+var() Material PreInjuryHeadSkin;",
+1857,AWPostalDude,Kizoky,12,13,PARSED,PostInjuryHeadSkin,"
+var() Material PostInjuryHeadSkin;","
+var() Material PostInjuryHeadSkin;",
+1857,AWPostalDude,Kizoky,13,14,PARSED,ExpectedHeadMesh,"
+var Mesh ExpectedHeadMesh;","
+var Mesh ExpectedHeadMesh;",
+1857,AWPostalDude,Kizoky,14,15,PARSED,OldHeadMesh,"
+var Mesh OldHeadMesh;","
+var Mesh OldHeadMesh;",
+1857,AWPostalDude,Kizoky,15,16,PARSED,GrenadeSuicideEnhanced,"
+var Material GrenadeSuicideEnhanced;","
+var Material GrenadeSuicideEnhanced;",
+1857,AWPostalDude,Kizoky,16,19,PARSED,PreClothesChangeHeadSkin,"
+
+// xPatch:
+var Material PreClothesChangeHeadSkin;","
+
+          
+var Material PreClothesChangeHeadSkin;",
+1857,AWPostalDude,Kizoky,19,20,PARSED,ADJUST_RELATIVE_HEAD_Y_OLD,"
+var float ADJUST_RELATIVE_HEAD_Y_OLD;","
+var float ADJUST_RELATIVE_HEAD_Y_OLD;",
+1857,AWPostalDude,Kizoky,20,21,PARSED,LeftHandBird,"
+var HandsWeapon LeftHandBird;","
+var HandsWeapon LeftHandBird;",
+1857,AWPostalDude,Kizoky,21,22,PARSED,LeftHandBirdClass,"				// Paradise Lost ""Fuck You"" feature backport!
+var class<HandsWeapon> LeftHandBirdClass;","				                                             
+var class<HandsWeapon> LeftHandBirdClass;",
+1857,AWPostalDude,Kizoky,24,25,PARSED,GUNBELT_INDEX,"			// Skin index of the gun to turn off in the gunbelt
+var int GUNBELT_INDEX;","			                                                   
+var int GUNBELT_INDEX;",
+1857,AWPostalDude,Kizoky,25,26,PARSED,ExpectedGunbeltMesh,"				// Index for the gunbelt bolton
+var StaticMesh ExpectedGunbeltMesh;","				                               
+var StaticMesh ExpectedGunbeltMesh;",
+1857,AWPostalDude,Kizoky,26,27,PARSED,InvisiblePistolTex,"			// Mesh of the gunbelt
+var Material InvisiblePistolTex;","			                      
+var Material InvisiblePistolTex;",
+1857,AWPostalDude,Kizoky,27,28,PARSED,VisiblePistolTex,"		// Material to use for the pistol when it's invisible
+var Material VisiblePistolTex;","		                                                     
+var Material VisiblePistolTex;",
+1857,AWPostalDude,Kizoky,28,29,PARSED,MaxAllowedList,"		// Material to use when the pistol's turned back on
+var array<byte> MaxAllowedList;","		                                                   
+var array<byte> MaxAllowedList;",
+1858,DudeTalkMarker,Kizoky,9,14,PARSED,WaitTime,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+var float WaitTime;","
+
+                                                                               
+       
+                                                                               
+var float WaitTime;",
+1858,DudeTalkMarker,Kizoky,14,15,PARSED,WaitTimeRand,"
+var float WaitTimeRand;","
+var float WaitTimeRand;",
+1858,DudeTalkMarker,Kizoky,15,16,PARSED,RedoTime,"		// random extra added to waittime each wait
+var float RedoTime;","		                                           
+var float RedoTime;",
+1858,DudeTalkMarker,Kizoky,16,17,PARSED,DudeSaying,"
+var array<Sound> DudeSaying;","
+var array<Sound> DudeSaying;",
+1858,DudeTalkMarker,Kizoky,17,18,PARSED,UseVolume,"
+var float UseVolume;","
+var float UseVolume;",
+1858,DudeTalkMarker,Kizoky,18,19,PARSED,UseRadius,"
+var float UseRadius;","
+var float UseRadius;",
+1859,GameSinglePlayer,STP,11,14,PARSED,NewCatTime,"
+
+
+var float NewCatTime;","
+
+
+var float NewCatTime;",
+1859,GameSinglePlayer,STP,14,15,PARSED,CatRainTime,"	// When we'll make a new cat
+var float CatRainTime;","	                             
+var float CatRainTime;",
+1859,GameSinglePlayer,STP,15,16,PARSED,bRainingCats,"	// When we'll start raining again
+var bool  bRainingCats;","	                                  
+var bool  bRainingCats;",
+1859,GameSinglePlayer,Kizoky,11,14,PARSED,NewCatTime,"
+
+
+var float NewCatTime;","
+
+
+var float NewCatTime;",
+1859,GameSinglePlayer,Kizoky,14,15,PARSED,CatRainTime,"	// When we'll make a new cat
+var float CatRainTime;","	                            
+var float CatRainTime;",
+1859,GameSinglePlayer,Kizoky,15,16,PARSED,bRainingCats,"	// When we'll start raining again
+var bool  bRainingCats;","	                                 
+var bool  bRainingCats;",
+1860,MeshLoader,STP,12,20,PARSED,PreloadMeshesOnStartup,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+// 1 means it will maintain references to a lot of Meshs using the MeshLoader in the Entry level. 
+// 0 means it won't let the MeshLoader do anything.
+var ()globalconfig int PreloadMeshesOnStartup;","
+
+                                                                                
+                                   
+                                                                                
+
+                                                                                                   
+                                                    
+var ()globalconfig int PreloadMeshesOnStartup;",globalconfig
+1860,MeshLoader,STP,20,22,PARSED,CheckMeshes,"
+
+var() array<Mesh> CheckMeshes;","
+
+var() array<Mesh> CheckMeshes;",
+1860,MeshLoader,Kizoky,12,20,PARSED,PreloadMeshesOnStartup,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+// 1 means it will maintain references to a lot of Meshs using the MeshLoader in the Entry level. 
+// 0 means it won't let the MeshLoader do anything.
+var ()globalconfig int PreloadMeshesOnStartup;","
+
+                                                                               
+                                  
+                                                                               
+
+                                                                                                  
+                                                   
+var ()globalconfig int PreloadMeshesOnStartup;",globalconfig
+1860,MeshLoader,Kizoky,20,22,PARSED,CheckMeshes,"
+
+var() array<Mesh> CheckMeshes;","
+
+var() array<Mesh> CheckMeshes;",
+1861,TextureLoader,STP,12,20,PARSED,PreloadTexturesOnStartup,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+// 1 means it will maintain references to a lot of textures using the TextureLoader in the Entry level. 
+// 0 means it won't let the TextureLoader do anything.
+var ()globalconfig int PreloadTexturesOnStartup;","
+
+                                                                                
+                                   
+                                                                                
+
+                                                                                                         
+                                                       
+var ()globalconfig int PreloadTexturesOnStartup;",globalconfig
+1861,TextureLoader,STP,20,22,PARSED,CheckTextures,"
+
+var() array<Material> CheckTextures;","
+
+var() array<Material> CheckTextures;",
+1861,TextureLoader,Kizoky,12,20,PARSED,PreloadTexturesOnStartup,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+// 1 means it will maintain references to a lot of textures using the TextureLoader in the Entry level. 
+// 0 means it won't let the TextureLoader do anything.
+var ()globalconfig int PreloadTexturesOnStartup;","
+
+                                                                               
+                                  
+                                                                               
+
+                                                                                                        
+                                                      
+var ()globalconfig int PreloadTexturesOnStartup;",globalconfig
+1861,TextureLoader,Kizoky,20,22,PARSED,CheckTextures,"
+
+var() array<Material> CheckTextures;","
+
+var() array<Material> CheckTextures;",
+1863,AchievementHUD,Kizoky,4,7,PARSED,AchName|AchDesc,"
+
+// Achievement data
+var string AchName, AchDesc;","
+
+                   
+var string AchName, AchDesc;",
+1863,AchievementHUD,Kizoky,7,8,PARSED,AchIcon,"
+var Texture AchIcon;","
+var Texture AchIcon;",
+1863,AchievementHUD,Kizoky,8,9,PARSED,AchTimeStart,"
+var float AchTimeStart;","
+var float AchTimeStart;",
+1863,AchievementHUD,Kizoky,9,11,PARSED,UnlockMsg,"
+
+var localized string UnlockMsg;","
+
+var localized string UnlockMsg;",localized

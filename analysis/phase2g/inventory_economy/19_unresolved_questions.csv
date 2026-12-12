@@ -1,0 +1,9 @@
+question,current_state,why_unresolved,next_step
+Where money is displayed on the HUD,no money-specific HUD property was located,"P2AmmoInv has bShowAmmoOnHud, but no equivalent for currency",examine HUD classes in a later phase
+Whether death drops or destroys inventory,no drop call in the analysed Died bodies,Phase 2E death handling was not re-analysed here,trace Pawn.Died and Destroyed in full
+The exact item set a day boundary removes,"TakeFromPlayerList is data, not code",the list contents live in shipped DayBase defaults,extract DayBase TakeFromPlayerList entries
+Whether money survives a normal (non-cheat) day change,SetDay is cheat-gated; the normal path was not located,no non-cheat day-advance function was identified,trace bChangeDayPostTravel handling
+What ATMTrigger is actually used for in maps,the class carries no money logic,it is a generic trigger with a breakable marker,inspect map actor placement
+Whether an infinite-ammo path bypasses AmmoCountPerShot,InfiniteAmmoInv exists but its bodies were not analysed,out of scope for the analysed set,analyse InfiniteAmmoInv
+Save/load serialisation of inventory,no dedicated handler was located,persistence inferred from `var travel` only,trace savegame serialisation
+Property coverage for 183 v5100 inventory classes,Phase 2D left 182 Inventory-package classes with no property rows,"an extraction gap, not a game fact",re-extract properties for the Inventory package

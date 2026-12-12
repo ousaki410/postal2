@@ -1,0 +1,8 @@
+metric,value,source,certainty
+inventory_classes,570,23_derived_counts.csv,CONFIRMED
+pickup_implementations_inherited,3054,23_derived_counts.csv,CONFIRMED
+pickup_implementations_own,167,23_derived_counts.csv,CONFIRMED
+ownership_relations,12,23_derived_counts.csv (OWNERSHIP family),CONFIRMED
+possession_edges,595,23_derived_counts.csv (STATE scoped functions),CONFIRMED
+inventory_transfer_edges,31,23_derived_counts.csv (DROPPING family),CONFIRMED
+replication_associations,4,23_derived_counts.csv (ATTACHMENT family),CONFIRMED

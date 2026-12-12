@@ -1,0 +1,34 @@
+Package Version:118/2
+Build:Unknown
+Branch:UELib.Branch.DefaultEngineBranch
+Package Flags:0x1:AllowDownload;
+Names Count:277 Names Offset:64 Exports Count:172 Exports Offset:41478 Imports Count:150 Imports Offset:40172
+GUID:4AC039C54FC3EDD965502C841FCC49AD
+Generations Count:1
+Performing command: 'obj decompile PLBase.PLMover.RemoveRider'
+function RemoveRider()
+{
+	local @NULL Rider;
+
+	// End:0x0D
+	if(__NFUN_114__(Rider, none))
+	{
+		return;
+	}
+	i = 0;
+	J0x14:
+
+	// End:0x4F [Loop If]
+	if(__NFUN_150__(i, Riders.Length))
+	{
+		// End:0x45
+		if(__NFUN_114__(Riders[i], Rider))
+		{
+			Riders.Remove(i, 1);
+		}
+		__NFUN_165__(i);
+		// [Loop Continue]
+		goto J0x14;
+	}
+	return;
+}

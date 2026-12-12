@@ -1,0 +1,8816 @@
+{
+ "AWStartuplogo.fuk": [],
+ "AWstartup.fuk": [],
+ "Brewery.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Brewery",
+   "name": "Telepad1",
+   "path": "Brewery.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"IndyPad\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": "\"Industry#BrewPad?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Brewery",
+   "name": "Telepad5",
+   "path": "Brewery.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Gimp\"",
+    "TelemarketerTag": "\"GimpMarker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Brewery",
+   "name": "Telemarketer5",
+   "path": "Brewery.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"GimpMarker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Bridge.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Bridge",
+   "name": "Telepad0",
+   "path": "Bridge.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"BridgePad1Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Bridge",
+   "name": "Telemarketer0",
+   "path": "Bridge.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"BridgePad1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Church.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Church",
+   "name": "Telepad5",
+   "path": "Church.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad7\"",
+    "TelemarketerTag": "\"church7marker\"",
+    "TravelRadius": null,
+    "URL": "\"Highlands#Pad7?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Church",
+   "name": "Telepad0",
+   "path": "Church.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad8\"",
+    "TelemarketerTag": "\"church8marker\"",
+    "TravelRadius": null,
+    "URL": "\"Highlands#Pad8?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Church",
+   "name": "Telepad6",
+   "path": "Church.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad9\"",
+    "TelemarketerTag": "\"church9marker\"",
+    "TravelRadius": null,
+    "URL": "\"underhub#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Church",
+   "name": "Telemarketer0",
+   "path": "Church.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"church8marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Church",
+   "name": "Telemarketer3",
+   "path": "Church.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"church9marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Church",
+   "name": "Telemarketer6",
+   "path": "Church.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"church7marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Compound.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Compound",
+   "name": "Telepad1",
+   "path": "Compound.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Cmpd1Marker\"",
+    "TravelRadius": null,
+    "URL": "\"Highlands#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Compound",
+   "name": "Telemarketer0",
+   "path": "Compound.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Cmpd1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "CowPasture.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "CowPasture",
+   "name": "Telepad0",
+   "path": "CowPasture.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Pad1Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "CowPasture",
+   "name": "Telepad2",
+   "path": "CowPasture.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": "\"LowerParadise2#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "CowPasture",
+   "name": "Telemarketer0",
+   "path": "CowPasture.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Credits.fuk": [],
+ "DogPound.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "DogPound",
+   "name": "Telepad0",
+   "path": "DogPound.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Pad1Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "DogPound",
+   "name": "Telemarketer0",
+   "path": "DogPound.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "EastMall.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "EastMall",
+   "name": "Telepad16",
+   "path": "EastMall.Telepad16",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"East2Marker\"",
+    "TravelRadius": null,
+    "URL": "\"Highlands#Pad9?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "EastMall",
+   "name": "Telepad1",
+   "path": "EastMall.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"mall1_marker\"",
+    "TravelRadius": null,
+    "URL": "\"rwsblock#Pad6?Peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "EastMall",
+   "name": "Telepad12",
+   "path": "EastMall.Telepad12",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"East3Marker\"",
+    "TravelRadius": null,
+    "URL": "\"WestMall#Pad4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "EastMall",
+   "name": "Telemarketer1",
+   "path": "EastMall.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mall1_marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "EastMall",
+   "name": "Telemarketer19",
+   "path": "EastMall.Telemarketer19",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"East2Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "EastMall",
+   "name": "Telemarketer18",
+   "path": "EastMall.Telemarketer18",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"East3Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "EasterArena.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "EasterArena",
+   "name": "Telepad0",
+   "path": "EasterArena.Telepad0",
+   "props": {
+    "LinkpadTag": "\"EasterExit\"",
+    "Tag": "\"EasterExitPad\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": "\"forest#EasterEntrancePad?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "EasterArena",
+   "name": "Telemarketer0",
+   "path": "EasterArena.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"EasterExit\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ElephantPreserve.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ElephantPreserve",
+   "name": "Telepad0",
+   "path": "ElephantPreserve.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Pad1Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ElephantPreserve",
+   "name": "Telemarketer0",
+   "path": "ElephantPreserve.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Entry.fuk": [],
+ "Estates.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Estates",
+   "name": "Telepad0",
+   "path": "Estates.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"estatemarker_1\"",
+    "TravelRadius": null,
+    "URL": "\"rwsblock#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Estates",
+   "name": "Telepad2",
+   "path": "Estates.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"estatemarker_3\"",
+    "TravelRadius": null,
+    "URL": "\"rwsblock#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Estates",
+   "name": "Telepad1",
+   "path": "Estates.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"estatemarker_2\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-3#pod7?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Estates",
+   "name": "Telemarketer0",
+   "path": "Estates.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"estatemarker_1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Estates",
+   "name": "Telemarketer2",
+   "path": "Estates.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"estatemarker_3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Estates",
+   "name": "Telemarketer1",
+   "path": "Estates.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"estatemarker_2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Gayfish.fuk": [
+  {
+   "cls": "Telemarketer",
+   "group": "Gayfish",
+   "name": "Telemarketer0",
+   "path": "Gayfish.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Gayfish2.fuk": [
+  {
+   "cls": "Telemarketer",
+   "group": "Gayfish2",
+   "name": "Telemarketer0",
+   "path": "Gayfish2.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Greenbelt1.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Greenbelt1",
+   "name": "Telepad0",
+   "path": "Greenbelt1.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad4\"",
+    "TelemarketerTag": "\"GreenbeltPad4_marker\"",
+    "TravelRadius": null,
+    "URL": "\"Industry2#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Greenbelt1",
+   "name": "Telepad5",
+   "path": "Greenbelt1.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"GreenbeltPad1_marker\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-1#Pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Greenbelt1",
+   "name": "Telepad1",
+   "path": "Greenbelt1.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"Green1Marker3\"",
+    "TravelRadius": null,
+    "URL": "\"Greenbelt2#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Greenbelt1",
+   "name": "Telepad2",
+   "path": "Greenbelt1.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"GreenbeltPad2_marker\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-2#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Greenbelt1",
+   "name": "Telemarketer1",
+   "path": "Greenbelt1.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"GreenbeltPad1_marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Greenbelt1",
+   "name": "Telemarketer0",
+   "path": "Greenbelt1.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"GreenbeltPad4_marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Greenbelt1",
+   "name": "Telemarketer3",
+   "path": "Greenbelt1.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"GreenbeltPad2_marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Greenbelt1",
+   "name": "Telemarketer2",
+   "path": "Greenbelt1.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green1Marker3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Greenbelt2.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Greenbelt2",
+   "name": "Telepad2",
+   "path": "Greenbelt2.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad7\"",
+    "TelemarketerTag": "\"Green2Marker7\"",
+    "TravelRadius": null,
+    "URL": "\"Junkyard#Pad7?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Greenbelt2",
+   "name": "Telepad4",
+   "path": "Greenbelt2.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad4\"",
+    "TelemarketerTag": "\"Green2Marker4\"",
+    "TravelRadius": null,
+    "URL": "\"Industry#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Greenbelt2",
+   "name": "Telepad3",
+   "path": "Greenbelt2.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad5\"",
+    "TelemarketerTag": "\"Green2Marker5\"",
+    "TravelRadius": null,
+    "URL": "\"Industry2#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Greenbelt2",
+   "name": "Telepad0",
+   "path": "Greenbelt2.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"Green2Marker2\"",
+    "TravelRadius": null,
+    "URL": "\"Napalm#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Greenbelt2",
+   "name": "Telepad1",
+   "path": "Greenbelt2.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"Green2Marker3\"",
+    "TravelRadius": null,
+    "URL": "\"Highlands#Pad4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Greenbelt2",
+   "name": "Telepad6",
+   "path": "Greenbelt2.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"napalmreturn\"",
+    "TelemarketerTag": "\"NapalmMarker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Greenbelt2",
+   "name": "Telepad5",
+   "path": "Greenbelt2.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad6\"",
+    "TelemarketerTag": "\"Green2Marker6\"",
+    "TravelRadius": null,
+    "URL": "\"Industry2#Pad4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Greenbelt2",
+   "name": "Telepad7",
+   "path": "Greenbelt2.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Green2Marker1\"",
+    "TravelRadius": null,
+    "URL": "\"Greenbelt1#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Greenbelt2",
+   "name": "Telemarketer0",
+   "path": "Greenbelt2.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker7\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Greenbelt2",
+   "name": "Telemarketer2",
+   "path": "Greenbelt2.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker4\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Greenbelt2",
+   "name": "Telemarketer1",
+   "path": "Greenbelt2.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Greenbelt2",
+   "name": "Telemarketer3",
+   "path": "Greenbelt2.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Greenbelt2",
+   "name": "Telemarketer6",
+   "path": "Greenbelt2.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Greenbelt2",
+   "name": "Telemarketer5",
+   "path": "Greenbelt2.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Greenbelt2",
+   "name": "Telemarketer4",
+   "path": "Greenbelt2.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker6\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Greenbelt2",
+   "name": "Telemarketer7",
+   "path": "Greenbelt2.Telemarketer7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"NapalmMarker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Highlands.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Highlands",
+   "name": "Telepad17",
+   "path": "Highlands.Telepad17",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad10\"",
+    "TelemarketerTag": "\"High10Marker\"",
+    "TravelRadius": null,
+    "URL": "\"WestMall#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Highlands",
+   "name": "Telepad4",
+   "path": "Highlands.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad9\"",
+    "TelemarketerTag": "\"High9Marker\"",
+    "TravelRadius": null,
+    "URL": "\"EastMall#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Highlands",
+   "name": "Telepad5",
+   "path": "Highlands.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad7\"",
+    "TelemarketerTag": "\"high7marker\"",
+    "TravelRadius": null,
+    "URL": "\"Church#Pad7?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Highlands",
+   "name": "Telepad1",
+   "path": "Highlands.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad5\"",
+    "TelemarketerTag": "\"high5marker\"",
+    "TravelRadius": null,
+    "URL": "\"rwsblock#pod5?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Highlands",
+   "name": "Telepad3",
+   "path": "Highlands.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"CompoundTelemarketer\"",
+    "TravelRadius": null,
+    "URL": "\"Compound#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Highlands",
+   "name": "Telepad2",
+   "path": "Highlands.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"high3marker\"",
+    "TravelRadius": null,
+    "URL": "\"Industry#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Highlands",
+   "name": "Telepad0",
+   "path": "Highlands.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"high2_marker\"",
+    "TravelRadius": null,
+    "URL": "\"WestMall#Pad2?Peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Highlands",
+   "name": "Telepad6",
+   "path": "Highlands.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad8\"",
+    "TelemarketerTag": "\"high8marker\"",
+    "TravelRadius": null,
+    "URL": "\"Church#Pad8?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Highlands",
+   "name": "Telepad7",
+   "path": "Highlands.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad4\"",
+    "TelemarketerTag": "\"high4marker\"",
+    "TravelRadius": null,
+    "URL": "\"Greenbelt2#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Highlands",
+   "name": "Telemarketer3",
+   "path": "Highlands.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"high8marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Highlands",
+   "name": "Telemarketer1",
+   "path": "Highlands.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"high3marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Highlands",
+   "name": "Telemarketer0",
+   "path": "Highlands.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"high2_marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Highlands",
+   "name": "Telemarketer2",
+   "path": "Highlands.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"CompoundTelemarketer\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Highlands",
+   "name": "Telemarketer4",
+   "path": "Highlands.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"high5marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Highlands",
+   "name": "Telemarketer5",
+   "path": "Highlands.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"High10Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Highlands",
+   "name": "Telemarketer6",
+   "path": "Highlands.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"high7marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Highlands",
+   "name": "Telemarketer8",
+   "path": "Highlands.Telemarketer8",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"High9Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Highlands",
+   "name": "Telemarketer7",
+   "path": "Highlands.Telemarketer7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"high4marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "HomeAtNight.fuk": [],
+ "Hospital.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Hospital",
+   "name": "Telepad0",
+   "path": "Hospital.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"HospitalPad\"",
+    "TelemarketerTag": "\"HospitalMarketer\"",
+    "TravelRadius": null,
+    "URL": "\"LowerParadise#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Hospital",
+   "name": "Telemarketer0",
+   "path": "Hospital.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"HospitalMarketer\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Industry.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Industry",
+   "name": "Telepad1",
+   "path": "Industry.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"BrewPad\"",
+    "TelemarketerTag": "\"IndyBrewMarker\"",
+    "TravelRadius": null,
+    "URL": "\"Brewery#IndyPad?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Industry",
+   "name": "Telepad2",
+   "path": "Industry.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"Indy2marker\"",
+    "TravelRadius": null,
+    "URL": "\"Greenbelt2#Pad4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Industry",
+   "name": "Telepad3",
+   "path": "Industry.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"Indy3marker\"",
+    "TravelRadius": null,
+    "URL": "\"Industry2#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Industry",
+   "name": "Telepad6",
+   "path": "Industry.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Indy1marker\"",
+    "TravelRadius": null,
+    "URL": "\"Highlands#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Industry",
+   "name": "Telemarketer3",
+   "path": "Industry.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy3marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Industry",
+   "name": "Telemarketer6",
+   "path": "Industry.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy1marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Industry",
+   "name": "Telemarketer1",
+   "path": "Industry.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy2marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Industry",
+   "name": "Telemarketer2",
+   "path": "Industry.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"IndyBrewMarker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Industry2.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Industry2",
+   "name": "Telepad1",
+   "path": "Industry2.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Indy2marker\"",
+    "TravelRadius": null,
+    "URL": "\"Industry#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Industry2",
+   "name": "Telepad2",
+   "path": "Industry2.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"Indy2marker2\"",
+    "TravelRadius": null,
+    "URL": "\"Greenbelt1#Pad4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Industry2",
+   "name": "Telepad4",
+   "path": "Industry2.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad4\"",
+    "TelemarketerTag": "\"Indy4marker\"",
+    "TravelRadius": null,
+    "URL": "\"Greenbelt2#Pad6?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Industry2",
+   "name": "Telepad3",
+   "path": "Industry2.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"Indy3marker\"",
+    "TravelRadius": null,
+    "URL": "\"Greenbelt2#Pad5?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Industry2",
+   "name": "Telepad0",
+   "path": "Industry2.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad5\"",
+    "TelemarketerTag": "\"IndustryMarketer5\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-1#Pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Industry2",
+   "name": "Telemarketer1",
+   "path": "Industry2.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy2marker2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Industry2",
+   "name": "Telemarketer2",
+   "path": "Industry2.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy2marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Industry2",
+   "name": "Telemarketer3",
+   "path": "Industry2.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy3marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Industry2",
+   "name": "Telemarketer0",
+   "path": "Industry2.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"IndustryMarketer5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Industry2",
+   "name": "Telemarketer4",
+   "path": "Industry2.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy4marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Junkyard.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Junkyard",
+   "name": "Telepad2",
+   "path": "Junkyard.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad7\"",
+    "TelemarketerTag": "\"Green2Marker7\"",
+    "TravelRadius": null,
+    "URL": "\"Greenbelt2#Pad7?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Junkyard",
+   "name": "Telepad7",
+   "path": "Junkyard.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Green2Marker1\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "Junkyard",
+   "name": "Telepad6",
+   "path": "Junkyard.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"napalmreturn\"",
+    "TelemarketerTag": "\"NapalmMarker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Junkyard",
+   "name": "Telemarketer0",
+   "path": "Junkyard.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"JunkMarker7\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "LowerParadise.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "LowerParadise",
+   "name": "Telepad2",
+   "path": "LowerParadise.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Pad1Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "LowerParadise",
+   "name": "Telepad0",
+   "path": "LowerParadise.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"Pad3Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "LowerParadise",
+   "name": "Telemarketer1",
+   "path": "LowerParadise.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "LowerParadise2.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "LowerParadise2",
+   "name": "Telepad1",
+   "path": "LowerParadise2.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad4\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": "\"Gayfish#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "LowerParadise2",
+   "name": "Telepad3",
+   "path": "LowerParadise2.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"Pad2Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "LowerParadise2",
+   "name": "Telemarketer2",
+   "path": "LowerParadise2.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "LowerParadise3.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "LowerParadise3",
+   "name": "Telepad1",
+   "path": "LowerParadise3.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad4\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": "\"Gayfish2#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "LowerParadise3",
+   "name": "Telepad0",
+   "path": "LowerParadise3.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"Pad3Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "LowerParadise3",
+   "name": "Telepad3",
+   "path": "LowerParadise3.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"Pad2Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "LowerParadise3",
+   "name": "Telemarketer2",
+   "path": "LowerParadise3.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "MPDGT-Asylum.fuk": [],
+ "MPDGT-Boneyard.fuk": [],
+ "MPDGT-Cemetery.fuk": [],
+ "MPDGT-IceHole.fuk": [],
+ "MPDGT-MeatWorld.fuk": [],
+ "MPDGT-Monsoon.fuk": [],
+ "MPDGT-Napalm.fuk": [],
+ "MPDGT-Piquant.fuk": [],
+ "MPDGT-Shantytown.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "MPDGT-Shantytown",
+   "name": "Telepad7",
+   "path": "MPDGT-Shantytown.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod9\"",
+    "TelemarketerTag": "\"mk5\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MPDGT-Shantytown",
+   "name": "Telepad8",
+   "path": "MPDGT-Shantytown.Telepad8",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MPDGT-Shantytown",
+   "name": "Telepad17",
+   "path": "MPDGT-Shantytown.Telepad17",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MPDGT-Shantytown",
+   "name": "Telepad1",
+   "path": "MPDGT-Shantytown.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1a\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MPDGT-Shantytown",
+   "name": "Telepad9",
+   "path": "MPDGT-Shantytown.Telepad9",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MPDGT-Shantytown",
+   "name": "Telepad10",
+   "path": "MPDGT-Shantytown.Telepad10",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod69\"",
+    "TelemarketerTag": "\"pol6\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MPDGT-Shantytown",
+   "name": "Telepad5",
+   "path": "MPDGT-Shantytown.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MPDGT-Shantytown",
+   "name": "Telepad3",
+   "path": "MPDGT-Shantytown.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod6\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MPDGT-Shantytown",
+   "name": "Telepad6",
+   "path": "MPDGT-Shantytown.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "MPDGT-Shantytown",
+   "name": "Telemarketer4",
+   "path": "MPDGT-Shantytown.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "MPDGT-Trainyard.fuk": [],
+ "MPS-Intifada.fuk": [],
+ "MPS-Ponderous.fuk": [],
+ "MPS-RedLight.fuk": [],
+ "MPS-SplinterFoundry.fuk": [],
+ "MilitaryBase.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "MilitaryBase",
+   "name": "Telepad1",
+   "path": "MilitaryBase.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Telepad\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": "\"MilitaryBase2#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MilitaryBase",
+   "name": "Telepad0",
+   "path": "MilitaryBase.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Pad1Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "MilitaryBase",
+   "name": "Telemarketer3",
+   "path": "MilitaryBase.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "MilitaryBase2.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "MilitaryBase2",
+   "name": "Telepad2",
+   "path": "MilitaryBase2.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"MBPad3Marker\"",
+    "TravelRadius": null,
+    "URL": "\"MilitaryBase3#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MilitaryBase2",
+   "name": "Telepad0",
+   "path": "MilitaryBase2.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"MBPad2Marker\"",
+    "TravelRadius": null,
+    "URL": "\"MilitaryBase3#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MilitaryBase2",
+   "name": "Telepad1",
+   "path": "MilitaryBase2.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"MBPad1Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "MilitaryBase2",
+   "name": "Telemarketer0",
+   "path": "MilitaryBase2.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"MBPad2Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "MilitaryBase2",
+   "name": "Telemarketer1",
+   "path": "MilitaryBase2.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"MBPad1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "MilitaryBase2",
+   "name": "Telemarketer2",
+   "path": "MilitaryBase2.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"MBPad3Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "MilitaryBase3.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "MilitaryBase3",
+   "name": "Telepad2",
+   "path": "MilitaryBase3.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"MBPad2Marker\"",
+    "TravelRadius": null,
+    "URL": "\"MilitaryBase2#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MilitaryBase3",
+   "name": "Telepad1",
+   "path": "MilitaryBase3.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"PadHell\"",
+    "TelemarketerTag": "\"PadHellMarker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MilitaryBase3",
+   "name": "Telepad0",
+   "path": "MilitaryBase3.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"MBPad1Marker\"",
+    "TravelRadius": null,
+    "URL": "\"MilitaryBase2#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "MilitaryBase3",
+   "name": "Telemarketer0",
+   "path": "MilitaryBase3.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"MBPad1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "MilitaryBase3",
+   "name": "Telemarketer2",
+   "path": "MilitaryBase3.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"MBPad2Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "MilitaryBase4.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "MilitaryBase4",
+   "name": "Telepad1",
+   "path": "MilitaryBase4.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"MBPad1Marker\"",
+    "TravelRadius": null,
+    "URL": "\"LowerParadise3#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MilitaryBase4",
+   "name": "Telepad0",
+   "path": "MilitaryBase4.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"MBPad3Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "MilitaryBase4",
+   "name": "Telepad2",
+   "path": "MilitaryBase4.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"MBPad3Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "MilitaryBase4",
+   "name": "Telemarketer0",
+   "path": "MilitaryBase4.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"MBPad2Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "MilitaryBase4",
+   "name": "Telemarketer2",
+   "path": "MilitaryBase4.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"MBPad3Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "MovieIntro.fuk": [],
+ "MovieOutro.fuk": [],
+ "MoviePigeons.fuk": [],
+ "Napalm.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "Napalm",
+   "name": "Telepad0",
+   "path": "Napalm.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"NapalmMarker\"",
+    "TravelRadius": null,
+    "URL": "\"Greenbelt2#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "Napalm",
+   "name": "Telemarketer0",
+   "path": "Napalm.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"NapalmMarker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "Startup-Halloween.fuk": [],
+ "Startup-MP.fuk": [],
+ "Startup.fuk": [],
+ "StartupMovie.fuk": [],
+ "Startuplogo.fuk": [],
+ "TestSubtitlesSpam.fuk": [],
+ "ToraBora.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ToraBora",
+   "name": "Telepad6",
+   "path": "ToraBora.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"toraboramarker\"",
+    "TravelRadius": null,
+    "URL": "\"underhub#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ToraBora",
+   "name": "Telemarketer3",
+   "path": "ToraBora.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"toraboramarker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "TrainingCamp-part1.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "TrainingCamp-part1",
+   "name": "Telepad0",
+   "path": "TrainingCamp-part1.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"camp\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": "\"TrainingCamp-part2#\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "TrainingCamp-part1",
+   "name": "Telemarketer0",
+   "path": "TrainingCamp-part1.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "TrainingCamp-part2.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "TrainingCamp-part2",
+   "name": "Telepad0",
+   "path": "TrainingCamp-part2.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"camp\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": "\"TrainingCamp-part3#\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "TrainingCamp-part3.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "TrainingCamp-part3",
+   "name": "Telepad0",
+   "path": "TrainingCamp-part3.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"camp\"",
+    "TelemarketerTag": "\"camptelemarketer\"",
+    "TravelRadius": null,
+    "URL": "\"TrainingCamp2#camp\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "TrainingCamp-part3",
+   "name": "Telepad1",
+   "path": "TrainingCamp-part3.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"camp\"",
+    "TelemarketerTag": "\"camptelemarketer\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "TrainingCamp2.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "TrainingCamp2",
+   "name": "Telepad0",
+   "path": "TrainingCamp2.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"camp2\"",
+    "TelemarketerTag": "\"camp2marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "TrainingCamp2",
+   "name": "Telemarketer2",
+   "path": "TrainingCamp2.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"undergroundmarker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "TrainingCamp3.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "TrainingCamp3",
+   "name": "Telepad1",
+   "path": "TrainingCamp3.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"camp3\"",
+    "TelemarketerTag": "\"underground3marker\"",
+    "TravelRadius": null,
+    "URL": "\"TrainingCamp4#camp3\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "TrainingCamp3",
+   "name": "Telemarketer0",
+   "path": "TrainingCamp3.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"camp2telemarketer\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "TrainingCamp4.fuk": [
+  {
+   "cls": "Telemarketer",
+   "group": "TrainingCamp4",
+   "name": "Telemarketer0",
+   "path": "TrainingCamp4.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"camp3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "VincesHouse.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "VincesHouse",
+   "name": "Telepad1",
+   "path": "VincesHouse.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Pad1Marker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "VincesHouse",
+   "name": "Telepad0",
+   "path": "VincesHouse.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": "\"ElephantPreserve#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "VincesHouse",
+   "name": "Telemarketer0",
+   "path": "VincesHouse.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "WestMall.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "WestMall",
+   "name": "Telepad9",
+   "path": "WestMall.Telepad9",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"West1Marker\"",
+    "TravelRadius": null,
+    "URL": "\"Highlands#Pad10?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "WestMall",
+   "name": "Telepad12",
+   "path": "WestMall.Telepad12",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad4\"",
+    "TelemarketerTag": "\"West4Marker\"",
+    "TravelRadius": null,
+    "URL": "\"EastMall#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "WestMall",
+   "name": "Telepad0",
+   "path": "WestMall.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"mall2_marker\"",
+    "TravelRadius": null,
+    "URL": "\"Highlands#Pad2?Peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "WestMall",
+   "name": "Telemarketer18",
+   "path": "WestMall.Telemarketer18",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"West4Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "WestMall",
+   "name": "Telemarketer9",
+   "path": "WestMall.Telemarketer9",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"West1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "WestMall",
+   "name": "Telemarketer0",
+   "path": "WestMall.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mall2_marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "estates-test.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "estates-test",
+   "name": "Telepad0",
+   "path": "estates-test.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"estatemarker_1\"",
+    "TravelRadius": null,
+    "URL": "\"rwsblock#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "estates-test",
+   "name": "Telepad2",
+   "path": "estates-test.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"estatemarker_3\"",
+    "TravelRadius": null,
+    "URL": "\"rwsblock#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "estates-test",
+   "name": "Telepad1",
+   "path": "estates-test.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"estatemarker_2\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-3#pod7?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "estates-test",
+   "name": "Telemarketer1",
+   "path": "estates-test.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"estatemarker_2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "estates-test",
+   "name": "Telemarketer2",
+   "path": "estates-test.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"estatemarker_3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "estates-test",
+   "name": "Telemarketer0",
+   "path": "estates-test.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"estatemarker_1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "forest.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "forest",
+   "name": "Telepad0",
+   "path": "forest.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podholio\"",
+    "TelemarketerTag": "\"hubbozulu\"",
+    "TravelRadius": null,
+    "URL": "\"underhub#pod2forest?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "forest",
+   "name": "Telepad12",
+   "path": "forest.Telepad12",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"M2\"",
+    "TravelRadius": null,
+    "URL": "\"parade#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "forest",
+   "name": "Telepad1",
+   "path": "forest.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"M1\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-2#pod5?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "forest",
+   "name": "Telepad4",
+   "path": "forest.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"m3\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-4#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "forest",
+   "name": "Telepad2",
+   "path": "forest.Telepad2",
+   "props": {
+    "LinkpadTag": "\"EasterEntrance\"",
+    "Tag": "\"EasterEntrancePad\"",
+    "TelemarketerTag": "\"EasterEntrance\"",
+    "TravelRadius": null,
+    "URL": "\"EasterArena#EasterExitPad?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "forest",
+   "name": "Telemarketer0",
+   "path": "forest.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"M1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "forest",
+   "name": "Telemarketer4",
+   "path": "forest.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"hubbozulu\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "forest",
+   "name": "Telemarketer2",
+   "path": "forest.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"m3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "forest",
+   "name": "Telemarketer1",
+   "path": "forest.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"M2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "forest",
+   "name": "Telemarketer3",
+   "path": "forest.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"EasterEntrance\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "intro.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "intro",
+   "name": "Telepad7",
+   "path": "intro.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod7a\"",
+    "TelemarketerTag": "\"b1\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-1#pod1a?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "intro",
+   "name": "Telepad0",
+   "path": "intro.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod7\"",
+    "TelemarketerTag": "\"b2\"",
+    "TravelRadius": null,
+    "URL": "\"estates#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "intro",
+   "name": "Telemarketer3",
+   "path": "intro.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"b1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "intro",
+   "name": "Telemarketer4",
+   "path": "intro.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"b2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "library1.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "library1",
+   "name": "Telepad10",
+   "path": "library1.Telepad10",
+   "props": {
+    "LinkpadTag": "\"protestorzone\"",
+    "Tag": "\"lib-out\"",
+    "TelemarketerTag": "\"useme\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-1#lib-in?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Linkpad",
+   "group": "library1",
+   "name": "Linkpad0",
+   "path": "library1.Linkpad0",
+   "props": {
+    "LinkpadTag": "\"lib-out\"",
+    "Tag": "\"protestorzone\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "library1",
+   "name": "Telemarketer0",
+   "path": "library1.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"useme\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "library2.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "library2",
+   "name": "Telepad3",
+   "path": "library2.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"padx\"",
+    "TelemarketerTag": "\"GoHere\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "library2",
+   "name": "Telepad10",
+   "path": "library2.Telepad10",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"lib-out\"",
+    "TelemarketerTag": "\"useme\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-1#lib-in?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "library2",
+   "name": "Telemarketer7",
+   "path": "library2.Telemarketer7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"useme2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "library2",
+   "name": "Telemarketer0",
+   "path": "library2.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"GoHere\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-Brewery.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-Brewery",
+   "name": "Telepad1",
+   "path": "ngt-Brewery.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"IndyPad\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": "\"ngt-Industry#BrewPad?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Brewery",
+   "name": "Telepad5",
+   "path": "ngt-Brewery.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Gimp\"",
+    "TelemarketerTag": "\"GimpMarker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Brewery",
+   "name": "Telemarketer5",
+   "path": "ngt-Brewery.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"GimpMarker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-Church.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-Church",
+   "name": "Telepad5",
+   "path": "ngt-Church.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad7\"",
+    "TelemarketerTag": "\"church7marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Highlands#Pad7?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Church",
+   "name": "Telepad0",
+   "path": "ngt-Church.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad8\"",
+    "TelemarketerTag": "\"church8marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Highlands#Pad8?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Church",
+   "name": "Telepad6",
+   "path": "ngt-Church.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad9\"",
+    "TelemarketerTag": "\"church9marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-underhub#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Church",
+   "name": "Telemarketer0",
+   "path": "ngt-Church.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"church8marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Church",
+   "name": "Telemarketer6",
+   "path": "ngt-Church.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"church7marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Church",
+   "name": "Telemarketer3",
+   "path": "ngt-Church.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"church9marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-Compound.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-Compound",
+   "name": "Telepad1",
+   "path": "ngt-Compound.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Cmpd1Marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Highlands#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Compound",
+   "name": "Telemarketer0",
+   "path": "ngt-Compound.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Cmpd1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-EastMall.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-EastMall",
+   "name": "Telepad16",
+   "path": "ngt-EastMall.Telepad16",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"East2Marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Highlands#Pad9?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-EastMall",
+   "name": "Telepad1",
+   "path": "ngt-EastMall.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"mall1_marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-rwsblock#Pad6?Peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-EastMall",
+   "name": "Telepad12",
+   "path": "ngt-EastMall.Telepad12",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"East3Marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-WestMall#Pad4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-EastMall",
+   "name": "Telemarketer19",
+   "path": "ngt-EastMall.Telemarketer19",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"East2Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-EastMall",
+   "name": "Telemarketer18",
+   "path": "ngt-EastMall.Telemarketer18",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"East3Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-EastMall",
+   "name": "Telemarketer1",
+   "path": "ngt-EastMall.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mall1_marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-EasterArena.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-EasterArena",
+   "name": "Telepad0",
+   "path": "ngt-EasterArena.Telepad0",
+   "props": {
+    "LinkpadTag": "\"EasterExit\"",
+    "Tag": "\"EasterExitPad\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": "\"ngt-forest#EasterEntrancePad?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-EasterArena",
+   "name": "Telemarketer0",
+   "path": "ngt-EasterArena.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"EasterExit\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-Estates.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-Estates",
+   "name": "Telepad0",
+   "path": "ngt-Estates.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"estatemarker_1\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-rwsblock#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Estates",
+   "name": "Telepad2",
+   "path": "ngt-Estates.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"estatemarker_3\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-rwsblock#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Estates",
+   "name": "Telepad1",
+   "path": "ngt-Estates.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"estatemarker_2\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-3#pod7?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Estates",
+   "name": "Telemarketer0",
+   "path": "ngt-Estates.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"estatemarker_1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Estates",
+   "name": "Telemarketer2",
+   "path": "ngt-Estates.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"estatemarker_3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Estates",
+   "name": "Telemarketer1",
+   "path": "ngt-Estates.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"estatemarker_2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-Greenbelt1.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-Greenbelt1",
+   "name": "Telepad0",
+   "path": "ngt-Greenbelt1.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad4\"",
+    "TelemarketerTag": "\"GreenbeltPad4_marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Industry2#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Greenbelt1",
+   "name": "Telepad5",
+   "path": "ngt-Greenbelt1.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"GreenbeltPad1_marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-1#Pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Greenbelt1",
+   "name": "Telepad1",
+   "path": "ngt-Greenbelt1.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"Green1Marker3\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Greenbelt2#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Greenbelt1",
+   "name": "Telepad2",
+   "path": "ngt-Greenbelt1.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"GreenbeltPad2_marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-2#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Greenbelt1",
+   "name": "Telemarketer0",
+   "path": "ngt-Greenbelt1.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"GreenbeltPad4_marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Greenbelt1",
+   "name": "Telemarketer2",
+   "path": "ngt-Greenbelt1.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green1Marker3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Greenbelt1",
+   "name": "Telemarketer1",
+   "path": "ngt-Greenbelt1.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"GreenbeltPad1_marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Greenbelt1",
+   "name": "Telemarketer3",
+   "path": "ngt-Greenbelt1.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"GreenbeltPad2_marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-Greenbelt2.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-Greenbelt2",
+   "name": "Telepad4",
+   "path": "ngt-Greenbelt2.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad4\"",
+    "TelemarketerTag": "\"Green2Marker4\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Industry#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Greenbelt2",
+   "name": "Telepad2",
+   "path": "ngt-Greenbelt2.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad7\"",
+    "TelemarketerTag": "\"Green2Marker7\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Junkyard#Pad7?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Greenbelt2",
+   "name": "Telepad0",
+   "path": "ngt-Greenbelt2.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"Green2Marker2\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Napalm#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Greenbelt2",
+   "name": "Telepad3",
+   "path": "ngt-Greenbelt2.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad5\"",
+    "TelemarketerTag": "\"Green2Marker5\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Industry2#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Greenbelt2",
+   "name": "Telepad1",
+   "path": "ngt-Greenbelt2.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"Green2Marker3\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Highlands#Pad4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Greenbelt2",
+   "name": "Telepad6",
+   "path": "ngt-Greenbelt2.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"napalmreturn\"",
+    "TelemarketerTag": "\"NapalmMarker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Greenbelt2",
+   "name": "Telepad5",
+   "path": "ngt-Greenbelt2.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad6\"",
+    "TelemarketerTag": "\"Green2Marker6\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Industry2#Pad4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Greenbelt2",
+   "name": "Telepad7",
+   "path": "ngt-Greenbelt2.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Green2Marker1\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Greenbelt1#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Greenbelt2",
+   "name": "Telemarketer1",
+   "path": "ngt-Greenbelt2.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Greenbelt2",
+   "name": "Telemarketer3",
+   "path": "ngt-Greenbelt2.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Greenbelt2",
+   "name": "Telemarketer0",
+   "path": "ngt-Greenbelt2.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker7\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Greenbelt2",
+   "name": "Telemarketer2",
+   "path": "ngt-Greenbelt2.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker4\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Greenbelt2",
+   "name": "Telemarketer7",
+   "path": "ngt-Greenbelt2.Telemarketer7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"NapalmMarker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Greenbelt2",
+   "name": "Telemarketer4",
+   "path": "ngt-Greenbelt2.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker6\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Greenbelt2",
+   "name": "Telemarketer5",
+   "path": "ngt-Greenbelt2.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Greenbelt2",
+   "name": "Telemarketer6",
+   "path": "ngt-Greenbelt2.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Green2Marker1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-Highlands.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-Highlands",
+   "name": "Telepad17",
+   "path": "ngt-Highlands.Telepad17",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad10\"",
+    "TelemarketerTag": "\"High10Marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-WestMall#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Highlands",
+   "name": "Telepad4",
+   "path": "ngt-Highlands.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad9\"",
+    "TelemarketerTag": "\"High9Marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-EastMall#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Highlands",
+   "name": "Telepad5",
+   "path": "ngt-Highlands.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad7\"",
+    "TelemarketerTag": "\"high7marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Church#Pad7?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Highlands",
+   "name": "Telepad2",
+   "path": "ngt-Highlands.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"high3marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Industry#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Highlands",
+   "name": "Telepad6",
+   "path": "ngt-Highlands.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad8\"",
+    "TelemarketerTag": "\"high8marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Church#Pad8?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Highlands",
+   "name": "Telepad0",
+   "path": "ngt-Highlands.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"high2_marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-WestMall#Pad2?Peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Highlands",
+   "name": "Telepad1",
+   "path": "ngt-Highlands.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad5\"",
+    "TelemarketerTag": "\"high5marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-rwsblock#pod5?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Highlands",
+   "name": "Telepad3",
+   "path": "ngt-Highlands.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"CompoundTelemarketer\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Compound#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Highlands",
+   "name": "Telepad7",
+   "path": "ngt-Highlands.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad4\"",
+    "TelemarketerTag": "\"high4marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Greenbelt2#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Highlands",
+   "name": "Telemarketer3",
+   "path": "ngt-Highlands.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"high8marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Highlands",
+   "name": "Telemarketer0",
+   "path": "ngt-Highlands.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"high2_marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Highlands",
+   "name": "Telemarketer2",
+   "path": "ngt-Highlands.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"CompoundTelemarketer\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Highlands",
+   "name": "Telemarketer7",
+   "path": "ngt-Highlands.Telemarketer7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"high4marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Highlands",
+   "name": "Telemarketer8",
+   "path": "ngt-Highlands.Telemarketer8",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"High9Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Highlands",
+   "name": "Telemarketer4",
+   "path": "ngt-Highlands.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"high5marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Highlands",
+   "name": "Telemarketer5",
+   "path": "ngt-Highlands.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"High10Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Highlands",
+   "name": "Telemarketer1",
+   "path": "ngt-Highlands.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"high3marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Highlands",
+   "name": "Telemarketer6",
+   "path": "ngt-Highlands.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"high7marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-HomeAtNight.fuk": [],
+ "ngt-Industry.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-Industry",
+   "name": "Telepad1",
+   "path": "ngt-Industry.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"BrewPad\"",
+    "TelemarketerTag": "\"IndyBrewMarker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Brewery#IndyPad?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Industry",
+   "name": "Telepad2",
+   "path": "ngt-Industry.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"Indy2marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Greenbelt2#Pad4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Industry",
+   "name": "Telepad3",
+   "path": "ngt-Industry.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"Indy3marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Industry2#Pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Industry",
+   "name": "Telepad6",
+   "path": "ngt-Industry.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Indy1marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Highlands#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Industry",
+   "name": "Telemarketer3",
+   "path": "ngt-Industry.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy3marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Industry",
+   "name": "Telemarketer6",
+   "path": "ngt-Industry.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy1marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Industry",
+   "name": "Telemarketer1",
+   "path": "ngt-Industry.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy2marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Industry",
+   "name": "Telemarketer2",
+   "path": "ngt-Industry.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"IndyBrewMarker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-Industry2.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-Industry2",
+   "name": "Telepad1",
+   "path": "ngt-Industry2.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Indy2marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Industry#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Industry2",
+   "name": "Telepad2",
+   "path": "ngt-Industry2.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"Indy2marker2\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Greenbelt1#Pad4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Industry2",
+   "name": "Telepad3",
+   "path": "ngt-Industry2.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad3\"",
+    "TelemarketerTag": "\"Indy3marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Greenbelt2#Pad5?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Industry2",
+   "name": "Telepad4",
+   "path": "ngt-Industry2.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad4\"",
+    "TelemarketerTag": "\"Indy4marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Greenbelt2#Pad6?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Industry2",
+   "name": "Telepad0",
+   "path": "ngt-Industry2.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad5\"",
+    "TelemarketerTag": "\"IndustryMarketer5\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-1#Pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Industry2",
+   "name": "Telemarketer2",
+   "path": "ngt-Industry2.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy2marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Industry2",
+   "name": "Telemarketer1",
+   "path": "ngt-Industry2.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy2marker2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Industry2",
+   "name": "Telemarketer3",
+   "path": "ngt-Industry2.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy3marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Industry2",
+   "name": "Telemarketer4",
+   "path": "ngt-Industry2.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Indy4marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Industry2",
+   "name": "Telemarketer0",
+   "path": "ngt-Industry2.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"IndustryMarketer5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-Junkyard.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-Junkyard",
+   "name": "Telepad2",
+   "path": "ngt-Junkyard.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad7\"",
+    "TelemarketerTag": "\"Green2Marker7\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Greenbelt2#Pad7?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Junkyard",
+   "name": "Telepad6",
+   "path": "ngt-Junkyard.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"napalmreturn\"",
+    "TelemarketerTag": "\"NapalmMarker\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-Junkyard",
+   "name": "Telepad7",
+   "path": "ngt-Junkyard.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"Green2Marker1\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Junkyard",
+   "name": "Telemarketer0",
+   "path": "ngt-Junkyard.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"JunkMarker7\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-Napalm.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-Napalm",
+   "name": "Telepad0",
+   "path": "ngt-Napalm.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"NapalmMarker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Greenbelt2#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-Napalm",
+   "name": "Telemarketer0",
+   "path": "ngt-Napalm.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"NapalmMarker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-ToraBora.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-ToraBora",
+   "name": "Telepad6",
+   "path": "ngt-ToraBora.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"toraboramarker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-underhub#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-ToraBora",
+   "name": "Telemarketer3",
+   "path": "ngt-ToraBora.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"toraboramarker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-WestMall.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-WestMall",
+   "name": "Telepad9",
+   "path": "ngt-WestMall.Telepad9",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad1\"",
+    "TelemarketerTag": "\"West1Marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Highlands#Pad10?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-WestMall",
+   "name": "Telepad12",
+   "path": "ngt-WestMall.Telepad12",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad4\"",
+    "TelemarketerTag": "\"West4Marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-EastMall#Pad3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-WestMall",
+   "name": "Telepad0",
+   "path": "ngt-WestMall.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad2\"",
+    "TelemarketerTag": "\"mall2_marker\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Highlands#Pad2?Peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-WestMall",
+   "name": "Telemarketer18",
+   "path": "ngt-WestMall.Telemarketer18",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"West4Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-WestMall",
+   "name": "Telemarketer0",
+   "path": "ngt-WestMall.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mall2_marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-WestMall",
+   "name": "Telemarketer9",
+   "path": "ngt-WestMall.Telemarketer9",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"West1Marker\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-forest.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-forest",
+   "name": "Telepad0",
+   "path": "ngt-forest.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podholio\"",
+    "TelemarketerTag": "\"hubbozulu\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-underhub#pod2forest?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-forest",
+   "name": "Telepad2",
+   "path": "ngt-forest.Telepad2",
+   "props": {
+    "LinkpadTag": "\"EasterEntrance\"",
+    "Tag": "\"EasterEntrancePad\"",
+    "TelemarketerTag": "\"EasterEntrance\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-EasterArena#EasterExitPad?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-forest",
+   "name": "Telepad12",
+   "path": "ngt-forest.Telepad12",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"M2\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-parade#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-forest",
+   "name": "Telepad1",
+   "path": "ngt-forest.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"M1\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-2#pod5?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-forest",
+   "name": "Telepad4",
+   "path": "ngt-forest.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"m3\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-4#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-forest",
+   "name": "Telemarketer0",
+   "path": "ngt-forest.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"M1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-forest",
+   "name": "Telemarketer2",
+   "path": "ngt-forest.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"m3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-forest",
+   "name": "Telemarketer4",
+   "path": "ngt-forest.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"hubbozulu\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-forest",
+   "name": "Telemarketer1",
+   "path": "ngt-forest.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"M2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-forest",
+   "name": "Telemarketer3",
+   "path": "ngt-forest.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"EasterEntrance\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-intro.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-intro",
+   "name": "Telepad7",
+   "path": "ngt-intro.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod7a\"",
+    "TelemarketerTag": "\"b1\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-1#pod1a?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-intro",
+   "name": "Telepad0",
+   "path": "ngt-intro.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod7\"",
+    "TelemarketerTag": "\"b2\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-estates#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-intro",
+   "name": "Telemarketer3",
+   "path": "ngt-intro.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"b1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-intro",
+   "name": "Telemarketer4",
+   "path": "ngt-intro.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"b2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-library1.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-library1",
+   "name": "Telepad10",
+   "path": "ngt-library1.Telepad10",
+   "props": {
+    "LinkpadTag": "\"protestorzone\"",
+    "Tag": "\"lib-out\"",
+    "TelemarketerTag": "\"useme\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-1#lib-in?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Linkpad",
+   "group": "ngt-library1",
+   "name": "Linkpad0",
+   "path": "ngt-library1.Linkpad0",
+   "props": {
+    "LinkpadTag": "\"lib-out\"",
+    "Tag": "\"protestorzone\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-library1",
+   "name": "Telemarketer0",
+   "path": "ngt-library1.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"useme\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-library2.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-library2",
+   "name": "Telepad3",
+   "path": "ngt-library2.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"padx\"",
+    "TelemarketerTag": "\"GoHere\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-library2",
+   "name": "Telepad10",
+   "path": "ngt-library2.Telepad10",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"lib-out\"",
+    "TelemarketerTag": "\"useme\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-1#lib-in?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-library2",
+   "name": "Telemarketer0",
+   "path": "ngt-library2.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"GoHere\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-library2",
+   "name": "Telemarketer7",
+   "path": "ngt-library2.Telemarketer7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"useme2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-parade.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-parade",
+   "name": "Telepad2",
+   "path": "ngt-parade.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"paradeN\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-2#pod4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-parade",
+   "name": "Telepad12",
+   "path": "ngt-parade.Telepad12",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"paradeS\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-forest#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-parade",
+   "name": "Telemarketer1",
+   "path": "ngt-parade.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"paradeN\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-parade",
+   "name": "Telemarketer0",
+   "path": "ngt-parade.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"paradeS\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-parcelcenter.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-parcelcenter",
+   "name": "Telepad5",
+   "path": "ngt-parcelcenter.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"Fme\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-4#pod9?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-parcelcenter",
+   "name": "Telepad2",
+   "path": "ngt-parcelcenter.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"Fik\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-4#pod9b?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-parcelcenter",
+   "name": "Telepad6",
+   "path": "ngt-parcelcenter.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"Fook\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-4#pod9a?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-parcelcenter",
+   "name": "Telemarketer6",
+   "path": "ngt-parcelcenter.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Fook\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-parcelcenter",
+   "name": "Telemarketer2",
+   "path": "ngt-parcelcenter.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Fik\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-parcelcenter",
+   "name": "Telemarketer5",
+   "path": "ngt-parcelcenter.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Fme\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-police.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-police",
+   "name": "Telepad0",
+   "path": "ngt-police.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod99\"",
+    "TelemarketerTag": "\"pol9\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-2#pod69?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-police",
+   "name": "Telepad10",
+   "path": "ngt-police.Telepad10",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"demopod99\"",
+    "TelemarketerTag": "\"pol9\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-3#demopod?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-police",
+   "name": "Telepad16",
+   "path": "ngt-police.Telepad16",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"cell5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-police",
+   "name": "Telepad2",
+   "path": "ngt-police.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"cell1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-police",
+   "name": "Telepad15",
+   "path": "ngt-police.Telepad15",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"cell4\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-police",
+   "name": "Telepad14",
+   "path": "ngt-police.Telepad14",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"cell3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-police",
+   "name": "Telepad13",
+   "path": "ngt-police.Telepad13",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"cell2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-police",
+   "name": "Telemarketer1",
+   "path": "ngt-police.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pol9\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-rwsblock.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-rwsblock",
+   "name": "Telepad0",
+   "path": "ngt-rwsblock.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"rwsmarker_3\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Estates#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-rwsblock",
+   "name": "Telepad3",
+   "path": "ngt-rwsblock.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod5\"",
+    "TelemarketerTag": "\"rwsmarker_5\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Highlands#Pad5?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-rwsblock",
+   "name": "Telepad1",
+   "path": "ngt-rwsblock.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad6\"",
+    "TelemarketerTag": "\"rwsmarker_6\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-EastMall#Pad1?Peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-rwsblock",
+   "name": "Telepad4",
+   "path": "ngt-rwsblock.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"rwsmarker_1\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-1#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-rwsblock",
+   "name": "Telepad2",
+   "path": "ngt-rwsblock.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"rwsmarker_2\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-estates#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-rwsblock",
+   "name": "Telemarketer0",
+   "path": "ngt-rwsblock.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"rwsmarker_3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-rwsblock",
+   "name": "Telemarketer3",
+   "path": "ngt-rwsblock.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"rwsmarker_5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-rwsblock",
+   "name": "Telemarketer2",
+   "path": "ngt-rwsblock.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"rwsmarker_2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-rwsblock",
+   "name": "Telemarketer1",
+   "path": "ngt-rwsblock.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"rwsmarker_6\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-rwsblock",
+   "name": "Telemarketer4",
+   "path": "ngt-rwsblock.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"rwsmarker_1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-slaughterhouse.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-slaughterhouse",
+   "name": "Telepad0",
+   "path": "ngt-slaughterhouse.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"meat\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-4#podm?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-slaughterhouse",
+   "name": "Telemarketer1",
+   "path": "ngt-slaughterhouse.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"meat\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-suburbs-1.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-1",
+   "name": "Telepad7",
+   "path": "ngt-suburbs-1.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"lib-in\"",
+    "TelemarketerTag": "\"useme2\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-library1#lib-out?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-1",
+   "name": "Telepad10",
+   "path": "ngt-suburbs-1.Telepad10",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod5\"",
+    "TelemarketerTag": "\"markvii\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-2#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-1",
+   "name": "Telepad1",
+   "path": "ngt-suburbs-1.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1a\"",
+    "TelemarketerTag": "\"mark4\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-3#pod7a?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-1",
+   "name": "Telepad5",
+   "path": "ngt-suburbs-1.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib\"",
+    "TelemarketerTag": "\"mark5\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-3#podhome?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-1",
+   "name": "Telepad2",
+   "path": "ngt-suburbs-1.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"Mark3\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-rwsblock#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-1",
+   "name": "Telepad0",
+   "path": "ngt-suburbs-1.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod4\"",
+    "TelemarketerTag": "\"Mark1\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-2#pod9?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-1",
+   "name": "Telepad6",
+   "path": "ngt-suburbs-1.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib2\"",
+    "TelemarketerTag": "\"podlib2mark\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-3#podhome2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-1",
+   "name": "Telepad8",
+   "path": "ngt-suburbs-1.Telepad8",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"Mark2\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-industry2#pad5?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-1",
+   "name": "Telepad9",
+   "path": "ngt-suburbs-1.Telepad9",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"juubu\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Greenbelt1#pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-1",
+   "name": "Telemarketer0",
+   "path": "ngt-suburbs-1.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib2mark\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-1",
+   "name": "Telemarketer2",
+   "path": "ngt-suburbs-1.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Mark1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-1",
+   "name": "Telemarketer4",
+   "path": "ngt-suburbs-1.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Mark3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-1",
+   "name": "Telemarketer5",
+   "path": "ngt-suburbs-1.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mark4\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-1",
+   "name": "Telemarketer1",
+   "path": "ngt-suburbs-1.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"markvii\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-1",
+   "name": "Telemarketer3",
+   "path": "ngt-suburbs-1.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Mark2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-1",
+   "name": "Telemarketer6",
+   "path": "ngt-suburbs-1.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mark5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-1",
+   "name": "Telemarketer7",
+   "path": "ngt-suburbs-1.Telemarketer7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"useme2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-1",
+   "name": "Telemarketer8",
+   "path": "ngt-suburbs-1.Telemarketer8",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"juubu\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-suburbs-2.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad4",
+   "path": "ngt-suburbs-2.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod5\"",
+    "TelemarketerTag": "\"mk7\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-forest#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad12",
+   "path": "ngt-suburbs-2.Telepad12",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod4\"",
+    "TelemarketerTag": "\"mk1\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-parade#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad18",
+   "path": "ngt-suburbs-2.Telepad18",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"mk6\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-1#pod5?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad10",
+   "path": "ngt-suburbs-2.Telepad10",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod69\"",
+    "TelemarketerTag": "\"pol6\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-police#pod99?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad7",
+   "path": "ngt-suburbs-2.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod9\"",
+    "TelemarketerTag": "\"mk5\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-1#pod4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad0",
+   "path": "ngt-suburbs-2.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"mk2\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Greenbelt1#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad11",
+   "path": "ngt-suburbs-2.Telepad11",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"mk8\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-4#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad9",
+   "path": "ngt-suburbs-2.Telepad9",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad5",
+   "path": "ngt-suburbs-2.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad8",
+   "path": "ngt-suburbs-2.Telepad8",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad17",
+   "path": "ngt-suburbs-2.Telepad17",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad6",
+   "path": "ngt-suburbs-2.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad1",
+   "path": "ngt-suburbs-2.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1a\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-2",
+   "name": "Telepad3",
+   "path": "ngt-suburbs-2.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod6\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-2",
+   "name": "Telemarketer3",
+   "path": "ngt-suburbs-2.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-2",
+   "name": "Telemarketer1",
+   "path": "ngt-suburbs-2.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pol6\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-2",
+   "name": "Telemarketer5",
+   "path": "ngt-suburbs-2.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk8\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-2",
+   "name": "Telemarketer4",
+   "path": "ngt-suburbs-2.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-2",
+   "name": "Telemarketer2",
+   "path": "ngt-suburbs-2.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk7\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-2",
+   "name": "Telemarketer0",
+   "path": "ngt-suburbs-2.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-2",
+   "name": "Telemarketer6",
+   "path": "ngt-suburbs-2.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk6\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-suburbs-3.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-3",
+   "name": "Telepad3",
+   "path": "ngt-suburbs-3.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"demopod\"",
+    "TelemarketerTag": "\"demotele\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-3",
+   "name": "Telepad4",
+   "path": "ngt-suburbs-3.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podhome\"",
+    "TelemarketerTag": "\"b3\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-1#podlib?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-3",
+   "name": "Telepad11",
+   "path": "ngt-suburbs-3.Telepad11",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podhole\"",
+    "TelemarketerTag": "\"hubbox\"",
+    "TravelRadius": null,
+    "URL": "\"underhub#pod777?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-3",
+   "name": "Telepad7",
+   "path": "ngt-suburbs-3.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod7a\"",
+    "TelemarketerTag": "\"b1\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Suburbs-1#pod1a?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-3",
+   "name": "Telepad6",
+   "path": "ngt-suburbs-3.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podhome2\"",
+    "TelemarketerTag": "\"podhome2mark\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-1#podlib2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-3",
+   "name": "Telepad0",
+   "path": "ngt-suburbs-3.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod7\"",
+    "TelemarketerTag": "\"b2\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-estates#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-3",
+   "name": "Telepad1",
+   "path": "ngt-suburbs-3.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod6\"",
+    "TelemarketerTag": "\"b7\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-4#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-3",
+   "name": "Telemarketer0",
+   "path": "ngt-suburbs-3.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podhome2mark\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-3",
+   "name": "Telemarketer2",
+   "path": "ngt-suburbs-3.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"b7\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-3",
+   "name": "Telemarketer4",
+   "path": "ngt-suburbs-3.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"b2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-3",
+   "name": "Telemarketer5",
+   "path": "ngt-suburbs-3.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"b3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-3",
+   "name": "Telemarketer1",
+   "path": "ngt-suburbs-3.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"hubbox\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-3",
+   "name": "Telemarketer3",
+   "path": "ngt-suburbs-3.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"b1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-suburbs-4.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-4",
+   "name": "Telepad2",
+   "path": "ngt-suburbs-4.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod9b\"",
+    "TelemarketerTag": "\"FUb\"",
+    "TravelRadius": null,
+    "URL": "\"parcelcenter#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-4",
+   "name": "Telepad6",
+   "path": "ngt-suburbs-4.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod9a\"",
+    "TelemarketerTag": "\"FUa\"",
+    "TravelRadius": null,
+    "URL": "\"parcelcenter#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-4",
+   "name": "Telepad5",
+   "path": "ngt-suburbs-4.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod9\"",
+    "TelemarketerTag": "\"FU\"",
+    "TravelRadius": null,
+    "URL": "\"parcelcenter#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-4",
+   "name": "Telepad4",
+   "path": "ngt-suburbs-4.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"F3\"",
+    "TravelRadius": null,
+    "URL": "\"forest#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-4",
+   "name": "Telepad1",
+   "path": "ngt-suburbs-4.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"F1\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-3#pod6?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-4",
+   "name": "Telepad3",
+   "path": "ngt-suburbs-4.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"F2\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-2#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-suburbs-4",
+   "name": "Telepad0",
+   "path": "ngt-suburbs-4.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podm\"",
+    "TelemarketerTag": "\"meet\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-slaughterhouse#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-4",
+   "name": "Telemarketer0",
+   "path": "ngt-suburbs-4.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"F1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-4",
+   "name": "Telemarketer2",
+   "path": "ngt-suburbs-4.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"FUb\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-4",
+   "name": "Telemarketer4",
+   "path": "ngt-suburbs-4.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"F3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-4",
+   "name": "Telemarketer5",
+   "path": "ngt-suburbs-4.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"FU\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-4",
+   "name": "Telemarketer1",
+   "path": "ngt-suburbs-4.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"meet\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-4",
+   "name": "Telemarketer3",
+   "path": "ngt-suburbs-4.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"F2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-suburbs-4",
+   "name": "Telemarketer6",
+   "path": "ngt-suburbs-4.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"FUa\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "ngt-underhub.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad4",
+   "path": "ngt-underhub.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"hubbo4\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-Church#pad9?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad11",
+   "path": "ngt-underhub.Telepad11",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod777\"",
+    "TelemarketerTag": "\"hubbo\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-suburbs-3#podhole?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad0",
+   "path": "ngt-underhub.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2forest\"",
+    "TelemarketerTag": "\"hubbo2\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-forest#podholio?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad12",
+   "path": "ngt-underhub.Telepad12",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"hubbo3\"",
+    "TravelRadius": null,
+    "URL": "\"ngt-ToraBora#pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad8",
+   "path": "ngt-underhub.Telepad8",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"Mark2\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad3",
+   "path": "ngt-underhub.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod4\"",
+    "TelemarketerTag": "\"Mark1\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad9",
+   "path": "ngt-underhub.Telepad9",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"juubu\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad5",
+   "path": "ngt-underhub.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib\"",
+    "TelemarketerTag": "\"mark5\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad1",
+   "path": "ngt-underhub.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1a\"",
+    "TelemarketerTag": "\"mark4\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad6",
+   "path": "ngt-underhub.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib2\"",
+    "TelemarketerTag": "\"podlib2mark\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad10",
+   "path": "ngt-underhub.Telepad10",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod5\"",
+    "TelemarketerTag": "\"markvii\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad2",
+   "path": "ngt-underhub.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"Mark3\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "ngt-underhub",
+   "name": "Telepad7",
+   "path": "ngt-underhub.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"lib-in\"",
+    "TelemarketerTag": "\"useme2\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Linkpad",
+   "group": "ngt-underhub",
+   "name": "Linkpad0",
+   "path": "ngt-underhub.Linkpad0",
+   "props": {
+    "LinkpadTag": "\"lib-out\"",
+    "Tag": "\"protestorzone\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-underhub",
+   "name": "Telemarketer0",
+   "path": "ngt-underhub.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"hubbo4\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-underhub",
+   "name": "Telemarketer2",
+   "path": "ngt-underhub.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"hubbo3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-underhub",
+   "name": "Telemarketer1",
+   "path": "ngt-underhub.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"hubbo\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "ngt-underhub",
+   "name": "Telemarketer4",
+   "path": "ngt-underhub.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"hubbo2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "parade.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "parade",
+   "name": "Telepad2",
+   "path": "parade.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"paradeN\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-2#pod4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "parade",
+   "name": "Telepad12",
+   "path": "parade.Telepad12",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"paradeS\"",
+    "TravelRadius": null,
+    "URL": "\"forest#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "parade",
+   "name": "Telemarketer1",
+   "path": "parade.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"paradeN\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "parade",
+   "name": "Telemarketer0",
+   "path": "parade.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"paradeS\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "parcelcenter.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "parcelcenter",
+   "name": "Telepad5",
+   "path": "parcelcenter.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"Fme\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-4#pod9?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "parcelcenter",
+   "name": "Telepad2",
+   "path": "parcelcenter.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"Fik\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-4#pod9b?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "parcelcenter",
+   "name": "Telepad6",
+   "path": "parcelcenter.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"Fook\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-4#pod9a?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "parcelcenter",
+   "name": "Telemarketer5",
+   "path": "parcelcenter.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Fme\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "parcelcenter",
+   "name": "Telemarketer2",
+   "path": "parcelcenter.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Fik\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "parcelcenter",
+   "name": "Telemarketer6",
+   "path": "parcelcenter.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Fook\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "police.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "police",
+   "name": "Telepad0",
+   "path": "police.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod99\"",
+    "TelemarketerTag": "\"pol9\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-2#pod69?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "police",
+   "name": "Telepad16",
+   "path": "police.Telepad16",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"cell5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "police",
+   "name": "Telepad10",
+   "path": "police.Telepad10",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"demopod99\"",
+    "TelemarketerTag": "\"pol9\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-3#demopod?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "police",
+   "name": "Telepad14",
+   "path": "police.Telepad14",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"cell3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "police",
+   "name": "Telepad15",
+   "path": "police.Telepad15",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"cell4\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "police",
+   "name": "Telepad2",
+   "path": "police.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"cell1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "police",
+   "name": "Telepad13",
+   "path": "police.Telepad13",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"cell2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "police",
+   "name": "Telemarketer1",
+   "path": "police.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pol9\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "rwsblock.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "rwsblock",
+   "name": "Telepad0",
+   "path": "rwsblock.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"rwsmarker_3\"",
+    "TravelRadius": null,
+    "URL": "\"Estates#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "rwsblock",
+   "name": "Telepad3",
+   "path": "rwsblock.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod5\"",
+    "TelemarketerTag": "\"rwsmarker_5\"",
+    "TravelRadius": null,
+    "URL": "\"Highlands#Pad5?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "rwsblock",
+   "name": "Telepad1",
+   "path": "rwsblock.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Pad6\"",
+    "TelemarketerTag": "\"rwsmarker_6\"",
+    "TravelRadius": null,
+    "URL": "\"EastMall#Pad1?Peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "rwsblock",
+   "name": "Telepad4",
+   "path": "rwsblock.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"rwsmarker_1\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-1#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "rwsblock",
+   "name": "Telepad2",
+   "path": "rwsblock.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"rwsmarker_2\"",
+    "TravelRadius": null,
+    "URL": "\"estates#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "rwsblock",
+   "name": "Telemarketer1",
+   "path": "rwsblock.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"rwsmarker_6\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "rwsblock",
+   "name": "Telemarketer0",
+   "path": "rwsblock.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"rwsmarker_3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "rwsblock",
+   "name": "Telemarketer3",
+   "path": "rwsblock.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"rwsmarker_5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "rwsblock",
+   "name": "Telemarketer2",
+   "path": "rwsblock.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"rwsmarker_2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "rwsblock",
+   "name": "Telemarketer4",
+   "path": "rwsblock.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"rwsmarker_1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "slaughterhouse.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "slaughterhouse",
+   "name": "Telepad0",
+   "path": "slaughterhouse.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"meat\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-4#podm?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "slaughterhouse",
+   "name": "Telemarketer1",
+   "path": "slaughterhouse.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"meat\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "suburbs-1.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "suburbs-1",
+   "name": "Telepad7",
+   "path": "suburbs-1.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"lib-in\"",
+    "TelemarketerTag": "\"useme2\"",
+    "TravelRadius": null,
+    "URL": "\"library1#lib-out?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-1",
+   "name": "Telepad10",
+   "path": "suburbs-1.Telepad10",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod5\"",
+    "TelemarketerTag": "\"markvii\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-2#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-1",
+   "name": "Telepad6",
+   "path": "suburbs-1.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib2\"",
+    "TelemarketerTag": "\"podlib2mark\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-3#podhome2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-1",
+   "name": "Telepad1",
+   "path": "suburbs-1.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1a\"",
+    "TelemarketerTag": "\"mark4\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-3#pod7a?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-1",
+   "name": "Telepad0",
+   "path": "suburbs-1.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod4\"",
+    "TelemarketerTag": "\"Mark1\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-2#pod9?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-1",
+   "name": "Telepad5",
+   "path": "suburbs-1.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib\"",
+    "TelemarketerTag": "\"mark5\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-3#podhome?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-1",
+   "name": "Telepad2",
+   "path": "suburbs-1.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"Mark3\"",
+    "TravelRadius": null,
+    "URL": "\"rwsblock#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-1",
+   "name": "Telepad8",
+   "path": "suburbs-1.Telepad8",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"Mark2\"",
+    "TravelRadius": null,
+    "URL": "\"industry2#pad5?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-1",
+   "name": "Telepad9",
+   "path": "suburbs-1.Telepad9",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"juubu\"",
+    "TravelRadius": null,
+    "URL": "\"Greenbelt1#pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-1",
+   "name": "Telemarketer6",
+   "path": "suburbs-1.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mark5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-1",
+   "name": "Telemarketer3",
+   "path": "suburbs-1.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Mark2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-1",
+   "name": "Telemarketer7",
+   "path": "suburbs-1.Telemarketer7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"useme2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-1",
+   "name": "Telemarketer0",
+   "path": "suburbs-1.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib2mark\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-1",
+   "name": "Telemarketer4",
+   "path": "suburbs-1.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Mark3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-1",
+   "name": "Telemarketer5",
+   "path": "suburbs-1.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mark4\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-1",
+   "name": "Telemarketer2",
+   "path": "suburbs-1.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"Mark1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-1",
+   "name": "Telemarketer1",
+   "path": "suburbs-1.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"markvii\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-1",
+   "name": "Telemarketer8",
+   "path": "suburbs-1.Telemarketer8",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"juubu\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "suburbs-2.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad18",
+   "path": "suburbs-2.Telepad18",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"mk6\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-1#pod5?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad12",
+   "path": "suburbs-2.Telepad12",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod4\"",
+    "TelemarketerTag": "\"mk1\"",
+    "TravelRadius": null,
+    "URL": "\"parade#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad4",
+   "path": "suburbs-2.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod5\"",
+    "TelemarketerTag": "\"mk7\"",
+    "TravelRadius": null,
+    "URL": "\"forest#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad7",
+   "path": "suburbs-2.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod9\"",
+    "TelemarketerTag": "\"mk5\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-1#pod4?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad10",
+   "path": "suburbs-2.Telepad10",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod69\"",
+    "TelemarketerTag": "\"pol6\"",
+    "TravelRadius": null,
+    "URL": "\"police#pod99?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad0",
+   "path": "suburbs-2.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"mk2\"",
+    "TravelRadius": null,
+    "URL": "\"Greenbelt1#Pad2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad11",
+   "path": "suburbs-2.Telepad11",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"mk8\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-4#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad6",
+   "path": "suburbs-2.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad5",
+   "path": "suburbs-2.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad3",
+   "path": "suburbs-2.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod6\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad1",
+   "path": "suburbs-2.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1a\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad17",
+   "path": "suburbs-2.Telepad17",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad9",
+   "path": "suburbs-2.Telepad9",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-2",
+   "name": "Telepad8",
+   "path": "suburbs-2.Telepad8",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-2",
+   "name": "Telemarketer0",
+   "path": "suburbs-2.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk5\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-2",
+   "name": "Telemarketer5",
+   "path": "suburbs-2.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk8\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-2",
+   "name": "Telemarketer4",
+   "path": "suburbs-2.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-2",
+   "name": "Telemarketer2",
+   "path": "suburbs-2.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk7\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-2",
+   "name": "Telemarketer1",
+   "path": "suburbs-2.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pol6\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-2",
+   "name": "Telemarketer3",
+   "path": "suburbs-2.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-2",
+   "name": "Telemarketer6",
+   "path": "suburbs-2.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"mk6\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "suburbs-3.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "suburbs-3",
+   "name": "Telepad3",
+   "path": "suburbs-3.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"demopod\"",
+    "TelemarketerTag": "\"demotele\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-3",
+   "name": "Telepad4",
+   "path": "suburbs-3.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podhome\"",
+    "TelemarketerTag": "\"b3\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-1#podlib?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-3",
+   "name": "Telepad11",
+   "path": "suburbs-3.Telepad11",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podhole\"",
+    "TelemarketerTag": "\"hubbox\"",
+    "TravelRadius": null,
+    "URL": "\"underhub#pod777?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-3",
+   "name": "Telepad7",
+   "path": "suburbs-3.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod7a\"",
+    "TelemarketerTag": "\"b1\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-1#pod1a?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-3",
+   "name": "Telepad6",
+   "path": "suburbs-3.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podhome2\"",
+    "TelemarketerTag": "\"podhome2mark\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-1#podlib2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-3",
+   "name": "Telepad0",
+   "path": "suburbs-3.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod7\"",
+    "TelemarketerTag": "\"b2\"",
+    "TravelRadius": null,
+    "URL": "\"estates#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-3",
+   "name": "Telepad1",
+   "path": "suburbs-3.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod6\"",
+    "TelemarketerTag": "\"b7\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-4#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-3",
+   "name": "Telemarketer1",
+   "path": "suburbs-3.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"hubbox\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-3",
+   "name": "Telemarketer2",
+   "path": "suburbs-3.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"b7\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-3",
+   "name": "Telemarketer5",
+   "path": "suburbs-3.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"b3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-3",
+   "name": "Telemarketer3",
+   "path": "suburbs-3.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"b1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-3",
+   "name": "Telemarketer4",
+   "path": "suburbs-3.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"b2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-3",
+   "name": "Telemarketer0",
+   "path": "suburbs-3.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podhome2mark\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "suburbs-4.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "suburbs-4",
+   "name": "Telepad2",
+   "path": "suburbs-4.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod9b\"",
+    "TelemarketerTag": "\"FUb\"",
+    "TravelRadius": null,
+    "URL": "\"parcelcenter#pod3?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-4",
+   "name": "Telepad6",
+   "path": "suburbs-4.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod9a\"",
+    "TelemarketerTag": "\"FUa\"",
+    "TravelRadius": null,
+    "URL": "\"parcelcenter#pod2?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-4",
+   "name": "Telepad5",
+   "path": "suburbs-4.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod9\"",
+    "TelemarketerTag": "\"FU\"",
+    "TravelRadius": null,
+    "URL": "\"parcelcenter#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-4",
+   "name": "Telepad4",
+   "path": "suburbs-4.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"F3\"",
+    "TravelRadius": null,
+    "URL": "\"forest#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-4",
+   "name": "Telepad1",
+   "path": "suburbs-4.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"F1\"",
+    "TravelRadius": null,
+    "URL": "\"Suburbs-3#pod6?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-4",
+   "name": "Telepad3",
+   "path": "suburbs-4.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"F2\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-2#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "suburbs-4",
+   "name": "Telepad0",
+   "path": "suburbs-4.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podm\"",
+    "TelemarketerTag": "\"meet\"",
+    "TravelRadius": null,
+    "URL": "\"slaughterhouse#pod1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-4",
+   "name": "Telemarketer0",
+   "path": "suburbs-4.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"F1\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-4",
+   "name": "Telemarketer5",
+   "path": "suburbs-4.Telemarketer5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"FU\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-4",
+   "name": "Telemarketer4",
+   "path": "suburbs-4.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"F3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-4",
+   "name": "Telemarketer2",
+   "path": "suburbs-4.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"FUb\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-4",
+   "name": "Telemarketer1",
+   "path": "suburbs-4.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"meet\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-4",
+   "name": "Telemarketer3",
+   "path": "suburbs-4.Telemarketer3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"F2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "suburbs-4",
+   "name": "Telemarketer6",
+   "path": "suburbs-4.Telemarketer6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"FUa\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ],
+ "underhub.fuk": [
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad4",
+   "path": "underhub.Telepad4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"hubbo4\"",
+    "TravelRadius": null,
+    "URL": "\"Church#pad9?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad0",
+   "path": "underhub.Telepad0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2forest\"",
+    "TelemarketerTag": "\"hubbo2\"",
+    "TravelRadius": null,
+    "URL": "\"forest#podholio?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad11",
+   "path": "underhub.Telepad11",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod777\"",
+    "TelemarketerTag": "\"hubbo\"",
+    "TravelRadius": null,
+    "URL": "\"suburbs-3#podhole?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad12",
+   "path": "underhub.Telepad12",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"hubbo3\"",
+    "TravelRadius": null,
+    "URL": "\"ToraBora#pad1?peer\"",
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad8",
+   "path": "underhub.Telepad8",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod2\"",
+    "TelemarketerTag": "\"Mark2\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad3",
+   "path": "underhub.Telepad3",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod4\"",
+    "TelemarketerTag": "\"Mark1\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad9",
+   "path": "underhub.Telepad9",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod3\"",
+    "TelemarketerTag": "\"juubu\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad5",
+   "path": "underhub.Telepad5",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib\"",
+    "TelemarketerTag": "\"mark5\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad1",
+   "path": "underhub.Telepad1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1a\"",
+    "TelemarketerTag": "\"mark4\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad10",
+   "path": "underhub.Telepad10",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod5\"",
+    "TelemarketerTag": "\"markvii\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad2",
+   "path": "underhub.Telepad2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"pod1\"",
+    "TelemarketerTag": "\"Mark3\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad7",
+   "path": "underhub.Telepad7",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"lib-in\"",
+    "TelemarketerTag": "\"useme2\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telepad",
+   "group": "underhub",
+   "name": "Telepad6",
+   "path": "underhub.Telepad6",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"podlib2\"",
+    "TelemarketerTag": "\"podlib2mark\"",
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Linkpad",
+   "group": "underhub",
+   "name": "Linkpad0",
+   "path": "underhub.Linkpad0",
+   "props": {
+    "LinkpadTag": "\"lib-out\"",
+    "Tag": "\"protestorzone\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": "false",
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "underhub",
+   "name": "Telemarketer4",
+   "path": "underhub.Telemarketer4",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"hubbo2\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "underhub",
+   "name": "Telemarketer1",
+   "path": "underhub.Telemarketer1",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"hubbo\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "underhub",
+   "name": "Telemarketer2",
+   "path": "underhub.Telemarketer2",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"hubbo3\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  },
+  {
+   "cls": "Telemarketer",
+   "group": "underhub",
+   "name": "Telemarketer0",
+   "path": "underhub.Telemarketer0",
+   "props": {
+    "LinkpadTag": null,
+    "Tag": "\"hubbo4\"",
+    "TelemarketerTag": null,
+    "TravelRadius": null,
+    "URL": null,
+    "bEnabled": null,
+    "bRealLevelExit": null,
+    "bStatic": null
+   }
+  }
+ ]
+}

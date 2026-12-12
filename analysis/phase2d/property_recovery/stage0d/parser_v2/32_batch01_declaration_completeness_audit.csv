@@ -1,0 +1,75 @@
+class_id,class_name,source_tree,source_path,manual_inspection,manual_reason,encoding,independent_var_count,v21_statement_count,match,notes
+741,CashierController,kizoky,ref/v1407-kizoky/AIPack/Classes/CashierController.uc,NO,,utf-8,17,17,MATCH,Class found: CashierController
+750,FollowPlayerController,kizoky,ref/v1407-kizoky/AIPack/Classes/FollowPlayerController.uc,NO,,utf-8,2,2,MATCH,Class found: FollowPlayerController
+784,ZDissolvePuddle,kizoky,ref/v1407-kizoky/AWEffects/Classes/ZDissolvePuddle.uc,NO,,utf-8,2,1,INDEP_HAS_MORE,Class found: ZDissolvePuddle
+838,SledgeProjectile,kizoky,ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc,NO,,utf-8,25,25,MATCH,Class found: SledgeProjectile
+869,BaseballBatAmmoInv,kizoky,ref/v1407-kizoky/AWPStuff/Classes/BaseballBatAmmoInv.uc,NO,,utf-8,4,4,MATCH,Class found: BaseballBatAmmoInv
+940,AW7PropExplosionBase,kizoky,ref/v1407-kizoky/AWPStuffToo/Classes/AW7PropExplosionBase.uc,NO,,utf-8,4,4,MATCH,Class found: AW7PropExplosionBase
+955,AWZombieController,kizoky,ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc,NO,,utf-8,11,11,MATCH,Class found: AWZombieController
+1027,AWMenuCheats,kizoky,ref/v1407-kizoky/AWShell/Classes/AWMenuCheats.uc,NO,,utf-8,13,13,MATCH,Class found: AWMenuCheats
+1096,CigaretteSmoke,kizoky,ref/v1407-kizoky/BaseFX/Classes/CigaretteSmoke.uc,NO,,utf-8,0,0,MATCH,Class found: CigaretteSmoke
+1036,P2Damage,kizoky,ref/v1407-kizoky/BaseFX/Classes/P2Damage.uc,NO,,utf-8,7,7,MATCH,Class found: P2Damage
+1114,AWPerson,kizoky,ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc,YES,Multiple names in one declaration,utf-8,49,49,MATCH,Class found: AWPerson
+1113,PersonPawn,kizoky,ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc,YES,Multiple names in one declaration,utf-8,23,23,MATCH,Class found: PersonPawn
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,NO,,utf-8,5,5,MATCH,Class found: Object
+1209,GrenadeLauncherWeapon,kizoky,ref/v1407-kizoky/EDStuff/Classes/GrenadeLauncherWeapon.uc,NO,,utf-8,8,8,MATCH,Class found: GrenadeLauncherWeapon
+1256,BrushBuilder,kizoky,ref/v1407-kizoky/Editor/Classes/BrushBuilder.uc,NO,,utf-8,6,6,MATCH,Class found: BrushBuilder
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,NO,,utf-8,6,6,MATCH,Class found: AchievementManager
+1272,Actor,kizoky,ref/v1407-kizoky/Engine/Classes/Actor.uc,YES,Previously affected by truncation,utf-8,182,181,INDEP_HAS_MORE,Class found: Actor
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,NO,,utf-8,8,8,MATCH,Class found: CustomAnimAction
+1480,ScriptedController,kizoky,ref/v1407-kizoky/FPSGame/Classes/ScriptedController.uc,NO,,utf-8,21,21,MATCH,Class found: ScriptedController
+1610,FluidPuddle,kizoky,ref/v1407-kizoky/FX/Classes/FluidPuddle.uc,NO,,utf-8,11,11,MATCH,Class found: FluidPuddle
+1695,StumpBlood,kizoky,ref/v1407-kizoky/FX/Classes/StumpBlood.uc,NO,,utf-8,1,1,MATCH,Class found: StumpBlood
+1803,EmitterToggleVolume,kizoky,ref/v1407-kizoky/FX2/Classes/EmitterToggleVolume.uc,NO,,utf-8,1,1,MATCH,Class found: EmitterToggleVolume
+1839,FractalTexture,kizoky,ref/v1407-kizoky/Fire/Classes/FractalTexture.uc,NO,,utf-8,7,7,MATCH,Class found: FractalTexture
+1846,ChameleonPlus,kizoky,ref/v1407-kizoky/GameTypes/Classes/ChameleonPlus.uc,NO,,utf-8,6,6,MATCH,Class found: ChameleonPlus
+1852,DudePlayer,kizoky,ref/v1407-kizoky/GameTypes/Classes/DudePlayer.uc,NO,,utf-8,24,24,MATCH,Class found: DudePlayer
+1903,CatableWeapon,kizoky,ref/v1407-kizoky/Inventory/Classes/CatableWeapon.uc,NO,,utf-8,27,27,MATCH,Class found: CatableWeapon
+1906,FistsAmmoInv,kizoky,ref/v1407-kizoky/Inventory/Classes/FistsAmmoInv.uc,NO,,utf-8,9,9,MATCH,Class found: FistsAmmoInv
+2168,ACTION_IfGameState,kizoky,ref/v1407-kizoky/MoreGame/Classes/ACTION_IfGameState.uc,NO,,utf-8,4,4,MATCH,Class found: ACTION_IfGameState
+2167,ResizeHelper,kizoky,ref/v1407-kizoky/MoreGame/Classes/ResizeHelper.uc,NO,,utf-8,6,6,MATCH,Class found: ResizeHelper
+2233,Bot,kizoky,ref/v1407-kizoky/MultiBase/Classes/Bot.uc,NO,,utf-8,39,39,MATCH,Class found: Bot
+2266,PartyHardMusic,kizoky,ref/v1407-kizoky/MultiBase/Classes/PartyHardMusic.uc,NO,,utf-8,13,13,MATCH,Class found: PartyHardMusic
+2288,TeamIntro,kizoky,ref/v1407-kizoky/MultiGame/Classes/TeamIntro.uc,NO,,utf-8,36,36,MATCH,Class found: TeamIntro
+2347,xMpPawn,kizoky,ref/v1407-kizoky/MultiStuff/Classes/xMpPawn.uc,NO,,utf-8,2,2,MATCH,Class found: xMpPawn
+2383,ProtestSignWeapon,kizoky,ref/v1407-kizoky/P2R/Classes/ProtestSignWeapon.uc,NO,,utf-8,2,2,MATCH,Class found: ProtestSignWeapon
+2393,AWCatController,kizoky,ref/v1407-kizoky/People/Classes/AWCatController.uc,NO,,utf-8,18,18,MATCH,Class found: AWCatController
+2394,CatPawn,kizoky,ref/v1407-kizoky/People/Classes/CatPawn.uc,NO,,utf-8,31,31,MATCH,Class found: CatPawn
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,YES,Previously affected by truncation,utf-8,20,20,MATCH,Class found: P2EVendingMachineTrigger
+1,ACTION_ShortCircuitScanner,kizoky,ref/v1407-kizoky/Postal2Game/Classes/ACTION_ShortCircuitScanner.uc,NO,,utf-8,2,2,MATCH,Class found: ACTION_ShortCircuitScanner
+4,AnimalController,kizoky,ref/v1407-kizoky/Postal2Game/Classes/AnimalController.uc,NO,,utf-8,1,1,MATCH,Class found: AnimalController
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,YES,Previously affected by truncation,utf-8,179,179,MATCH,Class found: EasterBunnyController
+2493,EnemyHealthBarInteraction,kizoky,ref/v1407-kizoky/PostalArcade/Classes/EnemyHealthBarInteraction.uc,NO,,utf-8,24,24,MATCH,Class found: EnemyHealthBarInteraction
+2514,ACTION_AttachActorToBone,kizoky,ref/v1407-kizoky/ReopeningJune2016Scr/Classes/ACTION_AttachActorToBone.uc,NO,,utf-8,3,3,MATCH,Class found: ACTION_AttachActorToBone
+2518,ShellMenuCW,kizoky,ref/v1407-kizoky/Shell/Classes/ShellMenuCW.uc,YES,Previously affected by truncation (Kizoky copy),utf-8,96,96,MATCH,Class found: ShellMenuCW
+2676,UBrowserServerList,kizoky,ref/v1407-kizoky/UBrowser/Classes/UBrowserServerList.uc,NO,,utf-8,33,33,MATCH,Class found: UBrowserServerList
+2739,UDebugBlueLookAndFeel,kizoky,ref/v1407-kizoky/UDebugMenu/Classes/UDebugBlueLookAndFeel.uc,NO,,utf-8,20,19,INDEP_HAS_MORE,Class found: UDebugBlueLookAndFeel
+2751,UMenuBotmatchClientWindow,kizoky,ref/v1407-kizoky/UTBrowser/Classes/UMenuBotmatchClientWindow.uc,NO,,utf-8,14,14,MATCH,Class found: UMenuBotmatchClientWindow
+2815,ListItem,kizoky,ref/v1407-kizoky/UTServerAdmin/Classes/ListItem.uc,NO,,utf-8,5,5,MATCH,Class found: ListItem
+2819,WebResponse,kizoky,ref/v1407-kizoky/UWeb/Classes/WebResponse.uc,NO,,utf-8,6,6,MATCH,Class found: WebResponse
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,NO,,utf-8,0,0,MATCH,Class found: UWindowBase
+741,CashierController,stp,ref/v1407-stp/AIPack/Classes/CashierController.uc,YES,Previously unaffected,utf-8,17,17,MATCH,Class found: CashierController
+1036,P2Damage,stp,ref/v1407-stp/BaseFX/Classes/P2Damage.uc,NO,,utf-8,5,5,MATCH,Class found: P2Damage
+1113,PersonPawn,stp,ref/v1407-stp/BasePeople/Classes/PersonPawn.uc,NO,,utf-8,7,7,MATCH,Class found: PersonPawn
+1202,Object,stp,ref/v1407-stp/Core/Classes/Object.uc,NO,,utf-8,5,5,MATCH,Class found: Object
+1256,BrushBuilder,stp,ref/v1407-stp/Editor/Classes/BrushBuilder.uc,NO,,utf-8,6,6,MATCH,Class found: BrushBuilder
+1272,Actor,stp,ref/v1407-stp/Engine/Classes/Actor.uc,YES,Previously affected by truncation,utf-8,169,168,INDEP_HAS_MORE,Class found: Actor
+1480,ScriptedController,stp,ref/v1407-stp/FPSGame/Classes/ScriptedController.uc,NO,,utf-8,20,20,MATCH,Class found: ScriptedController
+1610,FluidPuddle,stp,ref/v1407-stp/FX/Classes/FluidPuddle.uc,NO,,utf-8,11,11,MATCH,Class found: FluidPuddle
+1839,FractalTexture,stp,ref/v1407-stp/Fire/Classes/FractalTexture.uc,NO,,utf-8,7,7,MATCH,Class found: FractalTexture
+1852,DudePlayer,stp,ref/v1407-stp/GameTypes/Classes/DudePlayer.uc,NO,,utf-8,2,2,MATCH,Class found: DudePlayer
+1903,CatableWeapon,stp,ref/v1407-stp/Inventory/Classes/CatableWeapon.uc,NO,,utf-8,16,16,MATCH,Class found: CatableWeapon
+2160,InternetLink,stp,ref/v1407-stp/IpDrv/Classes/InternetLink.uc,YES,Previously affected by truncation,utf-8,7,7,MATCH,Class found: InternetLink
+2168,ACTION_IfGameState,stp,ref/v1407-stp/MoreGame/Classes/ACTION_IfGameState.uc,NO,,utf-8,4,4,MATCH,Class found: ACTION_IfGameState
+2233,Bot,stp,ref/v1407-stp/MultiBase/Classes/Bot.uc,YES,Additional deterministic package sample,utf-8,39,39,MATCH,Class found: Bot
+2288,TeamIntro,stp,ref/v1407-stp/MultiGame/Classes/TeamIntro.uc,NO,,utf-8,36,36,MATCH,Class found: TeamIntro
+2347,xMpPawn,stp,ref/v1407-stp/MultiStuff/Classes/xMpPawn.uc,NO,,utf-8,2,2,MATCH,Class found: xMpPawn
+2394,CatPawn,stp,ref/v1407-stp/People/Classes/CatPawn.uc,NO,,utf-8,8,8,MATCH,Class found: CatPawn
+4,AnimalController,stp,ref/v1407-stp/Postal2Game/Classes/AnimalController.uc,NO,,utf-8,1,1,MATCH,Class found: AnimalController
+2518,ShellMenuCW,stp,ref/v1407-stp/Shell/Classes/ShellMenuCW.uc,YES,Previously affected by truncation,utf-8,91,91,MATCH,Class found: ShellMenuCW
+2676,UBrowserServerList,stp,ref/v1407-stp/UBrowser/Classes/UBrowserServerList.uc,NO,,utf-8,33,33,MATCH,Class found: UBrowserServerList
+2739,UDebugBlueLookAndFeel,stp,ref/v1407-stp/UDebugMenu/Classes/UDebugBlueLookAndFeel.uc,NO,,utf-8,20,19,INDEP_HAS_MORE,Class found: UDebugBlueLookAndFeel
+2751,UMenuBotmatchClientWindow,stp,ref/v1407-stp/UTBrowser/Classes/UMenuBotmatchClientWindow.uc,NO,,utf-8,14,14,MATCH,Class found: UMenuBotmatchClientWindow
+2815,ListItem,stp,ref/v1407-stp/UTServerAdmin/Classes/ListItem.uc,NO,,utf-8,5,5,MATCH,Class found: ListItem
+2819,WebResponse,stp,ref/v1407-stp/UWeb/Classes/WebResponse.uc,NO,,utf-8,6,6,MATCH,Class found: WebResponse
+2826,UWindowBase,stp,ref/v1407-stp/UWindow/Classes/UWindowBase.uc,NO,,utf-8,0,0,MATCH,Class found: UWindowBase

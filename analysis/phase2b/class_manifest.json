@@ -1,0 +1,818 @@
+[
+  {
+    "class": "ACTION_ShortCircuitScanner",
+    "total_functions": 1,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "ACTION_ShowSubtitle",
+    "total_functions": 1,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "ATMTrigger",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "AnimalController",
+    "total_functions": 26,
+    "state_scoped_count": 10,
+    "has_state_scoped": true
+  },
+  {
+    "class": "AnimalPawn",
+    "total_functions": 74,
+    "state_scoped_count": 3,
+    "has_state_scoped": true
+  },
+  {
+    "class": "AnthraxHack",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BlipMarker",
+    "total_functions": 4,
+    "state_scoped_count": 1,
+    "has_state_scoped": true
+  },
+  {
+    "class": "BloodDripSplat",
+    "total_functions": 1,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BloodDripSplatMaker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BloodExplosionSplat",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BloodExplosionSplatMaker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BloodImpactHeadShot",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BloodImpactHeadShotMaker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BloodImpactMP",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BloodImpactMachineGun",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BloodImpactMaker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BloodMachineGunSplat",
+    "total_functions": 1,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BloodMachinegunSplatMaker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BodyPart",
+    "total_functions": 4,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BoltonDef",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BoltonPart",
+    "total_functions": 3,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BulletHitMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BulletTracer",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "BulletTracerMaker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "ChamelHead",
+    "total_functions": 9,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "Chameleon",
+    "total_functions": 16,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "ChemTorsoEmitter",
+    "total_functions": 3,
+    "state_scoped_count": 1,
+    "has_state_scoped": true
+  },
+  {
+    "class": "ClothesScreen",
+    "total_functions": 2,
+    "state_scoped_count": 1,
+    "has_state_scoped": true
+  },
+  {
+    "class": "DayBase",
+    "total_functions": 30,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "DayBlocker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "DayTrigger",
+    "total_functions": 1,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "DeadBodyMarker",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "DeadCatHitGuyMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "DeadDudeMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "DeadHeadMarker",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "DesiredThingMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "DonutMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "DoorBoard",
+    "total_functions": 1,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "DoorBufferPoint",
+    "total_functions": 9,
+    "state_scoped_count": 1,
+    "has_state_scoped": true
+  },
+  {
+    "class": "DoorMover",
+    "total_functions": 15,
+    "state_scoped_count": 2,
+    "has_state_scoped": true
+  },
+  {
+    "class": "DoorTravelInv",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "ErrandBase",
+    "total_functions": 17,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "ErrandGoal",
+    "total_functions": 3,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "ExplosionMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "FellOutOfMapVolume",
+    "total_functions": 1,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "FireTorsoEmitter",
+    "total_functions": 10,
+    "state_scoped_count": 4,
+    "has_state_scoped": true
+  },
+  {
+    "class": "FunnyThingMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "GameState",
+    "total_functions": 45,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "GrossThingMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "GunfireMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "HeadExplodeMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "HolidaySpawnerBase",
+    "total_functions": 4,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "InterestPoint",
+    "total_functions": 21,
+    "state_scoped_count": 1,
+    "has_state_scoped": true
+  },
+  {
+    "class": "InterestVolume",
+    "total_functions": 3,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "KickHitNothingMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "LambController",
+    "total_functions": 167,
+    "state_scoped_count": 34,
+    "has_state_scoped": true
+  },
+  {
+    "class": "Linkpad",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "LoadScreen",
+    "total_functions": 6,
+    "state_scoped_count": 4,
+    "has_state_scoped": true
+  },
+  {
+    "class": "LoadScreenNoFade",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "MapPoint",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "MapScreen",
+    "total_functions": 66,
+    "state_scoped_count": 24,
+    "has_state_scoped": true
+  },
+  {
+    "class": "MarchingInfo",
+    "total_functions": 4,
+    "state_scoped_count": 2,
+    "has_state_scoped": true
+  },
+  {
+    "class": "MeleeHitNothingMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "MoneyMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "MuzzleFlashAttachment",
+    "total_functions": 6,
+    "state_scoped_count": 3,
+    "has_state_scoped": true
+  },
+  {
+    "class": "NewsScreen",
+    "total_functions": 11,
+    "state_scoped_count": 5,
+    "has_state_scoped": true
+  },
+  {
+    "class": "OtherFoodMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "OwnedInv",
+    "total_functions": 9,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "OwnedPickup",
+    "total_functions": 4,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2AmmoInv",
+    "total_functions": 9,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2AmmoPickup",
+    "total_functions": 12,
+    "state_scoped_count": 3,
+    "has_state_scoped": true
+  },
+  {
+    "class": "P2BloodWeapon",
+    "total_functions": 9,
+    "state_scoped_count": 1,
+    "has_state_scoped": true
+  },
+  {
+    "class": "P2BloodWeaponPickup",
+    "total_functions": 1,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2Dialog",
+    "total_functions": 13,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2DualWeaponAttachment",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2DualWieldWeapon",
+    "total_functions": 32,
+    "state_scoped_count": 11,
+    "has_state_scoped": true
+  },
+  {
+    "class": "P2DualWieldWeaponPickup",
+    "total_functions": 1,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2Explosion",
+    "total_functions": 1,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2GameInfo",
+    "total_functions": 67,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2GameInfoMulti",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2GameInfoSingle",
+    "total_functions": 173,
+    "state_scoped_count": 2,
+    "has_state_scoped": true
+  },
+  {
+    "class": "P2GameMod",
+    "total_functions": 10,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2HUD",
+    "total_functions": 62,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2HintPoint",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2MoCapPawn",
+    "total_functions": 245,
+    "state_scoped_count": 5,
+    "has_state_scoped": true
+  },
+  {
+    "class": "P2Pawn",
+    "total_functions": 125,
+    "state_scoped_count": 11,
+    "has_state_scoped": true
+  },
+  {
+    "class": "P2Player",
+    "total_functions": 626,
+    "state_scoped_count": 338,
+    "has_state_scoped": true
+  },
+  {
+    "class": "P2PowerupInv",
+    "total_functions": 22,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2PowerupPickup",
+    "total_functions": 26,
+    "state_scoped_count": 5,
+    "has_state_scoped": true
+  },
+  {
+    "class": "P2Projectile",
+    "total_functions": 17,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2RootWindow",
+    "total_functions": 10,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2Screen",
+    "total_functions": 48,
+    "state_scoped_count": 15,
+    "has_state_scoped": true
+  },
+  {
+    "class": "P2ScriptedAction",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2ScriptedSequence",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2ShadowProjector",
+    "total_functions": 6,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2ShellCase",
+    "total_functions": 3,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2ShellMaker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2TriggerVolume",
+    "total_functions": 22,
+    "state_scoped_count": 3,
+    "has_state_scoped": true
+  },
+  {
+    "class": "P2Weapon",
+    "total_functions": 129,
+    "state_scoped_count": 23,
+    "has_state_scoped": true
+  },
+  {
+    "class": "P2WeaponAttachment",
+    "total_functions": 14,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2WeaponPickup",
+    "total_functions": 22,
+    "state_scoped_count": 4,
+    "has_state_scoped": true
+  },
+  {
+    "class": "P2WeaponPickupErrand",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "P2WeaponStreaming",
+    "total_functions": 31,
+    "state_scoped_count": 18,
+    "has_state_scoped": true
+  },
+  {
+    "class": "PanicMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "ParadeMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "PawnBeatenMarker",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "PawnShotMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "PawnTravelInv",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "PeoplePart",
+    "total_functions": 6,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "PersonController",
+    "total_functions": 1622,
+    "state_scoped_count": 1455,
+    "has_state_scoped": true
+  },
+  {
+    "class": "PickScreen",
+    "total_functions": 13,
+    "state_scoped_count": 7,
+    "has_state_scoped": true
+  },
+  {
+    "class": "PickupHitPuff",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "PickupTravelInv",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "PowerupTravelInv",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "PropAnimated",
+    "total_functions": 15,
+    "state_scoped_count": 7,
+    "has_state_scoped": true
+  },
+  {
+    "class": "PropBreakMarker",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "ProtestorInfo",
+    "total_functions": 11,
+    "state_scoped_count": 3,
+    "has_state_scoped": true
+  },
+  {
+    "class": "QPathPoint",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "QPoint",
+    "total_functions": 21,
+    "state_scoped_count": 6,
+    "has_state_scoped": true
+  },
+  {
+    "class": "RobbedInv",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "ShockerSteamEmitter",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "ShortCircuitScanner",
+    "total_functions": 6,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "SitAssist",
+    "total_functions": 3,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "StandHerePoint",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "StatsScreen",
+    "total_functions": 12,
+    "state_scoped_count": 8,
+    "has_state_scoped": true
+  },
+  {
+    "class": "StorePoint",
+    "total_functions": 5,
+    "state_scoped_count": 1,
+    "has_state_scoped": true
+  },
+  {
+    "class": "Telemarketer",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "Telepad",
+    "total_functions": 5,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "TimedMarker",
+    "total_functions": 3,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "TriggerTravelInv",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "VoteScreen",
+    "total_functions": 8,
+    "state_scoped_count": 3,
+    "has_state_scoped": true
+  },
+  {
+    "class": "WeaponTravelInv",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "WindowTravelInv",
+    "total_functions": 0,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "xCatSilencer",
+    "total_functions": 4,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  },
+  {
+    "class": "xMuzzleFlashEmitter",
+    "total_functions": 9,
+    "state_scoped_count": 3,
+    "has_state_scoped": true
+  },
+  {
+    "class": "xPatchManager",
+    "total_functions": 2,
+    "state_scoped_count": 0,
+    "has_state_scoped": false
+  }
+]

@@ -1,0 +1,19 @@
+check,expected,actual,status
+sample_size,10-14 classes,14 classes,PASS
+all_four_case_mismatch,"catinv,librarybookinv,medkitinv,paycheckinv present","catinv,librarybookinv,medkitinv,paycheckinv",PASS
+kizoky_only_covered,>=2 Kizoky-only targets,3,PASS
+both_trees_covered,>=2 targets resolved in both,11,PASS
+non_inventory_covered,>=2 non-Inventory targets,4,PASS
+files_inspected,all resolved files opened successfully,"19 files, 0 errors",PASS
+every_statement_parsed_or_unparsed,no statement silently dropped,"18 statements, 0 UNPARSED",PASS
+no_comment_as_property,0 comment-derived names,0 violations,PASS
+no_defaultproperties_leak,0 declarations at/after defaultproperties,0 violations,PASS
+no_function_locals,0 names from inside braces,0 violations,PASS
+multiname_recovered,AxeWeapon & CatnipPickup yield 2 names each,"AxeWeapon=2, CatnipPickup=2",PASS
+generic_types_distinct,class<P2Projectile> != class<DamageType>,kept distinct,PASS
+case_mismatch_resolved,4/4 resolved case-insensitively,4/4,PASS
+paths_and_lines_preserved,every row has path + line,18/18 statements,PASS
+no_unexplained_loss,every old-parser omission has a demonstrated cause,12/12 explained,PASS
+inputs_unchanged,originals identical,verified,PASS
+db_readonly,opened mode=ro,mode=ro,PASS
+dotted_struct_support,parser handles P2MoCapPawn.SBoltOn,"unit-verified, absent from cohort",PASS

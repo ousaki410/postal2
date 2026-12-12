@@ -1,0 +1,20 @@
+deliverable_id,filename,file_exists,file_size_bytes,sha256,structure_valid,validation_detail,acceptance_criterion,acceptance_status,notes
+174,174_batch07_worklist.csv,Y,13339,9bffd5245345bc0cc6d6e1ee8e66d2992a29c870d98d7038eab7beacd36b9322,Y,OK (51 rows),Frozen worklist,PASS
+175,175_batch07_post_remaining_class_manifest.csv,Y,164815,da230065baf2988515f849af04b55f29cbd5c824a0765150f13564ec4f5dcc26,Y,OK (884 rows),Post-remaining manifest,PASS
+176,176_batch07_frozen_evidence_manifest.sha256,Y,19194,b9dbe33a7f56c08533bacc0bf85aabd5cf338a4b1369cc659dc89444337426df,Y,SHA-256 manifest format,Frozen evidence manifest,PASS
+177,177_batch07_source_resolution.csv,Y,9161,9b54a96837ca15a0cd264b66d8fc47879be037d3cfc61c2f4932b4f766cc1d01,Y,OK (51 rows),Source resolution,PASS
+178,178_batch07_parsed_properties.json,Y,2434081,9dabd0feca816e21067c51a36bd2c6ead8aa9742bf240084c2f77d7253210b5d,Y,OK (98 entries),Parsed properties JSON,PASS
+179,179_batch07_parsed_properties.csv,Y,9148,570675a60e06b3bbd39681d8e05d9508966ac3adcde8b1c3722194ba62755654,Y,OK (99 rows),Parsed properties CSV,PASS
+180,180_batch07_statement_evidence.csv,Y,286079,f5a2ee1b587d20c89bc6cfa6c8678210fe551a03d9974d07e39404b4c79fb0c8,Y,OK (1608 rows),Statement evidence,PASS
+181,181_batch07_struct_member_evidence.csv,Y,4952,54ab3ecf6e1c9600ba6a09de788bb579b3a4e7b51872de407dcc3b638f773b4a,Y,OK (45 rows),Struct member evidence,PASS
+182,182_batch07_consolidated_properties.csv,Y,21780,a56447f66d09e1d44df73efd71fcf9876439b920491c256bf1b769afe01616fa,Y,OK (51 rows),Consolidated properties,PASS
+170,170_batch07_db_reconciliation.csv,Y,5397,2e56092c88382656f7db8ef43319b81b5d2adef4d0db89869a392854328c5170,Y,OK (51 rows),DB reconciliation,PASS
+171,171_batch07_property_detail.csv,Y,35952,14e7917f2ad7830fdfa35d2464f0aea93ef33962eee29c48ca869d59fa204afa,Y,OK (825 rows),Property detail,PASS
+172,172_batch07_parent_declaration_evidence.csv,Y,2727,d45ba414ed96cf6b1c411bdb4d410f9e0ae0589a85adaa7616e62cbf22fdc1ad,Y,OK (32 rows),Parent declaration evidence,PASS
+173,173_batch07_surplus_attribution.csv,Y,2600,c48a4400f9d8eda76edff54f3834d51d7fb7408e406968ee73ae1c965edf9eb9,Y,OK (32 rows),Surplus attribution,PASS
+183,183_batch07_zoneinfo_cross_tree_resolution.md,Y,NEW,NEW,NEW,ZoneInfo cross-tree resolution,PASS,Newly created ZoneInfo semantic classification report
+184,184_batch07_struct_member_evidence_mapping.md,Y,NEW,NEW,NEW,Struct member evidence mapping,PASS,Newly created 44-row to 16-identity mapping report
+185,185_batch07_db_reconciliation.csv,Y,51,2e56092c88382656f7db8ef43319b81b5d2adef4d0db89869a392854328c5170,Y,OK (51 rows),Canonical DB reconciliation copy,PASS,Legacy 170 -> canonical 185 (no content changes)
+186,186_batch07_property_detail.csv,Y,825,14e7917f2ad7830fdfa35d2464f0aea93ef33962eee29c48ca869d59fa204afa,Y,OK (825 rows),Canonical property detail copy,PASS,Legacy 171 -> canonical 186 (no content changes)
+187,187_batch07_parent_declaration_evidence.csv,Y,32,d45ba414ed96cf6b1c411bdb4d410f9e0ae0589a85adaa7616e62cbf22fdc1ad,Y,OK (32 rows),Canonical parent declaration copy,PASS,Legacy 172 -> canonical 187 (no content changes)
+188,188_batch07_surplus_attribution.csv,Y,32,c48a4400f9d8eda76edff54f3834d51d7fb7408e406968ee73ae1c965edf9eb9,Y,OK (32 rows),Canonical surplus attribution copy,PASS,Legacy 173 -> canonical 188 (no content changes)

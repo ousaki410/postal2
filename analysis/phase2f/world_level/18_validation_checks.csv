@@ -1,0 +1,12 @@
+check,result,detail
+db_write_blocked,PASS,CREATE TABLE rejected by a read-only connection (URI mode=ro)
+db_integrity,PASS,integrity_check=ok
+db_counts_unchanged,PASS,"{""classes"": 2777, ""functions"": 18965, ""inheritance"": 2623, ""packages"": 50, ""properties"": 10354, ""states"": 1404}"
+all_destinations_resolve,PASS,"222 destinations, 0 unresolved"
+all_urls_have_arrival_tag,PASS,0 URLs lack a #Tag
+transition_matrix_reconciles,PASS,matrix url_count total=222 vs destinations=222
+class_ids_unique,PASS,"391 rows, 391 distinct ids"
+parents_resolved,PASS,0 classes with unresolved parent: 
+phase2e2_artifacts_present,PASS,35 files in phase2e/weapons_combat
+no_prior_phase_writes,PASS,all writes target analysis/phase2f/world_level
+diagram_count,PASS,"8 .mmd files in diagrams/: 01_world_level_hierarchy.mmd, 02_level_startup_lifecycle.mmd, 03_player_travel_lifecycle.mmd..."

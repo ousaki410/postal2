@@ -1,0 +1,6 @@
+Unhandled exception. System.NullReferenceException: Object reference not set to an instance of an object.
+   at UELib.Core.UConst.Decompile()
+   at UELib.Core.UStruct.FormatConstants()
+   at UELib.Core.UClass.Decompile()
+   at UELib.CLI.Program.Main(String[] args) in /home/wxm/uelib/CLI/Program.cs:line 133
+timeout: 被监视的命令已核心转储

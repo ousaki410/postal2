@@ -1,0 +1,46 @@
+%% Event graph generated mechanically from 05_EVENT_GRAPH.csv and 03_CANONICAL_GRAPH_NODES.csv
+%% Node IDs are EVT-*; edge labels are edge_type / certainty.
+flowchart LR
+    EVT_PLAYER_DEATH["PlayerDeath"]
+    EVT_PAWN_DESTROYED["PawnDestroyed"]
+    EVT_RESPAWN_INITIALIZE["RespawnInitialize"]
+    EVT_SAVE_TRIGGER["SaveGameTrigger"]
+    EVT_LOAD_GAME["LoadGame"]
+    EVT_DAY_START["DayStart"]
+    EVT_DAY_END["DayEnd"]
+    EVT_TELEPAD_TRAVEL["TelepadTravel"]
+    EVT_WEAPON_PICKUP["WeaponPickup"]
+    EVT_CONSUMPTION_COMPLETE["ConsumptionComplete"]
+    EVT_MATCH_START["MatchStart"]
+    EVT_POST_LOGIN["PostLogin"]
+    EVT_POSSESSION_REQUEST["PossessionRequest"]
+    EVT_PAWN_POSSESSED["PawnPossessed"]
+    EVT_SCORE_KILLED["ScoreKilled"]
+    EVT_CONTROLLER_PAWN_DIED["ControllerPawnDied"]
+    EVT_RESPAWN_REQUEST["RespawnRequest"]
+    EVT_TELEPAD_TOUCH["TelepadTouch"]
+    EVT_SAVE_NEARBY_PAWNS["SaveNearbyPawns"]
+    EVT_SAVE_DISPATCH["SaveDispatch"]
+    EVT_DAY_INCREMENT["DayIncrement"]
+    EVT_PLAYER_DEATH -->|"EVENT_DISPATCH / CONFIRMED"| EVT_SCORE_KILLED
+    EVT_PAWN_DESTROYED -->|"EVENT_DISPATCH / CONFIRMED"| EVT_CONTROLLER_PAWN_DIED
+    EVT_RESPAWN_REQUEST -->|"EVENT_DISPATCH / CONFIRMED"| EVT_RESPAWN_INITIALIZE
+    EVT_MATCH_START -->|"EVENT_DISPATCH / CONFIRMED"| EVT_RESPAWN_INITIALIZE
+    EVT_POST_LOGIN -->|"EVENT_DISPATCH / CONFIRMED"| EVT_RESPAWN_INITIALIZE
+    EVT_POSSESSION_REQUEST -->|"EVENT_DISPATCH / CONFIRMED"| EVT_PAWN_POSSESSED
+    EVT_TELEPAD_TOUCH -->|"EVENT_DISPATCH / CONFIRMED"| EVT_SAVE_NEARBY_PAWNS
+    EVT_SAVE_TRIGGER -->|"EVENT_DISPATCH / CONFIRMED"| EVT_SAVE_DISPATCH
+    EVT_WEAPON_PICKUP -->|"INFERRED_DEPENDENCY / UNRESOLVED"| EVT_CONSUMPTION_COMPLETE
+    classDef confirmed fill:#d4edda,stroke:#28a745,color:#000;
+    classDef partial fill:#fff3cd,stroke:#ffc107,color:#000;
+    classDef inferred fill:#e2e3ff,stroke:#6c63ff,color:#000,stroke-dasharray: 5 5;
+    classDef unresolved fill:#f8d7da,stroke:#dc3545,color:#000,stroke-dasharray: 3 3;
+    class EVT_PLAYER_DEATH,EVT_SCORE_KILLED confirmed;
+    class EVT_PAWN_DESTROYED,EVT_CONTROLLER_PAWN_DIED confirmed;
+    class EVT_RESPAWN_REQUEST,EVT_RESPAWN_INITIALIZE confirmed;
+    class EVT_MATCH_START,EVT_RESPAWN_INITIALIZE confirmed;
+    class EVT_POST_LOGIN,EVT_RESPAWN_INITIALIZE confirmed;
+    class EVT_POSSESSION_REQUEST,EVT_PAWN_POSSESSED confirmed;
+    class EVT_TELEPAD_TOUCH,EVT_SAVE_NEARBY_PAWNS confirmed;
+    class EVT_SAVE_TRIGGER,EVT_SAVE_DISPATCH confirmed;
+    class EVT_WEAPON_PICKUP,EVT_CONSUMPTION_COMPLETE unresolved;

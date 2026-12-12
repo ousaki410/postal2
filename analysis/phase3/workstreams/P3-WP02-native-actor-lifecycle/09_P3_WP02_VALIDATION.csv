@@ -1,0 +1,23 @@
+check_id,validation_check,expected_result,actual_result,status,evidence_command,notes
+P3-WP02-V01,Required pre-manifest deliverables present,8/8 present,8/8 present,PASS,ls analysis/phase3/workstreams/P3-WP02-native-actor-lifecycle,
+P3-WP02-V02,CSV parser validity,All CSV files parse,9/9 parse,PASS,python3 csv.reader,RFC 4180-compatible parse.
+P3-WP02-V03,Unique CSV headers,No duplicate header names,9/9 unique,PASS,python3 csv header check,
+P3-WP02-V04,Consistent row widths,Every row equals header width,9/9 consistent,PASS,python3 row-width check,
+P3-WP02-V05,Unique primary IDs,No duplicate first-column IDs,9/9 unique,PASS,python3 primary-key check,
+P3-WP02-V06,Evidence row count and ID uniqueness,50 rows; 50 unique IDs,50 rows; 50 unique IDs,PASS,wc -l + python3 ID check,
+P3-WP02-V07,Evidence categories in authorized set,0 invalid,0 invalid,PASS,python3 category check,
+P3-WP02-V08,Certainty values in authorized set,0 invalid,0 invalid,PASS,python3 certainty check,
+P3-WP02-V09,Finding narrative completeness,0 empty required fields,0 empty,PASS,python3 empty-field check,
+P3-WP02-V10,Evidence source artifacts exist,All source paths exist,18/18 exist,PASS,os.path.exists for each source_artifact,
+P3-WP02-V11,Recorded source SHA-256 values reproduce,All source hashes match,18/18 match,PASS,hashlib.sha256 recomputation,
+P3-WP02-V12,Script locators reproduce within file bounds,All script locators valid,21 valid; 0 invalid,PASS,python3 line-bound check,
+P3-WP02-V13,ELF call-site locators present in disassembly,Every ELF row has >=1 exact instruction address,29 valid; 0 invalid,PASS,python3 disassembly-address check,
+P3-WP02-V14,Unresolved-register evidence references resolve,All references resolve,10 rows; 0 unresolved refs,PASS,python3 cross-reference check,
+P3-WP02-V15,Protected binary/database hashes unchanged,ELF and SQLite hashes match Phase 2 baseline,ELF MATCH; DB MATCH,PASS,hashlib.sha256,
+P3-WP02-V16,Phase 2 final baseline manifest verifies,24/24 files match,24/24 match,PASS,custom Python manifest verifier,
+P3-WP02-V17,No .usa save file created or accessed,0 .usa files under game/,0 found,PASS,find game -iname '*.usa',
+P3-WP02-V18,No POSTAL 2 process running,No process,none,PASS,pgrep -x postal2-bin,
+P3-WP02-V19,No Phase 3.3 artifacts produced,0 paths,0 found,PASS,find analysis -iname '*3.3*',
+P3-WP02-V20,Matrix evidence references resolve,0 dangling evidence IDs,0 cited; 0 dangling,PASS,regex matrix ID extraction,
+P3-WP02-V21,WP02 SHA-256 manifest verifies,9/9 files match,9/9 files match,PASS,python3 regex-free sha256 manifest verifier,Manifest excludes itself; all 9 covered deliverables match.
+P3-WP02-V22,Report evidence IDs resolve to traceability register,0 dangling IDs,37 cited; 0 dangling,PASS,regex report ID extraction,All resolved

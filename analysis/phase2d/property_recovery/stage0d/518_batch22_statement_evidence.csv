@@ -1,0 +1,4079 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+2784,UTStartGameCW,STP,1,4,PARSED,ServerText,"
+
+// Window
+var localized string ServerText;","
+
+          
+var localized string ServerText;",localized
+2784,UTStartGameCW,STP,4,6,PARSED,EmptyMap,"
+
+var UWindowMessageBox EmptyMap;","
+
+var UWindowMessageBox EmptyMap;",
+2784,UTStartGameCW,STP,6,7,PARSED,EmptyMapListTitle,"
+var localized string EmptyMapListTitle;","
+var localized string EmptyMapListTitle;",localized
+2784,UTStartGameCW,STP,7,8,PARSED,EmptyMapListText,"
+var localized string EmptyMapListText;","
+var localized string EmptyMapListText;",localized
+2784,UTStartGameCW,STP,8,11,PARSED,JoinStatsPass,"
+
+//var UWindowMessageBox ConfirmStart;
+var string JoinStatsPass;","
+
+                                      
+var string JoinStatsPass;",
+2784,UTStartGameCW,STP,11,12,PARSED,bGotStatsPass,"
+var bool bGotStatsPass;","
+var bool bGotStatsPass;",
+2784,UTStartGameCW,STP,12,14,PARSED,ServerTab,"
+
+var UWindowPageControlPage ServerTab;","
+
+var UWindowPageControlPage ServerTab;",
+2784,UTStartGameCW,Kizoky,1,4,PARSED,ServerText,"
+
+// Window
+var localized string ServerText;","
+
+         
+var localized string ServerText;",localized
+2784,UTStartGameCW,Kizoky,4,6,PARSED,EmptyMap,"
+
+var UWindowMessageBox EmptyMap;","
+
+var UWindowMessageBox EmptyMap;",
+2784,UTStartGameCW,Kizoky,6,7,PARSED,EmptyMapListTitle,"
+var localized string EmptyMapListTitle;","
+var localized string EmptyMapListTitle;",localized
+2784,UTStartGameCW,Kizoky,7,8,PARSED,EmptyMapListText,"
+var localized string EmptyMapListText;","
+var localized string EmptyMapListText;",localized
+2784,UTStartGameCW,Kizoky,8,11,PARSED,JoinStatsPass,"
+
+//var UWindowMessageBox ConfirmStart;
+var string JoinStatsPass;","
+
+                                     
+var string JoinStatsPass;",
+2784,UTStartGameCW,Kizoky,11,12,PARSED,bGotStatsPass,"
+var bool bGotStatsPass;","
+var bool bGotStatsPass;",
+2784,UTStartGameCW,Kizoky,12,14,PARSED,ServerTab,"
+
+var UWindowPageControlPage ServerTab;","
+
+var UWindowPageControlPage ServerTab;",
+2786,UMenuStartGameClientWindow,STP,1,4,PARSED,DedicatedButton,"
+
+// Window
+var UWindowSmallButton DedicatedButton;","
+
+          
+var UWindowSmallButton DedicatedButton;",
+2786,UMenuStartGameClientWindow,STP,4,5,PARSED,DedicatedText,"
+var localized string DedicatedText;","
+var localized string DedicatedText;",localized
+2786,UMenuStartGameClientWindow,STP,5,6,PARSED,DedicatedHelp,"
+var localized string DedicatedHelp;","
+var localized string DedicatedHelp;",localized
+2786,UMenuStartGameClientWindow,STP,6,7,PARSED,ServerText,"
+var localized string ServerText;","
+var localized string ServerText;",localized
+2786,UMenuStartGameClientWindow,STP,7,9,PARSED,ServerTab,"
+
+var UWindowPageControlPage ServerTab;","
+
+var UWindowPageControlPage ServerTab;",
+2786,UMenuStartGameClientWindow,Kizoky,1,4,PARSED,DedicatedButton,"
+
+// Window
+var UWindowSmallButton DedicatedButton;","
+
+         
+var UWindowSmallButton DedicatedButton;",
+2786,UMenuStartGameClientWindow,Kizoky,4,5,PARSED,DedicatedText,"
+var localized string DedicatedText;","
+var localized string DedicatedText;",localized
+2786,UMenuStartGameClientWindow,Kizoky,5,6,PARSED,DedicatedHelp,"
+var localized string DedicatedHelp;","
+var localized string DedicatedHelp;",localized
+2786,UMenuStartGameClientWindow,Kizoky,6,7,PARSED,ServerText,"
+var localized string ServerText;","
+var localized string ServerText;",localized
+2786,UMenuStartGameClientWindow,Kizoky,7,9,PARSED,ServerTab,"
+
+var UWindowPageControlPage ServerTab;","
+
+var UWindowPageControlPage ServerTab;",
+2790,UMenuMutatorWindow,STP,1,3,PARSED,CloseButton,"
+
+var UWindowSmallCloseButton CloseButton;","
+
+var UWindowSmallCloseButton CloseButton;",
+2790,UMenuMutatorWindow,Kizoky,1,3,PARSED,CloseButton,"
+
+var UWindowSmallCloseButton CloseButton;","
+
+var UWindowSmallCloseButton CloseButton;",
+2791,UMenuMapListWindow,STP,1,3,PARSED,CloseButton,"
+
+var UWindowSmallCloseButton CloseButton;","
+
+var UWindowSmallCloseButton CloseButton;",
+2791,UMenuMapListWindow,Kizoky,1,3,PARSED,CloseButton,"
+
+var UWindowSmallCloseButton CloseButton;","
+
+var UWindowSmallCloseButton CloseButton;",
+2816,UTServerAdmin,STP,2,4,PARSED,SpectatorType,"
+
+var() class<UTServerAdminSpectator> SpectatorType;","
+
+var() class<UTServerAdminSpectator> SpectatorType;",
+2816,UTServerAdmin,STP,4,5,PARSED,Spectator,"
+var UTServerAdminSpectator Spectator;","
+var UTServerAdminSpectator Spectator;",
+2816,UTServerAdmin,STP,5,7,PARSED,GameTypeList,"
+
+var	ListItem GameTypeList;","
+
+var	ListItem GameTypeList;",
+2816,UTServerAdmin,STP,7,9,PARSED,IncludeMaps,"
+
+var ListItem IncludeMaps;","
+
+var ListItem IncludeMaps;",
+2816,UTServerAdmin,STP,9,10,PARSED,ExcludeMaps,"
+var ListItem ExcludeMaps;","
+var ListItem ExcludeMaps;",
+2816,UTServerAdmin,STP,10,12,PARSED,IncludeMutators,"
+
+var ListItem IncludeMutators;","
+
+var ListItem IncludeMutators;",
+2816,UTServerAdmin,STP,12,13,PARSED,ExcludeMutators,"
+var ListItem ExcludeMutators;","
+var ListItem ExcludeMutators;",
+2816,UTServerAdmin,STP,13,15,PARSED,Resp,"
+
+var WebResponse		Resp;","
+
+var WebResponse		Resp;",
+2816,UTServerAdmin,STP,15,17,PARSED,MenuPage,"
+
+var config string MenuPage;","
+
+var config string MenuPage;",config
+2816,UTServerAdmin,STP,17,18,PARSED,RootPage,"
+var config string RootPage;","
+var config string RootPage;",config
+2816,UTServerAdmin,STP,18,20,PARSED,CurrentPage,"
+
+var config string CurrentPage;","
+
+var config string CurrentPage;",config
+2816,UTServerAdmin,STP,20,21,PARSED,CurrentMenuPage,"
+var config string CurrentMenuPage;","
+var config string CurrentMenuPage;",config
+2816,UTServerAdmin,STP,21,22,PARSED,CurrentIndexPage,"
+var config string CurrentIndexPage;","
+var config string CurrentIndexPage;",config
+2816,UTServerAdmin,STP,22,23,PARSED,CurrentPlayersPage,"
+var config string CurrentPlayersPage;","
+var config string CurrentPlayersPage;",config
+2816,UTServerAdmin,STP,23,24,PARSED,CurrentGamePage,"
+var config string CurrentGamePage;","
+var config string CurrentGamePage;",config
+2816,UTServerAdmin,STP,24,25,PARSED,CurrentConsolePage,"
+var config string CurrentConsolePage;","
+var config string CurrentConsolePage;",config
+2816,UTServerAdmin,STP,25,26,PARSED,CurrentConsoleLogPage,"
+var config string CurrentConsoleLogPage;","
+var config string CurrentConsoleLogPage;",config
+2816,UTServerAdmin,STP,26,27,PARSED,CurrentConsoleSendPage,"
+var config string CurrentConsoleSendPage;","
+var config string CurrentConsoleSendPage;",config
+2816,UTServerAdmin,STP,27,28,PARSED,DefaultSendText,"
+var config string DefaultSendText;","
+var config string DefaultSendText;",config
+2816,UTServerAdmin,STP,28,29,PARSED,CurrentMutatorsPage,"
+var config string CurrentMutatorsPage;","
+var config string CurrentMutatorsPage;",config
+2816,UTServerAdmin,STP,29,30,PARSED,CurrentRestartPage,"
+var config string CurrentRestartPage;","
+var config string CurrentRestartPage;",config
+2816,UTServerAdmin,STP,30,32,PARSED,DefaultsPage,"
+
+var config string DefaultsPage;","
+
+var config string DefaultsPage;",config
+2816,UTServerAdmin,STP,32,33,PARSED,DefaultsMenuPage,"
+var config string DefaultsMenuPage;","
+var config string DefaultsMenuPage;",config
+2816,UTServerAdmin,STP,33,34,PARSED,DefaultsMapsPage,"
+var config string DefaultsMapsPage;","
+var config string DefaultsMapsPage;",config
+2816,UTServerAdmin,STP,34,35,PARSED,DefaultsRulesPage,"
+var config string DefaultsRulesPage;","
+var config string DefaultsRulesPage;",config
+2816,UTServerAdmin,STP,35,36,PARSED,DefaultsSettingsPage,"
+var config string DefaultsSettingsPage;","
+var config string DefaultsSettingsPage;",config
+2816,UTServerAdmin,STP,36,37,PARSED,DefaultsBotsPage,"
+var config string DefaultsBotsPage;","
+var config string DefaultsBotsPage;",config
+2816,UTServerAdmin,STP,37,38,PARSED,DefaultsServerPage,"
+var config string DefaultsServerPage;","
+var config string DefaultsServerPage;",config
+2816,UTServerAdmin,STP,38,39,PARSED,DefaultsIPPolicyPage,"
+var config string DefaultsIPPolicyPage;","
+var config string DefaultsIPPolicyPage;",config
+2816,UTServerAdmin,STP,39,40,PARSED,DefaultsRestartPage,"
+var config string DefaultsRestartPage;","
+var config string DefaultsRestartPage;",config
+2816,UTServerAdmin,STP,40,42,PARSED,MessagePage,"
+
+var config string MessagePage;","
+
+var config string MessagePage;",config
+2816,UTServerAdmin,STP,42,44,PARSED,DefaultBG,"
+
+var config string DefaultBG;","
+
+var config string DefaultBG;",config
+2816,UTServerAdmin,STP,44,45,PARSED,HighlightedBG,"
+var config string HighlightedBG;","
+var config string HighlightedBG;",config
+2816,UTServerAdmin,STP,45,47,PARSED,WaitTitle,"
+
+var localized string WaitTitle;","
+
+var localized string WaitTitle;",localized
+2816,UTServerAdmin,STP,47,48,PARSED,MapChanging,"
+var localized string MapChanging;","
+var localized string MapChanging;",localized
+2816,UTServerAdmin,STP,48,50,PARSED,Error,"
+
+var localized string Error;","
+
+var localized string Error;",localized
+2816,UTServerAdmin,STP,50,51,PARSED,ErrorAuthenticating,"
+var localized string ErrorAuthenticating;","
+var localized string ErrorAuthenticating;",localized
+2816,UTServerAdmin,STP,51,53,PARSED,AdminRealm,"
+
+var config string AdminRealm;","
+
+var config string AdminRealm;",config
+2816,UTServerAdmin,STP,53,54,PARSED,AdminUsername,"
+var config string AdminUsername;","
+var config string AdminUsername;",config
+2816,UTServerAdmin,STP,54,55,PARSED,AdminPassword,"
+var config string AdminPassword;","
+var config string AdminPassword;",config
+2816,UTServerAdmin,STP,55,57,PARSED,ServerAdminSpectatorName,"
+
+var localized string ServerAdminSpectatorName;","
+
+var localized string ServerAdminSpectatorName;",localized
+2816,UTServerAdmin,STP,57,59,PARSED,htm,"
+
+var string htm;","
+
+var string htm;",
+2816,UTServerAdmin,Kizoky,2,4,PARSED,SpectatorType,"
+
+var() class<UTServerAdminSpectator> SpectatorType;","
+
+var() class<UTServerAdminSpectator> SpectatorType;",
+2816,UTServerAdmin,Kizoky,4,5,PARSED,Spectator,"
+var UTServerAdminSpectator Spectator;","
+var UTServerAdminSpectator Spectator;",
+2816,UTServerAdmin,Kizoky,5,7,PARSED,GameTypeList,"
+
+var	ListItem GameTypeList;","
+
+var	ListItem GameTypeList;",
+2816,UTServerAdmin,Kizoky,7,9,PARSED,IncludeMaps,"
+
+var ListItem IncludeMaps;","
+
+var ListItem IncludeMaps;",
+2816,UTServerAdmin,Kizoky,9,10,PARSED,ExcludeMaps,"
+var ListItem ExcludeMaps;","
+var ListItem ExcludeMaps;",
+2816,UTServerAdmin,Kizoky,10,12,PARSED,IncludeMutators,"
+
+var ListItem IncludeMutators;","
+
+var ListItem IncludeMutators;",
+2816,UTServerAdmin,Kizoky,12,13,PARSED,ExcludeMutators,"
+var ListItem ExcludeMutators;","
+var ListItem ExcludeMutators;",
+2816,UTServerAdmin,Kizoky,13,15,PARSED,Resp,"
+
+var WebResponse		Resp;","
+
+var WebResponse		Resp;",
+2816,UTServerAdmin,Kizoky,15,17,PARSED,MenuPage,"
+
+var config string MenuPage;","
+
+var config string MenuPage;",config
+2816,UTServerAdmin,Kizoky,17,18,PARSED,RootPage,"
+var config string RootPage;","
+var config string RootPage;",config
+2816,UTServerAdmin,Kizoky,18,20,PARSED,CurrentPage,"
+
+var config string CurrentPage;","
+
+var config string CurrentPage;",config
+2816,UTServerAdmin,Kizoky,20,21,PARSED,CurrentMenuPage,"
+var config string CurrentMenuPage;","
+var config string CurrentMenuPage;",config
+2816,UTServerAdmin,Kizoky,21,22,PARSED,CurrentIndexPage,"
+var config string CurrentIndexPage;","
+var config string CurrentIndexPage;",config
+2816,UTServerAdmin,Kizoky,22,23,PARSED,CurrentPlayersPage,"
+var config string CurrentPlayersPage;","
+var config string CurrentPlayersPage;",config
+2816,UTServerAdmin,Kizoky,23,24,PARSED,CurrentGamePage,"
+var config string CurrentGamePage;","
+var config string CurrentGamePage;",config
+2816,UTServerAdmin,Kizoky,24,25,PARSED,CurrentConsolePage,"
+var config string CurrentConsolePage;","
+var config string CurrentConsolePage;",config
+2816,UTServerAdmin,Kizoky,25,26,PARSED,CurrentConsoleLogPage,"
+var config string CurrentConsoleLogPage;","
+var config string CurrentConsoleLogPage;",config
+2816,UTServerAdmin,Kizoky,26,27,PARSED,CurrentConsoleSendPage,"
+var config string CurrentConsoleSendPage;","
+var config string CurrentConsoleSendPage;",config
+2816,UTServerAdmin,Kizoky,27,28,PARSED,DefaultSendText,"
+var config string DefaultSendText;","
+var config string DefaultSendText;",config
+2816,UTServerAdmin,Kizoky,28,29,PARSED,CurrentMutatorsPage,"
+var config string CurrentMutatorsPage;","
+var config string CurrentMutatorsPage;",config
+2816,UTServerAdmin,Kizoky,29,30,PARSED,CurrentRestartPage,"
+var config string CurrentRestartPage;","
+var config string CurrentRestartPage;",config
+2816,UTServerAdmin,Kizoky,30,32,PARSED,DefaultsPage,"
+
+var config string DefaultsPage;","
+
+var config string DefaultsPage;",config
+2816,UTServerAdmin,Kizoky,32,33,PARSED,DefaultsMenuPage,"
+var config string DefaultsMenuPage;","
+var config string DefaultsMenuPage;",config
+2816,UTServerAdmin,Kizoky,33,34,PARSED,DefaultsMapsPage,"
+var config string DefaultsMapsPage;","
+var config string DefaultsMapsPage;",config
+2816,UTServerAdmin,Kizoky,34,35,PARSED,DefaultsRulesPage,"
+var config string DefaultsRulesPage;","
+var config string DefaultsRulesPage;",config
+2816,UTServerAdmin,Kizoky,35,36,PARSED,DefaultsSettingsPage,"
+var config string DefaultsSettingsPage;","
+var config string DefaultsSettingsPage;",config
+2816,UTServerAdmin,Kizoky,36,37,PARSED,DefaultsBotsPage,"
+var config string DefaultsBotsPage;","
+var config string DefaultsBotsPage;",config
+2816,UTServerAdmin,Kizoky,37,38,PARSED,DefaultsServerPage,"
+var config string DefaultsServerPage;","
+var config string DefaultsServerPage;",config
+2816,UTServerAdmin,Kizoky,38,39,PARSED,DefaultsIPPolicyPage,"
+var config string DefaultsIPPolicyPage;","
+var config string DefaultsIPPolicyPage;",config
+2816,UTServerAdmin,Kizoky,39,40,PARSED,DefaultsRestartPage,"
+var config string DefaultsRestartPage;","
+var config string DefaultsRestartPage;",config
+2816,UTServerAdmin,Kizoky,40,42,PARSED,MessagePage,"
+
+var config string MessagePage;","
+
+var config string MessagePage;",config
+2816,UTServerAdmin,Kizoky,42,44,PARSED,DefaultBG,"
+
+var config string DefaultBG;","
+
+var config string DefaultBG;",config
+2816,UTServerAdmin,Kizoky,44,45,PARSED,HighlightedBG,"
+var config string HighlightedBG;","
+var config string HighlightedBG;",config
+2816,UTServerAdmin,Kizoky,45,47,PARSED,WaitTitle,"
+
+var localized string WaitTitle;","
+
+var localized string WaitTitle;",localized
+2816,UTServerAdmin,Kizoky,47,48,PARSED,MapChanging,"
+var localized string MapChanging;","
+var localized string MapChanging;",localized
+2816,UTServerAdmin,Kizoky,48,50,PARSED,Error,"
+
+var localized string Error;","
+
+var localized string Error;",localized
+2816,UTServerAdmin,Kizoky,50,51,PARSED,ErrorAuthenticating,"
+var localized string ErrorAuthenticating;","
+var localized string ErrorAuthenticating;",localized
+2816,UTServerAdmin,Kizoky,51,53,PARSED,AdminRealm,"
+
+var config string AdminRealm;","
+
+var config string AdminRealm;",config
+2816,UTServerAdmin,Kizoky,53,54,PARSED,AdminUsername,"
+var config string AdminUsername;","
+var config string AdminUsername;",config
+2816,UTServerAdmin,Kizoky,54,55,PARSED,AdminPassword,"
+var config string AdminPassword;","
+var config string AdminPassword;",config
+2816,UTServerAdmin,Kizoky,55,57,PARSED,ServerAdminSpectatorName,"
+
+var localized string ServerAdminSpectatorName;","
+
+var localized string ServerAdminSpectatorName;",localized
+2816,UTServerAdmin,Kizoky,57,59,PARSED,htm,"
+
+var string htm;","
+
+var string htm;",
+2817,UTServerAdminSpectator,STP,10,12,PARSED,Messages,"
+
+var array<string>	Messages;","
+
+var array<string>	Messages;",
+2817,UTServerAdminSpectator,STP,12,14,PARSED,NextMsg|LastMsg,"
+
+var byte NextMsg, LastMsg;","
+
+var byte NextMsg, LastMsg;",
+2817,UTServerAdminSpectator,STP,14,15,PARSED,ReceivedMsgMax,"
+var config byte ReceivedMsgMax;","
+var config byte ReceivedMsgMax;",config
+2817,UTServerAdminSpectator,STP,15,17,PARSED,bClientMessages,"
+
+var config bool bClientMessages;","
+
+var config bool bClientMessages;",config
+2817,UTServerAdminSpectator,STP,17,18,PARSED,bTeamMessages,"
+var config bool bTeamMessages;","
+var config bool bTeamMessages;",config
+2817,UTServerAdminSpectator,STP,18,19,PARSED,bVoiceMessages,"
+var config bool bVoiceMessages;","
+var config bool bVoiceMessages;",config
+2817,UTServerAdminSpectator,STP,19,20,PARSED,bLocalizedMessages,"
+var config bool bLocalizedMessages;","
+var config bool bLocalizedMessages;",config
+2817,UTServerAdminSpectator,STP,20,21,PARSED,Server,"
+var UTServerAdmin Server;","
+var UTServerAdmin Server;",
+2817,UTServerAdminSpectator,Kizoky,10,12,PARSED,Messages,"
+
+var array<string>	Messages;","
+
+var array<string>	Messages;",
+2817,UTServerAdminSpectator,Kizoky,12,14,PARSED,NextMsg|LastMsg,"
+
+var byte NextMsg, LastMsg;","
+
+var byte NextMsg, LastMsg;",
+2817,UTServerAdminSpectator,Kizoky,14,15,PARSED,ReceivedMsgMax,"
+var config byte ReceivedMsgMax;","
+var config byte ReceivedMsgMax;",config
+2817,UTServerAdminSpectator,Kizoky,15,17,PARSED,bClientMessages,"
+
+var config bool bClientMessages;","
+
+var config bool bClientMessages;",config
+2817,UTServerAdminSpectator,Kizoky,17,18,PARSED,bTeamMessages,"
+var config bool bTeamMessages;","
+var config bool bTeamMessages;",config
+2817,UTServerAdminSpectator,Kizoky,18,19,PARSED,bVoiceMessages,"
+var config bool bVoiceMessages;","
+var config bool bVoiceMessages;",config
+2817,UTServerAdminSpectator,Kizoky,19,20,PARSED,bLocalizedMessages,"
+var config bool bLocalizedMessages;","
+var config bool bLocalizedMessages;",config
+2817,UTServerAdminSpectator,Kizoky,20,21,PARSED,Server,"
+var UTServerAdmin Server;","
+var UTServerAdmin Server;",
+2820,WebRequest,STP,9,11,PARSED,URI,"
+
+var string URI;","
+
+var string URI;",
+2820,WebRequest,STP,11,12,PARSED,Username,"
+var string Username;","
+var string Username;",
+2820,WebRequest,STP,12,13,PARSED,Password,"
+var string Password;","
+var string Password;",
+2820,WebRequest,STP,13,14,PARSED,ContentLength,"
+var int ContentLength;","
+var int ContentLength;",
+2820,WebRequest,STP,14,15,PARSED,ContentType,"
+var string ContentType;","
+var string ContentType;",
+2820,WebRequest,STP,15,16,PARSED,RequestType,"
+var ERequestType RequestType;","
+var ERequestType RequestType;",
+2820,WebRequest,STP,16,17,PARSED,VariableMap,"
+var private native const int VariableMap[5];","
+var private native const int VariableMap[5];",private|native|const
+2820,WebRequest,Kizoky,9,11,PARSED,URI,"
+
+var string URI;","
+
+var string URI;",
+2820,WebRequest,Kizoky,11,12,PARSED,Username,"
+var string Username;","
+var string Username;",
+2820,WebRequest,Kizoky,12,13,PARSED,Password,"
+var string Password;","
+var string Password;",
+2820,WebRequest,Kizoky,13,14,PARSED,ContentLength,"
+var int ContentLength;","
+var int ContentLength;",
+2820,WebRequest,Kizoky,14,15,PARSED,ContentType,"
+var string ContentType;","
+var string ContentType;",
+2820,WebRequest,Kizoky,15,16,PARSED,RequestType,"
+var ERequestType RequestType;","
+var ERequestType RequestType;",
+2820,WebRequest,Kizoky,16,17,PARSED,VariableMap,"
+var private native const int VariableMap[5];","
+var private native const int VariableMap[5];",private|native|const
+2821,WebConnection,STP,6,8,PARSED,WebServer,"
+
+var WebServer WebServer;","
+
+var WebServer WebServer;",
+2821,WebConnection,STP,8,9,PARSED,ReceivedData,"
+var string ReceivedData;","
+var string ReceivedData;",
+2821,WebConnection,STP,9,11,PARSED,Request,"
+
+var WebRequest Request;","
+
+var WebRequest Request;",
+2821,WebConnection,STP,11,12,PARSED,Response,"
+var WebResponse Response;","
+var WebResponse Response;",
+2821,WebConnection,STP,12,13,PARSED,Application,"
+var WebApplication Application;","
+var WebApplication Application;",
+2821,WebConnection,STP,13,15,PARSED,RawBytesExpecting,"
+
+var int RawBytesExpecting;","
+
+var int RawBytesExpecting;",
+2821,WebConnection,Kizoky,6,8,PARSED,WebServer,"
+
+var WebServer WebServer;","
+
+var WebServer WebServer;",
+2821,WebConnection,Kizoky,8,9,PARSED,ReceivedData,"
+var string ReceivedData;","
+var string ReceivedData;",
+2821,WebConnection,Kizoky,9,11,PARSED,Request,"
+
+var WebRequest Request;","
+
+var WebRequest Request;",
+2821,WebConnection,Kizoky,11,12,PARSED,Response,"
+var WebResponse Response;","
+var WebResponse Response;",
+2821,WebConnection,Kizoky,12,13,PARSED,Application,"
+var WebApplication Application;","
+var WebApplication Application;",
+2821,WebConnection,Kizoky,13,15,PARSED,RawBytesExpecting,"
+
+var int RawBytesExpecting;","
+
+var int RawBytesExpecting;",
+2822,WebApplication,STP,1,4,PARSED,Level,"
+	
+// Set by the webserver
+var LevelInfo Level;","
+	
+                        
+var LevelInfo Level;",
+2822,WebApplication,STP,4,5,PARSED,WebServer,"
+var WebServer WebServer;","
+var WebServer WebServer;",
+2822,WebApplication,STP,5,6,PARSED,Path,"
+var string Path;","
+var string Path;",
+2822,WebApplication,Kizoky,1,4,PARSED,Level,"
+	
+// Set by the webserver
+var LevelInfo Level;","
+	
+                       
+var LevelInfo Level;",
+2822,WebApplication,Kizoky,4,5,PARSED,WebServer,"
+var WebServer WebServer;","
+var WebServer WebServer;",
+2822,WebApplication,Kizoky,5,6,PARSED,Path,"
+var string Path;","
+var string Path;",
+2824,WebServer,STP,6,8,PARSED,Applications,"
+
+var config string Applications[10];","
+
+var config string Applications[10];",config
+2824,WebServer,STP,8,9,PARSED,ApplicationPaths,"
+var config string ApplicationPaths[10];","
+var config string ApplicationPaths[10];",config
+2824,WebServer,STP,9,10,PARSED,ListenPort,"
+var config int ListenPort;","
+var config int ListenPort;",config
+2824,WebServer,STP,10,11,PARSED,MaxConnections,"
+var config int MaxConnections;","
+var config int MaxConnections;",config
+2824,WebServer,STP,11,12,PARSED,ServerName,"
+var config string ServerName;","
+var config string ServerName;",config
+2824,WebServer,STP,12,13,PARSED,bEnabled,"
+var config bool bEnabled;","
+var config bool bEnabled;",config
+2824,WebServer,STP,13,14,PARSED,DefaultApplication,"
+var config int DefaultApplication;","
+var config int DefaultApplication;",config
+2824,WebServer,STP,14,15,PARSED,ExpirationSeconds,"
+var config int ExpirationSeconds;","
+var config int ExpirationSeconds;",config
+2824,WebServer,STP,15,17,PARSED,ServerURL,"		// How long images can be cached .. default is 24 hours
+
+var string ServerURL;","		                                                        
+
+var string ServerURL;",
+2824,WebServer,STP,17,18,PARSED,ApplicationObjects,"
+var WebApplication ApplicationObjects[10];","
+var WebApplication ApplicationObjects[10];",
+2824,WebServer,STP,18,20,PARSED,ConnectionCount,"
+
+var int ConnectionCount;","
+
+var int ConnectionCount;",
+2824,WebServer,Kizoky,6,8,PARSED,Applications,"
+
+var config string Applications[10];","
+
+var config string Applications[10];",config
+2824,WebServer,Kizoky,8,9,PARSED,ApplicationPaths,"
+var config string ApplicationPaths[10];","
+var config string ApplicationPaths[10];",config
+2824,WebServer,Kizoky,9,10,PARSED,ListenPort,"
+var config int ListenPort;","
+var config int ListenPort;",config
+2824,WebServer,Kizoky,10,11,PARSED,MaxConnections,"
+var config int MaxConnections;","
+var config int MaxConnections;",config
+2824,WebServer,Kizoky,11,12,PARSED,ServerName,"
+var config string ServerName;","
+var config string ServerName;",config
+2824,WebServer,Kizoky,12,13,PARSED,bEnabled,"
+var config bool bEnabled;","
+var config bool bEnabled;",config
+2824,WebServer,Kizoky,13,14,PARSED,DefaultApplication,"
+var config int DefaultApplication;","
+var config int DefaultApplication;",config
+2824,WebServer,Kizoky,14,15,PARSED,ExpirationSeconds,"
+var config int ExpirationSeconds;","
+var config int ExpirationSeconds;",config
+2824,WebServer,Kizoky,15,17,PARSED,ServerURL,"		// How long images can be cached .. default is 24 hours
+
+var string ServerURL;","		                                                       
+
+var string ServerURL;",
+2824,WebServer,Kizoky,17,18,PARSED,ApplicationObjects,"
+var WebApplication ApplicationObjects[10];","
+var WebApplication ApplicationObjects[10];",
+2824,WebServer,Kizoky,18,20,PARSED,ConnectionCount,"
+
+var int ConnectionCount;","
+
+var int ConnectionCount;",
+2827,UWindowWindow,STP,10,11,PARSED,WinTop,"
+var float				WinTop;","
+var float				WinTop;",
+2827,UWindowWindow,STP,11,12,PARSED,WinWidth,"
+var float				WinWidth;","
+var float				WinWidth;",
+2827,UWindowWindow,STP,12,13,PARSED,WinHeight,"
+var float				WinHeight;","
+var float				WinHeight;",
+2827,UWindowWindow,STP,13,16,PARSED,SavedWinLeft,"
+
+// RWS CHANGE: Added saved values so we could do fun special effects
+var float				SavedWinLeft;","
+
+                                                                     
+var float				SavedWinLeft;",
+2827,UWindowWindow,STP,16,17,PARSED,SavedWinTop,"
+var float				SavedWinTop;","
+var float				SavedWinTop;",
+2827,UWindowWindow,STP,17,20,PARSED,ParentWindow,"
+
+// Relationships to other windows
+var UWindowWindow		ParentWindow;","
+
+                                  
+var UWindowWindow		ParentWindow;",
+2827,UWindowWindow,STP,20,21,PARSED,FirstChildWindow,"			// Parent window
+var UWindowWindow		FirstChildWindow;","			                 
+var UWindowWindow		FirstChildWindow;",
+2827,UWindowWindow,STP,21,22,PARSED,LastChildWindow,"		// First child window - bottom window first
+var UWindowWindow		LastChildWindow;","		                                            
+var UWindowWindow		LastChildWindow;",
+2827,UWindowWindow,STP,22,23,PARSED,NextSiblingWindow,"		// Last child window - WinTop window first
+var UWindowWindow		NextSiblingWindow;","		                                           
+var UWindowWindow		NextSiblingWindow;",
+2827,UWindowWindow,STP,23,24,PARSED,PrevSiblingWindow,"		// sibling window - next window above us
+var UWindowWindow		PrevSiblingWindow;","		                                         
+var UWindowWindow		PrevSiblingWindow;",
+2827,UWindowWindow,STP,24,25,PARSED,ActiveWindow,"		// previous sibling window - next window below us
+var UWindowWindow		ActiveWindow;","		                                                  
+var UWindowWindow		ActiveWindow;",
+2827,UWindowWindow,STP,25,26,PARSED,Root,"			// The child of ours which is currently active
+var UWindowRootWindow	Root;","			                                               
+var UWindowRootWindow	Root;",
+2827,UWindowWindow,STP,26,27,PARSED,OwnerWindow,"					// The root window
+var UWindowWindow		OwnerWindow;","					                   
+var UWindowWindow		OwnerWindow;",
+2827,UWindowWindow,STP,27,28,PARSED,ModalWindow,"			// Some arbitary owner window
+var UWindowWindow		ModalWindow;","			                              
+var UWindowWindow		ModalWindow;",
+2827,UWindowWindow,STP,28,30,PARSED,bWindowVisible,"			// Some window we've opened modally.
+
+var bool				bWindowVisible;","			                                     
+
+var bool				bWindowVisible;",
+2827,UWindowWindow,STP,30,31,PARSED,bNoClip,"
+var bool				bNoClip;","
+var bool				bNoClip;",
+2827,UWindowWindow,STP,31,32,PARSED,bMouseDown,"				// Clipping disabled for this window?
+var bool				bMouseDown;","				                                      
+var bool				bMouseDown;",
+2827,UWindowWindow,STP,32,33,PARSED,bRMouseDown,"				// Pressed down in this window?
+var bool				bRMouseDown;","				                                
+var bool				bRMouseDown;",
+2827,UWindowWindow,STP,33,34,PARSED,bMMouseDown,"			// Pressed down in this window?
+var bool				bMMouseDown;","			                                
+var bool				bMMouseDown;",
+2827,UWindowWindow,STP,34,35,PARSED,bAlwaysBehind,"			// Pressed down in this window?
+var bool				bAlwaysBehind;","			                                
+var bool				bAlwaysBehind;",
+2827,UWindowWindow,STP,35,36,PARSED,bAcceptsFocus,"			// Window doesn't bring to front on click.
+var bool				bAcceptsFocus;","			                                           
+var bool				bAcceptsFocus;",
+2827,UWindowWindow,STP,36,37,PARSED,bAlwaysOnTop,"			// Accepts key messages
+var bool				bAlwaysOnTop;","			                        
+var bool				bAlwaysOnTop;",
+2827,UWindowWindow,STP,37,38,PARSED,bLeaveOnscreen,"			// Always on top
+var bool				bLeaveOnscreen;","			                 
+var bool				bLeaveOnscreen;",
+2827,UWindowWindow,STP,38,39,PARSED,bUWindowActive,"			// Window is left onscreen when UWindow isn't active.
+var bool				bUWindowActive;","			                                                      
+var bool				bUWindowActive;",
+2827,UWindowWindow,STP,39,40,PARSED,bTransient,"			// Is UWindow active?
+var bool				bTransient;","			                      
+var bool				bTransient;",
+2827,UWindowWindow,STP,40,41,PARSED,bAcceptsHotKeys,"				// Never the active window. Used for combo dropdowns7
+var bool				bAcceptsHotKeys;","				                                                      
+var bool				bAcceptsHotKeys;",
+2827,UWindowWindow,STP,41,42,PARSED,bIgnoreLDoubleClick,"		// Does this window accept hotkeys?
+var bool				bIgnoreLDoubleClick;","		                                    
+var bool				bIgnoreLDoubleClick;",
+2827,UWindowWindow,STP,42,43,PARSED,bIgnoreMDoubleClick,"
+var bool				bIgnoreMDoubleClick;","
+var bool				bIgnoreMDoubleClick;",
+2827,UWindowWindow,STP,43,44,PARSED,bIgnoreRDoubleClick,"
+var bool				bIgnoreRDoubleClick;","
+var bool				bIgnoreRDoubleClick;",
+2827,UWindowWindow,STP,44,46,PARSED,ClickTime,"
+
+var float				ClickTime;","
+
+var float				ClickTime;",
+2827,UWindowWindow,STP,46,47,PARSED,MClickTime,"
+var float				MClickTime;","
+var float				MClickTime;",
+2827,UWindowWindow,STP,47,48,PARSED,RClickTime,"
+var float				RClickTime;","
+var float				RClickTime;",
+2827,UWindowWindow,STP,48,49,PARSED,ClickX,"
+var float				ClickX;","
+var float				ClickX;",
+2827,UWindowWindow,STP,49,50,PARSED,ClickY,"
+var float				ClickY;","
+var float				ClickY;",
+2827,UWindowWindow,STP,50,51,PARSED,MClickX,"
+var float				MClickX;","
+var float				MClickX;",
+2827,UWindowWindow,STP,51,52,PARSED,MClickY,"
+var float				MClickY;","
+var float				MClickY;",
+2827,UWindowWindow,STP,52,53,PARSED,RClickX,"
+var float				RClickX;","
+var float				RClickX;",
+2827,UWindowWindow,STP,53,54,PARSED,RClickY,"
+var float				RClickY;","
+var float				RClickY;",
+2827,UWindowWindow,STP,54,56,PARSED,LookAndFeel,"
+
+var UWindowLookAndFeel	LookAndFeel;","
+
+var UWindowLookAndFeel	LookAndFeel;",
+2827,UWindowWindow,STP,56,58,PARSED,ClippingRegion,"
+
+var Region	ClippingRegion;","
+
+var Region	ClippingRegion;",
+2827,UWindowWindow,STP,66,68,PARSED,Cursor,"
+
+var MouseCursor Cursor;","
+
+var MouseCursor Cursor;",
+2827,UWindowWindow,Kizoky,10,11,PARSED,WinTop,"
+var float				WinTop;","
+var float				WinTop;",
+2827,UWindowWindow,Kizoky,11,12,PARSED,WinWidth,"
+var float				WinWidth;","
+var float				WinWidth;",
+2827,UWindowWindow,Kizoky,12,13,PARSED,WinHeight,"
+var float				WinHeight;","
+var float				WinHeight;",
+2827,UWindowWindow,Kizoky,13,16,PARSED,SavedWinLeft,"
+
+// RWS CHANGE: Added saved values so we could do fun special effects
+var float				SavedWinLeft;","
+
+                                                                    
+var float				SavedWinLeft;",
+2827,UWindowWindow,Kizoky,16,17,PARSED,SavedWinTop,"
+var float				SavedWinTop;","
+var float				SavedWinTop;",
+2827,UWindowWindow,Kizoky,17,20,PARSED,ParentWindow,"
+
+// Relationships to other windows
+var UWindowWindow		ParentWindow;","
+
+                                 
+var UWindowWindow		ParentWindow;",
+2827,UWindowWindow,Kizoky,20,21,PARSED,FirstChildWindow,"			// Parent window
+var UWindowWindow		FirstChildWindow;","			                
+var UWindowWindow		FirstChildWindow;",
+2827,UWindowWindow,Kizoky,21,22,PARSED,LastChildWindow,"		// First child window - bottom window first
+var UWindowWindow		LastChildWindow;","		                                           
+var UWindowWindow		LastChildWindow;",
+2827,UWindowWindow,Kizoky,22,23,PARSED,NextSiblingWindow,"		// Last child window - WinTop window first
+var UWindowWindow		NextSiblingWindow;","		                                          
+var UWindowWindow		NextSiblingWindow;",
+2827,UWindowWindow,Kizoky,23,24,PARSED,PrevSiblingWindow,"		// sibling window - next window above us
+var UWindowWindow		PrevSiblingWindow;","		                                        
+var UWindowWindow		PrevSiblingWindow;",
+2827,UWindowWindow,Kizoky,24,25,PARSED,ActiveWindow,"		// previous sibling window - next window below us
+var UWindowWindow		ActiveWindow;","		                                                 
+var UWindowWindow		ActiveWindow;",
+2827,UWindowWindow,Kizoky,25,26,PARSED,Root,"			// The child of ours which is currently active
+var UWindowRootWindow	Root;","			                                              
+var UWindowRootWindow	Root;",
+2827,UWindowWindow,Kizoky,26,27,PARSED,OwnerWindow,"					// The root window
+var UWindowWindow		OwnerWindow;","					                  
+var UWindowWindow		OwnerWindow;",
+2827,UWindowWindow,Kizoky,27,28,PARSED,ModalWindow,"			// Some arbitary owner window
+var UWindowWindow		ModalWindow;","			                             
+var UWindowWindow		ModalWindow;",
+2827,UWindowWindow,Kizoky,28,30,PARSED,bWindowVisible,"			// Some window we've opened modally.
+
+var bool				bWindowVisible;","			                                    
+
+var bool				bWindowVisible;",
+2827,UWindowWindow,Kizoky,30,31,PARSED,bNoClip,"
+var bool				bNoClip;","
+var bool				bNoClip;",
+2827,UWindowWindow,Kizoky,31,32,PARSED,bMouseDown,"				// Clipping disabled for this window?
+var bool				bMouseDown;","				                                     
+var bool				bMouseDown;",
+2827,UWindowWindow,Kizoky,32,33,PARSED,bRMouseDown,"				// Pressed down in this window?
+var bool				bRMouseDown;","				                               
+var bool				bRMouseDown;",
+2827,UWindowWindow,Kizoky,33,34,PARSED,bMMouseDown,"			// Pressed down in this window?
+var bool				bMMouseDown;","			                               
+var bool				bMMouseDown;",
+2827,UWindowWindow,Kizoky,34,35,PARSED,bAlwaysBehind,"			// Pressed down in this window?
+var bool				bAlwaysBehind;","			                               
+var bool				bAlwaysBehind;",
+2827,UWindowWindow,Kizoky,35,36,PARSED,bAcceptsFocus,"			// Window doesn't bring to front on click.
+var bool				bAcceptsFocus;","			                                          
+var bool				bAcceptsFocus;",
+2827,UWindowWindow,Kizoky,36,37,PARSED,bAlwaysOnTop,"			// Accepts key messages
+var bool				bAlwaysOnTop;","			                       
+var bool				bAlwaysOnTop;",
+2827,UWindowWindow,Kizoky,37,38,PARSED,bLeaveOnscreen,"			// Always on top
+var bool				bLeaveOnscreen;","			                
+var bool				bLeaveOnscreen;",
+2827,UWindowWindow,Kizoky,38,39,PARSED,bUWindowActive,"			// Window is left onscreen when UWindow isn't active.
+var bool				bUWindowActive;","			                                                     
+var bool				bUWindowActive;",
+2827,UWindowWindow,Kizoky,39,40,PARSED,bTransient,"			// Is UWindow active?
+var bool				bTransient;","			                     
+var bool				bTransient;",
+2827,UWindowWindow,Kizoky,40,41,PARSED,bAcceptsHotKeys,"				// Never the active window. Used for combo dropdowns7
+var bool				bAcceptsHotKeys;","				                                                     
+var bool				bAcceptsHotKeys;",
+2827,UWindowWindow,Kizoky,41,42,PARSED,bIgnoreLDoubleClick,"		// Does this window accept hotkeys?
+var bool				bIgnoreLDoubleClick;","		                                   
+var bool				bIgnoreLDoubleClick;",
+2827,UWindowWindow,Kizoky,42,43,PARSED,bIgnoreMDoubleClick,"
+var bool				bIgnoreMDoubleClick;","
+var bool				bIgnoreMDoubleClick;",
+2827,UWindowWindow,Kizoky,43,44,PARSED,bIgnoreRDoubleClick,"
+var bool				bIgnoreRDoubleClick;","
+var bool				bIgnoreRDoubleClick;",
+2827,UWindowWindow,Kizoky,44,46,PARSED,ClickTime,"
+
+var float				ClickTime;","
+
+var float				ClickTime;",
+2827,UWindowWindow,Kizoky,46,47,PARSED,MClickTime,"
+var float				MClickTime;","
+var float				MClickTime;",
+2827,UWindowWindow,Kizoky,47,48,PARSED,RClickTime,"
+var float				RClickTime;","
+var float				RClickTime;",
+2827,UWindowWindow,Kizoky,48,49,PARSED,ClickX,"
+var float				ClickX;","
+var float				ClickX;",
+2827,UWindowWindow,Kizoky,49,50,PARSED,ClickY,"
+var float				ClickY;","
+var float				ClickY;",
+2827,UWindowWindow,Kizoky,50,51,PARSED,MClickX,"
+var float				MClickX;","
+var float				MClickX;",
+2827,UWindowWindow,Kizoky,51,52,PARSED,MClickY,"
+var float				MClickY;","
+var float				MClickY;",
+2827,UWindowWindow,Kizoky,52,53,PARSED,RClickX,"
+var float				RClickX;","
+var float				RClickX;",
+2827,UWindowWindow,Kizoky,53,54,PARSED,RClickY,"
+var float				RClickY;","
+var float				RClickY;",
+2827,UWindowWindow,Kizoky,54,56,PARSED,LookAndFeel,"
+
+var UWindowLookAndFeel	LookAndFeel;","
+
+var UWindowLookAndFeel	LookAndFeel;",
+2827,UWindowWindow,Kizoky,56,58,PARSED,ClippingRegion,"
+
+var Region	ClippingRegion;","
+
+var Region	ClippingRegion;",
+2827,UWindowWindow,Kizoky,58,61,PARSED,MenuRepeatStart,"
+
+// For repeating functionality on menu keys
+var float				MenuRepeatStart;","
+
+                                           
+var float				MenuRepeatStart;",
+2827,UWindowWindow,Kizoky,61,62,PARSED,MenuRepeatLast,"		// Time we started to hold down the button
+var float				MenuRepeatLast;","		                                          
+var float				MenuRepeatLast;",
+2827,UWindowWindow,Kizoky,62,63,PARSED,MenuRepeatTime,"			// Last time we sent a repeat menu command
+var globalconfig float	MenuRepeatTime;","			                                          
+var globalconfig float	MenuRepeatTime;",globalconfig
+2827,UWindowWindow,Kizoky,63,64,PARSED,MenuRepeatDelay,"			// How long we have to hold down the button to start repeating
+var globalconfig float	MenuRepeatDelay;","			                                                              
+var globalconfig float	MenuRepeatDelay;",globalconfig
+2827,UWindowWindow,Kizoky,64,65,PARSED,JoyRepeatKey,"		// How long to wait between repeats
+var EInputKey			JoyRepeatKey;","		                                   
+var EInputKey			JoyRepeatKey;",
+2827,UWindowWindow,Kizoky,65,66,PARSED,JoyRepeatStart,"
+var float				JoyRepeatStart;","
+var float				JoyRepeatStart;",
+2827,UWindowWindow,Kizoky,66,67,PARSED,JoyRepeatLast,"
+var float				JoyRepeatLast;","
+var float				JoyRepeatLast;",
+2827,UWindowWindow,Kizoky,67,68,PARSED,JoyRepeatTime,"
+var globalconfig float	JoyRepeatTime;","
+var globalconfig float	JoyRepeatTime;",globalconfig
+2827,UWindowWindow,Kizoky,68,69,PARSED,JoyRepeatDelay,"
+var globalconfig float	JoyRepeatDelay;","
+var globalconfig float	JoyRepeatDelay;",globalconfig
+2827,UWindowWindow,Kizoky,79,81,PARSED,Cursor,"
+
+var MouseCursor Cursor;","
+
+var MouseCursor Cursor;",
+2828,UWindowList,STP,4,6,PARSED,Next,"
+
+var UWindowList	Next;","
+
+var UWindowList	Next;",
+2828,UWindowList,STP,6,7,PARSED,Last,"
+var UWindowList	Last;","
+var UWindowList	Last;",
+2828,UWindowList,STP,7,8,PARSED,Prev,"		// Only valid for sentinel
+var UWindowList	Prev;","		                           
+var UWindowList	Prev;",
+2828,UWindowList,STP,8,9,PARSED,Sentinel,"
+var UWindowList	Sentinel;","
+var UWindowList	Sentinel;",
+2828,UWindowList,STP,9,10,PARSED,InternalCount,"
+var int			InternalCount;","
+var int			InternalCount;",
+2828,UWindowList,STP,10,11,PARSED,bItemOrderChanged,"
+var bool		bItemOrderChanged;","
+var bool		bItemOrderChanged;",
+2828,UWindowList,STP,11,13,PARSED,bSuspendableSort,"
+
+var bool		bSuspendableSort;","
+
+var bool		bSuspendableSort;",
+2828,UWindowList,STP,13,15,PARSED,CompareCount,"
+
+var int			CompareCount;","
+
+var int			CompareCount;",
+2828,UWindowList,STP,15,16,PARSED,bSortSuspended,"
+var bool		bSortSuspended;","
+var bool		bSortSuspended;",
+2828,UWindowList,STP,16,17,PARSED,CurrentSortItem,"
+var UWindowList CurrentSortItem;","
+var UWindowList CurrentSortItem;",
+2828,UWindowList,STP,17,20,PARSED,bTreeSort,"
+
+// Binary tree variables for sentinel
+var bool		bTreeSort;","
+
+                                      
+var bool		bTreeSort;",
+2828,UWindowList,STP,20,23,PARSED,BranchLeft,"
+
+// Binary tree variables for each element
+var UWindowList BranchLeft;","
+
+                                          
+var UWindowList BranchLeft;",
+2828,UWindowList,STP,23,24,PARSED,BranchRight,"
+var UWindowList BranchRight;","
+var UWindowList BranchRight;",
+2828,UWindowList,STP,24,25,PARSED,ParentNode,"
+var UWindowList ParentNode;","
+var UWindowList ParentNode;",
+2828,UWindowList,STP,25,27,PARSED,Tag,"
+
+var int Tag;","
+
+var int Tag;",
+2828,UWindowList,Kizoky,4,6,PARSED,Next,"
+
+var UWindowList	Next;","
+
+var UWindowList	Next;",
+2828,UWindowList,Kizoky,6,7,PARSED,Last,"
+var UWindowList	Last;","
+var UWindowList	Last;",
+2828,UWindowList,Kizoky,7,8,PARSED,Prev,"		// Only valid for sentinel
+var UWindowList	Prev;","		                          
+var UWindowList	Prev;",
+2828,UWindowList,Kizoky,8,9,PARSED,Sentinel,"
+var UWindowList	Sentinel;","
+var UWindowList	Sentinel;",
+2828,UWindowList,Kizoky,9,10,PARSED,InternalCount,"
+var int			InternalCount;","
+var int			InternalCount;",
+2828,UWindowList,Kizoky,10,11,PARSED,bItemOrderChanged,"
+var bool		bItemOrderChanged;","
+var bool		bItemOrderChanged;",
+2828,UWindowList,Kizoky,11,13,PARSED,bSuspendableSort,"
+
+var bool		bSuspendableSort;","
+
+var bool		bSuspendableSort;",
+2828,UWindowList,Kizoky,13,15,PARSED,CompareCount,"
+
+var int			CompareCount;","
+
+var int			CompareCount;",
+2828,UWindowList,Kizoky,15,16,PARSED,bSortSuspended,"
+var bool		bSortSuspended;","
+var bool		bSortSuspended;",
+2828,UWindowList,Kizoky,16,17,PARSED,CurrentSortItem,"
+var UWindowList CurrentSortItem;","
+var UWindowList CurrentSortItem;",
+2828,UWindowList,Kizoky,17,20,PARSED,bTreeSort,"
+
+// Binary tree variables for sentinel
+var bool		bTreeSort;","
+
+                                     
+var bool		bTreeSort;",
+2828,UWindowList,Kizoky,20,23,PARSED,BranchLeft,"
+
+// Binary tree variables for each element
+var UWindowList BranchLeft;","
+
+                                         
+var UWindowList BranchLeft;",
+2828,UWindowList,Kizoky,23,24,PARSED,BranchRight,"
+var UWindowList BranchRight;","
+var UWindowList BranchRight;",
+2828,UWindowList,Kizoky,24,25,PARSED,ParentNode,"
+var UWindowList ParentNode;","
+var UWindowList ParentNode;",
+2828,UWindowList,Kizoky,25,27,PARSED,Tag,"
+
+var int Tag;","
+
+var int Tag;",
+2829,UWindowRootWindow,STP,21,22,PARSED,bMouseCapture,"		// The window the mouse is over
+var bool				bMouseCapture;","		                                
+var bool				bMouseCapture;",
+2829,UWindowRootWindow,STP,22,23,PARSED,OldMouseX|OldMouseY,"
+var float				OldMouseX, OldMouseY;","
+var float				OldMouseX, OldMouseY;",
+2829,UWindowRootWindow,STP,23,24,PARSED,FocusedWindow,"
+var UWindowWindow		FocusedWindow;","
+var UWindowWindow		FocusedWindow;",
+2829,UWindowRootWindow,STP,24,25,PARSED,KeyFocusWindow,"
+var UWindowWindow		KeyFocusWindow;","
+var UWindowWindow		KeyFocusWindow;",
+2829,UWindowRootWindow,STP,25,26,PARSED,NormalCursor|MoveCursor|DiagCursor1|HandCursor|HSplitCursor|VSplitCursor|DiagCursor2|NSCursor|WECursor|WaitCursor,"		// window with keyboard focus
+var MouseCursor			NormalCursor, MoveCursor, DiagCursor1, HandCursor, HSplitCursor, VSplitCursor, DiagCursor2, NSCursor, WECursor, WaitCursor;","		                              
+var MouseCursor			NormalCursor, MoveCursor, DiagCursor1, HandCursor, HSplitCursor, VSplitCursor, DiagCursor2, NSCursor, WECursor, WaitCursor;",
+2829,UWindowRootWindow,STP,26,27,PARSED,bQuickKeyEnable,"
+var bool				bQuickKeyEnable;","
+var bool				bQuickKeyEnable;",
+2829,UWindowRootWindow,STP,27,28,PARSED,HotkeyWindows,"
+var UWindowHotkeyWindowList	HotkeyWindows;","
+var UWindowHotkeyWindowList	HotkeyWindows;",
+2829,UWindowRootWindow,STP,28,29,PARSED,GUIScale,"
+var config float		GUIScale;","
+var config float		GUIScale;",config
+2829,UWindowRootWindow,STP,29,30,PARSED,RealWidth|RealHeight,"
+var float				RealWidth, RealHeight;","
+var float				RealWidth, RealHeight;",
+2829,UWindowRootWindow,STP,30,31,PARSED,Fonts,"
+var Font				Fonts[10];","
+var Font				Fonts[10];",
+2829,UWindowRootWindow,STP,31,32,PARSED,LooksAndFeels,"
+var UWindowLookAndFeel	LooksAndFeels[20];","
+var UWindowLookAndFeel	LooksAndFeels[20];",
+2829,UWindowRootWindow,STP,32,33,PARSED,LookAndFeelClass,"
+var config string		LookAndFeelClass;","
+var config string		LookAndFeelClass;",config
+2829,UWindowRootWindow,STP,33,34,PARSED,bRequestQuit,"
+var bool				bRequestQuit;","
+var bool				bRequestQuit;",
+2829,UWindowRootWindow,STP,34,35,PARSED,QuitTime,"
+var float				QuitTime;","
+var float				QuitTime;",
+2829,UWindowRootWindow,STP,35,36,PARSED,bAllowConsole,"
+var bool				bAllowConsole;","
+var bool				bAllowConsole;",
+2829,UWindowRootWindow,STP,36,38,PARSED,MouseScale,"
+
+var config float		MouseScale;","
+
+var config float		MouseScale;",config
+2829,UWindowRootWindow,STP,38,39,PARSED,MouseX,"
+var float				MouseX;","
+var float				MouseX;",
+2829,UWindowRootWindow,STP,39,40,PARSED,MouseY,"
+var float				MouseY;","
+var float				MouseY;",
+2829,UWindowRootWindow,STP,40,42,PARSED,OldClipX,"
+
+var float				OldClipX;","
+
+var float				OldClipX;",
+2829,UWindowRootWindow,STP,42,43,PARSED,OldClipY,"
+var float				OldClipY;","
+var float				OldClipY;",
+2829,UWindowRootWindow,STP,43,45,PARSED,OldFullScreen,"
+// RWS CHANGE: Added detection of change in fullscreen status
+var bool				OldFullScreen;","
+                                                              
+var bool				OldFullScreen;",
+2829,UWindowRootWindow,STP,45,47,PARSED,bDontPauseOrUnPause,"
+// RWS CHANGE: Added flag to allow extended classes to block pausing
+var bool				bDontPauseOrUnPause;","
+                                                                     
+var bool				bDontPauseOrUnPause;",
+2829,UWindowRootWindow,STP,47,51,PARSED,ConsoleClass,"
+
+// Define the console that will be given to each local player
+
+var class<UWindowConsoleWindow> ConsoleClass;","
+
+                                                              
+
+var class<UWindowConsoleWindow> ConsoleClass;",
+2829,UWindowRootWindow,STP,51,52,PARSED,ConsoleWindow,"
+var UWindowConsoleWindow ConsoleWindow;","
+var UWindowConsoleWindow ConsoleWindow;",
+2829,UWindowRootWindow,Kizoky,21,22,PARSED,bMouseCapture,"		// The window the mouse is over
+var bool				bMouseCapture;","		                               
+var bool				bMouseCapture;",
+2829,UWindowRootWindow,Kizoky,22,23,PARSED,OldMouseX|OldMouseY,"
+var float				OldMouseX, OldMouseY;","
+var float				OldMouseX, OldMouseY;",
+2829,UWindowRootWindow,Kizoky,23,24,PARSED,FocusedWindow,"
+var UWindowWindow		FocusedWindow;","
+var UWindowWindow		FocusedWindow;",
+2829,UWindowRootWindow,Kizoky,24,25,PARSED,KeyFocusWindow,"
+var UWindowWindow		KeyFocusWindow;","
+var UWindowWindow		KeyFocusWindow;",
+2829,UWindowRootWindow,Kizoky,25,26,PARSED,NormalCursor|MoveCursor|DiagCursor1|HandCursor|HSplitCursor|VSplitCursor|DiagCursor2|NSCursor|WECursor|WaitCursor,"		// window with keyboard focus
+var MouseCursor			NormalCursor, MoveCursor, DiagCursor1, HandCursor, HSplitCursor, VSplitCursor, DiagCursor2, NSCursor, WECursor, WaitCursor;","		                             
+var MouseCursor			NormalCursor, MoveCursor, DiagCursor1, HandCursor, HSplitCursor, VSplitCursor, DiagCursor2, NSCursor, WECursor, WaitCursor;",
+2829,UWindowRootWindow,Kizoky,26,27,PARSED,bQuickKeyEnable,"
+var bool				bQuickKeyEnable;","
+var bool				bQuickKeyEnable;",
+2829,UWindowRootWindow,Kizoky,27,28,PARSED,HotkeyWindows,"
+var UWindowHotkeyWindowList	HotkeyWindows;","
+var UWindowHotkeyWindowList	HotkeyWindows;",
+2829,UWindowRootWindow,Kizoky,28,29,PARSED,GUIScale,"
+var config float		GUIScale;","
+var config float		GUIScale;",config
+2829,UWindowRootWindow,Kizoky,29,30,PARSED,RealWidth|RealHeight,"
+var float				RealWidth, RealHeight;","
+var float				RealWidth, RealHeight;",
+2829,UWindowRootWindow,Kizoky,30,31,PARSED,Fonts,"
+var Font				Fonts[10];","
+var Font				Fonts[10];",
+2829,UWindowRootWindow,Kizoky,31,32,PARSED,LooksAndFeels,"
+var UWindowLookAndFeel	LooksAndFeels[20];","
+var UWindowLookAndFeel	LooksAndFeels[20];",
+2829,UWindowRootWindow,Kizoky,32,33,PARSED,LookAndFeelClass,"
+var config string		LookAndFeelClass;","
+var config string		LookAndFeelClass;",config
+2829,UWindowRootWindow,Kizoky,33,34,PARSED,bRequestQuit,"
+var bool				bRequestQuit;","
+var bool				bRequestQuit;",
+2829,UWindowRootWindow,Kizoky,34,35,PARSED,QuitTime,"
+var float				QuitTime;","
+var float				QuitTime;",
+2829,UWindowRootWindow,Kizoky,35,36,PARSED,bAllowConsole,"
+var bool				bAllowConsole;","
+var bool				bAllowConsole;",
+2829,UWindowRootWindow,Kizoky,36,38,PARSED,MouseScale,"
+
+var config float		MouseScale;","
+
+var config float		MouseScale;",config
+2829,UWindowRootWindow,Kizoky,38,39,PARSED,MouseX,"
+var float				MouseX;","
+var float				MouseX;",
+2829,UWindowRootWindow,Kizoky,39,40,PARSED,MouseY,"
+var float				MouseY;","
+var float				MouseY;",
+2829,UWindowRootWindow,Kizoky,40,42,PARSED,OldClipX,"
+
+var float				OldClipX;","
+
+var float				OldClipX;",
+2829,UWindowRootWindow,Kizoky,42,43,PARSED,OldClipY,"
+var float				OldClipY;","
+var float				OldClipY;",
+2829,UWindowRootWindow,Kizoky,43,45,PARSED,OldFullScreen,"
+// RWS CHANGE: Added detection of change in fullscreen status
+var bool				OldFullScreen;","
+                                                             
+var bool				OldFullScreen;",
+2829,UWindowRootWindow,Kizoky,45,47,PARSED,bDontPauseOrUnPause,"
+// RWS CHANGE: Added flag to allow extended classes to block pausing
+var bool				bDontPauseOrUnPause;","
+                                                                    
+var bool				bDontPauseOrUnPause;",
+2829,UWindowRootWindow,Kizoky,47,50,PARSED,bAllowJoyMouse,"
+
+// Allow mouse control with joystick when not in menu (vending machine)
+var bool bAllowJoyMouse;","
+
+                                                                       
+var bool bAllowJoyMouse;",
+2829,UWindowRootWindow,Kizoky,50,51,PARSED,bUsingJoystick,"
+var bool bUsingJoystick;","
+var bool bUsingJoystick;",
+2829,UWindowRootWindow,Kizoky,51,55,PARSED,ConsoleClass,"	// True if using joystick to navigate menus
+
+// Define the console that will be given to each local player
+
+var class<UWindowConsoleWindow> ConsoleClass;","	                                           
+
+                                                             
+
+var class<UWindowConsoleWindow> ConsoleClass;",
+2829,UWindowRootWindow,Kizoky,55,56,PARSED,ConsoleWindow,"
+var UWindowConsoleWindow ConsoleWindow;","
+var UWindowConsoleWindow ConsoleWindow;",
+2829,UWindowRootWindow,Kizoky,56,58,PARSED,LastConfirmTime,"
+
+var float LastConfirmTime;","
+
+var float LastConfirmTime;",
+2829,UWindowRootWindow,Kizoky,58,59,PARSED,LastBackTime,"	// Hack for catching ""double-confirm"" button presses that trigger off of one button press
+var float LastBackTime;","	                                                                                         
+var float LastBackTime;",
+2830,UWindowLookAndFeel,STP,1,3,PARSED,Active,"
+
+var() Texture	Active;","
+
+var() Texture	Active;",
+2830,UWindowLookAndFeel,STP,3,4,PARSED,Inactive,"			// Active widgets, window frames, etc.
+var() Texture	Inactive;","			                                       
+var() Texture	Inactive;",
+2830,UWindowLookAndFeel,STP,4,5,PARSED,ActiveS,"		// Inactive Widgets, window frames, etc.
+var() Texture	ActiveS;","		                                         
+var() Texture	ActiveS;",
+2830,UWindowLookAndFeel,STP,5,6,PARSED,InactiveS,"		
+var() Texture	InactiveS;","		
+var() Texture	InactiveS;",
+2830,UWindowLookAndFeel,STP,6,8,PARSED,Misc,"		
+
+var() Texture	Misc;","		
+
+var() Texture	Misc;",
+2830,UWindowLookAndFeel,STP,8,10,PARSED,FrameTL,"			// Miscellaneous: backgrounds, bevels, etc.
+
+var() Region	FrameTL;","			                                            
+
+var() Region	FrameTL;",
+2830,UWindowLookAndFeel,STP,10,11,PARSED,FrameT,"
+var() Region	FrameT;","
+var() Region	FrameT;",
+2830,UWindowLookAndFeel,STP,11,12,PARSED,FrameTR,"
+var() Region	FrameTR;","
+var() Region	FrameTR;",
+2830,UWindowLookAndFeel,STP,12,14,PARSED,FrameL,"
+
+var() Region	FrameL;","
+
+var() Region	FrameL;",
+2830,UWindowLookAndFeel,STP,14,15,PARSED,FrameR,"
+var() Region	FrameR;","
+var() Region	FrameR;",
+2830,UWindowLookAndFeel,STP,15,17,PARSED,FrameBL,"
+	
+var() Region	FrameBL;","
+	
+var() Region	FrameBL;",
+2830,UWindowLookAndFeel,STP,17,18,PARSED,FrameB,"
+var() Region	FrameB;","
+var() Region	FrameB;",
+2830,UWindowLookAndFeel,STP,18,19,PARSED,FrameBR,"
+var() Region	FrameBR;","
+var() Region	FrameBR;",
+2830,UWindowLookAndFeel,STP,19,21,PARSED,FrameActiveTitleColor,"
+
+var() Color		FrameActiveTitleColor;","
+
+var() Color		FrameActiveTitleColor;",
+2830,UWindowLookAndFeel,STP,21,22,PARSED,FrameInactiveTitleColor,"
+var() Color		FrameInactiveTitleColor;","
+var() Color		FrameInactiveTitleColor;",
+2830,UWindowLookAndFeel,STP,22,23,PARSED,HeadingActiveTitleColor,"
+var() Color		HeadingActiveTitleColor;","
+var() Color		HeadingActiveTitleColor;",
+2830,UWindowLookAndFeel,STP,23,24,PARSED,HeadingInActiveTitleColor,"
+var() Color		HeadingInActiveTitleColor;","
+var() Color		HeadingInActiveTitleColor;",
+2830,UWindowLookAndFeel,STP,24,26,PARSED,FrameTitleX,"
+
+var() int		FrameTitleX;","
+
+var() int		FrameTitleX;",
+2830,UWindowLookAndFeel,STP,26,27,PARSED,FrameTitleY,"
+var() int		FrameTitleY;","
+var() int		FrameTitleY;",
+2830,UWindowLookAndFeel,STP,27,29,PARSED,BevelUpTL,"
+
+var() Region	BevelUpTL;","
+
+var() Region	BevelUpTL;",
+2830,UWindowLookAndFeel,STP,29,30,PARSED,BevelUpT,"
+var() Region	BevelUpT;","
+var() Region	BevelUpT;",
+2830,UWindowLookAndFeel,STP,30,31,PARSED,BevelUpTR,"
+var() Region	BevelUpTR;","
+var() Region	BevelUpTR;",
+2830,UWindowLookAndFeel,STP,31,33,PARSED,BevelUpL,"
+
+var() Region	BevelUpL;","
+
+var() Region	BevelUpL;",
+2830,UWindowLookAndFeel,STP,33,34,PARSED,BevelUpR,"
+var() Region	BevelUpR;","
+var() Region	BevelUpR;",
+2830,UWindowLookAndFeel,STP,34,36,PARSED,BevelUpBL,"
+	
+var() Region	BevelUpBL;","
+	
+var() Region	BevelUpBL;",
+2830,UWindowLookAndFeel,STP,36,37,PARSED,BevelUpB,"
+var() Region	BevelUpB;","
+var() Region	BevelUpB;",
+2830,UWindowLookAndFeel,STP,37,38,PARSED,BevelUpBR,"
+var() Region	BevelUpBR;","
+var() Region	BevelUpBR;",
+2830,UWindowLookAndFeel,STP,38,39,PARSED,BevelUpArea,"
+var() Region	BevelUpArea;","
+var() Region	BevelUpArea;",
+2830,UWindowLookAndFeel,STP,39,42,PARSED,MiscBevelTL,"
+
+
+var() Region	MiscBevelTL[4];","
+
+
+var() Region	MiscBevelTL[4];",
+2830,UWindowLookAndFeel,STP,42,43,PARSED,MiscBevelT,"
+var() Region	MiscBevelT[4];","
+var() Region	MiscBevelT[4];",
+2830,UWindowLookAndFeel,STP,43,44,PARSED,MiscBevelTR,"
+var() Region	MiscBevelTR[4];","
+var() Region	MiscBevelTR[4];",
+2830,UWindowLookAndFeel,STP,44,45,PARSED,MiscBevelL,"
+var() Region	MiscBevelL[4];","
+var() Region	MiscBevelL[4];",
+2830,UWindowLookAndFeel,STP,45,46,PARSED,MiscBevelR,"
+var() Region	MiscBevelR[4];","
+var() Region	MiscBevelR[4];",
+2830,UWindowLookAndFeel,STP,46,47,PARSED,MiscBevelBL,"
+var() Region	MiscBevelBL[4];","
+var() Region	MiscBevelBL[4];",
+2830,UWindowLookAndFeel,STP,47,48,PARSED,MiscBevelB,"
+var() Region	MiscBevelB[4];","
+var() Region	MiscBevelB[4];",
+2830,UWindowLookAndFeel,STP,48,49,PARSED,MiscBevelBR,"
+var() Region	MiscBevelBR[4];","
+var() Region	MiscBevelBR[4];",
+2830,UWindowLookAndFeel,STP,49,50,PARSED,MiscBevelArea,"
+var() Region	MiscBevelArea[4];","
+var() Region	MiscBevelArea[4];",
+2830,UWindowLookAndFeel,STP,50,52,PARSED,ComboBtnUp,"
+
+var() Region	ComboBtnUp;","
+
+var() Region	ComboBtnUp;",
+2830,UWindowLookAndFeel,STP,52,53,PARSED,ComboBtnDown,"
+var() Region	ComboBtnDown;","
+var() Region	ComboBtnDown;",
+2830,UWindowLookAndFeel,STP,53,54,PARSED,ComboBtnDisabled,"
+var() Region	ComboBtnDisabled;","
+var() Region	ComboBtnDisabled;",
+2830,UWindowLookAndFeel,STP,54,56,PARSED,ColumnHeadingHeight,"
+
+var() int		ColumnHeadingHeight;","
+
+var() int		ColumnHeadingHeight;",
+2830,UWindowLookAndFeel,STP,56,57,PARSED,HLine,"
+var() Region	HLine;","
+var() Region	HLine;",
+2830,UWindowLookAndFeel,STP,57,59,PARSED,EditBoxTextColor,"
+
+var() Color		EditBoxTextColor;","
+
+var() Color		EditBoxTextColor;",
+2830,UWindowLookAndFeel,STP,59,60,PARSED,EditBoxBevel,"
+var() int		EditBoxBevel;","
+var() int		EditBoxBevel;",
+2830,UWindowLookAndFeel,STP,60,62,PARSED,TabSelectedL,"
+
+var() Region	TabSelectedL;","
+
+var() Region	TabSelectedL;",
+2830,UWindowLookAndFeel,STP,62,63,PARSED,TabSelectedM,"
+var() Region	TabSelectedM;","
+var() Region	TabSelectedM;",
+2830,UWindowLookAndFeel,STP,63,64,PARSED,TabSelectedR,"
+var() Region	TabSelectedR;","
+var() Region	TabSelectedR;",
+2830,UWindowLookAndFeel,STP,64,66,PARSED,TabUnselectedL,"
+
+var() Region	TabUnselectedL;","
+
+var() Region	TabUnselectedL;",
+2830,UWindowLookAndFeel,STP,66,67,PARSED,TabUnselectedM,"
+var() Region	TabUnselectedM;","
+var() Region	TabUnselectedM;",
+2830,UWindowLookAndFeel,STP,67,68,PARSED,TabUnselectedR,"
+var() Region	TabUnselectedR;","
+var() Region	TabUnselectedR;",
+2830,UWindowLookAndFeel,STP,68,70,PARSED,TabBackground,"
+
+var() Region	TabBackground;","
+
+var() Region	TabBackground;",
+2830,UWindowLookAndFeel,STP,70,73,PARSED,Size_ScrollbarWidth,"
+
+
+var() float		Size_ScrollbarWidth;","
+
+
+var() float		Size_ScrollbarWidth;",
+2830,UWindowLookAndFeel,STP,73,74,PARSED,Size_ScrollbarButtonHeight,"
+var() float		Size_ScrollbarButtonHeight;","
+var() float		Size_ScrollbarButtonHeight;",
+2830,UWindowLookAndFeel,STP,74,75,PARSED,Size_MinScrollbarHeight,"		// Interchange W and H for horizontal SB's
+var() float		Size_MinScrollbarHeight;","		                                           
+var() float		Size_MinScrollbarHeight;",
+2830,UWindowLookAndFeel,STP,75,77,PARSED,Size_TabAreaHeight,"
+
+var() float		Size_TabAreaHeight;","
+
+var() float		Size_TabAreaHeight;",
+2830,UWindowLookAndFeel,STP,77,78,PARSED,Size_TabAreaOverhangHeight,"				// The height of the clickable tab area
+var() float		Size_TabAreaOverhangHeight;","				                                        
+var() float		Size_TabAreaOverhangHeight;",
+2830,UWindowLookAndFeel,STP,78,79,PARSED,Size_TabSpacing,"		// The height of the tab area overhang
+var() float		Size_TabSpacing;","		                                       
+var() float		Size_TabSpacing;",
+2830,UWindowLookAndFeel,STP,79,80,PARSED,Size_TabXOffset,"
+var() float		Size_TabXOffset;","
+var() float		Size_TabXOffset;",
+2830,UWindowLookAndFeel,STP,80,82,PARSED,Pulldown_ItemHeight,"
+
+var() float		Pulldown_ItemHeight;","
+
+var() float		Pulldown_ItemHeight;",
+2830,UWindowLookAndFeel,STP,82,83,PARSED,Pulldown_VBorder,"
+var() float		Pulldown_VBorder;","
+var() float		Pulldown_VBorder;",
+2830,UWindowLookAndFeel,STP,83,84,PARSED,Pulldown_HBorder,"
+var() float		Pulldown_HBorder;","
+var() float		Pulldown_HBorder;",
+2830,UWindowLookAndFeel,STP,84,85,PARSED,Pulldown_TextBorder,"
+var() float		Pulldown_TextBorder;","
+var() float		Pulldown_TextBorder;",
+2830,UWindowLookAndFeel,Kizoky,1,3,PARSED,Active,"
+
+var() Texture	Active;","
+
+var() Texture	Active;",
+2830,UWindowLookAndFeel,Kizoky,3,4,PARSED,Inactive,"			// Active widgets, window frames, etc.
+var() Texture	Inactive;","			                                      
+var() Texture	Inactive;",
+2830,UWindowLookAndFeel,Kizoky,4,5,PARSED,ActiveS,"		// Inactive Widgets, window frames, etc.
+var() Texture	ActiveS;","		                                        
+var() Texture	ActiveS;",
+2830,UWindowLookAndFeel,Kizoky,5,6,PARSED,InactiveS,"		
+var() Texture	InactiveS;","		
+var() Texture	InactiveS;",
+2830,UWindowLookAndFeel,Kizoky,6,8,PARSED,Misc,"		
+
+var() Texture	Misc;","		
+
+var() Texture	Misc;",
+2830,UWindowLookAndFeel,Kizoky,8,10,PARSED,FrameTL,"			// Miscellaneous: backgrounds, bevels, etc.
+
+var() Region	FrameTL;","			                                           
+
+var() Region	FrameTL;",
+2830,UWindowLookAndFeel,Kizoky,10,11,PARSED,FrameT,"
+var() Region	FrameT;","
+var() Region	FrameT;",
+2830,UWindowLookAndFeel,Kizoky,11,12,PARSED,FrameTR,"
+var() Region	FrameTR;","
+var() Region	FrameTR;",
+2830,UWindowLookAndFeel,Kizoky,12,14,PARSED,FrameL,"
+
+var() Region	FrameL;","
+
+var() Region	FrameL;",
+2830,UWindowLookAndFeel,Kizoky,14,15,PARSED,FrameR,"
+var() Region	FrameR;","
+var() Region	FrameR;",
+2830,UWindowLookAndFeel,Kizoky,15,17,PARSED,FrameBL,"
+	
+var() Region	FrameBL;","
+	
+var() Region	FrameBL;",
+2830,UWindowLookAndFeel,Kizoky,17,18,PARSED,FrameB,"
+var() Region	FrameB;","
+var() Region	FrameB;",
+2830,UWindowLookAndFeel,Kizoky,18,19,PARSED,FrameBR,"
+var() Region	FrameBR;","
+var() Region	FrameBR;",
+2830,UWindowLookAndFeel,Kizoky,19,21,PARSED,FrameActiveTitleColor,"
+
+var() Color		FrameActiveTitleColor;","
+
+var() Color		FrameActiveTitleColor;",
+2830,UWindowLookAndFeel,Kizoky,21,22,PARSED,FrameInactiveTitleColor,"
+var() Color		FrameInactiveTitleColor;","
+var() Color		FrameInactiveTitleColor;",
+2830,UWindowLookAndFeel,Kizoky,22,23,PARSED,HeadingActiveTitleColor,"
+var() Color		HeadingActiveTitleColor;","
+var() Color		HeadingActiveTitleColor;",
+2830,UWindowLookAndFeel,Kizoky,23,24,PARSED,HeadingInActiveTitleColor,"
+var() Color		HeadingInActiveTitleColor;","
+var() Color		HeadingInActiveTitleColor;",
+2830,UWindowLookAndFeel,Kizoky,24,26,PARSED,FrameTitleX,"
+
+var() int		FrameTitleX;","
+
+var() int		FrameTitleX;",
+2830,UWindowLookAndFeel,Kizoky,26,27,PARSED,FrameTitleY,"
+var() int		FrameTitleY;","
+var() int		FrameTitleY;",
+2830,UWindowLookAndFeel,Kizoky,27,29,PARSED,BevelUpTL,"
+
+var() Region	BevelUpTL;","
+
+var() Region	BevelUpTL;",
+2830,UWindowLookAndFeel,Kizoky,29,30,PARSED,BevelUpT,"
+var() Region	BevelUpT;","
+var() Region	BevelUpT;",
+2830,UWindowLookAndFeel,Kizoky,30,31,PARSED,BevelUpTR,"
+var() Region	BevelUpTR;","
+var() Region	BevelUpTR;",
+2830,UWindowLookAndFeel,Kizoky,31,33,PARSED,BevelUpL,"
+
+var() Region	BevelUpL;","
+
+var() Region	BevelUpL;",
+2830,UWindowLookAndFeel,Kizoky,33,34,PARSED,BevelUpR,"
+var() Region	BevelUpR;","
+var() Region	BevelUpR;",
+2830,UWindowLookAndFeel,Kizoky,34,36,PARSED,BevelUpBL,"
+	
+var() Region	BevelUpBL;","
+	
+var() Region	BevelUpBL;",
+2830,UWindowLookAndFeel,Kizoky,36,37,PARSED,BevelUpB,"
+var() Region	BevelUpB;","
+var() Region	BevelUpB;",
+2830,UWindowLookAndFeel,Kizoky,37,38,PARSED,BevelUpBR,"
+var() Region	BevelUpBR;","
+var() Region	BevelUpBR;",
+2830,UWindowLookAndFeel,Kizoky,38,39,PARSED,BevelUpArea,"
+var() Region	BevelUpArea;","
+var() Region	BevelUpArea;",
+2830,UWindowLookAndFeel,Kizoky,39,42,PARSED,MiscBevelTL,"
+
+
+var() Region	MiscBevelTL[4];","
+
+
+var() Region	MiscBevelTL[4];",
+2830,UWindowLookAndFeel,Kizoky,42,43,PARSED,MiscBevelT,"
+var() Region	MiscBevelT[4];","
+var() Region	MiscBevelT[4];",
+2830,UWindowLookAndFeel,Kizoky,43,44,PARSED,MiscBevelTR,"
+var() Region	MiscBevelTR[4];","
+var() Region	MiscBevelTR[4];",
+2830,UWindowLookAndFeel,Kizoky,44,45,PARSED,MiscBevelL,"
+var() Region	MiscBevelL[4];","
+var() Region	MiscBevelL[4];",
+2830,UWindowLookAndFeel,Kizoky,45,46,PARSED,MiscBevelR,"
+var() Region	MiscBevelR[4];","
+var() Region	MiscBevelR[4];",
+2830,UWindowLookAndFeel,Kizoky,46,47,PARSED,MiscBevelBL,"
+var() Region	MiscBevelBL[4];","
+var() Region	MiscBevelBL[4];",
+2830,UWindowLookAndFeel,Kizoky,47,48,PARSED,MiscBevelB,"
+var() Region	MiscBevelB[4];","
+var() Region	MiscBevelB[4];",
+2830,UWindowLookAndFeel,Kizoky,48,49,PARSED,MiscBevelBR,"
+var() Region	MiscBevelBR[4];","
+var() Region	MiscBevelBR[4];",
+2830,UWindowLookAndFeel,Kizoky,49,50,PARSED,MiscBevelArea,"
+var() Region	MiscBevelArea[4];","
+var() Region	MiscBevelArea[4];",
+2830,UWindowLookAndFeel,Kizoky,50,52,PARSED,ComboBtnUp,"
+
+var() Region	ComboBtnUp;","
+
+var() Region	ComboBtnUp;",
+2830,UWindowLookAndFeel,Kizoky,52,53,PARSED,ComboBtnDown,"
+var() Region	ComboBtnDown;","
+var() Region	ComboBtnDown;",
+2830,UWindowLookAndFeel,Kizoky,53,54,PARSED,ComboBtnDisabled,"
+var() Region	ComboBtnDisabled;","
+var() Region	ComboBtnDisabled;",
+2830,UWindowLookAndFeel,Kizoky,54,56,PARSED,ColumnHeadingHeight,"
+
+var() int		ColumnHeadingHeight;","
+
+var() int		ColumnHeadingHeight;",
+2830,UWindowLookAndFeel,Kizoky,56,57,PARSED,HLine,"
+var() Region	HLine;","
+var() Region	HLine;",
+2830,UWindowLookAndFeel,Kizoky,57,59,PARSED,EditBoxTextColor,"
+
+var() Color		EditBoxTextColor;","
+
+var() Color		EditBoxTextColor;",
+2830,UWindowLookAndFeel,Kizoky,59,60,PARSED,EditBoxBevel,"
+var() int		EditBoxBevel;","
+var() int		EditBoxBevel;",
+2830,UWindowLookAndFeel,Kizoky,60,62,PARSED,TabSelectedL,"
+
+var() Region	TabSelectedL;","
+
+var() Region	TabSelectedL;",
+2830,UWindowLookAndFeel,Kizoky,62,63,PARSED,TabSelectedM,"
+var() Region	TabSelectedM;","
+var() Region	TabSelectedM;",
+2830,UWindowLookAndFeel,Kizoky,63,64,PARSED,TabSelectedR,"
+var() Region	TabSelectedR;","
+var() Region	TabSelectedR;",
+2830,UWindowLookAndFeel,Kizoky,64,66,PARSED,TabUnselectedL,"
+
+var() Region	TabUnselectedL;","
+
+var() Region	TabUnselectedL;",
+2830,UWindowLookAndFeel,Kizoky,66,67,PARSED,TabUnselectedM,"
+var() Region	TabUnselectedM;","
+var() Region	TabUnselectedM;",
+2830,UWindowLookAndFeel,Kizoky,67,68,PARSED,TabUnselectedR,"
+var() Region	TabUnselectedR;","
+var() Region	TabUnselectedR;",
+2830,UWindowLookAndFeel,Kizoky,68,70,PARSED,TabBackground,"
+
+var() Region	TabBackground;","
+
+var() Region	TabBackground;",
+2830,UWindowLookAndFeel,Kizoky,70,73,PARSED,Size_ScrollbarWidth,"
+
+
+var() float		Size_ScrollbarWidth;","
+
+
+var() float		Size_ScrollbarWidth;",
+2830,UWindowLookAndFeel,Kizoky,73,74,PARSED,Size_ScrollbarButtonHeight,"
+var() float		Size_ScrollbarButtonHeight;","
+var() float		Size_ScrollbarButtonHeight;",
+2830,UWindowLookAndFeel,Kizoky,74,75,PARSED,Size_MinScrollbarHeight,"		// Interchange W and H for horizontal SB's
+var() float		Size_MinScrollbarHeight;","		                                          
+var() float		Size_MinScrollbarHeight;",
+2830,UWindowLookAndFeel,Kizoky,75,77,PARSED,Size_TabAreaHeight,"
+
+var() float		Size_TabAreaHeight;","
+
+var() float		Size_TabAreaHeight;",
+2830,UWindowLookAndFeel,Kizoky,77,78,PARSED,Size_TabAreaOverhangHeight,"				// The height of the clickable tab area
+var() float		Size_TabAreaOverhangHeight;","				                                       
+var() float		Size_TabAreaOverhangHeight;",
+2830,UWindowLookAndFeel,Kizoky,78,79,PARSED,Size_TabSpacing,"		// The height of the tab area overhang
+var() float		Size_TabSpacing;","		                                      
+var() float		Size_TabSpacing;",
+2830,UWindowLookAndFeel,Kizoky,79,80,PARSED,Size_TabXOffset,"
+var() float		Size_TabXOffset;","
+var() float		Size_TabXOffset;",
+2830,UWindowLookAndFeel,Kizoky,80,82,PARSED,Pulldown_ItemHeight,"
+
+var() float		Pulldown_ItemHeight;","
+
+var() float		Pulldown_ItemHeight;",
+2830,UWindowLookAndFeel,Kizoky,82,83,PARSED,Pulldown_VBorder,"
+var() float		Pulldown_VBorder;","
+var() float		Pulldown_VBorder;",
+2830,UWindowLookAndFeel,Kizoky,83,84,PARSED,Pulldown_HBorder,"
+var() float		Pulldown_HBorder;","
+var() float		Pulldown_HBorder;",
+2830,UWindowLookAndFeel,Kizoky,84,85,PARSED,Pulldown_TextBorder,"
+var() float		Pulldown_TextBorder;","
+var() float		Pulldown_TextBorder;",
+2831,UWindowVScrollbar,STP,4,6,PARSED,UpButton,"
+
+var UWindowSBUpButton		UpButton;","
+
+var UWindowSBUpButton		UpButton;",
+2831,UWindowVScrollbar,STP,6,7,PARSED,DownButton,"
+var UWindowSBDownButton		DownButton;","
+var UWindowSBDownButton		DownButton;",
+2831,UWindowVScrollbar,STP,7,8,PARSED,bDisabled,"
+var bool					bDisabled;","
+var bool					bDisabled;",
+2831,UWindowVScrollbar,STP,8,9,PARSED,MinPos,"
+var float					MinPos;","
+var float					MinPos;",
+2831,UWindowVScrollbar,STP,9,10,PARSED,MaxPos,"
+var float					MaxPos;","
+var float					MaxPos;",
+2831,UWindowVScrollbar,STP,10,11,PARSED,MaxVisible,"
+var float					MaxVisible;","
+var float					MaxVisible;",
+2831,UWindowVScrollbar,STP,11,12,PARSED,Pos,"
+var float					Pos;","
+var float					Pos;",
+2831,UWindowVScrollbar,STP,12,13,PARSED,ThumbStart|ThumbHeight,"				// offset to WinTop
+var float					ThumbStart, ThumbHeight;","				                    
+var float					ThumbStart, ThumbHeight;",
+2831,UWindowVScrollbar,STP,13,14,PARSED,NextClickTime,"
+var float					NextClickTime;","
+var float					NextClickTime;",
+2831,UWindowVScrollbar,STP,14,15,PARSED,DragY,"
+var float					DragY;","
+var float					DragY;",
+2831,UWindowVScrollbar,STP,15,16,PARSED,bDragging,"
+var bool					bDragging;","
+var bool					bDragging;",
+2831,UWindowVScrollbar,STP,16,17,PARSED,ScrollAmount,"
+var float					ScrollAmount;","
+var float					ScrollAmount;",
+2831,UWindowVScrollbar,Kizoky,4,6,PARSED,UpButton,"
+
+var UWindowSBUpButton		UpButton;","
+
+var UWindowSBUpButton		UpButton;",
+2831,UWindowVScrollbar,Kizoky,6,7,PARSED,DownButton,"
+var UWindowSBDownButton		DownButton;","
+var UWindowSBDownButton		DownButton;",
+2831,UWindowVScrollbar,Kizoky,7,8,PARSED,bDisabled,"
+var bool					bDisabled;","
+var bool					bDisabled;",
+2831,UWindowVScrollbar,Kizoky,8,9,PARSED,MinPos,"
+var float					MinPos;","
+var float					MinPos;",
+2831,UWindowVScrollbar,Kizoky,9,10,PARSED,MaxPos,"
+var float					MaxPos;","
+var float					MaxPos;",
+2831,UWindowVScrollbar,Kizoky,10,11,PARSED,MaxVisible,"
+var float					MaxVisible;","
+var float					MaxVisible;",
+2831,UWindowVScrollbar,Kizoky,11,12,PARSED,Pos,"
+var float					Pos;","
+var float					Pos;",
+2831,UWindowVScrollbar,Kizoky,12,13,PARSED,ThumbStart|ThumbHeight,"				// offset to WinTop
+var float					ThumbStart, ThumbHeight;","				                   
+var float					ThumbStart, ThumbHeight;",
+2831,UWindowVScrollbar,Kizoky,13,14,PARSED,NextClickTime,"
+var float					NextClickTime;","
+var float					NextClickTime;",
+2831,UWindowVScrollbar,Kizoky,14,15,PARSED,DragY,"
+var float					DragY;","
+var float					DragY;",
+2831,UWindowVScrollbar,Kizoky,15,16,PARSED,bDragging,"
+var bool					bDragging;","
+var bool					bDragging;",
+2831,UWindowVScrollbar,Kizoky,16,17,PARSED,ScrollAmount,"
+var float					ScrollAmount;","
+var float					ScrollAmount;",
+2832,UWindowTabControlItem,STP,1,3,PARSED,Caption,"
+
+var string					Caption;","
+
+var string					Caption;",
+2832,UWindowTabControlItem,STP,3,4,PARSED,HelpText,"
+var string					HelpText;","
+var string					HelpText;",
+2832,UWindowTabControlItem,STP,4,6,PARSED,Owner,"
+
+var UWindowTabControl		Owner;","
+
+var UWindowTabControl		Owner;",
+2832,UWindowTabControlItem,STP,6,7,PARSED,TabTop,"
+var float					TabTop;","
+var float					TabTop;",
+2832,UWindowTabControlItem,STP,7,8,PARSED,TabLeft,"
+var float					TabLeft;","
+var float					TabLeft;",
+2832,UWindowTabControlItem,STP,8,9,PARSED,TabWidth,"
+var float					TabWidth;","
+var float					TabWidth;",
+2832,UWindowTabControlItem,STP,9,10,PARSED,TabHeight,"
+var float					TabHeight;","
+var float					TabHeight;",
+2832,UWindowTabControlItem,STP,10,12,PARSED,RowNumber,"
+
+var int						RowNumber;","
+
+var int						RowNumber;",
+2832,UWindowTabControlItem,STP,12,13,PARSED,bFlash,"
+var bool					bFlash;","
+var bool					bFlash;",
+2832,UWindowTabControlItem,Kizoky,1,3,PARSED,Caption,"
+
+var string					Caption;","
+
+var string					Caption;",
+2832,UWindowTabControlItem,Kizoky,3,4,PARSED,HelpText,"
+var string					HelpText;","
+var string					HelpText;",
+2832,UWindowTabControlItem,Kizoky,4,6,PARSED,Owner,"
+
+var UWindowTabControl		Owner;","
+
+var UWindowTabControl		Owner;",
+2832,UWindowTabControlItem,Kizoky,6,7,PARSED,TabTop,"
+var float					TabTop;","
+var float					TabTop;",
+2832,UWindowTabControlItem,Kizoky,7,8,PARSED,TabLeft,"
+var float					TabLeft;","
+var float					TabLeft;",
+2832,UWindowTabControlItem,Kizoky,8,9,PARSED,TabWidth,"
+var float					TabWidth;","
+var float					TabWidth;",
+2832,UWindowTabControlItem,Kizoky,9,10,PARSED,TabHeight,"
+var float					TabHeight;","
+var float					TabHeight;",
+2832,UWindowTabControlItem,Kizoky,10,12,PARSED,RowNumber,"
+
+var int						RowNumber;","
+
+var int						RowNumber;",
+2832,UWindowTabControlItem,Kizoky,12,13,PARSED,bFlash,"
+var bool					bFlash;","
+var bool					bFlash;",
+2833,UWindowPulldownMenuItem,STP,5,7,PARSED,Caption,"
+
+var string					Caption;","
+
+var string					Caption;",
+2833,UWindowPulldownMenuItem,STP,7,8,PARSED,Graphic,"
+var Texture					Graphic;","
+var Texture					Graphic;",
+2833,UWindowPulldownMenuItem,STP,8,9,PARSED,HotKey,"
+var byte					HotKey;","
+var byte					HotKey;",
+2833,UWindowPulldownMenuItem,STP,9,11,PARSED,SubMenu,"
+
+var UWindowPulldownMenu		SubMenu;","
+
+var UWindowPulldownMenu		SubMenu;",
+2833,UWindowPulldownMenuItem,STP,11,12,PARSED,bChecked,"
+var	bool					bChecked;","
+var	bool					bChecked;",
+2833,UWindowPulldownMenuItem,STP,12,13,PARSED,bDisabled,"
+var	bool					bDisabled;","
+var	bool					bDisabled;",
+2833,UWindowPulldownMenuItem,STP,13,15,PARSED,Owner,"
+
+var UWindowPulldownMenu		Owner;","
+
+var UWindowPulldownMenu		Owner;",
+2833,UWindowPulldownMenuItem,STP,15,16,PARSED,ItemTop,"
+var float					ItemTop;","
+var float					ItemTop;",
+2833,UWindowPulldownMenuItem,Kizoky,5,7,PARSED,Caption,"
+
+var string					Caption;","
+
+var string					Caption;",
+2833,UWindowPulldownMenuItem,Kizoky,7,8,PARSED,Graphic,"
+var Texture					Graphic;","
+var Texture					Graphic;",
+2833,UWindowPulldownMenuItem,Kizoky,8,9,PARSED,HotKey,"
+var byte					HotKey;","
+var byte					HotKey;",
+2833,UWindowPulldownMenuItem,Kizoky,9,11,PARSED,SubMenu,"
+
+var UWindowPulldownMenu		SubMenu;","
+
+var UWindowPulldownMenu		SubMenu;",
+2833,UWindowPulldownMenuItem,Kizoky,11,12,PARSED,bChecked,"
+var	bool					bChecked;","
+var	bool					bChecked;",
+2833,UWindowPulldownMenuItem,Kizoky,12,13,PARSED,bDisabled,"
+var	bool					bDisabled;","
+var	bool					bDisabled;",
+2833,UWindowPulldownMenuItem,Kizoky,13,15,PARSED,Owner,"
+
+var UWindowPulldownMenu		Owner;","
+
+var UWindowPulldownMenu		Owner;",
+2833,UWindowPulldownMenuItem,Kizoky,15,16,PARSED,ItemTop,"
+var float					ItemTop;","
+var float					ItemTop;",
+2834,UWindowDialogControl,STP,4,6,PARSED,NotifyWindow,"
+
+var UWindowDialogClientWindow	NotifyWindow;","
+
+var UWindowDialogClientWindow	NotifyWindow;",
+2834,UWindowDialogControl,STP,6,7,PARSED,Text,"
+var string Text;","
+var string Text;",
+2834,UWindowDialogControl,STP,7,8,PARSED,Font,"
+var int Font;","
+var int Font;",
+2834,UWindowDialogControl,STP,8,9,PARSED,TextColor,"
+var color TextColor;","
+var color TextColor;",
+2834,UWindowDialogControl,STP,9,10,PARSED,Align,"
+var TextAlign Align;","
+var TextAlign Align;",
+2834,UWindowDialogControl,STP,10,11,PARSED,TextX|TextY,"
+var float TextX, TextY;","
+var float TextX, TextY;",
+2834,UWindowDialogControl,STP,11,12,PARSED,bHasKeyboardFocus,"		// changed by BeforePaint functions
+var bool bHasKeyboardFocus;","		                                    
+var bool bHasKeyboardFocus;",
+2834,UWindowDialogControl,STP,12,13,PARSED,bNoKeyboard,"
+var bool bNoKeyboard;","
+var bool bNoKeyboard;",
+2834,UWindowDialogControl,STP,13,14,PARSED,bAcceptExternalDragDrop,"
+var bool bAcceptExternalDragDrop;","
+var bool bAcceptExternalDragDrop;",
+2834,UWindowDialogControl,STP,14,15,PARSED,HelpText,"
+var string HelpText;","
+var string HelpText;",
+2834,UWindowDialogControl,STP,15,16,PARSED,MinWidth|MinHeight,"
+var float MinWidth, MinHeight;","
+var float MinWidth, MinHeight;",
+2834,UWindowDialogControl,STP,16,18,PARSED,TabNext,"	// minimum heights for layout control
+
+var UWindowDialogControl	TabNext;","	                                      
+
+var UWindowDialogControl	TabNext;",
+2834,UWindowDialogControl,STP,18,19,PARSED,TabPrev,"
+var UWindowDialogControl	TabPrev;","
+var UWindowDialogControl	TabPrev;",
+2834,UWindowDialogControl,Kizoky,4,6,PARSED,NotifyWindow,"
+
+var UWindowDialogClientWindow	NotifyWindow;","
+
+var UWindowDialogClientWindow	NotifyWindow;",
+2834,UWindowDialogControl,Kizoky,6,7,PARSED,Text,"
+var string Text;","
+var string Text;",
+2834,UWindowDialogControl,Kizoky,7,8,PARSED,Font,"
+var int Font;","
+var int Font;",
+2834,UWindowDialogControl,Kizoky,8,9,PARSED,TextColor,"
+var color TextColor;","
+var color TextColor;",
+2834,UWindowDialogControl,Kizoky,9,10,PARSED,HighlightTextColor,"
+var color HighlightTextColor;","
+var color HighlightTextColor;",
+2834,UWindowDialogControl,Kizoky,10,11,PARSED,Align,"	// xPatch
+var TextAlign Align;","	         
+var TextAlign Align;",
+2834,UWindowDialogControl,Kizoky,11,12,PARSED,TextX|TextY,"
+var float TextX, TextY;","
+var float TextX, TextY;",
+2834,UWindowDialogControl,Kizoky,12,13,PARSED,bHasKeyboardFocus,"		// changed by BeforePaint functions
+var bool bHasKeyboardFocus;","		                                   
+var bool bHasKeyboardFocus;",
+2834,UWindowDialogControl,Kizoky,13,14,PARSED,bNoKeyboard,"
+var bool bNoKeyboard;","
+var bool bNoKeyboard;",
+2834,UWindowDialogControl,Kizoky,14,15,PARSED,bAcceptExternalDragDrop,"
+var bool bAcceptExternalDragDrop;","
+var bool bAcceptExternalDragDrop;",
+2834,UWindowDialogControl,Kizoky,15,16,PARSED,HelpText,"
+var string HelpText;","
+var string HelpText;",
+2834,UWindowDialogControl,Kizoky,16,17,PARSED,MinWidth|MinHeight,"
+var float MinWidth, MinHeight;","
+var float MinWidth, MinHeight;",
+2834,UWindowDialogControl,Kizoky,17,19,PARSED,TabNext,"	// minimum heights for layout control
+
+var UWindowDialogControl	TabNext;","	                                     
+
+var UWindowDialogControl	TabNext;",
+2834,UWindowDialogControl,Kizoky,19,20,PARSED,TabPrev,"
+var UWindowDialogControl	TabPrev;","
+var UWindowDialogControl	TabPrev;",
+2835,UWindowComboControl,STP,1,3,PARSED,EditBoxWidth|EditBoxHeight,"
+
+var	float				EditBoxWidth, EditBoxHeight;","
+
+var	float				EditBoxWidth, EditBoxHeight;",
+2835,UWindowComboControl,STP,3,4,PARSED,EditAreaDrawX|EditAreaDrawY,"
+var float				EditAreaDrawX, EditAreaDrawY;","
+var float				EditAreaDrawX, EditAreaDrawY;",
+2835,UWindowComboControl,STP,4,5,PARSED,EditBoxHeightReduction,"
+var float				EditBoxHeightReduction;","
+var float				EditBoxHeightReduction;",
+2835,UWindowComboControl,STP,5,6,PARSED,ButtonWidth,"		// RWS CHANGE: Allow height of edit box to be independantly adjusted
+var float				ButtonWidth;","		                                                                     
+var float				ButtonWidth;",
+2835,UWindowComboControl,STP,6,8,PARSED,EditBox,"
+
+var UWindowEditBox		EditBox;","
+
+var UWindowEditBox		EditBox;",
+2835,UWindowComboControl,STP,8,9,PARSED,Button,"
+var UWindowComboButton	Button;","
+var UWindowComboButton	Button;",
+2835,UWindowComboControl,STP,9,10,PARSED,LeftButton,"
+var UWindowComboLeftButton LeftButton;","
+var UWindowComboLeftButton LeftButton;",
+2835,UWindowComboControl,STP,10,11,PARSED,RightButton,"
+var UWindowComboRightButton RightButton;","
+var UWindowComboRightButton RightButton;",
+2835,UWindowComboControl,STP,11,13,PARSED,ListClass,"
+
+var class<UWindowComboList>	ListClass;","
+
+var class<UWindowComboList>	ListClass;",
+2835,UWindowComboControl,STP,13,14,PARSED,List,"
+var UWindowComboList	List;","
+var UWindowComboList	List;",
+2835,UWindowComboControl,STP,14,16,PARSED,bListVisible,"
+
+var bool				bListVisible;","
+
+var bool				bListVisible;",
+2835,UWindowComboControl,STP,16,17,PARSED,bCanEdit,"
+var bool				bCanEdit;","
+var bool				bCanEdit;",
+2835,UWindowComboControl,STP,17,18,PARSED,bButtons,"
+var bool				bButtons;","
+var bool				bButtons;",
+2835,UWindowComboControl,Kizoky,1,3,PARSED,EditBoxWidth|EditBoxHeight,"
+
+var	float				EditBoxWidth, EditBoxHeight;","
+
+var	float				EditBoxWidth, EditBoxHeight;",
+2835,UWindowComboControl,Kizoky,3,4,PARSED,EditAreaDrawX|EditAreaDrawY,"
+var float				EditAreaDrawX, EditAreaDrawY;","
+var float				EditAreaDrawX, EditAreaDrawY;",
+2835,UWindowComboControl,Kizoky,4,5,PARSED,EditBoxHeightReduction,"
+var float				EditBoxHeightReduction;","
+var float				EditBoxHeightReduction;",
+2835,UWindowComboControl,Kizoky,5,6,PARSED,ButtonWidth,"		// RWS CHANGE: Allow height of edit box to be independantly adjusted
+var float				ButtonWidth;","		                                                                    
+var float				ButtonWidth;",
+2835,UWindowComboControl,Kizoky,6,8,PARSED,EditBox,"
+
+var UWindowEditBox		EditBox;","
+
+var UWindowEditBox		EditBox;",
+2835,UWindowComboControl,Kizoky,8,9,PARSED,Button,"
+var UWindowComboButton	Button;","
+var UWindowComboButton	Button;",
+2835,UWindowComboControl,Kizoky,9,10,PARSED,LeftButton,"
+var UWindowComboLeftButton LeftButton;","
+var UWindowComboLeftButton LeftButton;",
+2835,UWindowComboControl,Kizoky,10,11,PARSED,RightButton,"
+var UWindowComboRightButton RightButton;","
+var UWindowComboRightButton RightButton;",
+2835,UWindowComboControl,Kizoky,11,13,PARSED,ListClass,"
+
+var class<UWindowComboList>	ListClass;","
+
+var class<UWindowComboList>	ListClass;",
+2835,UWindowComboControl,Kizoky,13,14,PARSED,List,"
+var UWindowComboList	List;","
+var UWindowComboList	List;",
+2835,UWindowComboControl,Kizoky,14,16,PARSED,bListVisible,"
+
+var bool				bListVisible;","
+
+var bool				bListVisible;",
+2835,UWindowComboControl,Kizoky,16,17,PARSED,bCanEdit,"
+var bool				bCanEdit;","
+var bool				bCanEdit;",
+2835,UWindowComboControl,Kizoky,17,18,PARSED,bButtons,"
+var bool				bButtons;","
+var bool				bButtons;",
+2836,UWindowDynamicTextRow,STP,1,3,PARSED,Text,"
+
+var string Text;","
+
+var string Text;",
+2836,UWindowDynamicTextRow,STP,3,4,PARSED,WrapParent,"
+var UWindowDynamicTextRow WrapParent;","
+var UWindowDynamicTextRow WrapParent;",
+2836,UWindowDynamicTextRow,STP,4,5,PARSED,bRowDirty,"
+var bool bRowDirty;","
+var bool bRowDirty;",
+2836,UWindowDynamicTextRow,Kizoky,1,3,PARSED,Text,"
+
+var string Text;","
+
+var string Text;",
+2836,UWindowDynamicTextRow,Kizoky,3,4,PARSED,WrapParent,"
+var UWindowDynamicTextRow WrapParent;","
+var UWindowDynamicTextRow WrapParent;",
+2836,UWindowDynamicTextRow,Kizoky,4,5,PARSED,bRowDirty,"
+var bool bRowDirty;","
+var bool bRowDirty;",
+2837,UWindowMenuBarItem,STP,6,8,PARSED,Caption,"
+
+var	string					Caption;","
+
+var	string					Caption;",
+2837,UWindowMenuBarItem,STP,8,9,PARSED,Owner,"
+var UWindowMenuBar			Owner;","
+var UWindowMenuBar			Owner;",
+2837,UWindowMenuBarItem,STP,9,10,PARSED,Menu,"
+var UWindowPulldownMenu		Menu;","
+var UWindowPulldownMenu		Menu;",
+2837,UWindowMenuBarItem,STP,10,11,PARSED,ItemLeft,"
+var float					ItemLeft;","
+var float					ItemLeft;",
+2837,UWindowMenuBarItem,STP,11,12,PARSED,ItemWidth,"
+var float					ItemWidth;","
+var float					ItemWidth;",
+2837,UWindowMenuBarItem,STP,12,13,PARSED,bHelp,"
+var bool					bHelp;","
+var bool					bHelp;",
+2837,UWindowMenuBarItem,STP,13,14,PARSED,HotKey,"
+var byte					HotKey;","
+var byte					HotKey;",
+2837,UWindowMenuBarItem,Kizoky,6,8,PARSED,Caption,"
+
+var	string					Caption;","
+
+var	string					Caption;",
+2837,UWindowMenuBarItem,Kizoky,8,9,PARSED,Owner,"
+var UWindowMenuBar			Owner;","
+var UWindowMenuBar			Owner;",
+2837,UWindowMenuBarItem,Kizoky,9,10,PARSED,Menu,"
+var UWindowPulldownMenu		Menu;","
+var UWindowPulldownMenu		Menu;",
+2837,UWindowMenuBarItem,Kizoky,10,11,PARSED,ItemLeft,"
+var float					ItemLeft;","
+var float					ItemLeft;",
+2837,UWindowMenuBarItem,Kizoky,11,12,PARSED,ItemWidth,"
+var float					ItemWidth;","
+var float					ItemWidth;",
+2837,UWindowMenuBarItem,Kizoky,12,13,PARSED,bHelp,"
+var bool					bHelp;","
+var bool					bHelp;",
+2837,UWindowMenuBarItem,Kizoky,13,14,PARSED,HotKey,"
+var byte					HotKey;","
+var byte					HotKey;",
+2838,UWindowPageControlPage,STP,1,3,PARSED,Page,"
+
+var UWindowPageWindow	Page;","
+
+var UWindowPageWindow	Page;",
+2838,UWindowPageControlPage,Kizoky,1,3,PARSED,Page,"
+
+var UWindowPageWindow	Page;","
+
+var UWindowPageWindow	Page;",
+2839,WindowConsole,STP,8,11,PARSED,Viewport,"
+
+// Variables.
+var viewport Viewport;","
+
+              
+var viewport Viewport;",
+2839,WindowConsole,STP,11,12,PARSED,Scrollback|NumLines|TopLine|TextLines,"
+var int Scrollback, NumLines, TopLine, TextLines;","
+var int Scrollback, NumLines, TopLine, TextLines;",
+2839,WindowConsole,STP,12,13,PARSED,MsgTime|MsgTickTime,"
+var float MsgTime, MsgTickTime;","
+var float MsgTime, MsgTickTime;",
+2839,WindowConsole,STP,13,14,PARSED,MsgText,"
+var string MsgText[64];","
+var string MsgText[64];",
+2839,WindowConsole,STP,14,15,PARSED,MsgTick,"
+var float MsgTick[64];","
+var float MsgTick[64];",
+2839,WindowConsole,STP,15,16,PARSED,ConsoleLines,"
+var int ConsoleLines;","
+var int ConsoleLines;",
+2839,WindowConsole,STP,16,17,PARSED,ConsolePos|ConsoleDest,"
+var float ConsolePos, ConsoleDest;","
+var float ConsolePos, ConsoleDest;",
+2839,WindowConsole,STP,17,18,PARSED,bNoStuff|bTyping,"
+var bool bNoStuff, bTyping;","
+var bool bNoStuff, bTyping;",
+2839,WindowConsole,STP,18,19,PARSED,bNoDrawWorld,"
+var bool bNoDrawWorld;","
+var bool bNoDrawWorld;",
+2839,WindowConsole,STP,19,24,PARSED,Root,"
+
+// ---------
+
+
+var UWindowRootWindow	Root;","
+
+             
+
+
+var UWindowRootWindow	Root;",
+2839,WindowConsole,STP,24,25,PARSED,RootWindow,"
+var() config string		RootWindow;","
+var() config string		RootWindow;",config
+2839,WindowConsole,STP,25,27,PARSED,OldClipX,"
+
+var float				OldClipX;","
+
+var float				OldClipX;",
+2839,WindowConsole,STP,27,28,PARSED,OldClipY,"
+var float				OldClipY;","
+var float				OldClipY;",
+2839,WindowConsole,STP,28,29,PARSED,bCreatedRoot,"
+var bool				bCreatedRoot;","
+var bool				bCreatedRoot;",
+2839,WindowConsole,STP,29,30,PARSED,MouseX,"
+var float				MouseX;","
+var float				MouseX;",
+2839,WindowConsole,STP,30,31,PARSED,MouseY,"
+var float				MouseY;","
+var float				MouseY;",
+2839,WindowConsole,STP,31,33,PARSED,ConsoleClass,"
+
+var class<UWindowConsoleWindow> ConsoleClass;","
+
+var class<UWindowConsoleWindow> ConsoleClass;",
+2839,WindowConsole,STP,33,34,PARSED,MouseScale,"
+var config float		MouseScale;","
+var config float		MouseScale;",config
+2839,WindowConsole,STP,34,35,PARSED,ShowDesktop,"
+var config bool			ShowDesktop;","
+var config bool			ShowDesktop;",config
+2839,WindowConsole,STP,35,36,PARSED,bShowConsole,"
+var config bool			bShowConsole;","
+var config bool			bShowConsole;",config
+2839,WindowConsole,STP,36,37,PARSED,bBlackout,"
+var bool				bBlackout;","
+var bool				bBlackout;",
+2839,WindowConsole,STP,37,38,PARSED,bUWindowType,"
+var bool				bUWindowType;","
+var bool				bUWindowType;",
+2839,WindowConsole,STP,38,40,PARSED,bUWindowActive,"
+
+var bool				bUWindowActive;","
+
+var bool				bUWindowActive;",
+2839,WindowConsole,STP,40,41,PARSED,bQuickKeyEnable,"
+var bool				bQuickKeyEnable;","
+var bool				bQuickKeyEnable;",
+2839,WindowConsole,STP,41,42,PARSED,bLocked,"
+var bool				bLocked;","
+var bool				bLocked;",
+2839,WindowConsole,STP,42,43,PARSED,bLevelChange,"
+var bool				bLevelChange;","
+var bool				bLevelChange;",
+2839,WindowConsole,STP,43,44,PARSED,OldLevel,"
+var string				OldLevel;","
+var string				OldLevel;",
+2839,WindowConsole,STP,44,46,PARSED,UWindowKey,"
+
+var config EInputKey	UWindowKey;","
+
+var config EInputKey	UWindowKey;",config
+2839,WindowConsole,STP,46,48,PARSED,ConsoleWindow,"
+
+var UWindowConsoleWindow ConsoleWindow;","
+
+var UWindowConsoleWindow ConsoleWindow;",
+2839,WindowConsole,Kizoky,8,11,PARSED,Viewport,"
+
+// Variables.
+var viewport Viewport;","
+
+             
+var viewport Viewport;",
+2839,WindowConsole,Kizoky,11,12,PARSED,Scrollback|NumLines|TopLine|TextLines,"
+var int Scrollback, NumLines, TopLine, TextLines;","
+var int Scrollback, NumLines, TopLine, TextLines;",
+2839,WindowConsole,Kizoky,12,13,PARSED,MsgTime|MsgTickTime,"
+var float MsgTime, MsgTickTime;","
+var float MsgTime, MsgTickTime;",
+2839,WindowConsole,Kizoky,13,14,PARSED,MsgText,"
+var string MsgText[64];","
+var string MsgText[64];",
+2839,WindowConsole,Kizoky,14,15,PARSED,MsgTick,"
+var float MsgTick[64];","
+var float MsgTick[64];",
+2839,WindowConsole,Kizoky,15,16,PARSED,ConsoleLines,"
+var int ConsoleLines;","
+var int ConsoleLines;",
+2839,WindowConsole,Kizoky,16,17,PARSED,ConsolePos|ConsoleDest,"
+var float ConsolePos, ConsoleDest;","
+var float ConsolePos, ConsoleDest;",
+2839,WindowConsole,Kizoky,17,18,PARSED,bNoStuff|bTyping,"
+var bool bNoStuff, bTyping;","
+var bool bNoStuff, bTyping;",
+2839,WindowConsole,Kizoky,18,19,PARSED,bNoDrawWorld,"
+var bool bNoDrawWorld;","
+var bool bNoDrawWorld;",
+2839,WindowConsole,Kizoky,19,24,PARSED,Root,"
+
+// ---------
+
+
+var UWindowRootWindow	Root;","
+
+            
+
+
+var UWindowRootWindow	Root;",
+2839,WindowConsole,Kizoky,24,25,PARSED,RootWindow,"
+var() config string		RootWindow;","
+var() config string		RootWindow;",config
+2839,WindowConsole,Kizoky,25,27,PARSED,OldClipX,"
+
+var float				OldClipX;","
+
+var float				OldClipX;",
+2839,WindowConsole,Kizoky,27,28,PARSED,OldClipY,"
+var float				OldClipY;","
+var float				OldClipY;",
+2839,WindowConsole,Kizoky,28,29,PARSED,bCreatedRoot,"
+var bool				bCreatedRoot;","
+var bool				bCreatedRoot;",
+2839,WindowConsole,Kizoky,29,30,PARSED,MouseX,"
+var float				MouseX;","
+var float				MouseX;",
+2839,WindowConsole,Kizoky,30,31,PARSED,MouseY,"
+var float				MouseY;","
+var float				MouseY;",
+2839,WindowConsole,Kizoky,31,33,PARSED,ConsoleClass,"
+
+var class<UWindowConsoleWindow> ConsoleClass;","
+
+var class<UWindowConsoleWindow> ConsoleClass;",
+2839,WindowConsole,Kizoky,33,34,PARSED,MouseScale,"
+var config float		MouseScale;","
+var config float		MouseScale;",config
+2839,WindowConsole,Kizoky,34,35,PARSED,ShowDesktop,"
+var config bool			ShowDesktop;","
+var config bool			ShowDesktop;",config
+2839,WindowConsole,Kizoky,35,36,PARSED,bShowConsole,"
+var config bool			bShowConsole;","
+var config bool			bShowConsole;",config
+2839,WindowConsole,Kizoky,36,37,PARSED,bBlackout,"
+var bool				bBlackout;","
+var bool				bBlackout;",
+2839,WindowConsole,Kizoky,37,38,PARSED,bUWindowType,"
+var bool				bUWindowType;","
+var bool				bUWindowType;",
+2839,WindowConsole,Kizoky,38,40,PARSED,bUWindowActive,"
+
+var bool				bUWindowActive;","
+
+var bool				bUWindowActive;",
+2839,WindowConsole,Kizoky,40,41,PARSED,bQuickKeyEnable,"
+var bool				bQuickKeyEnable;","
+var bool				bQuickKeyEnable;",
+2839,WindowConsole,Kizoky,41,42,PARSED,bLocked,"
+var bool				bLocked;","
+var bool				bLocked;",
+2839,WindowConsole,Kizoky,42,43,PARSED,bLevelChange,"
+var bool				bLevelChange;","
+var bool				bLevelChange;",
+2839,WindowConsole,Kizoky,43,44,PARSED,OldLevel,"
+var string				OldLevel;","
+var string				OldLevel;",
+2839,WindowConsole,Kizoky,44,46,PARSED,UWindowKey,"
+
+var config EInputKey	UWindowKey;","
+
+var config EInputKey	UWindowKey;",config
+2839,WindowConsole,Kizoky,46,48,PARSED,ConsoleWindow,"
+
+var UWindowConsoleWindow ConsoleWindow;","
+
+var UWindowConsoleWindow ConsoleWindow;",
+2840,UWindowFramedWindow,STP,4,7,PARSED,ClientClass,"
+
+
+var class<UWindowWindow>	ClientClass;","
+
+
+var class<UWindowWindow>	ClientClass;",
+2840,UWindowFramedWindow,STP,7,8,PARSED,ClientArea,"
+var UWindowWindow			ClientArea;","
+var UWindowWindow			ClientArea;",
+2840,UWindowFramedWindow,STP,8,9,PARSED,WindowTitle,"
+var localized string		WindowTitle;","
+var localized string		WindowTitle;",localized
+2840,UWindowFramedWindow,STP,9,10,PARSED,StatusBarText,"
+var string					StatusBarText;","
+var string					StatusBarText;",
+2840,UWindowFramedWindow,STP,10,11,PARSED,MoveX|MoveY,"
+var float					MoveX, MoveY;","
+var float					MoveX, MoveY;",
+2840,UWindowFramedWindow,STP,11,12,PARSED,MinWinWidth|MinWinHeight,"	// co-ordinates where the move was requested
+var float					MinWinWidth, MinWinHeight;","	                                             
+var float					MinWinWidth, MinWinHeight;",
+2840,UWindowFramedWindow,STP,12,14,PARSED,bTLSizing,"
+
+var bool					bTLSizing;","
+
+var bool					bTLSizing;",
+2840,UWindowFramedWindow,STP,14,15,PARSED,bTSizing,"
+var bool					bTSizing;","
+var bool					bTSizing;",
+2840,UWindowFramedWindow,STP,15,16,PARSED,bTRSizing,"
+var bool					bTRSizing;","
+var bool					bTRSizing;",
+2840,UWindowFramedWindow,STP,16,17,PARSED,bLSizing,"
+var bool					bLSizing;","
+var bool					bLSizing;",
+2840,UWindowFramedWindow,STP,17,18,PARSED,bRSizing,"
+var bool					bRSizing;","
+var bool					bRSizing;",
+2840,UWindowFramedWindow,STP,18,19,PARSED,bBLSizing,"
+var bool					bBLSizing;","
+var bool					bBLSizing;",
+2840,UWindowFramedWindow,STP,19,20,PARSED,bBSizing,"
+var bool					bBSizing;","
+var bool					bBSizing;",
+2840,UWindowFramedWindow,STP,20,21,PARSED,bBRSizing,"
+var bool					bBRSizing;","
+var bool					bBRSizing;",
+2840,UWindowFramedWindow,STP,21,23,PARSED,bMoving,"
+
+var bool					bMoving;","
+
+var bool					bMoving;",
+2840,UWindowFramedWindow,STP,23,24,PARSED,bSizable,"
+var bool					bSizable;","
+var bool					bSizable;",
+2840,UWindowFramedWindow,STP,24,25,PARSED,bStatusBar,"
+var bool					bStatusBar;","
+var bool					bStatusBar;",
+2840,UWindowFramedWindow,STP,25,26,PARSED,CloseBox,"
+var UWindowFrameCloseBox	CloseBox;","
+var UWindowFrameCloseBox	CloseBox;",
+2840,UWindowFramedWindow,Kizoky,4,7,PARSED,ClientClass,"
+
+
+var class<UWindowWindow>	ClientClass;","
+
+
+var class<UWindowWindow>	ClientClass;",
+2840,UWindowFramedWindow,Kizoky,7,8,PARSED,ClientArea,"
+var UWindowWindow			ClientArea;","
+var UWindowWindow			ClientArea;",
+2840,UWindowFramedWindow,Kizoky,8,9,PARSED,WindowTitle,"
+var localized string		WindowTitle;","
+var localized string		WindowTitle;",localized
+2840,UWindowFramedWindow,Kizoky,9,10,PARSED,StatusBarText,"
+var string					StatusBarText;","
+var string					StatusBarText;",
+2840,UWindowFramedWindow,Kizoky,10,11,PARSED,MoveX|MoveY,"
+var float					MoveX, MoveY;","
+var float					MoveX, MoveY;",
+2840,UWindowFramedWindow,Kizoky,11,12,PARSED,MinWinWidth|MinWinHeight,"	// co-ordinates where the move was requested
+var float					MinWinWidth, MinWinHeight;","	                                            
+var float					MinWinWidth, MinWinHeight;",
+2840,UWindowFramedWindow,Kizoky,12,14,PARSED,bTLSizing,"
+
+var bool					bTLSizing;","
+
+var bool					bTLSizing;",
+2840,UWindowFramedWindow,Kizoky,14,15,PARSED,bTSizing,"
+var bool					bTSizing;","
+var bool					bTSizing;",
+2840,UWindowFramedWindow,Kizoky,15,16,PARSED,bTRSizing,"
+var bool					bTRSizing;","
+var bool					bTRSizing;",
+2840,UWindowFramedWindow,Kizoky,16,17,PARSED,bLSizing,"
+var bool					bLSizing;","
+var bool					bLSizing;",
+2840,UWindowFramedWindow,Kizoky,17,18,PARSED,bRSizing,"
+var bool					bRSizing;","
+var bool					bRSizing;",
+2840,UWindowFramedWindow,Kizoky,18,19,PARSED,bBLSizing,"
+var bool					bBLSizing;","
+var bool					bBLSizing;",
+2840,UWindowFramedWindow,Kizoky,19,20,PARSED,bBSizing,"
+var bool					bBSizing;","
+var bool					bBSizing;",
+2840,UWindowFramedWindow,Kizoky,20,21,PARSED,bBRSizing,"
+var bool					bBRSizing;","
+var bool					bBRSizing;",
+2840,UWindowFramedWindow,Kizoky,21,23,PARSED,bMoving,"
+
+var bool					bMoving;","
+
+var bool					bMoving;",
+2840,UWindowFramedWindow,Kizoky,23,24,PARSED,bSizable,"
+var bool					bSizable;","
+var bool					bSizable;",
+2840,UWindowFramedWindow,Kizoky,24,25,PARSED,bStatusBar,"
+var bool					bStatusBar;","
+var bool					bStatusBar;",
+2840,UWindowFramedWindow,Kizoky,25,26,PARSED,CloseBox,"
+var UWindowFrameCloseBox	CloseBox;","
+var UWindowFrameCloseBox	CloseBox;",
+2841,UWindowButton,STP,4,6,PARSED,bDisabled,"
+
+var bool		bDisabled;","
+
+var bool		bDisabled;",
+2841,UWindowButton,STP,6,7,PARSED,bStretched,"
+var bool		bStretched;","
+var bool		bStretched;",
+2841,UWindowButton,STP,7,8,PARSED,UpTexture|DownTexture|DisabledTexture|OverTexture,"
+var texture		UpTexture, DownTexture, DisabledTexture, OverTexture;","
+var texture		UpTexture, DownTexture, DisabledTexture, OverTexture;",
+2841,UWindowButton,STP,8,9,PARSED,UpRegion|DownRegion|DisabledRegion|OverRegion,"
+var Region		UpRegion,  DownRegion,  DisabledRegion,  OverRegion;","
+var Region		UpRegion,  DownRegion,  DisabledRegion,  OverRegion;",
+2841,UWindowButton,STP,9,10,PARSED,bUseRegion,"
+var bool		bUseRegion;","
+var bool		bUseRegion;",
+2841,UWindowButton,STP,10,11,PARSED,RegionScale,"
+var float		RegionScale;","
+var float		RegionScale;",
+2841,UWindowButton,STP,11,12,PARSED,ToolTipString,"
+var string		ToolTipString;","
+var string		ToolTipString;",
+2841,UWindowButton,STP,12,13,PARSED,ImageX|ImageY,"
+var float		ImageX, ImageY;","
+var float		ImageX, ImageY;",
+2841,UWindowButton,Kizoky,4,6,PARSED,bDisabled,"
+
+var bool		bDisabled;","
+
+var bool		bDisabled;",
+2841,UWindowButton,Kizoky,6,7,PARSED,bStretched,"
+var bool		bStretched;","
+var bool		bStretched;",
+2841,UWindowButton,Kizoky,7,8,PARSED,UpTexture|DownTexture|DisabledTexture|OverTexture,"
+var texture		UpTexture, DownTexture, DisabledTexture, OverTexture;","
+var texture		UpTexture, DownTexture, DisabledTexture, OverTexture;",
+2841,UWindowButton,Kizoky,8,9,PARSED,UpRegion|DownRegion|DisabledRegion|OverRegion,"
+var Region		UpRegion,  DownRegion,  DisabledRegion,  OverRegion;","
+var Region		UpRegion,  DownRegion,  DisabledRegion,  OverRegion;",
+2841,UWindowButton,Kizoky,9,10,PARSED,bUseRegion,"
+var bool		bUseRegion;","
+var bool		bUseRegion;",
+2841,UWindowButton,Kizoky,10,11,PARSED,RegionScale,"
+var float		RegionScale;","
+var float		RegionScale;",
+2841,UWindowButton,Kizoky,11,12,PARSED,ToolTipString,"
+var string		ToolTipString;","
+var string		ToolTipString;",
+2841,UWindowButton,Kizoky,12,13,PARSED,ImageX|ImageY,"
+var float		ImageX, ImageY;","
+var float		ImageX, ImageY;",
+2843,UWindowListControl,STP,7,9,PARSED,ListClass,"
+
+var class<UWindowList>	ListClass;","
+
+var class<UWindowList>	ListClass;",
+2843,UWindowListControl,STP,9,10,PARSED,Items,"
+var UWindowList			Items;","
+var UWindowList			Items;",
+2843,UWindowListControl,STP,10,11,PARSED,SelectionBkgColor,"
+var Color				SelectionBkgColor;","
+var Color				SelectionBkgColor;",
+2843,UWindowListControl,STP,11,12,PARSED,SelectionColor,"
+var Color				SelectionColor;","
+var Color				SelectionColor;",
+2843,UWindowListControl,STP,12,13,PARSED,bNoSelectionBox,"
+var bool				bNoSelectionBox;","
+var bool				bNoSelectionBox;",
+2843,UWindowListControl,Kizoky,7,9,PARSED,ListClass,"
+
+var class<UWindowList>	ListClass;","
+
+var class<UWindowList>	ListClass;",
+2843,UWindowListControl,Kizoky,9,10,PARSED,Items,"
+var UWindowList			Items;","
+var UWindowList			Items;",
+2843,UWindowListControl,Kizoky,10,11,PARSED,SelectionBkgColor,"
+var Color				SelectionBkgColor;","
+var Color				SelectionBkgColor;",
+2843,UWindowListControl,Kizoky,11,12,PARSED,SelectionColor,"
+var Color				SelectionColor;","
+var Color				SelectionColor;",
+2843,UWindowListControl,Kizoky,12,13,PARSED,bNoSelectionBox,"
+var bool				bNoSelectionBox;","
+var bool				bNoSelectionBox;",
+2844,UWindowPulldownMenu,STP,12,15,PARSED,Owner,"
+
+// Owner is either a UWindowMenuBarItem or UWindowPulldownMenuItem
+var UWindowList					Owner;","
+
+                                                                   
+var UWindowList					Owner;",
+2844,UWindowPulldownMenu,STP,15,17,PARSED,ItemHeight,"
+
+var int ItemHeight;","
+
+var int ItemHeight;",
+2844,UWindowPulldownMenu,STP,17,18,PARSED,VBorder,"
+var int VBorder;","
+var int VBorder;",
+2844,UWindowPulldownMenu,STP,18,19,PARSED,HBorder,"
+var int HBorder;","
+var int HBorder;",
+2844,UWindowPulldownMenu,STP,19,20,PARSED,TextBorder,"
+var int TextBorder;","
+var int TextBorder;",
+2844,UWindowPulldownMenu,STP,20,22,PARSED,MyMenuBar,"
+
+var UWindowMenuBar MyMenuBar;","
+
+var UWindowMenuBar MyMenuBar;",
+2844,UWindowPulldownMenu,Kizoky,12,15,PARSED,Owner,"
+
+// Owner is either a UWindowMenuBarItem or UWindowPulldownMenuItem
+var UWindowList					Owner;","
+
+                                                                  
+var UWindowList					Owner;",
+2844,UWindowPulldownMenu,Kizoky,15,17,PARSED,ItemHeight,"
+
+var int ItemHeight;","
+
+var int ItemHeight;",
+2844,UWindowPulldownMenu,Kizoky,17,18,PARSED,VBorder,"
+var int VBorder;","
+var int VBorder;",
+2844,UWindowPulldownMenu,Kizoky,18,19,PARSED,HBorder,"
+var int HBorder;","
+var int HBorder;",
+2844,UWindowPulldownMenu,Kizoky,19,20,PARSED,TextBorder,"
+var int TextBorder;","
+var int TextBorder;",
+2844,UWindowPulldownMenu,Kizoky,20,22,PARSED,MyMenuBar,"
+
+var UWindowMenuBar MyMenuBar;","
+
+var UWindowMenuBar MyMenuBar;",
+2845,UWindowHTMLTextRow,STP,1,3,PARSED,StartStyle,"
+
+var HTMLStyle StartStyle;","
+
+var HTMLStyle StartStyle;",
+2845,UWindowHTMLTextRow,STP,3,4,PARSED,EndStyle," // style at start of line
+var HTMLStyle EndStyle;","                           
+var HTMLStyle EndStyle;",
+2845,UWindowHTMLTextRow,STP,4,6,PARSED,DisplayString,"	  // style at end of line
+
+var string DisplayString;","	                          
+
+var string DisplayString;",
+2845,UWindowHTMLTextRow,STP,6,7,PARSED,StyleString,"
+var string StyleString;","
+var string StyleString;",
+2845,UWindowHTMLTextRow,Kizoky,1,3,PARSED,StartStyle,"
+
+var HTMLStyle StartStyle;","
+
+var HTMLStyle StartStyle;",
+2845,UWindowHTMLTextRow,Kizoky,3,4,PARSED,EndStyle," // style at start of line
+var HTMLStyle EndStyle;","                          
+var HTMLStyle EndStyle;",
+2845,UWindowHTMLTextRow,Kizoky,4,6,PARSED,DisplayString,"	  // style at end of line
+
+var string DisplayString;","	                         
+
+var string DisplayString;",
+2845,UWindowHTMLTextRow,Kizoky,6,7,PARSED,StyleString,"
+var string StyleString;","
+var string StyleString;",
+2846,UWindowComboListItem,STP,1,3,PARSED,Value,"
+
+var string					Value;","
+
+var string					Value;",
+2846,UWindowComboListItem,STP,3,4,PARSED,Value2,"
+var string					Value2;","
+var string					Value2;",
+2846,UWindowComboListItem,STP,4,5,PARSED,SortWeight,"		// A second, non-displayed value
+var int						SortWeight;","		                                 
+var int						SortWeight;",
+2846,UWindowComboListItem,STP,5,7,PARSED,ItemTop,"
+
+var float					ItemTop;","
+
+var float					ItemTop;",
+2846,UWindowComboListItem,Kizoky,1,3,PARSED,Value,"
+
+var string					Value;","
+
+var string					Value;",
+2846,UWindowComboListItem,Kizoky,3,4,PARSED,Value2,"
+var string					Value2;","
+var string					Value2;",
+2846,UWindowComboListItem,Kizoky,4,5,PARSED,SortWeight,"		// A second, non-displayed value
+var int						SortWeight;","		                                
+var int						SortWeight;",
+2846,UWindowComboListItem,Kizoky,5,7,PARSED,ItemTop,"
+
+var float					ItemTop;","
+
+var float					ItemTop;",
+2847,UWindowWin95LookAndFeel,STP,36,37,PARSED,SBUpDown,"
+var() Region	SBUpDown;","
+var() Region	SBUpDown;",
+2847,UWindowWin95LookAndFeel,STP,37,38,PARSED,SBUpDisabled,"
+var() Region	SBUpDisabled;","
+var() Region	SBUpDisabled;",
+2847,UWindowWin95LookAndFeel,STP,38,40,PARSED,SBDownUp,"
+
+var() Region	SBDownUp;","
+
+var() Region	SBDownUp;",
+2847,UWindowWin95LookAndFeel,STP,40,41,PARSED,SBDownDown,"
+var() Region	SBDownDown;","
+var() Region	SBDownDown;",
+2847,UWindowWin95LookAndFeel,STP,41,42,PARSED,SBDownDisabled,"
+var() Region	SBDownDisabled;","
+var() Region	SBDownDisabled;",
+2847,UWindowWin95LookAndFeel,STP,42,44,PARSED,SBLeftUp,"
+
+var() Region	SBLeftUp;","
+
+var() Region	SBLeftUp;",
+2847,UWindowWin95LookAndFeel,STP,44,45,PARSED,SBLeftDown,"
+var() Region	SBLeftDown;","
+var() Region	SBLeftDown;",
+2847,UWindowWin95LookAndFeel,STP,45,46,PARSED,SBLeftDisabled,"
+var() Region	SBLeftDisabled;","
+var() Region	SBLeftDisabled;",
+2847,UWindowWin95LookAndFeel,STP,46,48,PARSED,SBRightUp,"
+
+var() Region	SBRightUp;","
+
+var() Region	SBRightUp;",
+2847,UWindowWin95LookAndFeel,STP,48,49,PARSED,SBRightDown,"
+var() Region	SBRightDown;","
+var() Region	SBRightDown;",
+2847,UWindowWin95LookAndFeel,STP,49,50,PARSED,SBRightDisabled,"
+var() Region	SBRightDisabled;","
+var() Region	SBRightDisabled;",
+2847,UWindowWin95LookAndFeel,STP,50,52,PARSED,SBBackground,"
+
+var() Region	SBBackground;","
+
+var() Region	SBBackground;",
+2847,UWindowWin95LookAndFeel,STP,52,54,PARSED,FrameSBL,"
+
+var() Region	FrameSBL;","
+
+var() Region	FrameSBL;",
+2847,UWindowWin95LookAndFeel,STP,54,55,PARSED,FrameSB,"
+var() Region	FrameSB;","
+var() Region	FrameSB;",
+2847,UWindowWin95LookAndFeel,STP,55,56,PARSED,FrameSBR,"
+var() Region	FrameSBR;","
+var() Region	FrameSBR;",
+2847,UWindowWin95LookAndFeel,STP,56,58,PARSED,CloseBoxUp,"
+
+var() Region	CloseBoxUp;","
+
+var() Region	CloseBoxUp;",
+2847,UWindowWin95LookAndFeel,STP,58,59,PARSED,CloseBoxDown,"
+var() Region	CloseBoxDown;","
+var() Region	CloseBoxDown;",
+2847,UWindowWin95LookAndFeel,STP,59,60,PARSED,CloseBoxOffsetX,"
+var() int		CloseBoxOffsetX;","
+var() int		CloseBoxOffsetX;",
+2847,UWindowWin95LookAndFeel,STP,60,61,PARSED,CloseBoxOffsetY,"
+var() int		CloseBoxOffsetY;","
+var() int		CloseBoxOffsetY;",
+2847,UWindowWin95LookAndFeel,Kizoky,36,37,PARSED,SBUpDown,"
+var() Region	SBUpDown;","
+var() Region	SBUpDown;",
+2847,UWindowWin95LookAndFeel,Kizoky,37,38,PARSED,SBUpDisabled,"
+var() Region	SBUpDisabled;","
+var() Region	SBUpDisabled;",
+2847,UWindowWin95LookAndFeel,Kizoky,38,40,PARSED,SBDownUp,"
+
+var() Region	SBDownUp;","
+
+var() Region	SBDownUp;",
+2847,UWindowWin95LookAndFeel,Kizoky,40,41,PARSED,SBDownDown,"
+var() Region	SBDownDown;","
+var() Region	SBDownDown;",
+2847,UWindowWin95LookAndFeel,Kizoky,41,42,PARSED,SBDownDisabled,"
+var() Region	SBDownDisabled;","
+var() Region	SBDownDisabled;",
+2847,UWindowWin95LookAndFeel,Kizoky,42,44,PARSED,SBLeftUp,"
+
+var() Region	SBLeftUp;","
+
+var() Region	SBLeftUp;",
+2847,UWindowWin95LookAndFeel,Kizoky,44,45,PARSED,SBLeftDown,"
+var() Region	SBLeftDown;","
+var() Region	SBLeftDown;",
+2847,UWindowWin95LookAndFeel,Kizoky,45,46,PARSED,SBLeftDisabled,"
+var() Region	SBLeftDisabled;","
+var() Region	SBLeftDisabled;",
+2847,UWindowWin95LookAndFeel,Kizoky,46,48,PARSED,SBRightUp,"
+
+var() Region	SBRightUp;","
+
+var() Region	SBRightUp;",
+2847,UWindowWin95LookAndFeel,Kizoky,48,49,PARSED,SBRightDown,"
+var() Region	SBRightDown;","
+var() Region	SBRightDown;",
+2847,UWindowWin95LookAndFeel,Kizoky,49,50,PARSED,SBRightDisabled,"
+var() Region	SBRightDisabled;","
+var() Region	SBRightDisabled;",
+2847,UWindowWin95LookAndFeel,Kizoky,50,52,PARSED,SBBackground,"
+
+var() Region	SBBackground;","
+
+var() Region	SBBackground;",
+2847,UWindowWin95LookAndFeel,Kizoky,52,54,PARSED,FrameSBL,"
+
+var() Region	FrameSBL;","
+
+var() Region	FrameSBL;",
+2847,UWindowWin95LookAndFeel,Kizoky,54,55,PARSED,FrameSB,"
+var() Region	FrameSB;","
+var() Region	FrameSB;",
+2847,UWindowWin95LookAndFeel,Kizoky,55,56,PARSED,FrameSBR,"
+var() Region	FrameSBR;","
+var() Region	FrameSBR;",
+2847,UWindowWin95LookAndFeel,Kizoky,56,58,PARSED,CloseBoxUp,"
+
+var() Region	CloseBoxUp;","
+
+var() Region	CloseBoxUp;",
+2847,UWindowWin95LookAndFeel,Kizoky,58,59,PARSED,CloseBoxDown,"
+var() Region	CloseBoxDown;","
+var() Region	CloseBoxDown;",
+2847,UWindowWin95LookAndFeel,Kizoky,59,60,PARSED,CloseBoxOffsetX,"
+var() int		CloseBoxOffsetX;","
+var() int		CloseBoxOffsetX;",
+2847,UWindowWin95LookAndFeel,Kizoky,60,61,PARSED,CloseBoxOffsetY,"
+var() int		CloseBoxOffsetY;","
+var() int		CloseBoxOffsetY;",
+2848,UWindowEditControl,STP,1,3,PARSED,EditBoxWidth,"
+
+var	float			EditBoxWidth;","
+
+var	float			EditBoxWidth;",
+2848,UWindowEditControl,STP,3,4,PARSED,EditAreaDrawX|EditAreaDrawY,"
+var float			EditAreaDrawX, EditAreaDrawY;","
+var float			EditAreaDrawX, EditAreaDrawY;",
+2848,UWindowEditControl,STP,4,5,PARSED,EditBox,"
+var UWindowEditBox	EditBox;","
+var UWindowEditBox	EditBox;",
+2848,UWindowEditControl,Kizoky,1,3,PARSED,EditBoxWidth,"
+
+var	float			EditBoxWidth;","
+
+var	float			EditBoxWidth;",
+2848,UWindowEditControl,Kizoky,3,4,PARSED,EditAreaDrawX|EditAreaDrawY,"
+var float			EditAreaDrawX, EditAreaDrawY;","
+var float			EditAreaDrawX, EditAreaDrawY;",
+2848,UWindowEditControl,Kizoky,4,5,PARSED,EditBox,"
+var UWindowEditBox	EditBox;","
+var UWindowEditBox	EditBox;",
+2849,UWindowHScrollbar,STP,4,6,PARSED,LeftButton,"
+
+var UWindowSBLeftButton		LeftButton;","
+
+var UWindowSBLeftButton		LeftButton;",
+2849,UWindowHScrollbar,STP,6,7,PARSED,RightButton,"
+var UWindowSBRightButton	RightButton;","
+var UWindowSBRightButton	RightButton;",
+2849,UWindowHScrollbar,STP,7,8,PARSED,bDisabled,"
+var bool					bDisabled;","
+var bool					bDisabled;",
+2849,UWindowHScrollbar,STP,8,9,PARSED,MinPos,"
+var float					MinPos;","
+var float					MinPos;",
+2849,UWindowHScrollbar,STP,9,10,PARSED,MaxPos,"
+var float					MaxPos;","
+var float					MaxPos;",
+2849,UWindowHScrollbar,STP,10,11,PARSED,MaxVisible,"
+var float					MaxVisible;","
+var float					MaxVisible;",
+2849,UWindowHScrollbar,STP,11,12,PARSED,Pos,"
+var float					Pos;","
+var float					Pos;",
+2849,UWindowHScrollbar,STP,12,13,PARSED,ThumbStart|ThumbWidth,"				// offset to WinTop
+var float					ThumbStart, ThumbWidth;","				                    
+var float					ThumbStart, ThumbWidth;",
+2849,UWindowHScrollbar,STP,13,14,PARSED,NextClickTime,"
+var float					NextClickTime;","
+var float					NextClickTime;",
+2849,UWindowHScrollbar,STP,14,15,PARSED,DragX,"
+var float					DragX;","
+var float					DragX;",
+2849,UWindowHScrollbar,STP,15,16,PARSED,bDragging,"
+var bool					bDragging;","
+var bool					bDragging;",
+2849,UWindowHScrollbar,STP,16,17,PARSED,ScrollAmount,"
+var float					ScrollAmount;","
+var float					ScrollAmount;",
+2849,UWindowHScrollbar,Kizoky,4,6,PARSED,LeftButton,"
+
+var UWindowSBLeftButton		LeftButton;","
+
+var UWindowSBLeftButton		LeftButton;",
+2849,UWindowHScrollbar,Kizoky,6,7,PARSED,RightButton,"
+var UWindowSBRightButton	RightButton;","
+var UWindowSBRightButton	RightButton;",
+2849,UWindowHScrollbar,Kizoky,7,8,PARSED,bDisabled,"
+var bool					bDisabled;","
+var bool					bDisabled;",
+2849,UWindowHScrollbar,Kizoky,8,9,PARSED,MinPos,"
+var float					MinPos;","
+var float					MinPos;",
+2849,UWindowHScrollbar,Kizoky,9,10,PARSED,MaxPos,"
+var float					MaxPos;","
+var float					MaxPos;",
+2849,UWindowHScrollbar,Kizoky,10,11,PARSED,MaxVisible,"
+var float					MaxVisible;","
+var float					MaxVisible;",
+2849,UWindowHScrollbar,Kizoky,11,12,PARSED,Pos,"
+var float					Pos;","
+var float					Pos;",
+2849,UWindowHScrollbar,Kizoky,12,13,PARSED,ThumbStart|ThumbWidth,"				// offset to WinTop
+var float					ThumbStart, ThumbWidth;","				                   
+var float					ThumbStart, ThumbWidth;",
+2849,UWindowHScrollbar,Kizoky,13,14,PARSED,NextClickTime,"
+var float					NextClickTime;","
+var float					NextClickTime;",
+2849,UWindowHScrollbar,Kizoky,14,15,PARSED,DragX,"
+var float					DragX;","
+var float					DragX;",
+2849,UWindowHScrollbar,Kizoky,15,16,PARSED,bDragging,"
+var bool					bDragging;","
+var bool					bDragging;",
+2849,UWindowHScrollbar,Kizoky,16,17,PARSED,ScrollAmount,"
+var float					ScrollAmount;","
+var float					ScrollAmount;",
+2850,UWindowComboList,STP,1,3,PARSED,Owner,"
+
+var UWindowComboControl		Owner;","
+
+var UWindowComboControl		Owner;",
+2850,UWindowComboList,STP,3,4,PARSED,VertSB,"
+var UWindowVScrollBar		VertSB;","
+var UWindowVScrollBar		VertSB;",
+2850,UWindowComboList,STP,4,5,PARSED,Selected,"
+var UWindowComboListItem	Selected;","
+var UWindowComboListItem	Selected;",
+2850,UWindowComboList,STP,5,6,PARSED,ItemHeight,"
+var int ItemHeight;","
+var int ItemHeight;",
+2850,UWindowComboList,STP,6,7,PARSED,VBorder,"
+var int VBorder;","
+var int VBorder;",
+2850,UWindowComboList,STP,7,8,PARSED,HBorder,"
+var int HBorder;","
+var int HBorder;",
+2850,UWindowComboList,STP,8,9,PARSED,TextBorder,"
+var int TextBorder;","
+var int TextBorder;",
+2850,UWindowComboList,STP,9,10,PARSED,MaxVisible,"
+var int MaxVisible;","
+var int MaxVisible;",
+2850,UWindowComboList,Kizoky,1,3,PARSED,Owner,"
+
+var UWindowComboControl		Owner;","
+
+var UWindowComboControl		Owner;",
+2850,UWindowComboList,Kizoky,3,4,PARSED,VertSB,"
+var UWindowVScrollBar		VertSB;","
+var UWindowVScrollBar		VertSB;",
+2850,UWindowComboList,Kizoky,4,5,PARSED,Selected,"
+var UWindowComboListItem	Selected;","
+var UWindowComboListItem	Selected;",
+2850,UWindowComboList,Kizoky,5,6,PARSED,ItemHeight,"
+var int ItemHeight;","
+var int ItemHeight;",
+2850,UWindowComboList,Kizoky,6,7,PARSED,VBorder,"
+var int VBorder;","
+var int VBorder;",
+2850,UWindowComboList,Kizoky,7,8,PARSED,HBorder,"
+var int HBorder;","
+var int HBorder;",
+2850,UWindowComboList,Kizoky,8,9,PARSED,TextBorder,"
+var int TextBorder;","
+var int TextBorder;",
+2850,UWindowComboList,Kizoky,9,10,PARSED,MaxVisible,"
+var int MaxVisible;","
+var int MaxVisible;",
+2851,UWindowEditBox,STP,4,6,PARSED,Value,"
+
+var string		Value;","
+
+var string		Value;",
+2851,UWindowEditBox,STP,6,7,PARSED,Value2,"
+var string		Value2;","
+var string		Value2;",
+2851,UWindowEditBox,STP,7,8,PARSED,CaretOffset,"
+var int			CaretOffset;","
+var int			CaretOffset;",
+2851,UWindowEditBox,STP,8,9,PARSED,MaxLength,"
+var int			MaxLength;","
+var int			MaxLength;",
+2851,UWindowEditBox,STP,9,10,PARSED,LastDrawTime,"
+var float		LastDrawTime;","
+var float		LastDrawTime;",
+2851,UWindowEditBox,STP,10,11,PARSED,bShowCaret,"
+var bool		bShowCaret;","
+var bool		bShowCaret;",
+2851,UWindowEditBox,STP,11,12,PARSED,Offset,"
+var float		Offset;","
+var float		Offset;",
+2851,UWindowEditBox,STP,12,13,PARSED,NotifyOwner,"
+var UWindowDialogControl	NotifyOwner;","
+var UWindowDialogControl	NotifyOwner;",
+2851,UWindowEditBox,STP,13,14,PARSED,bNumericOnly,"
+var bool		bNumericOnly;","
+var bool		bNumericOnly;",
+2851,UWindowEditBox,STP,14,15,PARSED,bNumericFloat,"
+var bool		bNumericFloat;","
+var bool		bNumericFloat;",
+2851,UWindowEditBox,STP,15,16,PARSED,bCanEdit,"
+var bool		bCanEdit;","
+var bool		bCanEdit;",
+2851,UWindowEditBox,STP,16,17,PARSED,bAllSelected,"
+var bool		bAllSelected;","
+var bool		bAllSelected;",
+2851,UWindowEditBox,STP,17,18,PARSED,bSelectOnFocus,"
+var bool		bSelectOnFocus;","
+var bool		bSelectOnFocus;",
+2851,UWindowEditBox,STP,18,19,PARSED,bDelayedNotify,"
+var bool		bDelayedNotify;","
+var bool		bDelayedNotify;",
+2851,UWindowEditBox,STP,19,20,PARSED,bChangePending,"
+var bool		bChangePending;","
+var bool		bChangePending;",
+2851,UWindowEditBox,STP,20,21,PARSED,bControlDown,"
+var bool		bControlDown;","
+var bool		bControlDown;",
+2851,UWindowEditBox,STP,21,22,PARSED,bShiftDown,"
+var bool		bShiftDown;","
+var bool		bShiftDown;",
+2851,UWindowEditBox,STP,22,23,PARSED,bHistory,"
+var bool		bHistory;","
+var bool		bHistory;",
+2851,UWindowEditBox,STP,23,24,PARSED,bKeyDown,"
+var bool		bKeyDown;","
+var bool		bKeyDown;",
+2851,UWindowEditBox,STP,24,25,PARSED,HistoryList,"
+var UWindowEditBoxHistory	HistoryList;","
+var UWindowEditBoxHistory	HistoryList;",
+2851,UWindowEditBox,STP,25,26,PARSED,CurrentHistory,"
+var UWindowEditBoxHistory	CurrentHistory;","
+var UWindowEditBoxHistory	CurrentHistory;",
+2851,UWindowEditBox,Kizoky,4,6,PARSED,Value,"
+
+var string		Value;","
+
+var string		Value;",
+2851,UWindowEditBox,Kizoky,6,7,PARSED,Value2,"
+var string		Value2;","
+var string		Value2;",
+2851,UWindowEditBox,Kizoky,7,8,PARSED,CaretOffset,"
+var int			CaretOffset;","
+var int			CaretOffset;",
+2851,UWindowEditBox,Kizoky,8,9,PARSED,MaxLength,"
+var int			MaxLength;","
+var int			MaxLength;",
+2851,UWindowEditBox,Kizoky,9,10,PARSED,LastDrawTime,"
+var float		LastDrawTime;","
+var float		LastDrawTime;",
+2851,UWindowEditBox,Kizoky,10,11,PARSED,bShowCaret,"
+var bool		bShowCaret;","
+var bool		bShowCaret;",
+2851,UWindowEditBox,Kizoky,11,12,PARSED,Offset,"
+var float		Offset;","
+var float		Offset;",
+2851,UWindowEditBox,Kizoky,12,13,PARSED,NotifyOwner,"
+var UWindowDialogControl	NotifyOwner;","
+var UWindowDialogControl	NotifyOwner;",
+2851,UWindowEditBox,Kizoky,13,14,PARSED,bNumericOnly,"
+var bool		bNumericOnly;","
+var bool		bNumericOnly;",
+2851,UWindowEditBox,Kizoky,14,15,PARSED,bNumericFloat,"
+var bool		bNumericFloat;","
+var bool		bNumericFloat;",
+2851,UWindowEditBox,Kizoky,15,16,PARSED,bCanEdit,"
+var bool		bCanEdit;","
+var bool		bCanEdit;",
+2851,UWindowEditBox,Kizoky,16,17,PARSED,bAllSelected,"
+var bool		bAllSelected;","
+var bool		bAllSelected;",
+2851,UWindowEditBox,Kizoky,17,18,PARSED,bSelectOnFocus,"
+var bool		bSelectOnFocus;","
+var bool		bSelectOnFocus;",
+2851,UWindowEditBox,Kizoky,18,19,PARSED,bDelayedNotify,"
+var bool		bDelayedNotify;","
+var bool		bDelayedNotify;",
+2851,UWindowEditBox,Kizoky,19,20,PARSED,bChangePending,"
+var bool		bChangePending;","
+var bool		bChangePending;",
+2851,UWindowEditBox,Kizoky,20,21,PARSED,bControlDown,"
+var bool		bControlDown;","
+var bool		bControlDown;",
+2851,UWindowEditBox,Kizoky,21,22,PARSED,bShiftDown,"
+var bool		bShiftDown;","
+var bool		bShiftDown;",
+2851,UWindowEditBox,Kizoky,22,23,PARSED,bHistory,"
+var bool		bHistory;","
+var bool		bHistory;",
+2851,UWindowEditBox,Kizoky,23,24,PARSED,bKeyDown,"
+var bool		bKeyDown;","
+var bool		bKeyDown;",
+2851,UWindowEditBox,Kizoky,24,25,PARSED,HistoryList,"
+var UWindowEditBoxHistory	HistoryList;","
+var UWindowEditBoxHistory	HistoryList;",
+2851,UWindowEditBox,Kizoky,25,26,PARSED,CurrentHistory,"
+var UWindowEditBoxHistory	CurrentHistory;","
+var UWindowEditBoxHistory	CurrentHistory;",
+2852,UWindowDynamicTextArea,STP,1,3,PARSED,MaxLines,"
+
+var config int MaxLines;","
+
+var config int MaxLines;",config
+2852,UWindowDynamicTextArea,STP,3,5,PARSED,bTopCentric,"
+
+var bool bTopCentric;","
+
+var bool bTopCentric;",
+2852,UWindowDynamicTextArea,STP,5,6,PARSED,DefaultTextHeight,"
+var float DefaultTextHeight;","
+var float DefaultTextHeight;",
+2852,UWindowDynamicTextArea,STP,6,7,PARSED,bScrollOnResize,"
+var bool bScrollOnResize;","
+var bool bScrollOnResize;",
+2852,UWindowDynamicTextArea,STP,7,8,PARSED,bVCenter,"
+var bool bVCenter;","
+var bool bVCenter;",
+2852,UWindowDynamicTextArea,STP,8,9,PARSED,bHCenter,"
+var bool bHCenter;","
+var bool bHCenter;",
+2852,UWindowDynamicTextArea,STP,9,10,PARSED,bAutoScrollbar,"
+var bool bAutoScrollbar;","
+var bool bAutoScrollbar;",
+2852,UWindowDynamicTextArea,STP,10,11,PARSED,bVariableRowHeight,"
+var bool bVariableRowHeight;","
+var bool bVariableRowHeight;",
+2852,UWindowDynamicTextArea,STP,11,12,PARSED,WrapWidth,"	// Assumes !bTopCentric, !bScrollOnResize
+var float WrapWidth;","	                                          
+var float WrapWidth;",
+2852,UWindowDynamicTextArea,STP,12,15,PARSED,List,"
+
+// private
+var UWindowDynamicTextRow List;","
+
+           
+var UWindowDynamicTextRow List;",
+2852,UWindowDynamicTextArea,STP,15,16,PARSED,VertSB,"
+var UWindowVScrollBar VertSB;","
+var UWindowVScrollBar VertSB;",
+2852,UWindowDynamicTextArea,STP,16,17,PARSED,OldW|OldH,"
+var float OldW, OldH;","
+var float OldW, OldH;",
+2852,UWindowDynamicTextArea,STP,17,18,PARSED,bDirty,"
+var bool bDirty;","
+var bool bDirty;",
+2852,UWindowDynamicTextArea,STP,18,19,PARSED,Count,"
+var int Count;","
+var int Count;",
+2852,UWindowDynamicTextArea,STP,19,20,PARSED,VisibleRows,"
+var int VisibleRows;","
+var int VisibleRows;",
+2852,UWindowDynamicTextArea,STP,20,21,PARSED,Font,"
+var int Font;","
+var int Font;",
+2852,UWindowDynamicTextArea,STP,21,22,PARSED,AbsoluteFont,"
+var Font AbsoluteFont;","
+var Font AbsoluteFont;",
+2852,UWindowDynamicTextArea,STP,22,23,PARSED,TextColor,"
+var color TextColor;","
+var color TextColor;",
+2852,UWindowDynamicTextArea,STP,23,24,PARSED,RowClass,"
+var class<UWindowDynamicTextRow> RowClass;","
+var class<UWindowDynamicTextRow> RowClass;",
+2852,UWindowDynamicTextArea,Kizoky,1,3,PARSED,MaxLines,"
+
+var config int MaxLines;","
+
+var config int MaxLines;",config
+2852,UWindowDynamicTextArea,Kizoky,3,5,PARSED,bTopCentric,"
+
+var bool bTopCentric;","
+
+var bool bTopCentric;",
+2852,UWindowDynamicTextArea,Kizoky,5,6,PARSED,DefaultTextHeight,"
+var float DefaultTextHeight;","
+var float DefaultTextHeight;",
+2852,UWindowDynamicTextArea,Kizoky,6,7,PARSED,bScrollOnResize,"
+var bool bScrollOnResize;","
+var bool bScrollOnResize;",
+2852,UWindowDynamicTextArea,Kizoky,7,8,PARSED,bVCenter,"
+var bool bVCenter;","
+var bool bVCenter;",
+2852,UWindowDynamicTextArea,Kizoky,8,9,PARSED,bHCenter,"
+var bool bHCenter;","
+var bool bHCenter;",
+2852,UWindowDynamicTextArea,Kizoky,9,10,PARSED,bAutoScrollbar,"
+var bool bAutoScrollbar;","
+var bool bAutoScrollbar;",
+2852,UWindowDynamicTextArea,Kizoky,10,11,PARSED,bVariableRowHeight,"
+var bool bVariableRowHeight;","
+var bool bVariableRowHeight;",
+2852,UWindowDynamicTextArea,Kizoky,11,12,PARSED,WrapWidth,"	// Assumes !bTopCentric, !bScrollOnResize
+var float WrapWidth;","	                                         
+var float WrapWidth;",
+2852,UWindowDynamicTextArea,Kizoky,12,15,PARSED,List,"
+
+// private
+var UWindowDynamicTextRow List;","
+
+          
+var UWindowDynamicTextRow List;",
+2852,UWindowDynamicTextArea,Kizoky,15,16,PARSED,VertSB,"
+var UWindowVScrollBar VertSB;","
+var UWindowVScrollBar VertSB;",
+2852,UWindowDynamicTextArea,Kizoky,16,17,PARSED,OldW|OldH,"
+var float OldW, OldH;","
+var float OldW, OldH;",
+2852,UWindowDynamicTextArea,Kizoky,17,18,PARSED,bDirty,"
+var bool bDirty;","
+var bool bDirty;",
+2852,UWindowDynamicTextArea,Kizoky,18,19,PARSED,Count,"
+var int Count;","
+var int Count;",
+2852,UWindowDynamicTextArea,Kizoky,19,20,PARSED,VisibleRows,"
+var int VisibleRows;","
+var int VisibleRows;",
+2852,UWindowDynamicTextArea,Kizoky,20,21,PARSED,Font,"
+var int Font;","
+var int Font;",
+2852,UWindowDynamicTextArea,Kizoky,21,22,PARSED,AbsoluteFont,"
+var Font AbsoluteFont;","
+var Font AbsoluteFont;",
+2852,UWindowDynamicTextArea,Kizoky,22,23,PARSED,TextColor,"
+var color TextColor;","
+var color TextColor;",
+2852,UWindowDynamicTextArea,Kizoky,23,24,PARSED,RowClass,"
+var class<UWindowDynamicTextRow> RowClass;","
+var class<UWindowDynamicTextRow> RowClass;",
+2853,UWindowHTMLTextArea,STP,1,44,PARSED,TextColor,"
+
+/*
+
+HTML Currently Supported
+========================
+
+Parsed on add
+-------------
+<body bgcolor=#ffffff link=#ffffff alink=#ffffff>...</body>
+<font color=#ffffff bgcolor=#ffffff>...</font>
+<br>
+<center>....</center>
+<p>
+<h1>...</h1>
+
+Parsed on add and display
+-------------------------
+<nobr>...</nobr>
+<a href=""..."">...</a>
+<b>...</b>
+<u>...</u>
+<blink>...</blink>
+
+Parsed only on display
+----------------------
+&gt;
+&lt;
+&amp;
+&nbsp;
+
+Planned improvements
+--------------------
+<ul><li>item 1<li>item 2...</ul>
+<table>...</table>
+
+Bugs
+----
+The parsing is pretty slack!
+
+*/
+
+// default styles
+var Color TextColor;","
+
+   
+ 
+                         
+                         
+ 
+              
+              
+                                                            
+                                               
+     
+                      
+    
+             
+ 
+                          
+                          
+                 
+                      
+           
+           
+                   
+ 
+                       
+                       
+     
+     
+      
+       
+ 
+                     
+                     
+                                 
+                   
+ 
+     
+     
+                             
+ 
+  
+
+                  
+var Color TextColor;",
+2853,UWindowHTMLTextArea,STP,44,45,PARSED,BGColor,"
+var Color BGColor;","
+var Color BGColor;",
+2853,UWindowHTMLTextArea,STP,45,46,PARSED,LinkColor,"
+var Color LinkColor;","
+var Color LinkColor;",
+2853,UWindowHTMLTextArea,STP,46,47,PARSED,ALinkColor,"
+var Color ALinkColor;","
+var Color ALinkColor;",
+2853,UWindowHTMLTextArea,STP,47,48,PARSED,LastBlinkTime,"
+var float LastBlinkTime;","
+var float LastBlinkTime;",
+2853,UWindowHTMLTextArea,STP,48,49,PARSED,bShowBlink,"
+var bool bShowBlink;","
+var bool bShowBlink;",
+2853,UWindowHTMLTextArea,STP,49,50,PARSED,bReleased,"
+var bool bReleased;","
+var bool bReleased;",
+2853,UWindowHTMLTextArea,Kizoky,1,44,PARSED,TextColor,"
+
+/*
+
+HTML Currently Supported
+========================
+
+Parsed on add
+-------------
+<body bgcolor=#ffffff link=#ffffff alink=#ffffff>...</body>
+<font color=#ffffff bgcolor=#ffffff>...</font>
+<br>
+<center>....</center>
+<p>
+<h1>...</h1>
+
+Parsed on add and display
+-------------------------
+<nobr>...</nobr>
+<a href=""..."">...</a>
+<b>...</b>
+<u>...</u>
+<blink>...</blink>
+
+Parsed only on display
+----------------------
+&gt;
+&lt;
+&amp;
+&nbsp;
+
+Planned improvements
+--------------------
+<ul><li>item 1<li>item 2...</ul>
+<table>...</table>
+
+Bugs
+----
+The parsing is pretty slack!
+
+*/
+
+// default styles
+var Color TextColor;","
+
+  
+
+                        
+                        
+
+             
+             
+                                                           
+                                              
+    
+                     
+   
+            
+
+                         
+                         
+                
+                     
+          
+          
+                  
+
+                      
+                      
+    
+    
+     
+      
+
+                    
+                    
+                                
+                  
+
+    
+    
+                            
+
+  
+
+                 
+var Color TextColor;",
+2853,UWindowHTMLTextArea,Kizoky,44,45,PARSED,BGColor,"
+var Color BGColor;","
+var Color BGColor;",
+2853,UWindowHTMLTextArea,Kizoky,45,46,PARSED,LinkColor,"
+var Color LinkColor;","
+var Color LinkColor;",
+2853,UWindowHTMLTextArea,Kizoky,46,47,PARSED,ALinkColor,"
+var Color ALinkColor;","
+var Color ALinkColor;",
+2853,UWindowHTMLTextArea,Kizoky,47,48,PARSED,LastBlinkTime,"
+var float LastBlinkTime;","
+var float LastBlinkTime;",
+2853,UWindowHTMLTextArea,Kizoky,48,49,PARSED,bShowBlink,"
+var bool bShowBlink;","
+var bool bShowBlink;",
+2853,UWindowHTMLTextArea,Kizoky,49,50,PARSED,bReleased,"
+var bool bReleased;","
+var bool bReleased;",
+2854,UWindowTabControlTabArea,STP,1,3,PARSED,TabOffset,"
+
+var int TabOffset;","
+
+var int TabOffset;",
+2854,UWindowTabControlTabArea,STP,3,4,PARSED,bShowSelected,"
+var bool bShowSelected;","
+var bool bShowSelected;",
+2854,UWindowTabControlTabArea,STP,4,5,PARSED,FirstShown,"
+var UWindowTabControlItem FirstShown;","
+var UWindowTabControlItem FirstShown;",
+2854,UWindowTabControlTabArea,STP,5,6,PARSED,bDragging,"
+var bool bDragging;","
+var bool bDragging;",
+2854,UWindowTabControlTabArea,STP,6,7,PARSED,DragTab,"
+var UWindowTabControlItem DragTab;","
+var UWindowTabControlItem DragTab;",
+2854,UWindowTabControlTabArea,STP,7,8,PARSED,TabRows,"
+var int TabRows;","
+var int TabRows;",
+2854,UWindowTabControlTabArea,STP,8,9,PARSED,bArrangeRowsLikeTimHates,"
+var globalconfig bool bArrangeRowsLikeTimHates;","
+var globalconfig bool bArrangeRowsLikeTimHates;",globalconfig
+2854,UWindowTabControlTabArea,STP,9,10,PARSED,UnFlashTime,"
+var float UnFlashTime;","
+var float UnFlashTime;",
+2854,UWindowTabControlTabArea,STP,10,11,PARSED,bFlashShown,"
+var bool bFlashShown;","
+var bool bFlashShown;",
+2854,UWindowTabControlTabArea,Kizoky,1,3,PARSED,TabOffset,"
+
+var int TabOffset;","
+
+var int TabOffset;",
+2854,UWindowTabControlTabArea,Kizoky,3,4,PARSED,bShowSelected,"
+var bool bShowSelected;","
+var bool bShowSelected;",
+2854,UWindowTabControlTabArea,Kizoky,4,5,PARSED,FirstShown,"
+var UWindowTabControlItem FirstShown;","
+var UWindowTabControlItem FirstShown;",
+2854,UWindowTabControlTabArea,Kizoky,5,6,PARSED,bDragging,"
+var bool bDragging;","
+var bool bDragging;",
+2854,UWindowTabControlTabArea,Kizoky,6,7,PARSED,DragTab,"
+var UWindowTabControlItem DragTab;","
+var UWindowTabControlItem DragTab;",
+2854,UWindowTabControlTabArea,Kizoky,7,8,PARSED,TabRows,"
+var int TabRows;","
+var int TabRows;",
+2854,UWindowTabControlTabArea,Kizoky,8,9,PARSED,bArrangeRowsLikeTimHates,"
+var globalconfig bool bArrangeRowsLikeTimHates;","
+var globalconfig bool bArrangeRowsLikeTimHates;",globalconfig
+2854,UWindowTabControlTabArea,Kizoky,9,10,PARSED,UnFlashTime,"
+var float UnFlashTime;","
+var float UnFlashTime;",
+2854,UWindowTabControlTabArea,Kizoky,10,11,PARSED,bFlashShown,"
+var bool bFlashShown;","
+var bool bFlashShown;",
+2855,UWindowMenuBar,STP,4,6,PARSED,Selected,"
+
+var UWindowMenuBarItem		Selected;","
+
+var UWindowMenuBarItem		Selected;",
+2855,UWindowMenuBar,STP,6,7,PARSED,Over,"
+var UWindowMenuBarItem		Over;","
+var UWindowMenuBarItem		Over;",
+2855,UWindowMenuBar,STP,7,8,PARSED,bAltDown,"
+var bool					bAltDown;","
+var bool					bAltDown;",
+2855,UWindowMenuBar,STP,8,9,PARSED,Spacing,"
+var int						Spacing;","
+var int						Spacing;",
+2855,UWindowMenuBar,Kizoky,4,6,PARSED,Selected,"
+
+var UWindowMenuBarItem		Selected;","
+
+var UWindowMenuBarItem		Selected;",
+2855,UWindowMenuBar,Kizoky,6,7,PARSED,Over,"
+var UWindowMenuBarItem		Over;","
+var UWindowMenuBarItem		Over;",
+2855,UWindowMenuBar,Kizoky,7,8,PARSED,bAltDown,"
+var bool					bAltDown;","
+var bool					bAltDown;",
+2855,UWindowMenuBar,Kizoky,8,9,PARSED,Spacing,"
+var int						Spacing;","
+var int						Spacing;",
+2856,UWindowGrid,STP,4,6,PARSED,FirstColumn,"
+
+var UWindowGridColumn FirstColumn;","
+
+var UWindowGridColumn FirstColumn;",
+2856,UWindowGrid,STP,6,7,PARSED,LastColumn,"
+var UWindowGridColumn LastColumn;","
+var UWindowGridColumn LastColumn;",
+2856,UWindowGrid,STP,7,8,PARSED,ClientArea,"
+var UWindowGridClient ClientArea;","
+var UWindowGridClient ClientArea;",
+2856,UWindowGrid,STP,8,10,PARSED,TopRow,"
+
+var int					TopRow;","
+
+var int					TopRow;",
+2856,UWindowGrid,STP,10,11,PARSED,RowHeight,"
+var float				RowHeight;","
+var float				RowHeight;",
+2856,UWindowGrid,STP,11,12,PARSED,VertSB,"
+var UWindowVScrollbar	VertSB;","
+var UWindowVScrollbar	VertSB;",
+2856,UWindowGrid,STP,12,13,PARSED,HorizSB,"
+var UWindowHScrollbar	HorizSB;","
+var UWindowHScrollbar	HorizSB;",
+2856,UWindowGrid,STP,13,14,PARSED,bShowHorizSB,"
+var bool				bShowHorizSB;","
+var bool				bShowHorizSB;",
+2856,UWindowGrid,STP,14,15,PARSED,bSizingColumn,"
+var bool				bSizingColumn;","
+var bool				bSizingColumn;",
+2856,UWindowGrid,STP,15,16,PARSED,bNoKeyboard,"
+var bool				bNoKeyboard;","
+var bool				bNoKeyboard;",
+2856,UWindowGrid,STP,16,18,PARSED,HelpText,"
+
+var string				HelpText;","
+
+var string				HelpText;",
+2856,UWindowGrid,STP,18,19,PARSED,DefaultHelpText,"
+var localized string	DefaultHelpText;","
+var localized string	DefaultHelpText;",localized
+2856,UWindowGrid,Kizoky,4,6,PARSED,FirstColumn,"
+
+var UWindowGridColumn FirstColumn;","
+
+var UWindowGridColumn FirstColumn;",
+2856,UWindowGrid,Kizoky,6,7,PARSED,LastColumn,"
+var UWindowGridColumn LastColumn;","
+var UWindowGridColumn LastColumn;",
+2856,UWindowGrid,Kizoky,7,8,PARSED,ClientArea,"
+var UWindowGridClient ClientArea;","
+var UWindowGridClient ClientArea;",
+2856,UWindowGrid,Kizoky,8,10,PARSED,TopRow,"
+
+var int					TopRow;","
+
+var int					TopRow;",
+2856,UWindowGrid,Kizoky,10,11,PARSED,RowHeight,"
+var float				RowHeight;","
+var float				RowHeight;",
+2856,UWindowGrid,Kizoky,11,12,PARSED,VertSB,"
+var UWindowVScrollbar	VertSB;","
+var UWindowVScrollbar	VertSB;",
+2856,UWindowGrid,Kizoky,12,13,PARSED,HorizSB,"
+var UWindowHScrollbar	HorizSB;","
+var UWindowHScrollbar	HorizSB;",
+2856,UWindowGrid,Kizoky,13,14,PARSED,bShowHorizSB,"
+var bool				bShowHorizSB;","
+var bool				bShowHorizSB;",
+2856,UWindowGrid,Kizoky,14,15,PARSED,bSizingColumn,"
+var bool				bSizingColumn;","
+var bool				bSizingColumn;",
+2856,UWindowGrid,Kizoky,15,16,PARSED,bNoKeyboard,"
+var bool				bNoKeyboard;","
+var bool				bNoKeyboard;",
+2856,UWindowGrid,Kizoky,16,18,PARSED,HelpText,"
+
+var string				HelpText;","
+
+var string				HelpText;",
+2856,UWindowGrid,Kizoky,18,19,PARSED,DefaultHelpText,"
+var localized string	DefaultHelpText;","
+var localized string	DefaultHelpText;",localized
+2857,UWindowTabControl,STP,1,3,PARSED,LeftButton,"
+
+var UWindowTabControlLeftButton		LeftButton;","
+
+var UWindowTabControlLeftButton		LeftButton;",
+2857,UWindowTabControl,STP,3,4,PARSED,RightButton,"
+var UWindowTabControlRightButton	RightButton;","
+var UWindowTabControlRightButton	RightButton;",
+2857,UWindowTabControl,STP,4,5,PARSED,TabArea,"
+var UWindowTabControlTabArea		TabArea;","
+var UWindowTabControlTabArea		TabArea;",
+2857,UWindowTabControl,STP,5,6,PARSED,SelectedTab,"
+var UWindowTabControlItem			SelectedTab;","
+var UWindowTabControlItem			SelectedTab;",
+2857,UWindowTabControl,STP,6,8,PARSED,bMultiLine,"
+
+var bool							bMultiLine;","
+
+var bool							bMultiLine;",
+2857,UWindowTabControl,STP,8,9,PARSED,bSelectNearestTabOnRemove,"
+var bool							bSelectNearestTabOnRemove;","
+var bool							bSelectNearestTabOnRemove;",
+2857,UWindowTabControl,Kizoky,1,3,PARSED,LeftButton,"
+
+var UWindowTabControlLeftButton		LeftButton;","
+
+var UWindowTabControlLeftButton		LeftButton;",
+2857,UWindowTabControl,Kizoky,3,4,PARSED,RightButton,"
+var UWindowTabControlRightButton	RightButton;","
+var UWindowTabControlRightButton	RightButton;",
+2857,UWindowTabControl,Kizoky,4,5,PARSED,TabArea,"
+var UWindowTabControlTabArea		TabArea;","
+var UWindowTabControlTabArea		TabArea;",
+2857,UWindowTabControl,Kizoky,5,6,PARSED,SelectedTab,"
+var UWindowTabControlItem			SelectedTab;","
+var UWindowTabControlItem			SelectedTab;",
+2857,UWindowTabControl,Kizoky,6,8,PARSED,bMultiLine,"
+
+var bool							bMultiLine;","
+
+var bool							bMultiLine;",
+2857,UWindowTabControl,Kizoky,8,9,PARSED,bSelectNearestTabOnRemove,"
+var bool							bSelectNearestTabOnRemove;","
+var bool							bSelectNearestTabOnRemove;",
+2858,UWindowURLTextArea,STP,1,3,PARSED,bReleased,"
+
+var bool bReleased;","
+
+var bool bReleased;",
+2858,UWindowURLTextArea,Kizoky,1,3,PARSED,bReleased,"
+
+var bool bReleased;","
+
+var bool bReleased;",
+2859,UWindowRadioButton,STP,3,5,PARSED,bSelected,"
+
+var bool					bSelected;","
+
+var bool					bSelected;",
+2859,UWindowRadioButton,STP,5,6,PARSED,Group,"
+var UWindowRadioGroup		Group;","
+var UWindowRadioGroup		Group;",
+2859,UWindowRadioButton,STP,6,7,PARSED,TC,"
+var Color TC;","
+var Color TC;",
+2859,UWindowRadioButton,Kizoky,3,5,PARSED,bSelected,"
+
+var bool					bSelected;","
+
+var bool					bSelected;",
+2859,UWindowRadioButton,Kizoky,5,6,PARSED,Group,"
+var UWindowRadioGroup		Group;","
+var UWindowRadioGroup		Group;",
+2859,UWindowRadioButton,Kizoky,6,7,PARSED,TC,"
+var Color TC;","
+var Color TC;",
+2860,UWindowListBoxItem,STP,1,3,PARSED,Caption,"
+
+var string Caption;","
+
+var string Caption;",
+2860,UWindowListBoxItem,STP,3,4,PARSED,bSelected,"
+var bool bSelected;","
+var bool bSelected;",
+2860,UWindowListBoxItem,STP,4,5,PARSED,HelpText,"
+var string HelpText;","
+var string HelpText;",
+2860,UWindowListBoxItem,Kizoky,1,3,PARSED,Caption,"
+
+var string Caption;","
+
+var string Caption;",
+2860,UWindowListBoxItem,Kizoky,3,4,PARSED,bSelected,"
+var bool bSelected;","
+var bool bSelected;",
+2860,UWindowListBoxItem,Kizoky,4,5,PARSED,HelpText,"
+var string HelpText;","
+var string HelpText;",
+2861,UWindowGridColumn,STP,4,6,PARSED,NextColumn,"
+
+var UWindowGridColumn NextColumn;","
+
+var UWindowGridColumn NextColumn;",
+2861,UWindowGridColumn,STP,6,7,PARSED,PrevColumn,"
+var UWindowGridColumn PrevColumn;","
+var UWindowGridColumn PrevColumn;",
+2861,UWindowGridColumn,STP,7,8,PARSED,bSizing,"
+var bool				bSizing;","
+var bool				bSizing;",
+2861,UWindowGridColumn,STP,8,9,PARSED,ColumnHeading,"
+var string				ColumnHeading;","
+var string				ColumnHeading;",
+2861,UWindowGridColumn,STP,9,10,PARSED,ColumnNum,"
+var int					ColumnNum;","
+var int					ColumnNum;",
+2861,UWindowGridColumn,STP,10,11,PARSED,bAllowSizing,"
+var bool				bAllowSizing;","
+var bool				bAllowSizing;",
+2861,UWindowGridColumn,STP,11,12,PARSED,HelpText,"
+var string				HelpText;","
+var string				HelpText;",
+2861,UWindowGridColumn,Kizoky,4,6,PARSED,NextColumn,"
+
+var UWindowGridColumn NextColumn;","
+
+var UWindowGridColumn NextColumn;",
+2861,UWindowGridColumn,Kizoky,6,7,PARSED,PrevColumn,"
+var UWindowGridColumn PrevColumn;","
+var UWindowGridColumn PrevColumn;",
+2861,UWindowGridColumn,Kizoky,7,8,PARSED,bSizing,"
+var bool				bSizing;","
+var bool				bSizing;",
+2861,UWindowGridColumn,Kizoky,8,9,PARSED,ColumnHeading,"
+var string				ColumnHeading;","
+var string				ColumnHeading;",
+2861,UWindowGridColumn,Kizoky,9,10,PARSED,ColumnNum,"
+var int					ColumnNum;","
+var int					ColumnNum;",
+2861,UWindowGridColumn,Kizoky,10,11,PARSED,bAllowSizing,"
+var bool				bAllowSizing;","
+var bool				bAllowSizing;",
+2861,UWindowGridColumn,Kizoky,11,12,PARSED,HelpText,"
+var string				HelpText;","
+var string				HelpText;",
+2862,UWindowBitmap,STP,1,3,PARSED,T,"
+
+var Texture T;","
+
+var Texture T;",
+2862,UWindowBitmap,STP,3,4,PARSED,R,"
+var Region	R;","
+var Region	R;",
+2862,UWindowBitmap,STP,4,5,PARSED,bStretch,"
+var bool	bStretch;","
+var bool	bStretch;",
+2862,UWindowBitmap,STP,5,6,PARSED,bCenter,"
+var bool	bCenter;","
+var bool	bCenter;",
+2862,UWindowBitmap,STP,6,8,PARSED,bFit,"
+// RWS CHANGE: Added bFit (fit texture to window without changing texture proportions)
+var bool	bFit;","
+                                                                                       
+var bool	bFit;",
+2862,UWindowBitmap,STP,8,10,PARSED,bAlpha,"
+// RWS CHANGE: Added bAlpha (enables STY_Alpha drawing mode)
+var bool	bAlpha;","
+                                                             
+var bool	bAlpha;",
+2862,UWindowBitmap,STP,10,12,PARSED,DrawColor,"
+// RWS CHANGE: 02/13/03 JMI Added DrawColor (for use with alpha)
+var Color	DrawColor;","
+                                                                 
+var Color	DrawColor;",
+2862,UWindowBitmap,Kizoky,1,3,PARSED,T,"
+
+var texture T;","
+
+var texture T;",
+2862,UWindowBitmap,Kizoky,3,5,PARSED,R,"
+
+var Region	R;","
+
+var Region	R;",
+2862,UWindowBitmap,Kizoky,5,6,PARSED,bStretch,"
+var bool	bStretch;","
+var bool	bStretch;",
+2862,UWindowBitmap,Kizoky,6,7,PARSED,bCenter,"
+var bool	bCenter;","
+var bool	bCenter;",
+2862,UWindowBitmap,Kizoky,7,9,PARSED,bFit,"
+// RWS CHANGE: Added bFit (fit texture to window without changing texture proportions)
+var bool	bFit;","
+                                                                                      
+var bool	bFit;",
+2862,UWindowBitmap,Kizoky,9,11,PARSED,bAlpha,"
+// RWS CHANGE: Added bAlpha (enables STY_Alpha drawing mode)
+var bool	bAlpha;","
+                                                            
+var bool	bAlpha;",
+2862,UWindowBitmap,Kizoky,11,13,PARSED,DrawColor,"
+// RWS CHANGE: 02/13/03 JMI Added DrawColor (for use with alpha)
+var color	DrawColor;","
+                                                                
+var color	DrawColor;",
+2862,UWindowBitmap,Kizoky,13,15,PARSED,bModernNoStretch,"
+// JWB: Don't want to mess up the current method so new boolean
+var bool    bModernNoStretch;","
+                                                               
+var bool    bModernNoStretch;",
+2862,UWindowBitmap,Kizoky,15,16,PARSED,TileTex,"
+var texture TileTex;","
+var texture TileTex;",
+2863,UWindowClientWindow,STP,9,10,PARSED,ClientBg,"	// used to hide standard border graphics
+var Texture	ClientBg;","	                                         
+var Texture	ClientBg;",
+2863,UWindowClientWindow,STP,10,11,PARSED,bClientStretchBg,"			// background texture (or None)
+var bool	bClientStretchBg;","			                                
+var bool	bClientStretchBg;",
+2863,UWindowClientWindow,STP,11,12,PARSED,ClientAlpha,"	// whether to strech background to fill client area
+var int		ClientAlpha;","	                                                    
+var int		ClientAlpha;",
+2863,UWindowClientWindow,Kizoky,9,10,PARSED,ClientBg,"	// used to hide standard border graphics
+var Texture	ClientBg;","	                                        
+var Texture	ClientBg;",
+2863,UWindowClientWindow,Kizoky,10,11,PARSED,bClientStretchBg,"			// background texture (or None)
+var bool	bClientStretchBg;","			                               
+var bool	bClientStretchBg;",
+2863,UWindowClientWindow,Kizoky,11,12,PARSED,ClientAlpha,"	// whether to strech background to fill client area
+var int		ClientAlpha;","	                                                   
+var int		ClientAlpha;",
+2864,UWindowDialogClientWindow,STP,1,5,PARSED,DesiredWidth,"
+
+
+// Used for scrolling
+var float DesiredWidth;","
+
+
+                      
+var float DesiredWidth;",
+2864,UWindowDialogClientWindow,STP,5,6,PARSED,DesiredHeight,"
+var float DesiredHeight;","
+var float DesiredHeight;",
+2864,UWindowDialogClientWindow,STP,6,8,PARSED,TabLast,"
+
+var UWindowDialogControl	TabLast;","
+
+var UWindowDialogControl	TabLast;",
+2864,UWindowDialogClientWindow,Kizoky,1,5,PARSED,DesiredWidth,"
+
+
+// Used for scrolling
+var float DesiredWidth;","
+
+
+                     
+var float DesiredWidth;",
+2864,UWindowDialogClientWindow,Kizoky,5,6,PARSED,DesiredHeight,"
+var float DesiredHeight;","
+var float DesiredHeight;",
+2864,UWindowDialogClientWindow,Kizoky,6,8,PARSED,TabLast,"
+
+var UWindowDialogControl	TabLast;","
+
+var UWindowDialogControl	TabLast;",
+2865,UWindowPageWindow,STP,1,3,PARSED,OwnerTab,"
+
+var UWindowPageControlPage OwnerTab;","
+
+var UWindowPageControlPage OwnerTab;",
+2865,UWindowPageWindow,Kizoky,1,3,PARSED,OwnerTab,"
+
+var UWindowPageControlPage OwnerTab;","
+
+var UWindowPageControlPage OwnerTab;",
+2866,UWindowHotkeyWindowList,STP,1,4,PARSED,Window,"
+
+
+var UWindowWindow		Window;","
+
+
+var UWindowWindow		Window;",
+2866,UWindowHotkeyWindowList,Kizoky,1,4,PARSED,Window,"
+
+
+var UWindowWindow		Window;","
+
+
+var UWindowWindow		Window;",
+2867,UWindowListBox,STP,4,6,PARSED,ItemHeight,"
+
+var float				ItemHeight;","
+
+var float				ItemHeight;",
+2867,UWindowListBox,STP,6,7,PARSED,VertSB,"
+var UWindowVScrollbar	VertSB;","
+var UWindowVScrollbar	VertSB;",
+2867,UWindowListBox,STP,7,8,PARSED,SelectedItem,"
+var UWindowListBoxItem	SelectedItem;","
+var UWindowListBoxItem	SelectedItem;",
+2867,UWindowListBox,STP,8,10,PARSED,bCanDrag,"
+
+var bool				bCanDrag;","
+
+var bool				bCanDrag;",
+2867,UWindowListBox,STP,10,11,PARSED,bCanDragExternal,"
+var bool				bCanDragExternal;","
+var bool				bCanDragExternal;",
+2867,UWindowListBox,STP,11,12,PARSED,DefaultHelpText,"
+var string				DefaultHelpText;","
+var string				DefaultHelpText;",
+2867,UWindowListBox,STP,12,13,PARSED,bDragging,"
+var bool				bDragging;","
+var bool				bDragging;",
+2867,UWindowListBox,STP,13,14,PARSED,DragY,"
+var float				DragY;","
+var float				DragY;",
+2867,UWindowListBox,STP,14,15,PARSED,DoubleClickList,"
+var UWindowListBox		DoubleClickList;","
+var UWindowListBox		DoubleClickList;",
+2867,UWindowListBox,STP,15,17,PARSED,bHotTrack,"	// list to send items to on double-click
+
+var bool				bHotTrack;","	                                         
+
+var bool				bHotTrack;",
+2867,UWindowListBox,Kizoky,4,6,PARSED,ItemHeight,"
+
+var float				ItemHeight;","
+
+var float				ItemHeight;",
+2867,UWindowListBox,Kizoky,6,7,PARSED,VertSB,"
+var UWindowVScrollbar	VertSB;","
+var UWindowVScrollbar	VertSB;",
+2867,UWindowListBox,Kizoky,7,8,PARSED,SelectedItem,"
+var UWindowListBoxItem	SelectedItem;","
+var UWindowListBoxItem	SelectedItem;",
+2867,UWindowListBox,Kizoky,8,10,PARSED,bCanDrag,"
+
+var bool				bCanDrag;","
+
+var bool				bCanDrag;",
+2867,UWindowListBox,Kizoky,10,11,PARSED,bCanDragExternal,"
+var bool				bCanDragExternal;","
+var bool				bCanDragExternal;",
+2867,UWindowListBox,Kizoky,11,12,PARSED,DefaultHelpText,"
+var string				DefaultHelpText;","
+var string				DefaultHelpText;",
+2867,UWindowListBox,Kizoky,12,13,PARSED,bDragging,"
+var bool				bDragging;","
+var bool				bDragging;",
+2867,UWindowListBox,Kizoky,13,14,PARSED,DragY,"
+var float				DragY;","
+var float				DragY;",
+2867,UWindowListBox,Kizoky,14,15,PARSED,DoubleClickList,"
+var UWindowListBox		DoubleClickList;","
+var UWindowListBox		DoubleClickList;",
+2867,UWindowListBox,Kizoky,15,17,PARSED,bHotTrack,"	// list to send items to on double-click
+
+var bool				bHotTrack;","	                                        
+
+var bool				bHotTrack;",

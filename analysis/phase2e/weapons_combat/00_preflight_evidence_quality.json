@@ -1,0 +1,30 @@
+{
+  "schema": "phase2e-2 evidence-quality preflight",
+  "checks": [
+    [
+      "Evidence-count reconciliation",
+      "`has_body=18827`, `placeholder=33`, `unresolved=105` (total 18965)"
+    ],
+    [
+      "Phase 2E-1 idempotency",
+      "five artifacts re-hashed; all match the recorded MD5 values"
+    ],
+    [
+      "State-scoped resolver order",
+      "`<State>__<Function>.uc`, then `<Function>.uc`, then `_N` variants"
+    ],
+    [
+      "Empty-body scan",
+      "18965 files scanned; 0 truly empty; 232 without a declaration/brace match"
+    ],
+    [
+      "Prior-phase no-body cases",
+      "nine NPC/AI records have no decompiled body and were confirmed as legitimate absences, not resolver failures"
+    ],
+    [
+      "Declaration-header contamination",
+      "`LambController.PerformInterestAction` has 1 parenthesised token and no real call; a naive scanner would count the declaration header once. Two same-named records exist (plus `OnePassMove.`); the same-class-only restriction applies to diagram generation, not the full-body scanner"
+    ]
+  ],
+  "conclusion": "All six checks pass. Body coverage is complete for every catalogued function, the prior phase is unmodified, and the only token-level contamination found is a declaration header that is excluded from call counts. No check required a change to Phase 2E-1 output."
+}

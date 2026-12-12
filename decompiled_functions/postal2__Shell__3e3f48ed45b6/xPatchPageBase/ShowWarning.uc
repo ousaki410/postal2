@@ -1,0 +1,19 @@
+Package Version:118/2
+Build:Unknown
+Branch:UELib.Branch.DefaultEngineBranch
+Package Flags:0x1:AllowDownload;0x4:ServerSideOnly;
+Names Count:3769 Names Offset:64 Exports Count:5641 Exports Offset:1367140 Imports Count:953 Imports Offset:1358603
+GUID:BF2D848840C2048D4C696786C6E5E1C8
+Generations Count:1
+Performing command: 'obj decompile Shell.xPatchPageBase.ShowWarning'
+function ShowWarning()
+{
+	local string strTitle;
+
+	// End:0x27
+	if(__NFUN_114__(WarningBox, none))
+	{
+		WarningBox = MessageBox(strTitle, strMsg, 2, 3, 3);
+	}
+	return;
+}

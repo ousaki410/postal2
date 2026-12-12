@@ -1,0 +1,8 @@
+actor_prebeginplay_guard_trace.csv
+file_path,line,offset,function,expression,receiver_check,receiver_type,overall_status,evidence_grade,resolution_status
+postal2/Engine/892b95e71d76/Actor/PreBeginPlay.uc,13,0x52,Actor.PreBeginPlay,Level.Game.BaseMutator.CheckRelevance(self),?triggered,None,???,V5100_DIRECT,UNRESOLVED_CONTEXT
+postal2/Engine/892b95e71d76/Actor/PreBeginPlay.uc,13,0x51,Actor.PreBeginPlay,void destructor check,?condition,value guard?,SHALLOW_NULL_SEMANTICS,V5100_DIRECT,SHORT_CIRCUIT_AMBIGUITY
+postal2/Engine/892b95e71d76/GameInfo/PreBeginPlay.uc,13,0x13,GameInfo.PreBeginPlay,GameReplicationInfo = __NFUN_278__(GameReplicationInfoClass),?spawn actor,GRITIME actor,GRITIME inherits Actor,V5100_DIRECT,GRI inherits Actor
+postal2/Engine/892b95e71d76/Controller/PostBeginPlay.uc,15,0x5E,Controller.PostBeginPlay,PlayerReplicationInfo = __NFUN_278__(PlayerReplicationInfoClass),PRI type,PRI object,PRI inherited Actor,V5100_CORROBORATED,PRI safe timing
+postal2/Engine/892b95e71d76/GameInfo/RestartPlayer.uc,37,0x133,GameInfo.RestartPlayer,BaseMutator.PlayerChangedClass(aPlayer),BaseMutator check,BaseMutator object,BasMutator not none,V5100_DIRECT,MUTATOR_READY
+postal2/Engine/892b95e71d76/GameInfo/AddMutator.uc,38,0x9A,AddMutator,mut = __NFUN_278__(mutClass),mutator check,Mutator object,Mutator inherits Actor,V5100_DIRECT,MUTATOR_INHERITS_ACTOR

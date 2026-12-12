@@ -1,0 +1,12 @@
+item_id,item,description,principal_classes,source_phase,research_status,limitation
+INV-0001,Inventory Class Hierarchy,Inventory class hierarchy,"Postal2Game.Inventory, P2AmmoInv",Phase 2G,UNRESOLVED,570 inventory classes
+INV-0002,Pickup,Pickup mechanics,"Pickup.SpawnCopy, Pickup.Touch",Phase 2G,PARTIAL,Pickup lifecycle stages
+INV-0003,Consumption,Consumption mechanics,"RadarInv.Activate, WeaponPickup",Phase 2G,UNRESOLVED,No Use/consumption on WeaponPickup
+INV-0004,Transfer,Inventory transfer,OwnedPickup.TransferOwnershipBack,Phase 2E,PARTIAL,Receiver unresolved on virtual calls
+INV-0005,Default Inventory,Default inventory,AddDefaultInventory,Integration A,CONFIRMED,After possession
+INV-0006,Weapon Association,Weapon association,Weapon.AmmoType → P2AmmoInv,Phase 2G,PARTIAL,AmmoType reference confirmed
+INV-0007,Money State,Money state,P2AmmoInv bShowAmmoOnHud (no currency equivalent),Phase 2G,UNRESOLVED,Money HUD display unresolved
+INV-0008,Pricing,Pricing,16 price-table records,Phase 2G,UNRESOLVED,Price tables uninspected
+INV-0009,Store Operations,Store operations,11 store records,Phase 2G,UNRESOLVED,Store mechanics unproven
+INV-0010,ATM/Theft,ATM/theft mechanisms,12 ATM/theft records,Phase 2G,UNRESOLVED,ATM is generic trigger with breakable marker
+INV-0011,Cross-Boundary Retention,Cross-boundary retention,"Save/load, day transition, level travel",Phase 2G,UNRESOLVED,Not proven for any boundary

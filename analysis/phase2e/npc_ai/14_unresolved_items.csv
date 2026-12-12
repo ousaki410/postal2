@@ -1,0 +1,192 @@
+item_type,subject,location,status,detail,confidence
+function,Controller.FinishRotation,Engine.Controller.FinishRotation,placeholder,no decompilable body (native-only or operator overload),UNKNOWN
+function,Controller.ClearPaths,Engine.Controller.ClearPaths,placeholder,no decompilable body (native-only or operator overload),UNKNOWN
+function,Controller.WaitForLanding,Engine.Controller.WaitForLanding,placeholder,no decompilable body (native-only or operator overload),UNKNOWN
+function,Controller.AddController,Engine.Controller.AddController,placeholder,no decompilable body (native-only or operator overload),UNKNOWN
+function,Controller.RemoveController,Engine.Controller.RemoveController,placeholder,no decompilable body (native-only or operator overload),UNKNOWN
+function,Controller.StopWaiting,Engine.Controller.StopWaiting,placeholder,no decompilable body (native-only or operator overload),UNKNOWN
+function,Controller.EndClimbLadder,Engine.Controller.EndClimbLadder,placeholder,no decompilable body (native-only or operator overload),UNKNOWN
+function,PlayerController.ResetKeyboard,Engine.PlayerController.ResetKeyboard,placeholder,no decompilable body (native-only or operator overload),UNKNOWN
+function,AIController.WaitToSeeEnemy,Engine.AIController.WaitToSeeEnemy,placeholder,no decompilable body (native-only or operator overload),UNKNOWN
+class_reference,(name_conflict)_PLGame.MountedWeaponPawnController,(name_conflict)_PLGame.MountedWeaponPawnController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,(name_conflict)_PLGame.PLPostalDude,(name_conflict)_PLGame.PLPostalDude,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,(name_conflict)_PLGame.PLDudePlayer,(name_conflict)_PLGame.PLDudePlayer,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,(name_conflict)_PLGame.SurvivalistMinigunnerController,(name_conflict)_PLGame.SurvivalistMinigunnerController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,(name_conflict)_PLGame.BanditLeaderController,(name_conflict)_PLGame.BanditLeaderController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLBase.PLPlayer,PLBase.PLPlayer,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLBase.PLDude,PLBase.PLDude,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLGame.MountedWeaponPawnController,PLGame.MountedWeaponPawnController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLGame.PLDudePlayer,PLGame.PLDudePlayer,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLGame.TWPDudePlayer,PLGame.TWPDudePlayer,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLGame.PLPostalDude,PLGame.PLPostalDude,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLGame.TWPPostalDude,PLGame.TWPPostalDude,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLGame.SurvivalistMinigunnerController,PLGame.SurvivalistMinigunnerController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLGame.BanditLeaderController,PLGame.BanditLeaderController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLBossPawn,PLPawns.PLBossPawn,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.MonsterBitch,PLPawns.MonsterBitch,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.MonsterBitchController,PLPawns.MonsterBitchController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.SlimBitchController,PLPawns.SlimBitchController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PartnerPawn,PLPawns.PartnerPawn,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.ZackWardController,PLPawns.ZackWardController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.VendACurePawn,PLPawns.VendACurePawn,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.CashierDialogController,PLPawns.CashierDialogController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.VendACureController,PLPawns.VendACureController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.LabMonkeyController,PLPawns.LabMonkeyController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.ObeseBitchController,PLPawns.ObeseBitchController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PartnerController,PLPawns.PartnerController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.CashierDialogPawn,PLPawns.CashierDialogPawn,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLCowPawn,PLPawns.PLCowPawn,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.LabMonkey,PLPawns.LabMonkey,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.ZackWard,PLPawns.ZackWard,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.ObeseBitch,PLPawns.ObeseBitch,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.SlimBitch,PLPawns.SlimBitch,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.VariablePriceCashierController,PLPawns.VariablePriceCashierController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.WipeHouseCashierController,PLPawns.WipeHouseCashierController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.ReverseCashierController,PLPawns.ReverseCashierController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRWSStaff,PLPawns.PLRWSStaff,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.RaptorController,PLPawns.RaptorController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLZombie,PLPawns.PLZombie,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.YeelandController,PLPawns.YeelandController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.WaitingRoomCashierController,PLPawns.WaitingRoomCashierController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLBystanders,PLPawns.PLBystanders,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.CCCPController,PLPawns.CCCPController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.SurvivalistController,PLPawns.SurvivalistController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLMadCowController,PLPawns.PLMadCowController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.ThatFuckingBookcase,PLPawns.ThatFuckingBookcase,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLMountedWeaponPawn,PLPawns.PLMountedWeaponPawn,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.BanditLeader,PLPawns.BanditLeader,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.LawmenBase,PLPawns.LawmenBase,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLFanatics,PLPawns.PLFanatics,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLKumquat,PLPawns.PLKumquat,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.Colemen,PLPawns.Colemen,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRWSFollower,PLPawns.PLRWSFollower,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLPostalBabe,PLPawns.PLPostalBabe,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLZombieController,PLPawns.PLZombieController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.RaptorPawn,PLPawns.RaptorPawn,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLGary,PLPawns.PLGary,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLMadCowPawn,PLPawns.PLMadCowPawn,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLSuperChampController,PLPawns.PLSuperChampController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLGimpController,PLPawns.PLGimpController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLMikeJ,PLPawns.PLMikeJ,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLHabibController,PLPawns.PLHabibController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLCowController,PLPawns.PLCowController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.BigMcWillis,PLPawns.BigMcWillis,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PoliceCashierController,PLPawns.PoliceCashierController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLUncleDaveController,PLPawns.PLUncleDaveController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.FarciiController,PLPawns.FarciiController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PartnerPawn_Pisstrap,PLPawns.PartnerPawn_Pisstrap,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRWSVince,PLPawns.PLRWSVince,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLSuperChamp,PLPawns.PLSuperChamp,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.TestingProtestors,PLPawns.TestingProtestors,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.ColeMen_Stilts,PLPawns.ColeMen_Stilts,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLUncleDaveHelper,PLPawns.PLUncleDaveHelper,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLCowBossController,PLPawns.PLCowBossController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.BigMcWillisController,PLPawns.BigMcWillisController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.ChemicalCashierController,PLPawns.ChemicalCashierController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.CockCashierController,PLPawns.CockCashierController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.Survivalist,PLPawns.Survivalist,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.WipeHouseSecurity,PLPawns.WipeHouseSecurity,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PUGamesEmployee,PLPawns.PUGamesEmployee,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLKrotchy,PLPawns.PLKrotchy,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.DEET,PLPawns.DEET,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.CockButchers,PLPawns.CockButchers,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.CockCashierPawn,PLPawns.CockCashierPawn,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.SurvivalistMinigunner,PLPawns.SurvivalistMinigunner,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLZombieVince,PLPawns.PLZombieVince,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.ZackWardLiebermode,PLPawns.ZackWardLiebermode,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.ZackDude,PLPawns.ZackDude,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.Yeeland,PLPawns.Yeeland,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.WipeHouseCashier,PLPawns.WipeHouseCashier,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.TestingProtestor_F_NoRand,PLPawns.TestingProtestor_F_NoRand,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PUGamesBoss,PLPawns.PUGamesBoss,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLZombieBabe,PLPawns.PLZombieBabe,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLUncleDave,PLPawns.PLUncleDave,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRWSVinceApocalypse,PLPawns.PLRWSVinceApocalypse,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRWSSim,PLPawns.PLRWSSim,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRWSRikki,PLPawns.PLRWSRikki,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRWSRickF,PLPawns.PLRWSRickF,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRWSMikeJ,PLPawns.PLRWSMikeJ,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRWSMick,PLPawns.PLRWSMick,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRWSKurt,PLPawns.PLRWSKurt,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRWSJon,PLPawns.PLRWSJon,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRWSBob,PLPawns.PLRWSBob,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLRednecks,PLPawns.PLRednecks,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLOsama,PLPawns.PLOsama,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLHabib,PLPawns.PLHabib,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLGimp,PLPawns.PLGimp,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLCowBossPawn,PLPawns.PLCowBossPawn,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLBystanders_RainyFoliage,PLPawns.PLBystanders_RainyFoliage,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLBystanders_NuclearWinter,PLPawns.PLBystanders_NuclearWinter,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLBystanders_AshenSkies,PLPawns.PLBystanders_AshenSkies,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PLBystanders_AridDesert,PLPawns.PLBystanders_AridDesert,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PartnerPawn_UncleDave,PLPawns.PartnerPawn_UncleDave,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PartnerPawn_RWSSim,PLPawns.PartnerPawn_RWSSim,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PartnerPawn_RWSRikki,PLPawns.PartnerPawn_RWSRikki,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PartnerPawn_RWSRickF,PLPawns.PartnerPawn_RWSRickF,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PartnerPawn_RWSMikeJ,PLPawns.PartnerPawn_RWSMikeJ,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PartnerPawn_RWSMick,PLPawns.PartnerPawn_RWSMick,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PartnerPawn_RWSKurt,PLPawns.PartnerPawn_RWSKurt,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PartnerPawn_RWSJon,PLPawns.PartnerPawn_RWSJon,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.PartnerPawn_RWSBob,PLPawns.PartnerPawn_RWSBob,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.Milo,PLPawns.Milo,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.MikeJMortarController,PLPawns.MikeJMortarController,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.Lunatics,PLPawns.Lunatics,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.LawmenWaistcoat,PLPawns.LawmenWaistcoat,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.LawmenJacket,PLPawns.LawmenJacket,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.JunkVendors,PLPawns.JunkVendors,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.Gary_Stilts,PLPawns.Gary_Stilts,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.FunlandGuard,PLPawns.FunlandGuard,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.Farmer,PLPawns.Farmer,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.Farcii,PLPawns.Farcii,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.CoreyDude,PLPawns.CoreyDude,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,PLPawns.Bandits,PLPawns.Bandits,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+class_reference,Engine.Vehicle,Engine.Vehicle,no_ref_source,no matching .uc in v1407-stp or v1407-kizoky,UNKNOWN
+state_reference,BystanderController.TakeALeak,state_id=661,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PoliceController.TakeALeak,state_id=665,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,BystanderController.PerformIdle,state_id=743,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,BystanderController.WalkToTarget,state_id=744,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,BystanderController.StasisState,state_id=799,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,BystanderController.PerformCellIdle,state_id=838,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,BystanderController.RespondToFuckYou,state_id=1060,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,BystanderController.SliderStasis,state_id=1174,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,BystanderController.SneezingWalking,state_id=1181,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,MarcherController.InitFall,state_id=1190,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PoliceController.WalkToTarget,state_id=1739,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PoliceController.PerformIdle,state_id=1741,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,MilitaryController.RestAfterSledgeHit,state_id=1757,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,AWZombieController.InitFall,state_id=2083,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,AWPerson.Living,state_id=2192,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PlayerController.PlayerStartSwimming,state_id=2391,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PlayerController.PlayerWaiting,state_id=2424,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,xMpPlayer.PlayerWaiting,state_id=3277,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,P2Player.PlayerFlying,state_id=3621,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.SmokeHere,state_id=3664,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.DealWithPhoto,state_id=3671,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.FleeForever,state_id=3696,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.RestAfterFlashbangHit,state_id=3701,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.BlockMelee,state_id=3710,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.KnockedOutState,state_id=3716,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.RestFromFlashbang,state_id=3720,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.PrepKnockOut,state_id=3721,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.LoopCustomAnim,state_id=3726,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.PlayGuitar,state_id=3727,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.RestAfterFlashbangHit_Out,state_id=3732,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.RestAfterFlashbangHit_Loop,state_id=3733,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,LambController.InitFall,state_id=3741,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.GetUpFromKnockOut,state_id=3754,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,AnimalController.InitFall,state_id=3766,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.InitFall,state_id=3773,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.SneezeInQ,state_id=3780,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.RestAfterBatonHit,state_id=3790,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.RestAfterNutShot,state_id=3791,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.PlayGuitarInterest,state_id=3795,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.TakeALeak,state_id=3796,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.PlayCustomInterest,state_id=3797,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.RunningBlind,state_id=3812,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.ImBlind,state_id=3822,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.WalkToTargetNoInterest,state_id=3826,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.AwfulKaraoke,state_id=3827,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.LaughKaraoke,state_id=3828,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.InsultKaraoke,state_id=3829,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.PanicKaraoke,state_id=3830,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED
+state_reference,PersonController.PanicKaraokeScream,state_id=3831,ref_mismatch,state in v5100 but not declared in v1407 reference source,CORROBORATED

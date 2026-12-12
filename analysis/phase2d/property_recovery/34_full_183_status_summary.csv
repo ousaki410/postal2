@@ -1,0 +1,9 @@
+overall_status,definition,target_count,percentage,has_stp_file,has_kizoky_file
+BOTH_SOURCES_NO_DIRECT_VAR,Both source files exist and parsed completely; neither declares a direct class-level var.,113,61.7,113,113
+KIZOKY_ONLY_NO_DIRECT_VAR_STP_UNAVAILABLE,"Kizoky source exists, parsed completely, no direct declarations; NO STP counterpart exists. This does NOT assert anything about STP declarations.",62,33.9,0,62
+HAS_DIRECT_VAR_IN_BOTH,Both sources have direct declarations (identical or differing).,5,2.7,5,5
+HAS_DIRECT_VAR_IN_KIZOKY_ONLY,Kizoky has >=1 direct declaration; STP has none.,3,1.6,2,3
+HAS_DIRECT_VAR_IN_STP_ONLY,STP has >=1 direct declaration; Kizoky has none.,0,0.0,0,0
+SOURCE_PARSE_INCOMPLETE,At least one available source had unparsed/uncertain statements that could change the result.,0,0.0,0,0
+SOURCE_READ_FAILED,A source file could not be read.,0,0.0,0,0
+TOTAL,All 183 original comparison identities,183,100.0,120,183

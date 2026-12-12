@@ -1,0 +1,25 @@
+claim_id,claim,evidence,artifact,confidence
+E01,World inventory class set is finite and enumerable,"481 structural classes across 21 packages, discovered by walking resolved parent edges from 8 structural roots; 76 are cosmetic attachments",01_inventory_class_inventory.csv,CONFIRMED
+E02,Inventory is a singly-linked list owned by the pawn,"Pawn.Inventory -> item.Inventory -> ...; AddInventory walks the list, appends at the tail, and caps iteration at 5000",decompiled_functions/Engine/Pawn/AddInventory.uc,CONFIRMED
+E03,"Duplicates are rejected by object identity, not by class",AddInventory returns false only when the same object is already in the list,Pawn.AddInventory.uc,CONFIRMED
+E04,P2Pawn overrides duplicate handling for ammo,a new Ammunition whose class already exists is destroyed and not added,decompiled_functions/Postal2Game/P2Pawn/AddInventory.uc,CONFIRMED
+E05,Stacking exists only for powerups and money,P2PowerupInv.HandlePickupQuery merges same-class pickups via AddAmount; weapons and ammo do not merge,P2PowerupInv.HandlePickupQuery.uc,CONFIRMED
+E06,Quantity is a float Amount with an int MaxAmount cap,AddAmount adds then clamps to MaxAmount; SetAmount clamps when MaxAmount > 0,P2PowerupInv.AddAmount.uc / SetAmount.uc,CONFIRMED
+E07,Consumption decrements then destroys at zero,ReduceAmount subtracts and calls UsedUp when the result is below zero; food calls ReduceAmount(1),P2PowerupInv.ReduceAmount.uc,CONFIRMED
+E08,"Money is an inventory item, not a pawn field",MoneyInv < OwnedInv < P2PowerupInv < Powerups < Inventory; balance is the inherited travel float Amount,06_money_model.csv,CONFIRMED
+E09,"Prices are serialised per-item defaults, not a code table",16 prices read directly from the shipped v5100 Inventory.u via obj get; GetTotalCostOfYourProducts computes Amount*Price,07_price_table.csv,CONFIRMED
+E10,"Payment is a cashier state machine, not a function call chain","AcceptItem computes cost, checks funds, sets AmountTaken and enters TakePaymentFromDude; the caller then calls ReduceAmount",08_store_transactions.csv,CONFIRMED
+E11,ATMTrigger contains no money logic,both Touch and TakeDamage bodies were searched for money movement and contain none; withdrawal/deposit is UNSUPPORTED,09_atm_theft.csv,CONFIRMED
+E12,RobbedInv is a travel-persistent stolen-item record,"RobbedInv extends TravelInv and stores (class, amount) pairs for weapons and powerups",09_atm_theft.csv,CONFIRMED
+E13,Game state is itself an Inventory subclass,"GameState < FPSGameState < Inventory, which is why state travels with the player",01_inventory_class_inventory.csv,CONFIRMED
+E14,SetDay is a cheat entry point that can wipe inventory,"it returns unless DebugEnabled, and on a backward day it deletes every item from the pawn",10_travel_save_integration.csv,CONFIRMED
+E15,Day boundaries transfer inventory by class name,DayBase.TakeInventoryFromPlayer and AddInStartingInventory work from InvClassName lists with a NeededAmount,DayBase/TakeInventoryFromPlayer.uc,CONFIRMED
+E16,Ownership survives travel by tag re-resolution,OwnedInv.TravelPostAccept re-finds LegalOwner via LegalOwnerTag,OwnedInv/TravelPostAccept.uc,CONFIRMED
+E17,InventoryAttachment is cosmetic,its only function sets mesh and draw scale; it is excluded from gameplay counts,ref/.../InventoryAttachment.uc,CONFIRMED
+E18,Weapons do not consolidate on pickup,the merge branch in HandlePickupQuery is not reached for weapon classes,P2PowerupInv.HandlePickupQuery.uc,CORROBORATED
+E19,Money is transferred between pawns only through an interest actor,both Activate and CheckToPayInterest go through PersonController.AcceptItem,06_money_model.csv,CORROBORATED
+E20,NPCs share the player item classes,one Inventory root; no NPC-only item hierarchy exists,11_npc_inventory.csv,CONFIRMED
+E21,Death does not demonstrably drop inventory,no drop call was found in the analysed Died bodies; recorded as UNKNOWN rather than asserted,10_travel_save_integration.csv,UNKNOWN
+E22,Money HUD display is not established,no money-specific HUD field was found in this evidence set,06_money_model.csv,UNKNOWN
+E23,ATM withdrawal/deposit does not exist in the analysed code,"no implementation was located; recorded as UNSUPPORTED, not as impossible",09_atm_theft.csv,UNKNOWN
+E24,Save/load handling of inventory is not directly evidenced,no dedicated handler was located; persistence is inferred from `var travel` declarations,10_travel_save_integration.csv,INFERRED

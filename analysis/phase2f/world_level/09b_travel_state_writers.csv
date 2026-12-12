@@ -1,0 +1,13 @@
+class_name,package,function,travel_inventory_class,source_path,line_start,line_end
+GameState,Postal2Game,PostLevelChange,DoorTravelInv,decompiled_functions/Postal2Game/GameState/PostLevelChange.uc,9,382
+GameState,Postal2Game,PostLevelChange,PawnTravelInv,decompiled_functions/Postal2Game/GameState/PostLevelChange.uc,9,382
+GameState,Postal2Game,PostLevelChange,TriggerTravelInv,decompiled_functions/Postal2Game/GameState/PostLevelChange.uc,9,382
+GameState,Postal2Game,PostLevelChange,WindowTravelInv,decompiled_functions/Postal2Game/GameState/PostLevelChange.uc,9,382
+GameState,Postal2Game,PreLevelChange,DoorTravelInv,decompiled_functions/Postal2Game/GameState/PreLevelChange.uc,9,331
+GameState,Postal2Game,PreLevelChange,PawnTravelInv,decompiled_functions/Postal2Game/GameState/PreLevelChange.uc,9,331
+GameState,Postal2Game,PreLevelChange,TriggerTravelInv,decompiled_functions/Postal2Game/GameState/PreLevelChange.uc,9,331
+GameState,Postal2Game,PreLevelChange,WindowTravelInv,decompiled_functions/Postal2Game/GameState/PreLevelChange.uc,9,331
+GameState,Postal2Game,RestoreAllTeleportedPawns,TeleportedPawns,decompiled_functions/Postal2Game/GameState/RestoreAllTeleportedPawns.uc,9,77
+GameState,Postal2Game,SavePawnForTeleport,TeleportedPawns,decompiled_functions/Postal2Game/GameState/SavePawnForTeleport.uc,9,22
+P2GameInfoSingle,Postal2Game,ConvertToNewGameState,TeleportedPawns,decompiled_functions/Postal2Game/P2GameInfoSingle/ConvertToNewGameState.uc,9,220
+P2GameInfoSingle,Postal2Game,PostTravel,TeleportedPawns,decompiled_functions/Postal2Game/P2GameInfoSingle/PostTravel.uc,9,269

@@ -1,0 +1,49 @@
+check_id,check_description,method,result,evidence,reason_or_skip_condition
+V01,Binary identity: SHA-256 matches reported value,sha256sum game/POSTAL 2/System/postal2-bin,PASS,324c3916be1a7f315b830b9c88cac65ef7a326de7012d4b8586f58f17294bb29,n/a
+V02,Binary identity: BuildID matches reported value,readelf -n | grep Build ID,PASS,ec7371ec7e7f2612669d1d1df3afcf4c3e9fa870,n/a
+V03,Binary identity: file size matches reported value,stat -c %s,PASS,54057265 bytes,n/a
+V04,Binary identity: ELF 32-bit i386,not stripped,file/readelf,PASS,ELF 32-bit LSB executable, Intel 80386, not stripped,n/a
+V05,Database hash unchanged before/after,sha256sum database/postal2_reverse.sqlite3,PASS,a2180db58a2725acff3f73e60c90df1f9506fd822764adc5be579985bda55bb3,n/a
+V06,Prior study gameinfo_postinit_lifecycle byte-identical,combined sha256 of directory files,PASS,ec628e1965e66051b6f289c3a125e088e8f166a371649cbdd90ef1fafd6a695f,n/a
+V07,Prior study gameinfo_runtime_resolution_boundary byte-identical,combined sha256 of directory files,PASS,add7f0972ff99f0e76db11d620bcadc293e8f3242a2af87a67fb97c4f19f2182,n/a
+V08,Prior study gameinfo_registry_dlc_reconciliation byte-identical,combined sha256 of directory files,PASS,3d8e77e3084d2c35e5c80c2d375cfae52aaa959d3b771a68f2ea85d63a417f2a,n/a
+V09,ULevel::SpawnActor symbol at 0x81f20a0,nm -S -C,PASS,081f20a0 T ULevel::SpawnActor 00000b79,n/a
+V10,ULevel vtable primary 0x8482928; slot +0xb4 = 0x81f20a0,objdump -s vtable rodata,PASS,vtable 0x8482928; [0x8482928+8+0xb4]=0x81f20a0 (object vptr=symbol+8),n/a
+V11,Level.Game field at ALevelInfo +0x410,gdb ptype ALevelInfo + objdump mov [ebx+0x410],eax,PASS,0x81dd156 mov [ebx+0x410],eax;n/a
+V12,DefaultGameType FString at ALevelInfo +0x404; Count at +0x408,gdb ptype ALevelInfo; declaration Engine.u line 43460,PASS,var() string DefaultGameType; +0x404; +0x408 is Count member,n/a
+V13,+0x408 NOT a separate GameCount property,no independent GameCount declaration/write found,PASS,+0x408 is FString.Count member of DefaultGameType,n/a
+V14,SpawnActor dispatches PreBeginPlay,objdump 0x81f2632 ProcessEvent(PreBeginPlay); FName 0x86372fc,PASS,call at 0x81f2632; FName string 0x8473204,n/a
+V15,SpawnActor dispatches BeginPlay,objdump 0x81f2673 ProcessEvent(BeginPlay); FName 0x8637300,PASS,call at 0x81f2673; FName string 0x847320a,n/a
+V16,SpawnActor dispatches PostBeginPlay,objdump 0x81f27ad ProcessEvent(PostBeginPlay); FName 0x86372f8; native stub 0x81eb140,PASS,calls at 0x81f27ad and 0x81f27ee;n/a
+V17,SpawnActor dispatches SetInitialState,objdump 0x81f27f9 ProcessEvent(SetInitialState); FName 0x86372d8,PASS,call at 0x81f27f9; sets bScriptInitialized,n/a
+V18,GameInfo lifecycle precedes Level.Game assignment,control-flow 0x81f2xxx before 0x81dd156,PASS,SpawnActor lifecycle (0x81f261f-0x81f27f9) precedes mov [ebx+0x410] at 0x81dd156,n/a
+V19,Level.Game assignment precedes eventInitGame,control-flow 0x81dd156 before 0x81db8aa,PASS,0x81dd156 then 0x81db8aa in same path;n/a
+V20,eventInitGame precedes script InitGame,eventInitGame dispatch at 0x81db8aa,PASS,0x81db8aa invokes script InitGame;n/a
+V21,Level-wide loop (0x81dc34f) runs only when Level.Game == NULL,je 0x81db86f → 0x81dc333; non-NULL Game bypasses,PASS,0x81db86f je 0x81dc333; 0x81dc333 IsServer branch;n/a
+V22,Level-wide loop dispatches PreBeginPlay/BeginPlay/PostBeginPlay/BroadcastLocalized/SetInitialState,objdump 0x81dc37d/0x81dc3e4/0x81dc530/0x81dc5d5/0x81dc63c,PASS,five ProcessEvent calls in loop;n/a
+V23,0x8637298 = "BroadcastLocalized",UEngine::Init FName init 0x81c5115 from string 0x8473a84,PASS,0x8637298 stored from FName("BroadcastLocalized"); string at 0x8473a84;n/a
+V24,GAME= URL branch (jne 0x81dd221),objdump 0x81dcf82 cmp [ebp-0x4018],0x0,PASS,GAME= present → 0x81dd221; absent → 0x81db491;n/a
+V25,DefaultGameType.Count > 1 branch reads [LevelInfo+0x404],objdump class-selection region,PASS,[LevelInfo+0x408] count test; [LevelInfo+0x404] passed to StaticLoadClass;n/a
+V26,"Entry" map-name special case → AGameInfo::StaticClass(),objdump 0x81dd1d4 compares GLevel->Outer->Name to "Entry" (0x847a5f8),PASS,tail-merged "Entry" inside "FailedEntry"; base AGameInfo;n/a
+V27,Client ini fallback = "ini:Engine.Engine.DefaultGame",objdump 0x81dd205 string 0x8479c7c,PASS,referenced only at 0x81dd205; Default.ini DefaultGame=GameTypes.AWPGameInfo;n/a
+V28,Server ini fallback = "ini:Engine.Engine.DefaultServerGame",objdump 0x81dd20f string 0x8479cb8,PASS,referenced only at 0x81dd20f; Default.ini DefaultServerGame=MultiGame.xDeathMatch;n/a
+V29,NULL class → appFailAssert then retry,objdump 0x81dd191 call 0x81492a0; retry 0x81db491,PASS,StaticLoadClass NULL → appFailAssert → retry;n/a
+V30,No native write to DefaultGameType +0x404 found,searched LoadMap/SpawnActor/constructor region,PASS,no mov [reg+0x404] write; -0x4018 buffer is GAME= option;n/a
+V31,No map-authored DefaultGameType in 109 .fuk maps,python ASCII+UTF-16LE scan,PASS,zero ASCII DefaultGameType; zero Unicode GameInfo-class strings;n/a
+V32,Engine.u LevelInfo has no defaultproperties block,Engine.u lines 43354-43553 grep,PASS,var() string DefaultGameType; only; no defaultproperties;n/a
+V33,property_defaults DB table empty,sqlite3 count(*) = 0,PASS,0 rows;n/a
+V34,Default.ini DefaultGame/DefaultServerGame values,nl -ba Default.ini lines 34-35,PASS,DefaultGame=GameTypes.AWPGameInfo; DefaultServerGame=MultiGame.xDeathMatch;n/a
+V35,No GameInfo BeginPlay override confirmed,all GameInfo override dirs + Actor stub,PASS,AActor.BeginPlay empty inherited stub; no GameInfo class overrides BeginPlay;n/a
+V36,TeamGame PostBeginPlay override confirmed,decompiled_functions/.../TeamGame/PostBeginPlay.uc,PASS,TeamGame.PostBeginPlay calls super.PostBeginPlay() → DeathMatch;n/a
+V37,P2GameInfo extends FPSGameInfo (not GameInfo directly),ref P2GameInfo.uc:20 + DB,PASS,class P2GameInfo extends FPSGameInfo;n/a
+V38,TWPGameInfo extends AWPGameInfo (PLGame),DB class_inheritance,PASS,TWPGameInfo parent_name=AWPGameInfo; package=PLGame;n/a
+V39,xDeathMatch/xTeamGame v5100 bodies unavailable,ref source only; no local decompiled dirs,SKIP,v5100 decompiled body dirs absent for xDeathMatch/xTeamGame; historical corroboration only,Reference source used; v5100 bodies not available and not authorized to produce
+V40,CDO serialized DefaultGameType default not directly observed,no defaultproperties block; property_defaults empty; CDO binary not parsed,SKIP,CDO binary parsing not performed/limited; no defaultproperties block in Engine.u,CDO default value remains unresolved
+V41,Exact ResolveName section/key split and config-file precedence,0x8159da0-0x8159ec5 partially annotated,SKIP,precise section/key split and config filename argument not fully annotated,Mechanism identified (ini: prefix, ResolveName, GetString, Default.ini/DefUser.ini) but branch not fully resolved
+V42,Map-authored DefaultGameType absence at serialization level,109 maps scanned for ASCII+Unicode strings,SKIP,no package/property parsing tooling authorized; string absence ≠ serialization-level absence,Search coverage documented; cannot prove per-map property absence at serialization level
+V43,DefaultGameType.Count > 1 reachability with non-empty value,no write source found; all maps empty,SKIP,no observed non-empty DefaultGameType value; branch condition tested but value source unresolved,Branch effectively unreachable in practice (Count <= 1)
+V44,Exactly 13 deliverables in target directory,ls target directory count,PASS,13 files (12 deliverables + manifest),n/a
+V45,CSV headers match §12 exactly,header comparison vs task_prompt.md §12,PASS,all 12 CSV headers exact;n/a
+V46,Manifest verifies with sha256sum -c,sha256sum -c 12_sha256_manifest.sha256,PASS,all 12 preceding files verified;n/a
+V47,No scratch files in project tree,target directory contains only 13 authorized files,PASS,no extra files;n/a
+V48,Batch 09 not started / Phase 3 not authorized / 733 identities untouched,process/check confirmation,PASS,n/a;n/a

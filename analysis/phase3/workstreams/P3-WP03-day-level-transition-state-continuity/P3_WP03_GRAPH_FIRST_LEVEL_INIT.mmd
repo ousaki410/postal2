@@ -1,0 +1,46 @@
+%% P3-WP03 Graph 3 — First level of day initialization
+%% The day commit happens before this block; the block itself does not increment the day.
+flowchart TD
+    subgraph COMMIT["DAY_TRANSITION commit (PostTravel)"]
+        A["bChangeDayPostTravel true"] --> B{"NextDay() == 0?"}
+        B -->|yes| C["bFirstLevelOfGame = true<br/>bPreGameMode = false<br/>CheckForValidErrandGoals"]
+        B -->|no| D{"bStartDayPostTravel?"}
+        D -->|yes| E["GetLoadOut(startday)<br/>Days[0].AddInStartingInventory<br/>take earlier-day inventory<br/>mark earlier errands complete"]
+        D -->|no| F["Days[CurrentDay].TakeInventoryFromPlayer"]
+        C --> G["CurrentDay = NextDay<br/>bFirstLevelOfDay = true<br/>ErrandsCompletedToday = 0<br/>lines 214-218"]
+        E --> G
+        F --> G
+    end
+
+    subgraph RESTORE["Post-travel restoration order"]
+        G --> H["PostLevelChange<br/>line 231"]
+        H --> I["RestoreDayAndErrands<br/>line 233"]
+        I --> J["RestoreAllTeleportedPawns<br/>line 234"]
+        J --> K{"bFirstLevelOfDay?"}
+    end
+
+    subgraph INIT["FIRST_LEVEL_OF_DAY_INITIALIZATION"]
+        K -->|yes| L["RemovePersistanceForNewDay<br/>PostLevelChange line 185"]
+        L --> L1["Clear GottenPickups / Pawns / Doors / Windows<br/>reset radio / catnip / dual-wield / crack / heart"]
+        K -->|yes| M["Days[CurrentDay].AddInStartingInventory<br/>line 238"]
+        M --> M1["PlayerInvList gating<br/>create item by class<br/>set powerup amount"]
+        K -->|yes| N["ClearDailyDynamicVariables<br/>line 239"]
+        N --> N1["VendorInfo.Length = 0"]
+    end
+
+    subgraph NOT["What this block does not do"]
+        O["No CurrentDay increment<br/>commit already at line 214"]
+        P["No map load<br/>travel occurred earlier"]
+        Q["No pointer identity guarantee<br/>restore is key-based"]
+        R["No clear of TriggersArr / WeaponsArr / PowerupsArr<br/>by RemovePersistanceForNewDay"]
+    end
+
+    L1 -.-> O
+    M1 -.-> P
+    L1 -.-> Q
+    L1 -.-> R
+
+    style O fill:#f8d7da,stroke:#b02a37
+    style P fill:#f8d7da,stroke:#b02a37
+    style Q fill:#f8d7da,stroke:#b02a37
+    style R fill:#fff3cd,stroke:#b8860b

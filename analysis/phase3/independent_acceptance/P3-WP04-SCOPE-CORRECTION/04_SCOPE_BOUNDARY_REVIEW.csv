@@ -1,0 +1,9 @@
+check_id,claim_scope,addendum_statement,independent_assessment,audit_status,evidence,notes
+M04-01,SC-01 historical overbroad claim,Global reading: LoadMap only via Pending sub-path,Historical FAIL retained (01 SC-01 original_status FAIL(SV13); 05 delta SV13 row). Corrected statement explicitly Tick-scoped.,PASS,01_SV13_CLAIM_SCOPE_CORRECTION.csv SC-01; 05 delta SV13,No deletion of history.
+M04-02,SC-02 Tick-local single LoadMap vcall,Exactly one Tick +0xdc vcall on Pending path,Independently confirmed by Tick extent scan (supplemental) + TB-08 instructions; Tick scope explicit.,PASS,04 TB-08; extent scan,Tick-local only.
+M04-03,SC-03 Browse-internal vcalls,Two Browse LoadMap vcalls registered,Independently confirmed (M02/M03 checks).,PASS,02 BROWSE-CS1/CS2,
+M04-04,SC-04 dispatch-target identity,+0xd8 target proven by address identity,Independently reproduced ELF read (M02-02/03).,PASS,02_BROWSE_DISPATCH_TARGET_REVIEW.csv,"Address-based, not name-based."
+M04-05,SC-05 subsystem-wide exhaustiveness,"NOT_VERIFIABLE, not claimed",Addendum explicitly refuses subsystem enumeration (E06).,PASS,03 matrix E06,
+M04-06,E05 composite edge,PARTIALLY_RESOLVED,"Correct: both hops confirmed (E01 address identity, E03/E04 vcalls) but per-session internal branch traversal unknown. No runtime reachability inferred.",PASS,03 matrix E05,
+M04-07,E06 subsystem-wide,RELATION_NOT_VERIFIED,Correct: Tick+Browse locals do not enumerate all engine LoadMap paths; no exhaustiveness language found in addendum.,PASS,03 matrix E06,
+M04-08,Three-level distinction,TICK_FUNCTION_LOCAL / BROWSE_IMPLEMENTATION_LOCAL / TRAVEL_SUBSYSTEM_WIDE,"Levels genuinely separated in 01 (scope_level), 02 (function-local), 03 (source_scope). No level collapse found.",PASS,01/02/03 CSVs,

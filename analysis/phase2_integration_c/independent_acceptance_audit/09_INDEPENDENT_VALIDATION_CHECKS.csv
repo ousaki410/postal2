@@ -1,0 +1,57 @@
+check_id,description,target,method,expected_result,observed_result,status,output_locator
+IV-001,Integration A freeze manifest verification,INTEGRATION_A_FREEZE_SHA256_MANIFEST.sha256,sha256sum -c,33/33 OK,33/33 OK,PASS,08_SOURCE_INTEGRITY.csv
+IV-002,Integration B freeze manifest verification,INTEGRATION_B_FREEZE_SHA256_MANIFEST.sha256,sha256sum -c,28/28 OK,28/28 OK,PASS,08_SOURCE_INTEGRITY.csv
+IV-003,Integration B original manifest verification,INTEGRATION_B_SHA256_MANIFEST.sha256,sha256sum -c,27/27 OK,27/27 OK,PASS,08_SOURCE_INTEGRITY.csv
+IV-004,Integration C manifest verification,INTEGRATION_C_FREEZE_SHA256_MANIFEST.sha256,sha256sum -c,38/38 OK,38/38 OK,PASS,01_C_ARTIFACT_INVENTORY.csv
+IV-005,Integration C directory file count,/home/ou/Projects/postal_rebuilt/analysis/phase2_integration_c/cross_system_event_state_graph,os.listdir,39 files,39 files,PASS,01_C_ARTIFACT_INVENTORY.csv
+IV-006,Integration C manifest entry count,INTEGRATION_C_FREEZE_SHA256_MANIFEST.sha256,line count,38 entries,38 entries,PASS,01_C_ARTIFACT_INVENTORY.csv
+IV-007,Integration C manifest self-exclusion,INTEGRATION_C_FREEZE_SHA256_MANIFEST.sha256,check self-reference,Manifest excludes itself,Yes,PASS,01_C_ARTIFACT_INVENTORY.csv
+IV-008,Integration C report in manifest,INTEGRATION_C_FREEZE_REPORT.md,manifest check,Report included,Yes,PASS,01_C_ARTIFACT_INVENTORY.csv
+IV-009,Integration C duplicate filenames,/home/ou/Projects/postal_rebuilt/analysis/phase2_integration_c/cross_system_event_state_graph,Counter check,No duplicates,None,PASS,01_C_ARTIFACT_INVENTORY.csv
+IV-010,Integration C unlisted deliverables,/home/ou/Projects/postal_rebuilt/analysis/phase2_integration_c/cross_system_event_state_graph,manifest diff,Only manifest unlisted,Only manifest unlisted,PASS,01_C_ARTIFACT_INVENTORY.csv
+IV-011,Event node count,08_EVENT_GRAPH.csv,CSV row count,10,10,PASS,02_GRAPH_NODE_EDGE_STATISTICS.csv
+IV-012,Event edge count,09_EVENT_EDGE.csv,CSV row count,10,10,PASS,02_GRAPH_NODE_EDGE_STATISTICS.csv
+IV-013,Edge source node referential integrity,09_EVENT_EDGE.csv,cross-reference with 08_EVENT_GRAPH.csv,All source nodes exist,0/10 source nodes exist (SYSTEM_* vs E-*),FAIL,03_CANONICAL_GRAPH_INTEGRITY.csv
+IV-014,Edge target node referential integrity,09_EVENT_EDGE.csv,cross-reference with 08_EVENT_GRAPH.csv,All target nodes exist,0/10 target nodes exist (SYSTEM_* vs E-*),FAIL,03_CANONICAL_GRAPH_INTEGRITY.csv
+IV-015,Edge type taxonomy validity,09_EVENT_EDGE.csv,validate against 19 edge types,All valid,"All valid (DIRECT_CALL, EVENT_DISPATCH)",PASS,03_CANONICAL_GRAPH_INTEGRITY.csv
+IV-016,Edge certainty validity,09_EVENT_EDGE.csv,validate against 4 certainty levels,All valid,All valid (CONFIRMED),PASS,03_CANONICAL_GRAPH_INTEGRITY.csv
+IV-017,Edge specific trace IDs,09_EVENT_EDGE.csv,check evidence_basis column,Specific trace IDs,0/10 specific; all generic,FAIL,04_TRACEABILITY_COVERAGE.csv
+IV-018,Node specific trace IDs,08_EVENT_GRAPH.csv,check input_artifacts column,Specific trace IDs,0/10 specific; artifact names only,FAIL,04_TRACEABILITY_COVERAGE.csv
+IV-019,No __NFUN_* promotion,09_EVENT_EDGE.csv,grep,0 occurrences,0 occurrences,PASS,03_CANONICAL_GRAPH_INTEGRITY.csv
+IV-020,No property decl as state write,09_EVENT_EDGE.csv,semantic check,No violations,No STATE_WRITE edges exist,NOT_VERIFIABLE,03_CANONICAL_GRAPH_INTEGRITY.csv
+IV-021,Unique trace records A+B,A/B traceability,set union,215,215 (169 A + 46 B),PASS,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-022,C report trace count claim,INTEGRATION_C_FREEZE_REPORT.md,verify claim of 116,116 (58+58),Actual 215 (169+46),FAIL,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-023,CROSS_PHASE_TRACEABILITY record count,05_CROSS_PHASE_TRACEABILITY.csv,row count,215,215,PASS,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-024,C_AB_MAPPING record count,23_C_AB_MAPPING.csv,row count,215,215,PASS,04_TRACEABILITY_COVERAGE.csv
+IV-025,Phase 2D unresolved register count,06_unresolved_evidence_register.csv,row count,647,647,PASS,06_UNRESOLVED_UNIT_RECONCILIATION.csv
+IV-026,Phase 2D final report unresolved claim,analysis/phase2d/property_recovery/global_closure/PHASE2D_PROPERTY_RECOVERY_FINAL_CLOSURE.md,compare report claim to 06_unresolved_evidence_register.csv,628 unresolved,647 register rows (329 inheritance + 299 unexplained + 19 other); Integration C records 647,FAIL,06_UNRESOLVED_UNIT_RECONCILIATION.csv
+IV-027,Phase 2E unresolved count,14_unresolved_items.csv,row count,191,191,PASS,06_UNRESOLVED_UNIT_RECONCILIATION.csv
+IV-028,Phase 2G unresolved count,19_unresolved_questions.csv,row count,8,8,PASS,06_UNRESOLVED_UNIT_RECONCILIATION.csv
+IV-029,A unresolved register count,INTEGRATION_A_UNRESOLVED_REGISTER.csv,row count,10,10,PASS,06_UNRESOLVED_UNIT_RECONCILIATION.csv
+IV-030,A report claim,INTEGRATION_C_FREEZE_REPORT.md,verify claim of 5,5,Actual 10,FAIL,06_UNRESOLVED_UNIT_RECONCILIATION.csv
+IV-031,B unresolved register count,INTEGRATION_B_UNRESOLVED_REGISTER.csv,row count,4,4,PASS,06_UNRESOLVED_UNIT_RECONCILIATION.csv
+IV-032,855+ total arithmetic,06_UNRESOLVED_UNIT_RECONCILIATION.csv,arithmetic check,Valid arithmetic,860 (or 836 or 855 depending on unit choice),FAIL,06_UNRESOLVED_UNIT_RECONCILIATION.csv
+IV-033,C unresolved register count,06_UNRESOLVED_REGISTER.csv,row count,12,12,PASS,06_UNRESOLVED_UNIT_RECONCILIATION.csv
+IV-034,C report claim of 14 unresolved,INTEGRATION_C_FREEZE_REPORT.md,verify claim of 14,14,Actual 12 (5 A + 3 C + 4 B); report also claims 6 unique A IDs vs 5 actual,FAIL,06_UNRESOLVED_UNIT_RECONCILIATION.csv
+IV-035,Phase 2D identities,01_identity_universe_ledger.csv,row count,1133,1133,PASS,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-036,Phase 2D DB properties,03_global_property_reconciliation.csv,sum col 3,10354,10354,PASS,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-037,Phase 2D V2.1 properties,03_global_property_reconciliation.csv,sum col 4,11766,11766,PASS,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-038,Phase 2D DB-only properties,03_global_property_reconciliation.csv,sum col 6,848,848,PASS,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-039,Phase 2E classes,01_npc_ai_class_inventory.csv,row count,374,374,PASS,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-040,Phase 2E functions,02_npc_ai_function_inventory.csv,row count,8628,8628,PASS,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-041,Phase 2F maps,02_map_level_catalog.csv,row count,109,109,PASS,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-042,Phase 2F Telepad destinations,04_destination_catalog.csv,row count,222,222,PASS,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-043,Phase 2F level transitions,08_level_transition_matrix.csv,row count,183,183,PASS,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-044,Integration C Phase 2F confidence claim,29_STATISTICS_SUMMARY.csv / 16_confidence_ledger.csv,compare claimed 21 to ledger row count,21 confidence claims,15 data rows in 16_confidence_ledger.csv,FAIL,INTEGRATION_C_INDEPENDENT_ACCEPTANCE_REPORT.md §9.4
+IV-045,Phase 2G inventory classes,01_inventory_class_inventory.csv,row count,570,570,PASS,05_CROSS_PHASE_TRACE_RECONCILIATION.csv
+IV-046,08_EVENT_GRAPH.csv.mmd consistency,08_EVENT_GRAPH.csv.mmd,parse and compare,Matches CSV,"Malformed: concatenated labels, 11 vs 10 edges",FAIL,07_DIAGRAM_GRAPH_RECONCILIATION.csv
+IV-047,13_OBJECT_LIFECYCLE_GRAPH.mmd consistency,13_OBJECT_LIFECYCLE_GRAPH.mmd,parse and compare,Matches canonical CSV,4 diagram-only edges not in canonical CSV,FAIL,07_DIAGRAM_GRAPH_RECONCILIATION.csv
+IV-048,27_OBJECT_LIFECYCLE_FULL.mmd consistency,27_OBJECT_LIFECYCLE_FULL.mmd,parse and compare,Matches canonical CSV,12 diagram-only edges not in canonical CSV,FAIL,07_DIAGRAM_GRAPH_RECONCILIATION.csv
+IV-049,12_STATE_GRAPH.mmd graph completeness,12_STATE_GRAPH.mmd,edge count,Has edges,0 edges; node list only,FAIL,07_DIAGRAM_GRAPH_RECONCILIATION.csv
+IV-050,Mermaid rendering,All .mmd files,render check,Rendered successfully,Not rendered (no rendering performed),NOT_VERIFIABLE,07_DIAGRAM_GRAPH_RECONCILIATION.csv
+IV-051,All source hashes unchanged,22 recorded sources,SHA-256 recheck,All unchanged,All unchanged,PASS,08_SOURCE_INTEGRITY.csv
+IV-052,DB hash unchanged,database/postal2_reverse.sqlite3,SHA-256,a2180db...,a2180db...,PASS,08_SOURCE_INTEGRITY.csv
+IV-053,ELF hash unchanged,game/POSTAL 2/System/postal2-bin,SHA-256,324c391...,324c391...,PASS,08_SOURCE_INTEGRITY.csv
+IV-054,Phase 2F unresolved items count,analysis/phase2f/world_level/17_unresolved_items.csv,row count and item_kind breakdown,"5,479 unresolved items","5,479 rows (5,438 nfun_macro, 21 unresolved_receiver, 20 lost_signature); all status UNKNOWN",PASS,06_UNRESOLVED_UNIT_RECONCILIATION.csv
+IV-055,Integration C records Phase 2D unresolved register count correctly,29_STATISTICS_SUMMARY.csv / INTEGRATION_C_FREEZE_REPORT.md,compare C value to 2D register,647,647,PASS,06_UNRESOLVED_UNIT_RECONCILIATION.csv
+IV-056,Integration C statistics summary trace counts,29_STATISTICS_SUMMARY.csv,compare claimed 58 A + 58 B to trace files,116 (58+58),215 (169 A + 46 B),FAIL,05_CROSS_PHASE_TRACE_RECONCILIATION.csv

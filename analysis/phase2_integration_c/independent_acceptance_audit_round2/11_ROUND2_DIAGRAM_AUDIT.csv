@@ -1,0 +1,6 @@
+diagram_file,node_count,edge_count,duplicate_edges,csv_edge_ref_count,bad_endpoints,bad_endpoint_detail,rendering_status,diagram_audit_verdict,audit_notes
+14_EVENT_GRAPH.mmd,21,9,0,11,NO,(none),Rendering NOT_VERIFIABLE (no local approved renderer),PASS,diagram 9 edges vs CSV 11 refs
+15_STATE_GRAPH.mmd,17,11,0,11,NO,(none),Rendering NOT_VERIFIABLE (no local approved renderer),PASS,Structure matches canonical CSV
+16_OBJECT_LIFECYCLE_GRAPH.mmd,19,18,2,18,NO,(none),Rendering NOT_VERIFIABLE (no local approved renderer),NOT_VERIFIABLE,"duplicate edges: [('OBJ_PAWN_INSTANCE', 'OBJ_PLAYERCONTROLLER_INSTANCE'), ('OBJ_PRI_INSTANCE', 'OBJ_PRIARRAY')]"
+17_PERSISTENCE_GRAPH.mmd,21,14,0,14,NO,(none),Rendering NOT_VERIFIABLE (no local approved renderer),PASS,Structure matches canonical CSV
+18_CROSS_SYSTEM_ARCHITECTURE_GRAPH.mmd,11,19,0,N/A,NO,(none),Rendering NOT_VERIFIABLE (no local approved renderer),PASS,Structure matches canonical CSV

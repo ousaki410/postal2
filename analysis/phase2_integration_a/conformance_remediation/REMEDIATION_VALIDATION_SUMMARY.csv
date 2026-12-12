@@ -1,0 +1,60 @@
+metric,value,notes
+total_checks,96,Number of checks actually executed and recorded in 13_validation_checks.csv.
+pass,94,Checks executed with the expected observed result.
+fail,0,Checks whose observed result contradicted the expected result.
+not_verifiable,2,Checks that cannot be decided from permitted static evidence.
+partial,0,Checks only partially satisfied.
+original_claimed_checks,34,Original artifact set asserted V001-V034 as PASS; that claim is not reproducible as written.
+original_parsed_pass_cells,24,Only 24 status cells in the original 13 CSV contain PASS; V021 is missing and several statuses are displaced.
+actual_executed_checks,96,Actual count recorded by this remediation run.
+difference_explanation,96 executed vs 34 claimed,Original total was not reproduced as written; the remediated set uses evidence-checkable checks and keeps runtime-only questions NOT_VERIFIABLE.
+category_BINARY_EVIDENCE_total,9,Checks in category BINARY_EVIDENCE.
+category_BINARY_EVIDENCE_pass,9,BINARY_EVIDENCE PASS count.
+category_BINARY_EVIDENCE_not_verifiable,0,BINARY_EVIDENCE NOT_VERIFIABLE count.
+category_BINARY_EVIDENCE_fail,0,BINARY_EVIDENCE FAIL count.
+category_BINARY_EVIDENCE_partial,0,BINARY_EVIDENCE PARTIAL count.
+category_CONTENT_CONFORMANCE_total,7,Checks in category CONTENT_CONFORMANCE.
+category_CONTENT_CONFORMANCE_pass,7,CONTENT_CONFORMANCE PASS count.
+category_CONTENT_CONFORMANCE_not_verifiable,0,CONTENT_CONFORMANCE NOT_VERIFIABLE count.
+category_CONTENT_CONFORMANCE_fail,0,CONTENT_CONFORMANCE FAIL count.
+category_CONTENT_CONFORMANCE_partial,0,CONTENT_CONFORMANCE PARTIAL count.
+category_CSV_INTEGRITY_total,12,Checks in category CSV_INTEGRITY.
+category_CSV_INTEGRITY_pass,12,CSV_INTEGRITY PASS count.
+category_CSV_INTEGRITY_not_verifiable,0,CSV_INTEGRITY NOT_VERIFIABLE count.
+category_CSV_INTEGRITY_fail,0,CSV_INTEGRITY FAIL count.
+category_CSV_INTEGRITY_partial,0,CSV_INTEGRITY PARTIAL count.
+category_HEADERS_total,13,Checks in category HEADERS.
+category_HEADERS_pass,13,HEADERS PASS count.
+category_HEADERS_not_verifiable,0,HEADERS NOT_VERIFIABLE count.
+category_HEADERS_fail,0,HEADERS FAIL count.
+category_HEADERS_partial,0,HEADERS PARTIAL count.
+category_ORIGINAL_AUDIT_total,10,Checks in category ORIGINAL_AUDIT.
+category_ORIGINAL_AUDIT_pass,10,ORIGINAL_AUDIT PASS count.
+category_ORIGINAL_AUDIT_not_verifiable,0,ORIGINAL_AUDIT NOT_VERIFIABLE count.
+category_ORIGINAL_AUDIT_fail,0,ORIGINAL_AUDIT FAIL count.
+category_ORIGINAL_AUDIT_partial,0,ORIGINAL_AUDIT PARTIAL count.
+category_PRESERVATION_total,8,Checks in category PRESERVATION.
+category_PRESERVATION_pass,7,PRESERVATION PASS count.
+category_PRESERVATION_not_verifiable,1,PRESERVATION NOT_VERIFIABLE count.
+category_PRESERVATION_fail,0,PRESERVATION FAIL count.
+category_PRESERVATION_partial,0,PRESERVATION PARTIAL count.
+category_SCOPE_total,6,Checks in category SCOPE.
+category_SCOPE_pass,5,SCOPE PASS count.
+category_SCOPE_not_verifiable,1,SCOPE NOT_VERIFIABLE count.
+category_SCOPE_fail,0,SCOPE FAIL count.
+category_SCOPE_partial,0,SCOPE PARTIAL count.
+category_SCRIPT_EVIDENCE_total,20,Checks in category SCRIPT_EVIDENCE.
+category_SCRIPT_EVIDENCE_pass,20,SCRIPT_EVIDENCE PASS count.
+category_SCRIPT_EVIDENCE_not_verifiable,0,SCRIPT_EVIDENCE NOT_VERIFIABLE count.
+category_SCRIPT_EVIDENCE_fail,0,SCRIPT_EVIDENCE FAIL count.
+category_SCRIPT_EVIDENCE_partial,0,SCRIPT_EVIDENCE PARTIAL count.
+category_STRUCTURE_total,5,Checks in category STRUCTURE.
+category_STRUCTURE_pass,5,STRUCTURE PASS count.
+category_STRUCTURE_not_verifiable,0,STRUCTURE NOT_VERIFIABLE count.
+category_STRUCTURE_fail,0,STRUCTURE FAIL count.
+category_STRUCTURE_partial,0,STRUCTURE PARTIAL count.
+category_TRACEABILITY_total,6,Checks in category TRACEABILITY.
+category_TRACEABILITY_pass,6,TRACEABILITY PASS count.
+category_TRACEABILITY_not_verifiable,0,TRACEABILITY NOT_VERIFIABLE count.
+category_TRACEABILITY_fail,0,TRACEABILITY FAIL count.
+category_TRACEABILITY_partial,0,TRACEABILITY PARTIAL count.

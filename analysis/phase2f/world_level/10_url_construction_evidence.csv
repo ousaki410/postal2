@@ -1,0 +1,56 @@
+class_name,package,function,body_present,reference_signature,decompiled_path,reference_path,string_literals,confidence
+DayBase,Postal2Game,CheckForErrandCompletion,YES,"CheckForErrandCompletion(Actor Other,
+	Actor Another,
+	Pawn ActionPawn,
+	bool bPremature,
+	GameState CurGameState,
+	out int ErrandIndex,			// OUT: which errand was completed
+	out name CompletionTrigger)",decompiled_functions/Postal2Game/DayBase/CheckForErrandCompletion.uc,ref/v1407-stp/Postal2Game/Classes/DayBase.uc,,CONFIRMED
+P2GameInfoSingle,Postal2Game,CheckForErrandCompletion,YES,"CheckForErrandCompletion(Actor Other,
+	Actor Another,
+	Pawn ActionPawn,
+	P2Player ThisPlayer,
+	bool bPremature)",decompiled_functions/Postal2Game/P2GameInfoSingle/CheckForErrandCompletion.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc,;;,CONFIRMED
+PLGameInfo,(name_conflict)_PLGame,CheckForErrandCompletion,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__name_conflict_PLGame__1922ebc74eb2/PLGameInfo/CheckForErrandCompletion.uc,,;;,CORROBORATED
+PLGameInfo,PLGame,CheckForErrandCompletion,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__PLGame__e85596449480/PLGameInfo/CheckForErrandCompletion.uc,,;;,CORROBORATED
+TWPGameInfo,PLGame,CheckForErrandCompletion,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__PLGame__e85596449480/TWPGameInfo/CheckForErrandCompletion.uc,,;;,CORROBORATED
+P2GameInfoSingle,Postal2Game,CheckToTransferPlayerInventory,YES,CheckToTransferPlayerInventory(),decompiled_functions/Postal2Game/P2GameInfoSingle/CheckToTransferPlayerInventory.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc,,CONFIRMED
+P2GameInfoSingle,Postal2Game,Goto,YES,Goto('Begin'),decompiled_functions/Postal2Game/P2GameInfoSingle/Goto.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc,CHEAT: Goto() LevelName=,CONFIRMED
+P2GameInfoSingle,Postal2Game,LoadCustomMap,YES,LoadCustomMap(string URL),decompiled_functions/Postal2Game/P2GameInfoSingle/LoadCustomMap.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc, LoadCustomMap(): URL=,CONFIRMED
+P2GameInfoSingle,Postal2Game,LoadGame,YES,"LoadGame(int Slot, bool bShowScreen)",decompiled_functions/Postal2Game/P2GameInfoSingle/LoadGame.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc, LoadGame(): Slot=;;*;?load=,CONFIRMED
+P2GameInfo,Postal2Game,ParseLevelName,YES,ParseLevelName(Level.GetLocalURL(),decompiled_functions/Postal2Game/P2GameInfo/ParseLevelName.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfo.uc,#;?,CONFIRMED
+GameState,Postal2Game,PostLevelChange,YES,"PostLevelChange(P2Pawn PlayerPawn, String LevelName)",decompiled_functions/Postal2Game/GameState/PostLevelChange.uc,ref/v1407-stp/Postal2Game/Classes/GameState.uc,restored trigger,CONFIRMED
+AWGameSPFinal,GameTypes,PostTravel,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/postal2__GameTypes__d1df12206436/AWGameSPFinal/PostTravel.uc,,,CORROBORATED
+EmptyGameInfo,GameTypes,PostTravel,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/postal2__GameTypes__d1df12206436/EmptyGameInfo/PostTravel.uc,,,CORROBORATED
+GameSinglePlayer,GameTypes,PostTravel,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/postal2__GameTypes__d1df12206436/GameSinglePlayer/PostTravel.uc,ref/v1407-stp/GameTypes/Classes/GameSinglePlayer.uc,,CORROBORATED
+MapScreen,Postal2Game,PostTravel,YES,PostTravel(),decompiled_functions/Postal2Game/MapScreen/PostTravel.uc,ref/v1407-stp/Postal2Game/Classes/MapScreen.uc,,CONFIRMED
+P2GameInfoSingle,Postal2Game,PostTravel,YES,PostTravel(P2Pawn PlayerPawn),decompiled_functions/Postal2Game/P2GameInfoSingle/PostTravel.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc," PostTravel(): Loaded a saved game (using the loaded GameState); PostTravel(): Continuing existing game (Groundhog Day Glitch: got old GameState from player inventory); Deleted old GameState, all info now in proper GameState class; PostTravel(): Continuing existing game (got GameState from player inventory); PostTravel(): Starting new game (creating new GameState);Testing maps via command line",CONFIRMED
+P2GameMod,Postal2Game,PostTravel,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/Postal2Game/P2GameMod/PostTravel.uc,,,CORROBORATED
+PLBaseGameInfo,PLBase,PostTravel,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__PLBase__077d99cb38d4/PLBaseGameInfo/PostTravel.uc,,,CORROBORATED
+PLGameInfo,(name_conflict)_PLGame,PostTravel,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__name_conflict_PLGame__1922ebc74eb2/PLGameInfo/PostTravel.uc,,,CORROBORATED
+PLGameInfo,PLGame,PostTravel,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__PLGame__e85596449480/PLGameInfo/PostTravel.uc,,,CORROBORATED
+TWPGameInfo,PLGame,PostTravel,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__PLGame__e85596449480/TWPGameInfo/PostTravel.uc,,,CORROBORATED
+GameState,Postal2Game,PreLevelChange,YES,"PreLevelChange(P2Pawn PlayerPawn, String LevelName)",decompiled_functions/Postal2Game/GameState/PreLevelChange.uc,ref/v1407-stp/Postal2Game/Classes/GameState.uc,Debug Menu;.fuk;;.fuk;.fuk;.fuk,CONFIRMED
+MapScreen,Postal2Game,PreTravel,YES,PreTravel(),decompiled_functions/Postal2Game/MapScreen/PreTravel.uc,ref/v1407-stp/Postal2Game/Classes/MapScreen.uc,,CONFIRMED
+P2GameMod,Postal2Game,PreTravel,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/Postal2Game/P2GameMod/PreTravel.uc,,,CORROBORATED
+CreditsGameInfo,(name_conflict)_PLGame,QuitGame,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__name_conflict_PLGame__1922ebc74eb2/CreditsGameInfo/QuitGame.uc,,open,CORROBORATED
+CreditsGameInfo,PLGame,QuitGame,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__PLGame__e85596449480/CreditsGameInfo/QuitGame.uc,,open,CORROBORATED
+CreditsGameInfoP2,GameTypes,QuitGame,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/postal2__GameTypes__d1df12206436/CreditsGameInfoP2/QuitGame.uc,,open,CORROBORATED
+P2GameInfoSingle,Postal2Game,QuitGame,YES,QuitGame(),decompiled_functions/Postal2Game/P2GameInfoSingle/QuitGame.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc,,CONFIRMED
+FPSGameInfo,FPSGame,SendPlayerEx,YES,"SendPlayerEx(PlayerController player, String URL, ETravelType TravelType, ETravelItems TravelItems)",decompiled_functions/postal2__FPSGame__a3749870bd4c/FPSGameInfo/SendPlayerEx.uc,ref/v1407-stp/FPSGame/Classes/FPSGameInfo.uc,#;#;OPEN,CONFIRMED
+P2GameInfo,Postal2Game,SendPlayerEx,YES,"SendPlayerEx(PlayerController player, String URL, optional ETravelType TravelType, optional ETravelItems TravelItems)",decompiled_functions/Postal2Game/P2GameInfo/SendPlayerEx.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfo.uc,,CONFIRMED
+P2GameInfoSingle,Postal2Game,SendPlayerEx,YES,"SendPlayerEx(PlayerController player,
+	String URL,
+	optional ETravelType TravelType,
+	optional ETravelItems TravelItems)",decompiled_functions/Postal2Game/P2GameInfoSingle/SendPlayerEx.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc,?load=,CONFIRMED
+P2GameInfoSingle,Postal2Game,SendPlayerLevelTransition,YES,"SendPlayerLevelTransition(PlayerController player, String URL, bool bRealLevelExit)",decompiled_functions/Postal2Game/P2GameInfoSingle/SendPlayerLevelTransition.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc,,CONFIRMED
+P2GameInfoSingle,Postal2Game,SendPlayerTo,YES,SendPlayerTo(GetPlayer(),decompiled_functions/Postal2Game/P2GameInfoSingle/SendPlayerTo.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc,?Mutator=?Workshop=;TheGameState=none;player=none;player.pawn=none;?peer;#,CONFIRMED
+P2GameMod,Postal2Game,SendPlayerTo,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/Postal2Game/P2GameMod/SendPlayerTo.uc,,?peer;#;?peer;;#,CORROBORATED
+PLGameInfo,(name_conflict)_PLGame,SendPlayerTo,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__name_conflict_PLGame__1922ebc74eb2/PLGameInfo/SendPlayerTo.uc,,,CORROBORATED
+PLGameInfo,PLGame,SendPlayerTo,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__PLGame__e85596449480/PLGameInfo/SendPlayerTo.uc,,,CORROBORATED
+TWPGameInfo,PLGame,SendPlayerTo,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__PLGame__e85596449480/TWPGameInfo/SendPlayerTo.uc,,,CORROBORATED
+P2GameInfoSingle,Postal2Game,SendPlayerToFirstDay,YES,"SendPlayerToFirstDay(PlayerController player, optional bool bDontShowMap)",decompiled_functions/Postal2Game/P2GameInfoSingle/SendPlayerToFirstDay.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc,,CONFIRMED
+P2GameInfoSingle,Postal2Game,SendPlayerToJail,YES,SendPlayerToJail(PlayerController player),decompiled_functions/Postal2Game/P2GameInfoSingle/SendPlayerToJail.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc,;;;?peer;?peer,CONFIRMED
+TWPGameInfo,PLGame,SendPlayerToJail,YES,UNKNOWN_PARAMS_LOST,decompiled_functions/paradise_lost__PLGame__e85596449480/TWPGameInfo/SendPlayerToJail.uc,,;;;?peer;?peer;?peer,CORROBORATED
+P2GameInfoSingle,Postal2Game,SendPlayerToNextDay,YES,SendPlayerToNextDay(PlayerController player),decompiled_functions/Postal2Game/P2GameInfoSingle/SendPlayerToNextDay.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc,,CONFIRMED
+P2GameInfoSingle,Postal2Game,WillPlayerBeDivertedHome,YES,"WillPlayerBeDivertedHome(String URL, bool bRealLevelExit)",decompiled_functions/Postal2Game/P2GameInfoSingle/WillPlayerBeDivertedHome.uc,ref/v1407-stp/Postal2Game/Classes/P2GameInfoSingle.uc,,CONFIRMED

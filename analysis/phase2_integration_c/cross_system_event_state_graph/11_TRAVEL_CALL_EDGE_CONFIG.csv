@@ -1,0 +1,4 @@
+edge_id,src_function,dst_function,travel_mechanism,certainty,notes
+C-TCE-001,P2TriggerVolume.Telepad,P2GameInfoSingle.SendPlayerLevelTransition,LEVEL_TRAVEL,CONFIRMED,Telepad handler calls SendPlayerLevelTransition directly
+C-TCE-002,P2GameInfoSingle.SendPlayerTo,P2GameInfoSingle.LoadLevel,LEVEL_TRAVEL,PARTIALLY_CONFIRMED,SendPlayerTo body not fully decompiled
+C-TCE-003,P2GameInfoSingle.SendPlayerLevelTransition,P2GameInfoSingle.LoadLevel,LEVEL_TRAVEL,CONFIRMED,Direct function call

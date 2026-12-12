@@ -1,0 +1,20 @@
+sequenceDiagram
+  participant P as Player pawn
+  participant MI as MoneyInv
+  participant CC as CashierController
+  participant OI as OwnedInv (goods)
+
+  P->>MI: Activate()
+  MI->>CC: AcceptItem(pawn, self, AmountTaken, Amount)
+  CC->>CC: GetTotalCostOfYourProducts
+  alt insufficient funds
+    CC-->>MI: false, state DudeHasInsufficientFunds
+    Note over MI: AmountTaken = 0, no debit
+  else sufficient funds
+    CC-->>MI: true, state TakePaymentFromDude
+    MI->>MI: ReduceAmount(int(AmountTaken))
+    CC->>OI: FinishTransaction -> BuyIt(pawn)
+    OI->>OI: bPaidFor=true, LegalOwner=pawn
+    CC->>CC: RecordMoneySpent -> MoneySpent
+  end
+  %% Every step is read from a decompiled body; see 08_store_transactions.csv

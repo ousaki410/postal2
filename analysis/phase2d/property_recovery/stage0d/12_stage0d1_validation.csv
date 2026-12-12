@@ -1,0 +1,42 @@
+category,check,expected,actual,status,evidence,explanation
+importer,exact_reference_roots,"2 roots: stp, kizoky",REF_ROOT_DIRS lines 19-22,PASS,01_importer_execution_path_audit.md,
+importer,root_processing_order,STP before Kizoky,"list order, STP first",PASS,01_ s2 Q2,
+importer,index_key,bare basename w/o .uc,fn[:-3],PASS,01_ s2 Q6 line 40,
+importer,index_value,single absolute path,"os.path.join(dirpath,fn)",PASS,01_ s2 Q7 line 41,
+importer,setdefault_first_wins,first candidate retained,setdefault,PASS,01_ s2 Q8 line 41,
+importer,case_sensitivity,case-sensitive exact,"dict str lookup, no normalisation",PASS,01_ s2 Q13,
+importer,package_identity_used,NO,discarded at line 40,PASS,01_ s2 Q12,
+importer,v5100_mapping_strategy,"(package_id,class_name)->class_id",class_index lines 112-115,PASS,01_ s2 Q14,
+importer,insertion_semantics,ON CONFLICT DO UPDATE,upsert lines 143-157,PASS,01_ s2 Q19,live unique index confirmed
+importer,provenance_persistence,NONE,no source col in schema,PASS,01_ s2 Q20,
+index,stp_and_kizoky_independently_counted,separate,1508 / 2324 entries,PASS,02_reference_index_inventory.csv,
+index,relative_paths_preserved,all rows,3832 rows have rel path,PASS,02_,
+index,duplicate_candidates_retained,5 kizoky groups retained,10 entries for 5 basenames,PASS,"02_, 03_",
+index,cross_tree_collisions_identified,1501,1501,PASS,"02_, 03_",
+index,no_candidate_silently_discarded,3832 entries,3832 rows,PASS,02_,
+index,four_case_mismatch_represented,4/4,4/4 present under CamelCase keys,PASS,03_ s3,"importer lookup, not index, is the failure"
+index,file_entries_vs_basename_count,distinct metrics,3832 files / 3827 basenames / 2326 union,PASS,03_ s2,"3,827 was basenames not files"
+identity,all_classes_accounted,2777,2777,PASS,05_v5100_class_mapping_audit.csv,
+identity,duplicate_name_groups_identified,35,35,PASS,06_v5100_class_name_collisions.csv,70 classes
+identity,ambiguous_reference_matches_listed,5,5,PASS,"04_, 06_",
+identity,no_identity_inferred_from_basename_alone,all rows carry class_id+package,2777 rows,PASS,05_,
+identity,duplicate_name_property_impact,0,0 groups with any rows,PASS,06_,all 35 groups have 0 rows
+database,property_rows_verified,10354,10354,PASS,07_properties_database_baseline.csv,sum of per-class counts
+database,per_class_counts_sum_to_total,10354,10354,PASS,"07_, 08_",aggregate total matches
+database,every_row_has_valid_class_id,0 orphans,0,PASS,07_,
+database,no_duplicate_class_property,0,0,PASS,07_,
+database,provenance_limitation_documented,yes,yes,PASS,09_database_provenance_capability_audit.md,
+database,no_writes_performed,0,0,PASS,09_,mode=ro
+database,schema_sql_vs_live_discrepancy_documented,yes,idx_properties_unique only in live DB,PASS,09_ s1,
+database,classes_with_rows,1133,1133,PASS,07_,
+reconciliation,1133_definition_established,DISTINCT class_id,DISTINCT class_id = 1133,PASS,10_1133_reference_class_count_reconciliation.md,"confirmed, wording corrected"
+reconciliation,tree_split_inferred,774 STP / 359 KIZOKY,774 / 359,PASS,09_ s4,INFERRED not CONFIRMED
+reconciliation,package_agreement_for_prop_classes,1133/1133,1133/1133,PASS,09_ s4,
+reconciliation,selection_classes_partition_keys,sum=2326,2326,PASS,11_importer_selection_reconstruction.csv,
+integrity,original_db_sha256_unchanged,a2180db5...,unchanged,PASS,/tmp/stage0d1_baseline.txt (sha256sum -c: 20/20 成功),read-only access only
+integrity,importer_source_sha256_unchanged,faa64562...,unchanged,PASS,/tmp/stage0d1_baseline.txt,"read, never imported or executed"
+integrity,supporting_tools_unchanged,db.py/import_classes.py/build_database.py/schema.sql,all unchanged,PASS,/tmp/stage0d1_baseline.txt,
+integrity,phase2g_artifacts_unchanged,2 files,2/2 unchanged,PASS,/tmp/stage0d1_baseline.txt,
+integrity,stage0a_0b_0c_artifacts_unchanged,9 files,9/9 unchanged,PASS,/tmp/stage0d1_baseline.txt,
+integrity,reference_indexes_unchanged,ref_index.json + verified,both identical 00cb860f...,PASS,/tmp/stage0d1_baseline.txt,index NOT rebuilt
+integrity,uc_files_untouched,no modification,0 files newer,PASS,find ref -name *.uc -newermt,no .uc content read at all in this stage

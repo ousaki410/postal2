@@ -1,0 +1,19 @@
+check_id,check_name,expected,actual,status
+V62-001,Struct audit rows: 196 = single + dual*2,196,196,PASS
+V62-002,Struct unique pairs = 148,148,148,PASS
+V62-003,Struct inventory data rows = 148,148,148,PASS
+V62-004,Struct inventory file lines = 149 (148+1 header),149,149,PASS
+V62-005,All 47 struct pairs present in 48 inventory,148,148,PASS
+V62-006,DB surplus total rows = 215,215,215,PASS
+V62-007,Unique db_property_ids = 161,161,161,PASS
+V62-008,Duplicate db_property_ids = 54,54,54,PASS
+V62-009,161 unique + 54 extra rows = 215 total,215,215,PASS
+V62-010,All 54 duplicates are kizoky+stp dual-tree,True,True,PASS
+V62-011,Raw exact count match = 43/74,43,43,PASS
+V62-012,Post-audit reconciled = 74/74,74,74,PASS
+V62-013,Raw count mismatches = 31,31,31,PASS
+V62-014,43 matched + 31 mismatched = 74 total,74,74,PASS
+V62-015,Attribution totals (rows) = 215,215,215,PASS
+V62-016,Unique identity totals = 161,161,161,PASS
+V62-017,Collapsed duplicates = 54,54,54,PASS
+V62-018,Zero UNEXPLAINED unique identities,0,0,PASS

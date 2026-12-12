@@ -1,0 +1,53 @@
+%% P3-WP03 Graph 2 — Level travel request, processing, pre-accept and post-accept
+%% Native stages are marked as evidence gaps; no ordering is asserted beyond the script-visible calls.
+flowchart TD
+    subgraph REQ["LEVEL_TRAVEL_REQUEST"]
+        A["Caller URL<br/>Telepad / ACTION / Errand / Day / Load / Jail"] --> B["P2GameInfoSingle.SendPlayerTo"]
+        B --> B1["P2Player.PreTravel<br/>line 106"]
+        B --> B2["GameState.PreLevelChange<br/>line 111"]
+        B2 --> B3["AddInventory(GameState)<br/>line 113"]
+        B --> B4["Load-screen selection<br/>lines 122-206"]
+        B4 --> B5["SendPlayerEx<br/>line 197"]
+        B5 --> B6["force 0/1 for ?load<br/>super.SendPlayerEx<br/>lines 13-41"]
+        B --> B7["TheGameState = none<br/>lines 207-208"]
+    end
+
+    subgraph PROC["LEVEL_TRAVEL_PROCESSING"]
+        C["LevelInfo.ServerTravel<br/>bLevelChange / bNextItems / NextURL"] --> D["GameInfo.ProcessServerTravel"]
+        D --> D1["foreach PlayerController<br/>ClientTravel(URL,2,bItems)"]
+        D --> D2["local PreClientTravel"]
+        D --> D3["Level.NextURL<br/>NextSwitchCountdown"]
+        D1 -.->|native body absent| E["UGameEngine::SetClientTravel<br/>0x081d6320"]
+        E -.->|native body absent| F["UGameEngine::LoadMap<br/>0x081d6b60"]
+    end
+
+    subgraph PRE["TRAVEL_PRE_ACCEPT"]
+        G["Actor.TravelPreAccept<br/>base no-op"] --> G1["Inventory.TravelPreAccept<br/>GiveTo(Pawn(Owner))"]
+        G1 --> G2["Powerups.TravelPreAccept<br/>Activate if bActive"]
+        H["GameState.PreLevelChange<br/>controller mirror + object capture"] --> H1{"bChangeDayPostTravel?"}
+        H1 -->|false| H2["Package GottenPickups / Doors / Windows / Triggers<br/>TravelInv batches of 25"]
+        H1 -->|true| H3["RemovePersistanceForNewDay"]
+        H2 --> H4["Always package Pawns / Weapons / Powerups<br/>one TravelInv per entry"]
+        H3 --> H4
+    end
+
+    subgraph POST["TRAVEL_POST_ACCEPT"]
+        I["P2Player.TravelPostAccept<br/>health floor + telepad reloc"] --> I1["PostTravel(MyPawn)<br/>line 33"]
+        I --> I2["AddDefaultInventory<br/>conditional on bLoadedSavedGame<br/>lines 37-41"]
+        J["DudePlayer.TravelPostAccept"] --> J1["super P2Player callback<br/>line 13"]
+        J1 --> J2["first-level branch or<br/>LastSelectedInventoryGroup restore"]
+        K["Inventory / Weapon / P2Weapon<br/>TravelPostAccept"] --> K1["PickupFunction<br/>ammo reconstruction<br/>bring-up"]
+        L["OwnedInv / Radar / Blood / DualWield<br/>class-specific callbacks"] --> L1["legal-owner / radar / visual restore"]
+    end
+
+    B5 -.->|native super not in script| D
+    F -.->|callback dispatch not proven| G
+    F -.->|callback dispatch not proven| I1
+    I1 --> M["DAY_TRANSITION<br/>PostTravel"]
+    I1 --> N["FIRST_LEVEL_OF_DAY_INITIALIZATION<br/>first-level branch"]
+    I2 -.->|default loadout| N
+
+    style E fill:#f8d7da,stroke:#b02a37
+    style F fill:#f8d7da,stroke:#b02a37
+    style B5 fill:#fff3cd,stroke:#b8860b
+    style I1 fill:#d1e7dd,stroke:#146c43

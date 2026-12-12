@@ -1,0 +1,18 @@
+check,result,detail
+1_required_artifacts_present,PASS,23/23 present
+2_artifacts_non_empty,PASS,23/23 have rows
+3_csv_columns_well_formed,PASS,0 files with ragged rows
+4_confidence_values_valid,PASS,0 out-of-vocabulary confidence values
+5_class_id_consistent,PASS,"0 (class_id, class_name) disagreements across artifacts"
+6_classes_exist_in_db,PASS,0 catalogued classes are absent from the database
+7_prices_numeric,PASS,0 non-numeric price values
+8_prices_from_shipped_binary,PASS,0 price rows lack a v5100 shipped-package source tag
+9_atm_recorded_as_unsupported,PASS,4 of 5 ATM rows state the money logic is absent
+10_pickup_matrix_populated,PASS,"12 stages, 3221 resolved implementations of 4740 rows"
+11_consumption_split_reported,PASS,decrements_on_use and destroy_path are separate columns
+12_cross_version_vocabulary,PASS,0 invalid statuses
+13_v5100_presence_from_database,PASS,"0 rows claim a class is absent from v5100; every catalogued class comes from the v5100 database, so this must be 0"
+14_report_figures_traceable,PASS,0 numbers in the report not found in any artifact
+15_diagrams_present,PASS,"10 diagrams, 0 too thin"
+16_absence_claims_qualified,PASS,0 V5100_ONLY rows omit the coverage-gap qualification
+17_limitations_handled,PASS,"10 limitations, 0 without a handling note"

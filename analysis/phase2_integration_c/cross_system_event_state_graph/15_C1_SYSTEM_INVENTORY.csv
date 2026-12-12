@@ -1,0 +1,11 @@
+system,state_reads,state_writes,state_transitions,source,certainty
+DEATH,"Health, Armor, DamageType","bDead, DeathAnim, KilledBy","PlayerDeath, PawnDestroyed",Phase2D properties + traceability,CONFIRMED
+RESPAWN,"PlayerState, Inventory, Weapons","Pawn, Controller, PRI, GRI",RespawnInitialize,Integration A/B traceability,CONFIRMED
+SAVE_LOAD,"Inventory, Weapon, Ammo, Day, Position",SaveGame payload,"SaveGameTrigger, LoadGame",Integration B traceability,PARTIALLY_CONFIRMED
+DAY_TRANSITION,"DayBase.StartDayURL, FinishedDayURL, JailURL","Day, IsWeekend, Sky","DayStart, DayEnd",Phase2F DayBase + Phase2G travel,CONFIRMED
+LEVEL_TRAVEL,"Telepad URL, TravelInv payload","Pawn, Controller, PRI",TelepadTravel,Phase2F travel edges,CONFIRMED
+INVENTORY,"PickupConfig, Quantity, Ammo","Inventory items, Weapons","WeaponPickup, ConsumptionComplete",Phase2G pickup/consumption,CONFIRMED
+ECONOMY,"Money, Price, StoreState","Money, StoreTransaction","StoreTransaction, ATM/Theft",Phase2G money/store/ATM,CONFIRMED
+COMBAT,"Weapon, Ammo, Damage, Health","WeaponState, DamageType","WeaponPickup, ConsumptionComplete",Phase2E weapons + Phase2G,CONFIRMED
+NPC_AI,"AIState, Perception, Target","AIState, Decision",AIStateMachine edges,Phase2E NPC AI,CONFIRMED
+PLAYER_STATE,"Health, Armor, Inventory, Position, Day","PlayerState, Pawn, Controller","LoadGame, RespawnInitialize",Integration A/B,CONFIRMED

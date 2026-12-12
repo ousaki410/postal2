@@ -1,0 +1,9 @@
+mutator_prebeginplay_dependency_trace.csv
+function,action,mutator_class,base_mutator_state,game_state,timing_phase,evidence_grade,status
+Engine.GameInfo.AddMutator,spawn mutator via DynamicLoadObject + Spawn,Mutator,none to mutated,0,initGame starting,mutator inherits Actor,V5100_DIRECT,MUTATOR_INHERITS_ACTOR
+Engine.GameInfo.AddMutator,build BaseMutator chain,mutators,mutator to chain,V5100_DIRECT,order of AddMutator calls,mutators spawned sequentially,V5100_DIRECT,ORDER_CORROBORATED
+Engine.GameInfo.AddMutator,link into BaseMutator chain,mutators,Vmutator linked,mutator chain,0,post BaseMutator set,mutators organized per GroupName,V5100_DIRECT,DEPENDENCY_CONFIRMED
+Engine.GameInfo.InitGame,call default AddMutator with MutatorClass,Mutator,0,V5100_DIRECT,initGame starts,default mutator spawned,V5100_DIRECT,ORDER_CORROBORATED
+Engine.GameInfo.InitGame,call AddMutator with URL Mutator option,Mutator,mutator,V5100_DIRECT,initGame completes,URL mutator added,V5100_DIRECT,ORDER_CORROBORATED
+Engine.GameInfo.RestartPlayer line 37,call BaseMutator.PlayerChangedClass for class change,Mutator,mutator,V5100_DIRECT,restartPlayer,mutator chain accessed,V5100_DIRECT,MUTATOR_READINESS
+Engine.GameInfo.AddDefaultInventory,read BaseMutator.GetDefaultWeapon,Weapons,Mutator,mutable,V5100_DIRECT,post RestartPlayer,weapon class resolved,V5100_DIRECT,DEPENDENCY_CONFIRMED

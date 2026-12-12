@@ -1,0 +1,7 @@
+check_id,validation_check,expected_result,actual_result,status,evidence_or_command,notes
+C-V001,Integration A freeze completeness,33 frozen files (15 originals + 18 remediation),33 files verified via separate freeze manifest,PASS,sha256sum -c INTEGRATION_A_FREEZE_SHA256_MANIFEST.sha256,Integration A freeze gate passed
+C-V002,Integration B freeze completeness,28 frozen files (24 CSV + report + traceability + validation + manifest),28 files verified via INTEGRATION_B_FREEZE_SHA256_MANIFEST.sha256,PASS,sha256sum -c INTEGRATION_B_FREEZE_SHA256_MANIFEST.sha256,Integration B freeze gate passed
+C-V003,No Integration C artifacts pre-created,analysis/phase2_integration_c/ absent before Integration C,absent,PASS,ls analysis/phase2_integration_c,Integration C gate not yet started
+C-V004,Input catalog completeness,27 artifacts pre-accounted for in System Registry and Artifact Catalog,27 artifacts registered,PASS,read SYSTEM_REGISTRY.csv and ARTIFACT_CATALOG.csv,All Phase 2D/E/F/G and A/B inputs cataloged
+C-V005,Evidence claim reconcile count,10 claims registered in Evidence Claim Reconciliation,10 entries,PASS,wc -l 03_EVIDENCE_CLAIM_RECONCILIATION.csv,Evidence claims cover main cross-phase findings
+C-V006,Validation checks count,26 validation checks total,26 checks,PASS,wc -l 04_VALIDATION_CHECKS.csv,"Checks cover freeze, scope, integrity"

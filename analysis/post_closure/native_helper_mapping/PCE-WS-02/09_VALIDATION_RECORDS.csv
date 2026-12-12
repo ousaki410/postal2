@@ -1,0 +1,58 @@
+validation_id,check_category,check,expected,observed,result,detail
+VAL-001,FILES,Exactly 11 deliverables in output root,11,11,PASS,final count after 09 and MANIFEST.sha256
+VAL-002,FILES,Required filenames present,all 11,all present,PASS,"report, 01-09, MANIFEST.sha256"
+VAL-003,FILES,No extra files,0,0,PASS,only the 11 required files
+VAL-004,MANIFEST,Manifest entry count,10,10,PASS,covers first 10; excludes itself
+VAL-005,MANIFEST,Manifest excludes itself,no MANIFEST line,no MANIFEST line,PASS,self-exclusion
+VAL-006,MANIFEST,Manifest verification,10/10 PASS,10/10 PASS,PASS,post-generation verification
+VAL-007,REPORT,Report exists,present,present,PASS,PCE_WS02_NATIVE_HELPER_MAPPING_REPORT.md
+VAL-008,REPORT,Overall status,MAPPING_COMPLETE_WITH_UNRESOLVED_HELPERS,MAPPING_COMPLETE_WITH_UNRESOLVED_HELPERS,PASS,matches enum
+VAL-009,REPORT,11 target IDs present,11,11,PASS,all target IDs in report
+VAL-010,REPORT,14 token IDs present,14,14,PASS,all token helpers in report
+VAL-011,REPORT,Occurrence total 158,158,158,PASS,bounded inventory sum
+VAL-012,REPORT,14-item final response,14,14 numbered items,PASS,report section 10 contains exactly 14 numbered items
+VAL-013,SCHEMA,CSV-01 header,exact,"target_id,target_class,source_workstream,original_ids,issue,target_tokens,related_targets,primary_sources,status,evidence_boundary",PASS,header match
+VAL-014,SCHEMA,CSV-02 header,exact,"occurrence_id,primary_target,related_targets,source_file,scope_unit,token,occurrence_count,line_numbers,source_expressions,evidence_use",PASS,header match
+VAL-015,SCHEMA,CSV-03 header,exact,"registration_id,token,declaration_file,declaration_line,declared_native_index,gnatives_index_store_address,gnatives_call_address,gnatives_var_address,gnatives_var_symbol,registered_exec_address,registered_exec_symbol,exec_signature,decision,notes",PASS,header match
+VAL-016,SCHEMA,CSV-04 header,exact,"window_id,target_ids,subject,address_start,address_end,source_ref,decoded_operation,register_stack_facts,boundary",PASS,header match
+VAL-017,SCHEMA,CSV-05 header,exact,"decision_id,token,helper_text,identity,operator_or_function,native_index,declaration_evidence,registration_evidence,occurrence_evidence,decision,confidence,unresolved_boundary,related_targets",PASS,header match
+VAL-018,SCHEMA,CSV-06 header,exact,"target_id,issue,status,decision,token_scope,confirmed_facts,unresolved_boundary,evidence_refs,register_effect,phase3_effect",PASS,header match
+VAL-019,SCHEMA,CSV-07 header,exact,"row_id,row_type,claim_or_candidate,reason,evidence_ref,disposition",PASS,header match
+VAL-020,SCHEMA,CSV-08 header,exact,"impact_id,target_id,source_workstream,baseline_records,evidence_effect,register_effect,phase3_status_effect,wp_status_effect,closure_effect,runtime_required,authorization_needed,boundary",PASS,header match
+VAL-021,SCHEMA,CSV row widths,all rows match header,all match,PASS,all CSV rows
+VAL-022,SCHEMA,CSV-01 unique IDs,11,11,PASS,target_id unique
+VAL-023,SCHEMA,CSV-02 unique IDs,60,60,PASS,occurrence_id unique
+VAL-024,SCHEMA,CSV-03 unique IDs,14,14,PASS,registration_id unique
+VAL-025,SCHEMA,CSV-04 unique IDs,14,14,PASS,window_id unique
+VAL-026,SCHEMA,CSV-05 unique IDs,14,14,PASS,decision_id unique
+VAL-027,SCHEMA,CSV-06 unique IDs,11,11,PASS,target_id unique
+VAL-028,SCHEMA,CSV-07 unique IDs,18,18,PASS,row_id unique
+VAL-029,SCHEMA,CSV-08 unique IDs,11,11,PASS,impact_id unique
+VAL-030,SCOPE,Target roster exact,11 IDs,11 IDs,PASS,roster matches 04_RESEARCH_WORKSTREAM_CANDIDATES
+VAL-031,SCOPE,Target status enum,allowed set,all allowed,PASS,01 status
+VAL-032,SCOPE,Helper decisions all confirmed,14,14,PASS,05 decision
+VAL-033,SCOPE,Registration rows,14,14,PASS,03 rows
+VAL-034,SCOPE,Index immediate equals token,14/14,14/14,PASS,03 notes
+VAL-035,SCOPE,Exec symbol matches address,14/14,14/14,PASS,nm -n -C
+VAL-036,SCOPE,Every helper decision has registration,14/14,14/14,PASS,05/03 token sets
+VAL-037,SCOPE,Occurrence total,158,158,PASS,02 sum
+VAL-038,SCOPE,Occurrence token set,14,14,PASS,02 tokens
+VAL-039,SCOPE,Occurrence primary targets valid,all valid,all valid,PASS,02 primary_target
+VAL-040,SCOPE,Window target IDs valid,all valid,all valid,PASS,04 target_ids
+VAL-041,SCOPE,All targets have evidence refs,11/11,11/11,PASS,06 evidence_refs
+VAL-042,HONESTY,No suffix-only mapping claim,none,none,PASS,report scopes suffix proof
+VAL-043,HONESTY,No numeric-similarity token merge,none,none,PASS,report section 6 rejects numeric-similarity merging; 07 REJ-02
+VAL-044,HONESTY,No runtime/.usa/network operation,none,none,PASS,scope statement
+VAL-045,HONESTY,No fresh extraction/full CFG/whole-ELF dump,none,none,PASS,scope statement
+VAL-046,HONESTY,No protected baseline drift,none,none,PASS,4/4 hashes; register 89; PCE-WS-01 9/9
+VAL-047,BASELINE,DB hash,a2180db5…,MATCH,PASS,database/postal2_reverse.sqlite3
+VAL-048,BASELINE,ELF hash,324c3916…,MATCH,PASS,game/POSTAL 2/System/postal2-bin
+VAL-049,BASELINE,Parser V2.1 hash,4246ec91…,MATCH,PASS,analysis/phase2d/property_recovery/stage0d/parser_v2/12_pilot_var_parser_v2_1.py
+VAL-050,BASELINE,WP03 disassembly hash,97a3b48c…,MATCH,PASS,/tmp/opencode/postal2_disasm.txt
+VAL-051,BASELINE,Register row count,89,89,PASS,06_GLOBAL_UNRESOLVED_EVIDENCE_REGISTER.csv
+VAL-052,BASELINE,PCE-WS-01 manifest,9/9,9/9,PASS,independent acceptance unchanged
+VAL-053,BASELINE,PCE-WS-01 file count,10,10,PASS,9 manifest-covered deliverables plus MANIFEST.sha256
+VAL-054,GOVERNANCE,Phase 3 status unchanged,unchanged,unchanged,PASS,report section 8
+VAL-055,GOVERNANCE,New FAILs,0,0,PASS,57/57 validation rows PASS
+VAL-056,SCHEMA,CSV-09 unique IDs,57,57,PASS,validation_id unique
+VAL-057,SCHEMA,CSV-09 header,exact,"validation_id,check_category,check,expected,observed,result,detail",PASS,header match

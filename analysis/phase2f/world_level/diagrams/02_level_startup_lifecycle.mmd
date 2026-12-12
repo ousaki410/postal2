@@ -1,0 +1,20 @@
+sequenceDiagram
+  autonumber
+  participant P as P2Player
+  participant G as P2GameInfoSingle
+  participant S as GameState
+  participant L as Level
+  P->>P: PreTravel
+  Note over P,P: CheckWindowState / PreTravel on screens and weapons
+  G->>S: PreLevelChange
+  Note over G,S: save persistent doors, windows, triggers, weapons
+  G->>G: SendPlayerTo
+  Note over G,G: resolve URL; choose errand/haters/load/stats branch
+  G->>L: SendPlayerEx
+  Note over G,L: engine travel with travel inventory
+  L->>G: PostTravel
+  Note over L,G: day change, restore day+errands, gameinfo validity
+  G->>S: PostLevelChange
+  Note over G,S: rebuild persistent objects from travel inventory
+  G->>P: CheckToTransferPlayerInventory
+  Note over G,P: transfer bForTransferOnly pickups

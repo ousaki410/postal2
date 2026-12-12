@@ -1,0 +1,8 @@
+null_receiver_semantics_evidence.csv
+call_expression,guard_condition,receiver_check_type,receiver_value,receiver_evaluation,guard_short_circuit,guard_needs_check,derived_page,proposed_result,improvement,evidence_grade,status
+Level.Game.BaseMutator.CheckRelevance(self),bGameRelevant check,None,None,NO,NOT KNOWN,POSSIBLE,POSSIBLE,TRUE,UNRESOLVED,V5100_DIRECT,UNRESOLVED
+Level.Game.BaseMutator.CheckRelevance(self),Level.NetMode check,None,None,NO,NOT KNOWN,POSSIBLE,POSSIBLE,TRUE,UNRESOLVED,V5100_DIRECT,CONDITION_AMBIGUITY
+Level.Game.BaseMutator.CheckRelevance(self),wrapper for both conditions,None,None,NO,NOT KNOWN,POSSIBLE,POSSIBLE,TRUE,UNRESOLVED,V5100_DIRECT,SHORT_CIRCUIT_AMBIGUITY
+GameInfo.SpawnActor P2GameInfo,None,multiple,mutator,NO guarantees,NO guarantees,POSSIBLE,POSSIBLE,TRUE,UNRESOLVED,V5100_DIRECT,GRI inherits Actor
+SpawnActor::guard onLoad,None,multiple self,multiple,V5100_DIRECT,UNRESOLVED,V5100_DIRECT,UNRESOLVED,V5100_DIRECT,UNRESOLVED
+BaseMutator.None-checkMixin,None,None,None,NO,NOT KNOWN,POSSIBLE,POSSIBLE,TRUE,UNRESOLVED,V5100_DIRECT,NATIVE_PROCESSING

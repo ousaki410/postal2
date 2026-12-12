@@ -1,0 +1,41 @@
+Package Version:118/2
+Build:Unknown
+Branch:UELib.Branch.DefaultEngineBranch
+Package Flags:0x1:AllowDownload;0x4:ServerSideOnly;
+Names Count:3769 Names Offset:64 Exports Count:5641 Exports Offset:1367140 Imports Count:953 Imports Offset:1358603
+GUID:BF2D848840C2048D4C696786C6E5E1C8
+Generations Count:1
+Performing command: 'obj decompile Shell.ShellRootWindow.GoBack'
+function GoBack()
+{
+	local int i;
+
+	// End:0x4D
+	if(__NFUN_119__(openWindow, none))
+	{
+		// End:0x16
+		if(bClosing)
+		{
+			return;
+		}
+		bClosing = true;
+		openWindow.Close();
+		bClosing = false;
+		openWindow = none;
+		MyMenu.ShowWindow();
+		return;
+	}
+	i = __NFUN_147__(BackStack.Length, 1);
+	// End:0xAD
+	if(__NFUN_153__(i, 0))
+	{
+		BackMenu = BackStack[i];
+		BackStack.Remove(i, 1);
+		CreateMenu(BackMenu);
+		MyMenu.ShowWindow();
+		MyMenu.RestoreMousePos();
+	}
+	LastConfirmTime = 0.0000000;
+	LastBackTime = 0.0000000;
+	return;
+}

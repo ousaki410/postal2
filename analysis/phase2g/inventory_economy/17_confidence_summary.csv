@@ -1,0 +1,17 @@
+artifact,rows,confirmed,corroborated,inferred,unknown
+01_inventory_class_inventory.csv,570,481,0,6,83
+02_item_taxonomy.csv,481,29,358,0,94
+03_inventory_function_inventory.csv,2224,2224,0,0,0
+04_pickup_lifecycle_matrix.csv,4740,3221,0,0,1519
+05_consumption_classification.csv,405,249,0,0,156
+06_money_model.csv,13,11,1,0,1
+07_price_table.csv,16,16,0,0,0
+08_store_transactions.csv,11,11,0,0,0
+09_atm_theft.csv,12,10,0,0,2
+10_travel_save_integration.csv,27,19,1,2,5
+11_npc_inventory.csv,8,7,0,0,1
+12_economy_data_model.csv,405,15,310,0,80
+13_errand_inventory_link.csv,13,13,0,0,0
+14_cross_version_comparison.csv,405,0,0,0,0
+15_weapon_ammo_integration.csv,11,9,1,0,1
+16_evidence_ledger.csv,24,18,2,1,3

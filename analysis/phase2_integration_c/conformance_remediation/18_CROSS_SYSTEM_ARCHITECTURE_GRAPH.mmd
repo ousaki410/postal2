@@ -1,0 +1,75 @@
+%% Cross-system architecture graph generated mechanically from 04_CANONICAL_GRAPH_EDGES.csv
+%% Edges aggregate canonical edges between subsystem_id values; labels show counts and certainty mix.
+flowchart LR
+    SYS_ENGINE_ACTOR["Engine.Actor"]
+    SYS_ENGINE_CONTROLLER["Engine.Controller"]
+    SYS_ENGINE_GAMEINFO["Engine.GameInfo"]
+    SYS_ENGINE_GRI["Engine.GameReplicationInfo"]
+    SYS_ENGINE_MUTATOR["Engine.Mutator"]
+    SYS_ENGINE_PAWN["Engine.Pawn"]
+    SYS_ENGINE_PLAYERCONTROLLER["Engine.PlayerController"]
+    SYS_ENGINE_PRI["Engine.PlayerReplicationInfo"]
+    SYS_P2_INVENTORY["Postal2Game.Inventory"]
+    SYS_P2_TRAVEL["P2GameInfoSingle/Telepad.LevelTravel"]
+    SYS_P2_WEAPON["Postal2Game.Weapon"]
+    SYS_ENGINE_GAMEINFO -->|"1 canonical edges: 1 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_GRI
+    %% SYS_ENGINE_GAMEINFO -> SYS_ENGINE_GRI: CE-A-XS001
+    SYS_ENGINE_GRI -->|"1 canonical edges: 1 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_GAMEINFO
+    %% SYS_ENGINE_GRI -> SYS_ENGINE_GAMEINFO: CE-A-XS002
+    SYS_ENGINE_GRI -->|"1 canonical edges: 1 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_PLAYERCONTROLLER
+    %% SYS_ENGINE_GRI -> SYS_ENGINE_PLAYERCONTROLLER: CE-A-XS003
+    SYS_ENGINE_CONTROLLER -->|"1 canonical edges: 1 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_PRI
+    %% SYS_ENGINE_CONTROLLER -> SYS_ENGINE_PRI: CE-A-XS004
+    SYS_ENGINE_PRI -->|"1 canonical edges: 1 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_PLAYERCONTROLLER
+    %% SYS_ENGINE_PRI -> SYS_ENGINE_PLAYERCONTROLLER: CE-A-XS005
+    SYS_ENGINE_PRI -->|"4 canonical edges: 4 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_GRI
+    %% SYS_ENGINE_PRI -> SYS_ENGINE_GRI: CE-A-XS007, CE-A-XS009, CE-A-D03, CE-A-D04
+    SYS_ENGINE_GAMEINFO -->|"1 canonical edges: 1 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_PAWN
+    %% SYS_ENGINE_GAMEINFO -> SYS_ENGINE_PAWN: CE-A-XS012
+    SYS_ENGINE_GAMEINFO -->|"1 canonical edges: 1 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_PLAYERCONTROLLER
+    %% SYS_ENGINE_GAMEINFO -> SYS_ENGINE_PLAYERCONTROLLER: CE-A-XS013
+    SYS_ENGINE_PLAYERCONTROLLER -->|"2 canonical edges: 2 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_PAWN
+    %% SYS_ENGINE_PLAYERCONTROLLER -> SYS_ENGINE_PAWN: CE-A-XS014, CE-A-D01
+    SYS_ENGINE_PAWN -->|"3 canonical edges: 3 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_PLAYERCONTROLLER
+    %% SYS_ENGINE_PAWN -> SYS_ENGINE_PLAYERCONTROLLER: CE-A-XS015, CE-A-D02, CE-B-BE036
+    SYS_ENGINE_PAWN -->|"1 canonical edges: 1 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_PRI
+    %% SYS_ENGINE_PAWN -> SYS_ENGINE_PRI: CE-A-XS016
+    SYS_ENGINE_GAMEINFO -->|"3 canonical edges: 3 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_MUTATOR
+    %% SYS_ENGINE_GAMEINFO -> SYS_ENGINE_MUTATOR: CE-A-XS018, CE-A-XS019, CE-A-XS020
+    SYS_ENGINE_ACTOR -->|"1 canonical edges: 1 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_MUTATOR
+    %% SYS_ENGINE_ACTOR -> SYS_ENGINE_MUTATOR: CE-A-XS021
+    SYS_ENGINE_PAWN -->|"1 canonical edges: 1 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_GAMEINFO
+    %% SYS_ENGINE_PAWN -> SYS_ENGINE_GAMEINFO: CE-B-BE035
+    SYS_ENGINE_PLAYERCONTROLLER -->|"1 canonical edges: 1 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_GAMEINFO
+    %% SYS_ENGINE_PLAYERCONTROLLER -> SYS_ENGINE_GAMEINFO: CE-B-BE037
+    SYS_P2_TRAVEL -->|"1 canonical edges: 1 confirmed, 0 partial, 0 excluded"| SYS_ENGINE_PLAYERCONTROLLER
+    %% SYS_P2_TRAVEL -> SYS_ENGINE_PLAYERCONTROLLER: CE-B-BE026A
+    SYS_ENGINE_ACTOR -->|"1 canonical edges: 0 confirmed, 0 partial, 1 excluded"| SYS_ENGINE_PAWN
+    %% SYS_ENGINE_ACTOR -> SYS_ENGINE_PAWN: CE-B-BE041A
+    SYS_P2_WEAPON -->|"2 canonical edges: 2 confirmed, 0 partial, 0 excluded"| SYS_P2_INVENTORY
+    %% SYS_P2_WEAPON -> SYS_P2_INVENTORY: CE-E-W0011, CE-G-PW021
+    SYS_P2_INVENTORY -->|"3 canonical edges: 3 confirmed, 0 partial, 0 excluded"| SYS_P2_WEAPON
+    %% SYS_P2_INVENTORY -> SYS_P2_WEAPON: CE-G-PW018, CE-G-W003, CE-G-C003
+    classDef confirmed fill:#d4edda,stroke:#28a745,color:#000;
+    classDef partial fill:#fff3cd,stroke:#ffc107,color:#000;
+    classDef inferred fill:#e2e3ff,stroke:#6c63ff,color:#000,stroke-dasharray: 5 5;
+    classDef unresolved fill:#f8d7da,stroke:#dc3545,color:#000,stroke-dasharray: 3 3;
+    class SYS_ENGINE_GAMEINFO,SYS_ENGINE_GRI confirmed;
+    class SYS_ENGINE_GRI,SYS_ENGINE_GAMEINFO confirmed;
+    class SYS_ENGINE_GRI,SYS_ENGINE_PLAYERCONTROLLER confirmed;
+    class SYS_ENGINE_CONTROLLER,SYS_ENGINE_PRI confirmed;
+    class SYS_ENGINE_PRI,SYS_ENGINE_PLAYERCONTROLLER confirmed;
+    class SYS_ENGINE_PRI,SYS_ENGINE_GRI confirmed;
+    class SYS_ENGINE_GAMEINFO,SYS_ENGINE_PAWN confirmed;
+    class SYS_ENGINE_GAMEINFO,SYS_ENGINE_PLAYERCONTROLLER confirmed;
+    class SYS_ENGINE_PLAYERCONTROLLER,SYS_ENGINE_PAWN confirmed;
+    class SYS_ENGINE_PAWN,SYS_ENGINE_PLAYERCONTROLLER confirmed;
+    class SYS_ENGINE_PAWN,SYS_ENGINE_PRI confirmed;
+    class SYS_ENGINE_GAMEINFO,SYS_ENGINE_MUTATOR confirmed;
+    class SYS_ENGINE_ACTOR,SYS_ENGINE_MUTATOR confirmed;
+    class SYS_ENGINE_PAWN,SYS_ENGINE_GAMEINFO confirmed;
+    class SYS_ENGINE_PLAYERCONTROLLER,SYS_ENGINE_GAMEINFO confirmed;
+    class SYS_P2_TRAVEL,SYS_ENGINE_PLAYERCONTROLLER confirmed;
+    class SYS_ENGINE_ACTOR,SYS_ENGINE_PAWN unresolved;
+    class SYS_P2_WEAPON,SYS_P2_INVENTORY confirmed;
+    class SYS_P2_INVENTORY,SYS_P2_WEAPON confirmed;

@@ -1,0 +1,149 @@
+class_id,class_name,source_tree,source_path,struct_name,struct_start_line,struct_end_line,property_name,property_type,declaration_line,declaration_text
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,BoundingVolume,119,122,Sphere,plane,121,var plane Sphere;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,Box,112,116,IsValid,byte,115,var byte IsValid;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,InterpCurve,140,143,Points,array,142,var() array<InterpCurvePoint>	Points;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,InterpCurvePoint,134,138,InVal,float,136,var() float InVal;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,InterpCurvePoint,134,138,OutVal,float,137,var() float OutVal;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,Matrix,125,131,WPlane,Plane,130,var() Plane WPlane;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,Matrix,125,131,XPlane,Plane,127,var() Plane XPlane;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,Matrix,125,131,YPlane,Plane,128,var() Plane YPlane;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,Matrix,125,131,ZPlane,Plane,129,var() Plane ZPlane;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,Plane,46,49,W,float,48,var() config float W;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,Range,64,68,Max,float,67,var() config float Max;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,Range,64,68,Min,float,66,var() config float Min;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,RangeVector,71,76,X,range,73,var() config range X;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,RangeVector,71,76,Y,range,74,var() config range Y;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,RangeVector,71,76,Z,range,75,var() config range Z;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,Scale,79,93,Scale,vector,81,var() config vector Scale;
+1202,Object,kizoky,ref/v1407-kizoky/Core/Classes/Object.uc,Scale,79,93,SheerRate,float,82,var() config float SheerRate;
+1256,BrushBuilder,kizoky,ref/v1407-kizoky/Editor/Classes/BrushBuilder.uc,BuilderPoly,24,30,Direction,int,27,var int Direction;
+1256,BrushBuilder,kizoky,ref/v1407-kizoky/Editor/Classes/BrushBuilder.uc,BuilderPoly,24,30,Item,name,28,var name Item;
+1256,BrushBuilder,kizoky,ref/v1407-kizoky/Editor/Classes/BrushBuilder.uc,BuilderPoly,24,30,PolyFlags,int,29,var int PolyFlags;
+1256,BrushBuilder,kizoky,ref/v1407-kizoky/Editor/Classes/BrushBuilder.uc,BuilderPoly,24,30,VertexIndices,array,26,var array<int> VertexIndices;
+1272,Actor,kizoky,ref/v1407-kizoky/Engine/Classes/Actor.uc,AnimRep,548,555,AnimFrame,byte,553,var byte AnimFrame;
+1272,Actor,kizoky,ref/v1407-kizoky/Engine/Classes/Actor.uc,AnimRep,548,555,AnimRate,byte,552,"var byte AnimRate;		// note that with compression, max replicated animrate is 4.0"
+1272,Actor,kizoky,ref/v1407-kizoky/Engine/Classes/Actor.uc,AnimRep,548,555,AnimSequence,name,550,var name AnimSequence;
+1272,Actor,kizoky,ref/v1407-kizoky/Engine/Classes/Actor.uc,AnimRep,548,555,TweenRate,byte,554,"var byte TweenRate;		// note that with compression, max replicated tweentime is 4 seconds"
+1272,Actor,kizoky,ref/v1407-kizoky/Engine/Classes/Actor.uc,AnimRep,548,555,bAnimLoop,bool,551,var bool bAnimLoop;
+1272,Actor,kizoky,ref/v1407-kizoky/Engine/Classes/Actor.uc,PointRegion,213,218,Zone,zoneinfo,215,var zoneinfo Zone;       // Zone.
+1272,Actor,kizoky,ref/v1407-kizoky/Engine/Classes/Actor.uc,PointRegion,213,218,ZoneNumber,byte,217,var byte     ZoneNumber; // Zone number.
+1272,Actor,kizoky,ref/v1407-kizoky/Engine/Classes/Actor.uc,PointRegion,213,218,iLeaf,int,216,var int      iLeaf;      // Bsp leaf.
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamAchievement,46,67,Description,string,55,var string Description;	// Description
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamAchievement,46,67,LockedTex,Texture,65,var Texture LockedTex;			// Texture of locked achievement icon
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamAchievement,46,67,ProgressStat,int,49,var int ProgressStat;		// Progress stat used for achievement
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamAchievement,46,67,UnlockValue_float,float,51,var float UnlockValue_float;	// Ditto
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamAchievement,46,67,UnlockValue_int,int,50,var int UnlockValue_int;		// Maximum value at which to unlock achievement (int-type stats)
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamAchievement,46,67,UnlockedTex,Texture,66,var Texture UnlockedTex;		// Texture of unlocked achievement icon
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamAchievement,46,67,bGrindy,bool,63,"var bool bGrindy;				// True if a ""grindy"" achievement"
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamAchievement,46,67,bHidden,bool,58,var bool bHidden;				// Hidden from regular view
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamAchievement,46,67,bNoComment,bool,64,var bool bNoComment;			// True if we don't want the dude to comment on it (Patches achievement)
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamAchievement,46,67,bUnlocked,bool,61,var bool bUnlocked;				// True if achievement unlocked
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,APIName,name,26,var name APIName;				// API name of achievement
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,DefaultValue_float,float,36,var float DefaultValue_float;	// Default value
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,DefaultValue_int,int,35,var int DefaultValue_int;
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,DisplayName,string,37,var localized string DisplayName;	// Actual display name of stat
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,Float,ESteamStatType,25,"var ESteamStatType StatType;	// Type of stat (Int, Float, or AvgRate)"
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,MaxChange_float,float,30,var float MaxChange_float;		// Maximum allowed change (float type)
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,MaxChange_int,int,29,var int MaxChange_int;			// Maximum allowed change (int)
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,MaxValue_float,float,34,var float MaxValue_float;		// Min and max for int/float types
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,MaxValue_int,int,32,var int MaxValue_int;
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,MinValue_float,float,33,var float MinValue_float;
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,MinValue_int,int,31,var int MinValue_int;
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,RelatedAchievementName,name,42,var name RelatedAchievementName;// API Name of related achievement
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,StatType,ESteamStatType,25,"var ESteamStatType StatType;	// Type of stat (Int, Float, or AvgRate)"
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,StatValue_float,float,40,var float StatValue_float;		// Stat Current Value (float)
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,StatValue_int,int,39,var int StatValue_int;			// Stat Current Value (int)
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,Window,float,38,var float Window;				// Window size for avgrate stats
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,bIgnore,bool,41,"var bool bIgnore;				// If this is set to ""true"" then ignore this stat and don't try to update it with Steam."
+1288,AchievementManager,kizoky,ref/v1407-kizoky/Engine/Classes/AchievementManager.uc,SteamStat,23,43,bIncrementOnly,bool,28,"var bool bIncrementOnly;		// Allow only increments, not decrements"
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,AnimAction,20,31,AnimName,name,22,var() name AnimName;		// Name of anim sequence to play
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,AnimAction,20,31,AnimRate,float,23,"var() float AnimRate;		// Rate to play at. If 0, defaults to 1.0"
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,AnimAction,20,31,Duration,float,25,"var() float Duration;		// How long to play. If 0, plays infinitely"
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,AnimAction,20,31,TweenTime,float,24,"var() float TweenTime;		// Time to tween anim. If 0, defaults to 0.15"
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,AnimAction,20,31,bAddBolton,bool,29,"var() bool bAddBolton;		// If true, adds temp bolton at the START of this action"
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,AnimAction,20,31,bDestroyBolton,bool,30,"var() bool bDestroyBolton;	// If true, destroys temp bolton at the END of this action"
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,IBoltOn,33,41,DrawScale,float,40,var() float DrawScale;
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,IBoltOn,33,41,bAttachToHead,bool,39,var() bool bAttachToHead;						// Whether or not this attaches to the head or the body
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,IBoltOn,33,41,bone,Name,35,var() Name bone;								// Name of bone to attach to
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,IBoltOn,33,41,mesh,Mesh,36,var() Mesh mesh;								// Mesh to use
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,IBoltOn,33,41,skin,Material,38,var() Material skin;							// Skin to use (leave blank to use default skin)
+1489,CustomAnimAction,kizoky,ref/v1407-kizoky/FPSGame/Classes/CustomAnimAction.uc,IBoltOn,33,41,staticmesh,StaticMesh,37,var() StaticMesh staticmesh;					// Static mesh to use
+1846,ChameleonPlus,kizoky,ref/v1407-kizoky/GameTypes/Classes/ChameleonPlus.uc,MeshReplacement,18,23,NewMesh,array,21,var array<Mesh> NewMesh;
+1846,ChameleonPlus,kizoky,ref/v1407-kizoky/GameTypes/Classes/ChameleonPlus.uc,MeshReplacement,18,23,OldMesh,Mesh,20,var Mesh OldMesh;
+1846,ChameleonPlus,kizoky,ref/v1407-kizoky/GameTypes/Classes/ChameleonPlus.uc,MeshReplacement,18,23,SwapRate,float,22,var float SwapRate;
+2160,InternetLink,stp,ref/v1407-stp/IpDrv/Classes/InternetLink.uc,IpAddr,28,32,Addr,int,30,var int Addr;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,Item,25,44,ItemBuyRate,ExchangeRate,37,var() ExchangeRate ItemBuyRate;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,Item,25,44,ItemDescription,string,32,var() string ItemDescription;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,Item,25,44,ItemIcon,texture,34,var() texture ItemIcon;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,Item,25,44,ItemIconName,string,35,var string ItemIconName;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,Item,25,44,ItemName,string,30,var() string ItemName;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,Item,25,44,ItemPickup,class,27,var() class<Pickup> ItemPickup;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,Item,25,44,ItemPickupName,string,28,var string ItemPickupName;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,Item,25,44,ItemSellRate,ExchangeRate,39,var ExchangeRate ItemSellRate;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,Item,25,44,QuantityAvailable,byte,43,var() byte QuantityAvailable;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,Item,25,44,bWeaponIsAlsoAmmo,bool,41,var() bool bWeaponIsAlsoAmmo;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,defining,14,22,ItemAmount,int,19,var() int ItemAmount;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,defining,14,22,ItemPrice,int,17,var() int ItemPrice;
+2427,P2EVendingMachineTrigger,kizoky,ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc,defining,14,22,PriceIncreasePerDay,int,21,var() int PriceIncreasePerDay;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,KnockoutItem,114,117,ItemDropCount,int,115,var int ItemDropCount;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,KnockoutItem,114,117,ItemPickup,class,116,var class<Pickup> ItemPickup;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containg,70,86,FallDownDamage,float,78,var float FallDownDamage;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containg,70,86,FallDownTime,float,74,var float FallDownTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containg,70,86,GetUpTime,float,75,var float GetUpTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containg,70,86,PunchDamage,float,79,var float PunchDamage;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containg,70,86,PunchDamageType,class,84,var class<DamageType> PunchDamageType;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containg,70,86,PunchViewPitch,int,82,var int PunchViewPitch;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containg,70,86,PunchViewYaw,int,83,var int PunchViewYaw;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containg,70,86,RunSpeed,float,77,var float RunSpeed;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containg,70,86,UppercutDamage,float,80,var float UppercutDamage;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containg,70,86,UppercutDamageType,class,85,var class<DamageType> UppercutDamageType;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containign,29,38,AttackTime,float,32,var float AttackTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containign,29,38,DamageType,class,37,var class<DamageType> DamageType;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containign,29,38,FlyVelocity,float,36,var float FlyVelocity;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containign,29,38,PrepTime,float,31,var float PrepTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containign,29,38,Radius,float,35,var float Radius;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,40,52,CancelTime,float,45,var float CancelTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,22,27,CloneDamageCoef,float,26,var float CloneDamageCoef;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,54,68,DiveSpeed,float,63,var float DiveSpeed;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,88,111,DownPunchDamage,float,103,var float DownPunchDamage;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,88,111,DownPunchDamageType,class,110,var class<DamageType> DownPunchDamageType;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,88,111,DownPunchTime,float,94,var float DownPunchTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,40,52,EndTime,float,44,var float EndTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,88,111,FlurryPunchDamage,float,102,var float FlurryPunchDamage;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,88,111,FlurryPunchDamageType,class,109,var class<DamageType> FlurryPunchDamageType;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,88,111,FlurryPunchTime,float,93,var float FlurryPunchTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,88,111,FlurryViewPitch,int,106,var int FlurryViewPitch;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,88,111,FlurryViewYaw,int,107,var int FlurryViewYaw;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,88,111,FlyDir,vector,105,var vector FlyDir;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,54,68,JumpExponent,float,59,var float JumpExponent;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,54,68,JumpHeight,float,58,var float JumpHeight;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,54,68,JumpTime,float,56,var float JumpTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,54,68,LandingTime,float,62,var float LandingTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,15,20,MoveTime,float,17,var float MoveTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,15,20,ReuseTime,float,18,var float ReuseTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,40,52,Speed,float,47,var float Speed;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,40,52,StartTime,float,43,var float StartTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,88,111,UppercutHeight,float,99,var float UppercutHeight;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,88,111,UppercutTime,float,91,var float UppercutTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,15,20,UseRange,float,19,var float UseRange;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,54,68,WallPushoffTime,float,60,var float WallPushoffTime;
+2443,EasterBunnyController,kizoky,ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc,containing,54,68,WallPushoffVelocity,float,61,var float WallPushoffVelocity;
+2518,ShellMenuCW,kizoky,ref/v1407-kizoky/Shell/Classes/ShellMenuCW.uc,MenuItem,182,187,Height,float,186,var float				Height;
+2518,ShellMenuCW,kizoky,ref/v1407-kizoky/Shell/Classes/ShellMenuCW.uc,MenuItem,182,187,PosY,float,185,var float				PosY;
+2518,ShellMenuCW,kizoky,ref/v1407-kizoky/Shell/Classes/ShellMenuCW.uc,MenuItem,182,187,Window,UWindowWindow,184,var UWindowWindow		Window;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,HTMLStyle,98,111,BGColor,Color,103,var Color BGColor;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,HTMLStyle,98,111,BulletLevel,int,100,var int BulletLevel;			// 0 = no bullet depth
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,HTMLStyle,98,111,LinkDestination,string,101,var string LinkDestination;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,HTMLStyle,98,111,TextColor,Color,102,var Color TextColor;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,HTMLStyle,98,111,bBlink,bool,110,var bool bBlink;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,HTMLStyle,98,111,bBold,bool,109,var bool bBold;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,HTMLStyle,98,111,bCenter,bool,104,var bool bCenter;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,HTMLStyle,98,111,bHeading,bool,108,var bool bHeading;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,HTMLStyle,98,111,bLink,bool,105,var bool bLink;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,HTMLStyle,98,111,bNoBR,bool,107,var bool bNoBR;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,HTMLStyle,98,111,bUnderline,bool,106,var bool bUnderline;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,Region,19,25,H,int,24,var() int H;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,Region,19,25,W,int,23,var() int W;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,Region,19,25,X,int,21,var() int X;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,Region,19,25,Y,int,22,var() int Y;
+2826,UWindowBase,kizoky,ref/v1407-kizoky/UWindow/Classes/UWindowBase.uc,TexRegion,27,34,T,Texture,33,var() Texture T;

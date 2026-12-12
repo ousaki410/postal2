@@ -1,0 +1,9 @@
+metric,value,definition
+total_source_specific_property_records,1612,Total rows in 20_batch01_74_property_inventory.csv (one row per source file per property name per declaration)
+distinct_property_names_all_74_files,1069,Unique property_name values across all 74 file instances (both trees combined)
+distinct_property_names_stp,533,Unique property_name values in STP tree only
+distinct_property_names_kizoky,1061,Unique property_name values in Kizoky tree only
+total_parsed_statements,1559,"Sum of parsed_count across all 74 V2.1 results (1,559)"
+duplicate_names_within_one_source_file,0,"Count of (source_tree, source_path, property_name) tuples appearing >1 time"
+same_class_name_in_both_trees,532,"Count of (class_id, property_name) pairs present in both STP and Kizoky"
+same_property_name_across_packages,11,Count of property_name values appearing in >1 distinct package_id

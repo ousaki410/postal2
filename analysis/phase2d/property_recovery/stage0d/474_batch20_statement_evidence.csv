@@ -1,0 +1,3257 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+2635,ACTION_IfShellMenu,STP,13,15,PARSED,Test,"
+
+var(Action) ETest Test;","
+
+var(Action) ETest Test;",
+2635,ACTION_IfShellMenu,STP,15,16,PARSED,Is,"
+var(Action) bool Is;","
+var(Action) bool Is;",
+2635,ACTION_IfShellMenu,Kizoky,13,15,PARSED,Test,"
+
+var(Action) ETest Test;","
+
+var(Action) ETest Test;",
+2635,ACTION_IfShellMenu,Kizoky,15,16,PARSED,Is,"
+var(Action) bool Is;","
+var(Action) bool Is;",
+2638,MenuImageDemoDone,STP,12,19,PARSED,strExitText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string strExitText;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var localized string strExitText;",localized
+2638,MenuImageDemoDone,STP,19,20,PARSED,ExitChoice,"
+var ShellMenuChoice	ExitChoice;","
+var ShellMenuChoice	ExitChoice;",
+2638,MenuImageDemoDone,Kizoky,12,19,PARSED,strExitText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string strExitText;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var localized string strExitText;",localized
+2638,MenuImageDemoDone,Kizoky,19,20,PARSED,ExitChoice,"
+var ShellMenuChoice	ExitChoice;","
+var ShellMenuChoice	ExitChoice;",
+2639,MenuImageDemoExplain,STP,8,14,PARSED,NextText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string	NextText;","
+
+
+                                                                                
+                                   
+                                                                                
+var localized string	NextText;",localized
+2639,MenuImageDemoExplain,STP,14,15,PARSED,StartChoice,"
+var ShellMenuChoice		StartChoice;","
+var ShellMenuChoice		StartChoice;",
+2639,MenuImageDemoExplain,Kizoky,8,14,PARSED,NextText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string	NextText;","
+
+
+                                                                               
+                                  
+                                                                               
+var localized string	NextText;",localized
+2639,MenuImageDemoExplain,Kizoky,14,15,PARSED,StartChoice,"
+var ShellMenuChoice		StartChoice;","
+var ShellMenuChoice		StartChoice;",
+2641,MenuPerformance,STP,20,27,PARSED,PerformanceTitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized String PerformanceTitleText;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var localized String PerformanceTitleText;",localized
+2641,MenuPerformance,STP,27,29,PARSED,WizardChoice,"
+
+var ShellMenuChoice		WizardChoice;","
+
+var ShellMenuChoice		WizardChoice;",
+2641,MenuPerformance,STP,29,30,PARSED,WizardText,"
+var localized string	WizardText;","
+var localized string	WizardText;",localized
+2641,MenuPerformance,STP,30,31,PARSED,WizardHelp,"
+var localized string	WizardHelp;","
+var localized string	WizardHelp;",localized
+2641,MenuPerformance,STP,31,33,PARSED,AdvancedChoice,"
+
+var ShellMenuChoice		AdvancedChoice;","
+
+var ShellMenuChoice		AdvancedChoice;",
+2641,MenuPerformance,STP,33,34,PARSED,AdvancedText,"
+var localized string	AdvancedText;","
+var localized string	AdvancedText;",localized
+2641,MenuPerformance,STP,34,35,PARSED,AdvancedHelp,"
+var localized string	AdvancedHelp;","
+var localized string	AdvancedHelp;",localized
+2641,MenuPerformance,Kizoky,20,27,PARSED,PerformanceTitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized String PerformanceTitleText;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var localized String PerformanceTitleText;",localized
+2641,MenuPerformance,Kizoky,27,29,PARSED,WizardChoice,"
+
+var ShellMenuChoice		WizardChoice;","
+
+var ShellMenuChoice		WizardChoice;",
+2641,MenuPerformance,Kizoky,29,30,PARSED,WizardText,"
+var localized string	WizardText;","
+var localized string	WizardText;",localized
+2641,MenuPerformance,Kizoky,30,31,PARSED,WizardHelp,"
+var localized string	WizardHelp;","
+var localized string	WizardHelp;",localized
+2641,MenuPerformance,Kizoky,31,33,PARSED,AdvancedChoice,"
+
+var ShellMenuChoice		AdvancedChoice;","
+
+var ShellMenuChoice		AdvancedChoice;",
+2641,MenuPerformance,Kizoky,33,34,PARSED,AdvancedText,"
+var localized string	AdvancedText;","
+var localized string	AdvancedText;",localized
+2641,MenuPerformance,Kizoky,34,35,PARSED,AdvancedHelp,"
+var localized string	AdvancedHelp;","
+var localized string	AdvancedHelp;",localized
+2645,MenuPurgeWorkshopConfirmation,Kizoky,16,18,PARSED,ConfirmText,"
+
+var localized string		ConfirmText;","
+
+var localized string		ConfirmText;",localized
+2645,MenuPurgeWorkshopConfirmation,Kizoky,18,19,PARSED,ConfirmTitleText,"
+var localized string		ConfirmTitleText;","
+var localized string		ConfirmTitleText;",localized
+2645,MenuPurgeWorkshopConfirmation,Kizoky,19,20,PARSED,PurgedTitle|PurgedText,"
+var localized string		PurgedTitle, PurgedText;","
+var localized string		PurgedTitle, PurgedText;",localized
+2645,MenuPurgeWorkshopConfirmation,Kizoky,20,21,PARSED,YesChoice,"
+var ShellMenuChoice			YesChoice;","
+var ShellMenuChoice			YesChoice;",
+2650,MenuControlsEditActions,STP,13,19,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                                
+                                   
+                                                                                
+
+var localized string ControlsTitleText;",localized
+2650,MenuControlsEditActions,Kizoky,13,19,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                               
+                                  
+                                                                               
+
+var localized string ControlsTitleText;",localized
+2652,MenuControlsEditDisplay,STP,13,19,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                                
+                                   
+                                                                                
+
+var localized string ControlsTitleText;",localized
+2652,MenuControlsEditDisplay,Kizoky,13,19,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                               
+                                  
+                                                                               
+
+var localized string ControlsTitleText;",localized
+2653,MenuControlsEditInv,STP,13,19,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                                
+                                   
+                                                                                
+
+var localized string ControlsTitleText;",localized
+2653,MenuControlsEditInv,Kizoky,13,19,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                               
+                                  
+                                                                               
+
+var localized string ControlsTitleText;",localized
+2654,MenuControlsEditMisc,STP,13,19,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                                
+                                   
+                                                                                
+
+var localized string ControlsTitleText;",localized
+2654,MenuControlsEditMisc,Kizoky,13,19,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                               
+                                  
+                                                                               
+
+var localized string ControlsTitleText;",localized
+2655,MenuControlsEditMovement,STP,16,22,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                                
+                                   
+                                                                                
+
+var localized string ControlsTitleText;",localized
+2655,MenuControlsEditMovement,Kizoky,16,22,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                               
+                                  
+                                                                               
+
+var localized string ControlsTitleText;",localized
+2656,MenuControlsEditWeapons,STP,14,20,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                                
+                                   
+                                                                                
+
+var localized string ControlsTitleText;",localized
+2656,MenuControlsEditWeapons,Kizoky,14,20,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                               
+                                  
+                                                                               
+
+var localized string ControlsTitleText;",localized
+2657,MenuControlsEditWeapons2,Kizoky,14,20,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                               
+                                  
+                                                                               
+
+var localized string ControlsTitleText;",localized
+2660,SubActionSceneProps,STP,23,25,PARSED,Prop,"
+
+var(SceneProps) ESceneProp			Prop;","
+
+var(SceneProps) ESceneProp			Prop;",
+2660,SubActionSceneProps,STP,25,26,PARSED,bValue,"
+var(SceneProps) bool				bValue;","
+var(SceneProps) bool				bValue;",
+2660,SubActionSceneProps,Kizoky,23,25,PARSED,Prop,"
+
+var(SceneProps) ESceneProp			Prop;","
+
+var(SceneProps) ESceneProp			Prop;",
+2660,SubActionSceneProps,Kizoky,25,26,PARSED,bValue,"
+var(SceneProps) bool				bValue;","
+var(SceneProps) bool				bValue;",
+2667,WorkshopMapListFrameCW,Kizoky,1,3,PARSED,Frame,"
+
+var UWindowControlFrame Frame;","
+
+var UWindowControlFrame Frame;",
+2669,SubActionTitle,STP,13,20,PARSED,CameraEffect,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var(Title) editinline CameraEffect	CameraEffect;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var(Title) editinline CameraEffect	CameraEffect;",editinline
+2669,SubActionTitle,STP,20,21,PARSED,MinAlpha,"
+var(Title) float					MinAlpha;","
+var(Title) float					MinAlpha;",
+2669,SubActionTitle,STP,21,22,PARSED,MaxAlpha,"
+var(Title) float					MaxAlpha;","
+var(Title) float					MaxAlpha;",
+2669,SubActionTitle,STP,22,23,PARSED,FadeInTimePercent,"
+var(Title) float					FadeInTimePercent;","
+var(Title) float					FadeInTimePercent;",
+2669,SubActionTitle,STP,23,24,PARSED,FadeOutTimePercent,"	// percent of total duration to spend fading in
+var(Title) float					FadeOutTimePercent;","	                                                
+var(Title) float					FadeOutTimePercent;",
+2669,SubActionTitle,Kizoky,13,20,PARSED,CameraEffect,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var(Title) editinline CameraEffect	CameraEffect;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var(Title) editinline CameraEffect	CameraEffect;",editinline
+2669,SubActionTitle,Kizoky,20,21,PARSED,MinAlpha,"
+var(Title) float					MinAlpha;","
+var(Title) float					MinAlpha;",
+2669,SubActionTitle,Kizoky,21,22,PARSED,MaxAlpha,"
+var(Title) float					MaxAlpha;","
+var(Title) float					MaxAlpha;",
+2669,SubActionTitle,Kizoky,22,23,PARSED,FadeInTimePercent,"
+var(Title) float					FadeInTimePercent;","
+var(Title) float					FadeInTimePercent;",
+2669,SubActionTitle,Kizoky,23,24,PARSED,FadeOutTimePercent,"	// percent of total duration to spend fading in
+var(Title) float					FadeOutTimePercent;","	                                               
+var(Title) float					FadeOutTimePercent;",
+2674,CameraTitle,STP,16,23,PARSED,OverlayColor,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var() color		OverlayColor;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var() color		OverlayColor;",
+2674,CameraTitle,STP,23,24,PARSED,OverlayMaterial,"
+var() Material	OverlayMaterial;","
+var() Material	OverlayMaterial;",
+2674,CameraTitle,STP,24,25,PARSED,OverlaySizeFactor,"	// what to display
+var() float		OverlaySizeFactor;","	                   
+var() float		OverlaySizeFactor;",
+2674,CameraTitle,STP,25,26,PARSED,OverlayXPos,"	// size relative to screen width (1.0=full width, 0.5=half, etc.)
+var() float		OverlayXPos;","	                                                                  
+var() float		OverlayXPos;",
+2674,CameraTitle,STP,26,27,PARSED,OverlayYPos,"		// center of object as % of width (0.0=left, 1.0=right)
+var() float		OverlayYPos;","		                                                        
+var() float		OverlayYPos;",
+2674,CameraTitle,STP,27,28,PARSED,OverlayStyle,"		// center of object as % of height (0.0=top, 1.0=bottom)
+var() Actor.ERenderStyle OverlayStyle;","		                                                         
+var() Actor.ERenderStyle OverlayStyle;",
+2674,CameraTitle,Kizoky,16,23,PARSED,OverlayColor,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var() color		OverlayColor;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var() color		OverlayColor;",
+2674,CameraTitle,Kizoky,23,24,PARSED,OverlayMaterial,"
+var() Material	OverlayMaterial;","
+var() Material	OverlayMaterial;",
+2674,CameraTitle,Kizoky,24,25,PARSED,OverlaySizeFactor,"	// what to display
+var() float		OverlaySizeFactor;","	                  
+var() float		OverlaySizeFactor;",
+2674,CameraTitle,Kizoky,25,26,PARSED,OverlayXPos,"	// size relative to screen width (1.0=full width, 0.5=half, etc.)
+var() float		OverlayXPos;","	                                                                 
+var() float		OverlayXPos;",
+2674,CameraTitle,Kizoky,26,27,PARSED,OverlayYPos,"		// center of object as % of width (0.0=left, 1.0=right)
+var() float		OverlayYPos;","		                                                       
+var() float		OverlayYPos;",
+2674,CameraTitle,Kizoky,27,28,PARSED,OverlayStyle,"		// center of object as % of height (0.0=top, 1.0=bottom)
+var() Actor.ERenderStyle OverlayStyle;","		                                                        
+var() Actor.ERenderStyle OverlayStyle;",
+2675,CameraText,STP,16,23,PARSED,OverlayColor,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var() color		OverlayColor;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var() color		OverlayColor;",
+2675,CameraText,STP,23,24,PARSED,OverlaySizeFactor,"
+var() float		OverlaySizeFactor;","
+var() float		OverlaySizeFactor;",
+2675,CameraText,STP,24,25,PARSED,OverlayXPos,"	// size relative to screen width (1.0=full width, 0.5=half, etc.)
+var() float		OverlayXPos;","	                                                                  
+var() float		OverlayXPos;",
+2675,CameraText,STP,25,26,PARSED,OverlayYPos,"		// center of object as % of width (0.0=left, 1.0=right)
+var() float		OverlayYPos;","		                                                        
+var() float		OverlayYPos;",
+2675,CameraText,STP,26,28,PARSED,OverlayText,"		// center of object as % of height (0.0=top, 1.0=bottom)
+
+var() String	OverlayText;","		                                                         
+
+var() String	OverlayText;",
+2675,CameraText,STP,28,29,PARSED,OverlayFont,"		// text to display
+var() Font		OverlayFont;","		                   
+var() Font		OverlayFont;",
+2675,CameraText,STP,29,30,PARSED,OverlayShadow,"		// font for text
+var() bool		OverlayShadow;","		                 
+var() bool		OverlayShadow;",
+2675,CameraText,STP,30,31,PARSED,OverlayShadowColor,"		// whether to draw drop shadow
+var() Color		OverlayShadowColor;","		                               
+var() Color		OverlayShadowColor;",
+2675,CameraText,STP,31,32,PARSED,OverlayShadowX,"	// shadow color
+var() float		OverlayShadowX;","	                
+var() float		OverlayShadowX;",
+2675,CameraText,STP,32,33,PARSED,OverlayShadowY,"		// x offset for shadow
+var() float		OverlayShadowY;","		                       
+var() float		OverlayShadowY;",
+2675,CameraText,Kizoky,16,23,PARSED,OverlayColor,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var() color		OverlayColor;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var() color		OverlayColor;",
+2675,CameraText,Kizoky,23,24,PARSED,OverlaySizeFactor,"
+var() float		OverlaySizeFactor;","
+var() float		OverlaySizeFactor;",
+2675,CameraText,Kizoky,24,25,PARSED,OverlayXPos,"	// size relative to screen width (1.0=full width, 0.5=half, etc.)
+var() float		OverlayXPos;","	                                                                 
+var() float		OverlayXPos;",
+2675,CameraText,Kizoky,25,26,PARSED,OverlayYPos,"		// center of object as % of width (0.0=left, 1.0=right)
+var() float		OverlayYPos;","		                                                       
+var() float		OverlayYPos;",
+2675,CameraText,Kizoky,26,28,PARSED,OverlayText,"		// center of object as % of height (0.0=top, 1.0=bottom)
+
+var() String	OverlayText;","		                                                        
+
+var() String	OverlayText;",
+2675,CameraText,Kizoky,28,29,PARSED,OverlayFont,"		// text to display
+var() Font		OverlayFont;","		                  
+var() Font		OverlayFont;",
+2675,CameraText,Kizoky,29,30,PARSED,OverlayShadow,"		// font for text
+var() bool		OverlayShadow;","		                
+var() bool		OverlayShadow;",
+2675,CameraText,Kizoky,30,31,PARSED,OverlayShadowColor,"		// whether to draw drop shadow
+var() Color		OverlayShadowColor;","		                              
+var() Color		OverlayShadowColor;",
+2675,CameraText,Kizoky,31,32,PARSED,OverlayShadowX,"	// shadow color
+var() float		OverlayShadowX;","	               
+var() float		OverlayShadowX;",
+2675,CameraText,Kizoky,32,33,PARSED,OverlayShadowY,"		// x offset for shadow
+var() float		OverlayShadowY;","		                      
+var() float		OverlayShadowY;",
+2677,UBrowserPageWindow,STP,1,3,PARSED,PageHeader,"
+
+var UWindowLabelControl			PageHeader;","
+
+var UWindowLabelControl			PageHeader;",
+2677,UBrowserPageWindow,STP,3,4,PARSED,PageHeaderText,"
+var localized string			PageHeaderText;","
+var localized string			PageHeaderText;",localized
+2677,UBrowserPageWindow,STP,4,6,PARSED,helparea,"
+
+var MenuWrappedTextControl		helparea;","
+
+var MenuWrappedTextControl		helparea;",
+2677,UBrowserPageWindow,STP,6,7,PARSED,HelpHeight,"
+var float						HelpHeight;","
+var float						HelpHeight;",
+2677,UBrowserPageWindow,STP,7,8,PARSED,bHelpArea,"
+var bool						bHelpArea;","
+var bool						bHelpArea;",
+2677,UBrowserPageWindow,STP,8,9,PARSED,HelpColor,"
+var Color						HelpColor;","
+var Color						HelpColor;",
+2677,UBrowserPageWindow,STP,9,11,PARSED,ControlWidthPercent,"
+
+var float						ControlWidthPercent;","
+
+var float						ControlWidthPercent;",
+2677,UBrowserPageWindow,STP,11,12,PARSED,ControlWidth,"
+var float						ControlWidth;","
+var float						ControlWidth;",
+2677,UBrowserPageWindow,STP,12,13,PARSED,ControlLeft,"
+var float						ControlLeft;","
+var float						ControlLeft;",
+2677,UBrowserPageWindow,STP,13,14,PARSED,EditWidth,"
+var float						EditWidth;","
+var float						EditWidth;",
+2677,UBrowserPageWindow,STP,14,15,PARSED,CheckWidth,"
+var float						CheckWidth;","
+var float						CheckWidth;",
+2677,UBrowserPageWindow,STP,15,16,PARSED,ControlFont,"
+var int							ControlFont;","
+var int							ControlFont;",
+2677,UBrowserPageWindow,STP,16,18,PARSED,ControlHeight,"
+
+var const float					ControlHeight;","
+
+var const float					ControlHeight;",const
+2677,UBrowserPageWindow,STP,18,19,PARSED,ControlOffset,"
+var float						ControlOffset;","
+var float						ControlOffset;",
+2677,UBrowserPageWindow,STP,19,20,PARSED,BodyTop,"
+var float						BodyTop;","
+var float						BodyTop;",
+2677,UBrowserPageWindow,STP,20,21,PARSED,BodyHeight,"
+var float						BodyHeight;","
+var float						BodyHeight;",
+2677,UBrowserPageWindow,STP,21,22,PARSED,BodyLeft,"
+var float						BodyLeft;","
+var float						BodyLeft;",
+2677,UBrowserPageWindow,STP,22,23,PARSED,BodyWidth,"
+var float						BodyWidth;","
+var float						BodyWidth;",
+2677,UBrowserPageWindow,STP,23,24,PARSED,TC,"
+var Color						TC;","
+var Color						TC;",
+2677,UBrowserPageWindow,STP,24,25,PARSED,BodyBorderLeftRight,"
+var const float					BodyBorderLeftRight;","
+var const float					BodyBorderLeftRight;",const
+2677,UBrowserPageWindow,STP,25,27,PARSED,SmallEditBoxWidth,"
+
+var const float					SmallEditBoxWidth;","
+
+var const float					SmallEditBoxWidth;",const
+2677,UBrowserPageWindow,Kizoky,1,3,PARSED,PageHeader,"
+
+var UWindowLabelControl			PageHeader;","
+
+var UWindowLabelControl			PageHeader;",
+2677,UBrowserPageWindow,Kizoky,3,4,PARSED,PageHeaderText,"
+var localized string			PageHeaderText;","
+var localized string			PageHeaderText;",localized
+2677,UBrowserPageWindow,Kizoky,4,6,PARSED,helparea,"
+
+var MenuWrappedTextControl		helparea;","
+
+var MenuWrappedTextControl		helparea;",
+2677,UBrowserPageWindow,Kizoky,6,7,PARSED,HelpHeight,"
+var float						HelpHeight;","
+var float						HelpHeight;",
+2677,UBrowserPageWindow,Kizoky,7,8,PARSED,bHelpArea,"
+var bool						bHelpArea;","
+var bool						bHelpArea;",
+2677,UBrowserPageWindow,Kizoky,8,9,PARSED,HelpColor,"
+var Color						HelpColor;","
+var Color						HelpColor;",
+2677,UBrowserPageWindow,Kizoky,9,11,PARSED,ControlWidthPercent,"
+
+var float						ControlWidthPercent;","
+
+var float						ControlWidthPercent;",
+2677,UBrowserPageWindow,Kizoky,11,12,PARSED,ControlWidth,"
+var float						ControlWidth;","
+var float						ControlWidth;",
+2677,UBrowserPageWindow,Kizoky,12,13,PARSED,ControlLeft,"
+var float						ControlLeft;","
+var float						ControlLeft;",
+2677,UBrowserPageWindow,Kizoky,13,14,PARSED,EditWidth,"
+var float						EditWidth;","
+var float						EditWidth;",
+2677,UBrowserPageWindow,Kizoky,14,15,PARSED,CheckWidth,"
+var float						CheckWidth;","
+var float						CheckWidth;",
+2677,UBrowserPageWindow,Kizoky,15,16,PARSED,ControlFont,"
+var int							ControlFont;","
+var int							ControlFont;",
+2677,UBrowserPageWindow,Kizoky,16,18,PARSED,ControlHeight,"
+
+var const float					ControlHeight;","
+
+var const float					ControlHeight;",const
+2677,UBrowserPageWindow,Kizoky,18,19,PARSED,ControlOffset,"
+var float						ControlOffset;","
+var float						ControlOffset;",
+2677,UBrowserPageWindow,Kizoky,19,20,PARSED,BodyTop,"
+var float						BodyTop;","
+var float						BodyTop;",
+2677,UBrowserPageWindow,Kizoky,20,21,PARSED,BodyHeight,"
+var float						BodyHeight;","
+var float						BodyHeight;",
+2677,UBrowserPageWindow,Kizoky,21,22,PARSED,BodyLeft,"
+var float						BodyLeft;","
+var float						BodyLeft;",
+2677,UBrowserPageWindow,Kizoky,22,23,PARSED,BodyWidth,"
+var float						BodyWidth;","
+var float						BodyWidth;",
+2677,UBrowserPageWindow,Kizoky,23,24,PARSED,TC,"
+var Color						TC;","
+var Color						TC;",
+2677,UBrowserPageWindow,Kizoky,24,25,PARSED,BodyBorderLeftRight,"
+var const float					BodyBorderLeftRight;","
+var const float					BodyBorderLeftRight;",const
+2677,UBrowserPageWindow,Kizoky,25,27,PARSED,SmallEditBoxWidth,"
+
+var const float					SmallEditBoxWidth;","
+
+var const float					SmallEditBoxWidth;",const
+2678,UBrowserServerListWindow,STP,2,4,PARSED,ServerListTitle,"
+
+var config string				ServerListTitle;","
+
+var config string				ServerListTitle;",config
+2678,UBrowserServerListWindow,STP,4,5,PARSED,ListFactories,"	// Non-localized page title
+var config string				ListFactories[10];","	                            
+var config string				ListFactories[10];",config
+2678,UBrowserServerListWindow,STP,5,6,PARSED,URLAppend,"
+var config string				URLAppend;","
+var config string				URLAppend;",config
+2678,UBrowserServerListWindow,STP,6,7,PARSED,AutoRefreshTime,"
+var config int					AutoRefreshTime;","
+var config int					AutoRefreshTime;",config
+2678,UBrowserServerListWindow,STP,7,8,PARSED,bNoAutoSort,"
+var config bool					bNoAutoSort;","
+var config bool					bNoAutoSort;",config
+2678,UBrowserServerListWindow,STP,8,9,PARSED,bHidden,"
+var config bool					bHidden;","
+var config bool					bHidden;",config
+2678,UBrowserServerListWindow,STP,9,10,PARSED,bFallbackFactories,"
+var config bool					bFallbackFactories;","
+var config bool					bFallbackFactories;",config
+2678,UBrowserServerListWindow,STP,10,12,PARSED,MainWindow,"
+
+var UBrowserMainClientWindow	MainWindow;","
+
+var UBrowserMainClientWindow	MainWindow;",
+2678,UBrowserServerListWindow,STP,12,14,PARSED,ServerListClassName,"
+
+var string						ServerListClassName;","
+
+var string						ServerListClassName;",
+2678,UBrowserServerListWindow,STP,14,15,PARSED,ServerListClass,"
+var class<UBrowserServerList>	ServerListClass;","
+var class<UBrowserServerList>	ServerListClass;",
+2678,UBrowserServerListWindow,STP,15,17,PARSED,PingedList,"
+
+var UBrowserServerList			PingedList;","
+
+var UBrowserServerList			PingedList;",
+2678,UBrowserServerListWindow,STP,17,18,PARSED,UnpingedList,"
+var UBrowserServerList			UnpingedList;","
+var UBrowserServerList			UnpingedList;",
+2678,UBrowserServerListWindow,STP,18,20,PARSED,Factories,"
+
+var UBrowserServerListFactory	Factories[10];","
+
+var UBrowserServerListFactory	Factories[10];",
+2678,UBrowserServerListWindow,STP,20,21,PARSED,QueryDone,"
+var int							QueryDone[10];","
+var int							QueryDone[10];",
+2678,UBrowserServerListWindow,STP,21,22,PARSED,Grid,"
+var UBrowserServerGrid			Grid;","
+var UBrowserServerGrid			Grid;",
+2678,UBrowserServerListWindow,STP,22,23,PARSED,GridClass,"
+var string						GridClass;","
+var string						GridClass;",
+2678,UBrowserServerListWindow,STP,23,24,PARSED,TimeElapsed,"
+var float						TimeElapsed;","
+var float						TimeElapsed;",
+2678,UBrowserServerListWindow,STP,24,25,PARSED,bPingSuspend,"
+var bool						bPingSuspend;","
+var bool						bPingSuspend;",
+2678,UBrowserServerListWindow,STP,25,26,PARSED,bPingResume,"
+var bool						bPingResume;","
+var bool						bPingResume;",
+2678,UBrowserServerListWindow,STP,26,27,PARSED,bPingResumeIntial,"
+var bool						bPingResumeIntial;","
+var bool						bPingResumeIntial;",
+2678,UBrowserServerListWindow,STP,27,28,PARSED,bNoSort,"
+var bool						bNoSort;","
+var bool						bNoSort;",
+2678,UBrowserServerListWindow,STP,28,29,PARSED,bSuspendPingOnClose,"
+var bool						bSuspendPingOnClose;","
+var bool						bSuspendPingOnClose;",
+2678,UBrowserServerListWindow,STP,29,30,PARSED,SubsetList,"
+var UBrowserSubsetList			SubsetList;","
+var UBrowserSubsetList			SubsetList;",
+2678,UBrowserServerListWindow,STP,30,31,PARSED,SupersetList,"
+var UBrowserSupersetList		SupersetList;","
+var UBrowserSupersetList		SupersetList;",
+2678,UBrowserServerListWindow,STP,31,32,PARSED,RightClickMenuClass,"
+var class<UBrowserRightClickMenu>	RightClickMenuClass;","
+var class<UBrowserRightClickMenu>	RightClickMenuClass;",
+2678,UBrowserServerListWindow,STP,32,33,PARSED,bShowFailedServers,"
+var bool						bShowFailedServers;","
+var bool						bShowFailedServers;",
+2678,UBrowserServerListWindow,STP,33,34,PARSED,bHadInitialRefresh,"
+var bool						bHadInitialRefresh;","
+var bool						bHadInitialRefresh;",
+2678,UBrowserServerListWindow,STP,34,35,PARSED,FallbackFactory,"
+var int							FallbackFactory;","
+var int							FallbackFactory;",
+2678,UBrowserServerListWindow,STP,35,37,PARSED,ServerDetailsCheck,"
+
+var UWindowCheckbox				ServerDetailsCheck;","
+
+var UWindowCheckbox				ServerDetailsCheck;",
+2678,UBrowserServerListWindow,STP,37,38,PARSED,ServerDetailsText,"		// Show server info, player list, screenshot...
+var localized string			ServerDetailsText;","		                                                
+var localized string			ServerDetailsText;",localized
+2678,UBrowserServerListWindow,STP,38,39,PARSED,ServerDetailsHelp,"
+var localized string			ServerDetailsHelp;","
+var localized string			ServerDetailsHelp;",localized
+2678,UBrowserServerListWindow,STP,39,41,PARSED,RefreshList,"
+
+var UWindowSmallButton			RefreshList;","
+
+var UWindowSmallButton			RefreshList;",
+2678,UBrowserServerListWindow,STP,41,42,PARSED,RefreshListName,"
+var localized string			RefreshListName;","
+var localized string			RefreshListName;",localized
+2678,UBrowserServerListWindow,STP,42,43,PARSED,RefreshListHelp,"
+var localized string			RefreshListHelp;","
+var localized string			RefreshListHelp;",localized
+2678,UBrowserServerListWindow,STP,43,45,PARSED,PingAll,"
+
+var UWindowSmallButton			PingAll;","
+
+var UWindowSmallButton			PingAll;",
+2678,UBrowserServerListWindow,STP,45,46,PARSED,PingAllName,"
+var localized string			PingAllName;","
+var localized string			PingAllName;",localized
+2678,UBrowserServerListWindow,STP,46,47,PARSED,PingAllHelp,"
+var localized string			PingAllHelp;","
+var localized string			PingAllHelp;",localized
+2678,UBrowserServerListWindow,STP,47,49,PARSED,Join,"
+
+var UWindowSmallButton			Join;","
+
+var UWindowSmallButton			Join;",
+2678,UBrowserServerListWindow,STP,49,50,PARSED,JoinName,"
+var localized string			JoinName;","
+var localized string			JoinName;",localized
+2678,UBrowserServerListWindow,STP,50,51,PARSED,JoinHelp,"
+var localized string			JoinHelp;","
+var localized string			JoinHelp;",localized
+2678,UBrowserServerListWindow,STP,51,53,PARSED,VSplitter,"
+
+var UWindowVSplitter			VSplitter;","
+
+var UWindowVSplitter			VSplitter;",
+2678,UBrowserServerListWindow,STP,53,54,PARSED,InfoWindow,"
+var UBrowserInfoWindow			InfoWindow;","
+var UBrowserInfoWindow			InfoWindow;",
+2678,UBrowserServerListWindow,STP,54,55,PARSED,InfoClient,"
+var UBrowserInfoClientWindow	InfoClient;","
+var UBrowserInfoClientWindow	InfoClient;",
+2678,UBrowserServerListWindow,STP,55,56,PARSED,InfoItem,"
+var UBrowserServerList			InfoItem;","
+var UBrowserServerList			InfoItem;",
+2678,UBrowserServerListWindow,STP,56,57,PARSED,InfoName,"
+var localized string			InfoName;","
+var localized string			InfoName;",localized
+2678,UBrowserServerListWindow,STP,57,59,PARSED,BevelTop,"
+
+var float						BevelTop;","
+
+var float						BevelTop;",
+2678,UBrowserServerListWindow,STP,59,60,PARSED,BevelHeight,"
+var float						BevelHeight;","
+var float						BevelHeight;",
+2678,UBrowserServerListWindow,STP,60,61,PARSED,ButtonTextPadding,"
+var float						ButtonTextPadding;","
+var float						ButtonTextPadding;",
+2678,UBrowserServerListWindow,STP,61,62,PARSED,ButtonSpacing,"
+var float						ButtonSpacing;","
+var float						ButtonSpacing;",
+2678,UBrowserServerListWindow,STP,64,66,PARSED,PlayerCountLeader,"
+
+var localized string			PlayerCountLeader;","
+
+var localized string			PlayerCountLeader;",localized
+2678,UBrowserServerListWindow,STP,66,67,PARSED,ServerCountLeader,"
+var localized string			ServerCountLeader;","
+var localized string			ServerCountLeader;",localized
+2678,UBrowserServerListWindow,STP,78,80,PARSED,PlayerCountName,"
+
+var localized string			PlayerCountName;","
+
+var localized string			PlayerCountName;",localized
+2678,UBrowserServerListWindow,STP,80,81,PARSED,ServerCountName,"
+var localized string			ServerCountName;","
+var localized string			ServerCountName;",localized
+2678,UBrowserServerListWindow,STP,81,82,PARSED,QueryServerText,"
+var	localized string			QueryServerText;","
+var	localized string			QueryServerText;",localized
+2678,UBrowserServerListWindow,STP,82,83,PARSED,QueryFailedText,"
+var	localized string			QueryFailedText;","
+var	localized string			QueryFailedText;",localized
+2678,UBrowserServerListWindow,STP,83,84,PARSED,PingingText,"
+var	localized string			PingingText;","
+var	localized string			PingingText;",localized
+2678,UBrowserServerListWindow,STP,84,85,PARSED,CompleteText,"
+var	localized string			CompleteText;","
+var	localized string			CompleteText;",localized
+2678,UBrowserServerListWindow,STP,85,87,PARSED,ErrorString,"
+
+var string						ErrorString;","
+
+var string						ErrorString;",
+2678,UBrowserServerListWindow,STP,87,88,PARSED,PingState,"
+var EPingState					PingState;","
+var EPingState					PingState;",
+2678,UBrowserServerListWindow,Kizoky,2,4,PARSED,ServerListTitle,"
+
+var config string				ServerListTitle;","
+
+var config string				ServerListTitle;",config
+2678,UBrowserServerListWindow,Kizoky,4,5,PARSED,ListFactories,"	// Non-localized page title
+var config string				ListFactories[10];","	                           
+var config string				ListFactories[10];",config
+2678,UBrowserServerListWindow,Kizoky,5,6,PARSED,URLAppend,"
+var config string				URLAppend;","
+var config string				URLAppend;",config
+2678,UBrowserServerListWindow,Kizoky,6,7,PARSED,AutoRefreshTime,"
+var config int					AutoRefreshTime;","
+var config int					AutoRefreshTime;",config
+2678,UBrowserServerListWindow,Kizoky,7,8,PARSED,bNoAutoSort,"
+var config bool					bNoAutoSort;","
+var config bool					bNoAutoSort;",config
+2678,UBrowserServerListWindow,Kizoky,8,9,PARSED,bHidden,"
+var config bool					bHidden;","
+var config bool					bHidden;",config
+2678,UBrowserServerListWindow,Kizoky,9,10,PARSED,bFallbackFactories,"
+var config bool					bFallbackFactories;","
+var config bool					bFallbackFactories;",config
+2678,UBrowserServerListWindow,Kizoky,10,12,PARSED,bGameTypeCol,"
+// RWS Change: Game Type column for all and lan
+var config bool					bGameTypeCol;","
+                                               
+var config bool					bGameTypeCol;",config
+2678,UBrowserServerListWindow,Kizoky,12,14,PARSED,MainWindow,"
+
+var UBrowserMainClientWindow	MainWindow;","
+
+var UBrowserMainClientWindow	MainWindow;",
+2678,UBrowserServerListWindow,Kizoky,14,16,PARSED,ServerListClassName,"
+
+var string						ServerListClassName;","
+
+var string						ServerListClassName;",
+2678,UBrowserServerListWindow,Kizoky,16,17,PARSED,ServerListClass,"
+var class<UBrowserServerList>	ServerListClass;","
+var class<UBrowserServerList>	ServerListClass;",
+2678,UBrowserServerListWindow,Kizoky,17,19,PARSED,PingedList,"
+
+var UBrowserServerList			PingedList;","
+
+var UBrowserServerList			PingedList;",
+2678,UBrowserServerListWindow,Kizoky,19,20,PARSED,UnpingedList,"
+var UBrowserServerList			UnpingedList;","
+var UBrowserServerList			UnpingedList;",
+2678,UBrowserServerListWindow,Kizoky,20,22,PARSED,Factories,"
+
+var UBrowserServerListFactory	Factories[10];","
+
+var UBrowserServerListFactory	Factories[10];",
+2678,UBrowserServerListWindow,Kizoky,22,23,PARSED,QueryDone,"
+var int							QueryDone[10];","
+var int							QueryDone[10];",
+2678,UBrowserServerListWindow,Kizoky,23,24,PARSED,Grid,"
+var UBrowserServerGrid			Grid;","
+var UBrowserServerGrid			Grid;",
+2678,UBrowserServerListWindow,Kizoky,24,25,PARSED,GridClass,"
+var string						GridClass;","
+var string						GridClass;",
+2678,UBrowserServerListWindow,Kizoky,25,26,PARSED,TimeElapsed,"
+var float						TimeElapsed;","
+var float						TimeElapsed;",
+2678,UBrowserServerListWindow,Kizoky,26,27,PARSED,bPingSuspend,"
+var bool						bPingSuspend;","
+var bool						bPingSuspend;",
+2678,UBrowserServerListWindow,Kizoky,27,28,PARSED,bPingResume,"
+var bool						bPingResume;","
+var bool						bPingResume;",
+2678,UBrowserServerListWindow,Kizoky,28,29,PARSED,bPingResumeIntial,"
+var bool						bPingResumeIntial;","
+var bool						bPingResumeIntial;",
+2678,UBrowserServerListWindow,Kizoky,29,30,PARSED,bNoSort,"
+var bool						bNoSort;","
+var bool						bNoSort;",
+2678,UBrowserServerListWindow,Kizoky,30,31,PARSED,bSuspendPingOnClose,"
+var bool						bSuspendPingOnClose;","
+var bool						bSuspendPingOnClose;",
+2678,UBrowserServerListWindow,Kizoky,31,32,PARSED,SubsetList,"
+var UBrowserSubsetList			SubsetList;","
+var UBrowserSubsetList			SubsetList;",
+2678,UBrowserServerListWindow,Kizoky,32,33,PARSED,SupersetList,"
+var UBrowserSupersetList		SupersetList;","
+var UBrowserSupersetList		SupersetList;",
+2678,UBrowserServerListWindow,Kizoky,33,34,PARSED,RightClickMenuClass,"
+var class<UBrowserRightClickMenu>	RightClickMenuClass;","
+var class<UBrowserRightClickMenu>	RightClickMenuClass;",
+2678,UBrowserServerListWindow,Kizoky,34,35,PARSED,bShowFailedServers,"
+var bool						bShowFailedServers;","
+var bool						bShowFailedServers;",
+2678,UBrowserServerListWindow,Kizoky,35,36,PARSED,bHadInitialRefresh,"
+var bool						bHadInitialRefresh;","
+var bool						bHadInitialRefresh;",
+2678,UBrowserServerListWindow,Kizoky,36,37,PARSED,FallbackFactory,"
+var int							FallbackFactory;","
+var int							FallbackFactory;",
+2678,UBrowserServerListWindow,Kizoky,37,39,PARSED,ServerDetailsCheck,"
+
+var UWindowCheckbox				ServerDetailsCheck;","
+
+var UWindowCheckbox				ServerDetailsCheck;",
+2678,UBrowserServerListWindow,Kizoky,39,40,PARSED,ServerDetailsText,"		// Show server info, player list, screenshot...
+var localized string			ServerDetailsText;","		                                               
+var localized string			ServerDetailsText;",localized
+2678,UBrowserServerListWindow,Kizoky,40,41,PARSED,ServerDetailsHelp,"
+var localized string			ServerDetailsHelp;","
+var localized string			ServerDetailsHelp;",localized
+2678,UBrowserServerListWindow,Kizoky,41,43,PARSED,RefreshList,"
+
+var UWindowSmallButton			RefreshList;","
+
+var UWindowSmallButton			RefreshList;",
+2678,UBrowserServerListWindow,Kizoky,43,44,PARSED,RefreshListName,"
+var localized string			RefreshListName;","
+var localized string			RefreshListName;",localized
+2678,UBrowserServerListWindow,Kizoky,44,45,PARSED,RefreshListHelp,"
+var localized string			RefreshListHelp;","
+var localized string			RefreshListHelp;",localized
+2678,UBrowserServerListWindow,Kizoky,45,47,PARSED,PingAll,"
+
+var UWindowSmallButton			PingAll;","
+
+var UWindowSmallButton			PingAll;",
+2678,UBrowserServerListWindow,Kizoky,47,48,PARSED,PingAllName,"
+var localized string			PingAllName;","
+var localized string			PingAllName;",localized
+2678,UBrowserServerListWindow,Kizoky,48,49,PARSED,PingAllHelp,"
+var localized string			PingAllHelp;","
+var localized string			PingAllHelp;",localized
+2678,UBrowserServerListWindow,Kizoky,49,51,PARSED,Join,"
+
+var UWindowSmallButton			Join;","
+
+var UWindowSmallButton			Join;",
+2678,UBrowserServerListWindow,Kizoky,51,52,PARSED,JoinName,"
+var localized string			JoinName;","
+var localized string			JoinName;",localized
+2678,UBrowserServerListWindow,Kizoky,52,53,PARSED,JoinHelp,"
+var localized string			JoinHelp;","
+var localized string			JoinHelp;",localized
+2678,UBrowserServerListWindow,Kizoky,53,55,PARSED,VSplitter,"
+
+var UWindowVSplitter			VSplitter;","
+
+var UWindowVSplitter			VSplitter;",
+2678,UBrowserServerListWindow,Kizoky,55,56,PARSED,InfoWindow,"
+var UBrowserInfoWindow			InfoWindow;","
+var UBrowserInfoWindow			InfoWindow;",
+2678,UBrowserServerListWindow,Kizoky,56,57,PARSED,InfoClient,"
+var UBrowserInfoClientWindow	InfoClient;","
+var UBrowserInfoClientWindow	InfoClient;",
+2678,UBrowserServerListWindow,Kizoky,57,58,PARSED,InfoItem,"
+var UBrowserServerList			InfoItem;","
+var UBrowserServerList			InfoItem;",
+2678,UBrowserServerListWindow,Kizoky,58,59,PARSED,InfoName,"
+var localized string			InfoName;","
+var localized string			InfoName;",localized
+2678,UBrowserServerListWindow,Kizoky,59,61,PARSED,BevelTop,"
+
+var float						BevelTop;","
+
+var float						BevelTop;",
+2678,UBrowserServerListWindow,Kizoky,61,62,PARSED,BevelHeight,"
+var float						BevelHeight;","
+var float						BevelHeight;",
+2678,UBrowserServerListWindow,Kizoky,62,63,PARSED,ButtonTextPadding,"
+var float						ButtonTextPadding;","
+var float						ButtonTextPadding;",
+2678,UBrowserServerListWindow,Kizoky,63,64,PARSED,ButtonSpacing,"
+var float						ButtonSpacing;","
+var float						ButtonSpacing;",
+2678,UBrowserServerListWindow,Kizoky,66,68,PARSED,PlayerCountLeader,"
+
+var localized string			PlayerCountLeader;","
+
+var localized string			PlayerCountLeader;",localized
+2678,UBrowserServerListWindow,Kizoky,68,69,PARSED,ServerCountLeader,"
+var localized string			ServerCountLeader;","
+var localized string			ServerCountLeader;",localized
+2678,UBrowserServerListWindow,Kizoky,80,82,PARSED,PlayerCountName,"
+
+var localized string			PlayerCountName;","
+
+var localized string			PlayerCountName;",localized
+2678,UBrowserServerListWindow,Kizoky,82,83,PARSED,ServerCountName,"
+var localized string			ServerCountName;","
+var localized string			ServerCountName;",localized
+2678,UBrowserServerListWindow,Kizoky,83,84,PARSED,QueryServerText,"
+var	localized string			QueryServerText;","
+var	localized string			QueryServerText;",localized
+2678,UBrowserServerListWindow,Kizoky,84,85,PARSED,QueryFailedText,"
+var	localized string			QueryFailedText;","
+var	localized string			QueryFailedText;",localized
+2678,UBrowserServerListWindow,Kizoky,85,86,PARSED,PingingText,"
+var	localized string			PingingText;","
+var	localized string			PingingText;",localized
+2678,UBrowserServerListWindow,Kizoky,86,87,PARSED,CompleteText,"
+var	localized string			CompleteText;","
+var	localized string			CompleteText;",localized
+2678,UBrowserServerListWindow,Kizoky,87,89,PARSED,ErrorString,"
+
+var string						ErrorString;","
+
+var string						ErrorString;",
+2678,UBrowserServerListWindow,Kizoky,89,90,PARSED,PingState,"
+var EPingState					PingState;","
+var EPingState					PingState;",
+2679,UBrowserServerPing,STP,4,6,PARSED,Server,"
+
+var UBrowserServerList	Server;","
+
+var UBrowserServerList	Server;",
+2679,UBrowserServerPing,STP,6,8,PARSED,ServerIPAddr,"
+
+var IpAddr				ServerIPAddr;","
+
+var IpAddr				ServerIPAddr;",
+2679,UBrowserServerPing,STP,8,9,PARSED,RequestSentTime,"
+var float				RequestSentTime;","
+var float				RequestSentTime;",
+2679,UBrowserServerPing,STP,9,10,PARSED,LastDelta,"
+var float				LastDelta;","
+var float				LastDelta;",
+2679,UBrowserServerPing,STP,10,11,PARSED,QueryState,"
+var name				QueryState;","
+var name				QueryState;",
+2679,UBrowserServerPing,STP,11,12,PARSED,bInitial,"
+var bool				bInitial;","
+var bool				bInitial;",
+2679,UBrowserServerPing,STP,12,13,PARSED,bJustThisServer,"
+var bool				bJustThisServer;","
+var bool				bJustThisServer;",
+2679,UBrowserServerPing,STP,13,14,PARSED,bNoSort,"
+var bool				bNoSort;","
+var bool				bNoSort;",
+2679,UBrowserServerPing,STP,14,15,PARSED,PingAttempts,"
+var int					PingAttempts;","
+var int					PingAttempts;",
+2679,UBrowserServerPing,STP,15,16,PARSED,AttemptNumber,"
+var int					AttemptNumber;","
+var int					AttemptNumber;",
+2679,UBrowserServerPing,STP,16,17,PARSED,BindAttempts,"
+var int					BindAttempts;","
+var int					BindAttempts;",
+2679,UBrowserServerPing,STP,17,19,PARSED,AdminEmailText,"
+
+var localized string	AdminEmailText;","
+
+var localized string	AdminEmailText;",localized
+2679,UBrowserServerPing,STP,19,20,PARSED,AdminNameText,"
+var localized string	AdminNameText;","
+var localized string	AdminNameText;",localized
+2679,UBrowserServerPing,STP,20,21,PARSED,ChangeLevelsText,"
+var localized string	ChangeLevelsText;","
+var localized string	ChangeLevelsText;",localized
+2679,UBrowserServerPing,STP,21,22,PARSED,MultiplayerBotsText,"
+var localized string	MultiplayerBotsText;","
+var localized string	MultiplayerBotsText;",localized
+2679,UBrowserServerPing,STP,22,23,PARSED,FragLimitText,"
+var localized string	FragLimitText;","
+var localized string	FragLimitText;",localized
+2679,UBrowserServerPing,STP,23,24,PARSED,TimeLimitText,"
+var localized string	TimeLimitText;","
+var localized string	TimeLimitText;",localized
+2679,UBrowserServerPing,STP,24,25,PARSED,GameModeText,"
+var localized string	GameModeText;","
+var localized string	GameModeText;",localized
+2679,UBrowserServerPing,STP,25,26,PARSED,GameTypeText,"
+var localized string	GameTypeText;","
+var localized string	GameTypeText;",localized
+2679,UBrowserServerPing,STP,26,27,PARSED,GameVersionText,"
+var localized string	GameVersionText;","
+var localized string	GameVersionText;",localized
+2679,UBrowserServerPing,STP,27,28,PARSED,WorldLogText,"
+var localized string	WorldLogText;","
+var localized string	WorldLogText;",localized
+2679,UBrowserServerPing,STP,28,29,PARSED,MutatorsText,"
+var localized string	MutatorsText;","
+var localized string	MutatorsText;",localized
+2679,UBrowserServerPing,STP,29,30,PARSED,TrueString,"
+var localized string	TrueString;","
+var localized string	TrueString;",localized
+2679,UBrowserServerPing,STP,30,31,PARSED,FalseString,"
+var localized string	FalseString;","
+var localized string	FalseString;",localized
+2679,UBrowserServerPing,STP,31,32,PARSED,ServerAddressText,"
+var localized string	ServerAddressText;","
+var localized string	ServerAddressText;",localized
+2679,UBrowserServerPing,STP,32,33,PARSED,MinPlayersText,"
+var localized string	MinPlayersText;","
+var localized string	MinPlayersText;",localized
+2679,UBrowserServerPing,STP,33,34,PARSED,PlayersText,"
+var localized string	PlayersText;","
+var localized string	PlayersText;",localized
+2679,UBrowserServerPing,STP,34,35,PARSED,MaxTeamsText,"
+var localized string	MaxTeamsText;","
+var localized string	MaxTeamsText;",localized
+2679,UBrowserServerPing,STP,35,36,PARSED,BalanceTeamsText,"
+var localized string	BalanceTeamsText;","
+var localized string	BalanceTeamsText;",localized
+2679,UBrowserServerPing,STP,36,37,PARSED,PlayersBalanceTeamsText,"
+var localized string	PlayersBalanceTeamsText;","
+var localized string	PlayersBalanceTeamsText;",localized
+2679,UBrowserServerPing,STP,37,38,PARSED,FriendlyFireText,"
+var localized string	FriendlyFireText;","
+var localized string	FriendlyFireText;",localized
+2679,UBrowserServerPing,STP,38,39,PARSED,MinNetVersionText,"
+var localized string	MinNetVersionText;","
+var localized string	MinNetVersionText;",localized
+2679,UBrowserServerPing,STP,39,40,PARSED,BotSkillText,"
+var localized string	BotSkillText;","
+var localized string	BotSkillText;",localized
+2679,UBrowserServerPing,STP,40,41,PARSED,TournamentText,"
+var localized string	TournamentText;","
+var localized string	TournamentText;",localized
+2679,UBrowserServerPing,STP,41,42,PARSED,ServerModeText,"
+var localized string	ServerModeText;","
+var localized string	ServerModeText;",localized
+2679,UBrowserServerPing,STP,42,43,PARSED,DedicatedText,"
+var localized string	DedicatedText;","
+var localized string	DedicatedText;",localized
+2679,UBrowserServerPing,STP,43,44,PARSED,NonDedicatedText,"
+var localized string	NonDedicatedText;","
+var localized string	NonDedicatedText;",localized
+2679,UBrowserServerPing,STP,44,45,PARSED,WorldLogWorkingText,"
+var localized string	WorldLogWorkingText;","
+var localized string	WorldLogWorkingText;",localized
+2679,UBrowserServerPing,STP,45,46,PARSED,WorldLogWorkingTrue,"
+var localized string	WorldLogWorkingTrue;","
+var localized string	WorldLogWorkingTrue;",localized
+2679,UBrowserServerPing,STP,46,47,PARSED,WorldLogWorkingFalse,"
+var localized string	WorldLogWorkingFalse;","
+var localized string	WorldLogWorkingFalse;",localized
+2679,UBrowserServerPing,STP,47,48,PARSED,PasswordText,"
+var localized string	PasswordText;","
+var localized string	PasswordText;",localized
+2679,UBrowserServerPing,STP,48,51,PARSED,MaxBindAttempts,"
+
+// config
+var config int			MaxBindAttempts;","
+
+          
+var config int			MaxBindAttempts;",config
+2679,UBrowserServerPing,STP,51,52,PARSED,BindRetryTime,"
+var config int			BindRetryTime;","
+var config int			BindRetryTime;",config
+2679,UBrowserServerPing,STP,52,53,PARSED,PingTimeout,"
+var config int			PingTimeout;","
+var config int			PingTimeout;",config
+2679,UBrowserServerPing,STP,53,54,PARSED,bUseMapName,"
+var config bool			bUseMapName;","
+var config bool			bUseMapName;",config
+2679,UBrowserServerPing,Kizoky,4,6,PARSED,Server,"
+
+var UBrowserServerList	Server;","
+
+var UBrowserServerList	Server;",
+2679,UBrowserServerPing,Kizoky,6,8,PARSED,ServerIPAddr,"
+
+var IpAddr				ServerIPAddr;","
+
+var IpAddr				ServerIPAddr;",
+2679,UBrowserServerPing,Kizoky,8,9,PARSED,RequestSentTime,"
+var float				RequestSentTime;","
+var float				RequestSentTime;",
+2679,UBrowserServerPing,Kizoky,9,10,PARSED,LastDelta,"
+var float				LastDelta;","
+var float				LastDelta;",
+2679,UBrowserServerPing,Kizoky,10,11,PARSED,QueryState,"
+var name				QueryState;","
+var name				QueryState;",
+2679,UBrowserServerPing,Kizoky,11,12,PARSED,bInitial,"
+var bool				bInitial;","
+var bool				bInitial;",
+2679,UBrowserServerPing,Kizoky,12,13,PARSED,bJustThisServer,"
+var bool				bJustThisServer;","
+var bool				bJustThisServer;",
+2679,UBrowserServerPing,Kizoky,13,14,PARSED,bNoSort,"
+var bool				bNoSort;","
+var bool				bNoSort;",
+2679,UBrowserServerPing,Kizoky,14,15,PARSED,PingAttempts,"
+var int					PingAttempts;","
+var int					PingAttempts;",
+2679,UBrowserServerPing,Kizoky,15,16,PARSED,AttemptNumber,"
+var int					AttemptNumber;","
+var int					AttemptNumber;",
+2679,UBrowserServerPing,Kizoky,16,17,PARSED,BindAttempts,"
+var int					BindAttempts;","
+var int					BindAttempts;",
+2679,UBrowserServerPing,Kizoky,17,19,PARSED,AdminEmailText,"
+
+var localized string	AdminEmailText;","
+
+var localized string	AdminEmailText;",localized
+2679,UBrowserServerPing,Kizoky,19,20,PARSED,AdminNameText,"
+var localized string	AdminNameText;","
+var localized string	AdminNameText;",localized
+2679,UBrowserServerPing,Kizoky,20,21,PARSED,ChangeLevelsText,"
+var localized string	ChangeLevelsText;","
+var localized string	ChangeLevelsText;",localized
+2679,UBrowserServerPing,Kizoky,21,22,PARSED,MultiplayerBotsText,"
+var localized string	MultiplayerBotsText;","
+var localized string	MultiplayerBotsText;",localized
+2679,UBrowserServerPing,Kizoky,22,23,PARSED,FragLimitText,"
+var localized string	FragLimitText;","
+var localized string	FragLimitText;",localized
+2679,UBrowserServerPing,Kizoky,23,24,PARSED,TimeLimitText,"
+var localized string	TimeLimitText;","
+var localized string	TimeLimitText;",localized
+2679,UBrowserServerPing,Kizoky,24,25,PARSED,GameModeText,"
+var localized string	GameModeText;","
+var localized string	GameModeText;",localized
+2679,UBrowserServerPing,Kizoky,25,26,PARSED,GameTypeText,"
+var localized string	GameTypeText;","
+var localized string	GameTypeText;",localized
+2679,UBrowserServerPing,Kizoky,26,27,PARSED,GameVersionText,"
+var localized string	GameVersionText;","
+var localized string	GameVersionText;",localized
+2679,UBrowserServerPing,Kizoky,27,28,PARSED,WorldLogText,"
+var localized string	WorldLogText;","
+var localized string	WorldLogText;",localized
+2679,UBrowserServerPing,Kizoky,28,29,PARSED,MutatorsText,"
+var localized string	MutatorsText;","
+var localized string	MutatorsText;",localized
+2679,UBrowserServerPing,Kizoky,29,30,PARSED,TrueString,"
+var localized string	TrueString;","
+var localized string	TrueString;",localized
+2679,UBrowserServerPing,Kizoky,30,31,PARSED,FalseString,"
+var localized string	FalseString;","
+var localized string	FalseString;",localized
+2679,UBrowserServerPing,Kizoky,31,32,PARSED,ServerAddressText,"
+var localized string	ServerAddressText;","
+var localized string	ServerAddressText;",localized
+2679,UBrowserServerPing,Kizoky,32,33,PARSED,MinPlayersText,"
+var localized string	MinPlayersText;","
+var localized string	MinPlayersText;",localized
+2679,UBrowserServerPing,Kizoky,33,34,PARSED,PlayersText,"
+var localized string	PlayersText;","
+var localized string	PlayersText;",localized
+2679,UBrowserServerPing,Kizoky,34,35,PARSED,MaxTeamsText,"
+var localized string	MaxTeamsText;","
+var localized string	MaxTeamsText;",localized
+2679,UBrowserServerPing,Kizoky,35,36,PARSED,BalanceTeamsText,"
+var localized string	BalanceTeamsText;","
+var localized string	BalanceTeamsText;",localized
+2679,UBrowserServerPing,Kizoky,36,37,PARSED,PlayersBalanceTeamsText,"
+var localized string	PlayersBalanceTeamsText;","
+var localized string	PlayersBalanceTeamsText;",localized
+2679,UBrowserServerPing,Kizoky,37,38,PARSED,FriendlyFireText,"
+var localized string	FriendlyFireText;","
+var localized string	FriendlyFireText;",localized
+2679,UBrowserServerPing,Kizoky,38,39,PARSED,MinNetVersionText,"
+var localized string	MinNetVersionText;","
+var localized string	MinNetVersionText;",localized
+2679,UBrowserServerPing,Kizoky,39,40,PARSED,BotSkillText,"
+var localized string	BotSkillText;","
+var localized string	BotSkillText;",localized
+2679,UBrowserServerPing,Kizoky,40,41,PARSED,TournamentText,"
+var localized string	TournamentText;","
+var localized string	TournamentText;",localized
+2679,UBrowserServerPing,Kizoky,41,42,PARSED,ServerModeText,"
+var localized string	ServerModeText;","
+var localized string	ServerModeText;",localized
+2679,UBrowserServerPing,Kizoky,42,43,PARSED,DedicatedText,"
+var localized string	DedicatedText;","
+var localized string	DedicatedText;",localized
+2679,UBrowserServerPing,Kizoky,43,44,PARSED,NonDedicatedText,"
+var localized string	NonDedicatedText;","
+var localized string	NonDedicatedText;",localized
+2679,UBrowserServerPing,Kizoky,44,45,PARSED,WorldLogWorkingText,"
+var localized string	WorldLogWorkingText;","
+var localized string	WorldLogWorkingText;",localized
+2679,UBrowserServerPing,Kizoky,45,46,PARSED,WorldLogWorkingTrue,"
+var localized string	WorldLogWorkingTrue;","
+var localized string	WorldLogWorkingTrue;",localized
+2679,UBrowserServerPing,Kizoky,46,47,PARSED,WorldLogWorkingFalse,"
+var localized string	WorldLogWorkingFalse;","
+var localized string	WorldLogWorkingFalse;",localized
+2679,UBrowserServerPing,Kizoky,47,48,PARSED,PasswordText,"
+var localized string	PasswordText;","
+var localized string	PasswordText;",localized
+2679,UBrowserServerPing,Kizoky,48,51,PARSED,MaxBindAttempts,"
+
+// config
+var config int			MaxBindAttempts;","
+
+         
+var config int			MaxBindAttempts;",config
+2679,UBrowserServerPing,Kizoky,51,52,PARSED,BindRetryTime,"
+var config int			BindRetryTime;","
+var config int			BindRetryTime;",config
+2679,UBrowserServerPing,Kizoky,52,53,PARSED,PingTimeout,"
+var config int			PingTimeout;","
+var config int			PingTimeout;",config
+2679,UBrowserServerPing,Kizoky,53,54,PARSED,bUseMapName,"
+var config bool			bUseMapName;","
+var config bool			bUseMapName;",config
+2680,UBrowserIRCPageBase,STP,1,3,PARSED,TextArea,"
+
+var UWindowDynamicTextArea TextArea;","
+
+var UWindowDynamicTextArea TextArea;",
+2680,UBrowserIRCPageBase,STP,3,4,PARSED,EditControl,"
+var UWindowEditControl	EditControl;","
+var UWindowEditControl	EditControl;",
+2680,UBrowserIRCPageBase,STP,4,6,PARSED,TextAreaClass,"
+
+var config string TextAreaClass;","
+
+var config string TextAreaClass;",config
+2680,UBrowserIRCPageBase,STP,6,8,PARSED,HasLeftText,"
+
+var localized string HasLeftText;","
+
+var localized string HasLeftText;",localized
+2680,UBrowserIRCPageBase,STP,8,9,PARSED,HasJoinedText,"
+var localized string HasJoinedText;","
+var localized string HasJoinedText;",localized
+2680,UBrowserIRCPageBase,STP,9,10,PARSED,WasKickedByText,"
+var localized string WasKickedByText;","
+var localized string WasKickedByText;",localized
+2680,UBrowserIRCPageBase,STP,10,11,PARSED,NowKnownAsText,"
+var localized string NowKnownAsText;","
+var localized string NowKnownAsText;",localized
+2680,UBrowserIRCPageBase,STP,11,12,PARSED,QuitText,"
+var localized string QuitText;","
+var localized string QuitText;",localized
+2680,UBrowserIRCPageBase,STP,12,13,PARSED,SetsModeText,"
+var localized string SetsModeText;","
+var localized string SetsModeText;",localized
+2680,UBrowserIRCPageBase,STP,13,15,PARSED,RightClickMenuClass,"
+
+var class<UWindowPulldownMenu> RightClickMenuClass;","
+
+var class<UWindowPulldownMenu> RightClickMenuClass;",
+2680,UBrowserIRCPageBase,STP,15,16,PARSED,Menu,"
+var UWindowPulldownMenu Menu;","
+var UWindowPulldownMenu Menu;",
+2680,UBrowserIRCPageBase,Kizoky,1,3,PARSED,TextArea,"
+
+var UWindowDynamicTextArea TextArea;","
+
+var UWindowDynamicTextArea TextArea;",
+2680,UBrowserIRCPageBase,Kizoky,3,4,PARSED,EditControl,"
+var UWindowEditControl	EditControl;","
+var UWindowEditControl	EditControl;",
+2680,UBrowserIRCPageBase,Kizoky,4,6,PARSED,TextAreaClass,"
+
+var config string TextAreaClass;","
+
+var config string TextAreaClass;",config
+2680,UBrowserIRCPageBase,Kizoky,6,8,PARSED,HasLeftText,"
+
+var localized string HasLeftText;","
+
+var localized string HasLeftText;",localized
+2680,UBrowserIRCPageBase,Kizoky,8,9,PARSED,HasJoinedText,"
+var localized string HasJoinedText;","
+var localized string HasJoinedText;",localized
+2680,UBrowserIRCPageBase,Kizoky,9,10,PARSED,WasKickedByText,"
+var localized string WasKickedByText;","
+var localized string WasKickedByText;",localized
+2680,UBrowserIRCPageBase,Kizoky,10,11,PARSED,NowKnownAsText,"
+var localized string NowKnownAsText;","
+var localized string NowKnownAsText;",localized
+2680,UBrowserIRCPageBase,Kizoky,11,12,PARSED,QuitText,"
+var localized string QuitText;","
+var localized string QuitText;",localized
+2680,UBrowserIRCPageBase,Kizoky,12,13,PARSED,SetsModeText,"
+var localized string SetsModeText;","
+var localized string SetsModeText;",localized
+2680,UBrowserIRCPageBase,Kizoky,13,15,PARSED,RightClickMenuClass,"
+
+var class<UWindowPulldownMenu> RightClickMenuClass;","
+
+var class<UWindowPulldownMenu> RightClickMenuClass;",
+2680,UBrowserIRCPageBase,Kizoky,15,16,PARSED,Menu,"
+var UWindowPulldownMenu Menu;","
+var UWindowPulldownMenu Menu;",
+2681,UBrowserIRCSystemPage,STP,1,3,PARSED,Link,"
+
+var UBrowserIRCLink Link;","
+
+var UBrowserIRCLink Link;",
+2681,UBrowserIRCSystemPage,STP,3,4,PARSED,PageParent,"
+var UWindowPageControl PageParent;","
+var UWindowPageControl PageParent;",
+2681,UBrowserIRCSystemPage,STP,4,6,PARSED,Server,"
+
+var string	Server;","
+
+var string	Server;",
+2681,UBrowserIRCSystemPage,STP,6,7,PARSED,DefaultChannel,"
+var string DefaultChannel;","
+var string DefaultChannel;",
+2681,UBrowserIRCSystemPage,STP,7,9,PARSED,NickName,"
+
+var config string	NickName;","
+
+var config string	NickName;",config
+2681,UBrowserIRCSystemPage,STP,9,10,PARSED,FullName,"
+var config string	FullName;","
+var config string	FullName;",config
+2681,UBrowserIRCSystemPage,STP,10,11,PARSED,OldPlayerName,"
+var config string	OldPlayerName;","
+var config string	OldPlayerName;",config
+2681,UBrowserIRCSystemPage,STP,11,12,PARSED,UserIdent,"
+var config string	UserIdent;","
+var config string	UserIdent;",config
+2681,UBrowserIRCSystemPage,STP,12,14,PARSED,Splitter,"
+
+var UWindowVSplitter Splitter;","
+
+var UWindowVSplitter Splitter;",
+2681,UBrowserIRCSystemPage,STP,14,15,PARSED,SetupClient,"
+var UBrowserIRCSetupClient SetupClient;","
+var UBrowserIRCSetupClient SetupClient;",
+2681,UBrowserIRCSystemPage,STP,15,17,PARSED,bConnected,"
+
+var bool bConnected;","
+
+var bool bConnected;",
+2681,UBrowserIRCSystemPage,STP,17,18,PARSED,bAway,"
+var bool bAway;","
+var bool bAway;",
+2681,UBrowserIRCSystemPage,STP,18,20,PARSED,NotInAChannelText,"
+
+var localized string NotInAChannelText;","
+
+var localized string NotInAChannelText;",localized
+2681,UBrowserIRCSystemPage,STP,20,21,PARSED,KickedFromText,"
+var localized string KickedFromText;","
+var localized string KickedFromText;",localized
+2681,UBrowserIRCSystemPage,STP,21,22,PARSED,ByText,"
+var localized string ByText;","
+var localized string ByText;",localized
+2681,UBrowserIRCSystemPage,STP,22,23,PARSED,IsAwayText,"
+var localized string IsAwayText;","
+var localized string IsAwayText;",localized
+2681,UBrowserIRCSystemPage,Kizoky,1,3,PARSED,Link,"
+
+var UBrowserIRCLink Link;","
+
+var UBrowserIRCLink Link;",
+2681,UBrowserIRCSystemPage,Kizoky,3,4,PARSED,PageParent,"
+var UWindowPageControl PageParent;","
+var UWindowPageControl PageParent;",
+2681,UBrowserIRCSystemPage,Kizoky,4,6,PARSED,Server,"
+
+var string	Server;","
+
+var string	Server;",
+2681,UBrowserIRCSystemPage,Kizoky,6,7,PARSED,DefaultChannel,"
+var string DefaultChannel;","
+var string DefaultChannel;",
+2681,UBrowserIRCSystemPage,Kizoky,7,9,PARSED,NickName,"
+
+var config string	NickName;","
+
+var config string	NickName;",config
+2681,UBrowserIRCSystemPage,Kizoky,9,10,PARSED,FullName,"
+var config string	FullName;","
+var config string	FullName;",config
+2681,UBrowserIRCSystemPage,Kizoky,10,11,PARSED,OldPlayerName,"
+var config string	OldPlayerName;","
+var config string	OldPlayerName;",config
+2681,UBrowserIRCSystemPage,Kizoky,11,12,PARSED,UserIdent,"
+var config string	UserIdent;","
+var config string	UserIdent;",config
+2681,UBrowserIRCSystemPage,Kizoky,12,14,PARSED,Splitter,"
+
+var UWindowVSplitter Splitter;","
+
+var UWindowVSplitter Splitter;",
+2681,UBrowserIRCSystemPage,Kizoky,14,15,PARSED,SetupClient,"
+var UBrowserIRCSetupClient SetupClient;","
+var UBrowserIRCSetupClient SetupClient;",
+2681,UBrowserIRCSystemPage,Kizoky,15,17,PARSED,bConnected,"
+
+var bool bConnected;","
+
+var bool bConnected;",
+2681,UBrowserIRCSystemPage,Kizoky,17,18,PARSED,bAway,"
+var bool bAway;","
+var bool bAway;",
+2681,UBrowserIRCSystemPage,Kizoky,18,20,PARSED,NotInAChannelText,"
+
+var localized string NotInAChannelText;","
+
+var localized string NotInAChannelText;",localized
+2681,UBrowserIRCSystemPage,Kizoky,20,21,PARSED,KickedFromText,"
+var localized string KickedFromText;","
+var localized string KickedFromText;",localized
+2681,UBrowserIRCSystemPage,Kizoky,21,22,PARSED,ByText,"
+var localized string ByText;","
+var localized string ByText;",localized
+2681,UBrowserIRCSystemPage,Kizoky,22,23,PARSED,IsAwayText,"
+var localized string IsAwayText;","
+var localized string IsAwayText;",localized
+2682,UBrowserPlayerList,STP,4,6,PARSED,PlayerName,"
+
+var string			PlayerName;","
+
+var string			PlayerName;",
+2682,UBrowserPlayerList,STP,6,7,PARSED,PlayerCharacter,"
+var string			PlayerCharacter;","
+var string			PlayerCharacter;",
+2682,UBrowserPlayerList,STP,7,11,PARSED,PlayerTeam,"
+//var string			PlayerMesh;
+//var string			PlayerSkin;
+//var string			PlayerFace;
+var string			PlayerTeam;","
+                           
+                           
+                           
+var string			PlayerTeam;",
+2682,UBrowserPlayerList,STP,11,12,PARSED,PlayerFrags,"
+var int				PlayerFrags;","
+var int				PlayerFrags;",
+2682,UBrowserPlayerList,STP,12,13,PARSED,PlayerPing,"
+var int				PlayerPing;","
+var int				PlayerPing;",
+2682,UBrowserPlayerList,STP,13,14,PARSED,PlayerID,"
+var int				PlayerID;","
+var int				PlayerID;",
+2682,UBrowserPlayerList,STP,14,15,PARSED,PlayerStats,"
+var string			PlayerStats;","
+var string			PlayerStats;",
+2682,UBrowserPlayerList,STP,15,18,PARSED,SortColumn,"
+
+// Sentinel Only
+var int				SortColumn;","
+
+                 
+var int				SortColumn;",
+2682,UBrowserPlayerList,STP,18,19,PARSED,bDescending,"
+var bool			bDescending;","
+var bool			bDescending;",
+2682,UBrowserPlayerList,Kizoky,4,6,PARSED,PlayerName,"
+
+var string			PlayerName;","
+
+var string			PlayerName;",
+2682,UBrowserPlayerList,Kizoky,6,7,PARSED,PlayerCharacter,"
+var string			PlayerCharacter;","
+var string			PlayerCharacter;",
+2682,UBrowserPlayerList,Kizoky,7,11,PARSED,PlayerTeam,"
+//var string			PlayerMesh;
+//var string			PlayerSkin;
+//var string			PlayerFace;
+var string			PlayerTeam;","
+                          
+                          
+                          
+var string			PlayerTeam;",
+2682,UBrowserPlayerList,Kizoky,11,12,PARSED,PlayerFrags,"
+var int				PlayerFrags;","
+var int				PlayerFrags;",
+2682,UBrowserPlayerList,Kizoky,12,13,PARSED,PlayerPing,"
+var int				PlayerPing;","
+var int				PlayerPing;",
+2682,UBrowserPlayerList,Kizoky,13,14,PARSED,PlayerID,"
+var int				PlayerID;","
+var int				PlayerID;",
+2682,UBrowserPlayerList,Kizoky,14,15,PARSED,PlayerStats,"
+var string			PlayerStats;","
+var string			PlayerStats;",
+2682,UBrowserPlayerList,Kizoky,15,18,PARSED,SortColumn,"
+
+// Sentinel Only
+var int				SortColumn;","
+
+                
+var int				SortColumn;",
+2682,UBrowserPlayerList,Kizoky,18,19,PARSED,bDescending,"
+var bool			bDescending;","
+var bool			bDescending;",
+2683,UBrowserIRCChannelPage,STP,1,3,PARSED,ChannelName,"
+
+var string ChannelName;","
+
+var string ChannelName;",
+2683,UBrowserIRCChannelPage,STP,3,4,PARSED,SystemPage,"
+var UBrowserIRCSystemPage SystemPage;","
+var UBrowserIRCSystemPage SystemPage;",
+2683,UBrowserIRCChannelPage,STP,4,6,PARSED,UserList,"
+
+var UBrowserIRCUserListBox UserList;","
+
+var UBrowserIRCUserListBox UserList;",
+2683,UBrowserIRCChannelPage,STP,6,7,PARSED,Splitter,"
+var UWindowHSplitter Splitter;","
+var UWindowHSplitter Splitter;",
+2683,UBrowserIRCChannelPage,Kizoky,1,3,PARSED,ChannelName,"
+
+var string ChannelName;","
+
+var string ChannelName;",
+2683,UBrowserIRCChannelPage,Kizoky,3,4,PARSED,SystemPage,"
+var UBrowserIRCSystemPage SystemPage;","
+var UBrowserIRCSystemPage SystemPage;",
+2683,UBrowserIRCChannelPage,Kizoky,4,6,PARSED,UserList,"
+
+var UBrowserIRCUserListBox UserList;","
+
+var UBrowserIRCUserListBox UserList;",
+2683,UBrowserIRCChannelPage,Kizoky,6,7,PARSED,Splitter,"
+var UWindowHSplitter Splitter;","
+var UWindowHSplitter Splitter;",
+2684,UBrowserBufferedTCPLink,STP,4,6,PARSED,InputBuffer,"
+
+var string			InputBuffer;","
+
+var string			InputBuffer;",
+2684,UBrowserBufferedTCPLink,STP,6,7,PARSED,OutputBuffer,"
+var string 			OutputBuffer;","
+var string 			OutputBuffer;",
+2684,UBrowserBufferedTCPLink,STP,7,9,PARSED,CRLF,"
+
+var string			CRLF;","
+
+var string			CRLF;",
+2684,UBrowserBufferedTCPLink,STP,9,10,PARSED,CR,"
+var string			CR;","
+var string			CR;",
+2684,UBrowserBufferedTCPLink,STP,10,11,PARSED,LF,"
+var string			LF;","
+var string			LF;",
+2684,UBrowserBufferedTCPLink,STP,11,13,PARSED,bWaiting,"
+
+var bool			bWaiting;","
+
+var bool			bWaiting;",
+2684,UBrowserBufferedTCPLink,STP,13,14,PARSED,WaitTimeoutTime,"
+var float			WaitTimeoutTime;","
+var float			WaitTimeoutTime;",
+2684,UBrowserBufferedTCPLink,STP,14,15,PARSED,WaitingFor,"
+var string			WaitingFor;","
+var string			WaitingFor;",
+2684,UBrowserBufferedTCPLink,STP,15,16,PARSED,WaitForCountChars,"
+var int				WaitForCountChars;","
+var int				WaitForCountChars;",
+2684,UBrowserBufferedTCPLink,STP,16,17,PARSED,WaitResult,"		// if we're waiting for X bytes
+var string			WaitResult;","		                                
+var string			WaitResult;",
+2684,UBrowserBufferedTCPLink,STP,17,18,PARSED,WaitMatchData,"
+var int				WaitMatchData;","
+var int				WaitMatchData;",
+2684,UBrowserBufferedTCPLink,Kizoky,4,6,PARSED,InputBuffer,"
+
+var string			InputBuffer;","
+
+var string			InputBuffer;",
+2684,UBrowserBufferedTCPLink,Kizoky,6,7,PARSED,OutputBuffer,"
+var string 			OutputBuffer;","
+var string 			OutputBuffer;",
+2684,UBrowserBufferedTCPLink,Kizoky,7,9,PARSED,CRLF,"
+
+var string			CRLF;","
+
+var string			CRLF;",
+2684,UBrowserBufferedTCPLink,Kizoky,9,10,PARSED,CR,"
+var string			CR;","
+var string			CR;",
+2684,UBrowserBufferedTCPLink,Kizoky,10,11,PARSED,LF,"
+var string			LF;","
+var string			LF;",
+2684,UBrowserBufferedTCPLink,Kizoky,11,13,PARSED,bWaiting,"
+
+var bool			bWaiting;","
+
+var bool			bWaiting;",
+2684,UBrowserBufferedTCPLink,Kizoky,13,14,PARSED,WaitTimeoutTime,"
+var float			WaitTimeoutTime;","
+var float			WaitTimeoutTime;",
+2684,UBrowserBufferedTCPLink,Kizoky,14,15,PARSED,WaitingFor,"
+var string			WaitingFor;","
+var string			WaitingFor;",
+2684,UBrowserBufferedTCPLink,Kizoky,15,16,PARSED,WaitForCountChars,"
+var int				WaitForCountChars;","
+var int				WaitForCountChars;",
+2684,UBrowserBufferedTCPLink,Kizoky,16,17,PARSED,WaitResult,"		// if we're waiting for X bytes
+var string			WaitResult;","		                               
+var string			WaitResult;",
+2684,UBrowserBufferedTCPLink,Kizoky,17,18,PARSED,WaitMatchData,"
+var int				WaitMatchData;","
+var int				WaitMatchData;",
+2685,UBrowserIRCLink,STP,1,3,PARSED,ServerIpAddr,"
+
+var IpAddr			ServerIpAddr;","
+
+var IpAddr			ServerIpAddr;",
+2685,UBrowserIRCLink,STP,3,5,PARSED,ServerAddress,"
+
+var string			ServerAddress;","
+
+var string			ServerAddress;",
+2685,UBrowserIRCLink,STP,5,6,PARSED,ServerPort,"
+var int				ServerPort;","
+var int				ServerPort;",
+2685,UBrowserIRCLink,STP,6,8,PARSED,NickName,"
+
+var string			NickName;","
+
+var string			NickName;",
+2685,UBrowserIRCLink,STP,8,9,PARSED,UserIdent,"
+var string			UserIdent;","
+var string			UserIdent;",
+2685,UBrowserIRCLink,STP,9,10,PARSED,FullName,"
+var string			FullName;","
+var string			FullName;",
+2685,UBrowserIRCLink,STP,10,11,PARSED,DefaultChannel,"
+var string			DefaultChannel;","
+var string			DefaultChannel;",
+2685,UBrowserIRCLink,STP,11,13,PARSED,InvalidAddressText,"
+
+var localized string InvalidAddressText;","
+
+var localized string InvalidAddressText;",localized
+2685,UBrowserIRCLink,STP,13,14,PARSED,ErrorBindingText,"
+var localized string ErrorBindingText;","
+var localized string ErrorBindingText;",localized
+2685,UBrowserIRCLink,STP,14,15,PARSED,ResolveFailedText,"
+var localized string ResolveFailedText;","
+var localized string ResolveFailedText;",localized
+2685,UBrowserIRCLink,STP,15,16,PARSED,ConnectedText,"
+var localized string ConnectedText;","
+var localized string ConnectedText;",localized
+2685,UBrowserIRCLink,STP,16,17,PARSED,ConnectingToText,"
+var localized string ConnectingToText;","
+var localized string ConnectingToText;",localized
+2685,UBrowserIRCLink,STP,17,18,PARSED,TimeOutError,"
+var localized string TimeOutError;","
+var localized string TimeOutError;",localized
+2685,UBrowserIRCLink,STP,18,19,PARSED,InviteString,"
+var localized string InviteString;","
+var localized string InviteString;",localized
+2685,UBrowserIRCLink,STP,19,21,PARSED,SystemPage,"
+
+var UBrowserIRCSystemPage SystemPage;","
+
+var UBrowserIRCSystemPage SystemPage;",
+2685,UBrowserIRCLink,STP,21,23,PARSED,DisconnectReason," 
+
+var string DisconnectReason;"," 
+
+var string DisconnectReason;",
+2685,UBrowserIRCLink,STP,23,24,PARSED,VersionString,"
+var string VersionString;","
+var string VersionString;",
+2685,UBrowserIRCLink,Kizoky,1,3,PARSED,ServerIpAddr,"
+
+var IpAddr			ServerIpAddr;","
+
+var IpAddr			ServerIpAddr;",
+2685,UBrowserIRCLink,Kizoky,3,5,PARSED,ServerAddress,"
+
+var string			ServerAddress;","
+
+var string			ServerAddress;",
+2685,UBrowserIRCLink,Kizoky,5,6,PARSED,ServerPort,"
+var int				ServerPort;","
+var int				ServerPort;",
+2685,UBrowserIRCLink,Kizoky,6,8,PARSED,NickName,"
+
+var string			NickName;","
+
+var string			NickName;",
+2685,UBrowserIRCLink,Kizoky,8,9,PARSED,UserIdent,"
+var string			UserIdent;","
+var string			UserIdent;",
+2685,UBrowserIRCLink,Kizoky,9,10,PARSED,FullName,"
+var string			FullName;","
+var string			FullName;",
+2685,UBrowserIRCLink,Kizoky,10,11,PARSED,DefaultChannel,"
+var string			DefaultChannel;","
+var string			DefaultChannel;",
+2685,UBrowserIRCLink,Kizoky,11,13,PARSED,InvalidAddressText,"
+
+var localized string InvalidAddressText;","
+
+var localized string InvalidAddressText;",localized
+2685,UBrowserIRCLink,Kizoky,13,14,PARSED,ErrorBindingText,"
+var localized string ErrorBindingText;","
+var localized string ErrorBindingText;",localized
+2685,UBrowserIRCLink,Kizoky,14,15,PARSED,ResolveFailedText,"
+var localized string ResolveFailedText;","
+var localized string ResolveFailedText;",localized
+2685,UBrowserIRCLink,Kizoky,15,16,PARSED,ConnectedText,"
+var localized string ConnectedText;","
+var localized string ConnectedText;",localized
+2685,UBrowserIRCLink,Kizoky,16,17,PARSED,ConnectingToText,"
+var localized string ConnectingToText;","
+var localized string ConnectingToText;",localized
+2685,UBrowserIRCLink,Kizoky,17,18,PARSED,TimeOutError,"
+var localized string TimeOutError;","
+var localized string TimeOutError;",localized
+2685,UBrowserIRCLink,Kizoky,18,19,PARSED,InviteString,"
+var localized string InviteString;","
+var localized string InviteString;",localized
+2685,UBrowserIRCLink,Kizoky,19,21,PARSED,SystemPage,"
+
+var UBrowserIRCSystemPage SystemPage;","
+
+var UBrowserIRCSystemPage SystemPage;",
+2685,UBrowserIRCLink,Kizoky,21,23,PARSED,DisconnectReason," 
+
+var string DisconnectReason;"," 
+
+var string DisconnectReason;",
+2685,UBrowserIRCLink,Kizoky,23,24,PARSED,VersionString,"
+var string VersionString;","
+var string VersionString;",
+2686,UBrowserSupersetList,STP,1,3,PARSED,SupersetWindow,"
+
+var UBrowserServerListWindow SupersetWindow;","
+
+var UBrowserServerListWindow SupersetWindow;",
+2686,UBrowserSupersetList,Kizoky,1,3,PARSED,SupersetWindow,"
+
+var UBrowserServerListWindow SupersetWindow;","
+
+var UBrowserServerListWindow SupersetWindow;",
+2687,UBrowserSubsetList,STP,1,3,PARSED,SubsetFactory,"
+
+var UBrowserSubsetFact SubsetFactory;","
+
+var UBrowserSubsetFact SubsetFactory;",
+2687,UBrowserSubsetList,STP,3,4,PARSED,bOldElement,"
+var bool bOldElement;","
+var bool bOldElement;",
+2687,UBrowserSubsetList,Kizoky,1,3,PARSED,SubsetFactory,"
+
+var UBrowserSubsetFact SubsetFactory;","
+
+var UBrowserSubsetFact SubsetFactory;",
+2687,UBrowserSubsetList,Kizoky,3,4,PARSED,bOldElement,"
+var bool bOldElement;","
+var bool bOldElement;",
+2688,UBrowserIRCUserList,STP,1,3,PARSED,NickName,"
+
+var string NickName;","
+
+var string NickName;",
+2688,UBrowserIRCUserList,STP,3,4,PARSED,bChOp,"
+var bool bChOp;","
+var bool bChOp;",
+2688,UBrowserIRCUserList,STP,4,5,PARSED,bVoice,"
+var bool bVoice;","
+var bool bVoice;",
+2688,UBrowserIRCUserList,Kizoky,1,3,PARSED,NickName,"
+
+var string NickName;","
+
+var string NickName;",
+2688,UBrowserIRCUserList,Kizoky,3,4,PARSED,bChOp,"
+var bool bChOp;","
+var bool bChOp;",
+2688,UBrowserIRCUserList,Kizoky,4,5,PARSED,bVoice,"
+var bool bVoice;","
+var bool bVoice;",
+2690,UBrowserServerGrid,STP,9,11,PARSED,Menu,"
+
+var UBrowserRightClickMenu Menu;","
+
+var UBrowserRightClickMenu Menu;",
+2690,UBrowserServerGrid,STP,11,12,PARSED,Server|Ping|MapName|Players|SortByColumn,"
+var UWindowGridColumn Server, Ping, MapName, Players, SortByColumn;","
+var UWindowGridColumn Server, Ping, MapName, Players, SortByColumn;",
+2690,UBrowserServerGrid,STP,12,13,PARSED,bSortDescending,"
+var bool bSortDescending;","
+var bool bSortDescending;",
+2690,UBrowserServerGrid,STP,13,14,PARSED,ServerName|PingName|MapNameName|PlayersName,"
+var localized string ServerName, PingName, MapNameName, PlayersName;","
+var localized string ServerName, PingName, MapNameName, PlayersName;",localized
+2690,UBrowserServerGrid,STP,14,16,PARSED,SelectedServer,"
+
+var UBrowserServerList SelectedServer;","
+
+var UBrowserServerList SelectedServer;",
+2690,UBrowserServerGrid,STP,16,17,PARSED,Count,"
+var int Count;","
+var int Count;",
+2690,UBrowserServerGrid,STP,17,19,PARSED,TimePassed,"
+
+var float TimePassed;","
+
+var float TimePassed;",
+2690,UBrowserServerGrid,STP,19,20,PARSED,AutoPingInterval,"
+var int AutoPingInterval;","
+var int AutoPingInterval;",
+2690,UBrowserServerGrid,STP,20,21,PARSED,OldPingServer,"
+var UBrowserServerList OldPingServer;","
+var UBrowserServerList OldPingServer;",
+2690,UBrowserServerGrid,Kizoky,9,11,PARSED,Menu,"
+
+var UBrowserRightClickMenu Menu;","
+
+var UBrowserRightClickMenu Menu;",
+2690,UBrowserServerGrid,Kizoky,11,12,PARSED,Server|Ping|MapName|Players|SortByColumn,"
+var UWindowGridColumn Server, Ping, MapName, Players, SortByColumn;","
+var UWindowGridColumn Server, Ping, MapName, Players, SortByColumn;",
+2690,UBrowserServerGrid,Kizoky,12,13,PARSED,bSortDescending,"
+var bool bSortDescending;","
+var bool bSortDescending;",
+2690,UBrowserServerGrid,Kizoky,13,16,PARSED,GameType,"
+
+// RWS Change: Game Type column for all, lan and fav tabs
+var UWindowGridColumn GameType;","
+
+                                                         
+var UWindowGridColumn GameType;",
+2690,UBrowserServerGrid,Kizoky,16,17,PARSED,bShowGameTypes,"
+var bool bShowGameTypes;","
+var bool bShowGameTypes;",
+2690,UBrowserServerGrid,Kizoky,17,18,PARSED,GameTypeName,"
+var localized string GameTypeName;","
+var localized string GameTypeName;",localized
+2690,UBrowserServerGrid,Kizoky,18,20,PARSED,ServerName|PingName|MapNameName|PlayersName,"
+
+var localized string ServerName, PingName, MapNameName, PlayersName;","
+
+var localized string ServerName, PingName, MapNameName, PlayersName;",localized
+2690,UBrowserServerGrid,Kizoky,20,22,PARSED,SelectedServer,"
+
+var UBrowserServerList SelectedServer;","
+
+var UBrowserServerList SelectedServer;",
+2690,UBrowserServerGrid,Kizoky,22,23,PARSED,Count,"
+var int Count;","
+var int Count;",
+2690,UBrowserServerGrid,Kizoky,23,25,PARSED,TimePassed,"
+
+var float TimePassed;","
+
+var float TimePassed;",
+2690,UBrowserServerGrid,Kizoky,25,26,PARSED,AutoPingInterval,"
+var int AutoPingInterval;","
+var int AutoPingInterval;",
+2690,UBrowserServerGrid,Kizoky,26,27,PARSED,OldPingServer,"
+var UBrowserServerList OldPingServer;","
+var UBrowserServerList OldPingServer;",
+2691,UBrowserMainWindow,STP,4,6,PARSED,BannerWindow,"
+
+var UBrowserBannerBar			BannerWindow;","
+
+var UBrowserBannerBar			BannerWindow;",
+2691,UBrowserMainWindow,STP,6,7,PARSED,StatusBarDefaultText,"
+var string						StatusBarDefaultText;","
+var string						StatusBarDefaultText;",
+2691,UBrowserMainWindow,STP,7,8,PARSED,bStandaloneBrowser,"
+var bool						bStandaloneBrowser;","
+var bool						bStandaloneBrowser;",
+2691,UBrowserMainWindow,STP,8,9,PARSED,WindowTitleString,"
+var localized string			WindowTitleString;","
+var localized string			WindowTitleString;",localized
+2691,UBrowserMainWindow,STP,9,11,PARSED,W,"
+
+var UBrowserOpenWindow W;","
+
+var UBrowserOpenWindow W;",
+2691,UBrowserMainWindow,Kizoky,4,6,PARSED,BannerWindow,"
+
+var UBrowserBannerBar			BannerWindow;","
+
+var UBrowserBannerBar			BannerWindow;",
+2691,UBrowserMainWindow,Kizoky,6,7,PARSED,StatusBarDefaultText,"
+var string						StatusBarDefaultText;","
+var string						StatusBarDefaultText;",
+2691,UBrowserMainWindow,Kizoky,7,8,PARSED,bStandaloneBrowser,"
+var bool						bStandaloneBrowser;","
+var bool						bStandaloneBrowser;",
+2691,UBrowserMainWindow,Kizoky,8,9,PARSED,WindowTitleString,"
+var localized string			WindowTitleString;","
+var localized string			WindowTitleString;",localized
+2691,UBrowserMainWindow,Kizoky,9,11,PARSED,W,"
+
+var UBrowserOpenWindow W;","
+
+var UBrowserOpenWindow W;",
+2692,UBrowserRulesList,STP,4,6,PARSED,Rule,"
+
+var string			Rule;","
+
+var string			Rule;",
+2692,UBrowserRulesList,STP,6,7,PARSED,Value,"
+var string			Value;","
+var string			Value;",
+2692,UBrowserRulesList,STP,7,10,PARSED,SortColumn,"
+
+// Sentinel only
+var int				SortColumn;","
+
+                 
+var int				SortColumn;",
+2692,UBrowserRulesList,STP,10,11,PARSED,bDescending,"
+var bool			bDescending;","
+var bool			bDescending;",
+2692,UBrowserRulesList,Kizoky,4,6,PARSED,Rule,"
+
+var string			Rule;","
+
+var string			Rule;",
+2692,UBrowserRulesList,Kizoky,6,7,PARSED,Value,"
+var string			Value;","
+var string			Value;",
+2692,UBrowserRulesList,Kizoky,7,10,PARSED,SortColumn,"
+
+// Sentinel only
+var int				SortColumn;","
+
+                
+var int				SortColumn;",
+2692,UBrowserRulesList,Kizoky,10,11,PARSED,bDescending,"
+var bool			bDescending;","
+var bool			bDescending;",
+2694,UBrowserIRCPrivPage,STP,1,3,PARSED,PrivNick,"
+
+var string PrivNick;","
+
+var string PrivNick;",
+2694,UBrowserIRCPrivPage,STP,3,4,PARSED,SystemPage,"
+var UBrowserIRCSystemPage SystemPage;","
+var UBrowserIRCSystemPage SystemPage;",
+2694,UBrowserIRCPrivPage,Kizoky,1,3,PARSED,PrivNick,"
+
+var string PrivNick;","
+
+var string PrivNick;",
+2694,UBrowserIRCPrivPage,Kizoky,3,4,PARSED,SystemPage,"
+var UBrowserIRCSystemPage SystemPage;","
+var UBrowserIRCSystemPage SystemPage;",
+2695,UBrowserInfoClientWindow,STP,4,6,PARSED,Server,"
+
+var UBrowserServerList Server;","
+
+var UBrowserServerList Server;",
+2695,UBrowserInfoClientWindow,STP,6,7,PARSED,VSplitter,"
+var UWindowVSplitter VSplitter;","
+var UWindowVSplitter VSplitter;",
+2695,UBrowserInfoClientWindow,STP,7,8,PARSED,HSplitter,"
+var UWindowHSplitter HSplitter;","
+var UWindowHSplitter HSplitter;",
+2695,UBrowserInfoClientWindow,STP,8,10,PARSED,Initialized,"
+
+var bool Initialized;","
+
+var bool Initialized;",
+2695,UBrowserInfoClientWindow,Kizoky,4,6,PARSED,Server,"
+
+var UBrowserServerList Server;","
+
+var UBrowserServerList Server;",
+2695,UBrowserInfoClientWindow,Kizoky,6,7,PARSED,VSplitter,"
+var UWindowVSplitter VSplitter;","
+var UWindowVSplitter VSplitter;",
+2695,UBrowserInfoClientWindow,Kizoky,7,8,PARSED,HSplitter,"
+var UWindowHSplitter HSplitter;","
+var UWindowHSplitter HSplitter;",
+2695,UBrowserInfoClientWindow,Kizoky,8,10,PARSED,Initialized,"
+
+var bool Initialized;","
+
+var bool Initialized;",
+2696,UBrowserRightClickMenu,STP,1,3,PARSED,Play,"
+
+var UWindowPulldownMenuItem Play;","
+
+var UWindowPulldownMenuItem Play;",
+2696,UBrowserRightClickMenu,STP,3,4,PARSED,Spec,"
+var UWindowPulldownMenuItem Spec;","
+var UWindowPulldownMenuItem Spec;",
+2696,UBrowserRightClickMenu,STP,4,5,PARSED,Admin,"
+var UWindowPulldownMenuItem Admin;","
+var UWindowPulldownMenuItem Admin;",
+2696,UBrowserRightClickMenu,STP,5,6,PARSED,Copy,"
+var UWindowPulldownMenuItem Copy;","
+var UWindowPulldownMenuItem Copy;",
+2696,UBrowserRightClickMenu,STP,6,7,PARSED,RefreshServer,"
+var UWindowPulldownMenuItem RefreshServer;","
+var UWindowPulldownMenuItem RefreshServer;",
+2696,UBrowserRightClickMenu,STP,7,8,PARSED,Favorites,"
+var UWindowPulldownMenuItem Favorites;","
+var UWindowPulldownMenuItem Favorites;",
+2696,UBrowserRightClickMenu,STP,8,11,PARSED,PlayName,"
+//var UWindowPulldownMenuItem OpenLocation;
+
+var localized string PlayName;","
+                                            
+
+var localized string PlayName;",localized
+2696,UBrowserRightClickMenu,STP,11,12,PARSED,SpecName,"
+var localized string SpecName;","
+var localized string SpecName;",localized
+2696,UBrowserRightClickMenu,STP,12,13,PARSED,AdminName,"
+var localized string AdminName;","
+var localized string AdminName;",localized
+2696,UBrowserRightClickMenu,STP,13,14,PARSED,FavoritesName,"
+var localized string FavoritesName;","
+var localized string FavoritesName;",localized
+2696,UBrowserRightClickMenu,STP,14,15,PARSED,RefreshServerName,"
+var localized string RefreshServerName;","
+var localized string RefreshServerName;",localized
+2696,UBrowserRightClickMenu,STP,15,17,PARSED,CopyName,"
+//var localized string OpenLocationName;
+var localized string CopyName;","
+                                         
+var localized string CopyName;",localized
+2696,UBrowserRightClickMenu,STP,17,19,PARSED,Grid,"
+
+var UBrowserServerGrid	Grid;","
+
+var UBrowserServerGrid	Grid;",
+2696,UBrowserRightClickMenu,STP,19,20,PARSED,List,"
+var UBrowserServerList	List;","
+var UBrowserServerList	List;",
+2696,UBrowserRightClickMenu,Kizoky,1,3,PARSED,Play,"
+
+var UWindowPulldownMenuItem Play;","
+
+var UWindowPulldownMenuItem Play;",
+2696,UBrowserRightClickMenu,Kizoky,3,4,PARSED,Spec,"
+var UWindowPulldownMenuItem Spec;","
+var UWindowPulldownMenuItem Spec;",
+2696,UBrowserRightClickMenu,Kizoky,4,5,PARSED,Admin,"
+var UWindowPulldownMenuItem Admin;","
+var UWindowPulldownMenuItem Admin;",
+2696,UBrowserRightClickMenu,Kizoky,5,6,PARSED,Copy,"
+var UWindowPulldownMenuItem Copy;","
+var UWindowPulldownMenuItem Copy;",
+2696,UBrowserRightClickMenu,Kizoky,6,7,PARSED,RefreshServer,"
+var UWindowPulldownMenuItem RefreshServer;","
+var UWindowPulldownMenuItem RefreshServer;",
+2696,UBrowserRightClickMenu,Kizoky,7,8,PARSED,Favorites,"
+var UWindowPulldownMenuItem Favorites;","
+var UWindowPulldownMenuItem Favorites;",
+2696,UBrowserRightClickMenu,Kizoky,8,11,PARSED,PlayName,"
+//var UWindowPulldownMenuItem OpenLocation;
+
+var localized string PlayName;","
+                                           
+
+var localized string PlayName;",localized
+2696,UBrowserRightClickMenu,Kizoky,11,12,PARSED,SpecName,"
+var localized string SpecName;","
+var localized string SpecName;",localized
+2696,UBrowserRightClickMenu,Kizoky,12,13,PARSED,AdminName,"
+var localized string AdminName;","
+var localized string AdminName;",localized
+2696,UBrowserRightClickMenu,Kizoky,13,14,PARSED,FavoritesName,"
+var localized string FavoritesName;","
+var localized string FavoritesName;",localized
+2696,UBrowserRightClickMenu,Kizoky,14,15,PARSED,RefreshServerName,"
+var localized string RefreshServerName;","
+var localized string RefreshServerName;",localized
+2696,UBrowserRightClickMenu,Kizoky,15,17,PARSED,CopyName,"
+//var localized string OpenLocationName;
+var localized string CopyName;","
+                                        
+var localized string CopyName;",localized
+2696,UBrowserRightClickMenu,Kizoky,17,19,PARSED,Grid,"
+
+var UBrowserServerGrid	Grid;","
+
+var UBrowserServerGrid	Grid;",
+2696,UBrowserRightClickMenu,Kizoky,19,20,PARSED,List,"
+var UBrowserServerList	List;","
+var UBrowserServerList	List;",
+2697,UBrowserIRCSetupClient,STP,1,3,PARSED,ServerCombo,"
+
+var UWindowComboControl ServerCombo;","
+
+var UWindowComboControl ServerCombo;",
+2697,UBrowserIRCSetupClient,STP,3,4,PARSED,ChannelCombo,"
+var UWindowComboControl ChannelCombo;","
+var UWindowComboControl ChannelCombo;",
+2697,UBrowserIRCSetupClient,STP,4,5,PARSED,ConnectButton,"
+var UWindowSmallButton ConnectButton;","
+var UWindowSmallButton ConnectButton;",
+2697,UBrowserIRCSetupClient,STP,5,7,PARSED,IRCServerHistory,"
+
+var config string		IRCServerHistory[10];","
+
+var config string		IRCServerHistory[10];",config
+2697,UBrowserIRCSetupClient,STP,7,8,PARSED,IRCChannelHistory,"
+var config string		IRCChannelHistory[10];","
+var config string		IRCChannelHistory[10];",config
+2697,UBrowserIRCSetupClient,STP,8,9,PARSED,bHasReadWarning,"
+var config bool			bHasReadWarning;","
+var config bool			bHasReadWarning;",config
+2697,UBrowserIRCSetupClient,STP,9,11,PARSED,ServerText,"
+
+var localized string	ServerText;","
+
+var localized string	ServerText;",localized
+2697,UBrowserIRCSetupClient,STP,11,12,PARSED,ChannelText,"
+var localized string	ChannelText;","
+var localized string	ChannelText;",localized
+2697,UBrowserIRCSetupClient,STP,12,13,PARSED,ServerHelp,"
+var localized string	ServerHelp;","
+var localized string	ServerHelp;",localized
+2697,UBrowserIRCSetupClient,STP,13,14,PARSED,ChannelHelp,"
+var localized string	ChannelHelp;","
+var localized string	ChannelHelp;",localized
+2697,UBrowserIRCSetupClient,STP,14,16,PARSED,ConnectText,"
+
+var localized string	ConnectText;","
+
+var localized string	ConnectText;",localized
+2697,UBrowserIRCSetupClient,STP,16,17,PARSED,DisconnectText,"
+var localized string	DisconnectText;","
+var localized string	DisconnectText;",localized
+2697,UBrowserIRCSetupClient,STP,17,18,PARSED,ConnectHelp,"
+var localized string	ConnectHelp;","
+var localized string	ConnectHelp;",localized
+2697,UBrowserIRCSetupClient,STP,18,19,PARSED,DisconnectHelp,"
+var localized string	DisconnectHelp;","
+var localized string	DisconnectHelp;",localized
+2697,UBrowserIRCSetupClient,STP,19,21,PARSED,WarningText,"
+
+var localized string	WarningText;","
+
+var localized string	WarningText;",localized
+2697,UBrowserIRCSetupClient,STP,21,22,PARSED,WarningTitle,"
+var localized string	WarningTitle;","
+var localized string	WarningTitle;",localized
+2697,UBrowserIRCSetupClient,STP,22,24,PARSED,ConfirmJoin,"
+
+var UWindowMessageBox ConfirmJoin;","
+
+var UWindowMessageBox ConfirmJoin;",
+2697,UBrowserIRCSetupClient,STP,24,25,PARSED,SystemPage,"
+var UBrowserIRCSystemPage SystemPage;","
+var UBrowserIRCSystemPage SystemPage;",
+2697,UBrowserIRCSetupClient,STP,25,27,PARSED,RemoveServer,"
+
+var UWindowSmallButton	RemoveServer;","
+
+var UWindowSmallButton	RemoveServer;",
+2697,UBrowserIRCSetupClient,STP,27,28,PARSED,RemoveChannel,"
+var UWindowSmallButton	RemoveChannel;","
+var UWindowSmallButton	RemoveChannel;",
+2697,UBrowserIRCSetupClient,STP,28,30,PARSED,RemoveServerText,"
+
+var localized string	RemoveServerText;","
+
+var localized string	RemoveServerText;",localized
+2697,UBrowserIRCSetupClient,STP,30,31,PARSED,RemoveChannelText,"
+var localized string	RemoveChannelText;","
+var localized string	RemoveChannelText;",localized
+2697,UBrowserIRCSetupClient,STP,31,32,PARSED,RemoveServerHelp,"
+var localized string	RemoveServerHelp;","
+var localized string	RemoveServerHelp;",localized
+2697,UBrowserIRCSetupClient,STP,32,33,PARSED,RemoveChannelHelp,"
+var localized string	RemoveChannelHelp;","
+var localized string	RemoveChannelHelp;",localized
+2697,UBrowserIRCSetupClient,STP,33,35,PARSED,JoinChannel,"
+
+var UWindowSmallButton	JoinChannel;","
+
+var UWindowSmallButton	JoinChannel;",
+2697,UBrowserIRCSetupClient,STP,35,36,PARSED,JoinChannelText,"
+var localized string	JoinChannelText;","
+var localized string	JoinChannelText;",localized
+2697,UBrowserIRCSetupClient,STP,36,37,PARSED,JoinChannelHelp,"
+var localized string	JoinChannelHelp;","
+var localized string	JoinChannelHelp;",localized
+2697,UBrowserIRCSetupClient,STP,37,39,PARSED,bConnected,"
+
+var bool bConnected;","
+
+var bool bConnected;",
+2697,UBrowserIRCSetupClient,STP,39,41,PARSED,TC,"
+
+var Color TC;","
+
+var Color TC;",
+2697,UBrowserIRCSetupClient,Kizoky,1,3,PARSED,ServerCombo,"
+
+var UWindowComboControl ServerCombo;","
+
+var UWindowComboControl ServerCombo;",
+2697,UBrowserIRCSetupClient,Kizoky,3,4,PARSED,ChannelCombo,"
+var UWindowComboControl ChannelCombo;","
+var UWindowComboControl ChannelCombo;",
+2697,UBrowserIRCSetupClient,Kizoky,4,5,PARSED,ConnectButton,"
+var UWindowSmallButton ConnectButton;","
+var UWindowSmallButton ConnectButton;",
+2697,UBrowserIRCSetupClient,Kizoky,5,7,PARSED,IRCServerHistory,"
+
+var config string		IRCServerHistory[10];","
+
+var config string		IRCServerHistory[10];",config
+2697,UBrowserIRCSetupClient,Kizoky,7,8,PARSED,IRCChannelHistory,"
+var config string		IRCChannelHistory[10];","
+var config string		IRCChannelHistory[10];",config
+2697,UBrowserIRCSetupClient,Kizoky,8,9,PARSED,bHasReadWarning,"
+var config bool			bHasReadWarning;","
+var config bool			bHasReadWarning;",config
+2697,UBrowserIRCSetupClient,Kizoky,9,11,PARSED,ServerText,"
+
+var localized string	ServerText;","
+
+var localized string	ServerText;",localized
+2697,UBrowserIRCSetupClient,Kizoky,11,12,PARSED,ChannelText,"
+var localized string	ChannelText;","
+var localized string	ChannelText;",localized
+2697,UBrowserIRCSetupClient,Kizoky,12,13,PARSED,ServerHelp,"
+var localized string	ServerHelp;","
+var localized string	ServerHelp;",localized
+2697,UBrowserIRCSetupClient,Kizoky,13,14,PARSED,ChannelHelp,"
+var localized string	ChannelHelp;","
+var localized string	ChannelHelp;",localized
+2697,UBrowserIRCSetupClient,Kizoky,14,16,PARSED,ConnectText,"
+
+var localized string	ConnectText;","
+
+var localized string	ConnectText;",localized
+2697,UBrowserIRCSetupClient,Kizoky,16,17,PARSED,DisconnectText,"
+var localized string	DisconnectText;","
+var localized string	DisconnectText;",localized
+2697,UBrowserIRCSetupClient,Kizoky,17,18,PARSED,ConnectHelp,"
+var localized string	ConnectHelp;","
+var localized string	ConnectHelp;",localized
+2697,UBrowserIRCSetupClient,Kizoky,18,19,PARSED,DisconnectHelp,"
+var localized string	DisconnectHelp;","
+var localized string	DisconnectHelp;",localized
+2697,UBrowserIRCSetupClient,Kizoky,19,21,PARSED,WarningText,"
+
+var localized string	WarningText;","
+
+var localized string	WarningText;",localized
+2697,UBrowserIRCSetupClient,Kizoky,21,22,PARSED,WarningTitle,"
+var localized string	WarningTitle;","
+var localized string	WarningTitle;",localized
+2697,UBrowserIRCSetupClient,Kizoky,22,24,PARSED,ConfirmJoin,"
+
+var UWindowMessageBox ConfirmJoin;","
+
+var UWindowMessageBox ConfirmJoin;",
+2697,UBrowserIRCSetupClient,Kizoky,24,25,PARSED,SystemPage,"
+var UBrowserIRCSystemPage SystemPage;","
+var UBrowserIRCSystemPage SystemPage;",
+2697,UBrowserIRCSetupClient,Kizoky,25,27,PARSED,RemoveServer,"
+
+var UWindowSmallButton	RemoveServer;","
+
+var UWindowSmallButton	RemoveServer;",
+2697,UBrowserIRCSetupClient,Kizoky,27,28,PARSED,RemoveChannel,"
+var UWindowSmallButton	RemoveChannel;","
+var UWindowSmallButton	RemoveChannel;",
+2697,UBrowserIRCSetupClient,Kizoky,28,30,PARSED,RemoveServerText,"
+
+var localized string	RemoveServerText;","
+
+var localized string	RemoveServerText;",localized
+2697,UBrowserIRCSetupClient,Kizoky,30,31,PARSED,RemoveChannelText,"
+var localized string	RemoveChannelText;","
+var localized string	RemoveChannelText;",localized
+2697,UBrowserIRCSetupClient,Kizoky,31,32,PARSED,RemoveServerHelp,"
+var localized string	RemoveServerHelp;","
+var localized string	RemoveServerHelp;",localized
+2697,UBrowserIRCSetupClient,Kizoky,32,33,PARSED,RemoveChannelHelp,"
+var localized string	RemoveChannelHelp;","
+var localized string	RemoveChannelHelp;",localized
+2697,UBrowserIRCSetupClient,Kizoky,33,35,PARSED,JoinChannel,"
+
+var UWindowSmallButton	JoinChannel;","
+
+var UWindowSmallButton	JoinChannel;",
+2697,UBrowserIRCSetupClient,Kizoky,35,36,PARSED,JoinChannelText,"
+var localized string	JoinChannelText;","
+var localized string	JoinChannelText;",localized
+2697,UBrowserIRCSetupClient,Kizoky,36,37,PARSED,JoinChannelHelp,"
+var localized string	JoinChannelHelp;","
+var localized string	JoinChannelHelp;",localized
+2697,UBrowserIRCSetupClient,Kizoky,37,39,PARSED,bConnected,"
+
+var bool bConnected;","
+
+var bool bConnected;",
+2697,UBrowserIRCSetupClient,Kizoky,39,41,PARSED,TC,"
+
+var Color TC;","
+
+var Color TC;",
+2698,UBrowserOpenCW,STP,1,3,PARSED,OpenCombo,"
+
+var UWindowComboControl OpenCombo;","
+
+var UWindowComboControl OpenCombo;",
+2698,UBrowserOpenCW,STP,3,4,PARSED,OpenText,"
+var localized string	OpenText;","
+var localized string	OpenText;",localized
+2698,UBrowserOpenCW,STP,4,5,PARSED,OpenHelp,"
+var localized string	OpenHelp;","
+var localized string	OpenHelp;",localized
+2698,UBrowserOpenCW,STP,5,7,PARSED,OpenHistory,"
+
+var config string		OpenHistory[10];","
+
+var config string		OpenHistory[10];",config
+2698,UBrowserOpenCW,STP,7,9,PARSED,TC,"
+
+var Color TC;","
+
+var Color TC;",
+2698,UBrowserOpenCW,Kizoky,1,3,PARSED,OpenCombo,"
+
+var UWindowComboControl OpenCombo;","
+
+var UWindowComboControl OpenCombo;",
+2698,UBrowserOpenCW,Kizoky,3,4,PARSED,OpenText,"
+var localized string	OpenText;","
+var localized string	OpenText;",localized
+2698,UBrowserOpenCW,Kizoky,4,5,PARSED,OpenHelp,"
+var localized string	OpenHelp;","
+var localized string	OpenHelp;",localized
+2698,UBrowserOpenCW,Kizoky,5,7,PARSED,OpenHistory,"
+
+var config string		OpenHistory[10];","
+
+var config string		OpenHistory[10];",config
+2698,UBrowserOpenCW,Kizoky,7,9,PARSED,TC,"
+
+var Color TC;","
+
+var Color TC;",
+2699,UBrowserServerListFactory,STP,7,9,PARSED,PingedList,"
+
+var UBrowserServerList PingedList;","
+
+var UBrowserServerList PingedList;",
+2699,UBrowserServerListFactory,STP,9,10,PARSED,UnpingedList,"
+var UBrowserServerList UnpingedList;","
+var UBrowserServerList UnpingedList;",
+2699,UBrowserServerListFactory,STP,10,11,PARSED,Owner,"
+var UBrowserServerList Owner;","
+var UBrowserServerList Owner;",
+2699,UBrowserServerListFactory,STP,11,14,PARSED,bIncrementalPing,"
+
+
+var bool bIncrementalPing;","
+
+
+var bool bIncrementalPing;",
+2699,UBrowserServerListFactory,Kizoky,7,9,PARSED,PingedList,"
+
+var UBrowserServerList PingedList;","
+
+var UBrowserServerList PingedList;",
+2699,UBrowserServerListFactory,Kizoky,9,10,PARSED,UnpingedList,"
+var UBrowserServerList UnpingedList;","
+var UBrowserServerList UnpingedList;",
+2699,UBrowserServerListFactory,Kizoky,10,11,PARSED,Owner,"
+var UBrowserServerList Owner;","
+var UBrowserServerList Owner;",
+2699,UBrowserServerListFactory,Kizoky,11,14,PARSED,bIncrementalPing,"
+
+
+var bool bIncrementalPing;","
+
+
+var bool bIncrementalPing;",
+2700,UBrowserInfoWindow,STP,4,6,PARSED,Menu,"
+
+var UBrowserInfoMenu Menu;","
+
+var UBrowserInfoMenu Menu;",
+2700,UBrowserInfoWindow,Kizoky,4,6,PARSED,Menu,"
+
+var UBrowserInfoMenu Menu;","
+
+var UBrowserInfoMenu Menu;",
+2701,UBrowserMainClientWindow,STP,4,6,PARSED,LANTabName,"
+
+var globalconfig string		LANTabName;","
+
+var globalconfig string		LANTabName;",globalconfig
+2701,UBrowserMainClientWindow,STP,6,7,PARSED,ServerListNames,"
+var globalconfig name ServerListNames[50];","
+var globalconfig name ServerListNames[50];",globalconfig
+2701,UBrowserMainClientWindow,STP,7,8,PARSED,bKeepMasterServer,"
+var globalconfig bool bKeepMasterServer;","
+var globalconfig bool bKeepMasterServer;",globalconfig
+2701,UBrowserMainClientWindow,STP,8,9,PARSED,bShowServerDetails,"
+var globalconfig bool bShowServerDetails;","
+var globalconfig bool bShowServerDetails;",globalconfig
+2701,UBrowserMainClientWindow,STP,9,11,PARSED,PageControl,"
+
+var UWindowPageControl		PageControl;","
+
+var UWindowPageControl		PageControl;",
+2701,UBrowserMainClientWindow,STP,11,12,PARSED,Favorites|IRC|MOTD,"
+var UWindowPageControlPage	Favorites, IRC, MOTD;","
+var UWindowPageControlPage	Favorites, IRC, MOTD;",
+2701,UBrowserMainClientWindow,STP,12,13,PARSED,FavoritesName|IRCName|MOTDName,"
+var localized string		FavoritesName, IRCName, MOTDName;","
+var localized string		FavoritesName, IRCName, MOTDName;",localized
+2701,UBrowserMainClientWindow,STP,13,14,PARSED,ServerListWindowClass,"
+var string					ServerListWindowClass;","
+var string					ServerListWindowClass;",
+2701,UBrowserMainClientWindow,STP,14,15,PARSED,FavoriteServersClass,"
+var string					FavoriteServersClass;","
+var string					FavoriteServersClass;",
+2701,UBrowserMainClientWindow,STP,15,16,PARSED,UpdateServerClass,"
+var string					UpdateServerClass;","
+var string					UpdateServerClass;",
+2701,UBrowserMainClientWindow,STP,16,17,PARSED,LANPage,"
+var UWindowPageControlPage	LANPage;","
+var UWindowPageControlPage	LANPage;",
+2701,UBrowserMainClientWindow,STP,17,18,PARSED,PageBeforeLAN,"
+var UWindowTabControlItem	PageBeforeLAN;","
+var UWindowTabControlItem	PageBeforeLAN;",
+2701,UBrowserMainClientWindow,STP,18,19,PARSED,FactoryWindows,"
+var UBrowserServerListWindow FactoryWindows[50];","
+var UBrowserServerListWindow FactoryWindows[50];",
+2701,UBrowserMainClientWindow,STP,19,20,PARSED,InfoWindow,"
+var UBrowserInfoWindow		InfoWindow;","
+var UBrowserInfoWindow		InfoWindow;",
+2701,UBrowserMainClientWindow,Kizoky,4,6,PARSED,LANTabName,"
+
+var globalconfig string		LANTabName;","
+
+var globalconfig string		LANTabName;",globalconfig
+2701,UBrowserMainClientWindow,Kizoky,6,7,PARSED,ServerListNames,"
+var globalconfig name ServerListNames[50];","
+var globalconfig name ServerListNames[50];",globalconfig
+2701,UBrowserMainClientWindow,Kizoky,7,8,PARSED,bKeepMasterServer,"
+var globalconfig bool bKeepMasterServer;","
+var globalconfig bool bKeepMasterServer;",globalconfig
+2701,UBrowserMainClientWindow,Kizoky,8,9,PARSED,bShowServerDetails,"
+var globalconfig bool bShowServerDetails;","
+var globalconfig bool bShowServerDetails;",globalconfig
+2701,UBrowserMainClientWindow,Kizoky,9,11,PARSED,PageControl,"
+
+var UWindowPageControl		PageControl;","
+
+var UWindowPageControl		PageControl;",
+2701,UBrowserMainClientWindow,Kizoky,11,12,PARSED,Favorites|IRC|MOTD,"
+var UWindowPageControlPage	Favorites, IRC, MOTD;","
+var UWindowPageControlPage	Favorites, IRC, MOTD;",
+2701,UBrowserMainClientWindow,Kizoky,12,13,PARSED,FavoritesName|IRCName|MOTDName,"
+var localized string		FavoritesName, IRCName, MOTDName;","
+var localized string		FavoritesName, IRCName, MOTDName;",localized
+2701,UBrowserMainClientWindow,Kizoky,13,14,PARSED,ServerListWindowClass,"
+var string					ServerListWindowClass;","
+var string					ServerListWindowClass;",
+2701,UBrowserMainClientWindow,Kizoky,14,15,PARSED,FavoriteServersClass,"
+var string					FavoriteServersClass;","
+var string					FavoriteServersClass;",
+2701,UBrowserMainClientWindow,Kizoky,15,16,PARSED,UpdateServerClass,"
+var string					UpdateServerClass;","
+var string					UpdateServerClass;",
+2701,UBrowserMainClientWindow,Kizoky,16,17,PARSED,LANPage,"
+var UWindowPageControlPage	LANPage;","
+var UWindowPageControlPage	LANPage;",
+2701,UBrowserMainClientWindow,Kizoky,17,18,PARSED,PageBeforeLAN,"
+var UWindowTabControlItem	PageBeforeLAN;","
+var UWindowTabControlItem	PageBeforeLAN;",
+2701,UBrowserMainClientWindow,Kizoky,18,19,PARSED,FactoryWindows,"
+var UBrowserServerListWindow FactoryWindows[50];","
+var UBrowserServerListWindow FactoryWindows[50];",
+2701,UBrowserMainClientWindow,Kizoky,19,20,PARSED,InfoWindow,"
+var UBrowserInfoWindow		InfoWindow;","
+var UBrowserInfoWindow		InfoWindow;",
+2702,MenuWrappedTextControl,STP,4,10,PARSED,bHCenter,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var bool	bHCenter;","
+
+
+                                                                                
+                                   
+                                                                                
+var bool	bHCenter;",
+2702,MenuWrappedTextControl,STP,10,11,PARSED,regCenter,"			// True to use horizontally centered text.
+var Region	regCenter;","			                                           
+var Region	regCenter;",
+2702,MenuWrappedTextControl,STP,11,12,PARSED,bShadow,"			// Where to draw the text when centering.
+var bool	bShadow;","			                                          
+var bool	bShadow;",
+2702,MenuWrappedTextControl,STP,12,13,PARSED,fTextBorder,"			// True to use shadowing.s
+var float	fTextBorder;","			                           
+var float	fTextBorder;",
+2702,MenuWrappedTextControl,STP,13,16,PARSED,bCenterVertical,"		// Text border for automatic text placement.
+								// This should be at least as big as the 
+								// shadow offset used.
+var bool	bCenterVertical;","		                                             
+								                                          
+								                       
+var bool	bCenterVertical;",
+2702,MenuWrappedTextControl,STP,16,17,PARSED,TextOffsetY,"	// True to center vertically
+var float	TextOffsetY;","	                             
+var float	TextOffsetY;",
+2702,MenuWrappedTextControl,Kizoky,4,10,PARSED,bHCenter,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var bool	bHCenter;","
+
+
+                                                                               
+                                  
+                                                                               
+var bool	bHCenter;",
+2702,MenuWrappedTextControl,Kizoky,10,11,PARSED,regCenter,"			// True to use horizontally centered text.
+var Region	regCenter;","			                                          
+var Region	regCenter;",
+2702,MenuWrappedTextControl,Kizoky,11,12,PARSED,bShadow,"			// Where to draw the text when centering.
+var bool	bShadow;","			                                         
+var bool	bShadow;",
+2702,MenuWrappedTextControl,Kizoky,12,13,PARSED,fTextBorder,"			// True to use shadowing.s
+var float	fTextBorder;","			                          
+var float	fTextBorder;",
+2702,MenuWrappedTextControl,Kizoky,13,16,PARSED,bCenterVertical,"		// Text border for automatic text placement.
+								// This should be at least as big as the 
+								// shadow offset used.
+var bool	bCenterVertical;","		                                            
+								                                         
+								                      
+var bool	bCenterVertical;",
+2702,MenuWrappedTextControl,Kizoky,16,17,PARSED,TextOffsetY,"	// True to center vertically
+var float	TextOffsetY;","	                            
+var float	TextOffsetY;",
+2703,UBrowserFavoritesFact,STP,1,3,PARSED,FavoriteCount,"
+
+var config int FavoriteCount;","
+
+var config int FavoriteCount;",config
+2703,UBrowserFavoritesFact,STP,3,4,PARSED,Favorites,"
+var config string Favorites[100];","
+var config string Favorites[100];",config
+2703,UBrowserFavoritesFact,Kizoky,1,3,PARSED,FavoriteCount,"
+
+var config int FavoriteCount;","
+
+var config int FavoriteCount;",config
+2703,UBrowserFavoritesFact,Kizoky,3,4,PARSED,Favorites,"
+var config string Favorites[100];","
+var config string Favorites[100];",config
+2705,UBrowserHTTPClient,STP,1,3,PARSED,ServerIpAddr,"
+
+var IpAddr		ServerIpAddr;","
+
+var IpAddr		ServerIpAddr;",
+2705,UBrowserHTTPClient,STP,3,4,PARSED,ServerAddress,"
+var string		ServerAddress;","
+var string		ServerAddress;",
+2705,UBrowserHTTPClient,STP,4,5,PARSED,ServerURI,"
+var string		ServerURI;","
+var string		ServerURI;",
+2705,UBrowserHTTPClient,STP,5,6,PARSED,ServerPort,"
+var int			ServerPort;","
+var int			ServerPort;",
+2705,UBrowserHTTPClient,STP,6,7,PARSED,CurrentState,"
+var int			CurrentState;","
+var int			CurrentState;",
+2705,UBrowserHTTPClient,STP,7,8,PARSED,ErrorCode,"
+var int			ErrorCode;","
+var int			ErrorCode;",
+2705,UBrowserHTTPClient,STP,8,9,PARSED,bClosed,"
+var bool		bClosed;","
+var bool		bClosed;",
+2705,UBrowserHTTPClient,STP,9,11,PARSED,ProxyServerAddress,"
+
+var globalconfig string	ProxyServerAddress;","
+
+var globalconfig string	ProxyServerAddress;",globalconfig
+2705,UBrowserHTTPClient,STP,11,12,PARSED,ProxyServerPort,"
+var globalconfig int	ProxyServerPort;","
+var globalconfig int	ProxyServerPort;",globalconfig
+2705,UBrowserHTTPClient,Kizoky,1,3,PARSED,ServerIpAddr,"
+
+var IpAddr		ServerIpAddr;","
+
+var IpAddr		ServerIpAddr;",
+2705,UBrowserHTTPClient,Kizoky,3,4,PARSED,ServerAddress,"
+var string		ServerAddress;","
+var string		ServerAddress;",
+2705,UBrowserHTTPClient,Kizoky,4,5,PARSED,ServerURI,"
+var string		ServerURI;","
+var string		ServerURI;",
+2705,UBrowserHTTPClient,Kizoky,5,6,PARSED,ServerPort,"
+var int			ServerPort;","
+var int			ServerPort;",
+2705,UBrowserHTTPClient,Kizoky,6,7,PARSED,CurrentState,"
+var int			CurrentState;","
+var int			CurrentState;",
+2705,UBrowserHTTPClient,Kizoky,7,8,PARSED,ErrorCode,"
+var int			ErrorCode;","
+var int			ErrorCode;",
+2705,UBrowserHTTPClient,Kizoky,8,9,PARSED,bClosed,"
+var bool		bClosed;","
+var bool		bClosed;",
+2705,UBrowserHTTPClient,Kizoky,9,11,PARSED,ProxyServerAddress,"
+
+var globalconfig string	ProxyServerAddress;","
+
+var globalconfig string	ProxyServerAddress;",globalconfig
+2705,UBrowserHTTPClient,Kizoky,11,12,PARSED,ProxyServerPort,"
+var globalconfig int	ProxyServerPort;","
+var globalconfig int	ProxyServerPort;",globalconfig
+2706,UBrowserEditFavoriteCW,STP,1,3,PARSED,DescriptionEdit,"
+
+var UWindowEditControl	DescriptionEdit;","
+
+var UWindowEditControl	DescriptionEdit;",
+2706,UBrowserEditFavoriteCW,STP,3,4,PARSED,DescriptionText,"
+var localized string	DescriptionText;","
+var localized string	DescriptionText;",localized
+2706,UBrowserEditFavoriteCW,STP,4,6,PARSED,UpdateDescriptionCheck,"
+
+var UWindowCheckbox		UpdateDescriptionCheck;","
+
+var UWindowCheckbox		UpdateDescriptionCheck;",
+2706,UBrowserEditFavoriteCW,STP,6,7,PARSED,UpdateDescriptionText,"
+var localized string	UpdateDescriptionText;","
+var localized string	UpdateDescriptionText;",localized
+2706,UBrowserEditFavoriteCW,STP,7,9,PARSED,IPEdit,"
+
+var UWindowEditControl	IPEdit;","
+
+var UWindowEditControl	IPEdit;",
+2706,UBrowserEditFavoriteCW,STP,9,10,PARSED,IPText,"
+var localized string	IPText;","
+var localized string	IPText;",localized
+2706,UBrowserEditFavoriteCW,STP,10,12,PARSED,GamePortEdit,"
+
+var UWindowEditControl	GamePortEdit;","
+
+var UWindowEditControl	GamePortEdit;",
+2706,UBrowserEditFavoriteCW,STP,12,13,PARSED,GamePortText,"
+var localized string	GamePortText;","
+var localized string	GamePortText;",localized
+2706,UBrowserEditFavoriteCW,STP,13,15,PARSED,QueryPortEdit,"
+
+var UWindowEditControl	QueryPortEdit;","
+
+var UWindowEditControl	QueryPortEdit;",
+2706,UBrowserEditFavoriteCW,STP,15,16,PARSED,QueryPortText,"
+var localized string	QueryPortText;","
+var localized string	QueryPortText;",localized
+2706,UBrowserEditFavoriteCW,Kizoky,1,3,PARSED,DescriptionEdit,"
+
+var UWindowEditControl	DescriptionEdit;","
+
+var UWindowEditControl	DescriptionEdit;",
+2706,UBrowserEditFavoriteCW,Kizoky,3,4,PARSED,DescriptionText,"
+var localized string	DescriptionText;","
+var localized string	DescriptionText;",localized
+2706,UBrowserEditFavoriteCW,Kizoky,4,6,PARSED,UpdateDescriptionCheck,"
+
+var UWindowCheckbox		UpdateDescriptionCheck;","
+
+var UWindowCheckbox		UpdateDescriptionCheck;",
+2706,UBrowserEditFavoriteCW,Kizoky,6,7,PARSED,UpdateDescriptionText,"
+var localized string	UpdateDescriptionText;","
+var localized string	UpdateDescriptionText;",localized
+2706,UBrowserEditFavoriteCW,Kizoky,7,9,PARSED,IPEdit,"
+
+var UWindowEditControl	IPEdit;","
+
+var UWindowEditControl	IPEdit;",
+2706,UBrowserEditFavoriteCW,Kizoky,9,10,PARSED,IPText,"
+var localized string	IPText;","
+var localized string	IPText;",localized
+2706,UBrowserEditFavoriteCW,Kizoky,10,12,PARSED,GamePortEdit,"
+
+var UWindowEditControl	GamePortEdit;","
+
+var UWindowEditControl	GamePortEdit;",
+2706,UBrowserEditFavoriteCW,Kizoky,12,13,PARSED,GamePortText,"
+var localized string	GamePortText;","
+var localized string	GamePortText;",localized
+2706,UBrowserEditFavoriteCW,Kizoky,13,15,PARSED,QueryPortEdit,"
+
+var UWindowEditControl	QueryPortEdit;","
+
+var UWindowEditControl	QueryPortEdit;",
+2706,UBrowserEditFavoriteCW,Kizoky,15,16,PARSED,QueryPortText,"
+var localized string	QueryPortText;","
+var localized string	QueryPortText;",localized
+2707,UBrowserInfoMenu,STP,1,3,PARSED,Refresh|CloseItem,"
+
+var UWindowPulldownMenuItem Refresh, CloseItem;","
+
+var UWindowPulldownMenuItem Refresh, CloseItem;",
+2707,UBrowserInfoMenu,STP,3,5,PARSED,RefreshName,"
+
+var localized string RefreshName;","
+
+var localized string RefreshName;",localized
+2707,UBrowserInfoMenu,STP,5,6,PARSED,CloseName,"
+var localized string CloseName;","
+var localized string CloseName;",localized
+2707,UBrowserInfoMenu,STP,6,8,PARSED,Info,"
+
+var UBrowserInfoWindow Info;","
+
+var UBrowserInfoWindow Info;",
+2707,UBrowserInfoMenu,Kizoky,1,3,PARSED,Refresh|CloseItem,"
+
+var UWindowPulldownMenuItem Refresh, CloseItem;","
+
+var UWindowPulldownMenuItem Refresh, CloseItem;",
+2707,UBrowserInfoMenu,Kizoky,3,5,PARSED,RefreshName,"
+
+var localized string RefreshName;","
+
+var localized string RefreshName;",localized
+2707,UBrowserInfoMenu,Kizoky,5,6,PARSED,CloseName,"
+var localized string CloseName;","
+var localized string CloseName;",localized
+2707,UBrowserInfoMenu,Kizoky,6,8,PARSED,Info,"
+
+var UBrowserInfoWindow Info;","
+
+var UBrowserInfoWindow Info;",
+2708,UBrowserHTTPFact,STP,1,3,PARSED,Link,"
+
+var UBrowserHTTPLink Link;","
+
+var UBrowserHTTPLink Link;",
+2708,UBrowserHTTPFact,STP,3,5,PARSED,MasterServerAddress,"
+
+var() config string		MasterServerAddress;","
+
+var() config string		MasterServerAddress;",config
+2708,UBrowserHTTPFact,STP,5,6,PARSED,MasterServerURI,"	// Address of the master server
+var() config string		MasterServerURI;","	                                
+var() config string		MasterServerURI;",config
+2708,UBrowserHTTPFact,STP,6,7,PARSED,MasterServerTCPPort,"
+var() config int		MasterServerTCPPort;","
+var() config int		MasterServerTCPPort;",config
+2708,UBrowserHTTPFact,STP,7,8,PARSED,MasterServerTimeout,"	// Optional port that the master server is listening on
+var() config int		MasterServerTimeout;","	                                                        
+var() config int		MasterServerTimeout;",config
+2708,UBrowserHTTPFact,Kizoky,1,3,PARSED,Link,"
+
+var UBrowserHTTPLink Link;","
+
+var UBrowserHTTPLink Link;",
+2708,UBrowserHTTPFact,Kizoky,3,5,PARSED,MasterServerAddress,"
+
+var() config string		MasterServerAddress;","
+
+var() config string		MasterServerAddress;",config
+2708,UBrowserHTTPFact,Kizoky,5,6,PARSED,MasterServerURI,"	// Address of the master server
+var() config string		MasterServerURI;","	                               
+var() config string		MasterServerURI;",config
+2708,UBrowserHTTPFact,Kizoky,6,7,PARSED,MasterServerTCPPort,"
+var() config int		MasterServerTCPPort;","
+var() config int		MasterServerTCPPort;",config
+2708,UBrowserHTTPFact,Kizoky,7,8,PARSED,MasterServerTimeout,"	// Optional port that the master server is listening on
+var() config int		MasterServerTimeout;","	                                                       
+var() config int		MasterServerTimeout;",config
+2709,UBrowserPlayerGrid,STP,4,6,PARSED,NameColumn|FragsColumn|PingColumn|TeamColumn|CharacterColumn,"
+
+var UWindowGridColumn NameColumn, FragsColumn, PingColumn, TeamColumn, CharacterColumn;","
+
+var UWindowGridColumn NameColumn, FragsColumn, PingColumn, TeamColumn, CharacterColumn;",
+2709,UBrowserPlayerGrid,STP,6,8,PARSED,NameText," //IDColumn;
+
+var localized string NameText;","             
+
+var localized string NameText;",localized
+2709,UBrowserPlayerGrid,STP,8,9,PARSED,FragsText,"
+var localized string FragsText;","
+var localized string FragsText;",localized
+2709,UBrowserPlayerGrid,STP,9,10,PARSED,PingText,"
+var localized string PingText;","
+var localized string PingText;",localized
+2709,UBrowserPlayerGrid,STP,10,11,PARSED,TeamText,"
+var localized string TeamText;","
+var localized string TeamText;",localized
+2709,UBrowserPlayerGrid,STP,11,12,PARSED,CharacterText,"
+var localized string CharacterText;","
+var localized string CharacterText;",localized
+2709,UBrowserPlayerGrid,STP,12,17,PARSED,ngSecretText,"
+//var localized string MeshText;
+//var localized string SkinText;
+//var localized string FaceText;
+//var localized string IDText;
+var localized string ngSecretText;","
+                                 
+                                 
+                                 
+                               
+var localized string ngSecretText;",localized
+2709,UBrowserPlayerGrid,STP,17,18,PARSED,EnabledText,"
+var localized string EnabledText;","
+var localized string EnabledText;",localized
+2709,UBrowserPlayerGrid,STP,18,19,PARSED,DisabledText,"
+var localized string DisabledText;","
+var localized string DisabledText;",localized
+2709,UBrowserPlayerGrid,STP,19,20,PARSED,BotText,"
+var localized string BotText;","
+var localized string BotText;",localized
+2709,UBrowserPlayerGrid,STP,20,21,PARSED,ngSecretWidth,"
+var int ngSecretWidth;","
+var int ngSecretWidth;",
+2709,UBrowserPlayerGrid,STP,21,22,PARSED,ngSecretColumn,"
+var UWindowGridColumn ngSecretColumn;","
+var UWindowGridColumn ngSecretColumn;",
+2709,UBrowserPlayerGrid,Kizoky,4,6,PARSED,NameColumn|FragsColumn|PingColumn|TeamColumn|CharacterColumn,"
+
+var UWindowGridColumn NameColumn, FragsColumn, PingColumn, TeamColumn, CharacterColumn;","
+
+var UWindowGridColumn NameColumn, FragsColumn, PingColumn, TeamColumn, CharacterColumn;",
+2709,UBrowserPlayerGrid,Kizoky,6,8,PARSED,NameText," //IDColumn;
+
+var localized string NameText;","            
+
+var localized string NameText;",localized
+2709,UBrowserPlayerGrid,Kizoky,8,9,PARSED,FragsText,"
+var localized string FragsText;","
+var localized string FragsText;",localized
+2709,UBrowserPlayerGrid,Kizoky,9,10,PARSED,PingText,"
+var localized string PingText;","
+var localized string PingText;",localized
+2709,UBrowserPlayerGrid,Kizoky,10,11,PARSED,TeamText,"
+var localized string TeamText;","
+var localized string TeamText;",localized
+2709,UBrowserPlayerGrid,Kizoky,11,12,PARSED,CharacterText,"
+var localized string CharacterText;","
+var localized string CharacterText;",localized
+2709,UBrowserPlayerGrid,Kizoky,12,17,PARSED,ngSecretText,"
+//var localized string MeshText;
+//var localized string SkinText;
+//var localized string FaceText;
+//var localized string IDText;
+var localized string ngSecretText;","
+                                
+                                
+                                
+                              
+var localized string ngSecretText;",localized
+2709,UBrowserPlayerGrid,Kizoky,17,18,PARSED,EnabledText,"
+var localized string EnabledText;","
+var localized string EnabledText;",localized
+2709,UBrowserPlayerGrid,Kizoky,18,19,PARSED,DisabledText,"
+var localized string DisabledText;","
+var localized string DisabledText;",localized
+2709,UBrowserPlayerGrid,Kizoky,19,20,PARSED,BotText,"
+var localized string BotText;","
+var localized string BotText;",localized
+2709,UBrowserPlayerGrid,Kizoky,20,21,PARSED,ngSecretWidth,"
+var int ngSecretWidth;","
+var int ngSecretWidth;",
+2709,UBrowserPlayerGrid,Kizoky,21,22,PARSED,ngSecretColumn,"
+var UWindowGridColumn ngSecretColumn;","
+var UWindowGridColumn ngSecretColumn;",
+2710,UBrowserUpdateServerTextArea,STP,1,3,PARSED,StatusURL,"
+
+var string StatusURL;","
+
+var string StatusURL;",
+2710,UBrowserUpdateServerTextArea,Kizoky,1,3,PARSED,StatusURL,"
+
+var string StatusURL;","
+
+var string StatusURL;",
+2711,UBrowserSubsetFact,STP,1,4,PARSED,GameMode,"
+
+// Config
+var() config string		GameMode;","
+
+          
+var() config string		GameMode;",config
+2711,UBrowserSubsetFact,STP,4,5,PARSED,GameType,"
+var() config string		GameType;","
+var() config string		GameType;",config
+2711,UBrowserSubsetFact,STP,5,6,PARSED,Ping,"
+var() config float		Ping;","
+var() config float		Ping;",config
+2711,UBrowserSubsetFact,STP,6,7,PARSED,SupersetTag,"
+var() config name		SupersetTag;","
+var() config name		SupersetTag;",config
+2711,UBrowserSubsetFact,STP,7,8,PARSED,bLocalServersOnly,"
+var() config bool		bLocalServersOnly;","
+var() config bool		bLocalServersOnly;",config
+2711,UBrowserSubsetFact,STP,8,9,PARSED,bCompatibleServersOnly,"
+var() config bool		bCompatibleServersOnly;","
+var() config bool		bCompatibleServersOnly;",config
+2711,UBrowserSubsetFact,STP,9,10,PARSED,MinPlayers,"
+var() config int		MinPlayers;","
+var() config int		MinPlayers;",config
+2711,UBrowserSubsetFact,STP,10,11,PARSED,MaxPing,"
+var() config int		MaxPing;","
+var() config int		MaxPing;",config
+2711,UBrowserSubsetFact,STP,11,14,PARSED,NotFoundError,"
+
+// Errors
+var localized string		NotFoundError;","
+
+          
+var localized string		NotFoundError;",localized
+2711,UBrowserSubsetFact,STP,14,15,PARSED,NotReadyError,"
+var localized string		NotReadyError;","
+var localized string		NotReadyError;",localized
+2711,UBrowserSubsetFact,STP,15,17,PARSED,SupersetWindow,"
+
+var UBrowserServerListWindow	SupersetWindow;","
+
+var UBrowserServerListWindow	SupersetWindow;",
+2711,UBrowserSubsetFact,Kizoky,1,4,PARSED,GameMode,"
+
+// Config
+var() config string		GameMode;","
+
+         
+var() config string		GameMode;",config
+2711,UBrowserSubsetFact,Kizoky,4,5,PARSED,GameType,"
+var() config string		GameType;","
+var() config string		GameType;",config
+2711,UBrowserSubsetFact,Kizoky,5,6,PARSED,Ping,"
+var() config float		Ping;","
+var() config float		Ping;",config
+2711,UBrowserSubsetFact,Kizoky,6,7,PARSED,SupersetTag,"
+var() config name		SupersetTag;","
+var() config name		SupersetTag;",config
+2711,UBrowserSubsetFact,Kizoky,7,8,PARSED,bLocalServersOnly,"
+var() config bool		bLocalServersOnly;","
+var() config bool		bLocalServersOnly;",config
+2711,UBrowserSubsetFact,Kizoky,8,9,PARSED,bCompatibleServersOnly,"
+var() config bool		bCompatibleServersOnly;","
+var() config bool		bCompatibleServersOnly;",config
+2711,UBrowserSubsetFact,Kizoky,9,10,PARSED,MinPlayers,"
+var() config int		MinPlayers;","
+var() config int		MinPlayers;",config
+2711,UBrowserSubsetFact,Kizoky,10,11,PARSED,MaxPing,"
+var() config int		MaxPing;","
+var() config int		MaxPing;",config
+2711,UBrowserSubsetFact,Kizoky,11,14,PARSED,NotFoundError,"
+
+// Errors
+var localized string		NotFoundError;","
+
+         
+var localized string		NotFoundError;",localized
+2711,UBrowserSubsetFact,Kizoky,14,15,PARSED,NotReadyError,"
+var localized string		NotReadyError;","
+var localized string		NotReadyError;",localized
+2711,UBrowserSubsetFact,Kizoky,15,17,PARSED,SupersetWindow,"
+
+var UBrowserServerListWindow	SupersetWindow;","
+
+var UBrowserServerListWindow	SupersetWindow;",
+2714,UBrowserUpdateServerWindow,STP,1,3,PARSED,Link,"
+
+var UBrowserUpdateServerLink Link;","
+
+var UBrowserUpdateServerLink Link;",
+2714,UBrowserUpdateServerWindow,STP,3,4,PARSED,TextArea,"
+var UBrowserUpdateServerTextArea TextArea;","
+var UBrowserUpdateServerTextArea TextArea;",
+2714,UBrowserUpdateServerWindow,STP,4,6,PARSED,QueryText,"
+
+var localized string QueryText;","
+
+var localized string QueryText;",localized
+2714,UBrowserUpdateServerWindow,STP,6,7,PARSED,FailureText,"
+var localized string FailureText;","
+var localized string FailureText;",localized
+2714,UBrowserUpdateServerWindow,STP,7,8,PARSED,LinkClass,"
+var class<UBrowserUpdateServerLink> LinkClass;","
+var class<UBrowserUpdateServerLink> LinkClass;",
+2714,UBrowserUpdateServerWindow,STP,8,9,PARSED,TextAreaClass,"
+var class<UBrowserUpdateServerTextArea> TextAreaClass;","
+var class<UBrowserUpdateServerTextArea> TextAreaClass;",
+2714,UBrowserUpdateServerWindow,STP,9,10,PARSED,bGotMOTD,"
+var bool bGotMOTD;","
+var bool bGotMOTD;",
+2714,UBrowserUpdateServerWindow,STP,10,11,PARSED,StatusBarText,"
+var string StatusBarText;","
+var string StatusBarText;",
+2714,UBrowserUpdateServerWindow,STP,11,12,PARSED,bHadInitialQuery,"
+var bool bHadInitialQuery;","
+var bool bHadInitialQuery;",
+2714,UBrowserUpdateServerWindow,STP,12,13,PARSED,Tries,"
+var int Tries;","
+var int Tries;",
+2714,UBrowserUpdateServerWindow,STP,13,14,PARSED,NumTries,"
+var int NumTries;","
+var int NumTries;",
+2714,UBrowserUpdateServerWindow,STP,14,16,PARSED,BannerWindow,"
+
+var UBrowserGSpyBanner BannerWindow;","
+
+var UBrowserGSpyBanner BannerWindow;",
+2714,UBrowserUpdateServerWindow,Kizoky,1,3,PARSED,Link,"
+
+var UBrowserUpdateServerLink Link;","
+
+var UBrowserUpdateServerLink Link;",
+2714,UBrowserUpdateServerWindow,Kizoky,3,4,PARSED,TextArea,"
+var UBrowserUpdateServerTextArea TextArea;","
+var UBrowserUpdateServerTextArea TextArea;",
+2714,UBrowserUpdateServerWindow,Kizoky,4,6,PARSED,QueryText,"
+
+var localized string QueryText;","
+
+var localized string QueryText;",localized
+2714,UBrowserUpdateServerWindow,Kizoky,6,7,PARSED,FailureText,"
+var localized string FailureText;","
+var localized string FailureText;",localized
+2714,UBrowserUpdateServerWindow,Kizoky,7,8,PARSED,LinkClass,"
+var class<UBrowserUpdateServerLink> LinkClass;","
+var class<UBrowserUpdateServerLink> LinkClass;",
+2714,UBrowserUpdateServerWindow,Kizoky,8,9,PARSED,TextAreaClass,"
+var class<UBrowserUpdateServerTextArea> TextAreaClass;","
+var class<UBrowserUpdateServerTextArea> TextAreaClass;",
+2714,UBrowserUpdateServerWindow,Kizoky,9,10,PARSED,bGotMOTD,"
+var bool bGotMOTD;","
+var bool bGotMOTD;",
+2714,UBrowserUpdateServerWindow,Kizoky,10,11,PARSED,StatusBarText,"
+var string StatusBarText;","
+var string StatusBarText;",
+2714,UBrowserUpdateServerWindow,Kizoky,11,12,PARSED,bHadInitialQuery,"
+var bool bHadInitialQuery;","
+var bool bHadInitialQuery;",
+2714,UBrowserUpdateServerWindow,Kizoky,12,13,PARSED,Tries,"
+var int Tries;","
+var int Tries;",
+2714,UBrowserUpdateServerWindow,Kizoky,13,14,PARSED,NumTries,"
+var int NumTries;","
+var int NumTries;",
+2714,UBrowserUpdateServerWindow,Kizoky,14,16,PARSED,BannerWindow,"
+
+var UBrowserGSpyBanner BannerWindow;","
+
+var UBrowserGSpyBanner BannerWindow;",

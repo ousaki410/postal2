@@ -1,0 +1,6 @@
+[submodule "ref/v1407-kizoky"]
+	path = ref/v1407-kizoky
+	url = https://github.com/Kizoky/p2unrealscript
+[submodule "ref/v1407-stp"]
+	path = ref/v1407-stp
+	url = https://github.com/transfemmyrose/Postal2STPUnrealScript

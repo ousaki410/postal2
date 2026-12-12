@@ -1,0 +1,10 @@
+PropertyTag value size error for 'Postal2Game.P2HUD.SectionBackground: Expected: 7, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2HUD.IconPos: Expected: 53, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2HUD.InvTextPos: Expected: 40, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2HUD.WeapTextPos: Expected: 40, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2HUD.WantedTextPos: Expected: 21, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2HUD.startinjuries: Expected: 369, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2HUD.walkinjuries: Expected: 265, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2HUD.stopinjuries: Expected: 139, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2HUD.garyeffects: Expected: 265, Actual: 1
+PropertyTag value size error for 'Postal2Game.P2HUD.catnipeffects: Expected: 362, Actual: 1

@@ -1,0 +1,6 @@
+event_or_state,category,count,source_artifact,source_column,notes
+EVENT_DEATH,EVENT_CATEGORY_CALL,22120,analysis/phase2d/property_recovery/global_closure/03_global_property_reconciliation.csv,"db_property_count, property type var int counters only",Counting property var counter fields as death-related
+EVENT_RESPAWN,EVENT_CATEGORY_CALL,191,analysis/phase2e/npc_ai/14_unresolved_items.csv,Placeholder: unresolved count used as proxy for respawn complexity
+EVENT_SAVE,EVENT_CATEGORY_CALL,45,analysis/phase2_integration_b/player_state_persistence/REMEDIATION_EVIDENCE_TRACEABILITY.csv,Counting TRACEABILITY and claim-based events
+STATE_PROPERTY_COUNT,STATE_CATEGORY_PROPERTY,22120,analysis/phase2d/property_recovery/global_closure/03_global_property_reconciliation.csv,DB property count as state property tally
+STATE_TRANSITION_COUNT,STATE_CATEGORY_TRANSITION,9002,analysis/phase2e/npc_ai/01_npc_ai_class_inventory.csv,Class+function counts as proxy for transition complexity

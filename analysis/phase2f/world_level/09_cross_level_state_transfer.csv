@@ -1,0 +1,5 @@
+class_id,travel_inventory_class,package,parent_class,travel_var_declaration,source_path,declaration_source_repo,confidence
+108,PawnTravelInv,Postal2Game,TravelInv,var travel FPSGameState.PersistentPawnInfo info;,ref/v1407-stp/Postal2Game/Classes/PawnTravelInv.uc,v1407-stp,CONFIRMED
+41,DoorTravelInv,Postal2Game,TravelInv,var travel array<GameState.PersistentDoorInfo> info;,ref/v1407-kizoky/Postal2Game/Classes/DoorTravelInv.uc,v1407-kizoky,CORROBORATED
+130,TriggerTravelInv,Postal2Game,TravelInv,var travel array<GameState.PersistentTriggerInfo> info;,ref/v1407-kizoky/Postal2Game/Classes/TriggerTravelInv.uc,v1407-kizoky,CORROBORATED
+133,WindowTravelInv,Postal2Game,TravelInv,var travel array<GameState.PersistentWindowInfo> info;,ref/v1407-kizoky/Postal2Game/Classes/WindowTravelInv.uc,v1407-kizoky,CORROBORATED

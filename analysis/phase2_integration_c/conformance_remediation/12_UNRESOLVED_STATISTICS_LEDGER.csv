@@ -1,0 +1,14 @@
+statistic_id,unit_type,phases_included,raw_total,unique_total,independent_issue_total,accepted_as_valid_statistic,rationale,source_artifacts
+ST-01,OPEN_QUESTION,Integration A + B + C-only + Phase 2G,22,22,22,YES,Deduplicated by stable question ID; C overlap with A/B removed.,A/B/C/2G unresolved registers
+ST-02,UNRESOLVED_REGISTER_ROW,Phase 2D,647,647,,YES_AS_REGISTER_ROWS,"647 rows accepted only as property-level register rows, not independent questions.",global_closure/06_unresolved_evidence_register.csv
+ST-03,PROPERTY_RECORD,Phase 2D,647,632,,YES_AS_PROPERTY_RECORDS,632 unique class/property pairs; 15 duplicate pairs remain in the register.,global_closure/06_unresolved_evidence_register.csv
+ST-04,UNRESOLVED_ITEM,Phase 2E NPC/AI,191,191,,YES_AS_ITEMS,191 item records across 191 subjects; not independent research questions.,npc_ai/14_unresolved_items.csv
+ST-05,UNRESOLVED_ITEM,Phase 2E Weapons/Combat,9631,1778,,YES_AS_ITEMS,9631 item rows; 1778 unique class/function pairs.,weapons_combat/14_unresolved_items.csv
+ST-06,UNRESOLVED_ITEM,Phase 2F,5479,1183,,YES_AS_ITEMS,5479 item rows; 1183 unique class/function pairs.,world_level/17_unresolved_items.csv
+ST-07,MACRO_TOKEN_ROW,Phase 2E Weapons/Combat + Phase 2F,13474,143,,YES_AS_TOKEN_ROWS,"13474 macro rows; 119 distinct tokens in Phase 2E weapons, 135 in Phase 2F, 111 overlap, 143 union; tokens are not identities.",weapons_combat/14_unresolved_items.csv; world_level/17_unresolved_items.csv
+ST-08,FUNCTION_RECORD,Phase 2E NPC/AI,9,9,,YES_AS_FUNCTION_RECORDS,9 function records are a subset of the 191 NPC/AI items.,npc_ai/14_unresolved_items.csv
+ST-09,EVIDENCE_CLAIM,Phase 2F,15,15,,YES_AS_CLAIMS,"15 confidence claims, not unresolved questions.",world_level/16_confidence_ledger.csv
+ST-10,UNSUPPORTED_GRAPH_EDGE,Integration C original,10,9,,YES_AS_UNSUPPORTED_ROWS,"10 rows, 0 valid endpoints, 9 distinct labels, 1 duplicate.",cross_system_event_state_graph/09_EVENT_EDGE.csv
+ST-11,MIXED_AGGREGATE_855,Cross-phase historical,855,,,NO,Mixed units; explicitly rejected.,INTEGRATION_C_FREEZE_REPORT.md / audit reconciliation
+ST-12,MIXED_AGGREGATE_860,Cross-phase historical,860,,,NO,Mixed units; explicitly rejected.,audit reconciliation
+ST-13,MIXED_AGGREGATE_836,Cross-phase historical,836,,,NO,Mixed units; explicitly rejected.,audit reconciliation

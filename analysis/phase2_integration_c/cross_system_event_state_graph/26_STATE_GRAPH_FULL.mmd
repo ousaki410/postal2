@@ -1,0 +1,48 @@
+```mermaid
+graph TD
+    classDef SYSTEM fill:#f9f,stroke:#333,stroke-width:2px
+    classDef ENTITY fill:#bbf,stroke:#333,stroke-width:2px
+    classDef STATE fill:#ffd,stroke:#333,stroke-width:2px
+
+    %% Phase 2D Properties (10,354 DB, 11,766 V2.1)
+    subgraph Phase2D_Properties[Phase 2D Properties]
+    DBProps[10,354 DB Properties]:::STATE
+    V21Props[11,766 Parser V2.1 Properties]:::STATE
+    DBOnly[848 DB-Only]:::STATE
+    end
+
+    %% Phase 2E NPC State
+    subgraph Phase2E_NPC[Phase 2E NPC State]
+    AIStates[859 AI State Machine Edges]:::STATE
+    NPCFuncs[8,628 NPC Functions]:::STATE
+    end
+
+    %% Phase 2G Inventory State
+    subgraph Phase2G_Inv[Phase 2G Inventory State]
+    Pickups[4,740 Pickup Lifecycle]:::STATE
+    Consumption[405 Consumption]:::STATE
+    Economy[13 Money + 16 Price + 11 Store + 12 ATM]:::STATE
+    end
+
+    %% Phase 2F Day/Travel State
+    subgraph Phase2F_Day[Phase 2F Day/Travel State]
+    DayURLs[6 DayBase URL Properties]:::STATE
+    TelepadURLs[222 Telepad URLs]:::STATE
+    TransEdges[183 Level Transitions]:::STATE
+    end
+
+    %% Integration A/B State
+    subgraph IntAB_State[Integration A/B State]
+    Lifecycle[Player Lifecycle Events]:::STATE
+    Persistence[Player State Persistence]:::STATE
+    end
+
+    DBProps --> V21Props
+    V21Props --> DBOnly
+    AIStates --> NPCFuncs
+    Pickups --> Consumption
+    Consumption --> Economy
+    DayURLs --> TelepadURLs
+    TelepadURLs --> TransEdges
+    Lifecycle --> Persistence
+```

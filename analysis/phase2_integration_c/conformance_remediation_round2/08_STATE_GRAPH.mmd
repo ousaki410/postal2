@@ -1,0 +1,16 @@
+%% State graph generated mechanically from remediated canonical graph (05_REMEDIATED_CANONICAL_GRAPH_EDGES.csv).
+%% Only retained CONFIRMED edges are shown; excluded/downgraded edges omitted.
+%% Node IDs are namespace-suffixed; edge labels are edge_type / certainty / temporal.
+flowchart LR
+
+    FUN_GAMEINFO_POSTLOGIN["GameInfo.PostLogin"]
+    STA_BDELAYEDSTART_TRUE["bDelayedStart=true read in PostLogin"]
+
+    FUN_GAMEINFO_POSTLOGIN -->|"STATE_READ / CONFIRMED / PARTIAL"| STA_BDELAYEDSTART_TRUE
+
+    classDef confirmed fill:#d4edda,stroke:#28a745,color:#000;
+    classDef partial fill:#fff3cd,stroke:#ffc107,color:#000;
+    classDef inferred fill:#e2e3ff,stroke:#6c63ff,color:#000,stroke-dasharray: 5 5;
+    classDef unresolved fill:#f8d7da,stroke:#dc3545,color:#000,stroke-dasharray: 3 3;
+
+    class FUN_GAMEINFO_POSTLOGIN,STA_BDELAYEDSTART_TRUE confirmed;

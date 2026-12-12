@@ -1,0 +1,19 @@
+{
+  "test_a": {
+    "valid_args_in_state_namespace": 300,
+    "call_sites": 336,
+    "percent": 89.29,
+    "invalid": 21
+  },
+  "test_b": {
+    "arity_bad": 5,
+    "nonliteral": 10
+  },
+  "test_c": {
+    "match": 1814,
+    "differ": 96,
+    "percent": 95.0,
+    "no_reference_body": 361
+  },
+  "status": "CORROBORATED"
+}

@@ -1,0 +1,57 @@
+category,metric,value,source_artifact,notes
+Nodes,system_registry_node_types,49,01_SYSTEM_REGISTRY.csv,"Taxonomy node types, not actual graph nodes"
+Nodes,event_nodes,10,08_EVENT_GRAPH.csv,E-001 through E-010
+Nodes,object_nodes,0,none,No dedicated object node registry exists
+Nodes,function_nodes,0,none,No dedicated function node registry exists
+Nodes,state_nodes,0,none,No dedicated state node registry exists
+Nodes,boundary_nodes,7,21_C7_PERSISTENCE_BOUNDARY_MATRIX.csv,"Boundary rows, not graph nodes"
+Edges,event_edges_total,10,09_EVENT_EDGE.csv,
+Edges,edge_type_DIRECT_CALL,6,09_EVENT_EDGE.csv,
+Edges,edge_type_EVENT_DISPATCH,4,09_EVENT_EDGE.csv,
+Edges,cross_system_dependencies,215,10_CROSS_SYSTEM_DEPENDENCY.csv,"A/B trace-derived, not typed graph edges"
+Edges,travel_call_edges,3,11_TRAVEL_CALL_EDGE_CONFIG.csv,
+Edges,direct_call_edges,6,09_EVENT_EDGE.csv,
+Edges,event_dispatch_edges,4,09_EVENT_EDGE.csv,
+Edges,callback_edges,0,09_EVENT_EDGE.csv,
+Edges,state_read_edges,0,09_EVENT_EDGE.csv,No STATE_READ edges in canonical graph
+Edges,state_write_edges,0,09_EVENT_EDGE.csv,No STATE_WRITE edges in canonical graph
+Edges,state_transition_edges,0,09_EVENT_EDGE.csv,No STATE_TRANSITION edges in canonical graph
+Edges,object_create_edges,0,09_EVENT_EDGE.csv,No OBJECT_CREATE edges
+Edges,object_destroy_request_edges,0,09_EVENT_EDGE.csv,No OBJECT_DESTROY_REQUEST edges
+Edges,reference_assignment_edges,0,09_EVENT_EDGE.csv,No REFERENCE_ASSIGNMENT edges
+Edges,serialize_edges,0,09_EVENT_EDGE.csv,No SERIALIZE edges
+Edges,deserialize_edges,0,09_EVENT_EDGE.csv,No DESERIALIZE edges
+Edges,inferred_dependency_edges,0,09_EVENT_EDGE.csv,No INFERRED_DEPENDENCY edges in canonical graph
+Edges,day_transition_edges,0,09_EVENT_EDGE.csv,No DAY_TRANSITION edges
+Edges,level_travel_edges,0,09_EVENT_EDGE.csv,No LEVEL_TRAVEL edges
+Certainty,event_edge_CONFIRMED,10,09_EVENT_EDGE.csv,
+Evidence,edges_with_specific_trace_id,0,09_EVENT_EDGE.csv,"All evidence_basis fields are generic text (""traceability A/B"")"
+Evidence,edges_with_generic_evidence,10,09_EVENT_EDGE.csv,No specific trace IDs referenced
+Dependencies,dependency_INFERRED,166,10_CROSS_SYSTEM_DEPENDENCY.csv,
+Dependencies,dependency_UNRESOLVED,7,10_CROSS_SYSTEM_DEPENDENCY.csv,
+Dependencies,dependency_CONFIRMED,41,10_CROSS_SYSTEM_DEPENDENCY.csv,
+Dependencies,dependency_PARTIALLY_CONFIRMED,1,10_CROSS_SYSTEM_DEPENDENCY.csv,
+Systems,systems_in_inventory,10,15_C1_SYSTEM_INVENTORY.csv,
+EventGraph,canonical_event_nodes,10,08_EVENT_GRAPH.csv,"Selected core subgraph, not exhaustive"
+EventGraph,canonical_event_edges,10,09_EVENT_EDGE.csv,"10 selected edges, not exhaustive"
+EventGraph,additional_event_relationships_in_C1_C8,215,10_CROSS_SYSTEM_DEPENDENCY.csv + 23_C_AB_MAPPING.csv,A/B trace records represent additional relationships not in canonical event graph
+Nodes,event_node_type_EVENT_CATEGORY_CALL,5,08_EVENT_GRAPH.csv,Event category distribution
+Nodes,event_node_type_EVENT_CATEGORY_DISPATCH,4,08_EVENT_GRAPH.csv,Event category distribution
+Nodes,event_node_type_EVENT_CATEGORY_CALLBACK,1,08_EVENT_GRAPH.csv,Event category distribution
+Edges,edge_type_NATIVE_CALL,0,09_EVENT_EDGE.csv,No NATIVE_CALL edges
+SubsystemPair,SYSTEM_COMBAT -> SYSTEM_INVENTORY,1,09_EVENT_EDGE.csv,Edges: E-E010
+SubsystemPair,SYSTEM_DAY_TRANSITION -> SYSTEM_INVENTORY,1,09_EVENT_EDGE.csv,Edges: E-E008
+SubsystemPair,SYSTEM_DEATH -> SYSTEM_ECONOMY,1,09_EVENT_EDGE.csv,Edges: E-E002
+SubsystemPair,SYSTEM_DEATH -> SYSTEM_PLAYER_STATE,1,09_EVENT_EDGE.csv,Edges: E-E001
+SubsystemPair,SYSTEM_INVENTORY -> SYSTEM_ECONOMY,1,09_EVENT_EDGE.csv,Edges: E-E006
+SubsystemPair,SYSTEM_LEVEL_TRAVEL -> SYSTEM_INVENTORY,1,09_EVENT_EDGE.csv,Edges: E-E005
+SubsystemPair,SYSTEM_NEUTRAL -> SYSTEM_ECONOMY,1,09_EVENT_EDGE.csv,Edges: E-E009
+SubsystemPair,SYSTEM_PLAYER_STATE -> SYSTEM_LEVEL_TRAVEL,1,09_EVENT_EDGE.csv,Edges: E-E007
+SubsystemPair,SYSTEM_REPAWN -> SYSTEM_COMBAT,1,09_EVENT_EDGE.csv,Edges: E-E003
+SubsystemPair,SYSTEM_SAVE_LOAD -> SYSTEM_PLAYER_STATE,1,09_EVENT_EDGE.csv,Edges: E-E004
+Evidence,evidence_basis_traceability A/B,9,09_EVENT_EDGE.csv,Generic evidence text; no specific trace ID
+Evidence,evidence_basis_call-site evidence A/B,1,09_EVENT_EDGE.csv,Generic evidence text; no specific trace ID
+Evidence,node_evidence_level_SCRIPT_DIRECT,10,08_EVENT_GRAPH.csv,Node evidence level
+Evidence,node_input_artifacts_traceability,10,08_EVENT_GRAPH.csv,Generic artifact name; no specific trace ID
+Edges,semantic_duplicate_labeled_edges,1,09_EVENT_EDGE.csv,"E-E006 and E-E010 duplicate ""WeaponPickup -> ConsumptionComplete"""
+Edges,distinct_labeled_relationships,9,09_EVENT_EDGE.csv,10 rows minus 1 duplicate

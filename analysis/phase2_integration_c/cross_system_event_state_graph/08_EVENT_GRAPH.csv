@@ -1,0 +1,11 @@
+event_id,event_name,event_category,src_component,trigger_condition,evidence_level,certainty,input_artifacts,notes
+E-001,PlayerDeath,EVENT_CATEGORY_CALL,System.Death,Pawn health <= 0 and owner != self,SCRIPT_DIRECT,CONFIRMED,traceability,"Actor.Damage, Pawn.KilledBy"
+E-002,PawnDestroyed,EVENT_CATEGORY_DISPATCH,System.Combat,Actor.Destroy() called,SCRIPT_DIRECT,CONFIRMED,traceability,Native destroyed dispatch timing unresolved
+E-003,RespawnInitialize,EVENT_CATEGORY_CALL,System.Repawn,PlayerController begins respawn,SCRIPT_DIRECT,CONFIRMED,traceability,RestartPlayer spawn possess inventory
+E-004,SaveGameTrigger,EVENT_CATEGORY_CALL,System.SaveLoad,GameInfo->AutoSave/QuickSave/CheckpointSave called,SCRIPT_DIRECT,CONFIRMED,traceability,Save routine bodies unresolved
+E-005,LoadGame,EVENT_CATEGORY_CALL,System.SaveLoad,GameInfo->LoadGame called,SCRIPT_DIRECT,CONFIRMED,traceability,DEAD
+E-006,DayStart,EVENT_CATEGORY_DISPATCH,System.DayTransition,DayBase.StartDay() called,SCRIPT_DIRECT,CONFIRMED,traceability,Day-URL properties known
+E-007,DayEnd,EVENT_CATEGORY_DISPATCH,System.DayTransition,DayBase.FinishedDay() called,SCRIPT_DIRECT,CONFIRMED,traceability,Day-URL properties known
+E-008,TelepadTravel,EVENT_CATEGORY_CALL,System.LevelTravel,Telepad handler calls SendPlayerLevelTransition(),SCRIPT_DIRECT,CONFIRMED,traceability,Travel call edges 16 distinct
+E-009,WeaponPickup,EVENT_CATEGORY_DISPATCH,System.Inventory,Inventory.ItemAdded called when weapon added,SCRIPT_DIRECT,CONFIRMED,traceability,Pickup lifecycle 4740 rows
+E-010,ConsumptionComplete,EVENT_CATEGORY_CALLBACK,System.Inventory,Consumable food/drink/med bindings to callbacks,SCRIPT_DIRECT,CONFIRMED,traceability,Consumption 405 rows

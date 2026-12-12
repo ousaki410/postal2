@@ -1,0 +1,17 @@
+# GitHub hard limit is 100 MiB per file; push/repo limits make game assets impossible.
+# The local game installation and installer are kept on disk but not uploaded.
+/game/
+/postal_2_v5100.run
+
+# SQLite transient files
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS/editor noise
+.DS_Store
+*.swp

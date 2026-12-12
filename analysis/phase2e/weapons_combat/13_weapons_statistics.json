@@ -1,0 +1,103 @@
+{
+  "call_evidence_confidence": {
+    "CONFIRMED": 2036,
+    "CORROBORATED": 1509,
+    "INFERRED": 86
+  },
+  "call_evidence_forms": {
+    "DIRECT": 2122,
+    "VIRTUAL": 1509
+  },
+  "call_evidence_receivers_unresolved": 1509,
+  "call_evidence_target_resolution": {
+    "KNOWN_FUNCTION": 919,
+    "RECEIVER_UNRESOLVED": 1509,
+    "SAME_CLASS_FUNCTION": 1117,
+    "UNRESOLVED": 86
+  },
+  "cast_tokens": 1310,
+  "classes_by_package": {
+    "(name_conflict)_PLGame": 5,
+    "AIPack": 1,
+    "AWEffects": 21,
+    "AWInventory": 29,
+    "AWPStuff": 53,
+    "AWPStuffToo": 11,
+    "AWPawns": 6,
+    "BaseFX": 60,
+    "BasePeople": 8,
+    "EDStuff": 47,
+    "Engine": 15,
+    "FPSGame": 1,
+    "FX": 64,
+    "FX2": 23,
+    "Inventory": 202,
+    "MoreGame": 5,
+    "MultiStuff": 1,
+    "P2R": 7,
+    "PLFX": 46,
+    "PLGame": 5,
+    "PLInventory": 79,
+    "PLPawns": 16,
+    "People": 2,
+    "Postal2Extras": 1,
+    "Postal2Game": 41,
+    "Postal2Holidays": 17,
+    "PostalArcade": 2,
+    "RevSkr01": 1
+  },
+  "combat_root_descendants": 510,
+  "confidence_distribution": {
+    "CONFIRMED": 1185,
+    "CORROBORATED": 383,
+    "INFERRED": 1180
+  },
+  "cross_version_labels": {
+    "AMBIGUOUS": 2,
+    "KIZOKY_ONLY": 302,
+    "UNCOMPARABLE": 152,
+    "VERIFIED_CHANGED": 60,
+    "VERIFIED_CONSERVED": 253
+  },
+  "db_classes_total": 2777,
+  "deliverable_row_counts": {
+    "01_weapon_class_inventory": 769,
+    "10_function_call_evidence": 3631,
+    "11_cross_version_comparison": 769,
+    "12_weapon_state_machine": 558
+  },
+  "direct_named_call_tokens": 2122,
+  "discovery_basis_distribution": {
+    "COMBAT_ROOT_DESCENDANT": 510,
+    "NAME_PATTERN_CANDIDATE": 259
+  },
+  "function_type_distribution": {
+    "event": 132,
+    "function": 2616
+  },
+  "functions_decompiled_file_not_found": 0,
+  "functions_placeholder": 0,
+  "functions_unresolved": 0,
+  "functions_with_decompiled_body": 2748,
+  "name_pattern_candidates_only": 259,
+  "native_status_distribution": {
+    "native": 1,
+    "script": 2747
+  },
+  "nfun_call_tokens": 8036,
+  "nfun_goto_tokens": 1,
+  "schema": "phase2e-2 weapons and combat, evidence-derived counts only",
+  "state_machine_record_types": {
+    "NEXT_STATE": 1,
+    "STATE": 247,
+    "TRANSITION": 310
+  },
+  "state_transition_evidence_forms": {
+    "LITERAL_GOTOSTATE": 5,
+    "NFUN_113_CORROBORATED": 305
+  },
+  "state_transition_functions": 5,
+  "virtual_call_tokens": 1509,
+  "weapon_classes_discovered": 769,
+  "weapon_functions_total": 2748
+}

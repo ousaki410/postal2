@@ -1,0 +1,4 @@
+class_id,class_name,parent_class_name,property_name,property_type,property_flags,raw_declaration,found_in_parent_source,declaring_parent_class,parent_source_path,parent_location_type,found_in_struct,struct_source_path,is_compiler_metadata,attribution
+1121,Limb,BodyPart,notice,P2Pawn,,var P2Pawn notice;,N,,,,N,,N,UNEXPLAINED
+1127,ZombieHead,AWHead,undisturbed,float,,var float undisturbed;,N,,,,N,,N,UNEXPLAINED
+1136,TorsoGuts,Stump,scale,float,,var float scale;,N,,,,N,,N,UNEXPLAINED

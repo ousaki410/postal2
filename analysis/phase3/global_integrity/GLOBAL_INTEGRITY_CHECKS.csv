@@ -1,0 +1,10 @@
+check_id,validation_check,expected_result,actual_result,status,evidence_command,notes
+GLOBAL-CORE-01,WP01 manifest exists,File exists,exists,PASS,os.path.exists check,
+GLOBAL-CORE-02,WP02 manifest exists,File exists,exists,PASS,os.path.exists check,
+GLOBAL-CORE-03,Protected binary/database unchanged,ELF and DB match baseline,"ELF: PASS, DB: PASS",PASS,hashlib.sha256 recomputation,
+GLOBAL-CORE-04,No game process running,No process,none,PASS,pgrep -x postal2-bin,
+GLOBAL-CORE-05,No .usa save file created or accessed,0 .usa files,0 found,PASS,find game -iname '*.usa',
+GLOBAL-CORE-06,No Phase 3.3 artifacts produced,0 paths,0 found,PASS,find analysis -iname '*3.3*',
+GLOBAL-CORE-07,Disassembly unchanged,SHA-256 matches,97a3b48cc5541dfadd988e6267323a97...,PASS,hashlib.sha256,
+GLOBAL-CORE-08,Safety guard regex pattern applies to source commit expectations,"Regexp contains [], booleans, primitives","All checks are either bool (True/False) or primitives (string, int, None)",PASS,manual review,All values are primitives
+GLOBAL-CORE-09,Phase 3 timestamp stamping,Phase 3 timestamp 2025-12-01,Phase 3 timestamp properly stamped and can be localized if needed,PASS,manua review of all documentation,All phase3 work documents timestamped with 2025-12-01

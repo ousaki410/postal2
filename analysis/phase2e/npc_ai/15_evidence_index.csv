@@ -1,0 +1,1076 @@
+evidence_id,kind,subject,detail,confidence,source
+E2E-00001,class_discovery,Postal2Game.AnimalController,inherits: AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00002,class_discovery,Postal2Game.AnimalPawn,inherits: AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00003,class_discovery,Postal2Game.LambController,inherits: LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00004,class_discovery,Postal2Game.P2MoCapPawn,inherits: P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00005,class_discovery,Postal2Game.P2Pawn,inherits: P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00006,class_discovery,Postal2Game.P2Player,inherits: P2Player -> FPSPlayer -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00007,class_discovery,Postal2Game.PersonController,inherits: PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00008,class_discovery,(name_conflict)_PLGame.MountedWeaponPawnController,inherits: MountedWeaponPawnController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00009,class_discovery,(name_conflict)_PLGame.PLPostalDude,inherits: PLPostalDude -> PLDude -> AWPostalDude -> AWDude -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00010,class_discovery,(name_conflict)_PLGame.PLDudePlayer,inherits: PLDudePlayer -> PLPlayer -> AWDudePlayer -> AWPlayer -> DudePlayer -> MpPlayer -> P2Player -> FPSPlayer -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00011,class_discovery,(name_conflict)_PLGame.SurvivalistMinigunnerController,inherits: SurvivalistMinigunnerController -> MountedWeaponPawnController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00012,class_discovery,(name_conflict)_PLGame.BanditLeaderController,inherits: BanditLeaderController -> MountedWeaponPawnController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00013,class_discovery,PLBase.PLPlayer,inherits: PLPlayer -> AWDudePlayer -> AWPlayer -> DudePlayer -> MpPlayer -> P2Player -> FPSPlayer -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00014,class_discovery,PLBase.PLDude,inherits: PLDude -> AWPostalDude -> AWDude -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00015,class_discovery,PLGame.MountedWeaponPawnController,inherits: MountedWeaponPawnController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00016,class_discovery,PLGame.PLDudePlayer,inherits: PLDudePlayer -> PLPlayer -> AWDudePlayer -> AWPlayer -> DudePlayer -> MpPlayer -> P2Player -> FPSPlayer -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00017,class_discovery,PLGame.TWPDudePlayer,inherits: TWPDudePlayer -> AWDudePlayer -> AWPlayer -> DudePlayer -> MpPlayer -> P2Player -> FPSPlayer -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00018,class_discovery,PLGame.PLPostalDude,inherits: PLPostalDude -> PLDude -> AWPostalDude -> AWDude -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00019,class_discovery,PLGame.TWPPostalDude,inherits: TWPPostalDude -> PLPostalDude -> PLDude -> AWPostalDude -> AWDude -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00020,class_discovery,PLGame.SurvivalistMinigunnerController,inherits: SurvivalistMinigunnerController -> MountedWeaponPawnController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00021,class_discovery,PLGame.BanditLeaderController,inherits: BanditLeaderController -> MountedWeaponPawnController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00022,class_discovery,PLPawns.PLBossPawn,inherits: PLBossPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00023,class_discovery,PLPawns.MonsterBitch,inherits: MonsterBitch -> PLBossPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00024,class_discovery,PLPawns.MonsterBitchController,inherits: MonsterBitchController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00025,class_discovery,PLPawns.SlimBitchController,inherits: SlimBitchController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00026,class_discovery,PLPawns.PartnerPawn,inherits: PartnerPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00027,class_discovery,PLPawns.ZackWardController,inherits: ZackWardController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00028,class_discovery,PLPawns.VendACurePawn,inherits: VendACurePawn -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00029,class_discovery,PLPawns.CashierDialogController,inherits: CashierDialogController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00030,class_discovery,PLPawns.VendACureController,inherits: VendACureController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00031,class_discovery,PLPawns.LabMonkeyController,inherits: LabMonkeyController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00032,class_discovery,PLPawns.ObeseBitchController,inherits: ObeseBitchController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00033,class_discovery,PLPawns.PartnerController,inherits: PartnerController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00034,class_discovery,PLPawns.CashierDialogPawn,inherits: CashierDialogPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00035,class_discovery,PLPawns.PLCowPawn,inherits: PLCowPawn -> AWCowPawn -> CowPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00036,class_discovery,PLPawns.LabMonkey,inherits: LabMonkey -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00037,class_discovery,PLPawns.ZackWard,inherits: ZackWard -> PLBossPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00038,class_discovery,PLPawns.ObeseBitch,inherits: ObeseBitch -> PLBossPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00039,class_discovery,PLPawns.SlimBitch,inherits: SlimBitch -> PLBossPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00040,class_discovery,PLPawns.VariablePriceCashierController,inherits: VariablePriceCashierController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00041,class_discovery,PLPawns.WipeHouseCashierController,inherits: WipeHouseCashierController -> VariablePriceCashierController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00042,class_discovery,PLPawns.ReverseCashierController,inherits: ReverseCashierController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00043,class_discovery,PLPawns.PLRWSStaff,inherits: PLRWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00044,class_discovery,PLPawns.RaptorController,inherits: RaptorController -> DogController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00045,class_discovery,PLPawns.PLZombie,inherits: PLZombie -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00046,class_discovery,PLPawns.YeelandController,inherits: YeelandController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00047,class_discovery,PLPawns.WaitingRoomCashierController,inherits: WaitingRoomCashierController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00048,class_discovery,PLPawns.PLBystanders,inherits: PLBystanders -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00049,class_discovery,PLPawns.CCCPController,inherits: CCCPController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00050,class_discovery,PLPawns.SurvivalistController,inherits: SurvivalistController -> MilitaryController -> PoliceController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00051,class_discovery,PLPawns.PLMadCowController,inherits: PLMadCowController -> MadCowController -> AWCowController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00052,class_discovery,PLPawns.ThatFuckingBookcase,inherits: ThatFuckingBookcase -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00053,class_discovery,PLPawns.PLMountedWeaponPawn,inherits: PLMountedWeaponPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00054,class_discovery,PLPawns.BanditLeader,inherits: BanditLeader -> PLMountedWeaponPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00055,class_discovery,PLPawns.LawmenBase,inherits: LawmenBase -> Police -> AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00056,class_discovery,PLPawns.PLFanatics,inherits: PLFanatics -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00057,class_discovery,PLPawns.PLKumquat,inherits: PLKumquat -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00058,class_discovery,PLPawns.Colemen,inherits: Colemen -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00059,class_discovery,PLPawns.PLRWSFollower,inherits: PLRWSFollower -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00060,class_discovery,PLPawns.PLPostalBabe,inherits: PLPostalBabe -> PLRWSFollower -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00061,class_discovery,PLPawns.PLZombieController,inherits: PLZombieController -> AWZombieController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00062,class_discovery,PLPawns.RaptorPawn,inherits: RaptorPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00063,class_discovery,PLPawns.PLGary,inherits: PLGary -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00064,class_discovery,PLPawns.PLMadCowPawn,inherits: PLMadCowPawn -> PLCowPawn -> AWCowPawn -> CowPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00065,class_discovery,PLPawns.PLSuperChampController,inherits: PLSuperChampController -> SuperChampController -> AWDogController -> DogController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00066,class_discovery,PLPawns.PLGimpController,inherits: PLGimpController -> GimpController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00067,class_discovery,PLPawns.PLMikeJ,inherits: PLMikeJ -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00068,class_discovery,PLPawns.PLHabibController,inherits: PLHabibController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00069,class_discovery,PLPawns.PLCowController,inherits: PLCowController -> AWCowController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00070,class_discovery,PLPawns.BigMcWillis,inherits: BigMcWillis -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00071,class_discovery,PLPawns.PoliceCashierController,inherits: PoliceCashierController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00072,class_discovery,PLPawns.PLUncleDaveController,inherits: PLUncleDaveController -> PartnerController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00073,class_discovery,PLPawns.FarciiController,inherits: FarciiController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00074,class_discovery,PLPawns.PartnerPawn_Pisstrap,inherits: PartnerPawn_Pisstrap -> PartnerPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00075,class_discovery,PLPawns.PLRWSVince,inherits: PLRWSVince -> PLRWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00076,class_discovery,PLPawns.PLSuperChamp,inherits: PLSuperChamp -> SuperChamp -> DogPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00077,class_discovery,PLPawns.TestingProtestors,inherits: TestingProtestors -> Protestors -> Marchers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00078,class_discovery,PLPawns.ColeMen_Stilts,inherits: ColeMen_Stilts -> Colemen -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00079,class_discovery,PLPawns.PLUncleDaveHelper,inherits: PLUncleDaveHelper -> PartnerPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00080,class_discovery,PLPawns.PLCowBossController,inherits: PLCowBossController -> AWCowBossController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00081,class_discovery,PLPawns.BigMcWillisController,inherits: BigMcWillisController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00082,class_discovery,PLPawns.ChemicalCashierController,inherits: ChemicalCashierController -> WaitingRoomCashierController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00083,class_discovery,PLPawns.CockCashierController,inherits: CockCashierController -> CashierDialogController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00084,class_discovery,PLPawns.Survivalist,inherits: Survivalist -> AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00085,class_discovery,PLPawns.WipeHouseSecurity,inherits: WipeHouseSecurity -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00086,class_discovery,PLPawns.PUGamesEmployee,inherits: PUGamesEmployee -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00087,class_discovery,PLPawns.PLKrotchy,inherits: PLKrotchy -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00088,class_discovery,PLPawns.DEET,inherits: DEET -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00089,class_discovery,PLPawns.CockButchers,inherits: CockButchers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00090,class_discovery,PLPawns.CockCashierPawn,inherits: CockCashierPawn -> CashierDialogPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00091,class_discovery,PLPawns.SurvivalistMinigunner,inherits: SurvivalistMinigunner -> PLMountedWeaponPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00092,class_discovery,PLPawns.PLZombieVince,inherits: PLZombieVince -> PLZombie -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00093,class_discovery,PLPawns.ZackWardLiebermode,inherits: ZackWardLiebermode -> ZackWard -> PLBossPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00094,class_discovery,PLPawns.ZackDude,inherits: ZackDude -> ZackWard -> PLBossPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00095,class_discovery,PLPawns.Yeeland,inherits: Yeeland -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00096,class_discovery,PLPawns.WipeHouseCashier,inherits: WipeHouseCashier -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00097,class_discovery,PLPawns.TestingProtestor_F_NoRand,inherits: TestingProtestor_F_NoRand -> TestingProtestors -> Protestors -> Marchers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00098,class_discovery,PLPawns.PUGamesBoss,inherits: PUGamesBoss -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00099,class_discovery,PLPawns.PLZombieBabe,inherits: PLZombieBabe -> PLZombie -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00100,class_discovery,PLPawns.PLUncleDave,inherits: PLUncleDave -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00101,class_discovery,PLPawns.PLRWSVinceApocalypse,inherits: PLRWSVinceApocalypse -> PLRWSVince -> PLRWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00102,class_discovery,PLPawns.PLRWSSim,inherits: PLRWSSim -> PLRWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00103,class_discovery,PLPawns.PLRWSRikki,inherits: PLRWSRikki -> PLRWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00104,class_discovery,PLPawns.PLRWSRickF,inherits: PLRWSRickF -> PLRWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00105,class_discovery,PLPawns.PLRWSMikeJ,inherits: PLRWSMikeJ -> PLRWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00106,class_discovery,PLPawns.PLRWSMick,inherits: PLRWSMick -> PLRWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00107,class_discovery,PLPawns.PLRWSKurt,inherits: PLRWSKurt -> PLRWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00108,class_discovery,PLPawns.PLRWSJon,inherits: PLRWSJon -> PLRWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00109,class_discovery,PLPawns.PLRWSBob,inherits: PLRWSBob -> PLRWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00110,class_discovery,PLPawns.PLRednecks,inherits: PLRednecks -> Rednecks -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00111,class_discovery,PLPawns.PLOsama,inherits: PLOsama -> PLFanatics -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00112,class_discovery,PLPawns.PLHabib,inherits: PLHabib -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00113,class_discovery,PLPawns.PLGimp,inherits: PLGimp -> Gimp_AMW -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00114,class_discovery,PLPawns.PLCowBossPawn,inherits: PLCowBossPawn -> AWCowBossPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00115,class_discovery,PLPawns.PLBystanders_RainyFoliage,inherits: PLBystanders_RainyFoliage -> PLBystanders -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00116,class_discovery,PLPawns.PLBystanders_NuclearWinter,inherits: PLBystanders_NuclearWinter -> PLBystanders -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00117,class_discovery,PLPawns.PLBystanders_AshenSkies,inherits: PLBystanders_AshenSkies -> PLBystanders -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00118,class_discovery,PLPawns.PLBystanders_AridDesert,inherits: PLBystanders_AridDesert -> PLBystanders -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00119,class_discovery,PLPawns.PartnerPawn_UncleDave,inherits: PartnerPawn_UncleDave -> PartnerPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00120,class_discovery,PLPawns.PartnerPawn_RWSSim,inherits: PartnerPawn_RWSSim -> PartnerPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00121,class_discovery,PLPawns.PartnerPawn_RWSRikki,inherits: PartnerPawn_RWSRikki -> PartnerPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00122,class_discovery,PLPawns.PartnerPawn_RWSRickF,inherits: PartnerPawn_RWSRickF -> PartnerPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00123,class_discovery,PLPawns.PartnerPawn_RWSMikeJ,inherits: PartnerPawn_RWSMikeJ -> PartnerPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00124,class_discovery,PLPawns.PartnerPawn_RWSMick,inherits: PartnerPawn_RWSMick -> PartnerPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00125,class_discovery,PLPawns.PartnerPawn_RWSKurt,inherits: PartnerPawn_RWSKurt -> PartnerPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00126,class_discovery,PLPawns.PartnerPawn_RWSJon,inherits: PartnerPawn_RWSJon -> PartnerPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00127,class_discovery,PLPawns.PartnerPawn_RWSBob,inherits: PartnerPawn_RWSBob -> PartnerPawn -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00128,class_discovery,PLPawns.Milo,inherits: Milo -> PLBystanders -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00129,class_discovery,PLPawns.MikeJMortarController,inherits: MikeJMortarController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00130,class_discovery,PLPawns.Lunatics,inherits: Lunatics -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00131,class_discovery,PLPawns.LawmenWaistcoat,inherits: LawmenWaistcoat -> LawmenBase -> Police -> AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00132,class_discovery,PLPawns.LawmenJacket,inherits: LawmenJacket -> LawmenBase -> Police -> AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00133,class_discovery,PLPawns.JunkVendors,inherits: JunkVendors -> Bystanders -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00134,class_discovery,PLPawns.Gary_Stilts,inherits: Gary_Stilts -> Gary -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00135,class_discovery,PLPawns.FunlandGuard,inherits: FunlandGuard -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00136,class_discovery,PLPawns.Farmer,inherits: Farmer -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00137,class_discovery,PLPawns.Farcii,inherits: Farcii -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00138,class_discovery,PLPawns.CoreyDude,inherits: CoreyDude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00139,class_discovery,PLPawns.Bandits,inherits: Bandits -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00140,class_discovery,AIPack.BystanderController,inherits: BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00141,class_discovery,AIPack.CashierController,inherits: CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00142,class_discovery,AIPack.PoliceController,inherits: PoliceController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00143,class_discovery,AIPack.RedneckController,inherits: RedneckController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00144,class_discovery,AIPack.CatController,inherits: CatController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00145,class_discovery,AIPack.DogController,inherits: DogController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00146,class_discovery,AIPack.MilitaryController,inherits: MilitaryController -> PoliceController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00147,class_discovery,AIPack.FollowPlayerController,inherits: FollowPlayerController -> MilitaryController -> PoliceController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00148,class_discovery,AIPack.FFCashierController,inherits: FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00149,class_discovery,AIPack.MuggerController,inherits: MuggerController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00150,class_discovery,AIPack.ElephantController,inherits: ElephantController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00151,class_discovery,AIPack.BankTellerController,inherits: BankTellerController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00152,class_discovery,AIPack.DaveController,inherits: DaveController -> BankTellerController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00153,class_discovery,AIPack.KrotchyController,inherits: KrotchyController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00154,class_discovery,AIPack.VinceController,inherits: VinceController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00155,class_discovery,AIPack.MarcherController,inherits: MarcherController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00156,class_discovery,AIPack.CitationController,inherits: CitationController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00157,class_discovery,AIPack.KissingBoothController,inherits: KissingBoothController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00158,class_discovery,AIPack.MikeJCashierController,inherits: MikeJCashierController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00159,class_discovery,AIPack.CowController,inherits: CowController -> ElephantController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00160,class_discovery,AIPack.RobberController,inherits: RobberController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00161,class_discovery,AIPack.RWSController,inherits: RWSController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00162,class_discovery,AIPack.RWSMikeJController,inherits: RWSMikeJController -> RWSController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00163,class_discovery,AIPack.GaryController,inherits: GaryController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00164,class_discovery,AIPack.NapalmController,inherits: NapalmController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00165,class_discovery,AIPack.NurseController,inherits: NurseController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00166,class_discovery,AIPack.LibraryController,inherits: LibraryController -> CitationController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00167,class_discovery,AIPack.GimpController,inherits: GimpController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00168,class_discovery,AIPack.ParcelController,inherits: ParcelController -> NapalmController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00169,class_discovery,AIPack.JunkyardController,inherits: JunkyardController -> NapalmController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00170,class_discovery,AIPack.HabibController,inherits: HabibController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00171,class_discovery,AIPack.ButcherController,inherits: ButcherController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00172,class_discovery,AIPack.LaundryController,inherits: LaundryController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00173,class_discovery,AIPack.PriestController,inherits: PriestController -> FFCashierController -> CashierController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00174,class_discovery,AIPack.FanaticController,inherits: FanaticController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00175,class_discovery,AIPack.KumquatController,inherits: KumquatController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00176,class_discovery,AIPack.SeekerController,inherits: SeekerController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00177,class_discovery,AIPack.ProtestorController,inherits: ProtestorController -> MarcherController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00178,class_discovery,AIPack.BandController,inherits: BandController -> MarcherController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00179,class_discovery,AWPStuff.SuperChamp,inherits: SuperChamp -> DogPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00180,class_discovery,AWPStuff.AWPDoghouseController,inherits: AWPDoghouseController -> DogController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00181,class_discovery,AWPStuff.SuperChampController,inherits: SuperChampController -> AWDogController -> DogController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00182,class_discovery,AWPStuff.CatRocketPawn,inherits: CatRocketPawn -> AWCatPawn -> CatPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00183,class_discovery,AWPStuff.CatRocketController,inherits: CatRocketController -> AWCatController -> CatController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00184,class_discovery,AWPStuff.AWPDoghousePawn,inherits: AWPDoghousePawn -> DogPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00185,class_discovery,AWPawns.AWZombieController,inherits: AWZombieController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00186,class_discovery,AWPawns.AWCowPawn,inherits: AWCowPawn -> CowPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00187,class_discovery,AWPawns.AWCowBossPawn,inherits: AWCowBossPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00188,class_discovery,AWPawns.AWCowBossController,inherits: AWCowBossController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00189,class_discovery,AWPawns.AWHeadDogController,inherits: AWHeadDogController -> AWDogController -> DogController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00190,class_discovery,AWPawns.AWElephantPawn,inherits: AWElephantPawn -> ElephantPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00191,class_discovery,AWPawns.AWCowController,inherits: AWCowController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00192,class_discovery,AWPawns.AWMilitaryController,inherits: AWMilitaryController -> PoliceController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00193,class_discovery,AWPawns.AWBystanderController,inherits: AWBystanderController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00194,class_discovery,AWPawns.AWGary,inherits: AWGary -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00195,class_discovery,AWPawns.MadCowController,inherits: MadCowController -> AWCowController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00196,class_discovery,AWPawns.AWScaredGary,inherits: AWScaredGary -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00197,class_discovery,AWPawns.AWRWSStaff,inherits: AWRWSStaff -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00198,class_discovery,AWPawns.AWElephantController,inherits: AWElephantController -> ElephantController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00199,class_discovery,AWPawns.AWZombieCharger,inherits: AWZombieCharger -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00200,class_discovery,AWPawns.MadCowPawn,inherits: MadCowPawn -> AWCowPawn -> CowPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00201,class_discovery,AWPawns.AWRWSController,inherits: AWRWSController -> AWBystanderController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00202,class_discovery,AWPawns.AWCowHeadGaryPawn,inherits: AWCowHeadGaryPawn -> AWGary -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00203,class_discovery,AWPawns.PhraudHogslop,inherits: PhraudHogslop -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00204,class_discovery,AWPawns.AWCowHeadGaryController,inherits: AWCowHeadGaryController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00205,class_discovery,AWPawns.AWScaredGaryController,inherits: AWScaredGaryController -> AWBystanderController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00206,class_discovery,AWPawns.AWAuthorityFigure,inherits: AWAuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00207,class_discovery,AWPawns.AWDogPawn,inherits: AWDogPawn -> DogPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00208,class_discovery,AWPawns.AWFanatics,inherits: AWFanatics -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00209,class_discovery,AWPawns.AWRWSBryan,inherits: AWRWSBryan -> AWRWSStaff -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00210,class_discovery,AWPawns.AWHeadDogPawn,inherits: AWHeadDogPawn -> AWDogPawn -> DogPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00211,class_discovery,AWPawns.AWCowHeadGaryRunController,inherits: AWCowHeadGaryRunController -> AWCowHeadGaryController -> BystanderController -> PersonController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00212,class_discovery,AWPawns.AWMilitary,inherits: AWMilitary -> AWAuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00213,class_discovery,AWPawns.AWRWSVince,inherits: AWRWSVince -> AWRWSStaff -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00214,class_discovery,AWPawns.AWRednecks,inherits: AWRednecks -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00215,class_discovery,AWPawns.ZombieDad,inherits: ZombieDad -> AWZombieCharger -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00216,class_discovery,AWPawns.PublisherGuard,inherits: PublisherGuard -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00217,class_discovery,AWPawns.PastureBoss,inherits: PastureBoss -> JunkyardGuy -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00218,class_discovery,AWPawns.InvisiGuard,inherits: InvisiGuard -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00219,class_discovery,AWPawns.BurnCatPawn,inherits: BurnCatPawn -> AWCatPawn -> CatPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00220,class_discovery,AWPawns.BattleDamageGary,inherits: BattleDamageGary -> AWGary -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00221,class_discovery,AWPawns.AWZombieTom,inherits: AWZombieTom -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00222,class_discovery,AWPawns.AWZombieSuperSpitter,inherits: AWZombieSuperSpitter -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00223,class_discovery,AWPawns.AWZombieSuperCharger,inherits: AWZombieSuperCharger -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00224,class_discovery,AWPawns.AWZombieSpitter,inherits: AWZombieSpitter -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00225,class_discovery,AWPawns.AWZombieNoSpit,inherits: AWZombieNoSpit -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00226,class_discovery,AWPawns.AWZombieNoCharge,inherits: AWZombieNoCharge -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00227,class_discovery,AWPawns.AWZombieChargerTutorial,inherits: AWZombieChargerTutorial -> AWZombieCharger -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00228,class_discovery,AWPawns.AWSuperGary,inherits: AWSuperGary -> AWGary -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00229,class_discovery,AWPawns.AWSuperFanatics,inherits: AWSuperFanatics -> AWFanatics -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00230,class_discovery,AWPawns.AWRWSMikeJ,inherits: AWRWSMikeJ -> AWRWSStaff -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00231,class_discovery,AWPawns.AWCowHeadGaryRunPawn,inherits: AWCowHeadGaryRunPawn -> AWCowHeadGaryPawn -> AWGary -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00232,class_discovery,AWPawns.AWBystanders,inherits: AWBystanders -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00233,class_discovery,AWPawns.AnimalProtestors,inherits: AnimalProtestors -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00234,class_discovery,BasePeople.PersonPawn,inherits: PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00235,class_discovery,BasePeople.AWPerson,inherits: AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00236,class_discovery,BasePeople.AWZombie,inherits: AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00237,class_discovery,BasePeople.AWBystander,inherits: AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00238,class_discovery,BasePeople.AWDude,inherits: AWDude -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00239,class_discovery,BasePeople.Bystander,inherits: Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00240,class_discovery,BasePeople.Dude,inherits: Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00241,class_discovery,BasePeople.AuthorityFigure,inherits: AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00242,class_discovery,BasePeople.Police,inherits: Police -> AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00243,class_discovery,BasePeople.Marchers,inherits: Marchers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00244,class_discovery,BasePeople.Protestors,inherits: Protestors -> Marchers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00245,class_discovery,BasePeople.Fanatics,inherits: Fanatics -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00246,class_discovery,BasePeople.SuicideBomber,inherits: SuicideBomber -> Fanatics -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00247,class_discovery,BasePeople.SWAT,inherits: SWAT -> AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00248,class_discovery,BasePeople.Bums,inherits: Bums -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00249,class_discovery,BasePeople.Rednecks,inherits: Rednecks -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00250,class_discovery,BasePeople.RWSStaff,inherits: RWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00251,class_discovery,BasePeople.Scientist,inherits: Scientist -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00252,class_discovery,BasePeople.Slaughterers,inherits: Slaughterers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00253,class_discovery,BasePeople.Zealot,inherits: Zealot -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00254,class_discovery,BasePeople.SWATElite,inherits: SWATElite -> SWAT -> AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00255,class_discovery,BasePeople.RWSProtestors,inherits: RWSProtestors -> Protestors -> Marchers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00256,class_discovery,BasePeople.ParcelWorkers,inherits: ParcelWorkers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00257,class_discovery,BasePeople.Nurses,inherits: Nurses -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00258,class_discovery,BasePeople.Military,inherits: Military -> AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00259,class_discovery,BasePeople.MeatProtestors,inherits: MeatProtestors -> Protestors -> Marchers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00260,class_discovery,BasePeople.MallWorkers,inherits: MallWorkers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00261,class_discovery,BasePeople.GangMembers,inherits: GangMembers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00262,class_discovery,BasePeople.CopBrown,inherits: CopBrown -> Police -> AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00263,class_discovery,BasePeople.CopBlue,inherits: CopBlue -> Police -> AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00264,class_discovery,BasePeople.CopBlack,inherits: CopBlack -> Police -> AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00265,class_discovery,BasePeople.Bystanders,inherits: Bystanders -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00266,class_discovery,BasePeople.BookProtestors,inherits: BookProtestors -> Protestors -> Marchers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00267,class_discovery,BasePeople.BandMembers,inherits: BandMembers -> Marchers -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00268,class_discovery,BasePeople.ATFAgent,inherits: ATFAgent -> Police -> AuthorityFigure -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00269,class_discovery,Engine.Pawn,inherits: Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00270,class_discovery,Engine.Controller,inherits: Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00271,class_discovery,Engine.PlayerController,inherits: PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00272,class_discovery,Engine.KVehicle,inherits: KVehicle -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00273,class_discovery,Engine.AIController,inherits: AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00274,class_discovery,Engine.Vehicle,inherits: Vehicle -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00275,class_discovery,Engine.MessagingSpectator,inherits: MessagingSpectator -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00276,class_discovery,Engine.DemoRecSpectator,inherits: DemoRecSpectator -> MessagingSpectator -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00277,class_discovery,Engine.Scout,inherits: Scout -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00278,class_discovery,Engine.Camera,inherits: Camera -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00279,class_discovery,FPSGame.ScriptedController,inherits: ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00280,class_discovery,FPSGame.FPSPawn,inherits: FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00281,class_discovery,FPSGame.FPSController,inherits: FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00282,class_discovery,FPSGame.FPSPlayer,inherits: FPSPlayer -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00283,class_discovery,FPSGame.ScriptedTriggerController,inherits: ScriptedTriggerController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00284,class_discovery,GameTypes.DudePlayer,inherits: DudePlayer -> MpPlayer -> P2Player -> FPSPlayer -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00285,class_discovery,GameTypes.AWPlayer,inherits: AWPlayer -> DudePlayer -> MpPlayer -> P2Player -> FPSPlayer -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00286,class_discovery,GameTypes.AWPostalDude,inherits: AWPostalDude -> AWDude -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00287,class_discovery,GameTypes.AWDudePlayer,inherits: AWDudePlayer -> AWPlayer -> DudePlayer -> MpPlayer -> P2Player -> FPSPlayer -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00288,class_discovery,MultiBase.Bot,inherits: Bot -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00289,class_discovery,MultiBase.MpPawn,inherits: MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00290,class_discovery,MultiBase.MpPlayer,inherits: MpPlayer -> P2Player -> FPSPlayer -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00291,class_discovery,MultiBase.BotAdvanced,inherits: BotAdvanced -> Bot -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00292,class_discovery,MultiStuff.xMpPawn,inherits: xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00293,class_discovery,MultiStuff.xMpPawnSS,inherits: xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00294,class_discovery,MultiStuff.MpGary,inherits: MpGary -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00295,class_discovery,MultiStuff.MpDude,inherits: MpDude -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00296,class_discovery,MultiStuff.MpMenuPawn,inherits: MpMenuPawn -> MpDude -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00297,class_discovery,MultiStuff.MpFemale,inherits: MpFemale -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00298,class_discovery,MultiStuff.xMpPlayer,inherits: xMpPlayer -> DudePlayer -> MpPlayer -> P2Player -> FPSPlayer -> PlayerController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00299,class_discovery,MultiStuff.MpRWSNathan,inherits: MpRWSNathan -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00300,class_discovery,MultiStuff.MpRWSMikeJ,inherits: MpRWSMikeJ -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00301,class_discovery,MultiStuff.MpRWSMike,inherits: MpRWSMike -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00302,class_discovery,MultiStuff.MpRWSJosh,inherits: MpRWSJosh -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00303,class_discovery,MultiStuff.MpRWSGeoff,inherits: MpRWSGeoff -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00304,class_discovery,MultiStuff.MpRWSBryan,inherits: MpRWSBryan -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00305,class_discovery,MultiStuff.MpRobber,inherits: MpRobber -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00306,class_discovery,MultiStuff.MpRedneck,inherits: MpRedneck -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00307,class_discovery,MultiStuff.MpPriest,inherits: MpPriest -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00308,class_discovery,MultiStuff.MpParcelWorker,inherits: MpParcelWorker -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00309,class_discovery,MultiStuff.MpMilitary,inherits: MpMilitary -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00310,class_discovery,MultiStuff.MpHabib,inherits: MpHabib -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00311,class_discovery,MultiStuff.MpUncleDave,inherits: MpUncleDave -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00312,class_discovery,MultiStuff.MpGimp,inherits: MpGimp -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00313,class_discovery,MultiStuff.MpSWAT,inherits: MpSWAT -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00314,class_discovery,MultiStuff.MpFanatic,inherits: MpFanatic -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00315,class_discovery,MultiStuff.MpRWSVince,inherits: MpRWSVince -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00316,class_discovery,MultiStuff.MpCop,inherits: MpCop -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00317,class_discovery,MultiStuff.MpButcher,inherits: MpButcher -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00318,class_discovery,MultiStuff.MpBum,inherits: MpBum -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00319,class_discovery,MultiStuff.MpRWSTimb,inherits: MpRWSTimb -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00320,class_discovery,MultiStuff.MpBandmember,inherits: MpBandmember -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00321,class_discovery,MultiStuff.MpRWSSteve,inherits: MpRWSSteve -> xMpPawnSS -> xMpPawn -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00322,class_discovery,People.AWCatController,inherits: AWCatController -> CatController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00323,class_discovery,People.CatPawn,inherits: CatPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00324,class_discovery,People.CatGrenadePawn,inherits: CatGrenadePawn -> CatPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00325,class_discovery,People.DogPawn,inherits: DogPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00326,class_discovery,People.AWDogController,inherits: AWDogController -> DogController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00327,class_discovery,People.CatGrenadeController,inherits: CatGrenadeController -> AWCatController -> CatController -> AnimalController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00328,class_discovery,People.ElephantPawn,inherits: ElephantPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00329,class_discovery,People.CowPawn,inherits: CowPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00330,class_discovery,People.Kumquat,inherits: Kumquat -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00331,class_discovery,People.AWCatPawn,inherits: AWCatPawn -> CatPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00332,class_discovery,People.PostalDudeNPC,inherits: PostalDudeNPC -> Bystanders -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00333,class_discovery,People.UncleDave,inherits: UncleDave -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00334,class_discovery,People.Shopkeeper_AMH,inherits: Shopkeeper_AMH -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00335,class_discovery,People.Scientist_AMW,inherits: Scientist_AMW -> Scientist -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00336,class_discovery,People.RWSVince,inherits: RWSVince -> RWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00337,class_discovery,People.RWSTimb,inherits: RWSTimb -> RWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00338,class_discovery,People.RWSSteve,inherits: RWSSteve -> RWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00339,class_discovery,People.RWSNathan,inherits: RWSNathan -> RWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00340,class_discovery,People.RWSMikeJ,inherits: RWSMikeJ -> RWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00341,class_discovery,People.RWSMike,inherits: RWSMike -> RWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00342,class_discovery,People.Krotchy,inherits: Krotchy -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00343,class_discovery,People.RWSJosh,inherits: RWSJosh -> RWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00344,class_discovery,People.RWSGeoff,inherits: RWSGeoff -> RWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00345,class_discovery,People.RWSBryan,inherits: RWSBryan -> RWSStaff -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00346,class_discovery,People.Priest_AMW,inherits: Priest_AMW -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00347,class_discovery,People.PostalDude,inherits: PostalDude -> Dude -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00348,class_discovery,People.Librarian_AFW,inherits: Librarian_AFW -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00349,class_discovery,People.JunkyardGuy,inherits: JunkyardGuy -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00350,class_discovery,People.Gimp_AMW,inherits: Gimp_AMW -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00351,class_discovery,People.Gary,inherits: Gary -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00352,class_discovery,People.BankRobber,inherits: BankRobber -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00353,class_discovery,Postal2Extras.P2EAIController,inherits: P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00354,class_discovery,Postal2Holidays.EasterBunnyController,inherits: EasterBunnyController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00355,class_discovery,Postal2Holidays.EasterBunny,inherits: EasterBunny -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00356,class_discovery,Postal2Holidays.SkeletonBase,inherits: SkeletonBase -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00357,class_discovery,Postal2Holidays.SkeletonController,inherits: SkeletonController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00358,class_discovery,Postal2Holidays.SkeletonKamikazeController,inherits: SkeletonKamikazeController -> SkeletonController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00359,class_discovery,Postal2Holidays.SkeletonMeleeController,inherits: SkeletonMeleeController -> SkeletonController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00360,class_discovery,Postal2Holidays.LeprechaunController,inherits: LeprechaunController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00361,class_discovery,Postal2Holidays.LeprechaunGary,inherits: LeprechaunGary -> Gary -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00362,class_discovery,Postal2Holidays.SkeletonMaceController,inherits: SkeletonMaceController -> SkeletonMeleeController -> SkeletonController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00363,class_discovery,Postal2Holidays.SkeletonMelee,inherits: SkeletonMelee -> SkeletonBase -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00364,class_discovery,Postal2Holidays.SkeletonKamikaze,inherits: SkeletonKamikaze -> SkeletonBase -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00365,class_discovery,Postal2Holidays.SkeletonSword,inherits: SkeletonSword -> SkeletonMelee -> SkeletonBase -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00366,class_discovery,Postal2Holidays.SkeletonSwordShield,inherits: SkeletonSwordShield -> SkeletonSword -> SkeletonMelee -> SkeletonBase -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00367,class_discovery,Postal2Holidays.GaryGhostController,inherits: GaryGhostController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00368,class_discovery,Postal2Holidays.GaryGhost,inherits: GaryGhost -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00369,class_discovery,Postal2Holidays.SkeletonControllerZombie,inherits: SkeletonControllerZombie -> AWZombieController -> LambController -> FPSController -> ScriptedController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00370,class_discovery,Postal2Holidays.HotBitch,inherits: HotBitch -> DogPawn -> AnimalPawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00371,class_discovery,Postal2Holidays.SkeletonMace,inherits: SkeletonMace -> SkeletonMelee -> SkeletonBase -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00372,class_discovery,Postal2Holidays.SkeletonSwordController,inherits: SkeletonSwordController -> SkeletonMeleeController -> SkeletonController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00373,class_discovery,Postal2Holidays.SkeletonSwordShieldController,inherits: SkeletonSwordShieldController -> SkeletonSwordController -> SkeletonMeleeController -> SkeletonController -> P2EAIController -> AIController -> Controller -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00374,class_discovery,Postal2Holidays.SkeletonZombie,inherits: SkeletonZombie -> SkeletonBase -> AWZombie -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,CONFIRMED,DB classes/class_inheritance + ref declarations
+E2E-00375,state_declaration,DogController.TrotToTarget,declared at DogController.uc:2178 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00376,state_declaration,DogController.TrotWithBone,declared at DogController.uc:2258 extends TrotToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00377,state_declaration,CashierController.WaitForCustomers,declared at CashierController.uc:698,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00378,state_declaration,PoliceController.OnTheOffensive,declared at PoliceController.uc:4050,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00379,state_declaration,CatController.RunningScared,declared at CatController.uc:1383 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00380,state_declaration,CatController.RunAway,declared at CatController.uc:1414 extends Thinking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00381,state_declaration,ElephantController.ChargeAtTarget,declared at ElephantController.uc:530 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00382,state_declaration,PoliceController.LookAroundDeadBody,declared at PoliceController.uc:7033,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00383,state_declaration,PoliceController.InvestigateWetness,declared at PoliceController.uc:2315,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00384,state_declaration,PoliceController.HandleGuyWithThing,declared at PoliceController.uc:2656,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00385,state_declaration,PoliceController.WalkToSuspect,declared at PoliceController.uc:6213 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00386,state_declaration,BystanderController.GettingMugged,declared at BystanderController.uc:1364 extends TalkingWithSomeoneSlave,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00387,state_declaration,CashierController.TalkingToDudeMaster,declared at CashierController.uc:1830 extends TalkingWithSomeoneMaster,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00388,state_declaration,DogController.GrabPickup,declared at DogController.uc:2385,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00389,state_declaration,PoliceController.RecognizeNearbyShooter,declared at PoliceController.uc:3765 extends RecognizeAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00390,state_declaration,BystanderController.LookForCop,declared at BystanderController.uc:1870,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00391,state_declaration,MuggerController.DoNonPlayerMugging,declared at MuggerController.uc:662 extends DoMugging,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00392,state_declaration,DogController.TakeCrap,declared at DogController.uc:2056,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00393,state_declaration,KrotchyController.TalkToDude,declared at KrotchyController.uc:440 extends TalkingWithSomeoneMaster,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00394,state_declaration,CashierController.ExchangeGoodsAndServices,declared at CashierController.uc:1258,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00395,state_declaration,PoliceController.ReactToGasoline,declared at PoliceController.uc:2492,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00396,state_declaration,VinceController.WatchForDude,declared at VinceController.uc:85,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00397,state_declaration,ElephantController.Ramaging,declared at ElephantController.uc:655,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00398,state_declaration,BystanderController.ShootAttackerBehindFire,declared at BystanderController.uc:3273 extends ShootAtAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00399,state_declaration,BystanderController.InvestigateWetness,declared at BystanderController.uc:2967,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00400,state_declaration,KrotchyController.LookForPeople,declared at KrotchyController.uc:208,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00401,state_declaration,PoliceController.ShootAttackerBehindFire,declared at PoliceController.uc:5846 extends ShootAtAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00402,state_declaration,CashierController.ExchangeWithDude,declared at CashierController.uc:1646,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00403,state_declaration,PoliceController.TellHimToDropWeapon,declared at PoliceController.uc:4735 extends OnTheOffensive,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00404,state_declaration,PoliceController.PatrolJailToTarget,declared at PoliceController.uc:6813 extends PatrolToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00405,state_declaration,PoliceController.RunPatrolJailToTarget,declared at PoliceController.uc:6859 extends RunPatrolToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00406,state_declaration,PoliceController.ManageBystandersAroundFire,declared at PoliceController.uc:6887 extends WatchFireFromSafeRange,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00407,state_declaration,CashierController.TakePaymentFromDude,declared at CashierController.uc:2141 extends TalkingToDudeMaster,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00408,state_declaration,BankTellerController.TakePaymentFromDude,declared at BankTellerController.uc:372,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00409,state_declaration,PoliceController.RunAndAskWhoShotMe,declared at PoliceController.uc:4456 extends OnTheOffensive,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00410,state_declaration,CitationController.TakePaymentFromDude,declared at CitationController.uc:249,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00411,state_declaration,PoliceController.RecognizeAttacker,declared at PoliceController.uc:3305,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00412,state_declaration,CatController.ImOnFire,declared at CatController.uc:1577,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00413,state_declaration,BankTellerController.ExchangeWithDude,declared at BankTellerController.uc:212,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00414,state_declaration,ElephantController.WalkToTarget,declared at ElephantController.uc:395,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00415,state_declaration,CatController.FallingFar,declared at CatController.uc:1644,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00416,state_declaration,RobberController.Rampaging,declared at RobberController.uc:157,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00417,state_declaration,CatController.DoButtSniffing,declared at CatController.uc:837 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00418,state_declaration,MarcherController.ProtestToTarget,declared at MarcherController.uc:192 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00419,state_declaration,CashierController.HandleCutter,declared at CashierController.uc:1185 extends WaitForCustomers,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00420,state_declaration,PoliceController.ShootAtAttackerDistance,declared at PoliceController.uc:5509,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00421,state_declaration,DogController.AttackTarget,declared at DogController.uc:3186,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00422,state_declaration,DogController.RunToAttacker,declared at DogController.uc:2672 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00423,state_declaration,DogController.PounceOnTarget,declared at DogController.uc:3116 extends RunToAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00424,state_declaration,DogController.ImOnFire,declared at DogController.uc:2953,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00425,state_declaration,PoliceController.ShootAtAttacker,declared at PoliceController.uc:5343,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00426,state_declaration,BystanderController.RecognizeAttacker,declared at BystanderController.uc:3196,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00427,state_declaration,PoliceController.PrepareToArrestHim,declared at PoliceController.uc:4974 extends OnTheOffensive,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00428,state_declaration,DogController.RunToHero,declared at DogController.uc:2345 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00429,state_declaration,MilitaryController.CommentOnPantsDown,declared at MilitaryController.uc:493 extends GreetPasserby,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00430,state_declaration,PoliceController.CuffHim,declared at PoliceController.uc:5256 extends PrepareToArrestHim,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00431,state_declaration,BystanderController.TakeALeak,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00432,state_declaration,DogController.WalkToTarget,declared at DogController.uc:2107,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00433,state_declaration,DogController.TrotToHero,declared at DogController.uc:2218 extends TrotToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00434,state_declaration,DogController.ShredAttack,declared at DogController.uc:3267 extends AttackTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00435,state_declaration,PoliceController.TakeALeak,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00436,state_declaration,BystanderController.RunToFindCop,declared at BystanderController.uc:2569 extends RunToTargetUrgent,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00437,state_declaration,BystanderController.WalkToTargetFindAttacker,declared at BystanderController.uc:2473,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00438,state_declaration,DogController.WalkToHero,declared at DogController.uc:2137 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00439,state_declaration,BystanderController.CommentOnPantsDown,declared at BystanderController.uc:2291 extends GreetPasserby,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00440,state_declaration,PoliceController.TellHimToFreeze,declared at PoliceController.uc:4555 extends OnTheOffensive,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00441,state_declaration,ElephantController.Thinking,declared at ElephantController.uc:187,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00442,state_declaration,PoliceController.WatchGuyWithSmallGun,declared at PoliceController.uc:3090,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00443,state_declaration,NurseController.WaitOnDudeToPay,declared at NurseController.uc:120,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00444,state_declaration,PoliceController.WatchAttackerHighUp,declared at PoliceController.uc:5700,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00445,state_declaration,MuggerController.DoMugging,declared at MuggerController.uc:537,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00446,state_declaration,PoliceController.WalkToArrestee,declared at PoliceController.uc:6486 extends WalkToSuspect,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00447,state_declaration,RWSController.InvestigateDesiredThing,declared at RWSController.uc:91,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00448,state_declaration,RWSController.ShootAtAttacker,declared at RWSController.uc:182,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00449,state_declaration,RobberController.ReadyToRob,declared at RobberController.uc:111,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00450,state_declaration,RobberController.Thinking,declared at RobberController.uc:59,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00451,state_declaration,PoliceController.RunToTargetIgnoreAll,declared at PoliceController.uc:6037,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00452,state_declaration,PoliceController.DeathCrawlFromAttacker,declared at PoliceController.uc:6669,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00453,state_declaration,MuggerController.WalkToPrey,declared at MuggerController.uc:505 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00454,state_declaration,MuggerController.CheckOutPossiblePrey,declared at MuggerController.uc:313,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00455,state_declaration,MuggerController.WatchPrey,declared at MuggerController.uc:423 extends CheckOutPossiblePrey,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00456,state_declaration,DogController.DisperseAroundHero,declared at DogController.uc:1455,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00457,state_declaration,CowController.Thinking,declared at CowController.uc:179,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00458,state_declaration,NapalmController.TakePaymentFromDude,declared at NapalmController.uc:209,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00459,state_declaration,CitationController.ShootAtAttacker,declared at CitationController.uc:309,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00460,state_declaration,BystanderController.PerformBegForLifeOnKnees,declared at BystanderController.uc:1468,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00461,state_declaration,KrotchyController.TakeBribeMoney,declared at KrotchyController.uc:643 extends TalkToDude,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00462,state_declaration,KrotchyController.TalkToPeople,declared at KrotchyController.uc:332 extends TalkingWithSomeoneMaster,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00463,state_declaration,PoliceController.WatchGuyToIdentifyWeapon,declared at PoliceController.uc:3230,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00464,state_declaration,BystanderController.RunBackToDanger,declared at BystanderController.uc:2591 extends RunToTargetUrgent,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00465,state_declaration,PoliceController.CauseInterference,declared at PoliceController.uc:3534,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00466,state_declaration,DogController.RunAway,declared at DogController.uc:2815 extends Thinking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00467,state_declaration,DogController.RunAwayFromBumper,declared at DogController.uc:2866 extends RunAway,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00468,state_declaration,DogController.RunToPounce,declared at DogController.uc:2710 extends RunToAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00469,state_declaration,DogController.PrepAfterThrow,declared at DogController.uc:2560,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00470,state_declaration,PoliceController.ReadHimHisRights,declared at PoliceController.uc:5167 extends PrepareToArrestHim,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00471,state_declaration,CatController.RunAwayFromToucher,declared at CatController.uc:1502 extends RunAway,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00472,state_declaration,CowController.WalkToTarget,declared at CowController.uc:212,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00473,state_declaration,CashierController.NextCustomerWalkingToMe,declared at CashierController.uc:1103 extends WaitForCustomers,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00474,state_declaration,BankTellerController.ExchangeGoodsAndServices,declared at BankTellerController.uc:69,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00475,state_declaration,BystanderController.PerformIdle,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00476,state_declaration,BystanderController.WalkToTarget,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00477,state_declaration,BystanderController.VictimPerformRebelAttack,declared at BystanderController.uc:3235 extends ShootAtAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00478,state_declaration,BystanderController.InvestigateDeadThing,declared at BystanderController.uc:2805,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00479,state_declaration,BystanderController.VerballyAbuseAttackerAfterBeg,declared at BystanderController.uc:2707,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00480,state_declaration,BystanderController.DecideToGetDown,declared at BystanderController.uc:2123,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00481,state_declaration,BystanderController.SightedHatedGuy,declared at BystanderController.uc:1971,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00482,state_declaration,BystanderController.TellCopAboutShooter,declared at BystanderController.uc:1775,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00483,state_declaration,BystanderController.PerformBegForLifeProne,declared at BystanderController.uc:1679 extends PerformBegForLifeOnKnees,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00484,state_declaration,BystanderController.Thinking,declared at BystanderController.uc:1257,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00485,state_declaration,CatController.Covering,declared at CatController.uc:1179,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00486,state_declaration,CatController.Pissing,declared at CatController.uc:1126,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00487,state_declaration,CatController.Hissing,declared at CatController.uc:1081,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00488,state_declaration,CatController.LetThemPetMe,declared at CatController.uc:970,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00489,state_declaration,CatController.Sitting,declared at CatController.uc:894,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00490,state_declaration,CatController.Standing,declared at CatController.uc:683,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00491,state_declaration,DogController.WatchHeroHighUp,declared at DogController.uc:3415,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00492,state_declaration,DogController.WatchAttackerHighUp,declared at DogController.uc:3464 extends WatchHeroHighUp,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00493,state_declaration,DogController.WaitForNewThrow,declared at DogController.uc:2594,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00494,state_declaration,DogController.Pissing,declared at DogController.uc:2002,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00495,state_declaration,DogController.Barking,declared at DogController.uc:1854,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00496,state_declaration,DogController.Growling,declared at DogController.uc:1959 extends Barking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00497,state_declaration,DogController.HeroBarking,declared at DogController.uc:1907 extends Barking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00498,state_declaration,DogController.Sitting,declared at DogController.uc:1699,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00499,state_declaration,DogController.Standing,declared at DogController.uc:1487,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00500,state_declaration,DogController.Stare,declared at DogController.uc:1672 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00501,state_declaration,ElephantController.Attacking,declared at ElephantController.uc:248,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00502,state_declaration,PoliceController.HandleGuyWithPantsDown,declared at PoliceController.uc:2788 extends HandleGuyWithThing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00503,state_declaration,ElephantController.ProtestToTarget,declared at ElephantController.uc:442 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00504,state_declaration,PoliceController.BackupLeader,declared at PoliceController.uc:4515 extends OnTheOffensive,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00505,state_declaration,PoliceController.RunToAttacker,declared at PoliceController.uc:5987,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00506,state_declaration,PoliceController.PatrolToTarget,declared at PoliceController.uc:6755,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00507,state_declaration,PoliceController.InvestigateDeadThing,declared at PoliceController.uc:7150,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00508,state_declaration,BystanderController.StasisState,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00509,state_declaration,MilitaryController.ShootAtAttacker,declared at MilitaryController.uc:672,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00510,state_declaration,PoliceController.WalkToCuffAttacker,declared at PoliceController.uc:6581 extends WalkToArrestee,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00511,state_declaration,PoliceController.RunToArrestee,declared at PoliceController.uc:6075 extends RunToAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00512,state_declaration,PoliceController.WatchGuyWithGasCan,declared at PoliceController.uc:2918 extends HandleGuyWithThing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00513,state_declaration,PoliceController.Thinking,declared at PoliceController.uc:2190,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00514,state_declaration,CatController.Thinking,declared at CatController.uc:629,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00515,state_declaration,VinceController.Thinking,declared at VinceController.uc:60,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00516,state_declaration,DogController.Thinking,declared at DogController.uc:1392,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00517,state_declaration,CatController.WalkToTarget,declared at CatController.uc:1265,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00518,state_declaration,CashierController.WaitOnDudeToPay,declared at CashierController.uc:1957 extends TalkingToDudeMaster,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00519,state_declaration,BystanderController.PerformCellIdle,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00520,state_declaration,CatController.BeingShocked,declared at CatController.uc:1754,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00521,state_declaration,DogController.RunningScared,declared at DogController.uc:2751 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00522,state_declaration,DogController.RunOnFire,declared at DogController.uc:2903 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00523,state_declaration,DogController.FallingFar,declared at DogController.uc:3019,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00524,state_declaration,DogController.BeingShocked,declared at DogController.uc:3060,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00525,state_declaration,DogController.ShredDead,declared at DogController.uc:3368 extends ShredAttack,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00526,state_declaration,CatController.InDogMouth,declared at CatController.uc:1729,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00527,state_declaration,BystanderController.WatchGuyWithCowhead,declared at BystanderController.uc:1336,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00528,state_declaration,BystanderController.TellCopAboutKiller,declared at BystanderController.uc:1842 extends TellCopAboutShooter,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00529,state_declaration,BystanderController.RespondToFuckYou,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00530,state_declaration,BystanderController.PerformGetDown,declared at BystanderController.uc:2208 extends DecideToGetDown,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00531,state_declaration,BystanderController.StayDown,declared at BystanderController.uc:2237 extends DecideToGetDown,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00532,state_declaration,BystanderController.QuakeBetweenAttackers,declared at BystanderController.uc:2361,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00533,state_declaration,BystanderController.FleeAndFindCop,declared at BystanderController.uc:2411 extends FleeFromDanger,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00534,state_declaration,BystanderController.CrabShuffleFromAttacker,declared at BystanderController.uc:2504 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00535,state_declaration,BystanderController.RunToTargetFromAttacker,declared at BystanderController.uc:2634,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00536,state_declaration,BystanderController.DeathCrawlFromAttacker,declared at BystanderController.uc:2653,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00537,state_declaration,BystanderController.DeathCrawlChem,declared at BystanderController.uc:2672 extends DeathCrawlFromAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00538,state_declaration,BystanderController.ReactToGasoline,declared at BystanderController.uc:3062,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00539,state_declaration,BystanderController.ReactToAttack,declared at BystanderController.uc:3125,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00540,state_declaration,BystanderController.PrepRunToInvestigate,declared at BystanderController.uc:3168,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00541,state_declaration,BystanderController.SliderStasis,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00542,state_declaration,BystanderController.SneezingWalking,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00543,state_declaration,MarcherController.InitFall,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00544,state_declaration,MarcherController.FleeFromAttacker,declared at MarcherController.uc:127,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00545,state_declaration,MarcherController.MarchToTarget,declared at MarcherController.uc:428 extends ProtestToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00546,state_declaration,CatController.RunOnFire,declared at CatController.uc:1539 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00547,state_declaration,CashierController.Thinking,declared at CashierController.uc:513,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00548,state_declaration,CashierController.GoToMyHome,declared at CashierController.uc:549,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00549,state_declaration,CashierController.GoToWork,declared at CashierController.uc:570,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00550,state_declaration,CashierController.CheckForWorkerChangeOver,declared at CashierController.uc:615,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00551,state_declaration,CashierController.ShiftChangeWorkerComing,declared at CashierController.uc:647 extends TalkingWithSomeoneMaster,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00552,state_declaration,CashierController.ShiftChangeWorkerGoing,declared at CashierController.uc:668 extends TalkingWithSomeoneMaster,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00553,state_declaration,CashierController.AskForNextCustomer,declared at CashierController.uc:1045 extends WaitForCustomers,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00554,state_declaration,CashierController.NextCustomerWalkingToCounter,declared at CashierController.uc:1166 extends WaitForCustomers,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00555,state_declaration,CashierController.DudeHasNoItem,declared at CashierController.uc:1912 extends TalkingToDudeMaster,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00556,state_declaration,CashierController.DudeHasInsufficientFunds,declared at CashierController.uc:2040 extends TalkingToDudeMaster,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00557,state_declaration,DogController.BotherHero,declared at DogController.uc:1937 extends Barking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00558,state_declaration,FFCashierController.ExchangeGoodsAndServices,declared at FFCashierController.uc:128,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00559,state_declaration,FFCashierController.ExchangeWithDude,declared at FFCashierController.uc:310,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00560,state_declaration,FFCashierController.TakePaymentFromDude,declared at FFCashierController.uc:360,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00561,state_declaration,CatController.WalkToNip,declared at CatController.uc:1340 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00562,state_declaration,GaryController.AssessAttacker,declared at GaryController.uc:225,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00563,state_declaration,GaryController.ShootAtAttacker,declared at GaryController.uc:269,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00564,state_declaration,KissingBoothController.DanceWhenPissedOn,declared at KissingBoothController.uc:48 extends DanceHere,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00565,state_declaration,KrotchyController.Thinking,declared at KrotchyController.uc:171,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00566,state_declaration,KrotchyController.SetupBribeMoney,declared at KrotchyController.uc:579 extends TalkToDude,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00567,state_declaration,KrotchyController.SetupBribeBook,declared at KrotchyController.uc:610 extends TalkToDude,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00568,state_declaration,KrotchyController.TakeBribeBook,declared at KrotchyController.uc:723 extends TalkToDude,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00569,state_declaration,KrotchyController.LaughAtAttacker,declared at KrotchyController.uc:793 extends LaughAtSomething,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00570,state_declaration,KrotchyController.ShootAtAttacker,declared at KrotchyController.uc:817,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00571,state_declaration,MikeJCashierController.DanceWhenPissedOn,declared at MikeJCashierController.uc:48 extends DanceHere,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00572,state_declaration,PriestController.TakePaymentFromDude,declared at PriestController.uc:193,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00573,state_declaration,CatController.WalkToCat,declared at CatController.uc:1316 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00574,state_declaration,LibraryController.DudeHasNoFunds,declared at LibraryController.uc:108,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00575,state_declaration,LibraryController.WaitOnDudeToPay,declared at LibraryController.uc:173,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00576,state_declaration,LibraryController.TakePaymentFromDude,declared at LibraryController.uc:222,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00577,state_declaration,HabibController.AccostFocus,declared at HabibController.uc:200,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00578,state_declaration,HabibController.AssessAttacker,declared at HabibController.uc:225,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00579,state_declaration,HabibController.ShootAtAttacker,declared at HabibController.uc:254,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00580,state_declaration,CatController.CatNipCovering,declared at CatController.uc:1215 extends Covering,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00581,state_declaration,JunkyardController.TakePaymentFromDude,declared at JunkyardController.uc:209,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00582,state_declaration,ParcelController.TakePaymentFromDude,declared at ParcelController.uc:169,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00583,state_declaration,NurseController.TakePaymentFromDude,declared at NurseController.uc:182,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00584,state_declaration,FanaticController.StandAround,declared at FanaticController.uc:19,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00585,state_declaration,FanaticController.PerformIdleWithTalk,declared at FanaticController.uc:37,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00586,state_declaration,FanaticController.LegMotionToTarget,declared at FanaticController.uc:55,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00587,state_declaration,GimpController.LegMotionToTarget,declared at GimpController.uc:46,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00588,state_declaration,GimpController.WalkToTarget,declared at GimpController.uc:64,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00589,state_declaration,GimpController.PerformIdle,declared at GimpController.uc:93,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00590,state_declaration,KumquatController.AssessAttacker,declared at KumquatController.uc:45,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00591,state_declaration,DogController.HoldPosition,declared at DogController.uc:1654 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00592,state_declaration,MuggerController.Thinking,declared at MuggerController.uc:274,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00593,state_declaration,DogController.StandByHero,declared at DogController.uc:1585 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00594,state_declaration,MuggerController.DoPlayerMugging,declared at MuggerController.uc:881 extends DoMugging,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00595,state_declaration,MuggerController.ShootAtAttacker,declared at MuggerController.uc:1036,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00596,state_declaration,CatController.CatNipSleep,declared at CatController.uc:1046 extends LetThemPetMe,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00597,state_declaration,RobberController.ShootAtAttacker,declared at RobberController.uc:198,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00598,state_declaration,RWSController.PlayArcadeGame,declared at RWSController.uc:74,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00599,state_declaration,RWSController.WalkToDude,declared at RWSController.uc:125 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00600,state_declaration,RWSController.TellDudeAboutVince,declared at RWSController.uc:138 extends TalkingWithSomeoneMaster,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00601,state_declaration,RWSMikeJController.DanceWhenPissedOn,declared at RWSMikeJController.uc:44 extends DanceHere,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00602,state_declaration,VinceController.WaitToFireDude,declared at VinceController.uc:136 extends WatchForDude,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00603,state_declaration,VinceController.TalkToDude,declared at VinceController.uc:162,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00604,state_declaration,VinceController.LaughAtSomething,declared at VinceController.uc:238,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00605,state_declaration,CatController.WaitForButtSniff,declared at CatController.uc:793 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00606,state_declaration,CatController.HoldPosition,declared at CatController.uc:775 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00607,state_declaration,ElephantController.MarchToTarget,declared at ElephantController.uc:518 extends ProtestToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00608,state_declaration,ElephantController.ImOnFire,declared at ElephantController.uc:783 extends Ramaging,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00609,state_declaration,PoliceController.StandAround,declared at PoliceController.uc:2280,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00610,state_declaration,PoliceController.HandleGuyWithBigGun,declared at PoliceController.uc:2690 extends HandleGuyWithThing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00611,state_declaration,PoliceController.HandleGuyWithSmallGun,declared at PoliceController.uc:2754 extends HandleGuyWithThing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00612,state_declaration,PoliceController.HandlePossibleSuspect,declared at PoliceController.uc:2838 extends HandleGuyWithThing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00613,state_declaration,PoliceController.HandleGuyWithGasCan,declared at PoliceController.uc:2882 extends HandleGuyWithThing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00614,state_declaration,PoliceController.WatchGuyWithCowhead,declared at PoliceController.uc:3013 extends WatchGuyWithGasCan,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00615,state_declaration,PoliceController.CheckHimForWeapon,declared at PoliceController.uc:3462,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00616,state_declaration,PoliceController.PrepRunToInvestigate,declared at PoliceController.uc:3655,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00617,state_declaration,PoliceController.AskInterestWhoWasShooter,declared at PoliceController.uc:3931,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00618,state_declaration,PoliceController.AskInterestWhoShotMe,declared at PoliceController.uc:3952,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00619,state_declaration,PoliceController.DecideToGetDown,declared at PoliceController.uc:3976,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00620,state_declaration,PoliceController.GetOutCuffs,declared at PoliceController.uc:5094 extends PrepareToArrestHim,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00621,state_declaration,PoliceController.LookingForAttacker,declared at PoliceController.uc:5326,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00622,state_declaration,PoliceController.RunFromPisser,declared at PoliceController.uc:5959,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00623,state_declaration,PoliceController.RunToFireSafeRange,declared at PoliceController.uc:5971,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00624,state_declaration,PoliceController.RunToDeadThing,declared at PoliceController.uc:6156 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00625,state_declaration,PoliceController.WalkToTargetFindAttacker,declared at PoliceController.uc:6182,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00626,state_declaration,PoliceController.WalkToIdentifyWeapon,declared at PoliceController.uc:6199 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00627,state_declaration,CowController.MarchToTarget,declared at CowController.uc:331,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00628,state_declaration,PoliceController.WalkToInterestPawn,declared at PoliceController.uc:6606 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00629,state_declaration,PoliceController.WalkToFireSafeRange,declared at PoliceController.uc:6651,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00630,state_declaration,CowController.ProtestToTarget,declared at CowController.uc:257,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00631,state_declaration,PoliceController.DeathCrawlChem,declared at PoliceController.uc:6721 extends DeathCrawlFromAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00632,state_declaration,PoliceController.RunPatrolToTarget,declared at PoliceController.uc:6784,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00633,state_declaration,PoliceController.LookAroundForTrouble,declared at PoliceController.uc:7008,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00634,state_declaration,PoliceController.Destroying,declared at PoliceController.uc:7297,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00635,state_declaration,PoliceController.WalkToTarget,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00636,state_declaration,PoliceController.PerformIdle,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00637,state_declaration,MilitaryController.Thinking,declared at MilitaryController.uc:337,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00638,state_declaration,MilitaryController.HandleGuyWithPantsDown,declared at MilitaryController.uc:440,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00639,state_declaration,MilitaryController.WalkToLeader,declared at MilitaryController.uc:555 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00640,state_declaration,MilitaryController.RunToLeader,declared at MilitaryController.uc:581 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00641,state_declaration,MilitaryController.WaitForLeader,declared at MilitaryController.uc:599,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00642,state_declaration,MilitaryController.BackupLeader,declared at MilitaryController.uc:618,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00643,state_declaration,MilitaryController.WatchGuyToIdentifyWeapon,declared at MilitaryController.uc:652,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00644,state_declaration,MilitaryController.RestAfterSledgeHit,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00645,state_declaration,SuperChampController.PounceOnTarget,declared at SuperChampController.uc:231,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00646,state_declaration,SuperChampController.ShredAttack,declared at SuperChampController.uc:271,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00647,state_declaration,SuperChampController.ShredDead,declared at SuperChampController.uc:349,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00648,state_declaration,CatRocketController.FallingStartDervishRocket,declared at CatRocketController.uc:12 extends FallingDervish,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00649,state_declaration,SuperChampController.ShakeOffFire,declared at SuperChampController.uc:393 extends ImOnFire,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00650,state_declaration,CatRocketController.DervishFinish,declared at CatRocketController.uc:65,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00651,state_declaration,SuperChampController.RunToHero,declared at SuperChampController.uc:310,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00652,state_declaration,AWHeadDogController.EatHead,declared at AWHeadDogController.uc:190 extends AttackTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00653,state_declaration,AWMilitaryController.RecognizeNearbyShooter,declared at AWMilitaryController.uc:837,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00654,state_declaration,AWGary.Dying,declared at AWGary.uc:65,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00655,state_declaration,AWGary.Dissolving,declared at AWGary.uc:140 extends Dying,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00656,state_declaration,AWZombieController.WalkToTarget,declared at AWZombieController.uc:1812 extends LegMotionToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00657,state_declaration,AWZombieController.RunToTarget,declared at AWZombieController.uc:1731 extends LegMotionToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00658,state_declaration,MadCowController.ThinkAngry,declared at MadCowController.uc:220 extends Thinking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00659,state_declaration,AWElephantPawn.Dying,declared at AWElephantPawn.uc:278,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00660,state_declaration,AWCowBossController.Thinking,declared at AWCowBossController.uc:502,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00661,state_declaration,AWCowPawn.Dying,declared at AWCowPawn.uc:1492,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00662,state_declaration,AWCowBossController.AttackTarget,declared at AWCowBossController.uc:887 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00663,state_declaration,AWCowController.Standing,declared at AWCowController.uc:393,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00664,state_declaration,AWElephantController.ChargeAtTarget,declared at AWElephantController.uc:138,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00665,state_declaration,AWCowBossController.WalkToTarget,declared at AWCowBossController.uc:740,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00666,state_declaration,AWCowController.WalkToTarget,declared at AWCowController.uc:571,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00667,state_declaration,AWZombieController.AttackTarget,declared at AWZombieController.uc:2450,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00668,state_declaration,AWMilitaryController.CommentOnPantsDown,declared at AWMilitaryController.uc:938,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00669,state_declaration,AWZombieController.AttackBase,declared at AWZombieController.uc:2663,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00670,state_declaration,AWCowController.Thinking,declared at AWCowController.uc:317,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00671,state_declaration,AWRWSController.InvestigateDesiredThing,declared at AWRWSController.uc:40,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00672,state_declaration,AWCowController.ButtHit,declared at AWCowController.uc:478 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00673,state_declaration,MadCowController.PreCharge,declared at MadCowController.uc:123 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00674,state_declaration,MadCowController.Charging,declared at MadCowController.uc:314 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00675,state_declaration,AWCowBossController.WalkToAttacker,declared at AWCowBossController.uc:817 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00676,state_declaration,AWRWSController.ShootAtAttacker,declared at AWRWSController.uc:74,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00677,state_declaration,AWBystanderController.CowerInABallShocked,declared at AWBystanderController.uc:612,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00678,state_declaration,AWCowHeadGaryController.RunToTarget,declared at AWCowHeadGaryController.uc:173,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00679,state_declaration,AWCowHeadGaryController.WalkToTarget,declared at AWCowHeadGaryController.uc:145,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00680,state_declaration,AWMilitaryController.BlockMelee,declared at AWMilitaryController.uc:1155,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00681,state_declaration,AWBystanderController.CowerInABall,declared at AWBystanderController.uc:575,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00682,state_declaration,AWBystanderController.Thinking,declared at AWBystanderController.uc:505,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00683,state_declaration,MadCowController.FinishCharge,declared at MadCowController.uc:192 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00684,state_declaration,MadCowController.AfterSever,declared at MadCowController.uc:93 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00685,state_declaration,AWZombieController.RecoilFromHit,declared at AWZombieController.uc:2904,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00686,state_declaration,AWCowController.RunToTarget,declared at AWCowController.uc:651,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00687,state_declaration,AWCowController.KickBack,declared at AWCowController.uc:542 extends ButtStand,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00688,state_declaration,AWZombieController.RecognizeAttacker,declared at AWZombieController.uc:2386,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00689,state_declaration,AWZombieController.RunToAttacker,declared at AWZombieController.uc:2264 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00690,state_declaration,AWCowBossController.Standing,declared at AWCowBossController.uc:578,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00691,state_declaration,AWCowBossController.MakeAllHeads,declared at AWCowBossController.uc:675,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00692,state_declaration,AWCowController.Feeding,declared at AWCowController.uc:447 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00693,state_declaration,AWZombieController.WalkToAttacker,declared at AWZombieController.uc:2188 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00694,state_declaration,AWZombieController.CrawlToTarget,declared at AWZombieController.uc:2087 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00695,state_declaration,AWZombieController.PrepToCrawl,declared at AWZombieController.uc:1993,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00696,state_declaration,AWZombieController.Thinking,declared at AWZombieController.uc:1549,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00697,state_declaration,AWZombieController.Standing,declared at AWZombieController.uc:1618,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00698,state_declaration,AWCowBossController.AttackBase,declared at AWCowBossController.uc:977,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00699,state_declaration,AWCowController.RunningScared,declared at AWCowController.uc:681 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00700,state_declaration,AWCowController.ProtestToTarget,declared at AWCowController.uc:702,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00701,state_declaration,MadCowController.RunningAngry,declared at MadCowController.uc:293 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00702,state_declaration,AWBystanderController.ClimbingLadder,declared at AWBystanderController.uc:793 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00703,state_declaration,AWMilitaryController.Thinking,declared at AWMilitaryController.uc:733,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00704,state_declaration,AWMilitaryController.HandleGuyWithPantsDown,declared at AWMilitaryController.uc:885,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00705,state_declaration,AWMilitaryController.WalkToLeader,declared at AWMilitaryController.uc:1000 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00706,state_declaration,AWMilitaryController.RunToLeader,declared at AWMilitaryController.uc:1026 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00707,state_declaration,AWMilitaryController.WaitForLeader,declared at AWMilitaryController.uc:1044,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00708,state_declaration,AWMilitaryController.BackupLeader,declared at AWMilitaryController.uc:1063,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00709,state_declaration,AWMilitaryController.WatchGuyToIdentifyWeapon,declared at AWMilitaryController.uc:1097,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00710,state_declaration,AWMilitaryController.ShootAtAttacker,declared at AWMilitaryController.uc:1117,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00711,state_declaration,AWMilitaryController.RestAfterSledgeHit,declared at AWMilitaryController.uc:1138 extends RestAfterBigHurt,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00712,state_declaration,AWMilitaryController.ClimbingLadder,declared at AWMilitaryController.uc:1254 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00713,state_declaration,AWBystanderController.GettingPickPocketed,declared at AWBystanderController.uc:663 extends TalkingWithSomeoneSlave,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00714,state_declaration,AWHeadDogController.Thinking,declared at AWHeadDogController.uc:96,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00715,state_declaration,AWHeadDogController.RunToHead,declared at AWHeadDogController.uc:162 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00716,state_declaration,AWElephantController.SledgeRearup,declared at AWElephantController.uc:223 extends Rearup,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00717,state_declaration,AWCowBossController.IntroStanding,declared at AWCowBossController.uc:629 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00718,state_declaration,AWCowBossController.DoLaughing,declared at AWCowBossController.uc:652 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00719,state_declaration,AWCowController.ThinkScared,declared at AWCowController.uc:629 extends Thinking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00720,state_declaration,AWCowController.MarchToTarget,declared at AWCowController.uc:769,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00721,state_declaration,AWGary.FallDissolve,declared at AWGary.uc:237 extends Dying,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00722,state_declaration,AWZombieController.InitFall,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00723,state_declaration,AWGary.PrepForDissolving,declared at AWGary.uc:110 extends Dying,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00724,state_declaration,AWZombieController.WaitOnZombie,declared at AWZombieController.uc:1647 extends Standing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00725,state_declaration,AWZombieController.ActAsTurret,declared at AWZombieController.uc:1665,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00726,state_declaration,AWZombieController.TurretWait,declared at AWZombieController.uc:1704,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00727,state_declaration,AWZombieController.RunToHero,declared at AWZombieController.uc:1948 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00728,state_declaration,AWZombieController.RunToWeapon,declared at AWZombieController.uc:1968 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00729,state_declaration,AWZombieController.RunToHeroPlead,declared at AWZombieController.uc:1981 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00730,state_declaration,AWZombieController.CrawlToAttacker,declared at AWZombieController.uc:2141 extends CrawlToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00731,state_declaration,AWZombieController.PatrolToTarget,declared at AWZombieController.uc:2336 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00732,state_declaration,AWZombieController.TryWeaponGrab,declared at AWZombieController.uc:2775,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00733,state_declaration,AWZombieController.RagdollWait,declared at AWZombieController.uc:3017,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00734,state_declaration,AWZombieController.StandUpUnRagdoll,declared at AWZombieController.uc:3035,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00735,state_declaration,AWZombieController.ClimbingLadder,declared at AWZombieController.uc:3052 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00736,state_declaration,AWPerson.Dying,declared at AWPerson.uc:3041,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00737,state_declaration,AWZombie.Dying,declared at AWZombie.uc:1855,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00738,state_declaration,AWZombie.Dissolving,declared at AWZombie.uc:2358 extends Dying,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00739,state_declaration,AWPerson.Living,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00740,state_declaration,AWZombie.DyingShaking,declared at AWZombie.uc:2173 extends Dying,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00741,state_declaration,AWZombie.RagdollAliveChecking,declared at AWZombie.uc:2108 extends RagdollAlive,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00742,state_declaration,AWZombie.RagdollAlive,declared at AWZombie.uc:2041,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00743,state_declaration,AWZombie.FloatingAlive,declared at AWZombie.uc:2278,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00744,state_declaration,AWZombie.RestartAfterUnRagdoll,declared at AWZombie.uc:1966,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00745,state_declaration,AWZombie.RestartAfterUnRagdollLoad,declared at AWZombie.uc:2024 extends RestartAfterUnRagdoll,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00746,state_declaration,AWZombie.RagdollAliveChanging,declared at AWZombie.uc:2151 extends RagdollAlive,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00747,state_declaration,AWZombie.DyingShakingFloating,declared at AWZombie.uc:2262 extends Dying,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00748,state_declaration,AWZombie.PrepForDissolving,declared at AWZombie.uc:2328 extends Dying,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00749,state_declaration,AWZombie.FallDissolve,declared at AWZombie.uc:2455 extends Dying,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00750,state_declaration,Protestors.ConfusedByDanger,declared at Protestors.uc:22,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00751,state_declaration,AWPerson.AWLoadedDying,declared at AWPerson.uc:3158 extends Dying,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00752,state_declaration,PlayerController.PlayerSpidering,declared at PlayerController.uc:3109,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00753,state_declaration,PlayerController.PlayerWalking,declared at PlayerController.uc:2712,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00754,state_declaration,PlayerController.PlayerDriving,declared at PlayerController.uc:2931,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00755,state_declaration,PlayerController.PlayerClimbing,declared at PlayerController.uc:2857,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00756,state_declaration,PlayerController.GameEnded,declared at PlayerController.uc:3730,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00757,state_declaration,Controller.GameEnded,declared at Controller.uc:740,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00758,state_declaration,PlayerController.Dead,declared at PlayerController.uc:3924,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00759,state_declaration,PlayerController.PlayerStartSwimming,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00760,state_declaration,Pawn.Dying,declared at Pawn.uc:1594,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00761,state_declaration,PlayerController.BaseSpectating,declared at PlayerController.uc:3464,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00762,state_declaration,PlayerController.PlayerFlying,declared at PlayerController.uc:3405,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00763,state_declaration,PlayerController.PlayerHelicoptering,declared at PlayerController.uc:3435 extends PlayerFlying,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00764,state_declaration,PlayerController.PlayerSwimming,declared at PlayerController.uc:3299,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00765,state_declaration,PlayerController.WaitingForPawn,declared at PlayerController.uc:3657 extends BaseSpectating,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00766,state_declaration,Controller.Dead,declared at Controller.uc:720,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00767,state_declaration,PlayerController.PlayerWaiting,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00768,state_declaration,PlayerController.Scripting,declared at PlayerController.uc:3496,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00769,state_declaration,PlayerController.Spectating,declared at PlayerController.uc:3558 extends BaseSpectating,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00770,state_declaration,ScriptedController.Scripting,declared at ScriptedController.uc:185,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00771,state_declaration,ScriptedTriggerController.Scripting,declared at ScriptedTriggerController.uc:36,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00772,state_declaration,ScriptedController.DestroySoon,declared at ScriptedController.uc:453,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00773,state_declaration,AWDudePlayer.Dead,declared at AWDudePlayer.uc:479,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00774,state_declaration,AWDudePlayer.PlayerStartingHeadInjury,declared at AWDudePlayer.uc:353 extends PlayerWalking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00775,state_declaration,AWDudePlayer.PlayerStoppingHeadInjury,declared at AWDudePlayer.uc:447 extends PlayerStartingHeadInjury,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00776,state_declaration,Bot.Roaming,declared at Bot.uc:1634 extends MoveToGoalNoEnemy,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00777,state_declaration,Bot.Hunting,declared at Bot.uc:2492 extends MoveToGoalWithEnemy,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00778,state_declaration,Bot.StakeOut,declared at Bot.uc:2730,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00779,state_declaration,Bot.TacticalMove,declared at Bot.uc:2227,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00780,state_declaration,Bot.Charging,declared at Bot.uc:2063 extends MoveToGoalWithEnemy,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00781,state_declaration,MpPlayer.GameEnded,declared at MpPlayer.uc:398,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00782,state_declaration,Bot.MoveToGoal,declared at Bot.uc:1582,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00783,state_declaration,Bot.Fallback,declared at Bot.uc:1733 extends MoveToGoalWithEnemy,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00784,state_declaration,Bot.MoveToGoalWithEnemy,declared at Bot.uc:1626 extends MoveToGoal,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00785,state_declaration,Bot.MoveToGoalNoEnemy,declared at Bot.uc:1605 extends MoveToGoal,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00786,state_declaration,Bot.NoGoal,declared at Bot.uc:1428,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00787,state_declaration,Bot.FindAir,declared at Bot.uc:3015,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00788,state_declaration,Bot.RestFormation,declared at Bot.uc:1454 extends NoGoal,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00789,state_declaration,Bot.VictoryDance,declared at Bot.uc:1561 extends RestFormation,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00790,state_declaration,MpPawn.Dying,declared at MpPawn.uc:288,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00791,state_declaration,MpPawn.GameOver,declared at MpPawn.uc:309,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00792,state_declaration,Bot.Retreating,declared at Bot.uc:2048 extends Fallback,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00793,state_declaration,Bot.RangedAttack,declared at Bot.uc:2867,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00794,state_declaration,Bot.Dead,declared at Bot.uc:2939,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00795,state_declaration,Bot.Scripting,declared at Bot.uc:3139,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00796,state_declaration,Bot.GameEnded,declared at Bot.uc:3215,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00797,state_declaration,xMpPlayer.Dead,declared at xMpPlayer.uc:78,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00798,state_declaration,xMpPlayer.PlayerWaiting,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00799,state_declaration,xMpPawn.Dying,declared at xMpPawn.uc:319,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00800,state_declaration,DogPawn.Dying,declared at DogPawn.uc:89,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00801,state_declaration,CatPawn.Dying,declared at CatPawn.uc:124,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00802,state_declaration,CatGrenadeController.GrenadeThink,declared at CatGrenadeController.uc:115 extends Thinking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00803,state_declaration,AWCatController.DervishThink,declared at AWCatController.uc:1187 extends Thinking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00804,state_declaration,AWCatController.FallingFar,declared at AWCatController.uc:952,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00805,state_declaration,AWCatController.DervishAttach,declared at AWCatController.uc:1411,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00806,state_declaration,CatGrenadeController.FallingGrenade,declared at CatGrenadeController.uc:59,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00807,state_declaration,AWCatController.FallingDervish,declared at AWCatController.uc:1041 extends FallingFar,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00808,state_declaration,AWDogController.WalkToTargetWatchHero,declared at AWDogController.uc:251 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00809,state_declaration,AWDogController.PounceOnTarget,declared at AWDogController.uc:298,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00810,state_declaration,AWDogController.CatchProjectile,declared at AWDogController.uc:379 extends RunToAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00811,state_declaration,AWCatController.FallingStartDervish,declared at AWCatController.uc:1085 extends FallingDervish,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00812,state_declaration,AWCatController.DervishMove,declared at AWCatController.uc:1362 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00813,state_declaration,AWCatController.GrindPreciousLimb,declared at AWCatController.uc:1565,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00814,state_declaration,AWCatController.FallingStopDervish,declared at AWCatController.uc:1134 extends FallingDervish,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00815,state_declaration,AWCatController.FallingHurtDervish,declared at AWCatController.uc:1153 extends FallingDervish,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00816,state_declaration,AWCatController.DervishFinish,declared at AWCatController.uc:1643 extends Sitting,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00817,state_declaration,AWCatController.HoldPosition,declared at AWCatController.uc:1695,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00818,state_declaration,AWDogController.HeroWaitStartup,declared at AWDogController.uc:185 extends Thinking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00819,state_declaration,AWDogController.FallingFar,declared at AWDogController.uc:207,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00820,state_declaration,AWDogController.DisperseAroundHero,declared at AWDogController.uc:228,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00821,state_declaration,AWDogController.ShredAttack,declared at AWDogController.uc:355,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00822,state_declaration,AWDogController.ShredDead,declared at AWDogController.uc:367,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00823,state_declaration,AWDogController.DropProjectile,declared at AWDogController.uc:429 extends Barking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00824,state_declaration,EasterBunnyController.GroundAttackPrep,declared at EasterBunnyController.uc:2300,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00825,state_declaration,EasterBunnyController.DashAttackEnd,declared at EasterBunnyController.uc:2459,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00826,state_declaration,EasterBunnyController.DiveKickJump,declared at EasterBunnyController.uc:2519,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00827,state_declaration,EasterBunnyController.GrappleAttack,declared at EasterBunnyController.uc:2760,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00828,state_declaration,EasterBunnyController.GrappleFallDown,declared at EasterBunnyController.uc:2820,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00829,state_declaration,GaryGhostController.FadeOut,declared at GaryGhostController.uc:254,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00830,state_declaration,EasterBunnyController.GrappleGetUp,declared at EasterBunnyController.uc:2858,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00831,state_declaration,EasterBunnyController.GrappleAttackPrep,declared at EasterBunnyController.uc:2685,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00832,state_declaration,EasterBunnyController.DiveKickEnd,declared at EasterBunnyController.uc:2626,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00833,state_declaration,EasterBunnyController.DashAttackCancel,declared at EasterBunnyController.uc:2496,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00834,state_declaration,EasterBunnyController.DashAttackPrep,declared at EasterBunnyController.uc:2364,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00835,state_declaration,SkeletonControllerZombie.AttackTarget,declared at SkeletonControllerZombie.uc:38,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00836,state_declaration,EasterBunnyController.GroundAttack,declared at EasterBunnyController.uc:2333,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00837,state_declaration,SkeletonKamikazeController.FinalWords,declared at SkeletonKamikazeController.uc:153,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00838,state_declaration,LeprechaunController.DeathCurl,declared at LeprechaunController.uc:559,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00839,state_declaration,LeprechaunController.JumpIntoPotOfGold,declared at LeprechaunController.uc:498,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00840,state_declaration,LeprechaunController.Idle,declared at LeprechaunController.uc:363,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00841,state_declaration,GaryGhostController.Idle,declared at GaryGhostController.uc:168,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00842,state_declaration,EasterBunnyController.FinisherJump,declared at EasterBunnyController.uc:2989,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00843,state_declaration,EasterBunnyController.DiveKickWallHit,declared at EasterBunnyController.uc:2596,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00844,state_declaration,EasterBunnyController.FinisherUppercut,declared at EasterBunnyController.uc:2951,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00845,state_declaration,SkeletonMeleeController.AttackEnemy,declared at SkeletonMeleeController.uc:364,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00846,state_declaration,EasterBunnyController.FinisherFallDown,declared at EasterBunnyController.uc:3063,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00847,state_declaration,EasterBunnyController.FinisherAttacks,declared at EasterBunnyController.uc:3030,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00848,state_declaration,EasterBunnyController.DiveKick,declared at EasterBunnyController.uc:2558,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00849,state_declaration,EasterBunnyController.DashAttack,declared at EasterBunnyController.uc:2415,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00850,state_declaration,EasterBunnyController.MoveTowardEntranceNode,declared at EasterBunnyController.uc:2133,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00851,state_declaration,EasterBunnyController.EntranceSpeech,declared at EasterBunnyController.uc:2167,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00852,state_declaration,EasterBunnyController.Idle,declared at EasterBunnyController.uc:2186,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00853,state_declaration,EasterBunnyController.MoveTowardPlayer,declared at EasterBunnyController.uc:2209,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00854,state_declaration,EasterBunnyController.SmokeBombMove,declared at EasterBunnyController.uc:2244,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00855,state_declaration,EasterBunnyController.CloneSummonMove,declared at EasterBunnyController.uc:2277,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00856,state_declaration,EasterBunnyController.GrappleAttackRun,declared at EasterBunnyController.uc:2714,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00857,state_declaration,EasterBunnyController.FinisherAttackPrep,declared at EasterBunnyController.uc:2885,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00858,state_declaration,EasterBunnyController.FinisherRun,declared at EasterBunnyController.uc:2908,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00859,state_declaration,EasterBunnyController.FinisherFall,declared at EasterBunnyController.uc:3053,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00860,state_declaration,EasterBunnyController.FinisherGetUp,declared at EasterBunnyController.uc:3098,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00861,state_declaration,EasterBunnyController.HumiliationPrep,declared at EasterBunnyController.uc:3119,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00862,state_declaration,EasterBunnyController.MoveTowardPlayersHead,declared at EasterBunnyController.uc:3140,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00863,state_declaration,EasterBunnyController.HumiliatePostalDude,declared at EasterBunnyController.uc:3171,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00864,state_declaration,EasterBunnyController.HumiliationDance,declared at EasterBunnyController.uc:3187,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00865,state_declaration,GaryGhostController.Wander,declared at GaryGhostController.uc:206,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00866,state_declaration,LeprechaunController.Wander,declared at LeprechaunController.uc:400,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00867,state_declaration,LeprechaunController.Scream,declared at LeprechaunController.uc:436,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00868,state_declaration,LeprechaunController.RunToPotOfGold,declared at LeprechaunController.uc:457,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00869,state_declaration,LeprechaunController.FallDown,declared at LeprechaunController.uc:534,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00870,state_declaration,SkeletonController.RiseFromGrave,declared at SkeletonController.uc:153,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00871,state_declaration,SkeletonController.Idle,declared at SkeletonController.uc:171,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00872,state_declaration,SkeletonController.MoveToDestination,declared at SkeletonController.uc:200,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00873,state_declaration,SkeletonKamikazeController.MoveToEnemy,declared at SkeletonKamikazeController.uc:95,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00874,state_declaration,SkeletonMeleeController.MoveToEnemy,declared at SkeletonMeleeController.uc:306,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00875,state_declaration,SkeletonSwordShieldController.MoveToEnemyShield,declared at SkeletonSwordShieldController.uc:39,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00876,state_declaration,P2Player.PlayerRadarTargetting,declared at P2Player.uc:5400 extends PlayerWalking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00877,state_declaration,P2MoCapPawn.Dying,declared at P2MoCapPawn.uc:4087,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00878,state_declaration,PersonController.RecognizeAttacker,declared at PersonController.uc:12418,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00879,state_declaration,LambController.LegMotionToTarget,declared at LambController.uc:2629,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00880,state_declaration,PersonController.LookingForAttacker,declared at PersonController.uc:13019,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00881,state_declaration,PersonController.RunToTarget,declared at PersonController.uc:9981 extends LegMotionToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00882,state_declaration,PersonController.LegMotionToTarget,declared at PersonController.uc:9687,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00883,state_declaration,P2Player.PlayerSuicideByGrenade,declared at P2Player.uc:5684,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00884,state_declaration,P2Player.PlayerWalking,declared at P2Player.uc:4838,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00885,state_declaration,PersonController.WalkToTarget,declared at PersonController.uc:10859 extends LegMotionToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00886,state_declaration,PersonController.RatOutTarget,declared at PersonController.uc:12143,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00887,state_declaration,PersonController.WatchThreateningPawn,declared at PersonController.uc:7169 extends WatchForViolence,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00888,state_declaration,P2Player.PlayerFlying,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00889,state_declaration,PersonController.TalkingWithSomeoneMaster,declared at PersonController.uc:5235,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00890,state_declaration,PersonController.IdleConversation,declared at PersonController.uc:5341 extends TalkingWithSomeoneMaster,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00891,state_declaration,PersonController.FleeFromDanger,declared at PersonController.uc:7963,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00892,state_declaration,PersonController.ShyToSafeDistance,declared at PersonController.uc:8259 extends FleeFromDanger,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00893,state_declaration,PersonController.RunToAttacker,declared at PersonController.uc:10580 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00894,state_declaration,PersonController.WalkToTargetShy,declared at PersonController.uc:11241 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00895,state_declaration,PersonController.WalkInQ,declared at PersonController.uc:11076 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00896,state_declaration,PersonController.ShootAtAttacker,declared at PersonController.uc:13186,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00897,state_declaration,P2Player.WaitScreen,declared at P2Player.uc:4719,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00898,state_declaration,PersonController.WatchAttackerHighUp,declared at PersonController.uc:14114 extends ShootAtAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00899,state_declaration,P2Player.PlayerWatchRocket,declared at P2Player.uc:5146 extends PlayerWalking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00900,state_declaration,P2Pawn.Dying,declared at P2Pawn.uc:3309,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00901,state_declaration,PersonController.WaitInQ,declared at PersonController.uc:5012,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00902,state_declaration,PersonController.ShootAtAttackerDistance,declared at PersonController.uc:14015 extends ShootAtAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00903,state_declaration,AnimalPawn.Dying,declared at AnimalPawn.uc:904,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00904,state_declaration,PersonController.ImOnFire,declared at PersonController.uc:11987,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00905,state_declaration,PersonController.WalkToTargetFindAttacker,declared at PersonController.uc:11349 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00906,state_declaration,PersonController.OnePassMove,declared at PersonController.uc:9586,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00907,state_declaration,PersonController.CheckToDonate,declared at PersonController.uc:8977,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00908,state_declaration,PersonController.InvestigateDesiredThing,declared at PersonController.uc:8691,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00909,state_declaration,PersonController.WatchForViolence,declared at PersonController.uc:6945,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00910,state_declaration,PersonController.WatchGuyOnFire,declared at PersonController.uc:7654 extends WatchForViolence,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00911,state_declaration,PersonController.WatchPlayer,declared at PersonController.uc:7543 extends WatchForViolence,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00912,state_declaration,PersonController.MorbidAttention,declared at PersonController.uc:6381,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00913,state_declaration,PersonController.EnterQPoint,declared at PersonController.uc:4938,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00914,state_declaration,PersonController.PerformIdle,declared at PersonController.uc:4776,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00915,state_declaration,PersonController.StandWithGun,declared at PersonController.uc:4605,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00916,state_declaration,PersonController.StandAround,declared at PersonController.uc:4479,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00917,state_declaration,PersonController.Thinking,declared at PersonController.uc:4397,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00918,state_declaration,PersonController.BeingShocked,declared at PersonController.uc:5947,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00919,state_declaration,PersonController.RestAfterBigHurt,declared at PersonController.uc:6050 extends BeingShocked,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00920,state_declaration,PersonController.SmokeHere,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00921,state_declaration,PersonController.PlayArcadeGame,declared at PersonController.uc:6660,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00922,state_declaration,PersonController.WatchFireFromSafeRange,declared at PersonController.uc:7745,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00923,state_declaration,PersonController.DealWithPhoto,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00924,state_declaration,PersonController.DealWithDonation,declared at PersonController.uc:9210 extends CheckToDonate,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00925,state_declaration,PersonController.RunOnFire,declared at PersonController.uc:10504 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00926,state_declaration,PersonController.WaitToAttack,declared at PersonController.uc:12868,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00927,state_declaration,P2Player.PlayerPrepSave,declared at P2Player.uc:4929 extends PlayerWalking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00928,state_declaration,PersonController.LookAroundForTrouble,declared at PersonController.uc:12362,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00929,state_declaration,PersonController.PatOutFire,declared at PersonController.uc:12061 extends ImOnFire,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00930,state_declaration,PersonController.WalkToInterest,declared at PersonController.uc:10998 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00931,state_declaration,PersonController.RunFromAnthrax,declared at PersonController.uc:10546 extends RunOnFire,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00932,state_declaration,PersonController.RunToFireSafeRange,declared at PersonController.uc:10401 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00933,state_declaration,PersonController.RunToTargetFromAttacker,declared at PersonController.uc:10320 extends RunToTargetFromDanger,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00934,state_declaration,PersonController.RunToTargetFromDanger,declared at PersonController.uc:10243 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00935,state_declaration,PersonController.RunToInterest,declared at PersonController.uc:10180 extends LegMotionToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00936,state_declaration,PersonController.PrepDeathCrawl,declared at PersonController.uc:9330,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00937,state_declaration,PersonController.FleeFromAttacker,declared at PersonController.uc:8177 extends FleeFromDanger,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00938,state_declaration,PersonController.FleeForever,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00939,state_declaration,PersonController.RestAfterFlashbangHit,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00940,state_declaration,PersonController.ScreamingStill,declared at PersonController.uc:7887,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00941,state_declaration,PersonController.BlockMelee,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00942,state_declaration,PersonController.KickAttacker,declared at PersonController.uc:14241 extends ShootAtAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00943,state_declaration,PersonController.AssessAttacker,declared at PersonController.uc:12706,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00944,state_declaration,PersonController.AccostFocus,declared at PersonController.uc:11904,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00945,state_declaration,PersonController.CowerInABall,declared at PersonController.uc:11747,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00946,state_declaration,PersonController.CowerInABallShocked,declared at PersonController.uc:11846 extends CowerInABall,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00947,state_declaration,PersonController.KnockedOutState,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00948,state_declaration,PersonController.DeathCrawlFromAttacker,declared at PersonController.uc:11532 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00949,state_declaration,PersonController.RunFromPisser,declared at PersonController.uc:10786 extends RunToTargetFromDanger,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00950,state_declaration,PersonController.RestFromAttacker,declared at PersonController.uc:6182,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00951,state_declaration,PersonController.RestFromFlashbang,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00952,state_declaration,PersonController.PrepKnockOut,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00953,state_declaration,PersonController.GetAngryWithInterest,declared at PersonController.uc:8529,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00954,state_declaration,PersonController.WipeFace,declared at PersonController.uc:8484,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00955,state_declaration,PersonController.WatchFriend,declared at PersonController.uc:7483 extends WatchThreateningPawn,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00956,state_declaration,PersonController.WatchParade,declared at PersonController.uc:6870,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00957,state_declaration,PersonController.LoopCustomAnim,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00958,state_declaration,PersonController.PlayGuitar,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00959,state_declaration,PersonController.DanceHere,declared at PersonController.uc:6559,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00960,state_declaration,PersonController.KickHeadBack,declared at PersonController.uc:6314,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00961,state_declaration,PersonController.DoKicking,declared at PersonController.uc:6255,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00962,state_declaration,PersonController.FallAfterShocked,declared at PersonController.uc:6135 extends BeingShocked,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00963,state_declaration,PersonController.RestAfterFlashbangHit_Out,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00964,state_declaration,PersonController.RestAfterFlashbangHit_Loop,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00965,state_declaration,PersonController.PoisonedByAnthrax,declared at PersonController.uc:5867 extends DoPukingBloody,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00966,state_declaration,PersonController.DoPuking,declared at PersonController.uc:5718,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00967,state_declaration,PersonController.PerformIdleWithTalk,declared at PersonController.uc:4877 extends PerformIdle,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00968,state_declaration,LambController.OnePassMove,declared at LambController.uc:2535,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00969,state_declaration,LambController.Destroying,declared at LambController.uc:2446,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00970,state_declaration,LambController.Thinking,declared at LambController.uc:2425,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00971,state_declaration,LambController.StasisState,declared at LambController.uc:2353,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00972,state_declaration,LambController.InitFall,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00973,state_declaration,P2Player.Dead,declared at P2Player.uc:5915,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00974,state_declaration,P2Player.PlayerGettingMugged,declared at P2Player.uc:5066 extends PlayerWalking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00975,state_declaration,P2Player.WaitMapScreen,declared at P2Player.uc:4784 extends WaitScreen,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00976,state_declaration,PersonController.ConfusedByDanger,declared at PersonController.uc:12264,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00977,state_declaration,PersonController.GetUpFromKnockOut,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00978,state_declaration,PersonController.RunToTargetIgnoreAll,declared at PersonController.uc:10451 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00979,state_declaration,PersonController.WaitAroundDoor,declared at PersonController.uc:9516,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00980,state_declaration,PersonController.WaitOnOtherGuy,declared at PersonController.uc:9462 extends LegMotionToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00981,state_declaration,PersonController.KeyboardType,declared at PersonController.uc:6753 extends PlayArcadeGame,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00982,state_declaration,AnimalController.LegMotionToTarget,declared at AnimalController.uc:377,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00983,state_declaration,P2Player.PlayerSuicidingByGrenade,declared at P2Player.uc:5845 extends PlayerSuicideByGrenade,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00984,state_declaration,P2Player.Spectating,declared at P2Player.uc:6039,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00985,state_declaration,P2Player.PlayerClimbing,declared at P2Player.uc:5371,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00986,state_declaration,P2Player.PlayerSniping,declared at P2Player.uc:5328 extends PlayerWalking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00987,state_declaration,LambController.Protesting,declared at LambController.uc:2466,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00988,state_declaration,LambController.ReactToAttack,declared at LambController.uc:2515,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00989,state_declaration,AnimalController.InitFall,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00990,state_declaration,AnimalController.Thinking,declared at AnimalController.uc:338,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00991,state_declaration,AnimalController.RunToTarget,declared at AnimalController.uc:408 extends LegMotionToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00992,state_declaration,AnimalController.WalkToTarget,declared at AnimalController.uc:454 extends LegMotionToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00993,state_declaration,P2Player.PlayerDemoMapFirst,declared at P2Player.uc:5033 extends PlayerWalking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00994,state_declaration,P2Player.PlayerDiffPatch,declared at P2Player.uc:4989 extends PlayerPrepSave,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00995,state_declaration,PersonController.InitFall,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-00996,state_declaration,PersonController.Destroying,declared at PersonController.uc:4444,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00997,state_declaration,PersonController.HoldingPosition,declared at PersonController.uc:4567 extends StandAround,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00998,state_declaration,P2Player.WaitClothesScreen,declared at P2Player.uc:4821 extends WaitScreen,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-00999,state_declaration,PersonController.ReactToAttack,declared at PersonController.uc:4693,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01000,state_declaration,PersonController.CheckInterestForCommand,declared at PersonController.uc:4748,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01001,state_declaration,PersonController.PerformIdleQ,declared at PersonController.uc:4855 extends PerformIdle,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01002,state_declaration,PersonController.SneezeInQ,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01003,state_declaration,P2Player.WaitVoteScreen,declared at P2Player.uc:4759 extends WaitScreen,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01004,state_declaration,P2MoCapPawn.LoadedDying,declared at P2MoCapPawn.uc:4306 extends Dying,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01005,state_declaration,PersonController.WaitInQStatic,declared at PersonController.uc:5180 extends WaitInQ,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01006,state_declaration,PersonController.TalkingWithSomeoneSlave,declared at PersonController.uc:5329 extends TalkingWithSomeoneMaster,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01007,state_declaration,PersonController.GoToMyHome,declared at PersonController.uc:5496,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01008,state_declaration,PersonController.GreetPasserby,declared at PersonController.uc:5565,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01009,state_declaration,PersonController.ThrownThroughAir,declared at PersonController.uc:5679,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01010,state_declaration,PersonController.DoPukingBloody,declared at PersonController.uc:5827 extends DoPuking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01011,state_declaration,PersonController.DoPukingInterestPoint,declared at PersonController.uc:5917 extends DoPuking,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01012,state_declaration,PersonController.RestAfterBatonHit,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01013,state_declaration,PersonController.RestAfterNutShot,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01014,state_declaration,PersonController.ClapAtSomething,declared at PersonController.uc:6506 extends MorbidAttention,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01015,state_declaration,PersonController.StareAtSomething,declared at PersonController.uc:6528 extends MorbidAttention,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01016,state_declaration,PersonController.DanceHereInterestPoint,declared at PersonController.uc:6628 extends DanceHere,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01017,state_declaration,PersonController.PlayGuitarInterest,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01018,state_declaration,PersonController.TakeALeak,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01019,state_declaration,PersonController.PlayCustomInterest,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01020,state_declaration,PersonController.PlayArcadeGameInterestPoint,declared at PersonController.uc:6805 extends PlayArcadeGame,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01021,state_declaration,PersonController.KeyboardTypeInterestPoint,declared at PersonController.uc:6838 extends KeyboardType,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01022,state_declaration,PersonController.WatchACop,declared at PersonController.uc:7100 extends WatchForViolence,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01023,state_declaration,PersonController.AttackedByChompy,declared at PersonController.uc:7854,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01024,state_declaration,PersonController.FleeFromPisser,declared at PersonController.uc:8449 extends FleeFromAttacker,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01025,state_declaration,PersonController.InvestigateWetness,declared at PersonController.uc:8630,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01026,state_declaration,PersonController.ReactToGasoline,declared at PersonController.uc:8646,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01027,state_declaration,PersonController.InvestigateDeadThing,declared at PersonController.uc:8661,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01028,state_declaration,PersonController.InvestigateDesiredThingRun,declared at PersonController.uc:8938 extends InvestigateDesiredThing,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01029,state_declaration,PersonController.RespondWhatsWrong,declared at PersonController.uc:9309,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01030,state_declaration,PersonController.HeadBack,declared at PersonController.uc:9656 extends OnePassMove,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01031,state_declaration,PersonController.RunToTargetShy,declared at PersonController.uc:10364 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01032,state_declaration,PersonController.RunToTargetUrgent,declared at PersonController.uc:10437 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01033,state_declaration,PersonController.RunningBlind,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01034,state_declaration,PersonController.RunPatrolToTarget,declared at PersonController.uc:10817 extends RunToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01035,state_declaration,PersonController.WalkToWork,declared at PersonController.uc:10965 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01036,state_declaration,PersonController.WalkToDesiredThing,declared at PersonController.uc:10983 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01037,state_declaration,PersonController.WalkToCustomerStand,declared at PersonController.uc:11203 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01038,state_declaration,PersonController.WalkToCounter,declared at PersonController.uc:11218 extends WalkToCustomerStand,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01039,state_declaration,PersonController.WalkToDeadThing,declared at PersonController.uc:11326 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01040,state_declaration,PersonController.WalkToFireSafeRange,declared at PersonController.uc:11460 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01041,state_declaration,PersonController.PatrolToTarget,declared at PersonController.uc:11482 extends WalkToTarget,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01042,state_declaration,PersonController.HarassAttacker,declared at PersonController.uc:11953,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01043,state_declaration,PersonController.ImBlind,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01044,state_declaration,PersonController.IntruderInHome,declared at PersonController.uc:12340,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01045,state_declaration,PersonController.LineUpShot,declared at PersonController.uc:12793,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01046,state_declaration,PersonController.AttackedWhileAttacking,declared at PersonController.uc:12828,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01047,state_declaration,PersonController.WalkToTargetNoInterest,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01048,state_declaration,PersonController.AwfulKaraoke,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01049,state_declaration,PersonController.LaughKaraoke,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01050,state_declaration,PersonController.InsultKaraoke,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01051,state_declaration,PersonController.PanicKaraoke,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01052,state_declaration,PersonController.PanicKaraokeScream,state present in v5100 DB but absent from v1407 reference source,CORROBORATED,DB states vs ref source diff
+E2E-01053,state_declaration,P2Pawn.Suiciding,declared at P2Pawn.uc:3297,CONFIRMED,ref/v1407-stp (or kizoky) source
+E2E-01054,cross_version,Engine.Controller,77/99 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01055,cross_version,Engine.AIController,19/20 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01056,cross_version,Engine.Pawn,121/122 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01057,cross_version,Engine.PlayerController,167/187 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01058,cross_version,FPSGame.ScriptedController,30/33 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01059,cross_version,FPSGame.FPSController,26/31 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01060,cross_version,FPSGame.FPSPawn,62/66 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01061,cross_version,FPSGame.FPSPlayer,3/16 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01062,cross_version,Postal2Game.LambController,126/137 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01063,cross_version,Postal2Game.PersonController,238/271 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01064,cross_version,Postal2Game.AnimalController,21/22 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01065,cross_version,Postal2Game.P2Pawn,118/123 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01066,cross_version,Postal2Game.P2MoCapPawn,185/244 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01067,cross_version,Postal2Game.AnimalPawn,72/73 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01068,cross_version,Postal2Game.P2Player,238/311 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01069,cross_version,AIPack.BystanderController,52/115 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01070,cross_version,AIPack.PoliceController,102/133 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01071,cross_version,AIPack.RedneckController,1/1 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01072,cross_version,AIPack.RobberController,7/11 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01073,cross_version,AIPack.VinceController,5/6 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01074,cross_version,AIPack.PriestController,2/3 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls
+E2E-01075,cross_version,AIPack.RWSController,6/7 v5100 functions found in v1407-stp,CORROBORATED,DB functions vs ref source function decls

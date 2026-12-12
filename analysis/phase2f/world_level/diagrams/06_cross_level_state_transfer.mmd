@@ -1,0 +1,20 @@
+graph LR
+  GS["GameState<br/>travels as an inventory item"]
+  PW["P2Player.PreTravel"]
+  PawnTravelInv["PawnTravelInv<br/>var travel FPSGameState.PersistentPawnInfo info;"]
+  GS --> PawnTravelInv
+  PawnTravelInv --> PRE["PreLevelChange fills it"]
+  PawnTravelInv --> POST["PostLevelChange restores from it"]
+  DoorTravelInv["DoorTravelInv<br/>var travel array&lt;GameState.PersistentDoorInfo&gt; info;"]
+  GS --> DoorTravelInv
+  DoorTravelInv --> PRE["PreLevelChange fills it"]
+  DoorTravelInv --> POST["PostLevelChange restores from it"]
+  TriggerTravelInv["TriggerTravelInv<br/>var travel array&lt;GameState.PersistentTriggerInfo&gt; info;"]
+  GS --> TriggerTravelInv
+  TriggerTravelInv --> PRE["PreLevelChange fills it"]
+  TriggerTravelInv --> POST["PostLevelChange restores from it"]
+  WindowTravelInv["WindowTravelInv<br/>var travel array&lt;GameState.PersistentWindowInfo&gt; info;"]
+  GS --> WindowTravelInv
+  WindowTravelInv --> PRE["PreLevelChange fills it"]
+  WindowTravelInv --> POST["PostLevelChange restores from it"]
+  PW --> GS

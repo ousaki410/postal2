@@ -1,0 +1,2 @@
+class_id,class_name,property_name,db_class_parent,primary_attribution,evidence_notes
+2690,UBrowserServerGrid,JoinPassword,UBrowserGrid,UNRESOLVED_INHERITANCE_HYPOTHESIS,struct member declaration in source; no STP reference source is available; struct member cannot be confirmed as a class-level var

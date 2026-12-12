@@ -1,0 +1,5 @@
+%% NPC lifecycle evidence overview.
+%% State-transition edges are literal PersonController GotoStateSave calls.
+graph LR
+    DecompiledBodies["PersonController decompiled bodies"] -->|"literal GotoStateSave calls"| StateTargets["Declared state targets"]
+    SourceScope["Source scope: PersonController; not full NPC lifecycle"] -.-> DecompiledBodies

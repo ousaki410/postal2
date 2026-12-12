@@ -1,0 +1,16 @@
+graph LR
+  G["ErrandGoal*"] --> I["Inventory"]
+  G0["ErrandGoalGetInvClass"] --> G
+  G1["ErrandGoalGiveInventory"] --> G
+  G2["ErrandGoalGiveInventory"] --> G
+  G3["ErrandGoalUseUpInventory"] --> G
+  G4["ErrandGoalUseUpInventory"] --> G
+  G5["ErrandGoalUseUpInventory"] --> G
+  G6["ErrandGoalGetPickup"] --> G
+  G7["ErrandGoalGetPickup"] --> G
+  G8["ErrandGoalDropOffPickup"] --> G
+  G9["ErrandGoalDropOffPickup"] --> G
+  G10["ErrandGoalGetInvClassFromPerson"] --> G
+  G11["ErrandGoalGetAmmoMax"] --> G
+  G12["ErrandGoalGetAmmoMax"] --> G
+  %% 13 goal functions across 7 goal classes

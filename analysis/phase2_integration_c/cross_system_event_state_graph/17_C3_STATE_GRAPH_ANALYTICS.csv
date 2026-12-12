@@ -1,0 +1,7 @@
+metric,value,source,certainty
+total_properties_phase2d,22120,03_global_property_reconciliation.csv,CONFIRMED
+db_only_properties,9506,03_global_property_reconciliation.csv,CONFIRMED
+npc_ai_functions,8628,02_npc_ai_function_inventory.csv,CONFIRMED
+ai_state_machine_edges,859,03_ai_state_machine.csv,CONFIRMED
+pickup_lifecycle_rows,4740,23_derived_counts.csv,CONFIRMED
+consumption_classification_rows,405,23_derived_counts.csv,CONFIRMED

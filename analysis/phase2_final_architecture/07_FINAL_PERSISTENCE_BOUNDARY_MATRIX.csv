@@ -1,0 +1,8 @@
+boundary_id,boundary_type,object_or_state_node_id,source_action,observed_source_operation,state_result,evidence_trace_ids,certainty,locator_status,limitation
+PB-0001,SAVE,FUN-TELEPAD-SAVENEARBYPAWNS,DIRECT_CALL,Telepad.Touch calls SaveNearbyPawns.,PARTIAL,TR-2F-T003,CONFIRMED,LOCATOR_RESOLVED,
+PB-0002,DEATH,,,No confirmed evidence for this boundary,UNKNOWN,,UNKNOWN,NOT_VERIFIABLE,No evidence supports cross-boundary state retention
+PB-0003,PAWN_DESTRUCTION,,,No confirmed evidence for this boundary,UNKNOWN,,UNKNOWN,NOT_VERIFIABLE,No evidence supports cross-boundary state retention
+PB-0004,RESPAWN,,,No confirmed evidence for this boundary,UNKNOWN,,UNKNOWN,NOT_VERIFIABLE,No evidence supports cross-boundary state retention
+PB-0005,LOAD,,,No confirmed evidence for this boundary,UNKNOWN,,UNKNOWN,NOT_VERIFIABLE,No evidence supports cross-boundary state retention
+PB-0006,DAY_TRANSITION,,,No confirmed evidence for this boundary,UNKNOWN,,UNKNOWN,NOT_VERIFIABLE,No evidence supports cross-boundary state retention
+PB-0007,LEVEL_TRAVEL,,,No confirmed evidence for this boundary,UNKNOWN,,UNKNOWN,NOT_VERIFIABLE,No evidence supports cross-boundary state retention

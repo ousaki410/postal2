@@ -1,0 +1,112 @@
+{
+  "phase2d_01_identity": {
+    "path": "analysis/phase2d/property_recovery/global_closure/01_identity_universe_ledger.csv",
+    "sha256": "829a1065f20ad4f95b9d0ed352c40c101227ad6efa763e843e620a40d3a55a12",
+    "size": 390471
+  },
+  "phase2d_03_prop": {
+    "path": "analysis/phase2d/property_recovery/global_closure/03_global_property_reconciliation.csv",
+    "sha256": "e9eeae06920a482b586207b171d378e7e53bf84068b9f94edb6d254226b9d34a",
+    "size": 336159
+  },
+  "phase2d_06_unresolved": {
+    "path": "analysis/phase2d/property_recovery/global_closure/06_unresolved_evidence_register.csv",
+    "sha256": "aef64087b4a192f0e6bfae03c46dfb49346d47fd6ebc46d143fdadb198abbef0",
+    "size": 533032
+  },
+  "phase2d_08_val": {
+    "path": "analysis/phase2d/property_recovery/global_closure/08_global_validation_checks.csv",
+    "sha256": "d95dd54f518b23be63ca3a60306c2a1fe698d7a5f7ed00ce44f569d8ecef249c",
+    "size": 3547
+  },
+  "phase2e_01_class": {
+    "path": "analysis/phase2e/npc_ai/01_npc_ai_class_inventory.csv",
+    "sha256": "25acfdd59f40984ec438655b8224483f702ff06e309f2eabd4760b5dbe8c0189",
+    "size": 83644
+  },
+  "phase2e_02_func": {
+    "path": "analysis/phase2e/npc_ai/02_npc_ai_function_inventory.csv",
+    "sha256": "dace7486a46a9f3d9abdeb504a88ed605c3d4031f4e3de618df90e14ffee7b91",
+    "size": 1201435
+  },
+  "phase2e_14_unresolved": {
+    "path": "analysis/phase2e/npc_ai/14_unresolved_items.csv",
+    "sha256": "75a4ef3a816c38f65d2f5d1c51b4415342c4bed2bc752f155c1ac8b85c199d2a",
+    "size": 26174
+  },
+  "phase2f_02_maps": {
+    "path": "analysis/phase2f/world_level/02_map_level_catalog.csv",
+    "sha256": "ebc2214c537a0ffcc13c64bd6361adee73197330523a7800c219a269947e7991",
+    "size": 6689
+  },
+  "phase2f_10_url": {
+    "path": "analysis/phase2f/world_level/10_url_construction_evidence.csv",
+    "sha256": "270e545eb7d64282d97432b3e7416cde5981b22859227015da54ff3c47b74e81",
+    "size": 9284
+  },
+  "phase2f_13_travel": {
+    "path": "analysis/phase2f/world_level/13_travel_call_edges.csv",
+    "sha256": "41604b2521acf567ecf989fe429dfe4e3b6addd5d4ff4f19f7d17f600cb4a5da",
+    "size": 11438
+  },
+  "phase2f_16_conf": {
+    "path": "analysis/phase2f/world_level/16_confidence_ledger.csv",
+    "sha256": "c8d8f258698b90a90d77d1a4fc94c5a780b6a20490ad00191d8004b8a125dc74",
+    "size": 3631
+  },
+  "phase2g_23_derived": {
+    "path": "analysis/phase2g/inventory_economy/23_derived_counts.csv",
+    "sha256": "0e56750b75ee458c97267eb95375dedf1129e5fc7b5d34a0695af136a6b3847a",
+    "size": 8164
+  },
+  "phase2g_19_unresolved": {
+    "path": "analysis/phase2g/inventory_economy/19_unresolved_questions.csv",
+    "sha256": "b513e97509fe1b824a945a6ed660f358b9256c1df3f6f1de8b61c4173a683fd9",
+    "size": 1435
+  },
+  "intA_trace": {
+    "path": "analysis/phase2_integration_a/conformance_remediation/REMEDIATION_EVIDENCE_TRACEABILITY.csv",
+    "sha256": "140746b68c514dee9b4c23d9dd6fa5df42d09927318241481dce692a2c9e3bda",
+    "size": 53544
+  },
+  "intA_freeze_manifest": {
+    "path": "analysis/phase2_integration_a/freeze/INTEGRATION_A_FREEZE_SHA256_MANIFEST.sha256",
+    "sha256": "7efc0dfc0a7e0f749f03200e5c73b60a2604c0337e543a2b9ea7d44118e4e8d4",
+    "size": 4488
+  },
+  "intB_trace": {
+    "path": "analysis/phase2_integration_b/player_state_persistence/REMEDIATION_EVIDENCE_TRACEABILITY.csv",
+    "sha256": "df123fb3c953211e61ece1bbbe6c219af7ed3e46615456197345ba430f7efe38",
+    "size": 19853
+  },
+  "intB_val": {
+    "path": "analysis/phase2_integration_b/player_state_persistence/INTEGRATION_B_VALIDATION_CHECKS.csv",
+    "sha256": "448aeeff774ccb428f4b60999e9ec717c8a99d41882f9aed0dd055278c4b1516",
+    "size": 3265
+  },
+  "intB_freeze_manifest": {
+    "path": "analysis/phase2_integration_b/freeze/INTEGRATION_B_FREEZE_SHA256_MANIFEST.sha256",
+    "sha256": "f261534466c9ad77950184023c9004c9bf58d53be91c38bb3c60dbb334a10239",
+    "size": 3523
+  },
+  "intC_manifest": {
+    "path": "analysis/phase2_integration_c/cross_system_event_state_graph/INTEGRATION_C_FREEZE_SHA256_MANIFEST.sha256",
+    "sha256": "2cd74265920ea8158773d5d0f474f8019de36ad2a68652bca6b5dfeeee7ab8e8",
+    "size": 3608
+  },
+  "intC_report": {
+    "path": "analysis/phase2_integration_c/cross_system_event_state_graph/INTEGRATION_C_FREEZE_REPORT.md",
+    "sha256": "3c6e6cc396c02dbd0f9a5206a672885368b6de53a38909d74c36387dcefeada2",
+    "size": 12928
+  },
+  "db": {
+    "path": "database/postal2_reverse.sqlite3",
+    "sha256": "a2180db58a2725acff3f73e60c90df1f9506fd822764adc5be579985bda55bb3",
+    "size": 11329536
+  },
+  "elf": {
+    "path": "game/POSTAL 2/System/postal2-bin",
+    "sha256": "324c3916be1a7f315b830b9c88cac65ef7a326de7012d4b8586f58f17294bb29",
+    "size": 54057265
+  }
+}

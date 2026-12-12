@@ -1,0 +1,12 @@
+check,expected,observed,status
+manifest_65_sha256,15e9c87fbc9c5a1dd2a782a0f340480fe0eda54ddcd7273e0ac72f2c66a0f23d,15e9c87fbc9c5a1dd2a782a0f340480fe0eda54ddcd7273e0ac72f2c66a0f23d,RECORDED
+manifest_65_row_count,1083,1083,PASS
+manifest_65_unique_keys,1033,1083,FAIL
+manifest_65_duplicates,0,0,PASS
+b01_unique,50,50,PASS
+b02_unique,50,50,PASS
+b03_unique,50,50,PASS
+batch_intersections_total,0,0,PASS
+processed_union,150,150,PASS
+post_b03_remaining,983,983,PASS
+pending_keys_equal_remaining,TRUE,FALSE,FAIL

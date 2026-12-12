@@ -1,0 +1,18 @@
+%% FINAL_PERSISTENCE_BOUNDARY_GRAPH.mmd generated from remediated canonical graph (Round 2).
+%% Only CONFIRMED edges with STRONG trace support are displayed.
+%% Inferred/unresolved edges excluded. Rendering: NOT_VERIFIABLE.
+flowchart LR
+
+    FUN_GAMEINFO_SENDPLAYERTO["P2GameInfoSingle.SendPlayerTo"]
+    FUN_GAMEINFO_SETDAY["P2GameInfoSingle.SetDay"]
+    FUN_TELEPAD_SAVENEARBYPAWNS["Telepad.SaveNearbyPawns"]
+    FUN_TELEPAD_TOUCH["Telepad.Touch"]
+
+    FUN_TELEPAD_TOUCH -->|"DIRECT_CALL / CONFIRMED / CONFIRMED"| FUN_TELEPAD_SAVENEARBYPAWNS
+    FUN_GAMEINFO_SETDAY -->|"DIRECT_CALL / CONFIRMED / CONFIRMED"| FUN_GAMEINFO_SENDPLAYERTO
+
+    classDef confirmed fill:#d4edda,stroke:#28a745,color:#000;
+    classDef partial fill:#fff3cd,stroke:#ffc107,color:#000;
+    classDef unresolved fill:#f8d7da,stroke:#dc3545,color:#000,stroke-dasharray: 5 5;
+
+    class FUN_GAMEINFO_SENDPLAYERTO,FUN_GAMEINFO_SETDAY,FUN_TELEPAD_SAVENEARBYPAWNS,FUN_TELEPAD_TOUCH confirmed;

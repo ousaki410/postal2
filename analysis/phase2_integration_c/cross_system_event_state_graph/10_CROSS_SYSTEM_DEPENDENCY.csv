@@ -1,0 +1,216 @@
+trace_id,cis_origin,cis_origin_cemid,dependency_type,related_systems,certainty,notes
+TR-01-PR001,Integration A,C-I-A-CEM-01,UGameEngine::LoadMap,0x81f20a0,INFERRED,HIGH
+TR-01-PR002,Integration A,C-I-A-CEM-01,UGameEngine::LoadMap class selection,N/A,INFERRED,MEDIUM
+TR-01-PR003,Integration A,C-I-A-CEM-01,UGameEngine::LoadMap,0x81f20a0,INFERRED,HIGH
+TR-01-PR004,Integration A,C-I-A-CEM-01,AGameInfo::eventInitGame,0x81e0720,INFERRED,HIGH
+TR-01-PR005,Integration A,C-I-A-CEM-01,GameInfo.InitGame,0x81e0720,INFERRED,HIGH
+TR-01-PR006,Integration A,C-I-A-CEM-01,GameInfo.InitGame,N/A,INFERRED,HIGH
+TR-01-PR007,Integration A,C-I-A-CEM-01,GameInfo.AddMutator,N/A,INFERRED,HIGH
+TR-01-PR008,Integration A,C-I-A-CEM-01,GameInfo.InitGame,N/A,INFERRED,HIGH
+TR-01-PR009,Integration A,C-I-A-CEM-01,GameInfo.PreBeginPlay,0x8281090,INFERRED,HIGH
+TR-01-PR010,Integration A,C-I-A-CEM-01,GameInfo.PreBeginPlay / ULevel::SpawnActor,0x81f20a0,INFERRED,MEDIUM
+TR-01-PR011,Integration A,C-I-A-CEM-01,GameInfo.InitGame / Actor.PreBeginPlay,0x81f20a0,INFERRED,HIGH
+TR-01-PR012,Integration A,C-I-A-CEM-01,UGameEngine::LoadMap / GameInfo.Login,0x81e0720,INFERRED,MEDIUM
+TR-02-PC001,Integration A,C-I-A-CEM-01,ULevel::SpawnPlayActor,0x81f2c20,INFERRED,HIGH
+TR-02-PC002,Integration A,C-I-A-CEM-01,ULevel::SpawnPlayActor,0x81f2c20,INFERRED,HIGH
+TR-02-PC003,Integration A,C-I-A-CEM-01,ULevel::SpawnPlayActor,0x81f3e90,INFERRED,HIGH
+TR-02-PC004,Integration A,C-I-A-CEM-01,GameInfo.Login,0x81f3e90,INFERRED,HIGH
+TR-02-PC005,Integration A,C-I-A-CEM-01,GameInfo.Login,N/A,INFERRED,HIGH
+TR-02-PC006,Integration A,C-I-A-CEM-01,GameInfo.Login,N/A,INFERRED,HIGH
+TR-02-PC007,Integration A,C-I-A-CEM-01,GameInfo.Login / Actor.Spawn,0x8281090,INFERRED,HIGH
+TR-02-PC008,Integration A,C-I-A-CEM-01,ULevel::SpawnActor lifecycle dispatch,0x81f20a0,INFERRED,MEDIUM
+TR-02-PC009,Integration A,C-I-A-CEM-01,GameInfo.Login,N/A,INFERRED,HIGH
+TR-02-PC010,Integration A,C-I-A-CEM-01,GameInfo.Login,N/A,INFERRED,HIGH
+TR-02-PC011,Integration A,C-I-A-CEM-01,ULevel::SpawnPlayActor,0x819c2b0,INFERRED,HIGH
+TR-02-PC012,Integration A,C-I-A-CEM-01,ULevel::SpawnPlayActor,0x86372b0 (FName slot),INFERRED,HIGH
+TR-02-PC013,Integration A,C-I-A-CEM-01,GameInfo.PostLogin,0x86372b0 (FName slot),INFERRED,HIGH
+TR-02-PC014,Integration A,C-I-A-CEM-01,GameInfo.PostLogin,N/A,INFERRED,HIGH
+TR-02-PC015,Integration A,C-I-A-CEM-01,GameInfo.PostLogin,N/A,INFERRED,HIGH
+TR-03-LP001,Integration A,C-I-A-CEM-01,ULevel::NotifyReceivedText / AGameInfo::eventPreLogin,0x81f9430,INFERRED,HIGH
+TR-03-LP002,Integration A,C-I-A-CEM-01,GameInfo.PreLogin,0x81f9430,INFERRED,HIGH
+TR-03-LP003,Integration A,C-I-A-CEM-01,ULevel::SpawnPlayActor,0x81f2c20,INFERRED,HIGH
+TR-03-LP004,Integration A,C-I-A-CEM-01,ULevel::SpawnPlayActor,0x81e0380,INFERRED,HIGH
+TR-03-LP005,Integration A,C-I-A-CEM-01,AGameInfo::eventLogin,0x81f3e90,INFERRED,HIGH
+TR-03-LP006,Integration A,C-I-A-CEM-01,GameInfo.Login,N/A,INFERRED,HIGH
+TR-03-LP007,Integration A,C-I-A-CEM-01,GameInfo.Login,N/A,INFERRED,HIGH
+TR-03-LP008,Integration A,C-I-A-CEM-01,GameInfo.Login / Actor.Spawn,0x8281090,INFERRED,HIGH
+TR-03-LP009,Integration A,C-I-A-CEM-01,Controller.PostBeginPlay,0x8281090,INFERRED,HIGH
+TR-03-LP010,Integration A,C-I-A-CEM-01,Controller.InitPlayerReplicationInfo,N/A,INFERRED,HIGH
+TR-03-LP011,Integration A,C-I-A-CEM-01,GameInfo.Login,N/A,INFERRED,HIGH
+TR-03-LP012,Integration A,C-I-A-CEM-01,GameInfo.Login,N/A,INFERRED,HIGH
+TR-03-LP013,Integration A,C-I-A-CEM-01,ULevel::SpawnPlayActor,0x819c2b0,INFERRED,HIGH
+TR-03-LP014,Integration A,C-I-A-CEM-01,ULevel::SpawnPlayActor,0x86372b0 (FName slot),INFERRED,HIGH
+TR-03-LP015,Integration A,C-I-A-CEM-01,GameInfo.PostLogin,N/A,INFERRED,HIGH
+TR-03-LP016,Integration A,C-I-A-CEM-01,GameInfo.PostLogin,N/A,INFERRED,HIGH
+TR-03-LP017,Integration A,C-I-A-CEM-01,GameInfo.PostLogin,N/A,INFERRED,HIGH
+TR-03-LP018,Integration A,C-I-A-CEM-01,GameInfo.PostLogin,N/A,INFERRED,HIGH
+TR-04-GPA001,Integration A,C-I-A-CEM-01,GameInfo.PreBeginPlay,0x8281090,INFERRED,HIGH
+TR-04-GPA002,Integration A,C-I-A-CEM-01,GameInfo.PreBeginPlay,N/A,INFERRED,HIGH
+TR-04-GPA003,Integration A,C-I-A-CEM-01,GameInfo.Login,N/A,INFERRED,HIGH
+TR-04-GPA004,Integration A,C-I-A-CEM-01,Controller.PostBeginPlay,0x8281090,INFERRED,HIGH
+TR-04-GPA005,Integration A,C-I-A-CEM-01,Controller.PostBeginPlay,N/A,INFERRED,HIGH
+TR-04-GPA006,Integration A,C-I-A-CEM-01,Controller.InitPlayerReplicationInfo,N/A,INFERRED,HIGH
+TR-04-GPA007,Integration A,C-I-A-CEM-01,PlayerReplicationInfo.PostNetBeginPlay,N/A,INFERRED,HIGH
+TR-04-GPA008,Integration A,C-I-A-CEM-01,GameReplicationInfo.PostNetBeginPlay,N/A,INFERRED,HIGH
+TR-04-GPA009,Integration A,C-I-A-CEM-01,GameReplicationInfo.AddPRI,N/A,INFERRED,HIGH
+TR-04-GPA010,Integration A,C-I-A-CEM-01,PlayerReplicationInfo.Destroyed,N/A,INFERRED,HIGH
+TR-04-GPA011,Integration A,C-I-A-CEM-01,GameReplicationInfo.RemovePRI,N/A,INFERRED,HIGH
+TR-04-GPA012,Integration A,C-I-A-CEM-01,Controller.PostBeginPlay,N/A,INFERRED,MEDIUM
+TR-04-GPA013,Integration A,C-I-A-CEM-01,PlayerReplicationInfo property set,N/A,INFERRED,HIGH
+TR-04-GPA014,Integration A,C-I-A-CEM-01,GameReplicationInfo.AddPRI/RemovePRI,N/A,INFERRED,MEDIUM
+TR-04-GPA015,Integration A,C-I-A-CEM-01,PostNetBeginPlay registration paths,N/A,INFERRED,LOW
+TR-05-PC051,Integration A,C-I-A-CEM-01,Controller.PostBeginPlay,N/A,INFERRED,HIGH
+TR-05-PC052,Integration A,C-I-A-CEM-01,Controller.PostBeginPlay / Actor.Spawn,0x8281090,INFERRED,HIGH
+TR-05-PC053,Integration A,C-I-A-CEM-01,Controller.PostBeginPlay,N/A,INFERRED,HIGH
+TR-05-PC054,Integration A,C-I-A-CEM-01,Controller.InitPlayerReplicationInfo,N/A,INFERRED,HIGH
+TR-05-PC055,Integration A,C-I-A-CEM-01,ULevel::SpawnActor lifecycle,0x81f20a0,INFERRED,MEDIUM
+TR-05-PC056,Integration A,C-I-A-CEM-01,PRI BeginPlay,N/A,UNRESOLVED,NONE
+TR-05-PC057,Integration A,C-I-A-CEM-01,PRI PostBeginPlay,N/A,UNRESOLVED,NONE
+TR-05-PC058,Integration A,C-I-A-CEM-01,PlayerReplicationInfo.PostNetBeginPlay,N/A,INFERRED,HIGH
+TR-05-PC059,Integration A,C-I-A-CEM-01,GameReplicationInfo.PostNetBeginPlay,N/A,INFERRED,HIGH
+TR-05-PC060,Integration A,C-I-A-CEM-01,PlayerReplicationInfo.Destroyed,N/A,INFERRED,HIGH
+TR-05-PC061,Integration A,C-I-A-CEM-01,PlayerReplicationInfo property set,N/A,INFERRED,HIGH
+TR-05-PC062,Integration A,C-I-A-CEM-01,Controller.PostBeginPlay,N/A,INFERRED,MEDIUM
+TR-06-SX001,Integration A,C-I-A-CEM-01,GameInfo.PostLogin,N/A,INFERRED,HIGH
+TR-06-SX002,Integration A,C-I-A-CEM-01,GameInfo.StartMatch,N/A,INFERRED,HIGH
+TR-06-SX003,Integration A,C-I-A-CEM-01,GameInfo.StartMatch,N/A,INFERRED,HIGH
+TR-06-SX004,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-06-SX005,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-06-SX006,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-06-SX007,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-06-SX008,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-06-SX009,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer / Actor.Spawn,0x8281090,INFERRED,HIGH
+TR-06-SX010,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer / GameInfo.GetDefaultPlayerClass,0x8281090,INFERRED,HIGH
+TR-06-SX011,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-06-SX012,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-06-SX013,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-06-SX014,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-06-SX015,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-06-SX016,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-07-SX071,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,0x8281090,INFERRED,HIGH
+TR-07-SX072,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,0x8281090,INFERRED,HIGH
+TR-07-SX073,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-07-SX074,Integration A,C-I-A-CEM-01,Controller.Possess,N/A,INFERRED,HIGH
+TR-07-SX075,Integration A,C-I-A-CEM-01,Pawn.PossessedBy,N/A,INFERRED,HIGH
+TR-07-SX076,Integration A,C-I-A-CEM-01,Pawn.PossessedBy,N/A,INFERRED,HIGH
+TR-07-SX077,Integration A,C-I-A-CEM-01,Controller.Possess,N/A,INFERRED,HIGH
+TR-07-SX078,Integration A,C-I-A-CEM-01,Controller.Possess,N/A,INFERRED,HIGH
+TR-07-SX079,Integration A,C-I-A-CEM-01,Controller.Possess,N/A,INFERRED,HIGH
+TR-07-SX080,Integration A,C-I-A-CEM-01,Pawn.PossessedBy,N/A,INFERRED,HIGH
+TR-07-SX081,Integration A,C-I-A-CEM-01,Pawn.PossessedBy,N/A,INFERRED,NONE
+TR-07-SX082,Integration A,C-I-A-CEM-01,Pawn.PossessedBy,N/A,INFERRED,HIGH
+TR-07-SX083,Integration A,C-I-A-CEM-01,Controller.Possess / Pawn.PossessedBy,N/A,INFERRED,HIGH
+TR-07-SX084,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-07-SX085,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-08-IV001,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-08-IV002,Integration A,C-I-A-CEM-01,GameInfo.AddDefaultInventory,N/A,INFERRED,HIGH
+TR-08-IV003,Integration A,C-I-A-CEM-01,GameInfo.AddDefaultInventory,N/A,INFERRED,HIGH
+TR-08-IV004,Integration A,C-I-A-CEM-01,GameInfo.AddDefaultInventory / Actor.Spawn,0x8281090,INFERRED,HIGH
+TR-08-IV005,Integration A,C-I-A-CEM-01,GameInfo.AddDefaultInventory,N/A,INFERRED,HIGH
+TR-08-IV006,Integration A,C-I-A-CEM-01,GameInfo.AddDefaultInventory,N/A,INFERRED,HIGH
+TR-08-IV007,Integration A,C-I-A-CEM-01,GameInfo.AddDefaultInventory,N/A,INFERRED,HIGH
+TR-08-IV008,Integration A,C-I-A-CEM-01,GameInfo.AddDefaultInventory,N/A,INFERRED,HIGH
+TR-08-IV009,Integration A,C-I-A-CEM-01,GameInfo.SetPlayerDefaults,N/A,INFERRED,HIGH
+TR-08-IV010,Integration A,C-I-A-CEM-01,GameInfo.SetPlayerDefaults,N/A,INFERRED,HIGH
+TR-08-IV011,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-08-IV012,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-08-IV013,Integration A,C-I-A-CEM-01,Mutator.GetDefaultWeapon,N/A,INFERRED,HIGH
+TR-08-IV014,Integration A,C-I-A-CEM-01,Mutator.ModifyPlayer,N/A,INFERRED,HIGH
+TR-08-IV015,Integration A,C-I-A-CEM-01,GameInfo.AddDefaultInventory,N/A,INFERRED,HIGH
+TR-09-MI001,Integration A,C-I-A-CEM-01,GameInfo.Login / Mutator.ModifyLogin,N/A,INFERRED,HIGH
+TR-09-MI002,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer / Mutator.PlayerChangedClass,N/A,INFERRED,HIGH
+TR-09-MI003,Integration A,C-I-A-CEM-01,GameInfo.AddDefaultInventory / Mutator.GetDefaultWeapon,N/A,INFERRED,HIGH
+TR-09-MI004,Integration A,C-I-A-CEM-01,Actor.PreBeginPlay / Mutator.CheckRelevance,N/A,INFERRED,HIGH
+TR-09-MI005,Integration A,C-I-A-CEM-01,Mutator.IsRelevant / Mutator.CheckReplacement,N/A,INFERRED,HIGH
+TR-09-MI006,Integration A,C-I-A-CEM-01,GameInfo.SetPlayerDefaults / Mutator.ModifyPlayer,N/A,INFERRED,HIGH
+TR-09-MI007,Integration A,C-I-A-CEM-01,Mutator.PlayerChangedClass,N/A,INFERRED,HIGH
+TR-09-MI008,Integration A,C-I-A-CEM-01,Mutator.AddMutator,N/A,INFERRED,HIGH
+TR-09-MI009,Integration A,C-I-A-CEM-01,Mutator.Destroyed,N/A,INFERRED,HIGH
+TR-09-MI010,Integration A,C-I-A-CEM-01,GameInfo.InitGame / GameInfo.AddMutator,N/A,INFERRED,HIGH
+TR-09-MI011,Integration A,C-I-A-CEM-01,Actor.PreBeginPlay,N/A,INFERRED,HIGH
+TR-09-MI012,Integration A,C-I-A-CEM-01,Mutator.CheckRelevance / Mutator.AlwaysKeep,N/A,INFERRED,HIGH
+TR-09-MI013,Integration A,C-I-A-CEM-01,Mutator.CheckRelevance / Mutator.IsRelevant,N/A,INFERRED,HIGH
+TR-09-MI014,Integration A,C-I-A-CEM-01,Mutator.CheckReplacement,N/A,INFERRED,HIGH
+TR-09-MI015,Integration A,C-I-A-CEM-01,Mutator.ModifyPlayer,N/A,INFERRED,HIGH
+TR-10-SC001,Integration A,C-I-A-CEM-01,Lifecycle scenario branch set,N/A,INFERRED,MEDIUM
+TR-10-SC002,Integration A,C-I-A-CEM-01,Lifecycle scenario branch set,N/A,INFERRED,MEDIUM
+TR-10-SC003,Integration A,C-I-A-CEM-01,PostLogin.StartMatch branch,N/A,INFERRED,MEDIUM
+TR-10-SC004,Integration A,C-I-A-CEM-01,PostLogin.RestartPlayer branch,N/A,INFERRED,MEDIUM
+TR-10-SC005,Integration A,C-I-A-CEM-01,RestartPlayer.PlayerChangedClass branch,N/A,INFERRED,MEDIUM
+TR-10-SC006,Integration A,C-I-A-CEM-01,RestartPlayer Pawn spawn branch,N/A,INFERRED,MEDIUM
+TR-10-SC007,Integration A,C-I-A-CEM-01,AddDefaultInventory / SetPlayerDefaults,N/A,INFERRED,MEDIUM
+TR-11-UQ-01,Integration A,C-I-A-CEM-01,PlayerReplicationInfo property set,N/A,INFERRED,HIGH
+TR-11-UQ-02,Integration A,C-I-A-CEM-01,PlayerReplicationInfo.Destroyed,N/A,INFERRED,HIGH
+TR-11-UQ-03,Integration A,C-I-A-CEM-01,PreBeginPlay coverage,N/A,INFERRED,NONE
+TR-11-UQ-04,Integration A,C-I-A-CEM-01,SetPlayerDefaults / RestartPlayer,N/A,INFERRED,HIGH
+TR-11-UQ-05,Integration A,C-I-A-CEM-01,Level.NetMode initialization,0x81dae7f,INFERRED,NONE
+TR-11-UQ-06,Integration A,C-I-A-CEM-01,bGameRelevant default,N/A,INFERRED,NONE
+TR-11-UQ-07,Integration A,C-I-A-CEM-01,Actor.PreBeginPlay guard,N/A,INFERRED,NONE
+TR-11-UQ-08,Integration A,C-I-A-CEM-01,late-join coverage,N/A,UNRESOLVED,NONE
+TR-12-XS001,Integration A,C-I-A-CEM-01,GameInfo.PreBeginPlay,0x8281090,INFERRED,HIGH
+TR-12-XS002,Integration A,C-I-A-CEM-01,GameInfo.PreBeginPlay,N/A,INFERRED,HIGH
+TR-12-XS003,Integration A,C-I-A-CEM-01,GameInfo.Login,N/A,INFERRED,HIGH
+TR-12-XS004,Integration A,C-I-A-CEM-01,Controller.PostBeginPlay,0x8281090,INFERRED,HIGH
+TR-12-XS005,Integration A,C-I-A-CEM-01,Controller.PostBeginPlay,N/A,INFERRED,HIGH
+TR-12-XS006,Integration A,C-I-A-CEM-01,Controller.InitPlayerReplicationInfo,N/A,INFERRED,HIGH
+TR-12-XS007,Integration A,C-I-A-CEM-01,PlayerReplicationInfo.PostNetBeginPlay,N/A,INFERRED,HIGH
+TR-12-XS008,Integration A,C-I-A-CEM-01,GameReplicationInfo.PostNetBeginPlay,N/A,INFERRED,HIGH
+TR-12-XS009,Integration A,C-I-A-CEM-01,PlayerReplicationInfo.Destroyed,N/A,INFERRED,HIGH
+TR-12-XS010,Integration A,C-I-A-CEM-01,GameInfo.PostLogin,N/A,INFERRED,HIGH
+TR-12-XS011,Integration A,C-I-A-CEM-01,GameInfo.StartMatch,N/A,INFERRED,HIGH
+TR-12-XS012,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,0x8281090,INFERRED,HIGH
+TR-12-XS013,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-12-XS014,Integration A,C-I-A-CEM-01,Controller.Possess,N/A,INFERRED,HIGH
+TR-12-XS015,Integration A,C-I-A-CEM-01,Pawn.PossessedBy,N/A,INFERRED,HIGH
+TR-12-XS016,Integration A,C-I-A-CEM-01,Pawn.PossessedBy,N/A,INFERRED,HIGH
+TR-12-XS017,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-12-XS018,Integration A,C-I-A-CEM-01,GameInfo.AddDefaultInventory,N/A,INFERRED,HIGH
+TR-12-XS019,Integration A,C-I-A-CEM-01,GameInfo.SetPlayerDefaults,N/A,INFERRED,HIGH
+TR-12-XS020,Integration A,C-I-A-CEM-01,GameInfo.RestartPlayer,N/A,INFERRED,HIGH
+TR-12-XS021,Integration A,C-I-A-CEM-01,Actor.PreBeginPlay,N/A,INFERRED,HIGH
+T001,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,"Health<=0 branch -> Died(Killer,DamageType,HitLocation)",CONFIRMED,N/A
+T002,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,"Health=0; Killer=EventInstigator.Controller; Died(Killer,Suicided,Location)",CONFIRMED,N/A
+T003,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,"PreventDeath guard; Level.Game.Killed(Killer,Controller,self,DamageType); TriggerEvent; ForceDeathUpdate; gib/PlayDying",CONFIRMED,N/A
+T004,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,Shadow cleanup; Controller.PawnDied(self); Role==Authority early return; Inventory chain Destroy(); super.Destroyed(),CONFIRMED,N/A
+T005,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,SetAnim(Dying); bReplicateMovement=false; bTearOff=true; bPlayedDeath=true,CONFIRMED,N/A
+T006,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,"Controller.ClientDying(DamageType,HitLocation)",CONFIRMED,N/A
+T007,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,Controller==none && Controller.bIsPlayer -> Destroyed(),CONFIRMED,N/A
+T008,Integration B,C-I-B-CEM-01,INFERRED_DEPENDENCY,Actor.Destroyed simulated event (native Destroyed dispatch),PARTIALLY_CONFIRMED,N/A
+T009,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,Deaths++ via Killed.PlayerReplicationInfo; BroadcastDeathMessage; KillEvent; ScoreKill; DiscardInventory; NotifyKilled,CONFIRMED,N/A
+T010,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,GameRulesModifiers==none -> false; else GameRulesModifiers.PreventDeath,CONFIRMED,N/A
+T011,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,NM_Standalone -> false; else Other.RespawnTime==0,CONFIRMED,N/A
+T012,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,FindPlayerStart; Spawn Pawn (PreviousPawnClass / PawnClass / DefaultPlayerClass); Possess; AddDefaultInventory; PlayTeleportEffect; ClientSetRotation,CONFIRMED,N/A
+T013,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,NM_Client guard return; else Level.Game.RestartPlayer(self),CONFIRMED,N/A
+T014,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,Pawn!=P return; Pawn==none -> UnPossessed; Pawn=none; bIsPlayer && GameEnded -> Dead state; else Destroyed(),CONFIRMED,N/A
+T015,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,loop controllers: CanRestartPlayer -> RestartPlayer + SendStartMessage; NM_Standalone -> RestartPlayer else state Dead; bWaitingToStartMatch=false; bMatchHasBegun=true,CONFIRMED,N/A
+T016,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,"GetAnimParams(0,SaveAnim,SaveFrame,SaveRate); clamp SaveFrame to [0,1]",CONFIRMED,N/A
+T017,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,empty return,CONFIRMED,N/A
+T018,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,empty return,CONFIRMED,N/A
+T019,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,"SaveAnim != None -> PlayAnimAt(SaveAnim,SaveRate,,,SaveFrame)",CONFIRMED,N/A
+T020,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,SaveSlot 0->TryAutoSave; 1->TryQuickSave; else TryCheckpointSave on P2GameInfoSingle(Level.Game),CONFIRMED,N/A
+T021,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,super PostLoadGame; SetClothes(CurrentClothes); bBehindView=ThirdPersonView; weapon/inventory selector RefreshSelector,CONFIRMED,N/A
+T022,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,bFirstLevelOfDay && bLoadedSavedGame -> weapon switch + Health=HealthMax; else restore LastSelectedInventoryGroup/Offset; cheats restored; bPlayerStarting=false,CONFIRMED,N/A
+T023,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,P2GameInfoSingle(C.Level.Game).IncrementDay(),CONFIRMED,N/A
+T024,Integration B,C-I-B-CEM-01,PROPERTY_DECLARATION,GameState.CurrentDay; GameState.ErrandsCompletedToday; GameState.Day; GameState.NextDay,CONFIRMED,N/A
+T025,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,return CurrentDay >= 5,CONFIRMED,N/A
+T026,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,IsWeekend? Day=1 : Day=CurrentDay; MaterialTrigger.SetCurrentMaterialSwitch,CONFIRMED,N/A
+T027,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,CurrentDay==4 && ErrandsCompletedToday >= Days[CurrentDay].NumActiveErrands(),CONFIRMED,N/A
+T028,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,EndLogging(mapchange); foreach PlayerController -> ClientTravel(URL); Level.NextURL; NM_Dedicated/Listen -> NextSwitchCountdown=0,CONFIRMED,N/A
+T029,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,empty return,CONFIRMED,N/A
+T030,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,empty return,CONFIRMED,N/A
+T031,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,super PostTravel; nightmare+veteran RadarInv amount 2000; bFirstLevelOfDay -> Activate,CONFIRMED,N/A
+T032,Integration B,C-I-B-CEM-01,SCRIPT_DIRECT,TheyHateMeMode Days[1]=DayBase37; RadarInv create/amount; veteran Chompy cleanup; CheckDudeHeadskin,CONFIRMED,N/A
+T033,Integration B,C-I-B-CEM-01,CALLSITE_DIRECT,"Level.Game.Killed(Killer,Controller,self,DamageType) call site",CONFIRMED,N/A
+T034,Integration B,C-I-B-CEM-01,CALLSITE_DIRECT,Controller.PawnDied(self) call site,CONFIRMED,N/A
+T035,Integration B,C-I-B-CEM-01,CALLSITE_DIRECT,Level.Game.RestartPlayer(self) call site,CONFIRMED,N/A
+T036,Integration B,C-I-B-CEM-01,CALLSITE_DIRECT,P2GameInfoSingle(Level.Game).TryAutoSave/QuickSave/CheckpointSave call sites,CONFIRMED,N/A
+T037,Integration B,C-I-B-CEM-01,STATE_TRANSITION_DIRECT,bWaitingToStartMatch=false; bMatchHasBegun=true,CONFIRMED,N/A
+T038,Integration B,C-I-B-CEM-01,STATE_TRANSITION_DIRECT,bPlayedDeath=true,CONFIRMED,N/A
+T039,Integration B,C-I-B-CEM-01,PROPERTY_DECLARATION,Pawn.Health; Pawn.bPlayedDeath; Pawn.Controller; Pawn.PlayerReplicationInfo,CONFIRMED,N/A
+T040,Integration B,C-I-B-CEM-01,PROPERTY_DECLARATION,PlayerReplicationInfo.Deaths; .Kills; .NumLives; .bOutOfLives,CONFIRMED,N/A
+T041,Integration B,C-I-B-CEM-01,PROPERTY_DECLARATION,GameInfo.bGameEnded; bWaitingToStartMatch; bRestartLevel; GameReplicationInfo; GameReplicationInfo.bMatchHasBegun; .PRIArray,CONFIRMED,N/A
+T042,Integration B,C-I-B-CEM-01,PROPERTY_DECLARATION,PlayerController.GameReplicationInfo; Actor.SaveAnim; SaveFrame; SaveRate,CONFIRMED,N/A
+T043,Integration B,C-I-B-CEM-01,UNRESOLVED,Native Destroyed dispatch timing; Actor.Destroyed native call,UNRESOLVED,N/A
+T044,Integration B,C-I-B-CEM-01,UNRESOLVED,P2GameInfoSingle.TryAutoSave / TryQuickSave / TryCheckpointSave / IncrementDay bodies; save file format,UNRESOLVED,N/A
+T045,Integration B,C-I-B-CEM-01,UNRESOLVED,Runtime ordering: death -> respawn -> save -> day transition across sessions,UNRESOLVED,N/A
+T046,Integration B,C-I-B-CEM-01,UNRESOLVED,TheGameState (AWGameState) properties not fully confirmed for bChangeDayPostTravel/bFirstLevelOfDay writes,UNRESOLVED,N/A

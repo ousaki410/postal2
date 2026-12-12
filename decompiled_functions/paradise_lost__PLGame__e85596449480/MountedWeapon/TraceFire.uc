@@ -1,0 +1,71 @@
+Package Version:118/2
+Build:Unknown
+Branch:UELib.Branch.DefaultEngineBranch
+Package Flags:0x1:AllowDownload;
+Names Count:2310 Names Offset:64 Exports Count:1316 Exports Offset:431068 Imports Count:953 Imports Offset:422504
+GUID:0CF5F0CE449FB538E19E01A0D676A120
+Generations Count:1
+Performing command: 'obj decompile PLGame.MountedWeapon.TraceFire'
+function TraceFire()
+{
+	local int Mode;
+
+	// End:0x22
+	if(bNPCMountedWeaponUser)
+	{
+		Accuracy = FiringModes[Mode].NPCAccuracy;		
+	}
+	else
+	{
+		Accuracy = FiringModes[Mode].Accuracy;
+	}
+	__NFUN_229__(AimRotation, X, Y, Z);
+	StartTrace = __NFUN_215__(Location, Class'Postal2Extras.P2EMath'.static.GetOffset(AimRotation, FiringModes[Mode].FireOffset));
+	EndTrace = __NFUN_215__(__NFUN_215__(StartTrace, __NFUN_212__(__NFUN_213__(__NFUN_171__(Accuracy, __NFUN_175__(__NFUN_195__(), 0.5000000)), Y), float(1000))), __NFUN_212__(__NFUN_213__(__NFUN_171__(Accuracy, __NFUN_175__(__NFUN_195__(), 0.5000000)), Z), float(1000)));
+	X = Vector(AimRotation);
+	__NFUN_223__(EndTrace, __NFUN_213__(FiringModes[Mode].TraceDist, X));
+	Other = __NFUN_277__(HitLocation, HitNormal, EndTrace, StartTrace, true);
+	ProcessTraceHit(Mode, Other, HitLocation, HitNormal, X);
+	// End:0x1E1
+	if(P2GameInfo(Level.Game).bShowTracers)
+	{
+		usev = __NFUN_216__(HitLocation, StartTrace);
+		// End:0x1E1
+		if(__NFUN_130__(__NFUN_119__(Level.Game, none), FPSGameInfo(Level.Game).bIsSingleplayer))
+		{
+			bullt = __NFUN_278__(Class'Postal2Game.BulletTracer', Owner,, __NFUN_214__(__NFUN_215__(HitLocation, StartTrace), float(2)));
+			bullt.SetDirection(__NFUN_226__(usev), __NFUN_225__(usev));
+		}
+	}
+	// End:0x233
+	if(__NFUN_130__(__NFUN_119__(P2Player(MountedWeaponUser.Controller), none), __NFUN_119__(FPSPawn(Other), none)))
+	{
+		P2Player(MountedWeaponUser.Controller).Enemy = FPSPawn(Other);
+	}
+	// End:0x366
+	if(__NFUN_119__(MountedWeaponUser.Controller, none))
+	{
+		markerpos = MountedWeaponUser.Location;
+		markerpos2 = HitLocation;
+		secondary = true;
+		// End:0x2B9
+		if(__NFUN_119__(ShotMarkerMade, none))
+		{
+			ShotMarkerMade.static.NotifyControllersStatic(Level, ShotMarkerMade, FPSPawn(MountedWeaponUser), FPSPawn(MountedWeaponUser), ShotMarkerMade.default.CollisionRadius, markerpos);
+		}
+		// End:0x319
+		if(__NFUN_130__(__NFUN_119__(P2Pawn(Other), none), __NFUN_119__(PawnHitMarkerMade, none)))
+		{
+			PawnHitMarkerMade.static.NotifyControllersStatic(Level, PawnHitMarkerMade, FPSPawn(MountedWeaponUser), FPSPawn(Other), PawnHitMarkerMade.default.CollisionRadius, markerpos2);			
+		}
+		else
+		{
+			// End:0x366
+			if(__NFUN_130__(secondary, __NFUN_119__(BulletHitMarkerMade, none)))
+			{
+				BulletHitMarkerMade.static.NotifyControllersStatic(Level, BulletHitMarkerMade, FPSPawn(MountedWeaponUser), none, BulletHitMarkerMade.default.CollisionRadius, markerpos2);
+			}
+		}
+	}
+	return;
+}

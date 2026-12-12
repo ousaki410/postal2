@@ -1,0 +1,5 @@
+evidence_id,topic,why_unresolved,package_class,function_state,evidence_basis,limitation
+B-E041,Native destruction dispatch,Actor.Destroyed native call/dispatch timing not re-traced,Engine.AActor,Destroyed,Static script evidence only; native lifecycle dispatch not re-traced.,Static analysis scope prohibits runtime dispatch observation.
+B-E042,Save serialization,P2GameInfoSingle.TryAutoSave/QuickSave/CheckpointSave/IncrementDay bodies and save file format not in inspected script subset,P2GameInfoSingle,function bodies,ACTION_SaveGame confirms call targets only; save routine bodies absent.,Save serialization details and on-disk format unresolved.
+B-E043,Cross-session ordering,Runtime ordering death→respawn→save→day transition cannot be established statically,—,runtime,Cross-session persistence ordering requires runtime observation.,Runtime observation prohibited by scope.
+B-E044,Day-write coverage,Day-transition write sites beyond IsWeekend/ChangeSkyByDay not fully enumerated,Engine.AWGameState,property writes,Negative finding limited to inspected function subset.,Not a proof of absence of other day-write sites.

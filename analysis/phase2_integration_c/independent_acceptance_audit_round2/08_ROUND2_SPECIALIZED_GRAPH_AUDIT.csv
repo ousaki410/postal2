@@ -1,0 +1,5 @@
+graph_file,row_count,edge_refs_raw,edge_refs_unique,edge_dup_count,trace_refs_raw,trace_refs_unique,trace_dup_count,bad_endpoints,bad_endpoint_detail,bad_refs,bad_ref_detail,certainty_mismatch,certainty_mismatch_detail,duplicate_edge_refs,graph_audit_verdict
+05_EVENT_GRAPH.csv,9,11,11,0,9,9,0,NO,(none),NO,(none),NO,(none),(none),PASS
+06_STATE_GRAPH.csv,11,11,11,0,11,8,3,NO,(none),NO,(none),NO,(none),(none),PASS
+07_OBJECT_LIFECYCLE_GRAPH.csv,18,18,18,0,20,18,2,NO,(none),NO,(none),NO,(none),(none),PASS
+08_PERSISTENCE_GRAPH.csv,14,14,13,1,14,9,5,NO,(none),NO,(none),NO,(none),CE-B-BE042A,PASS

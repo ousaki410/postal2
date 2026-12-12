@@ -1,0 +1,1142 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+1529,ACTION_PlayAmbientSound,STP,1,3,PARSED,AmbientSound,"
+
+var(Action)		sound	AmbientSound;","
+
+var(Action)		sound	AmbientSound;",
+1529,ACTION_PlayAmbientSound,STP,3,4,PARSED,SoundVolume,"
+var(Action)		byte	SoundVolume;","
+var(Action)		byte	SoundVolume;",
+1529,ACTION_PlayAmbientSound,STP,4,5,PARSED,SoundPitch,"
+var(Action)		byte	SoundPitch;","
+var(Action)		byte	SoundPitch;",
+1529,ACTION_PlayAmbientSound,STP,5,6,PARSED,SoundRadius,"
+var(Action)		float	SoundRadius;","
+var(Action)		float	SoundRadius;",
+1529,ACTION_PlayAmbientSound,Kizoky,1,3,PARSED,AmbientSound,"
+
+var(Action)		sound	AmbientSound;","
+
+var(Action)		sound	AmbientSound;",
+1529,ACTION_PlayAmbientSound,Kizoky,3,4,PARSED,SoundList,"
+var(Action)		array<Sound>	SoundList;","
+var(Action)		array<Sound>	SoundList;",
+1529,ACTION_PlayAmbientSound,Kizoky,4,5,PARSED,SoundVolume,"
+var(Action)		byte	SoundVolume;","
+var(Action)		byte	SoundVolume;",
+1529,ACTION_PlayAmbientSound,Kizoky,5,6,PARSED,SoundPitch,"
+var(Action)		byte	SoundPitch;","
+var(Action)		byte	SoundPitch;",
+1529,ACTION_PlayAmbientSound,Kizoky,6,7,PARSED,SoundRadius,"
+var(Action)		float	SoundRadius;","
+var(Action)		float	SoundRadius;",
+1529,ACTION_PlayAmbientSound,Kizoky,7,8,PARSED,bRandomizeSounds,"
+var(Action)		bool	bRandomizeSounds;","
+var(Action)		bool	bRandomizeSounds;",
+1529,ACTION_PlayAmbientSound,Kizoky,8,10,PARSED,UseSound,"	// If true, randomizes SoundList if non-empty, otherwise plays them sequentially.
+
+var Sound UseSound;","	                                                                                 
+
+var Sound UseSound;",
+1529,ACTION_PlayAmbientSound,Kizoky,10,11,PARSED,SoundIndex,"
+var int SoundIndex;","
+var int SoundIndex;",
+1531,ScriptedTrigger,STP,5,8,PARSED,bWaitForTrigger,"
+
+// RWS CHANGE: Added vars to support triggering
+var(AIScript) bool bWaitForTrigger;","
+
+                                                
+var(AIScript) bool bWaitForTrigger;",
+1531,ScriptedTrigger,STP,8,9,PARSED,bOneTimeOnly,"	// Wait to be triggered before starting
+var(AIScript) bool bOneTimeOnly;","	                                        
+var(AIScript) bool bOneTimeOnly;",
+1531,ScriptedTrigger,Kizoky,5,8,PARSED,bWaitForTrigger,"
+
+// RWS CHANGE: Added vars to support triggering
+var(AIScript) bool bWaitForTrigger;","
+
+                                               
+var(AIScript) bool bWaitForTrigger;",
+1531,ScriptedTrigger,Kizoky,8,9,PARSED,bOneTimeOnly,"	// Wait to be triggered before starting
+var(AIScript) bool bOneTimeOnly;","	                                       
+var(AIScript) bool bOneTimeOnly;",
+1532,Bleeper,STP,8,15,PARSED,bInUse,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var bool				bInUse;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var bool				bInUse;",
+1532,Bleeper,STP,15,16,PARSED,BleepPawn,"
+var Pawn				BleepPawn;","
+var Pawn				BleepPawn;",
+1532,Bleeper,STP,16,17,PARSED,BleepVolume,"
+var float				BleepVolume;","
+var float				BleepVolume;",
+1532,Bleeper,STP,17,18,PARSED,BleepRadius,"
+var float				BleepRadius;","
+var float				BleepRadius;",
+1532,Bleeper,STP,18,19,PARSED,BleepTime2,"
+var float				BleepTime2;","
+var float				BleepTime2;",
+1532,Bleeper,STP,19,20,PARSED,BleepTime3,"
+var float				BleepTime3;","
+var float				BleepTime3;",
+1532,Bleeper,STP,20,21,PARSED,BleepSounds,"
+var array<Sound>		BleepSounds;","
+var array<Sound>		BleepSounds;",
+1532,Bleeper,STP,21,22,PARSED,BleepIndex,"
+var int					BleepIndex;","
+var int					BleepIndex;",
+1532,Bleeper,Kizoky,8,15,PARSED,bInUse,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var bool				bInUse;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var bool				bInUse;",
+1532,Bleeper,Kizoky,15,16,PARSED,BleepPawn,"
+var Pawn				BleepPawn;","
+var Pawn				BleepPawn;",
+1532,Bleeper,Kizoky,16,17,PARSED,BleepVolume,"
+var float				BleepVolume;","
+var float				BleepVolume;",
+1532,Bleeper,Kizoky,17,18,PARSED,BleepRadius,"
+var float				BleepRadius;","
+var float				BleepRadius;",
+1532,Bleeper,Kizoky,18,19,PARSED,BleepTime2,"
+var float				BleepTime2;","
+var float				BleepTime2;",
+1532,Bleeper,Kizoky,19,20,PARSED,BleepTime3,"
+var float				BleepTime3;","
+var float				BleepTime3;",
+1532,Bleeper,Kizoky,20,21,PARSED,BleepSounds,"
+var array<Sound>		BleepSounds;","
+var array<Sound>		BleepSounds;",
+1532,Bleeper,Kizoky,21,22,PARSED,BleepIndex,"
+var int					BleepIndex;","
+var int					BleepIndex;",
+1533,ACTION_PlayLocalSound,STP,1,3,PARSED,Sound,"
+
+var(Action)		sound	Sound;","
+
+var(Action)		sound	Sound;",
+1533,ACTION_PlayLocalSound,Kizoky,1,3,PARSED,Sound,"
+
+var(Action)		sound	Sound;","
+
+var(Action)		sound	Sound;",
+1533,ACTION_PlayLocalSound,Kizoky,3,4,PARSED,SoundList,"
+var(Action)		array<Sound>	SoundList;","
+var(Action)		array<Sound>	SoundList;",
+1533,ACTION_PlayLocalSound,Kizoky,4,5,PARSED,bRandomizeSounds,"
+var(Action)		bool	bRandomizeSounds;","
+var(Action)		bool	bRandomizeSounds;",
+1533,ACTION_PlayLocalSound,Kizoky,5,7,PARSED,UseSound,"	// If true, randomizes SoundList if non-empty, otherwise plays them sequentially.
+
+var Sound UseSound;","	                                                                                 
+
+var Sound UseSound;",
+1533,ACTION_PlayLocalSound,Kizoky,7,8,PARSED,SoundIndex,"
+var int SoundIndex;","
+var int SoundIndex;",
+1534,ACTION_PlayMovie,Kizoky,1,3,PARSED,MovieFileName,"
+
+var(Action)		string	MovieFileName;","
+
+var(Action)		string	MovieFileName;",
+1534,ACTION_PlayMovie,Kizoky,3,4,PARSED,Sound,"
+var(Action)		sound	Sound;","
+var(Action)		sound	Sound;",
+1534,ACTION_PlayMovie,Kizoky,4,5,PARSED,bWaitUntilFinished,"
+var(Action)		bool	bWaitUntilFinished;","
+var(Action)		bool	bWaitUntilFinished;",
+1535,ACTION_SetAttitudeToPlayer,STP,1,3,PARSED,PawnTag,"
+
+var(Action)		name		PawnTag;","
+
+var(Action)		name		PawnTag;",
+1535,ACTION_SetAttitudeToPlayer,STP,3,4,PARSED,bPlayerIsFriend,"
+var(Action)		bool 		bPlayerIsFriend;","
+var(Action)		bool 		bPlayerIsFriend;",
+1535,ACTION_SetAttitudeToPlayer,STP,4,5,PARSED,bPlayerIsEnemy,"
+var(Action)		bool 		bPlayerIsEnemy;","
+var(Action)		bool 		bPlayerIsEnemy;",
+1535,ACTION_SetAttitudeToPlayer,STP,5,6,PARSED,FriendDamageThresholdPct,"
+var(Action)		float		FriendDamageThresholdPct;","
+var(Action)		float		FriendDamageThresholdPct;",
+1535,ACTION_SetAttitudeToPlayer,Kizoky,1,3,PARSED,PawnTag,"
+
+var(Action)		name		PawnTag;","
+
+var(Action)		name		PawnTag;",
+1535,ACTION_SetAttitudeToPlayer,Kizoky,3,4,PARSED,bPlayerIsFriend,"
+var(Action)		bool 		bPlayerIsFriend;","
+var(Action)		bool 		bPlayerIsFriend;",
+1535,ACTION_SetAttitudeToPlayer,Kizoky,4,5,PARSED,bPlayerIsEnemy,"
+var(Action)		bool 		bPlayerIsEnemy;","
+var(Action)		bool 		bPlayerIsEnemy;",
+1535,ACTION_SetAttitudeToPlayer,Kizoky,5,6,PARSED,FriendDamageThresholdPct,"
+var(Action)		float		FriendDamageThresholdPct;","
+var(Action)		float		FriendDamageThresholdPct;",
+1536,ACTION_TeleportToPoint,STP,1,3,PARSED,DestinationTag,"
+
+var(Action) name DestinationTag;","
+
+var(Action) name DestinationTag;",
+1536,ACTION_TeleportToPoint,Kizoky,1,3,PARSED,DestinationTag,"
+
+var(Action) name DestinationTag;","
+
+var(Action) name DestinationTag;",
+1537,ACTION_SetAlertness,STP,9,11,PARSED,Alertness,"
+
+var(Action) EAlertnessType Alertness;","
+
+var(Action) EAlertnessType Alertness;",
+1537,ACTION_SetAlertness,Kizoky,9,11,PARSED,Alertness,"
+
+var(Action) EAlertnessType Alertness;","
+
+var(Action) EAlertnessType Alertness;",
+1538,ACTION_RemoveNonMoviePawns,STP,1,10,PARSED,CenterTag,"
+
+// This uses the CenterTag actor as the epicenter for sphere inside which all
+// fpspawns will be put into sliderstasis. The player won't go and most special
+// pawns won't. This is used to get rid of any unwanted pawns around an important movie.
+
+// Scratch that!! Pawns just get killed--they don't get put into slider stasis
+// but I left the comments and code in, if you want them to do that instead.
+
+var(Action) name   CenterTag;","
+
+                                                                              
+                                                                                
+                                                                                         
+
+                                                                               
+                                                                             
+
+var(Action) name   CenterTag;",
+1538,ACTION_RemoveNonMoviePawns,STP,10,12,PARSED,RemoveAmount,"			// Tag of thing you want to use as the location and radius
+										// around which you'll remove pawns in this level.
+var(Action) float	RemoveAmount;","			                                                           
+										                                                   
+var(Action) float	RemoveAmount;",
+1538,ACTION_RemoveNonMoviePawns,Kizoky,1,10,PARSED,CenterTag,"
+
+// This uses the CenterTag actor as the epicenter for sphere inside which all
+// fpspawns will be put into sliderstasis. The player won't go and most special
+// pawns won't. This is used to get rid of any unwanted pawns around an important movie.
+
+// Scratch that!! Pawns just get killed--they don't get put into slider stasis
+// but I left the comments and code in, if you want them to do that instead.
+
+var(Action) name   CenterTag;","
+
+                                                                             
+                                                                               
+                                                                                        
+
+                                                                              
+                                                                            
+
+var(Action) name   CenterTag;",
+1538,ACTION_RemoveNonMoviePawns,Kizoky,10,12,PARSED,RemoveAmount,"			// Tag of thing you want to use as the location and radius
+										// around which you'll remove pawns in this level.
+var(Action) float	RemoveAmount;","			                                                          
+										                                                  
+var(Action) float	RemoveAmount;",
+1539,ACTION_ThrowWeapon,STP,1,3,PARSED,WeaponVelocity,"
+
+var(Action) vector WeaponVelocity;","
+
+var(Action) vector WeaponVelocity;",
+1539,ACTION_ThrowWeapon,Kizoky,1,3,PARSED,WeaponVelocity,"
+
+var(Action) vector WeaponVelocity;","
+
+var(Action) vector WeaponVelocity;",
+1542,ACTION_SetOtherPawnScript,STP,1,3,PARSED,PawnTag,"
+
+var(Action)		Name	PawnTag;","
+
+var(Action)		Name	PawnTag;",
+1542,ACTION_SetOtherPawnScript,STP,3,4,PARSED,ScriptTag,"
+var(Action)		Name	ScriptTag;","
+var(Action)		Name	ScriptTag;",
+1542,ACTION_SetOtherPawnScript,Kizoky,1,3,PARSED,PawnTag,"
+
+var(Action)		Name	PawnTag;","
+
+var(Action)		Name	PawnTag;",
+1542,ACTION_SetOtherPawnScript,Kizoky,3,4,PARSED,ScriptTag,"
+var(Action)		Name	ScriptTag;","
+var(Action)		Name	ScriptTag;",
+1543,ACTION_ChangeScript,STP,1,3,PARSED,NextScriptTag,"
+
+var(Action) name NextScriptTag;","
+
+var(Action) name NextScriptTag;",
+1543,ACTION_ChangeScript,STP,3,4,PARSED,NextScript,"
+var transient ScriptedSequence NextScript;","
+var transient ScriptedSequence NextScript;",transient
+1543,ACTION_ChangeScript,Kizoky,1,3,PARSED,NextScriptTag,"
+
+var(Action) name NextScriptTag;","
+
+var(Action) name NextScriptTag;",
+1543,ACTION_ChangeScript,Kizoky,3,4,PARSED,NextScript,"
+var transient ScriptedSequence NextScript;","
+var transient ScriptedSequence NextScript;",transient
+1545,ACTION_IfCondition,STP,1,3,PARSED,TriggeredConditionTag,"
+
+var(Action) name TriggeredConditionTag;","
+
+var(Action) name TriggeredConditionTag;",
+1545,ACTION_IfCondition,STP,3,4,PARSED,T,"
+var transient TriggeredCondition T;","
+var transient TriggeredCondition T;",transient
+1545,ACTION_IfCondition,Kizoky,1,3,PARSED,TriggeredConditionTag,"
+
+var(Action) name TriggeredConditionTag;","
+
+var(Action) name TriggeredConditionTag;",
+1545,ACTION_IfCondition,Kizoky,3,4,PARSED,T,"
+var transient TriggeredCondition T;","
+var transient TriggeredCondition T;",transient
+1546,ACTION_DamageInstigator,STP,1,3,PARSED,Damage,"
+
+var(Action) int Damage;","
+
+var(Action) int Damage;",
+1546,ACTION_DamageInstigator,STP,3,4,PARSED,DamageType,"
+var(Action) class<DamageType>		 DamageType;","
+var(Action) class<DamageType>		 DamageType;",
+1546,ACTION_DamageInstigator,Kizoky,1,3,PARSED,Damage,"
+
+var(Action) int Damage;","
+
+var(Action) int Damage;",
+1546,ACTION_DamageInstigator,Kizoky,3,4,PARSED,DamageType,"
+var(Action) class<DamageType>		 DamageType;","
+var(Action) class<DamageType>		 DamageType;",
+1547,ACTION_ShootTarget,STP,1,3,PARSED,NumShots,"
+
+var(Action) int NumShots;","
+
+var(Action) int NumShots;",
+1547,ACTION_ShootTarget,STP,3,4,PARSED,FiringMode,"
+var(Action) name FiringMode;","
+var(Action) name FiringMode;",
+1547,ACTION_ShootTarget,STP,4,5,PARSED,bSpray,"
+var(Action) bool bSpray;","
+var(Action) bool bSpray;",
+1547,ACTION_ShootTarget,Kizoky,1,3,PARSED,NumShots,"
+
+var(Action) int NumShots;","
+
+var(Action) int NumShots;",
+1547,ACTION_ShootTarget,Kizoky,3,4,PARSED,FiringMode,"
+var(Action) name FiringMode;","
+var(Action) name FiringMode;",
+1547,ACTION_ShootTarget,Kizoky,4,5,PARSED,bSpray,"
+var(Action) bool bSpray;","
+var(Action) bool bSpray;",
+1549,ACTION_KillPawns,Kizoky,1,3,PARSED,DamageType,"
+
+var() class<DamageType>		 DamageType;","
+
+var() class<DamageType>		 DamageType;",
+1549,ACTION_KillPawns,Kizoky,3,4,PARSED,KillTag,"	// Damage type to use in the kill
+var() name KillTag;","	                                 
+var() name KillTag;",
+1549,ACTION_KillPawns,Kizoky,4,5,PARSED,bExplodeHead,"							// Actors matching this Tag will be killed
+var() bool bExplodeHead;","							                                          
+var() bool bExplodeHead;",
+1550,ACTION_WaitForEvent,STP,1,3,PARSED,ExternalEvent,"
+
+var(Action) name ExternalEvent;","
+
+var(Action) name ExternalEvent;",
+1550,ACTION_WaitForEvent,STP,3,4,PARSED,T,"	//tag to give controller (to affect triggering)
+var transient TriggeredCondition T;","	                                                
+var transient TriggeredCondition T;",transient
+1550,ACTION_WaitForEvent,Kizoky,2,4,PARSED,ExternalEvent,"
+
+var(Action) name ExternalEvent;","
+
+var(Action) name ExternalEvent;",
+1550,ACTION_WaitForEvent,Kizoky,4,5,PARSED,T,"	//tag to give controller (to affect triggering)
+var transient TriggeredCondition T;","	                                               
+var transient TriggeredCondition T;",transient
+1551,ACTION_DisplayMessage,STP,1,3,PARSED,Message,"
+
+var(Action) string		Message;","
+
+var(Action) string		Message;",
+1551,ACTION_DisplayMessage,STP,3,4,PARSED,bBroadcast,"
+var(Action) bool		bBroadcast;","
+var(Action) bool		bBroadcast;",
+1551,ACTION_DisplayMessage,STP,4,5,PARSED,MessageType,"
+var(Action) name		MessageType;","
+var(Action) name		MessageType;",
+1551,ACTION_DisplayMessage,Kizoky,1,3,PARSED,Message,"
+
+var(Action) string		Message;","
+
+var(Action) string		Message;",
+1551,ACTION_DisplayMessage,Kizoky,3,4,PARSED,bBroadcast,"
+var(Action) bool		bBroadcast;","
+var(Action) bool		bBroadcast;",
+1551,ACTION_DisplayMessage,Kizoky,4,5,PARSED,MessageType,"
+var(Action) name		MessageType;","
+var(Action) name		MessageType;",
+1552,ACTION_ShortCircuitSetup,Kizoky,7,9,PARSED,ShortCircuitTag,"
+
+var(Action) name ShortCircuitTag;","
+
+var(Action) name ShortCircuitTag;",
+1555,ACTION_DestroyActor,STP,1,3,PARSED,DestroyTag,"
+
+var(Action)		name			DestroyTag;","
+
+var(Action)		name			DestroyTag;",
+1555,ACTION_DestroyActor,Kizoky,1,3,PARSED,DestroyTag,"
+
+var(Action)		name			DestroyTag;","
+
+var(Action)		name			DestroyTag;",
+1556,ACTION_DamageActors,Kizoky,1,3,PARSED,Damage,"
+
+var(Action) int Damage;","
+
+var(Action) int Damage;",
+1556,ACTION_DamageActors,Kizoky,3,4,PARSED,DamageType,"
+var(Action) class<DamageType>		 DamageType;","
+var(Action) class<DamageType>		 DamageType;",
+1556,ACTION_DamageActors,Kizoky,4,5,PARSED,DamageTag,"
+var(Action) name DamageTag;","
+var(Action) name DamageTag;",
+1557,TriggerSuper,STP,11,13,PARSED,DamageFilter,"
+
+var() class<DamageType> DamageFilter;","
+
+var() class<DamageType> DamageFilter;",
+1557,TriggerSuper,STP,13,15,PARSED,bBlockFilter,"// Damage type we're concerned about.
+									// To allow all damage types, have this be none (default)
+var() bool bBlockFilter;","                                      
+									                                                          
+var() bool bBlockFilter;",
+1557,TriggerSuper,Kizoky,11,13,PARSED,DamageFilter,"
+
+var() class<DamageType> DamageFilter;","
+
+var() class<DamageType> DamageFilter;",
+1557,TriggerSuper,Kizoky,13,15,PARSED,bBlockFilter,"// Damage type we're concerned about.
+									// To allow all damage types, have this be none (default)
+var() bool bBlockFilter;","                                     
+									                                                         
+var() bool bBlockFilter;",
+1558,LoopPoint,STP,6,12,PARSED,NextPointTag,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+// External variables
+var ()Name	NextPointTag;","
+
+                                                                                
+        
+                                                                                
+                      
+var ()Name	NextPointTag;",
+1558,LoopPoint,STP,12,13,PARSED,WalkToReductionPct,"		// Tag for the next point in this line
+var ()float WalkToReductionPct;","		                                       
+var ()float WalkToReductionPct;",
+1558,LoopPoint,STP,13,20,PARSED,NextPoint,"	// Percentage of the pawn's normal speed used when
+								// walking *toward* this point.
+								// This determines how much slower we will walk as we move towards this point
+								// It should be 1.0 on straight aways, and less for the group that's tighest
+								// in a turn. 
+
+// Internal variables
+var LoopPoint NextPoint;","	                                                   
+								                                
+								                                                                              
+								                                                                             
+								               
+
+                      
+var LoopPoint NextPoint;",
+1558,LoopPoint,Kizoky,6,12,PARSED,NextPointTag,"
+
+///////////////////////////////////////////////////////////////////////////////
+// VARS
+///////////////////////////////////////////////////////////////////////////////
+// External variables
+var ()Name	NextPointTag;","
+
+                                                                               
+       
+                                                                               
+                     
+var ()Name	NextPointTag;",
+1558,LoopPoint,Kizoky,12,13,PARSED,WalkToReductionPct,"		// Tag for the next point in this line
+var ()float WalkToReductionPct;","		                                      
+var ()float WalkToReductionPct;",
+1558,LoopPoint,Kizoky,13,20,PARSED,NextPoint,"	// Percentage of the pawn's normal speed used when
+								// walking *toward* this point.
+								// This determines how much slower we will walk as we move towards this point
+								// It should be 1.0 on straight aways, and less for the group that's tighest
+								// in a turn. 
+
+// Internal variables
+var LoopPoint NextPoint;","	                                                  
+								                               
+								                                                                             
+								                                                                            
+								              
+
+                     
+var LoopPoint NextPoint;",
+1559,ACTION_ConsoleCommand,STP,5,7,PARSED,CommandStr,"
+
+var(Action) string		CommandStr;","
+
+var(Action) string		CommandStr;",
+1559,ACTION_ConsoleCommand,Kizoky,5,7,PARSED,CommandStr,"
+
+var(Action) string		CommandStr;","
+
+var(Action) string		CommandStr;",
+1560,ACTION_IfActorExists,Kizoky,9,14,PARSED,ActorClass,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc.
+///////////////////////////////////////////////////////////////////////////////
+var(Action) class<Actor> ActorClass;","
+
+                                                                               
+                            
+                                                                               
+var(Action) class<Actor> ActorClass;",
+1560,ACTION_IfActorExists,Kizoky,14,15,PARSED,ActorTag,"		// Optional. Specifies class of actor to search for.
+var(Action) Name ActorTag;","		                                                    
+var(Action) Name ActorTag;",
+1561,ACTION_TriggerEvent,STP,1,3,PARSED,Event,"
+
+var(Action) name Event;","
+
+var(Action) name Event;",
+1561,ACTION_TriggerEvent,Kizoky,1,3,PARSED,Event,"
+
+var(Action) name Event;","
+
+var(Action) name Event;",
+1562,ACTION_GiveInventory,Kizoky,5,10,PARSED,InvType,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Public vars
+///////////////////////////////////////////////////////////////////////////////
+var(Action) class<Inventory> InvType;","
+
+                                                                               
+              
+                                                                               
+var(Action) class<Inventory> InvType;",
+1562,ACTION_GiveInventory,Kizoky,10,11,PARSED,bIgnoreDifficulty,"	// Class of inventory to give
+var(Action) bool bIgnoreDifficulty;","	                             
+var(Action) bool bIgnoreDifficulty;",
+1566,ACTION_WaitForPlayer,STP,1,3,PARSED,Distance,"
+
+var(Action) float Distance;","
+
+var(Action) float Distance;",
+1566,ACTION_WaitForPlayer,Kizoky,1,3,PARSED,Distance,"
+
+var(Action) float Distance;","
+
+var(Action) float Distance;",
+1567,ACTION_SetHidden,STP,1,3,PARSED,bHidden,"
+
+var(Action) bool bHidden;","
+
+var(Action) bool bHidden;",
+1567,ACTION_SetHidden,Kizoky,1,3,PARSED,bHidden,"
+
+var(Action) bool bHidden;","
+
+var(Action) bool bHidden;",
+1568,ChameleonTuner,STP,40,42,PARSED,Balance,"
+
+var() SPeopleBalance		Balance;","
+
+var() SPeopleBalance		Balance;",
+1568,ChameleonTuner,Kizoky,41,43,PARSED,Balance,"
+
+var() SPeopleBalance		Balance;","
+
+var() SPeopleBalance		Balance;",
+1570,ACTION_Killinstigator,STP,1,3,PARSED,DamageType,"
+
+var() class<DamageType>		 DamageType;","
+
+var() class<DamageType>		 DamageType;",
+1570,ACTION_Killinstigator,Kizoky,1,3,PARSED,DamageType,"
+
+var() class<DamageType>		 DamageType;","
+
+var() class<DamageType>		 DamageType;",
+1571,ACTION_IfRandomPct,STP,1,3,PARSED,Probability,"
+
+var(Action) float Probability;","
+
+var(Action) float Probability;",
+1571,ACTION_IfRandomPct,Kizoky,1,3,PARSED,Probability,"
+
+var(Action) float Probability;","
+
+var(Action) float Probability;",
+1573,ACTION_GotoAction,STP,1,3,PARSED,ActionNumber,"
+
+var(Action) int ActionNumber;","
+
+var(Action) int ActionNumber;",
+1573,ACTION_GotoAction,Kizoky,1,3,PARSED,ActionNumber,"
+
+var(Action) int ActionNumber;","
+
+var(Action) int ActionNumber;",
+1574,ACTION_WaitForTimer,STP,6,8,PARSED,PauseTime,"
+
+var(Action) float PauseTime;","
+
+var(Action) float PauseTime;",
+1574,ACTION_WaitForTimer,Kizoky,6,8,PARSED,PauseTime,"
+
+var(Action) float PauseTime;","
+
+var(Action) float PauseTime;",
+1574,ACTION_WaitForTimer,Kizoky,8,9,PARSED,bTriggerSkips,"		// How many seconds the sequence should pause.
+var(Action) bool bTriggerSkips;","		                                              
+var(Action) bool bTriggerSkips;",
+1576,ACTION_ChangeLevel,STP,1,3,PARSED,URL,"
+
+var(Action) string URL;","
+
+var(Action) string URL;",
+1576,ACTION_ChangeLevel,STP,3,4,PARSED,bShowLoadingMessage,"
+var(Action) bool bShowLoadingMessage;","
+var(Action) bool bShowLoadingMessage;",
+1576,ACTION_ChangeLevel,Kizoky,1,3,PARSED,URL,"
+
+var(Action) string URL;","
+
+var(Action) string URL;",
+1576,ACTION_ChangeLevel,Kizoky,3,4,PARSED,bShowLoadingMessage,"	// URL to travel to.
+var/*(Action)*/ bool bShowLoadingMessage;","	                    
+var             bool bShowLoadingMessage;",
+1577,ACTION_WaitForUnTrigger,Kizoky,1,3,PARSED,ExternalEvent,"
+
+var(Action) name ExternalEvent;","
+
+var(Action) name ExternalEvent;",
+1584,ACTION_WaitForAnimEnd,STP,1,3,PARSED,Channel,"
+
+var(Action) int Channel;","
+
+var(Action) int Channel;",
+1584,ACTION_WaitForAnimEnd,Kizoky,1,3,PARSED,Channel,"
+
+var(Action) int Channel;","
+
+var(Action) int Channel;",
+1611,FluidTrail,STP,4,6,PARSED,StartLineDirection,"
+
+var vector StartLineDirection;","
+
+var vector StartLineDirection;",
+1611,FluidTrail,STP,6,7,PARSED,LastEndPoint,"
+var vector LastEndPoint;","
+var vector LastEndPoint;",
+1611,FluidTrail,STP,7,8,PARSED,RightVector,"
+var vector RightVector;","
+var vector RightVector;",
+1611,FluidTrail,STP,8,9,PARSED,DripTrailClass,"
+var class<FluidDripTrail> DripTrailClass;","
+var class<FluidDripTrail> DripTrailClass;",
+1611,FluidTrail,STP,9,10,PARSED,StarterClass,"
+var class<FireStarterFollow> StarterClass;","
+var class<FireStarterFollow> StarterClass;",
+1611,FluidTrail,STP,10,11,PARSED,Dripper,"
+var FluidDripTrail Dripper;","
+var FluidDripTrail Dripper;",
+1611,FluidTrail,Kizoky,4,6,PARSED,StartLineDirection,"
+
+var vector StartLineDirection;","
+
+var vector StartLineDirection;",
+1611,FluidTrail,Kizoky,6,7,PARSED,LastEndPoint,"
+var vector LastEndPoint;","
+var vector LastEndPoint;",
+1611,FluidTrail,Kizoky,7,8,PARSED,RightVector,"
+var vector RightVector;","
+var vector RightVector;",
+1611,FluidTrail,Kizoky,8,9,PARSED,DripTrailClass,"
+var class<FluidDripTrail> DripTrailClass;","
+var class<FluidDripTrail> DripTrailClass;",
+1611,FluidTrail,Kizoky,9,10,PARSED,StarterClass,"
+var class<FireStarterFollow> StarterClass;","
+var class<FireStarterFollow> StarterClass;",
+1611,FluidTrail,Kizoky,10,11,PARSED,Dripper,"
+var FluidDripTrail Dripper;","
+var FluidDripTrail Dripper;",
+1611,FluidTrail,Kizoky,11,12,PARSED,Feeder,"
+var FluidFeeder Feeder;","
+var FluidFeeder Feeder;",
+1613,FireStarterFollow,STP,6,10,PARSED,SpawnClass,"
+
+///////////////////////////////////////////////////////////////////////////////
+// exported variables
+var ()class<FireEmitter> SpawnClass;","
+
+                                                                                
+                      
+var ()class<FireEmitter> SpawnClass;",
+1613,FireStarterFollow,STP,10,11,PARSED,bAllowDirChange,"
+var ()bool			bAllowDirChange;","
+var ()bool			bAllowDirChange;",
+1613,FireStarterFollow,STP,11,15,PARSED,FireSource,"
+
+// internal variables
+//var vector StartPos;
+var FireEmitter FireSource;","
+
+                      
+                       
+var FireEmitter FireSource;",
+1613,FireStarterFollow,STP,15,16,PARSED,bGoingToEnd,"
+var bool bGoingToEnd;","
+var bool bGoingToEnd;",
+1613,FireStarterFollow,STP,16,17,PARSED,GasSource,"
+var Fluid GasSource;","
+var Fluid GasSource;",
+1613,FireStarterFollow,STP,17,18,PARSED,VelMag,"
+var float VelMag;","
+var float VelMag;",
+1613,FireStarterFollow,Kizoky,6,10,PARSED,SpawnClass,"
+
+///////////////////////////////////////////////////////////////////////////////
+// exported variables
+var ()class<FireEmitter> SpawnClass;","
+
+                                                                               
+                     
+var ()class<FireEmitter> SpawnClass;",
+1613,FireStarterFollow,Kizoky,10,11,PARSED,bAllowDirChange,"
+var ()bool			bAllowDirChange;","
+var ()bool			bAllowDirChange;",
+1613,FireStarterFollow,Kizoky,11,15,PARSED,FireSource,"
+
+// internal variables
+//var vector StartPos;
+var FireEmitter FireSource;","
+
+                     
+                      
+var FireEmitter FireSource;",
+1613,FireStarterFollow,Kizoky,15,16,PARSED,bGoingToEnd,"
+var bool bGoingToEnd;","
+var bool bGoingToEnd;",
+1613,FireStarterFollow,Kizoky,16,17,PARSED,GasSource,"
+var Fluid GasSource;","
+var Fluid GasSource;",
+1613,FireStarterFollow,Kizoky,17,18,PARSED,VelMag,"
+var float VelMag;","
+var float VelMag;",
+1614,FluidFlowTrail,STP,4,6,PARSED,FPuddle,"
+
+var FluidPuddle FPuddle;","
+
+var FluidPuddle FPuddle;",
+1614,FluidFlowTrail,STP,6,7,PARSED,QuantityPerHit,"
+var float QuantityPerHit;","
+var float QuantityPerHit;",
+1614,FluidFlowTrail,STP,7,8,PARSED,FeederOwner,"
+var FluidFeeder FeederOwner;","
+var FluidFeeder FeederOwner;",
+1614,FluidFlowTrail,Kizoky,4,6,PARSED,FPuddle,"
+
+var FluidPuddle FPuddle;","
+
+var FluidPuddle FPuddle;",
+1614,FluidFlowTrail,Kizoky,6,7,PARSED,QuantityPerHit,"
+var float QuantityPerHit;","
+var float QuantityPerHit;",
+1614,FluidFlowTrail,Kizoky,7,8,PARSED,FeederOwner,"
+var FluidFeeder FeederOwner;","
+var FluidFeeder FeederOwner;",
+1616,FluidPosFeeder,STP,5,8,PARSED,ArcPos,"
+
+// fake arc
+var array<vector> ArcPos;","
+
+            
+var array<vector> ArcPos;",
+1616,FluidPosFeeder,STP,8,9,PARSED,ArcVel,"		// These are dynamic and allocated at postbeginplay
+var array<vector> ArcVel;","		                                                    
+var array<vector> ArcVel;",
+1616,FluidPosFeeder,STP,9,11,PARSED,ArcMax,"		// so each stream can have the fewest necessary to save
+								// processor time.
+var int ArcMax;","		                                                        
+								                   
+var int ArcMax;",
+1616,FluidPosFeeder,STP,11,18,PARSED,LastArcIndex,"					// Number of segments. Each one more is very expensive.
+								// Make this as low as possible. Things like the player's
+								// urine is high to give him lots of range, while things
+								// like a neck blood spout is small
+// MAKE SURE that any feeder that is for the player's urine, uses all the same number. So
+// urine, bloodyurine, and gonorrhea for starters. (8 is the current default. Update as necessary)
+
+var int LastArcIndex;","					                                                        
+								                                                          
+								                                                         
+								                                    
+                                                                                          
+                                                                                                   
+
+var int LastArcIndex;",
+1616,FluidPosFeeder,STP,18,19,PARSED,CollisionVelocity,"
+var vector CollisionVelocity;","
+var vector CollisionVelocity;",
+1616,FluidPosFeeder,Kizoky,5,8,PARSED,ArcPos,"
+
+// fake arc
+var array<vector> ArcPos;","
+
+           
+var array<vector> ArcPos;",
+1616,FluidPosFeeder,Kizoky,8,9,PARSED,ArcVel,"		// These are dynamic and allocated at postbeginplay
+var array<vector> ArcVel;","		                                                   
+var array<vector> ArcVel;",
+1616,FluidPosFeeder,Kizoky,9,11,PARSED,ArcMax,"		// so each stream can have the fewest necessary to save
+								// processor time.
+var int ArcMax;","		                                                       
+								                  
+var int ArcMax;",
+1616,FluidPosFeeder,Kizoky,11,18,PARSED,LastArcIndex,"					// Number of segments. Each one more is very expensive.
+								// Make this as low as possible. Things like the player's
+								// urine is high to give him lots of range, while things
+								// like a neck blood spout is small
+// MAKE SURE that any feeder that is for the player's urine, uses all the same number. So
+// urine, bloodyurine, and gonorrhea for starters. (8 is the current default. Update as necessary)
+
+var int LastArcIndex;","					                                                       
+								                                                         
+								                                                        
+								                                   
+                                                                                         
+                                                                                                  
+
+var int LastArcIndex;",
+1616,FluidPosFeeder,Kizoky,18,19,PARSED,CollisionVelocity,"
+var vector CollisionVelocity;","
+var vector CollisionVelocity;",
+1617,FluidDripFeeder,STP,4,6,PARSED,DistToGround,"
+
+var float DistToGround;","
+
+var float DistToGround;",
+1617,FluidDripFeeder,STP,6,7,PARSED,DampenEffects,"
+var float DampenEffects;","
+var float DampenEffects;",
+1617,FluidDripFeeder,STP,7,9,PARSED,SplashingSound,"
+
+var Sound SplashingSound;","
+
+var Sound SplashingSound;",
+1617,FluidDripFeeder,Kizoky,4,6,PARSED,DistToGround,"
+
+var float DistToGround;","
+
+var float DistToGround;",
+1617,FluidDripFeeder,Kizoky,6,7,PARSED,DampenEffects,"
+var float DampenEffects;","
+var float DampenEffects;",
+1617,FluidDripFeeder,Kizoky,7,9,PARSED,SplashingSound,"
+
+var Sound SplashingSound;","
+
+var Sound SplashingSound;",
+1618,FireStarterRing,STP,4,8,PARSED,SpawnClass,"
+// Extends emitter because this thing doesn't actually cause damage, it just sets fires.
+
+// exported variables
+var ()class<FireEmitter> SpawnClass;","
+                                                                                         
+
+                      
+var ()class<FireEmitter> SpawnClass;",
+1618,FireStarterRing,STP,8,11,PARSED,FireSource,"
+
+// internal variables
+var FireEmitter FireSource;","
+
+                      
+var FireEmitter FireSource;",
+1618,FireStarterRing,STP,11,12,PARSED,GasSource,"
+var Fluid GasSource;","
+var Fluid GasSource;",
+1618,FireStarterRing,STP,12,13,PARSED,RadVel,"
+var float RadVel;","
+var float RadVel;",
+1618,FireStarterRing,STP,13,14,PARSED,bKillMeNow,"
+var bool bKillMeNow;","
+var bool bKillMeNow;",
+1618,FireStarterRing,STP,14,15,PARSED,ccount,"
+var int ccount;","
+var int ccount;",
+1618,FireStarterRing,Kizoky,4,8,PARSED,SpawnClass,"
+// Extends emitter because this thing doesn't actually cause damage, it just sets fires.
+
+// exported variables
+var ()class<FireEmitter> SpawnClass;","
+                                                                                        
+
+                     
+var ()class<FireEmitter> SpawnClass;",
+1618,FireStarterRing,Kizoky,8,11,PARSED,FireSource,"
+
+// internal variables
+var FireEmitter FireSource;","
+
+                     
+var FireEmitter FireSource;",
+1618,FireStarterRing,Kizoky,11,12,PARSED,GasSource,"
+var Fluid GasSource;","
+var Fluid GasSource;",
+1618,FireStarterRing,Kizoky,12,13,PARSED,RadVel,"
+var float RadVel;","
+var float RadVel;",
+1618,FireStarterRing,Kizoky,13,14,PARSED,bKillMeNow,"
+var bool bKillMeNow;","
+var bool bKillMeNow;",
+1618,FireStarterRing,Kizoky,14,15,PARSED,ccount,"
+var int ccount;","
+var int ccount;",
+1620,FluidPourFeeder,STP,5,7,PARSED,VaryTime,"
+
+var float VaryTime;","
+
+var float VaryTime;",
+1620,FluidPourFeeder,STP,7,8,PARSED,VaryDirMax,"
+var vector VaryDirMax;","
+var vector VaryDirMax;",
+1620,FluidPourFeeder,STP,8,9,PARSED,VaryDirMaxUse,"
+var vector VaryDirMaxUse;","
+var vector VaryDirMaxUse;",
+1620,FluidPourFeeder,STP,9,10,PARSED,VaryDir,"
+var vector VaryDir;","
+var vector VaryDir;",
+1620,FluidPourFeeder,STP,10,11,PARSED,VaryUp,"
+var bool VaryUp;","
+var bool VaryUp;",
+1620,FluidPourFeeder,STP,11,13,PARSED,InitialPourSpeed,"
+
+var float InitialPourSpeed;","
+
+var float InitialPourSpeed;",
+1620,FluidPourFeeder,STP,13,14,PARSED,InitialSpeedZPlus,"
+var float InitialSpeedZPlus;","
+var float InitialSpeedZPlus;",
+1620,FluidPourFeeder,STP,14,15,PARSED,SpeedVariance,"
+var float SpeedVariance;","
+var float SpeedVariance;",
+1620,FluidPourFeeder,STP,15,16,PARSED,MySteam,"
+var SteamEmitter MySteam;","
+var SteamEmitter MySteam;",
+1620,FluidPourFeeder,STP,16,17,PARSED,UpwardsZMin,"
+var float UpwardsZMin;","
+var float UpwardsZMin;",
+1620,FluidPourFeeder,Kizoky,5,7,PARSED,VaryTime,"
+
+var float VaryTime;","
+
+var float VaryTime;",
+1620,FluidPourFeeder,Kizoky,7,8,PARSED,VaryDirMax,"
+var vector VaryDirMax;","
+var vector VaryDirMax;",
+1620,FluidPourFeeder,Kizoky,8,9,PARSED,VaryDirMaxUse,"
+var vector VaryDirMaxUse;","
+var vector VaryDirMaxUse;",
+1620,FluidPourFeeder,Kizoky,9,10,PARSED,VaryDir,"
+var vector VaryDir;","
+var vector VaryDir;",
+1620,FluidPourFeeder,Kizoky,10,11,PARSED,VaryUp,"
+var bool VaryUp;","
+var bool VaryUp;",
+1620,FluidPourFeeder,Kizoky,11,13,PARSED,InitialPourSpeed,"
+
+var float InitialPourSpeed;","
+
+var float InitialPourSpeed;",
+1620,FluidPourFeeder,Kizoky,13,14,PARSED,InitialSpeedZPlus,"
+var float InitialSpeedZPlus;","
+var float InitialSpeedZPlus;",
+1620,FluidPourFeeder,Kizoky,14,15,PARSED,SpeedVariance,"
+var float SpeedVariance;","
+var float SpeedVariance;",
+1620,FluidPourFeeder,Kizoky,15,16,PARSED,MySteam,"
+var SteamEmitter MySteam;","
+var SteamEmitter MySteam;",
+1620,FluidPourFeeder,Kizoky,16,17,PARSED,UpwardsZMin,"
+var float UpwardsZMin;","
+var float UpwardsZMin;",
+1621,UrineStreamMP,STP,11,13,PARSED,InitialPourSpeed|InitialSpeedZPlus|SpeedVariance,"
+
+var float InitialPourSpeed, InitialSpeedZPlus, SpeedVariance;","
+
+var float InitialPourSpeed, InitialSpeedZPlus, SpeedVariance;",
+1621,UrineStreamMP,STP,13,14,PARSED,ReadyToDie,"
+var int ReadyToDie;","
+var int ReadyToDie;",
+1621,UrineStreamMP,Kizoky,11,13,PARSED,InitialPourSpeed|InitialSpeedZPlus|SpeedVariance,"
+
+var float InitialPourSpeed, InitialSpeedZPlus, SpeedVariance;","
+
+var float InitialPourSpeed, InitialSpeedZPlus, SpeedVariance;",
+1621,UrineStreamMP,Kizoky,13,14,PARSED,ReadyToDie,"
+var int ReadyToDie;","
+var int ReadyToDie;",
+1622,FirePuddle,STP,4,6,PARSED,BurstTimer,"
+
+var		float BurstTimer;","
+
+var		float BurstTimer;",
+1622,FirePuddle,STP,6,7,PARSED,BurstClass,"
+var		class<FirePuddleBurst> BurstClass;","
+var		class<FirePuddleBurst> BurstClass;",
+1622,FirePuddle,STP,7,8,PARSED,RadVel,"
+var		float RadVel;","
+var		float RadVel;",
+1622,FirePuddle,Kizoky,4,6,PARSED,BurstTimer,"
+
+var		float BurstTimer;","
+
+var		float BurstTimer;",
+1622,FirePuddle,Kizoky,6,7,PARSED,BurstClass,"
+var		class<FirePuddleBurst> BurstClass;","
+var		class<FirePuddleBurst> BurstClass;",
+1622,FirePuddle,Kizoky,7,8,PARSED,RadVel,"
+var		float RadVel;","
+var		float RadVel;",
+1623,PropBreakable,STP,7,9,PARSED,DamageThreshold,"
+
+var ()float DamageThreshold;","
+
+var ()float DamageThreshold;",
+1623,PropBreakable,STP,9,11,PARSED,Health,"		// How much damage in a single shot you have to
+									// do in order to break the prop
+var ()float Health;","		                                                
+									                                 
+var ()float Health;",
+1623,PropBreakable,STP,11,12,PARSED,BreakEffectClass,"					// How much health we have. At 0, we break
+var ()class<P2Emitter> BreakEffectClass;","					                                           
+var ()class<P2Emitter> BreakEffectClass;",
+1623,PropBreakable,STP,12,13,PARSED,BrokenStaticMesh,"	// Effect generated when you break the prop
+var ()StaticMesh BrokenStaticMesh;","	                                            
+var ()StaticMesh BrokenStaticMesh;",
+1623,PropBreakable,STP,13,15,PARSED,bFitEffectToProp,"	// Mesh subbed assigned to StaticMesh when the 
+									// prop is broken
+var ()bool bFitEffectToProp;","	                                                
+									                  
+var ()bool bFitEffectToProp;",
+1623,PropBreakable,STP,15,17,PARSED,BreakingSound,"		// Whether or not to attempt to make the effect
+									// rotate to fit the prop.
+var() sound BreakingSound;","		                                                
+									                           
+var() sound BreakingSound;",
+1623,PropBreakable,STP,17,19,PARSED,DamageFilter,"			// Sound played when it breaks
+
+var() class<DamageType> DamageFilter;","			                               
+
+var() class<DamageType> DamageFilter;",
+1623,PropBreakable,STP,19,21,PARSED,bBlockFilter,"// Damage type we're concerned about.
+									// To allow all damage types, have this be none (default)
+var() bool bBlockFilter;","                                      
+									                                                          
+var() bool bBlockFilter;",
+1623,PropBreakable,STP,21,23,PARSED,bTriggerControlled,"			// true means you'll accept all damages except DamageFilter
+									// false means you'll only accept DamageFilter.(default is false)
+var() bool bTriggerControlled;","			                                                            
+									                                                                  
+var() bool bTriggerControlled;",
+1623,PropBreakable,STP,23,25,PARSED,DangerMarker,"		// Triggers are the only things that allow these kactors to explode, if true
+
+var() class<TimedMarker>DangerMarker;","		                                                                             
+
+var() class<TimedMarker>DangerMarker;",
+1623,PropBreakable,Kizoky,7,9,PARSED,DamageThreshold,"
+
+var ()float DamageThreshold;","
+
+var ()float DamageThreshold;",
+1623,PropBreakable,Kizoky,9,11,PARSED,Health,"		// How much damage in a single shot you have to
+									// do in order to break the prop
+var ()float Health;","		                                               
+									                                
+var ()float Health;",
+1623,PropBreakable,Kizoky,11,12,PARSED,BreakEffectClass,"					// How much health we have. At 0, we break
+var ()class<P2Emitter> BreakEffectClass;","					                                          
+var ()class<P2Emitter> BreakEffectClass;",
+1623,PropBreakable,Kizoky,12,13,PARSED,BrokenStaticMesh,"	// Effect generated when you break the prop
+var ()StaticMesh BrokenStaticMesh;","	                                           
+var ()StaticMesh BrokenStaticMesh;",
+1623,PropBreakable,Kizoky,13,15,PARSED,bFitEffectToProp,"	// Mesh subbed assigned to StaticMesh when the 
+									// prop is broken
+var ()bool bFitEffectToProp;","	                                               
+									                 
+var ()bool bFitEffectToProp;",
+1623,PropBreakable,Kizoky,15,17,PARSED,BreakingSound,"		// Whether or not to attempt to make the effect
+									// rotate to fit the prop.
+var() sound BreakingSound;","		                                               
+									                          
+var() sound BreakingSound;",
+1623,PropBreakable,Kizoky,17,19,PARSED,DamageFilter,"			// Sound played when it breaks
+
+var() class<DamageType> DamageFilter;","			                              
+
+var() class<DamageType> DamageFilter;",
+1623,PropBreakable,Kizoky,19,21,PARSED,bBlockFilter,"// Damage type we're concerned about.
+									// To allow all damage types, have this be none (default)
+var() bool bBlockFilter;","                                     
+									                                                         
+var() bool bBlockFilter;",
+1623,PropBreakable,Kizoky,21,23,PARSED,bTriggerControlled,"			// true means you'll accept all damages except DamageFilter
+									// false means you'll only accept DamageFilter.(default is false)
+var() bool bTriggerControlled;","			                                                           
+									                                                                 
+var() bool bTriggerControlled;",
+1623,PropBreakable,Kizoky,23,25,PARSED,DangerMarker,"		// Triggers are the only things that allow these kactors to explode, if true
+
+var() class<TimedMarker>DangerMarker;","		                                                                            
+
+var() class<TimedMarker>DangerMarker;",

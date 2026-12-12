@@ -1,0 +1,15 @@
+graph TD
+  DB["DayBase<br/>Days[CurrentDay]"]
+  EB["ErrandBase<br/>Goals[]"]
+  EG["ErrandGoal<br/>TriggerOnCompletionTag / URL"]
+  CFC["ErrandBase.CheckForCompletion"]
+  GEC["P2GameInfoSingle.CheckForErrandCompletion"]
+  SPT["P2GameInfoSingle.SendPlayerTo"]
+  TRV["level transition"]
+  DB -->|"1 field rows"| EB
+  EB -->|"1 goal field rows"| EG
+  EG --> CFC
+  CFC -->|"sets SendPlayerTo URL"| GEC
+  GEC -->|"30 call edges"| SPT
+  SPT --> TRV
+  EG -->|"TriggerOnCompletionTag"| TRIG["actors with that tag get triggered"]

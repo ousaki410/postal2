@@ -1,0 +1,6 @@
+target_id,authoritative_source_locator,authoritative_row_present,original_ids_match,issue_wording_exact_match,issue_wording_paraphrase,classification_match,scope_match,status_match,disposition_match,row_rewritten_in_historical_register,verification_result,limitation
+GUR-073,analysis/phase3/global_reconciliation_closure_readiness/06_GLOBAL_UNRESOLVED_EVIDENCE_REGISTER.csv :: data row 73,YES,YES,YES,NO,YES,YES,YES,YES,NO,PASS,
+GUR-074,analysis/phase3/global_reconciliation_closure_readiness/06_GLOBAL_UNRESOLVED_EVIDENCE_REGISTER.csv :: data row 74,YES,YES,YES,NO,YES,YES,YES,YES,NO,PASS,
+GUR-075,analysis/phase3/global_reconciliation_closure_readiness/06_GLOBAL_UNRESOLVED_EVIDENCE_REGISTER.csv :: data row 75,YES,YES,YES,NO,YES,YES,YES,YES,NO,PASS,
+GUR-076,analysis/phase3/global_reconciliation_closure_readiness/06_GLOBAL_UNRESOLVED_EVIDENCE_REGISTER.csv :: data row 76,YES,YES,YES,NO,YES,YES,YES,YES,NO,PASS,
+GUR-083,analysis/phase3/global_reconciliation_closure_readiness/06_GLOBAL_UNRESOLVED_EVIDENCE_REGISTER.csv :: data row 83,YES,YES,YES,NO,YES,YES,YES,YES,NO,PASS,

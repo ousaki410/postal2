@@ -1,0 +1,103 @@
+class_id,class_name,package,inheritance_chain,function_count,functions,properties,inheritance_evidence
+830,CowSmashDamage,AWEffects,CowSmashDamage -> SmashDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+829,DamageBlock,AWEffects,DamageBlock -> P2Emitter -> Emitter -> Actor -> Object,0,,,Y
+828,DamageBlockExplosion,AWEffects,DamageBlockExplosion -> P2Emitter -> Emitter -> Actor -> Object,0,,,Y
+825,DervishSeverDamage,AWEffects,DervishSeverDamage -> MacheteDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+824,ElephantSmashDamage,AWEffects,ElephantSmashDamage -> SmashDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+822,FlyingMacheteDamage,AWEffects,FlyingMacheteDamage -> MacheteDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+815,FlyingScytheDamage,AWEffects,FlyingScytheDamage -> ScytheDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+804,HeadKillDamage,AWEffects,HeadKillDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+811,RocketExplosion_NoDamage,AWEffects,RocketExplosion_NoDamage -> RocketExplosion -> P2Explosion -> Explosion -> Wemitter -> P2Emitter -> Emitter -> Actor -> Object,0,,,Y
+794,StrengthZapDamage,AWEffects,StrengthZapDamage -> ElectricalDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+792,SwipeDamage,AWEffects,SwipeDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+814,SwipeSmashDamage,AWEffects,SwipeSmashDamage -> SwipeDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+909,DustersDamage,AWPStuff,DustersDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+928,NukeDamage,AWPStuff,NukeDamage -> ExplodedDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+954,AW7PropExplodedDamage,AWPStuffToo,AW7PropExplodedDamage -> ExplodedDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+945,DustersDamage,AWPStuffToo,DustersDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+942,HolyDamage,AWPStuffToo,HolyDamage -> GrenadeDamage -> ExplodedDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+941,NukeDamage,AWPStuffToo,NukeDamage -> ExplodedDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+953,PitchforkDamage,AWPStuffToo,PitchforkDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1013,BattleDamageGary,AWPawns,BattleDamageGary -> AWGary -> AWBystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,0,,,Y
+1110,AcidMilkDamage,BaseFX,AcidMilkDamage -> AnthDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1054,AnthDamage,BaseFX,AnthDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1109,AnthKillDamage,BaseFX,AnthKillDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1107,AxeDamage,BaseFX,AxeDamage -> MacheteDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1106,BaliDamage,BaseFX,BaliDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1105,BaseballBatDamage,BaseFX,BaseballBatDamage -> SledgeDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1104,BatonDamage,BaseFX,BatonDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1039,BloodMakingDamage,BaseFX,BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1103,BloodNoKillDamage,BaseFX,BloodNoKillDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1040,BludgeonDamage,BaseFX,BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1058,BodyDamage,BaseFX,BodyDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1102,BodyDamageShovel,BaseFX,BodyDamageShovel -> BodyDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1048,BulletDamage,BaseFX,BulletDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1053,BurnedDamage,BaseFX,BurnedDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1101,ChainSawBodyDamage,BaseFX,ChainSawBodyDamage -> ScytheDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1099,ChainSawCuttingDamage,BaseFX,ChainSawCuttingDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1098,ChainSawDamage,BaseFX,ChainSawDamage -> MacheteDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1097,ChemDamage,BaseFX,ChemDamage -> AnthDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1095,CrackSmokingDamage,BaseFX,CrackSmokingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1041,CuttingDamage,BaseFX,CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1094,CuttingDamageShovel,BaseFX,CuttingDamageShovel -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1092,DervishDamage,BaseFX,DervishDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1090,DogBiteDamage,BaseFX,DogBiteDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1089,DudeSuicideDamage,BaseFX,DudeSuicideDamage -> ExplodedDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1087,ElectricalDamage,BaseFX,ElectricalDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1047,ExplodedDamage,BaseFX,ExplodedDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1070,ExtinguishDamage,BaseFX,ExtinguishDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1086,FireExplodedDamage,BaseFX,FireExplodedDamage -> BurnedDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1085,FistsDamage,BaseFX,FistsDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1084,FistsDamageNonLethal,BaseFX,FistsDamageNonLethal -> BodyDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1083,FlashBangDamage,BaseFX,FlashBangDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1082,FlyingSledgeDamage,BaseFX,FlyingSledgeDamage -> SledgeDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1081,GonorrheaDamage,BaseFX,GonorrheaDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1080,GrenadeDamage,BaseFX,GrenadeDamage -> ExplodedDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1079,KickingDamage,BaseFX,KickingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1051,MacheteDamage,BaseFX,MacheteDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1078,MacheteDamageShovel,BaseFX,MacheteDamageShovel -> MacheteDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1077,MachineGunDamage,BaseFX,MachineGunDamage -> BulletDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1076,MinigunDamage,BaseFX,MinigunDamage -> SuperRifleDamage -> RifleDamage -> BulletDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1075,NapalmDamage,BaseFX,NapalmDamage -> BurnedDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1074,NoKillDamage,BaseFX,NoKillDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1065,OnFireDamage,BaseFX,OnFireDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1036,P2Damage,BaseFX,P2Damage -> DamageType -> Actor -> Object,1,GetPawnDamageEffect,bCanKill:bool;bNoKillPlayers:bool;bMeleeDamage:bool;bAllowZThrow:bool;bIgnoreTeams:bool,Y
+1063,RifleDamage,BaseFX,RifleDamage -> BulletDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1071,RocketDamage,BaseFX,RocketDamage -> ExplodedDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1057,ScytheDamage,BaseFX,ScytheDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1067,ShotGunDamage,BaseFX,ShotGunDamage -> BulletDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1072,ShovelDamage,BaseFX,ShovelDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1056,SledgeDamage,BaseFX,SledgeDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1073,SmashDamage,BaseFX,SmashDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1088,SuperBulletDamage,BaseFX,SuperBulletDamage -> BulletDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1064,SuperRifleDamage,BaseFX,SuperRifleDamage -> RifleDamage -> BulletDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1091,SuperShotgunBodyDamage,BaseFX,SuperShotgunBodyDamage -> ScytheDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1093,SuperShotgunDamage,BaseFX,SuperShotgunDamage -> ShotGunDamage -> BulletDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1100,UrineDamage,BaseFX,UrineDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1108,VomitDamage,BaseFX,VomitDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1111,WindowJumpThroughDamage,BaseFX,WindowJumpThroughDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+1149,SuicideBomber,BasePeople,SuicideBomber -> Fanatics -> Bystander -> AWPerson -> PersonPawn -> MpPawn -> P2MoCapPawn -> P2Pawn -> FPSPawn -> Pawn -> Actor -> Object,3,Died;Trigger;PostBeginPlay,bSuicided:bool;TimedMarkerMade:class,Y
+1163,SuicideBomberExplosion,BasePeople,SuicideBomberExplosion -> GrenadeExplosion -> P2Explosion -> Explosion -> Wemitter -> P2Emitter -> Emitter -> Actor -> Object,0,,,Y
+1141,SuicideBomberMarker,BasePeople,SuicideBomberMarker -> TimedMarker -> Keypoint -> Actor -> Object,2,NotifyControllersStatic;NotifyControllers,,Y
+1350,Crushed,Engine,Crushed -> DamageType -> Actor -> Object,0,,,Y
+1295,DamageType,Engine,DamageType -> Actor -> Object,6,GetPawnDamageEffect;SuicideMessage;IsOfType;GetPawnDamageEmitter;DeathMessage;GetPawnDamageSound,DeathString:string;ViewFlash:float;ViewFog:vector;DamageEffect:class;DamageWeaponName:string;bArmorStops:bool;bInstantHit:bool;bFastInstantHit:bool;GibModifier:float;PawnDamageEffect:class;PawnDamageEmitter:class;PawnDamageSounds:array;LowGoreDamageEffect:class;LowGoreDamageEmitter:class;LowGoreDamageSounds:array;LowDetailEffect:class;LowDetailEmitter:class;FlashScale:float;FlashFog:vector;DamageDesc:int;DamageThreshold:int;DamageKick:vector,Y
+1401,Gibbed,Engine,Gibbed -> DamageType -> Actor -> Object,0,,,Y
+1402,Suicided,Engine,Suicided -> DamageType -> Actor -> Object,0,,,Y
+1416,fell,Engine,fell -> DamageType -> Actor -> Object,0,,,Y
+2022,MrDKNadeDamage,Inventory,MrDKNadeDamage -> ExplodedDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+2356,MutAlwaysGib,MultiStuff,MutAlwaysGib -> Mutator -> Info -> Actor -> Object,2,ModifyPlayer;MutatorIsAllowed,,Y
+2389,ProtestSignDamage,P2R,ProtestSignDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+370,MonsterBitchDigestionDamage,PLFX,MonsterBitchDigestionDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+368,MonsterBitchInhaleDamage,PLFX,MonsterBitchInhaleDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+367,MonsterBitchMeleeDamage,PLFX,MonsterBitchMeleeDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+364,MutantChampBiteDamage,PLFX,MutantChampBiteDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+344,MutantChampFireballDamage,PLFX,MutantChampFireballDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+362,MutantChampMeleeDamage,PLFX,MutantChampMeleeDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+333,ObeseBitchMeleeDamage,PLFX,ObeseBitchMeleeDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+358,PisstrapMeleeDamage,PLFX,PisstrapMeleeDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+351,SlimBitchKatanaDamage,PLFX,SlimBitchKatanaDamage -> CuttingDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+328,UrineGlobDamage,PLFX,UrineGlobDamage -> UrineDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+455,BeanBagGunDamage,PLInventory,BeanBagGunDamage -> BodyDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+447,EnsmallenDamage,PLInventory,EnsmallenDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+485,PL_DildoDamage,PLInventory,PL_DildoDamage -> BatonDamage -> BludgeonDamage -> BloodMakingDamage -> P2Damage -> DamageType -> Actor -> Object,0,,,Y
+45,FellOutOfMapVolume,Postal2Game,FellOutOfMapVolume -> PhysicsVolume -> Volume -> Brush -> Actor -> Object,1,PawnEnteredVolume,,Y

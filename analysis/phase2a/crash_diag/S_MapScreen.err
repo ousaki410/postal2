@@ -1,0 +1,8 @@
+PropertyTag value size error for 'Postal2Game.MapScreen.ErrandPositions: Expected: 85, Actual: 1
+PropertyTag value size error for 'Postal2Game.MapScreen.CrossoutTex: Expected: 9, Actual: 1
+PropertyTag value size error for 'Postal2Game.MapScreen.HaterDesPositions: Expected: 73, Actual: 1
+PropertyTag value size error for 'Postal2Game.MapScreen.HaterPicPositions: Expected: 73, Actual: 1
+PropertyTag value size error for 'Postal2Game.MapScreen.WritingSounds: Expected: 5, Actual: 1
+PropertyTag value size error for 'Postal2Game.MapScreen.DudeGoHomeSounds: Expected: 3, Actual: 1
+PropertyTag value size error for 'Postal2Game.MapScreen.DudeLostOnMap: Expected: 9, Actual: 1
+PropertyTag value size error for 'Postal2Game.MapScreen.MapPositions: Expected: 961, Actual: 1

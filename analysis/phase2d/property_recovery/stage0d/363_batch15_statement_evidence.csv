@@ -1,0 +1,2166 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+2169,ACTION_PawnHealth,Kizoky,7,9,PARSED,NewHealth,"
+
+var(Action) float NewHealth;","
+
+var(Action) float NewHealth;",
+2169,ACTION_PawnHealth,Kizoky,9,10,PARSED,NewHealthMax,"					// Sets Pawn.Health value (0 = no change, to kill a pawn use ACTION_DamageActors, ACTION_KillPawns, or ACTION_DestroyActor)
+var(Action) float NewHealthMax;","					                                                                                                                           
+var(Action) float NewHealthMax;",
+2169,ACTION_PawnHealth,Kizoky,10,11,PARSED,DeltaHealth,"					// Sets FPSPawn.HealthMax value (0 = no change)
+var(Action) float DeltaHealth;","					                                               
+var(Action) float DeltaHealth;",
+2169,ACTION_PawnHealth,Kizoky,11,12,PARSED,DeltaHealthMax,"					// Changes Pawn.Health value by this much (negative = reduces health, positive = restores health) Will not go above FPSPawn.HealthMax or below 1
+var(Action) float DeltaHealthMax;","					                                                                                                                                                
+var(Action) float DeltaHealthMax;",
+2169,ACTION_PawnHealth,Kizoky,12,13,PARSED,bNewHealthAsPercentOfCurrent,"				// Changes FPSPawn.HealthMax value by this much (negative = reduces health max, positive = increases health max) Will not go below 0
+var(Action) bool bNewHealthAsPercentOfCurrent;","				                                                                                                                                    
+var(Action) bool bNewHealthAsPercentOfCurrent;",
+2169,ACTION_PawnHealth,Kizoky,13,14,PARSED,bNewHealthAsPercentOfMax,"	// If true, NewHealth value is treated as a percent of the CURRENT Pawn.Health value (1.0 = full, 0.5 = half, etc.)
+var(Action) bool bNewHealthAsPercentOfMax;","	                                                                                                                   
+var(Action) bool bNewHealthAsPercentOfMax;",
+2169,ACTION_PawnHealth,Kizoky,14,15,PARSED,bNewHealthMaxAsPercent,"		// If true, NewHealth value is treated as a percent of the CURRENT FPSPawn.HealthMax value (1.0 = full, 0.5 = half, etc.)
+var(Action) bool bNewHealthMaxAsPercent;","		                                                                                                                         
+var(Action) bool bNewHealthMaxAsPercent;",
+2169,ACTION_PawnHealth,Kizoky,15,16,PARSED,bIgnoreCrackHealth,"		// If true, NewHealthMax value is treated as a percent of the current FPSPawn.HealthMax value (1.0 = full, 0.5 = half, etc.)
+var(Action) bool bIgnoreCrackHealth;","		                                                                                                                            
+var(Action) bool bIgnoreCrackHealth;",
+2169,ACTION_PawnHealth,Kizoky,16,17,PARSED,PawnTag,"			// If true, does not take current crack usage into consideration of the pawn's max health (by default it does)
+var(Action) name PawnTag;","			                                                                                                              
+var(Action) name PawnTag;",
+2170,ACTION_SendPlayer,STP,21,23,PARSED,Where,"
+
+var(Action) EWhere Where;","
+
+var(Action) EWhere Where;",
+2170,ACTION_SendPlayer,STP,23,24,PARSED,URL,"			// Where to send him
+var(Action) String URL;","			                     
+var(Action) String URL;",
+2170,ACTION_SendPlayer,STP,24,25,PARSED,bNice,"				// URL (if needed)
+var(Action) bool bNice;","				                   
+var(Action) bool bNice;",
+2170,ACTION_SendPlayer,STP,25,26,PARSED,bTakeHisInventory,"				// Nice guy or not (if needed)
+var(Action) bool bTakeHisInventory;","				                               
+var(Action) bool bTakeHisInventory;",
+2170,ACTION_SendPlayer,STP,26,27,PARSED,bQuit,"	// Take all the dude's inventory before you send him
+var(Action) bool bQuit;","	                                                     
+var(Action) bool bQuit;",
+2170,ACTION_SendPlayer,Kizoky,21,23,PARSED,Where,"
+
+var(Action) EWhere Where;","
+
+var(Action) EWhere Where;",
+2170,ACTION_SendPlayer,Kizoky,23,24,PARSED,URL,"			// Where to send him
+var(Action) String URL;","			                    
+var(Action) String URL;",
+2170,ACTION_SendPlayer,Kizoky,24,25,PARSED,bNice,"				// URL (if needed)
+var(Action) bool bNice;","				                  
+var(Action) bool bNice;",
+2170,ACTION_SendPlayer,Kizoky,25,26,PARSED,bTakeHisInventory,"				// Nice guy or not (if needed)
+var(Action) bool bTakeHisInventory;","				                              
+var(Action) bool bTakeHisInventory;",
+2170,ACTION_SendPlayer,Kizoky,26,27,PARSED,bQuit,"	// Take all the dude's inventory before you send him
+var(Action) bool bQuit;","	                                                    
+var(Action) bool bQuit;",
+2170,ACTION_SendPlayer,Kizoky,27,28,PARSED,LoadScreen,"				// Whether this is a quit (versus a game over)
+var(Action) Texture LoadScreen;","				                                              
+var(Action) Texture LoadScreen;",
+2171,ACTION_DoorMover,Kizoky,19,30,PARSED,DoorTag,"
+
+/*
+var(Action) enum EDoorAction
+{
+	DA_Nothing,				// Does nothing
+	DA_OpenDoor_FromFront,	// Opens door from the front
+	DA_OpenDoor_FromBack	// Opens door from the back
+} DoorAction;				// Action to take (besides setting values)
+*/
+
+var(Action) Name DoorTag;","
+
+  
+                            
+ 
+                               
+                                                    
+                                                 
+                                                           
+  
+
+var(Action) Name DoorTag;",
+2171,ACTION_DoorMover,Kizoky,30,31,PARSED,NewLockedFront,"	// Tag of DoorMover(s) to alter.
+var(Action) EToggleValue NewLockedFront;","	                                
+var(Action) EToggleValue NewLockedFront;",
+2171,ACTION_DoorMover,Kizoky,31,32,PARSED,NewLockedBack,"
+var(Action) EToggleValue NewLockedBack;","
+var(Action) EToggleValue NewLockedBack;",
+2171,ACTION_DoorMover,Kizoky,32,33,PARSED,NewStaysLocked,"
+var(Action) EToggleValue NewStaysLocked;","
+var(Action) EToggleValue NewStaysLocked;",
+2172,ChangeViewTrigger,Kizoky,1,9,PARSED,NewView,"
+
+var() enum EChangeViewType
+{
+	VT_SingleActorView,	// view changes to actor designated by ViewTag
+	VT_MultipleActorView,	// view cycles through all actors designated by ViewTag
+	VT_CurrentLeaderView,	// view changes to current leader
+	VT_TeammateView,	// view changes to some non-jailed teammate
+} NewView;","
+
+var() enum EChangeViewType
+{
+	VT_SingleActorView,	                                              
+	VT_MultipleActorView,	                                                       
+	VT_CurrentLeaderView,	                                 
+	VT_TeammateView,	                                           
+} NewView;",
+2172,ChangeViewTrigger,Kizoky,9,11,PARSED,CameraChangeTime,"
+
+var() float CameraChangeTime;","
+
+var() float CameraChangeTime;",
+2172,ChangeViewTrigger,Kizoky,11,12,PARSED,ViewTag,"	// how long to wait before finding the next actor with this tag
+var() name ViewTag;","	                                                               
+var() name ViewTag;",
+2172,ChangeViewTrigger,Kizoky,12,13,PARSED,BeginViewingMessage,"	// view changes to actor with this tag
+var() string BeginViewingMessage;","	                                      
+var() string BeginViewingMessage;",
+2172,ChangeViewTrigger,Kizoky,13,14,PARSED,EndViewingMessage,"
+var() string EndViewingMessage;","
+var() string EndViewingMessage;",
+2172,ChangeViewTrigger,Kizoky,14,16,PARSED,ViewingList,"	// tell the player they're done viewing
+
+var array<PlayerController> ViewingList;","	                                       
+
+var array<PlayerController> ViewingList;",
+2172,ChangeViewTrigger,Kizoky,16,17,PARSED,CurrentView,"
+var Actor CurrentView;","
+var Actor CurrentView;",
+2173,ACTION_PropAnimated,Kizoky,11,16,PARSED,AffectedActorTag,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc
+///////////////////////////////////////////////////////////////////////////////
+var(Action) name AffectedActorTag;","
+
+                                                                               
+                           
+                                                                               
+var(Action) name AffectedActorTag;",
+2173,ACTION_PropAnimated,Kizoky,16,24,PARSED,ActionType,"	// Tag of PropAnimated to alter (one or many)
+var(Action) enum EActionType {
+	EA_StartOver,					// Restarts entire AnimAction from the very beginning
+	EA_RestartCurrent,				// Restarts *current* animation
+	EA_NextAnim,					// Skips to the next animation. Ignores loop value
+	EA_LoopCurrent,					// Loops current animation, using specified LoopCount value (0 = infinite)
+	EA_LoopAll,						// Loops all animations, using specified LoopCount value (0 = infinite, -1 = infinite and pick random animations)
+	EA_SetNew						// Replaces AnimAction with a new one defined here
+} ActionType;","	                                             
+var(Action) enum EActionType {
+	EA_StartOver,					                                                     
+	EA_RestartCurrent,				                               
+	EA_NextAnim,					                                                  
+	EA_LoopCurrent,					                                                                          
+	EA_LoopAll,						                                                                                                                 
+	EA_SetNew						                                                  
+} ActionType;",
+2173,ACTION_PropAnimated,Kizoky,24,25,PARSED,LoopCount,"
+var(Action) int LoopCount;","
+var(Action) int LoopCount;",
+2173,ACTION_PropAnimated,Kizoky,25,26,PARSED,AnimAction,"			// New LoopCount for EA_LoopCurrent and EA_LoopAll
+var(Action) export editinline CustomAnimAction AnimAction;","			                                                  
+var(Action) export editinline CustomAnimAction AnimAction;",export|editinline
+2175,ErrandGoalGetPickup,STP,8,13,PARSED,PickupClassName,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var () Name	PickupClassName;","
+
+                                                                                
+        
+                                                                                
+var () Name	PickupClassName;",
+2175,ErrandGoalGetPickup,STP,13,15,PARSED,PickupTag,"	// Class of item we want to trigger
+								// the end of the errand
+var () Name	PickupTag;","	                                    
+								                         
+var () Name	PickupTag;",
+2175,ErrandGoalGetPickup,Kizoky,8,13,PARSED,PickupClassName,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var () Name	PickupClassName;","
+
+                                                                               
+       
+                                                                               
+var () Name	PickupClassName;",
+2175,ErrandGoalGetPickup,Kizoky,13,15,PARSED,PickupTag,"	// Class of item we want to trigger
+								// the end of the errand
+var () Name	PickupTag;","	                                   
+								                        
+var () Name	PickupTag;",
+2176,ACTION_P2Screen,STP,20,22,PARSED,Screen,"
+
+var(Action) EScreens Screen;","
+
+var(Action) EScreens Screen;",
+2176,ACTION_P2Screen,STP,22,23,PARSED,bMapRevealErrands,"			// which screen
+var(Action) bool bMapRevealErrands;","			                
+var(Action) bool bMapRevealErrands;",
+2176,ACTION_P2Screen,STP,23,24,PARSED,bMapRevealHaters,"		// map screen: whether to reveal new errand(s)
+var(Action) bool bMapRevealHaters;","		                                               
+var(Action) bool bMapRevealHaters;",
+2176,ACTION_P2Screen,Kizoky,20,22,PARSED,Screen,"
+
+var(Action) EScreens Screen;","
+
+var(Action) EScreens Screen;",
+2176,ACTION_P2Screen,Kizoky,22,23,PARSED,bMapRevealErrands,"			// which screen
+var(Action) bool bMapRevealErrands;","			               
+var(Action) bool bMapRevealErrands;",
+2176,ACTION_P2Screen,Kizoky,23,24,PARSED,bMapRevealHaters,"		// map screen: whether to reveal new errand(s)
+var(Action) bool bMapRevealHaters;","		                                              
+var(Action) bool bMapRevealHaters;",
+2177,TriggeredProjector,Kizoky,7,11,PARSED,bActive,"
+
+///////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////
+var(Projector) bool bActive;","
+
+                                                                               
+                                                                               
+var(Projector) bool bActive;",
+2178,ErrandGoalGetInvClass,STP,9,14,PARSED,InvClassName,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var () Name		InvClassName;","
+
+                                                                                
+        
+                                                                                
+var () Name		InvClassName;",
+2178,ErrandGoalGetInvClass,Kizoky,9,14,PARSED,InvClassName,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var () Name		InvClassName;","
+
+                                                                               
+       
+                                                                               
+var () Name		InvClassName;",
+2180,ACTION_IfDynamicVariable,Kizoky,8,13,PARSED,VarName,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc.
+///////////////////////////////////////////////////////////////////////////////
+var(Action) Name VarName;","
+
+                                                                               
+                            
+                                                                               
+var(Action) Name VarName;",
+2180,ACTION_IfDynamicVariable,Kizoky,13,14,PARSED,VarType,"		// Variable name to check
+var(Action) GameState.EVarType VarType;","		                         
+var(Action) GameState.EVarType VarType;",
+2180,ACTION_IfDynamicVariable,Kizoky,14,15,PARSED,Operator,"	// Variable type to check (number or string)
+var(Action) GameState.EOperatorCheck Operator;","	                                            
+var(Action) GameState.EOperatorCheck Operator;",
+2180,ACTION_IfDynamicVariable,Kizoky,15,16,PARSED,Number,"	// Operator to perform (equals, not equals etc)
+var(Action) float Number;","	                                               
+var(Action) float Number;",
+2180,ACTION_IfDynamicVariable,Kizoky,16,17,PARSED,Text,"		// Number to compare
+var(Action) string Text;","		                    
+var(Action) string Text;",
+2181,ACTION_ChangeNPCValue,STP,17,19,PARSED,ChangeValue,"
+
+var(Action) EValue	ChangeValue;","
+
+var(Action) EValue	ChangeValue;",
+2181,ACTION_ChangeNPCValue,STP,19,20,PARSED,ChangeNumber,"
+var(Action) float	ChangeNumber;","
+var(Action) float	ChangeNumber;",
+2181,ACTION_ChangeNPCValue,STP,20,21,PARSED,ChangeBoolean,"
+var(Action) bool	ChangeBoolean;","
+var(Action) bool	ChangeBoolean;",
+2181,ACTION_ChangeNPCValue,STP,21,22,PARSED,NPCTag,"
+var(Action) name	NPCTag;","
+var(Action) name	NPCTag;",
+2181,ACTION_ChangeNPCValue,Kizoky,17,19,PARSED,ChangeValue,"
+
+var(Action) EValue	ChangeValue;","
+
+var(Action) EValue	ChangeValue;",
+2181,ACTION_ChangeNPCValue,Kizoky,19,20,PARSED,ChangeNumber,"
+var(Action) float	ChangeNumber;","
+var(Action) float	ChangeNumber;",
+2181,ACTION_ChangeNPCValue,Kizoky,20,21,PARSED,ChangeBoolean,"
+var(Action) bool	ChangeBoolean;","
+var(Action) bool	ChangeBoolean;",
+2181,ACTION_ChangeNPCValue,Kizoky,21,22,PARSED,NPCTag,"
+var(Action) name	NPCTag;","
+var(Action) name	NPCTag;",
+2182,TriggeredHint,STP,11,18,PARSED,HintText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var(Trigger) localized String		HintText;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var(Trigger) localized String		HintText;",localized
+2182,TriggeredHint,STP,18,19,PARSED,HintLifetime,"
+var(Trigger) float					HintLifetime;","
+var(Trigger) float					HintLifetime;",
+2182,TriggeredHint,STP,19,20,PARSED,HintSound,"
+var(Trigger) Sound					HintSound;","
+var(Trigger) Sound					HintSound;",
+2182,TriggeredHint,Kizoky,11,18,PARSED,HintText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var(Trigger) localized String		HintText;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var(Trigger) localized String		HintText;",localized
+2182,TriggeredHint,Kizoky,18,19,PARSED,HintLifetime,"
+var(Trigger) float					HintLifetime;","
+var(Trigger) float					HintLifetime;",
+2182,TriggeredHint,Kizoky,19,20,PARSED,HintSound,"
+var(Trigger) Sound					HintSound;","
+var(Trigger) Sound					HintSound;",
+2183,PickupSpawner,Kizoky,2,5,PARSED,bAllowMovement,"
+
+// SpawnedPickup Properties
+var(SpawnedPickup) bool bAllowMovement;","
+
+                           
+var(SpawnedPickup) bool bAllowMovement;",
+2183,PickupSpawner,Kizoky,5,6,PARSED,DestroyTime,"				// If true, spawned pickup can be kicked etc.
+var(SpawnedPickup) float DestroyTime;","				                                             
+var(SpawnedPickup) float DestroyTime;",
+2183,PickupSpawner,Kizoky,6,7,PARSED,MyStaticMesh,"				// If not picked up before this amount of time passes, pickup will vanish
+var(SpawnedPickup) StaticMesh MyStaticMesh;","				                                                                         
+var(SpawnedPickup) StaticMesh MyStaticMesh;",
+2183,PickupSpawner,Kizoky,7,8,PARSED,MyTag,"			// Static mesh to assign to pickup
+var(SpawnedPickup) name MyTag;","			                                  
+var(SpawnedPickup) name MyTag;",
+2183,PickupSpawner,Kizoky,8,9,PARSED,MyEvent,"						// Tag to assign to pickup
+var(SpawnedPickup) name MyEvent;","						                          
+var(SpawnedPickup) name MyEvent;",
+2183,PickupSpawner,Kizoky,9,10,PARSED,PickupClass,"					// Event to assign to pickup
+var(SpawnedPickup) class<Pickup> PickupClass;","					                            
+var(SpawnedPickup) class<Pickup> PickupClass;",
+2183,PickupSpawner,Kizoky,10,13,PARSED,AmountToAdd,"		// Class of pickup to spawn
+
+// SpawnedPowerup Properties
+var(SpawnedPowerup) float AmountToAdd;","		                           
+
+                            
+var(SpawnedPowerup) float AmountToAdd;",
+2183,PickupSpawner,Kizoky,13,14,PARSED,bTainted,"				// Number of pickups this should grant
+var(SpawnedPowerup) bool bTainted;","				                                      
+var(SpawnedPowerup) bool bTainted;",
+2183,PickupSpawner,Kizoky,14,17,PARSED,Ammo,"					// Whether it's been tainted/pissed on/etc.
+
+// SpawnedWeapon Properties
+var(SpawnedWeapon) int Ammo;","					                                           
+
+                           
+var(SpawnedWeapon) int Ammo;",
+2185,ACTION_AttachActor,Kizoky,5,7,PARSED,RiderTag,"
+
+var() name RiderTag;","
+
+var() name RiderTag;",
+2185,ACTION_AttachActor,Kizoky,7,8,PARSED,TargetTag,"			// Tag of actor to attach
+var() name TargetTag;","			                         
+var() name TargetTag;",
+2185,ACTION_AttachActor,Kizoky,8,9,PARSED,TargetBone,"			// Tag of target actor to attach to
+var() name TargetBone;","			                                   
+var() name TargetBone;",
+2185,ACTION_AttachActor,Kizoky,9,10,PARSED,RelativeLocation,"			// Bone of target actor to attach to
+var() vector RelativeLocation;","			                                    
+var() vector RelativeLocation;",
+2185,ACTION_AttachActor,Kizoky,10,11,PARSED,RelativeRotation,"
+var() rotator RelativeRotation;","
+var() rotator RelativeRotation;",
+2186,ActorModifier,Kizoky,9,14,PARSED,ActorTag,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc.
+///////////////////////////////////////////////////////////////////////////////
+var() name ActorTag;","
+
+                                                                               
+                            
+                                                                               
+var() name ActorTag;",
+2186,ActorModifier,Kizoky,14,15,PARSED,NewSkins,"			// Tag of actor to modify
+var() array<Material> NewSkins;","			                         
+var() array<Material> NewSkins;",
+2186,ActorModifier,Kizoky,15,16,PARSED,NewStaticMesh,"	// Skins to apply to actor (NO CHANGE IS MADE IF EMPTY)
+var() StaticMesh NewStaticMesh;","	                                                       
+var() StaticMesh NewStaticMesh;",
+2186,ActorModifier,Kizoky,16,17,PARSED,NewTexture,"	// Static Mesh to apply to actor (no change is made if None)
+var() Material NewTexture;","	                                                            
+var() Material NewTexture;",
+2187,AnimatingFlag,STP,26,27,PARSED,PlusMinusDegrees,"
+var() float				PlusMinusDegrees;","
+var() float				PlusMinusDegrees;",
+2187,AnimatingFlag,STP,27,29,PARSED,AnimRates,"
+
+var() array<float>		AnimRates;","
+
+var() array<float>		AnimRates;",
+2187,AnimatingFlag,STP,29,30,PARSED,RateNum,"
+var int					RateNum;","
+var int					RateNum;",
+2187,AnimatingFlag,STP,30,32,PARSED,LastTime,"
+
+var float				LastTime;","
+
+var float				LastTime;",
+2187,AnimatingFlag,STP,32,33,PARSED,ElapsedTime,"
+var float				ElapsedTime;","
+var float				ElapsedTime;",
+2187,AnimatingFlag,STP,33,34,PARSED,OriginalRot,"
+var rotator				OriginalRot;","
+var rotator				OriginalRot;",
+2187,AnimatingFlag,Kizoky,26,27,PARSED,PlusMinusDegrees,"
+var() float				PlusMinusDegrees;","
+var() float				PlusMinusDegrees;",
+2187,AnimatingFlag,Kizoky,27,29,PARSED,AnimRates,"
+
+var() array<float>		AnimRates;","
+
+var() array<float>		AnimRates;",
+2187,AnimatingFlag,Kizoky,29,30,PARSED,RateNum,"
+var int					RateNum;","
+var int					RateNum;",
+2187,AnimatingFlag,Kizoky,30,32,PARSED,LastTime,"
+
+var float				LastTime;","
+
+var float				LastTime;",
+2187,AnimatingFlag,Kizoky,32,33,PARSED,ElapsedTime,"
+var float				ElapsedTime;","
+var float				ElapsedTime;",
+2187,AnimatingFlag,Kizoky,33,34,PARSED,OriginalRot,"
+var rotator				OriginalRot;","
+var rotator				OriginalRot;",
+2188,ACTION_AIDisturbance,STP,10,12,PARSED,DisturbanceMarker,"
+
+var (Action) class<TimedMarker> DisturbanceMarker;","
+
+var (Action) class<TimedMarker> DisturbanceMarker;",
+2188,ACTION_AIDisturbance,STP,12,13,PARSED,bPlayerDidIt,"
+var (Action) bool bPlayerDidIt;","
+var (Action) bool bPlayerDidIt;",
+2188,ACTION_AIDisturbance,STP,13,14,PARSED,NPCDidItTag,"		// Player did this
+var (Action) name NPCDidItTag;","		                   
+var (Action) name NPCDidItTag;",
+2188,ACTION_AIDisturbance,STP,14,15,PARSED,ThingDoneToTag,"		// Other guy who did it
+var (Action) name ThingDoneToTag;","		                        
+var (Action) name ThingDoneToTag;",
+2188,ACTION_AIDisturbance,Kizoky,10,12,PARSED,DisturbanceMarker,"
+
+var (Action) class<TimedMarker> DisturbanceMarker;","
+
+var (Action) class<TimedMarker> DisturbanceMarker;",
+2188,ACTION_AIDisturbance,Kizoky,12,13,PARSED,bPlayerDidIt,"
+var (Action) bool bPlayerDidIt;","
+var (Action) bool bPlayerDidIt;",
+2188,ACTION_AIDisturbance,Kizoky,13,14,PARSED,NPCDidItTag,"		// Player did this
+var (Action) name NPCDidItTag;","		                  
+var (Action) name NPCDidItTag;",
+2188,ACTION_AIDisturbance,Kizoky,14,15,PARSED,ThingDoneToTag,"		// Other guy who did it
+var (Action) name ThingDoneToTag;","		                       
+var (Action) name ThingDoneToTag;",
+2189,ErrandGoalCompleteSuberrands,Kizoky,9,14,PARSED,SuberrandName,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var() array<String> SuberrandName;","
+
+                                                                               
+       
+                                                                               
+var() array<String> SuberrandName;",
+2190,Strippers,Kizoky,3,11,PARSED,MyAction,"
+
+var() enum ActionType
+{
+	AT_None,
+	AT_OnBed,
+	AT_Stand,
+	AT_Dance
+} MyAction;","
+
+var() enum ActionType
+{
+	AT_None,
+	AT_OnBed,
+	AT_Stand,
+	AT_Dance
+} MyAction;",
+2190,Strippers,Kizoky,13,15,PARSED,CheerSound,"
+
+var Sound CheerSound;","
+
+var Sound CheerSound;",
+2190,Strippers,Kizoky,15,16,PARSED,MyAnims,"
+var MeshAnimation MyAnims;","
+var MeshAnimation MyAnims;",
+2190,Strippers,Kizoky,16,17,PARSED,bInitialized,"
+var bool bInitialized;","
+var bool bInitialized;",
+2191,TriggeredPopupMsg,Kizoky,8,13,PARSED,Message,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc.
+///////////////////////////////////////////////////////////////////////////////
+var(Message) P2Hud.S_HudMsg Message;","
+
+                                                                               
+                            
+                                                                               
+var(Message) P2Hud.S_HudMsg Message;",
+2191,TriggeredPopupMsg,Kizoky,13,14,PARSED,Lifetime,"	// Message to display
+var(Message) float Lifetime;","	                     
+var(Message) float Lifetime;",
+2195,TriggeredBlockingVolume,Kizoky,16,21,PARSED,bCollisionStatus,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc.
+///////////////////////////////////////////////////////////////////////////////
+var bool bCollisionStatus;","
+
+                                                                               
+                            
+                                                                               
+var bool bCollisionStatus;",
+2195,TriggeredBlockingVolume,Kizoky,21,24,PARSED,bOCollideActors|bOCollideWorld|bOBlockActors|bOBlockPlayers|bOBlockZeroExtentTraces|bOBlockNonZeroExtentTraces|bOBlockKarma,"									// True if collision on, false if off.
+var bool bOCollideActors, bOCollideWorld, bOBlockActors,	// Saves initial collision values.
+			bOBlockPlayers, bOBlockZeroExtentTraces,
+			bOBlockNonZeroExtentTraces, bOBlockKarma;","									                                      
+var bool bOCollideActors, bOCollideWorld, bOBlockActors,	                                  
+			bOBlockPlayers, bOBlockZeroExtentTraces,
+			bOBlockNonZeroExtentTraces, bOBlockKarma;",
+2196,ErrandGoalGiveInventory,STP,8,13,PARSED,InvClassName,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var () Name	InvClassName;","
+
+                                                                                
+        
+                                                                                
+var () Name	InvClassName;",
+2196,ErrandGoalGiveInventory,STP,13,15,PARSED,GiveToMeTag,"		// Class of item we want to trigger
+								// the end of the errand
+var () Name	GiveToMeTag;","		                                    
+								                         
+var () Name	GiveToMeTag;",
+2196,ErrandGoalGiveInventory,Kizoky,8,13,PARSED,InvClassName,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var () Name	InvClassName;","
+
+                                                                               
+       
+                                                                               
+var () Name	InvClassName;",
+2196,ErrandGoalGiveInventory,Kizoky,13,15,PARSED,GiveToMeTag,"		// Class of item we want to trigger
+								// the end of the errand
+var () Name	GiveToMeTag;","		                                   
+								                        
+var () Name	GiveToMeTag;",
+2197,ACTION_DisplayHudMsg,STP,1,3,PARSED,HudMsgs,"
+
+var(Action) editinline array<P2HUD.S_HudMsg> HudMsgs;","
+
+var(Action) editinline array<P2HUD.S_HudMsg> HudMsgs;",editinline
+2197,ACTION_DisplayHudMsg,STP,3,4,PARSED,Lifetime,"
+var(Action) float Lifetime;","
+var(Action) float Lifetime;",
+2197,ACTION_DisplayHudMsg,Kizoky,1,3,PARSED,HudMsgs,"
+
+var(Action) editinline array<P2HUD.S_HudMsg> HudMsgs;","
+
+var(Action) editinline array<P2HUD.S_HudMsg> HudMsgs;",editinline
+2197,ACTION_DisplayHudMsg,Kizoky,3,4,PARSED,Lifetime,"
+var(Action) float Lifetime;","
+var(Action) float Lifetime;",
+2198,ACTION_Errand,STP,22,24,PARSED,ErrandAction,"
+
+var(Action) EErrandAction	ErrandAction;","
+
+var(Action) EErrandAction	ErrandAction;",
+2198,ACTION_Errand,STP,24,25,PARSED,UniqueName,"	// action to perform
+var(Action) String			UniqueName;","	                     
+var(Action) String			UniqueName;",
+2198,ACTION_Errand,STP,25,26,PARSED,UniqueTag,"		// errand name
+var(Action) Name			UniqueTag;","		               
+var(Action) Name			UniqueTag;",
+2198,ACTION_Errand,Kizoky,22,24,PARSED,ErrandAction,"
+
+var(Action) EErrandAction	ErrandAction;","
+
+var(Action) EErrandAction	ErrandAction;",
+2198,ACTION_Errand,Kizoky,24,25,PARSED,UniqueName,"	// action to perform
+var(Action) String			UniqueName;","	                    
+var(Action) String			UniqueName;",
+2198,ACTION_Errand,Kizoky,25,26,PARSED,UniqueTag,"		// errand name
+var(Action) Name			UniqueTag;","		              
+var(Action) Name			UniqueTag;",
+2198,ACTION_Errand,Kizoky,26,27,PARSED,GoalMet_SendToURL,"		// tag for errand goal
+var(Action) String			GoalMet_SendToURL;","		                      
+var(Action) String			GoalMet_SendToURL;",
+2199,ACTION_ChangeTag,Kizoky,7,9,PARSED,ChangeFrom,"
+
+var(Action) name ChangeFrom;","
+
+var(Action) name ChangeFrom;",
+2199,ACTION_ChangeTag,Kizoky,9,10,PARSED,ChangeTo,"	// Tags of actors you want to change. If left blank, changes the pawn's own tag (the one controlled by the scripted sequence)
+var(Action) name ChangeTo;","	                                                                                                                             
+var(Action) name ChangeTo;",
+2201,ACTION_StealPlayerInventory,Kizoky,10,12,UNPARSED,,"
+
+var(Action) array< class<Inventory> > ItemsToSteal;","
+
+var(Action) array< class<Inventory> > ItemsToSteal;",
+2201,ACTION_StealPlayerInventory,Kizoky,12,13,PARSED,bStealEverything,"					// Classes of Inventory to take from the player.
+var(Action) bool bStealEverything;","					                                                
+var(Action) bool bStealEverything;",
+2201,ACTION_StealPlayerInventory,Kizoky,13,14,PARSED,bRemovePickupsFromVolume,"									// If true, takes everything instead of the ItemsToSteal list.
+var(Action) bool bRemovePickupsFromVolume;","									                                                              
+var(Action) bool bRemovePickupsFromVolume;",
+2201,ACTION_StealPlayerInventory,Kizoky,14,15,PARSED,VolumeTag,"							// If true, also removes any loose pickups in Volume(s)
+var(Action) name VolumeTag;","							                                                       
+var(Action) name VolumeTag;",
+2202,ACTION_SuppressWeaponChangeSound,Kizoky,7,9,PARSED,SuppressDuration,"
+
+var(Action) float SuppressDuration;","
+
+var(Action) float SuppressDuration;",
+2203,ACTION_SetSaveAllowed,Kizoky,5,10,PARSED,bSaveAllowed,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc
+///////////////////////////////////////////////////////////////////////////////
+var(Action) bool bSaveAllowed;","
+
+                                                                               
+                           
+                                                                               
+var(Action) bool bSaveAllowed;",
+2204,ACTION_SetRagdollsAllowed,Kizoky,3,5,PARSED,bAllowRagdolls,"
+
+var(Action) bool bAllowRagdolls;","
+
+var(Action) bool bAllowRagdolls;",
+2206,ACTION_SetPauseAllowed,Kizoky,5,10,PARSED,bPauseAllowed,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc
+///////////////////////////////////////////////////////////////////////////////
+var(Action) bool bPauseAllowed;","
+
+                                                                               
+                           
+                                                                               
+var(Action) bool bPauseAllowed;",
+2208,ACTION_SetDynamicVariable,Kizoky,8,13,PARSED,VarName,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, enums, etc.
+///////////////////////////////////////////////////////////////////////////////
+var(Action) Name VarName;","
+
+                                                                               
+                            
+                                                                               
+var(Action) Name VarName;",
+2208,ACTION_SetDynamicVariable,Kizoky,13,14,PARSED,VarType,"					// Variable name to set
+var(Action) GameState.EVarType VarType;","					                       
+var(Action) GameState.EVarType VarType;",
+2208,ACTION_SetDynamicVariable,Kizoky,14,15,PARSED,Operator,"	// Variable type to set(number or string)
+var(Action) GameState.EOperatorSet Operator;","	                                         
+var(Action) GameState.EOperatorSet Operator;",
+2208,ACTION_SetDynamicVariable,Kizoky,15,16,PARSED,Number,"	// Operator to perform (+, *, or =)
+var(Action) float Number;","	                                   
+var(Action) float Number;",
+2208,ACTION_SetDynamicVariable,Kizoky,16,17,PARSED,Text,"					// Number to add, multiply, or set
+var(Action) string Text;","					                                  
+var(Action) string Text;",
+2208,ACTION_SetDynamicVariable,Kizoky,17,18,PARSED,bCurrentDayOnly,"					// Text to set
+var(Action) bool bCurrentDayOnly;","					              
+var(Action) bool bCurrentDayOnly;",
+2209,ErrandGoalUseUpInventory,Kizoky,7,12,PARSED,InvClassName,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+var() Name	InvClassName;","
+
+                                                                               
+       
+                                                                               
+var() Name	InvClassName;",
+2209,ErrandGoalUseUpInventory,Kizoky,12,13,PARSED,bAllowSubclass,"		// Class of item we want to trigger the end of the errand
+var() bool	bAllowSubclass;","		                                                         
+var() bool	bAllowSubclass;",
+2211,ACTION_SetMood,Kizoky,1,3,PARSED,Mood,"
+
+var(Action) Actor.EMood Mood;","
+
+var(Action) Actor.EMood Mood;",
+2211,ACTION_SetMood,Kizoky,3,4,PARSED,Amount,"					// Mood to set
+var(Action) float Amount;","					              
+var(Action) float Amount;",
+2213,ACTION_IfPlayerWeaponState,STP,8,10,PARSED,WeaponClass,"
+
+var(Action) class<Weapon> WeaponClass;","
+
+var(Action) class<Weapon> WeaponClass;",
+2213,ACTION_IfPlayerWeaponState,Kizoky,8,10,PARSED,WeaponClass,"
+
+var(Action) class<Weapon> WeaponClass;","
+
+var(Action) class<Weapon> WeaponClass;",
+2214,ACTION_VolumeTrigger,Kizoky,1,3,PARSED,Event,"
+
+var(Action) name Event;","
+
+var(Action) name Event;",
+2216,ACTION_Notify,STP,21,23,PARSED,NotifyType,"
+
+var(Action) ENotifyType NotifyType;","
+
+var(Action) ENotifyType NotifyType;",
+2216,ACTION_Notify,Kizoky,21,23,PARSED,NotifyType,"
+
+var(Action) ENotifyType NotifyType;","
+
+var(Action) ENotifyType NotifyType;",
+2217,ErrandGoalTag,STP,11,18,PARSED,UniqueTag,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+
+var () Name		UniqueTag;","
+
+
+                                                                                
+        
+                                                                                
+
+var () Name		UniqueTag;",
+2217,ErrandGoalTag,Kizoky,11,18,PARSED,UniqueTag,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars
+///////////////////////////////////////////////////////////////////////////////
+
+var () Name		UniqueTag;","
+
+
+                                                                               
+       
+                                                                               
+
+var () Name		UniqueTag;",
+2218,ACTION_ResizeActor,Kizoky,7,12,PARSED,ActorTag,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, consts, structs, etc.
+///////////////////////////////////////////////////////////////////////////////
+var(Action) Name ActorTag;","
+
+                                                                               
+                              
+                                                                               
+var(Action) Name ActorTag;",
+2218,ACTION_ResizeActor,Kizoky,12,13,PARSED,ResizePct,"		// Tag of actor(s) to resize
+var(Action) float ResizePct;","		                            
+var(Action) float ResizePct;",
+2218,ACTION_ResizeActor,Kizoky,13,14,PARSED,ResizeTime,"	// How much to scale by (2.0 = double, 0.5 = half etc)
+var(Action) float ResizeTime;","	                                                      
+var(Action) float ResizeTime;",
+2219,LineOfSightHint,STP,11,18,PARSED,HintText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var(LineOfSightTrigger) localized String		HintText;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var(LineOfSightTrigger) localized String		HintText;",localized
+2219,LineOfSightHint,STP,18,19,PARSED,HintSound,"
+var(LineOfSightTrigger) Sound					HintSound;","
+var(LineOfSightTrigger) Sound					HintSound;",
+2219,LineOfSightHint,STP,19,20,PARSED,bTriggerOnceOnly,"
+var(LineOfSightTrigger) bool					bTriggerOnceOnly;","
+var(LineOfSightTrigger) bool					bTriggerOnceOnly;",
+2219,LineOfSightHint,STP,20,21,PARSED,ReTriggerDelay,"
+var(LineOfSightTrigger) float					ReTriggerDelay;","
+var(LineOfSightTrigger) float					ReTriggerDelay;",
+2219,LineOfSightHint,Kizoky,11,18,PARSED,HintText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var(LineOfSightTrigger) localized String		HintText;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var(LineOfSightTrigger) localized String		HintText;",localized
+2219,LineOfSightHint,Kizoky,18,19,PARSED,HintSound,"
+var(LineOfSightTrigger) Sound					HintSound;","
+var(LineOfSightTrigger) Sound					HintSound;",
+2219,LineOfSightHint,Kizoky,19,20,PARSED,bTriggerOnceOnly,"
+var(LineOfSightTrigger) bool					bTriggerOnceOnly;","
+var(LineOfSightTrigger) bool					bTriggerOnceOnly;",
+2219,LineOfSightHint,Kizoky,20,21,PARSED,ReTriggerDelay,"
+var(LineOfSightTrigger) float					ReTriggerDelay;","
+var(LineOfSightTrigger) float					ReTriggerDelay;",
+2234,MpTeamInfo,STP,6,8,PARSED,TeamDescription,"
+
+var localized string TeamDescription;","
+
+var localized string TeamDescription;",localized
+2234,MpTeamInfo,STP,8,9,PARSED,TeamTexture,"
+var Texture TeamTexture;","
+var Texture TeamTexture;",
+2234,MpTeamInfo,STP,9,10,PARSED,TeamTextureNoMips,"		// replicated
+var Texture TeamTextureNoMips;","		              
+var Texture TeamTextureNoMips;",
+2234,MpTeamInfo,STP,10,11,PARSED,TeamWinSound,"	// recplicated
+var Sound TeamWinSound;","	               
+var Sound TeamWinSound;",
+2234,MpTeamInfo,STP,11,12,PARSED,TeamScoreSound,"
+var Sound TeamScoreSound;","
+var Sound TeamScoreSound;",
+2234,MpTeamInfo,STP,12,14,PARSED,DefaultRosterEntry,"
+
+var() RosterEntry DefaultRosterEntry;","
+
+var() RosterEntry DefaultRosterEntry;",
+2234,MpTeamInfo,STP,14,15,PARSED,Roster,"
+var() export editinline array<RosterEntry> Roster;","
+var() export editinline array<RosterEntry> Roster;",export|editinline
+2234,MpTeamInfo,STP,15,16,PARSED,AllowedTeamMembers,"
+var() class<MpPawn> AllowedTeamMembers[32];","
+var() class<MpPawn> AllowedTeamMembers[32];",
+2234,MpTeamInfo,STP,16,17,PARSED,TeamAlliance,"	// This exceeds our max team size, but it allows us to have lots of AVAILABLE characters
+var() byte TeamAlliance;","	                                                                                         
+var() byte TeamAlliance;",
+2234,MpTeamInfo,STP,17,18,PARSED,DesiredTeamSize,"
+var int DesiredTeamSize;","
+var int DesiredTeamSize;",
+2234,MpTeamInfo,STP,18,19,PARSED,AI,"
+var TeamAI AI;","
+var TeamAI AI;",
+2234,MpTeamInfo,STP,19,21,PARSED,RosterNames,"
+
+var array<string> RosterNames;","
+
+var array<string> RosterNames;",
+2234,MpTeamInfo,STP,21,22,PARSED,bSuitableForTeamGames,"  // promoted from Team/DM rosters
+var bool bSuitableForTeamGames;","                                   
+var bool bSuitableForTeamGames;",
+2234,MpTeamInfo,STP,22,23,PARSED,bHighlyHomogeneous,"		// some teams aren't suitable for team games (they're intended for deathmatch only)
+var bool bHighlyHomogeneous;","		                                                                                    
+var bool bHighlyHomogeneous;",
+2234,MpTeamInfo,Kizoky,6,8,PARSED,TeamDescription,"
+
+var localized string TeamDescription;","
+
+var localized string TeamDescription;",localized
+2234,MpTeamInfo,Kizoky,8,9,PARSED,TeamTexture,"
+var Texture TeamTexture;","
+var Texture TeamTexture;",
+2234,MpTeamInfo,Kizoky,9,10,PARSED,TeamTextureNoMips,"		// replicated
+var Texture TeamTextureNoMips;","		             
+var Texture TeamTextureNoMips;",
+2234,MpTeamInfo,Kizoky,10,11,PARSED,TeamWinSound,"	// recplicated
+var Sound TeamWinSound;","	              
+var Sound TeamWinSound;",
+2234,MpTeamInfo,Kizoky,11,12,PARSED,TeamScoreSound,"
+var Sound TeamScoreSound;","
+var Sound TeamScoreSound;",
+2234,MpTeamInfo,Kizoky,12,14,PARSED,DefaultRosterEntry,"
+
+var() RosterEntry DefaultRosterEntry;","
+
+var() RosterEntry DefaultRosterEntry;",
+2234,MpTeamInfo,Kizoky,14,15,PARSED,Roster,"
+var() export editinline array<RosterEntry> Roster;","
+var() export editinline array<RosterEntry> Roster;",export|editinline
+2234,MpTeamInfo,Kizoky,15,16,PARSED,AllowedTeamMembers,"
+var() class<MpPawn> AllowedTeamMembers[32];","
+var() class<MpPawn> AllowedTeamMembers[32];",
+2234,MpTeamInfo,Kizoky,16,17,PARSED,TeamAlliance,"	// This exceeds our max team size, but it allows us to have lots of AVAILABLE characters
+var() byte TeamAlliance;","	                                                                                        
+var() byte TeamAlliance;",
+2234,MpTeamInfo,Kizoky,17,18,PARSED,DesiredTeamSize,"
+var int DesiredTeamSize;","
+var int DesiredTeamSize;",
+2234,MpTeamInfo,Kizoky,18,19,PARSED,AI,"
+var TeamAI AI;","
+var TeamAI AI;",
+2234,MpTeamInfo,Kizoky,19,21,PARSED,RosterNames,"
+
+var array<string> RosterNames;","
+
+var array<string> RosterNames;",
+2234,MpTeamInfo,Kizoky,21,22,PARSED,bSuitableForTeamGames,"  // promoted from Team/DM rosters
+var bool bSuitableForTeamGames;","                                  
+var bool bSuitableForTeamGames;",
+2234,MpTeamInfo,Kizoky,22,23,PARSED,bHighlyHomogeneous,"		// some teams aren't suitable for team games (they're intended for deathmatch only)
+var bool bHighlyHomogeneous;","		                                                                                   
+var bool bHighlyHomogeneous;",
+2235,SquadAI,STP,6,8,PARSED,Team,"
+
+var MpTeamInfo Team;","
+
+var MpTeamInfo Team;",
+2235,SquadAI,STP,8,9,PARSED,SquadLeader,"
+var Controller SquadLeader;","
+var Controller SquadLeader;",
+2235,SquadAI,STP,9,10,PARSED,LeaderPRI,"
+var MpPlayerReplicationInfo LeaderPRI;","
+var MpPlayerReplicationInfo LeaderPRI;",
+2235,SquadAI,STP,10,11,PARSED,NextSquad,"
+var SquadAI NextSquad;","
+var SquadAI NextSquad;",
+2235,SquadAI,STP,11,12,PARSED,SquadObjective,"	// list of squads on a team
+var GameObjective SquadObjective;","	                            
+var GameObjective SquadObjective;",
+2235,SquadAI,STP,12,13,PARSED,Size,"
+var int Size;","
+var int Size;",
+2235,SquadAI,STP,13,14,PARSED,AlternatePath,"
+var AssaultPath AlternatePath;","
+var AssaultPath AlternatePath;",
+2235,SquadAI,STP,14,15,PARSED,SquadMembers,"	// path to use for attacking base
+var Bot SquadMembers;","	                                  
+var Bot SquadMembers;",
+2235,SquadAI,STP,15,16,PARSED,GatherThreshold,"
+var float GatherThreshold;","
+var float GatherThreshold;",
+2235,SquadAI,STP,16,17,PARSED,SupportString|DefendString|AttackString|HoldString|FreelanceString,"
+var localized string SupportString, DefendString, AttackString, HoldString, FreelanceString;","
+var localized string SupportString, DefendString, AttackString, HoldString, FreelanceString;",localized
+2235,SquadAI,STP,17,18,PARSED,SupportStringTrailer,"
+var localized string SupportStringTrailer;","
+var localized string SupportStringTrailer;",localized
+2235,SquadAI,STP,18,19,PARSED,CurrentOrders,"
+var name CurrentOrders;","
+var name CurrentOrders;",
+2235,SquadAI,STP,19,20,PARSED,Enemies,"
+var Pawn Enemies[8];","
+var Pawn Enemies[8];",
+2235,SquadAI,STP,20,21,PARSED,MaxSquadSize,"
+var int MaxSquadSize;","
+var int MaxSquadSize;",
+2235,SquadAI,STP,21,22,PARSED,bFreelance,"
+var bool bFreelance;","
+var bool bFreelance;",
+2235,SquadAI,STP,22,23,PARSED,bFreelanceAttack,"
+var bool bFreelanceAttack;","
+var bool bFreelanceAttack;",
+2235,SquadAI,STP,23,24,PARSED,bFreelanceDefend,"
+var bool bFreelanceDefend;","
+var bool bFreelanceDefend;",
+2235,SquadAI,STP,24,25,PARSED,FreelanceScripts,"
+var MpScriptedSequence FreelanceScripts;","
+var MpScriptedSequence FreelanceScripts;",
+2235,SquadAI,STP,25,27,PARSED,RestingFormation,"
+
+var RestingFormation RestingFormation;","
+
+var RestingFormation RestingFormation;",
+2235,SquadAI,STP,27,28,PARSED,RestingFormationClass,"
+var class<RestingFormation> RestingFormationClass;","
+var class<RestingFormation> RestingFormationClass;",
+2235,SquadAI,Kizoky,6,8,PARSED,Team,"
+
+var MpTeamInfo Team;","
+
+var MpTeamInfo Team;",
+2235,SquadAI,Kizoky,8,9,PARSED,SquadLeader,"
+var Controller SquadLeader;","
+var Controller SquadLeader;",
+2235,SquadAI,Kizoky,9,10,PARSED,LeaderPRI,"
+var MpPlayerReplicationInfo LeaderPRI;","
+var MpPlayerReplicationInfo LeaderPRI;",
+2235,SquadAI,Kizoky,10,11,PARSED,NextSquad,"
+var SquadAI NextSquad;","
+var SquadAI NextSquad;",
+2235,SquadAI,Kizoky,11,12,PARSED,SquadObjective,"	// list of squads on a team
+var GameObjective SquadObjective;","	                           
+var GameObjective SquadObjective;",
+2235,SquadAI,Kizoky,12,13,PARSED,Size,"
+var int Size;","
+var int Size;",
+2235,SquadAI,Kizoky,13,14,PARSED,AlternatePath,"
+var AssaultPath AlternatePath;","
+var AssaultPath AlternatePath;",
+2235,SquadAI,Kizoky,14,15,PARSED,SquadMembers,"	// path to use for attacking base
+var Bot SquadMembers;","	                                 
+var Bot SquadMembers;",
+2235,SquadAI,Kizoky,15,16,PARSED,GatherThreshold,"
+var float GatherThreshold;","
+var float GatherThreshold;",
+2235,SquadAI,Kizoky,16,17,PARSED,SupportString|DefendString|AttackString|HoldString|FreelanceString,"
+var localized string SupportString, DefendString, AttackString, HoldString, FreelanceString;","
+var localized string SupportString, DefendString, AttackString, HoldString, FreelanceString;",localized
+2235,SquadAI,Kizoky,17,18,PARSED,SupportStringTrailer,"
+var localized string SupportStringTrailer;","
+var localized string SupportStringTrailer;",localized
+2235,SquadAI,Kizoky,18,19,PARSED,CurrentOrders,"
+var name CurrentOrders;","
+var name CurrentOrders;",
+2235,SquadAI,Kizoky,19,20,PARSED,Enemies,"
+var Pawn Enemies[8];","
+var Pawn Enemies[8];",
+2235,SquadAI,Kizoky,20,21,PARSED,MaxSquadSize,"
+var int MaxSquadSize;","
+var int MaxSquadSize;",
+2235,SquadAI,Kizoky,21,22,PARSED,bFreelance,"
+var bool bFreelance;","
+var bool bFreelance;",
+2235,SquadAI,Kizoky,22,23,PARSED,bFreelanceAttack,"
+var bool bFreelanceAttack;","
+var bool bFreelanceAttack;",
+2235,SquadAI,Kizoky,23,24,PARSED,bFreelanceDefend,"
+var bool bFreelanceDefend;","
+var bool bFreelanceDefend;",
+2235,SquadAI,Kizoky,24,25,PARSED,FreelanceScripts,"
+var MpScriptedSequence FreelanceScripts;","
+var MpScriptedSequence FreelanceScripts;",
+2235,SquadAI,Kizoky,25,27,PARSED,RestingFormation,"
+
+var RestingFormation RestingFormation;","
+
+var RestingFormation RestingFormation;",
+2235,SquadAI,Kizoky,27,28,PARSED,RestingFormationClass,"
+var class<RestingFormation> RestingFormationClass;","
+var class<RestingFormation> RestingFormationClass;",
+2236,GameObjective,STP,2,4,PARSED,bDisabled,"
+
+var bool bDisabled;","
+
+var bool bDisabled;",
+2236,GameObjective,STP,4,5,PARSED,bFirstObjective,"		// true when objective has been destroyed
+var bool bFirstObjective;","		                                          
+var bool bFirstObjective;",
+2236,GameObjective,STP,5,6,PARSED,bTeamControlled," // First objective in list of objectives defended by same team
+var() bool bTeamControlled;","                                                                
+var() bool bTeamControlled;",
+2236,GameObjective,STP,6,7,PARSED,bAccruePoints,"	// disabling changes the objectives team rather than removing it
+var() bool bAccruePoints;","	                                                                 
+var() bool bAccruePoints;",
+2236,GameObjective,STP,7,9,PARSED,DefenderTeamIndex,"	// controlling team accrues points
+
+var() byte DefenderTeamIndex;","	                                   
+
+var() byte DefenderTeamIndex;",
+2236,GameObjective,STP,9,10,PARSED,StartTeam,"	// 0 = defended by team 0
+var byte StartTeam;","	                          
+var byte StartTeam;",
+2236,GameObjective,STP,10,11,PARSED,DefensePriority,"
+var() byte DefensePriority;","
+var() byte DefensePriority;",
+2236,GameObjective,STP,11,12,PARSED,Score,"	// Higher priority defended/attacked first
+var() int Score;","	                                           
+var() int Score;",
+2236,GameObjective,STP,12,13,PARSED,ObjectiveName,"			// score given to player that completes this objective
+var() localized string ObjectiveName;","			                                                       
+var() localized string ObjectiveName;",localized
+2236,GameObjective,STP,13,14,PARSED,DestructionMessage,"
+var() localized string DestructionMessage;","
+var() localized string DestructionMessage;",localized
+2236,GameObjective,STP,14,15,PARSED,LocationPrefix|LocationPostfix,"
+var() localized string LocationPrefix, LocationPostfix;","
+var() localized string LocationPrefix, LocationPostfix;",localized
+2236,GameObjective,STP,15,16,PARSED,DefenseScriptTags,"
+var() Name DefenseScriptTags;","
+var() Name DefenseScriptTags;",
+2236,GameObjective,STP,16,18,PARSED,NextObjective,"	// tags of scripts that are defense scripts
+
+var GameObjective NextObjective;","	                                            
+
+var GameObjective NextObjective;",
+2236,GameObjective,STP,18,19,PARSED,DefenseScripts,"	// list of objectives defended by the same team
+var MpScriptedSequence DefenseScripts;","	                                                
+var MpScriptedSequence DefenseScripts;",
+2236,GameObjective,STP,19,20,PARSED,DefenseSquad,"
+var SquadAI DefenseSquad;","
+var SquadAI DefenseSquad;",
+2236,GameObjective,STP,20,21,PARSED,AlternatePaths,"	// squad defending this objective;
+var AssaultPath AlternatePaths;","	                                   
+var AssaultPath AlternatePaths;",
+2236,GameObjective,STP,21,22,PARSED,AreaVolumeTag,"
+var() name AreaVolumeTag;","
+var() name AreaVolumeTag;",
+2236,GameObjective,STP,22,23,PARSED,MyBaseVolume,"
+var Volume MyBaseVolume;","
+var Volume MyBaseVolume;",
+2236,GameObjective,STP,23,24,PARSED,BaseExitTime,"
+var() float BaseExitTime;","
+var() float BaseExitTime;",
+2236,GameObjective,STP,24,25,PARSED,BaseRadius,"		// how long it takes to get entirely away from the base
+var() float BaseRadius;","		                                                        
+var() float BaseRadius;",
+2236,GameObjective,STP,25,27,PARSED,ObjectiveStringPrefix|ObjectiveStringSuffix,"			// radius of base
+
+var localized string ObjectiveStringPrefix, ObjectiveStringSuffix;","			                  
+
+var localized string ObjectiveStringPrefix, ObjectiveStringSuffix;",localized
+2236,GameObjective,Kizoky,2,4,PARSED,bDisabled,"
+
+var bool bDisabled;","
+
+var bool bDisabled;",
+2236,GameObjective,Kizoky,4,5,PARSED,bFirstObjective,"		// true when objective has been destroyed
+var bool bFirstObjective;","		                                         
+var bool bFirstObjective;",
+2236,GameObjective,Kizoky,5,6,PARSED,bTeamControlled," // First objective in list of objectives defended by same team
+var() bool bTeamControlled;","                                                               
+var() bool bTeamControlled;",
+2236,GameObjective,Kizoky,6,7,PARSED,bAccruePoints,"	// disabling changes the objectives team rather than removing it
+var() bool bAccruePoints;","	                                                                
+var() bool bAccruePoints;",
+2236,GameObjective,Kizoky,7,9,PARSED,DefenderTeamIndex,"	// controlling team accrues points
+
+var() byte DefenderTeamIndex;","	                                  
+
+var() byte DefenderTeamIndex;",
+2236,GameObjective,Kizoky,9,10,PARSED,StartTeam,"	// 0 = defended by team 0
+var byte StartTeam;","	                         
+var byte StartTeam;",
+2236,GameObjective,Kizoky,10,11,PARSED,DefensePriority,"
+var() byte DefensePriority;","
+var() byte DefensePriority;",
+2236,GameObjective,Kizoky,11,12,PARSED,Score,"	// Higher priority defended/attacked first
+var() int Score;","	                                          
+var() int Score;",
+2236,GameObjective,Kizoky,12,13,PARSED,ObjectiveName,"			// score given to player that completes this objective
+var() localized string ObjectiveName;","			                                                      
+var() localized string ObjectiveName;",localized
+2236,GameObjective,Kizoky,13,14,PARSED,DestructionMessage,"
+var() localized string DestructionMessage;","
+var() localized string DestructionMessage;",localized
+2236,GameObjective,Kizoky,14,15,PARSED,LocationPrefix|LocationPostfix,"
+var() localized string LocationPrefix, LocationPostfix;","
+var() localized string LocationPrefix, LocationPostfix;",localized
+2236,GameObjective,Kizoky,15,16,PARSED,DefenseScriptTags,"
+var() Name DefenseScriptTags;","
+var() Name DefenseScriptTags;",
+2236,GameObjective,Kizoky,16,18,PARSED,NextObjective,"	// tags of scripts that are defense scripts
+
+var GameObjective NextObjective;","	                                           
+
+var GameObjective NextObjective;",
+2236,GameObjective,Kizoky,18,19,PARSED,DefenseScripts,"	// list of objectives defended by the same team
+var MpScriptedSequence DefenseScripts;","	                                               
+var MpScriptedSequence DefenseScripts;",
+2236,GameObjective,Kizoky,19,20,PARSED,DefenseSquad,"
+var SquadAI DefenseSquad;","
+var SquadAI DefenseSquad;",
+2236,GameObjective,Kizoky,20,21,PARSED,AlternatePaths,"	// squad defending this objective;
+var AssaultPath AlternatePaths;","	                                  
+var AssaultPath AlternatePaths;",
+2236,GameObjective,Kizoky,21,22,PARSED,AreaVolumeTag,"
+var() name AreaVolumeTag;","
+var() name AreaVolumeTag;",
+2236,GameObjective,Kizoky,22,23,PARSED,MyBaseVolume,"
+var Volume MyBaseVolume;","
+var Volume MyBaseVolume;",
+2236,GameObjective,Kizoky,23,24,PARSED,BaseExitTime,"
+var() float BaseExitTime;","
+var() float BaseExitTime;",
+2236,GameObjective,Kizoky,24,25,PARSED,BaseRadius,"		// how long it takes to get entirely away from the base
+var() float BaseRadius;","		                                                       
+var() float BaseRadius;",
+2236,GameObjective,Kizoky,25,27,PARSED,ObjectiveStringPrefix|ObjectiveStringSuffix,"			// radius of base
+
+var localized string ObjectiveStringPrefix, ObjectiveStringSuffix;","			                 
+
+var localized string ObjectiveStringPrefix, ObjectiveStringSuffix;",localized
+2237,GameObject,STP,2,4,PARSED,bHome,"
+
+var bool            bHome;","
+
+var bool            bHome;",
+2237,GameObject,STP,4,5,PARSED,bHeld,"
+var bool            bHeld;","
+var bool            bHeld;",
+2237,GameObject,STP,5,6,PARSED,Holder,"
+var MpPawn          Holder;","
+var MpPawn          Holder;",
+2237,GameObject,STP,6,7,PARSED,HolderPRI,"
+var MpPlayerReplicationInfo HolderPRI;","
+var MpPlayerReplicationInfo HolderPRI;",
+2237,GameObject,STP,7,8,PARSED,HomeBase,"
+var GameObjective   HomeBase;","
+var GameObjective   HomeBase;",
+2237,GameObject,STP,8,9,PARSED,TakenTime,"
+var float           TakenTime;","
+var float           TakenTime;",
+2237,GameObject,STP,9,10,PARSED,MaxDropTime,"
+var float           MaxDropTime;","
+var float           MaxDropTime;",
+2237,GameObject,STP,10,11,PARSED,bDisabled,"
+var bool            bDisabled;","
+var bool            bDisabled;",
+2237,GameObject,STP,11,12,PARSED,FirstTouch,"
+var Controller FirstTouch;","
+var Controller FirstTouch;",
+2237,GameObject,STP,12,13,PARSED,Assists,"			// Who touched this objective first
+var array<Controller> Assists;","			                                    
+var array<Controller> Assists;",
+2237,GameObject,STP,13,14,PARSED,GameObjBone,"		// Who tocuhes it after
+var name 	GameObjBone;","		                        
+var name 	GameObjBone;",
+2237,GameObject,STP,14,15,PARSED,OldTeam,"
+var TeamInfo OldTeam;","
+var TeamInfo OldTeam;",
+2237,GameObject,STP,15,17,PARSED,bNoTouchReturns,"
+
+var bool bNoTouchReturns;","
+
+var bool bNoTouchReturns;",
+2237,GameObject,Kizoky,2,4,PARSED,bHome,"
+
+var bool            bHome;","
+
+var bool            bHome;",
+2237,GameObject,Kizoky,4,5,PARSED,bHeld,"
+var bool            bHeld;","
+var bool            bHeld;",
+2237,GameObject,Kizoky,5,6,PARSED,Holder,"
+var MpPawn          Holder;","
+var MpPawn          Holder;",
+2237,GameObject,Kizoky,6,7,PARSED,HolderPRI,"
+var MpPlayerReplicationInfo HolderPRI;","
+var MpPlayerReplicationInfo HolderPRI;",
+2237,GameObject,Kizoky,7,8,PARSED,HomeBase,"
+var GameObjective   HomeBase;","
+var GameObjective   HomeBase;",
+2237,GameObject,Kizoky,8,9,PARSED,TakenTime,"
+var float           TakenTime;","
+var float           TakenTime;",
+2237,GameObject,Kizoky,9,10,PARSED,MaxDropTime,"
+var float           MaxDropTime;","
+var float           MaxDropTime;",
+2237,GameObject,Kizoky,10,11,PARSED,bDisabled,"
+var bool            bDisabled;","
+var bool            bDisabled;",
+2237,GameObject,Kizoky,11,12,PARSED,FirstTouch,"
+var Controller FirstTouch;","
+var Controller FirstTouch;",
+2237,GameObject,Kizoky,12,13,PARSED,Assists,"			// Who touched this objective first
+var array<Controller> Assists;","			                                   
+var array<Controller> Assists;",
+2237,GameObject,Kizoky,13,14,PARSED,GameObjBone,"		// Who tocuhes it after
+var name 	GameObjBone;","		                       
+var name 	GameObjBone;",
+2237,GameObject,Kizoky,14,15,PARSED,OldTeam,"
+var TeamInfo OldTeam;","
+var TeamInfo OldTeam;",
+2237,GameObject,Kizoky,15,17,PARSED,bNoTouchReturns,"
+
+var bool bNoTouchReturns;","
+
+var bool bNoTouchReturns;",
+2238,CTFFlag,STP,1,3,PARSED,TeamNum,"
+
+var byte					TeamNum;","
+
+var byte					TeamNum;",
+2238,CTFFlag,STP,3,4,PARSED,Team,"
+var MpTeamInfo				Team;","
+var MpTeamInfo				Team;",
+2238,CTFFlag,STP,4,5,PARSED,OldHolder,"
+var MpPawn					OldHolder;","
+var MpPawn					OldHolder;",
+2238,CTFFlag,STP,5,6,PARSED,GRI,"
+var GameReplicationInfo		GRI;","
+var GameReplicationInfo		GRI;",
+2238,CTFFlag,STP,6,7,PARSED,TakenSound,"
+var Sound					TakenSound;","
+var Sound					TakenSound;",
+2238,CTFFlag,STP,7,8,PARSED,DroppedSound,"
+var Sound					DroppedSound;","
+var Sound					DroppedSound;",
+2238,CTFFlag,STP,8,9,PARSED,ReturnedSound,"
+var Sound					ReturnedSound;","
+var Sound					ReturnedSound;",
+2238,CTFFlag,STP,9,10,PARSED,CarriedMesh,"
+var Mesh					CarriedMesh;","
+var Mesh					CarriedMesh;",
+2238,CTFFlag,Kizoky,1,3,PARSED,TeamNum,"
+
+var byte					TeamNum;","
+
+var byte					TeamNum;",
+2238,CTFFlag,Kizoky,3,4,PARSED,Team,"
+var MpTeamInfo				Team;","
+var MpTeamInfo				Team;",
+2238,CTFFlag,Kizoky,4,5,PARSED,OldHolder,"
+var MpPawn					OldHolder;","
+var MpPawn					OldHolder;",
+2238,CTFFlag,Kizoky,5,6,PARSED,GRI,"
+var GameReplicationInfo		GRI;","
+var GameReplicationInfo		GRI;",
+2238,CTFFlag,Kizoky,6,7,PARSED,TakenSound,"
+var Sound					TakenSound;","
+var Sound					TakenSound;",
+2238,CTFFlag,Kizoky,7,8,PARSED,DroppedSound,"
+var Sound					DroppedSound;","
+var Sound					DroppedSound;",
+2238,CTFFlag,Kizoky,8,9,PARSED,ReturnedSound,"
+var Sound					ReturnedSound;","
+var Sound					ReturnedSound;",
+2238,CTFFlag,Kizoky,9,10,PARSED,CarriedMesh,"
+var Mesh					CarriedMesh;","
+var Mesh					CarriedMesh;",
+2240,DeathMatch,STP,5,7,PARSED,NetWait,"
+
+var globalconfig int			NetWait;","
+
+var globalconfig int			NetWait;",globalconfig
+2240,DeathMatch,STP,7,8,PARSED,MinNetPlayers,"				// time to wait for players in netgames w/ bNetReady (typically team games)
+var globalconfig int			MinNetPlayers;","				                                                                            
+var globalconfig int			MinNetPlayers;",globalconfig
+2240,DeathMatch,STP,8,9,PARSED,RestartWait,"			// how many players must join before net game will start
+var globalconfig int			RestartWait;","			                                                         
+var globalconfig int			RestartWait;",globalconfig
+2240,DeathMatch,STP,9,11,PARSED,bTournament,"
+
+var globalconfig bool			bTournament;","
+
+var globalconfig bool			bTournament;",globalconfig
+2240,DeathMatch,STP,11,12,PARSED,bPlayersMustBeReady,"			// number of players must equal maxplayers for game to start
+var config bool					bPlayersMustBeReady;","			                                                             
+var config bool					bPlayersMustBeReady;",config
+2240,DeathMatch,STP,12,13,PARSED,bForceRespawn,"	// players must confirm ready for game to start
+var config bool					bForceRespawn;","	                                                
+var config bool					bForceRespawn;",config
+2240,DeathMatch,STP,13,14,PARSED,bAdjustSkill,"
+var config bool					bAdjustSkill;","
+var config bool					bAdjustSkill;",config
+2240,DeathMatch,STP,14,15,PARSED,bWaitForNetPlayers,"
+var bool						bWaitForNetPlayers;","
+var bool						bWaitForNetPlayers;",
+2240,DeathMatch,STP,15,16,PARSED,bMustJoinBeforeStart,"		// wait until more than MinNetPlayers players have joined before starting match
+var bool						bMustJoinBeforeStart;","		                                                                                
+var bool						bMustJoinBeforeStart;",
+2240,DeathMatch,STP,16,17,PARSED,bStartedCountDown,"	// players can only spectate if they join after the game starts
+var bool						bStartedCountDown;","	                                                                
+var bool						bStartedCountDown;",
+2240,DeathMatch,STP,17,18,PARSED,bFinalStartup,"
+var bool						bFinalStartup;","
+var bool						bFinalStartup;",
+2240,DeathMatch,STP,18,19,PARSED,bOverTimeBroadcast,"
+var bool						bOverTimeBroadcast;","
+var bool						bOverTimeBroadcast;",
+2240,DeathMatch,STP,19,20,PARSED,bKillBots,"
+var bool						bKillBots;","
+var bool						bKillBots;",
+2240,DeathMatch,STP,20,21,PARSED,bCustomBots,"
+var bool						bCustomBots;","
+var bool						bCustomBots;",
+2240,DeathMatch,STP,21,23,PARSED,StartupStage,"
+
+var byte						StartupStage;","
+
+var byte						StartupStage;",
+2240,DeathMatch,STP,23,24,PARSED,RemainingTime|ElapsedTime,"			// what startup message to display
+var	int							RemainingTime, ElapsedTime;","			                                   
+var	int							RemainingTime, ElapsedTime;",
+2240,DeathMatch,STP,24,25,PARSED,CountDown,"
+var int							CountDown;","
+var int							CountDown;",
+2240,DeathMatch,STP,25,26,PARSED,AdjustedDifficulty,"
+var float						AdjustedDifficulty;","
+var float						AdjustedDifficulty;",
+2240,DeathMatch,STP,26,27,PARSED,PlayerKills|PlayerDeaths,"
+var int							PlayerKills, PlayerDeaths;","
+var int							PlayerKills, PlayerDeaths;",
+2240,DeathMatch,STP,27,28,PARSED,DMSquadClass,"
+var class<SquadAI>				DMSquadClass;","
+var class<SquadAI>				DMSquadClass;",
+2240,DeathMatch,STP,28,29,PARSED,LevelRulesClass,"			// squad class to use for bots in DM games (no team)
+var class<LevelGameRules>		LevelRulesClass;","			                                                     
+var class<LevelGameRules>		LevelRulesClass;",
+2240,DeathMatch,STP,29,30,PARSED,LevelRules,"
+var LevelGameRules				LevelRules;","
+var LevelGameRules				LevelRules;",
+2240,DeathMatch,STP,30,31,PARSED,SpawnProtectionTime,"				// level designer overriding of game settings (hook for mod authors)
+var config float				SpawnProtectionTime;","				                                                                     
+var config float				SpawnProtectionTime;",config
+2240,DeathMatch,STP,31,32,PARSED,EnemyRoster,"
+var MPTeamInfo					EnemyRoster;","
+var MPTeamInfo					EnemyRoster;",
+2240,DeathMatch,STP,32,33,PARSED,EnemyRosterName,"
+var string						EnemyRosterName;","
+var string						EnemyRosterName;",
+2240,DeathMatch,STP,33,34,PARSED,DefaultEnemyRosterClass,"
+var string						DefaultEnemyRosterClass;","
+var string						DefaultEnemyRosterClass;",
+2240,DeathMatch,STP,34,37,PARSED,RemainingBots,"
+
+// Bot related info
+var int							RemainingBots;","
+
+                    
+var int							RemainingBots;",
+2240,DeathMatch,STP,37,38,PARSED,InitialBots,"
+var int							InitialBots;","
+var int							InitialBots;",
+2240,DeathMatch,STP,38,39,PARSED,BotPrefix,"
+var localized string			BotPrefix;","
+var localized string			BotPrefix;",localized
+2240,DeathMatch,STP,39,41,PARSED,LastPlayerStartSpot,"
+
+var NavigationPoint				LastPlayerStartSpot;","
+
+var NavigationPoint				LastPlayerStartSpot;",
+2240,DeathMatch,STP,41,42,PARSED,LastStartSpot,"	// last place player looking for start spot started from
+var NavigationPoint				LastStartSpot;","	                                                         
+var NavigationPoint				LastStartSpot;",
+2240,DeathMatch,STP,42,44,PARSED,NameNumber,"			// last place any player started from
+
+var int							NameNumber;","			                                      
+
+var int							NameNumber;",
+2240,DeathMatch,STP,44,46,PARSED,NextCharacterMsg,"				// append to ensure unique name if duplicate player name change requested
+
+var localized string			NextCharacterMsg;","				                                                                          
+
+var localized string			NextCharacterMsg;",localized
+2240,DeathMatch,STP,46,48,PARSED,EndGameSound,"
+
+var Sound						EndGameSound[2];","
+
+var Sound						EndGameSound[2];",
+2240,DeathMatch,STP,48,50,PARSED,EndGameFocus,"        // end game sounds
+
+var actor						EndGameFocus;","                           
+
+var actor						EndGameFocus;",
+2240,DeathMatch,STP,50,51,PARSED,StandalonePlayer,"
+var PlayerController			StandalonePlayer;","
+var PlayerController			StandalonePlayer;",
+2240,DeathMatch,STP,51,53,PARSED,bUsePickedRoster,"
+
+var globalconfig bool			bUsePickedRoster;","
+
+var globalconfig bool			bUsePickedRoster;",globalconfig
+2240,DeathMatch,STP,53,54,PARSED,PickedRoster,"
+var globalconfig string			PickedRoster;","
+var globalconfig string			PickedRoster;",globalconfig
+2240,DeathMatch,STP,54,56,PARSED,MatchIntroClassName,"
+
+var string						MatchIntroClassName;","
+
+var string						MatchIntroClassName;",
+2240,DeathMatch,STP,56,57,PARSED,MatchIntroClass,"	// name of class to use for team intro
+var class<MatchIntro>			MatchIntroClass;","	                                       
+var class<MatchIntro>			MatchIntroClass;",
+2240,DeathMatch,STP,57,60,PARSED,ExplosionClassName,"		// actual class for team intro
+
+
+var string						ExplosionClassName;","		                               
+
+
+var string						ExplosionClassName;",
+2240,DeathMatch,STP,60,62,PARSED,PartyMusic,"
+
+var Sound						PartyMusic;","
+
+var Sound						PartyMusic;",
+2240,DeathMatch,STP,62,63,PARSED,WaitForWinnerAnnouncement,"
+var float						WaitForWinnerAnnouncement;","
+var float						WaitForWinnerAnnouncement;",
+2240,DeathMatch,STP,63,64,PARSED,WaitForParty,"
+var float						WaitForParty;","
+var float						WaitForParty;",
+2240,DeathMatch,STP,64,65,PARSED,CheerleaderClass1,"
+var class<Cheerleaders>			CheerleaderClass1;","
+var class<Cheerleaders>			CheerleaderClass1;",
+2240,DeathMatch,STP,65,66,PARSED,CheerleaderClass2,"
+var class<Cheerleaders>			CheerleaderClass2;","
+var class<Cheerleaders>			CheerleaderClass2;",
+2240,DeathMatch,STP,72,73,PARSED,GameBaseEquipment,"
+var () export editinline array<GameWeaponClassStruct> GameBaseEquipment;","
+var () export editinline array<GameWeaponClassStruct> GameBaseEquipment;",export|editinline
+2240,DeathMatch,STP,73,75,PARSED,CountdownWaitForPlayers,"
+
+var int							CountdownWaitForPlayers;","
+
+var int							CountdownWaitForPlayers;",
+2240,DeathMatch,STP,75,81,PARSED,bCountdownWaitForPlayers,"		// Coutdown used when bPlayersMustBeReady is set
+									// and a majority of players are ready. This is to keep assholes from keeping
+									// the game from starting anyways. GrabBag defaults to bPlayersMustBeReady to true
+									// so it's especially useful there. If a single person out say, six, doesn't
+									// click ready but everyone else is ready to go then it will start after this
+									// countdown is up.
+var bool						bCountdownWaitForPlayers;","		                                                 
+									                                                                              
+									                                                                                   
+									                                                                             
+									                                                                              
+									                    
+var bool						bCountdownWaitForPlayers;",
+2240,DeathMatch,STP,81,82,PARSED,MutList,"	// True means the above countdown is executing
+var array<string>				MutList;","	                                               
+var array<string>				MutList;",
+2240,DeathMatch,Kizoky,5,7,PARSED,NetWait,"
+
+var globalconfig int			NetWait;","
+
+var globalconfig int			NetWait;",globalconfig
+2240,DeathMatch,Kizoky,7,8,PARSED,MinNetPlayers,"				// time to wait for players in netgames w/ bNetReady (typically team games)
+var globalconfig int			MinNetPlayers;","				                                                                           
+var globalconfig int			MinNetPlayers;",globalconfig
+2240,DeathMatch,Kizoky,8,9,PARSED,RestartWait,"			// how many players must join before net game will start
+var globalconfig int			RestartWait;","			                                                        
+var globalconfig int			RestartWait;",globalconfig
+2240,DeathMatch,Kizoky,9,11,PARSED,bTournament,"
+
+var globalconfig bool			bTournament;","
+
+var globalconfig bool			bTournament;",globalconfig
+2240,DeathMatch,Kizoky,11,12,PARSED,bPlayersMustBeReady,"			// number of players must equal maxplayers for game to start
+var config bool					bPlayersMustBeReady;","			                                                            
+var config bool					bPlayersMustBeReady;",config
+2240,DeathMatch,Kizoky,12,13,PARSED,bForceRespawn,"	// players must confirm ready for game to start
+var config bool					bForceRespawn;","	                                               
+var config bool					bForceRespawn;",config
+2240,DeathMatch,Kizoky,13,14,PARSED,bAdjustSkill,"
+var config bool					bAdjustSkill;","
+var config bool					bAdjustSkill;",config
+2240,DeathMatch,Kizoky,14,15,PARSED,bWaitForNetPlayers,"
+var bool						bWaitForNetPlayers;","
+var bool						bWaitForNetPlayers;",
+2240,DeathMatch,Kizoky,15,16,PARSED,bMustJoinBeforeStart,"		// wait until more than MinNetPlayers players have joined before starting match
+var bool						bMustJoinBeforeStart;","		                                                                               
+var bool						bMustJoinBeforeStart;",
+2240,DeathMatch,Kizoky,16,17,PARSED,bStartedCountDown,"	// players can only spectate if they join after the game starts
+var bool						bStartedCountDown;","	                                                               
+var bool						bStartedCountDown;",
+2240,DeathMatch,Kizoky,17,18,PARSED,bFinalStartup,"
+var bool						bFinalStartup;","
+var bool						bFinalStartup;",
+2240,DeathMatch,Kizoky,18,19,PARSED,bOverTimeBroadcast,"
+var bool						bOverTimeBroadcast;","
+var bool						bOverTimeBroadcast;",
+2240,DeathMatch,Kizoky,19,20,PARSED,bKillBots,"
+var bool						bKillBots;","
+var bool						bKillBots;",
+2240,DeathMatch,Kizoky,20,21,PARSED,bCustomBots,"
+var bool						bCustomBots;","
+var bool						bCustomBots;",
+2240,DeathMatch,Kizoky,21,23,PARSED,StartupStage,"
+
+var byte						StartupStage;","
+
+var byte						StartupStage;",
+2240,DeathMatch,Kizoky,23,24,PARSED,RemainingTime|ElapsedTime,"			// what startup message to display
+var	int							RemainingTime, ElapsedTime;","			                                  
+var	int							RemainingTime, ElapsedTime;",
+2240,DeathMatch,Kizoky,24,25,PARSED,CountDown,"
+var int							CountDown;","
+var int							CountDown;",
+2240,DeathMatch,Kizoky,25,26,PARSED,AdjustedDifficulty,"
+var float						AdjustedDifficulty;","
+var float						AdjustedDifficulty;",
+2240,DeathMatch,Kizoky,26,27,PARSED,PlayerKills|PlayerDeaths,"
+var int							PlayerKills, PlayerDeaths;","
+var int							PlayerKills, PlayerDeaths;",
+2240,DeathMatch,Kizoky,27,28,PARSED,DMSquadClass,"
+var class<SquadAI>				DMSquadClass;","
+var class<SquadAI>				DMSquadClass;",
+2240,DeathMatch,Kizoky,28,29,PARSED,LevelRulesClass,"			// squad class to use for bots in DM games (no team)
+var class<LevelGameRules>		LevelRulesClass;","			                                                    
+var class<LevelGameRules>		LevelRulesClass;",
+2240,DeathMatch,Kizoky,29,30,PARSED,LevelRules,"
+var LevelGameRules				LevelRules;","
+var LevelGameRules				LevelRules;",
+2240,DeathMatch,Kizoky,30,31,PARSED,SpawnProtectionTime,"				// level designer overriding of game settings (hook for mod authors)
+var config float				SpawnProtectionTime;","				                                                                    
+var config float				SpawnProtectionTime;",config
+2240,DeathMatch,Kizoky,31,32,PARSED,EnemyRoster,"
+var MPTeamInfo					EnemyRoster;","
+var MPTeamInfo					EnemyRoster;",
+2240,DeathMatch,Kizoky,32,33,PARSED,EnemyRosterName,"
+var string						EnemyRosterName;","
+var string						EnemyRosterName;",
+2240,DeathMatch,Kizoky,33,34,PARSED,DefaultEnemyRosterClass,"
+var string						DefaultEnemyRosterClass;","
+var string						DefaultEnemyRosterClass;",
+2240,DeathMatch,Kizoky,34,37,PARSED,RemainingBots,"
+
+// Bot related info
+var int							RemainingBots;","
+
+                   
+var int							RemainingBots;",
+2240,DeathMatch,Kizoky,37,38,PARSED,InitialBots,"
+var int							InitialBots;","
+var int							InitialBots;",
+2240,DeathMatch,Kizoky,38,39,PARSED,BotPrefix,"
+var localized string			BotPrefix;","
+var localized string			BotPrefix;",localized
+2240,DeathMatch,Kizoky,39,41,PARSED,LastPlayerStartSpot,"
+
+var NavigationPoint				LastPlayerStartSpot;","
+
+var NavigationPoint				LastPlayerStartSpot;",
+2240,DeathMatch,Kizoky,41,42,PARSED,LastStartSpot,"	// last place player looking for start spot started from
+var NavigationPoint				LastStartSpot;","	                                                        
+var NavigationPoint				LastStartSpot;",
+2240,DeathMatch,Kizoky,42,44,PARSED,NameNumber,"			// last place any player started from
+
+var int							NameNumber;","			                                     
+
+var int							NameNumber;",
+2240,DeathMatch,Kizoky,44,46,PARSED,NextCharacterMsg,"				// append to ensure unique name if duplicate player name change requested
+
+var localized string			NextCharacterMsg;","				                                                                         
+
+var localized string			NextCharacterMsg;",localized
+2240,DeathMatch,Kizoky,46,48,PARSED,EndGameSound,"
+
+var Sound						EndGameSound[2];","
+
+var Sound						EndGameSound[2];",
+2240,DeathMatch,Kizoky,48,50,PARSED,EndGameFocus,"        // end game sounds
+
+var actor						EndGameFocus;","                          
+
+var actor						EndGameFocus;",
+2240,DeathMatch,Kizoky,50,51,PARSED,StandalonePlayer,"
+var PlayerController			StandalonePlayer;","
+var PlayerController			StandalonePlayer;",
+2240,DeathMatch,Kizoky,51,53,PARSED,bUsePickedRoster,"
+
+var globalconfig bool			bUsePickedRoster;","
+
+var globalconfig bool			bUsePickedRoster;",globalconfig
+2240,DeathMatch,Kizoky,53,54,PARSED,PickedRoster,"
+var globalconfig string			PickedRoster;","
+var globalconfig string			PickedRoster;",globalconfig
+2240,DeathMatch,Kizoky,54,56,PARSED,MatchIntroClassName,"
+
+var string						MatchIntroClassName;","
+
+var string						MatchIntroClassName;",
+2240,DeathMatch,Kizoky,56,57,PARSED,MatchIntroClass,"	// name of class to use for team intro
+var class<MatchIntro>			MatchIntroClass;","	                                      
+var class<MatchIntro>			MatchIntroClass;",
+2240,DeathMatch,Kizoky,57,60,PARSED,ExplosionClassName,"		// actual class for team intro
+
+
+var string						ExplosionClassName;","		                              
+
+
+var string						ExplosionClassName;",
+2240,DeathMatch,Kizoky,60,62,PARSED,PartyMusic,"
+
+var Sound						PartyMusic;","
+
+var Sound						PartyMusic;",
+2240,DeathMatch,Kizoky,62,63,PARSED,WaitForWinnerAnnouncement,"
+var float						WaitForWinnerAnnouncement;","
+var float						WaitForWinnerAnnouncement;",
+2240,DeathMatch,Kizoky,63,64,PARSED,WaitForParty,"
+var float						WaitForParty;","
+var float						WaitForParty;",
+2240,DeathMatch,Kizoky,64,65,PARSED,CheerleaderClass1,"
+var class<Cheerleaders>			CheerleaderClass1;","
+var class<Cheerleaders>			CheerleaderClass1;",
+2240,DeathMatch,Kizoky,65,66,PARSED,CheerleaderClass2,"
+var class<Cheerleaders>			CheerleaderClass2;","
+var class<Cheerleaders>			CheerleaderClass2;",
+2240,DeathMatch,Kizoky,72,73,PARSED,GameBaseEquipment,"
+var () export editinline array<GameWeaponClassStruct> GameBaseEquipment;","
+var () export editinline array<GameWeaponClassStruct> GameBaseEquipment;",export|editinline
+2240,DeathMatch,Kizoky,73,75,PARSED,CountdownWaitForPlayers,"
+
+var int							CountdownWaitForPlayers;","
+
+var int							CountdownWaitForPlayers;",
+2240,DeathMatch,Kizoky,75,81,PARSED,bCountdownWaitForPlayers,"		// Coutdown used when bPlayersMustBeReady is set
+									// and a majority of players are ready. This is to keep assholes from keeping
+									// the game from starting anyways. GrabBag defaults to bPlayersMustBeReady to true
+									// so it's especially useful there. If a single person out say, six, doesn't
+									// click ready but everyone else is ready to go then it will start after this
+									// countdown is up.
+var bool						bCountdownWaitForPlayers;","		                                                
+									                                                                             
+									                                                                                  
+									                                                                            
+									                                                                             
+									                   
+var bool						bCountdownWaitForPlayers;",
+2240,DeathMatch,Kizoky,81,82,PARSED,MutList,"	// True means the above countdown is executing
+var array<string>				MutList;","	                                              
+var array<string>				MutList;",
+2241,TeamGame,STP,5,7,PARSED,Teams,"
+	
+var	MpTeamInfo				Teams[2];","
+	
+var	MpTeamInfo				Teams[2];",
+2241,TeamGame,STP,7,8,PARSED,BlueTeamName,"
+var string BlueTeamName;","
+var string BlueTeamName;",
+2241,TeamGame,STP,8,9,PARSED,RedTeamName,"
+var string RedTeamName;","
+var string RedTeamName;",
+2241,TeamGame,STP,9,11,PARSED,bScoreTeamKills,"
+
+var bool					bScoreTeamKills;","
+
+var bool					bScoreTeamKills;",
+2241,TeamGame,STP,11,12,PARSED,bBalanceTeams,"
+var globalconfig bool		bBalanceTeams;","
+var globalconfig bool		bBalanceTeams;",globalconfig
+2241,TeamGame,STP,12,13,PARSED,bPlayersBalanceTeams,"			// bots balance teams
+var globalconfig bool		bPlayersBalanceTeams;","			                      
+var globalconfig bool		bPlayersBalanceTeams;",globalconfig
+2241,TeamGame,STP,13,15,PARSED,TeamSelectionMode,"	// players balance teams
+
+var globalconfig int		TeamSelectionMode;","	                         
+
+var globalconfig int		TeamSelectionMode;",globalconfig
+2241,TeamGame,STP,15,16,PARSED,PickedRedTeam,"		// 0 = random teams, 1 = picked teams, anything else = map teams
+var globalconfig string		PickedRedTeam;","		                                                                 
+var globalconfig string		PickedRedTeam;",globalconfig
+2241,TeamGame,STP,16,17,PARSED,PickedBlueTeam,"
+var globalconfig string		PickedBlueTeam;","
+var globalconfig string		PickedBlueTeam;",globalconfig
+2241,TeamGame,STP,17,19,PARSED,bSpawnInTeamArea,"
+
+var bool					bSpawnInTeamArea;","
+
+var bool					bSpawnInTeamArea;",
+2241,TeamGame,STP,19,21,PARSED,MaxTeamSize,"		// players spawn in marked team playerstarts
+
+var config int				MaxTeamSize;","		                                             
+
+var config int				MaxTeamSize;",config
+2241,TeamGame,STP,21,22,PARSED,FriendlyFireScale,"
+var config float			FriendlyFireScale;","
+var config float			FriendlyFireScale;",config
+2241,TeamGame,STP,22,23,PARSED,TeamAIType,"		//scale friendly fire damage by this value
+var class<TeamAI>			TeamAIType[2];","		                                           
+var class<TeamAI>			TeamAIType[2];",
+2241,TeamGame,Kizoky,5,7,PARSED,Teams,"
+	
+var	MpTeamInfo				Teams[2];","
+	
+var	MpTeamInfo				Teams[2];",
+2241,TeamGame,Kizoky,7,8,PARSED,BlueTeamName,"
+var string BlueTeamName;","
+var string BlueTeamName;",
+2241,TeamGame,Kizoky,8,9,PARSED,RedTeamName,"
+var string RedTeamName;","
+var string RedTeamName;",
+2241,TeamGame,Kizoky,9,11,PARSED,bScoreTeamKills,"
+
+var bool					bScoreTeamKills;","
+
+var bool					bScoreTeamKills;",
+2241,TeamGame,Kizoky,11,12,PARSED,bBalanceTeams,"
+var globalconfig bool		bBalanceTeams;","
+var globalconfig bool		bBalanceTeams;",globalconfig
+2241,TeamGame,Kizoky,12,13,PARSED,bPlayersBalanceTeams,"			// bots balance teams
+var globalconfig bool		bPlayersBalanceTeams;","			                     
+var globalconfig bool		bPlayersBalanceTeams;",globalconfig
+2241,TeamGame,Kizoky,13,15,PARSED,TeamSelectionMode,"	// players balance teams
+
+var globalconfig int		TeamSelectionMode;","	                        
+
+var globalconfig int		TeamSelectionMode;",globalconfig
+2241,TeamGame,Kizoky,15,16,PARSED,PickedRedTeam,"		// 0 = random teams, 1 = picked teams, anything else = map teams
+var globalconfig string		PickedRedTeam;","		                                                                
+var globalconfig string		PickedRedTeam;",globalconfig
+2241,TeamGame,Kizoky,16,17,PARSED,PickedBlueTeam,"
+var globalconfig string		PickedBlueTeam;","
+var globalconfig string		PickedBlueTeam;",globalconfig
+2241,TeamGame,Kizoky,17,19,PARSED,bSpawnInTeamArea,"
+
+var bool					bSpawnInTeamArea;","
+
+var bool					bSpawnInTeamArea;",
+2241,TeamGame,Kizoky,19,21,PARSED,MaxTeamSize,"		// players spawn in marked team playerstarts
+
+var config int				MaxTeamSize;","		                                            
+
+var config int				MaxTeamSize;",config
+2241,TeamGame,Kizoky,21,22,PARSED,FriendlyFireScale,"
+var config float			FriendlyFireScale;","
+var config float			FriendlyFireScale;",config
+2241,TeamGame,Kizoky,22,23,PARSED,TeamAIType,"		//scale friendly fire damage by this value
+var class<TeamAI>			TeamAIType[2];","		                                          
+var class<TeamAI>			TeamAIType[2];",
+2242,MpPawn,STP,9,12,PARSED,VoiceType,"
+
+
+var string VoiceType;","
+
+
+var string VoiceType;",
+2242,MpPawn,STP,12,14,PARSED,AttackSuitability,"
+
+var	float	AttackSuitability;","
+
+var	float	AttackSuitability;",
+2242,MpPawn,STP,14,15,PARSED,CurrentDir,"		// range 0 to 1, 0 = pure defender, 1 = pure attacker
+var eDoubleClickDir CurrentDir;","		                                                      
+var eDoubleClickDir CurrentDir;",
+2242,MpPawn,STP,15,17,PARSED,GameObjOffset,"
+
+var vector GameObjOffset;","
+
+var vector GameObjOffset;",
+2242,MpPawn,STP,17,18,PARSED,GameObjRot,"
+var rotator GameObjRot;","
+var rotator GameObjRot;",
+2242,MpPawn,STP,18,19,PARSED,bOnlyGibs,"
+var bool bOnlyGibs;","
+var bool bOnlyGibs;",
+2242,MpPawn,STP,19,20,PARSED,FlavinNum,"						// Don't do ragdoll or animate on death--explode into giblets.
+var float FlavinNum;","						                                                               
+var float FlavinNum;",
+2242,MpPawn,STP,20,21,PARSED,FlavinMult,"
+var float FlavinMult;","
+var float FlavinMult;",
+2242,MpPawn,Kizoky,9,12,PARSED,VoiceType,"
+
+
+var string VoiceType;","
+
+
+var string VoiceType;",
+2242,MpPawn,Kizoky,12,14,PARSED,AttackSuitability,"
+
+var	float	AttackSuitability;","
+
+var	float	AttackSuitability;",
+2242,MpPawn,Kizoky,14,15,PARSED,CurrentDir,"		// range 0 to 1, 0 = pure defender, 1 = pure attacker
+var eDoubleClickDir CurrentDir;","		                                                     
+var eDoubleClickDir CurrentDir;",
+2242,MpPawn,Kizoky,15,17,PARSED,GameObjOffset,"
+
+var vector GameObjOffset;","
+
+var vector GameObjOffset;",
+2242,MpPawn,Kizoky,17,18,PARSED,GameObjRot,"
+var rotator GameObjRot;","
+var rotator GameObjRot;",
+2242,MpPawn,Kizoky,18,19,PARSED,bOnlyGibs,"
+var bool bOnlyGibs;","
+var bool bOnlyGibs;",
+2242,MpPawn,Kizoky,19,20,PARSED,FlavinNum,"						// Don't do ragdoll or animate on death--explode into giblets.
+var float FlavinNum;","						                                                              
+var float FlavinNum;",
+2242,MpPawn,Kizoky,20,21,PARSED,FlavinMult,"
+var float FlavinMult;","
+var float FlavinMult;",
+2243,MpPlayer,STP,13,16,PARSED,bRising,"
+
+	
+var bool							bRising;","
+
+	
+var bool							bRising;",
+2243,MpPlayer,STP,16,17,PARSED,bLatecomer,"
+var bool							bLatecomer;","
+var bool							bLatecomer;",
+2243,MpPlayer,STP,17,18,PARSED,bFullyLoggedIn,"				// entered multiplayer game after game started
+var bool							bFullyLoggedIn;","				                                               
+var bool							bFullyLoggedIn;",
+2243,MpPlayer,STP,18,19,PARSED,bIntroFinished,"
+var bool							bIntroFinished;","
+var bool							bIntroFinished;",
+2243,MpPlayer,STP,19,20,PARSED,MostRecentStartupStage,"			// only used server-side!
+var byte							MostRecentStartupStage;","			                          
+var byte							MostRecentStartupStage;",
+2243,MpPlayer,STP,20,22,PARSED,PathWhisps,"
+
+var class<WillowWhisp>				PathWhisps[2];","
+
+var class<WillowWhisp>				PathWhisps[2];",
+2243,MpPlayer,STP,22,23,PARSED,BeepSound,"
+var Sound							BeepSound;","
+var Sound							BeepSound;",
+2243,MpPlayer,STP,23,25,PARSED,AnnouncerLevel,"
+
+var globalconfig byte				AnnouncerLevel;","
+
+var globalconfig byte				AnnouncerLevel;",globalconfig
+2243,MpPlayer,STP,25,26,PARSED,CustomizedAnnouncerPack,"			// 0=none, 1=no possession announcements, 2=all
+var globalconfig string				CustomizedAnnouncerPack;","			                                                
+var globalconfig string				CustomizedAnnouncerPack;",globalconfig
+2243,MpPlayer,STP,26,27,PARSED,LastPlayAnnouncer,"
+var float							LastPlayAnnouncer;","
+var float							LastPlayAnnouncer;",
+2243,MpPlayer,STP,27,29,PARSED,FlavinSpots,"
+
+var array<vector>					FlavinSpots;","
+
+var array<vector>					FlavinSpots;",
+2243,MpPlayer,STP,29,30,PARSED,FlavinPawns,"			// used in grab bag only
+var array<MpPawn>					FlavinPawns;","			                         
+var array<MpPawn>					FlavinPawns;",
+2243,MpPlayer,STP,30,32,PARSED,StatsPassword,"			// used in grab bag only
+
+var string							StatsPassword;","			                         
+
+var string							StatsPassword;",
+2243,MpPlayer,Kizoky,13,16,PARSED,bRising,"
+
+	
+var bool							bRising;","
+
+	
+var bool							bRising;",
+2243,MpPlayer,Kizoky,16,17,PARSED,bLatecomer,"
+var bool							bLatecomer;","
+var bool							bLatecomer;",
+2243,MpPlayer,Kizoky,17,18,PARSED,bFullyLoggedIn,"				// entered multiplayer game after game started
+var bool							bFullyLoggedIn;","				                                              
+var bool							bFullyLoggedIn;",
+2243,MpPlayer,Kizoky,18,19,PARSED,bIntroFinished,"
+var bool							bIntroFinished;","
+var bool							bIntroFinished;",
+2243,MpPlayer,Kizoky,19,20,PARSED,MostRecentStartupStage,"			// only used server-side!
+var byte							MostRecentStartupStage;","			                         
+var byte							MostRecentStartupStage;",
+2243,MpPlayer,Kizoky,20,22,PARSED,PathWhisps,"
+
+var class<WillowWhisp>				PathWhisps[2];","
+
+var class<WillowWhisp>				PathWhisps[2];",
+2243,MpPlayer,Kizoky,22,23,PARSED,BeepSound,"
+var Sound							BeepSound;","
+var Sound							BeepSound;",
+2243,MpPlayer,Kizoky,23,25,PARSED,AnnouncerLevel,"
+
+var globalconfig byte				AnnouncerLevel;","
+
+var globalconfig byte				AnnouncerLevel;",globalconfig
+2243,MpPlayer,Kizoky,25,26,PARSED,CustomizedAnnouncerPack,"			// 0=none, 1=no possession announcements, 2=all
+var globalconfig string				CustomizedAnnouncerPack;","			                                               
+var globalconfig string				CustomizedAnnouncerPack;",globalconfig
+2243,MpPlayer,Kizoky,26,27,PARSED,LastPlayAnnouncer,"
+var float							LastPlayAnnouncer;","
+var float							LastPlayAnnouncer;",
+2243,MpPlayer,Kizoky,27,29,PARSED,FlavinSpots,"
+
+var array<vector>					FlavinSpots;","
+
+var array<vector>					FlavinSpots;",
+2243,MpPlayer,Kizoky,29,30,PARSED,FlavinPawns,"			// used in grab bag only
+var array<MpPawn>					FlavinPawns;","			                        
+var array<MpPawn>					FlavinPawns;",
+2243,MpPlayer,Kizoky,30,32,PARSED,StatsPassword,"			// used in grab bag only
+
+var string							StatsPassword;","			                        
+
+var string							StatsPassword;",
+2244,MpScriptedSequence,STP,14,16,PARSED,EnemyAcquisitionScript,"
+
+var MpScriptedSequence EnemyAcquisitionScript;","
+
+var MpScriptedSequence EnemyAcquisitionScript;",
+2244,MpScriptedSequence,STP,16,17,PARSED,CurrentUser,"
+var Controller CurrentUser;","
+var Controller CurrentUser;",
+2244,MpScriptedSequence,STP,17,18,PARSED,NextScript,"
+var MpScriptedSequence NextScript;","
+var MpScriptedSequence NextScript;",
+2244,MpScriptedSequence,STP,18,19,PARSED,bFirstScript,"	// list of scripts with same tag
+var bool bFirstScript;","	                                 
+var bool bFirstScript;",
+2244,MpScriptedSequence,STP,19,20,PARSED,bSniping,"					// first script in list of scripts
+var() bool bSniping;","					                                   
+var() bool bSniping;",
+2244,MpScriptedSequence,STP,20,21,PARSED,bDontChangeScripts,"					// bots should snipe when using this script as a defense point
+var() bool bDontChangeScripts;","					                                                               
+var() bool bDontChangeScripts;",
+2244,MpScriptedSequence,STP,21,22,PARSED,bFreelance,"			// bot should go back to this script, not look for other compatible scripts
+var bool  bFreelance;","			                                                                            
+var bool  bFreelance;",
+2244,MpScriptedSequence,STP,22,23,PARSED,bRoamingScript,"					// true if not claimed by any game objective
+var() bool bRoamingScript;","					                                             
+var() bool bRoamingScript;",
+2244,MpScriptedSequence,STP,23,24,PARSED,priority,"				// if true, roam after reaching
+var() byte priority;","				                                
+var() byte priority;",
+2244,MpScriptedSequence,STP,24,25,PARSED,EnemyAcquisitionScriptTag,"					// used when several scripts available (e.g. defense scripts for an objective)
+var() name EnemyAcquisitionScriptTag;","					                                                                               
+var() name EnemyAcquisitionScriptTag;",
+2244,MpScriptedSequence,STP,25,26,PARSED,EnemyAcquisitionScriptProbability,"	// script to go to after leaving this script for an acquisition
+var() float EnemyAcquisitionScriptProbability;","	                                                                
+var() float EnemyAcquisitionScriptProbability;",
+2244,MpScriptedSequence,STP,26,27,PARSED,SnipingVolumeTag,"	// likelihood that bot will use acquisitionscript
+var() name SnipingVolumeTag;","	                                                  
+var() name SnipingVolumeTag;",
+2244,MpScriptedSequence,STP,27,28,PARSED,WeaponPreference,"			// area defined by volume in which to look for (distant) sniping targets
+var() class<Weapon> WeaponPreference;","			                                                                         
+var() class<Weapon> WeaponPreference;",
+2244,MpScriptedSequence,STP,28,30,PARSED,NumChecked,"	// bots using this defense point will preferentially use this weapon
+
+var float NumChecked;","	                                                                     
+
+var float NumChecked;",
+2244,MpScriptedSequence,STP,30,31,PARSED,bAvoid,"
+var bool bAvoid;","
+var bool bAvoid;",
+2244,MpScriptedSequence,Kizoky,14,16,PARSED,EnemyAcquisitionScript,"
+
+var MpScriptedSequence EnemyAcquisitionScript;","
+
+var MpScriptedSequence EnemyAcquisitionScript;",
+2244,MpScriptedSequence,Kizoky,16,17,PARSED,CurrentUser,"
+var Controller CurrentUser;","
+var Controller CurrentUser;",
+2244,MpScriptedSequence,Kizoky,17,18,PARSED,NextScript,"
+var MpScriptedSequence NextScript;","
+var MpScriptedSequence NextScript;",
+2244,MpScriptedSequence,Kizoky,18,19,PARSED,bFirstScript,"	// list of scripts with same tag
+var bool bFirstScript;","	                                
+var bool bFirstScript;",
+2244,MpScriptedSequence,Kizoky,19,20,PARSED,bSniping,"					// first script in list of scripts
+var() bool bSniping;","					                                  
+var() bool bSniping;",
+2244,MpScriptedSequence,Kizoky,20,21,PARSED,bDontChangeScripts,"					// bots should snipe when using this script as a defense point
+var() bool bDontChangeScripts;","					                                                              
+var() bool bDontChangeScripts;",
+2244,MpScriptedSequence,Kizoky,21,22,PARSED,bFreelance,"			// bot should go back to this script, not look for other compatible scripts
+var bool  bFreelance;","			                                                                           
+var bool  bFreelance;",
+2244,MpScriptedSequence,Kizoky,22,23,PARSED,bRoamingScript,"					// true if not claimed by any game objective
+var() bool bRoamingScript;","					                                            
+var() bool bRoamingScript;",
+2244,MpScriptedSequence,Kizoky,23,24,PARSED,priority,"				// if true, roam after reaching
+var() byte priority;","				                               
+var() byte priority;",
+2244,MpScriptedSequence,Kizoky,24,25,PARSED,EnemyAcquisitionScriptTag,"					// used when several scripts available (e.g. defense scripts for an objective)
+var() name EnemyAcquisitionScriptTag;","					                                                                              
+var() name EnemyAcquisitionScriptTag;",
+2244,MpScriptedSequence,Kizoky,25,26,PARSED,EnemyAcquisitionScriptProbability,"	// script to go to after leaving this script for an acquisition
+var() float EnemyAcquisitionScriptProbability;","	                                                               
+var() float EnemyAcquisitionScriptProbability;",
+2244,MpScriptedSequence,Kizoky,26,27,PARSED,SnipingVolumeTag,"	// likelihood that bot will use acquisitionscript
+var() name SnipingVolumeTag;","	                                                 
+var() name SnipingVolumeTag;",
+2244,MpScriptedSequence,Kizoky,27,28,PARSED,WeaponPreference,"			// area defined by volume in which to look for (distant) sniping targets
+var() class<Weapon> WeaponPreference;","			                                                                        
+var() class<Weapon> WeaponPreference;",
+2244,MpScriptedSequence,Kizoky,28,30,PARSED,NumChecked,"	// bots using this defense point will preferentially use this weapon
+
+var float NumChecked;","	                                                                    
+
+var float NumChecked;",
+2244,MpScriptedSequence,Kizoky,30,31,PARSED,bAvoid,"
+var bool bAvoid;","
+var bool bAvoid;",
+2245,AssaultPath,STP,8,10,PARSED,AssociatedObjective,"
+
+var GameObjective AssociatedObjective;","
+
+var GameObjective AssociatedObjective;",
+2245,AssaultPath,STP,10,11,PARSED,NextPath,"
+var AssaultPath NextPath;","
+var AssaultPath NextPath;",
+2245,AssaultPath,STP,11,12,PARSED,Position,"
+var() int Position;","
+var() int Position;",
+2245,AssaultPath,STP,12,13,PARSED,ObjectiveTag,"	// specifies relative position in a chain of AssaultPaths with the same PathTag and the same ObjectiveTag
+var() name ObjectiveTag;","	                                                                                                          
+var() name ObjectiveTag;",
+2245,AssaultPath,STP,13,14,PARSED,PathTag,"
+var() name PathTag;","
+var() name PathTag;",
+2245,AssaultPath,STP,14,15,PARSED,bEnabled,"		// paths that fan out from the same first AssaultPath share the same PathTag
+var() bool bEnabled;","		                                                                             
+var() bool bEnabled;",
+2245,AssaultPath,STP,15,16,PARSED,Priority,"
+var() float Priority;","
+var() float Priority;",
+2245,AssaultPath,STP,16,17,PARSED,DivergeTag,"	// 0 to 1, higher means heavier weighting when determining whether to use this path
+var() name DivergeTag;","	                                                                                    
+var() name DivergeTag;",
+2245,AssaultPath,Kizoky,8,10,PARSED,AssociatedObjective,"
+
+var GameObjective AssociatedObjective;","
+
+var GameObjective AssociatedObjective;",
+2245,AssaultPath,Kizoky,10,11,PARSED,NextPath,"
+var AssaultPath NextPath;","
+var AssaultPath NextPath;",
+2245,AssaultPath,Kizoky,11,12,PARSED,Position,"
+var() int Position;","
+var() int Position;",
+2245,AssaultPath,Kizoky,12,13,PARSED,ObjectiveTag,"	// specifies relative position in a chain of AssaultPaths with the same PathTag and the same ObjectiveTag
+var() name ObjectiveTag;","	                                                                                                         
+var() name ObjectiveTag;",
+2245,AssaultPath,Kizoky,13,14,PARSED,PathTag,"
+var() name PathTag;","
+var() name PathTag;",
+2245,AssaultPath,Kizoky,14,15,PARSED,bEnabled,"		// paths that fan out from the same first AssaultPath share the same PathTag
+var() bool bEnabled;","		                                                                            
+var() bool bEnabled;",
+2245,AssaultPath,Kizoky,15,16,PARSED,Priority,"
+var() float Priority;","
+var() float Priority;",
+2245,AssaultPath,Kizoky,16,17,PARSED,DivergeTag,"	// 0 to 1, higher means heavier weighting when determining whether to use this path
+var() name DivergeTag;","	                                                                                   
+var() name DivergeTag;",

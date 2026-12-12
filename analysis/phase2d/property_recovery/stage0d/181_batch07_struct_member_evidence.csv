@@ -1,0 +1,45 @@
+class_id,class_name,source_tree,source_path,struct_name,line,declaration
+1276,ZoneInfo,Kizoky,ref/v1407-kizoky/Engine/Classes/ZoneInfo.uc,native,54,"var() const Sound Sound;					// Sound to play, if any. Specify a sound OR a song (NOT both!!)"
+1276,ZoneInfo,Kizoky,ref/v1407-kizoky/Engine/Classes/ZoneInfo.uc,native,55,"var() const String Song;					// Song to play, if any. Specify a sound OR a song (NOT both!!)"
+1276,ZoneInfo,Kizoky,ref/v1407-kizoky/Engine/Classes/ZoneInfo.uc,native,56,var() const float Volume;					// Volume to play sound/song at
+1276,ZoneInfo,Kizoky,ref/v1407-kizoky/Engine/Classes/ZoneInfo.uc,native,57,"var() const float FadeInTime;				// If >0, amount of time to fade in the sound/song when the player enters the volume/zone"
+1276,ZoneInfo,Kizoky,ref/v1407-kizoky/Engine/Classes/ZoneInfo.uc,native,58,"var() const float FadeOutTime;			// If >0, amount of time to fade out the sound/song when the player leaves the volume/zone"
+1276,ZoneInfo,Kizoky,ref/v1407-kizoky/Engine/Classes/ZoneInfo.uc,native,59,var const transient int ID;					// ID of sound playing. Native use only
+1276,ZoneInfo,Kizoky,ref/v1407-kizoky/Engine/Classes/ZoneInfo.uc,native,62,var(ZoneSound) const editinline array<ZoneSound> ZoneSounds;
+1276,ZoneInfo,Kizoky,ref/v1407-kizoky/Engine/Classes/ZoneInfo.uc,native,66,var () bool bUseGlobalFog;
+1276,ZoneInfo,Kizoky,ref/v1407-kizoky/Engine/Classes/ZoneInfo.uc,native,81,SkyZone = TempSkyZone;
+1276,ZoneInfo,Kizoky,ref/v1407-kizoky/Engine/Classes/ZoneInfo.uc,native,84,SkyZone = TempSkyZone;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,43,var Class<LocalMessage> Message;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,44,var int Switch;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,45,var PlayerReplicationInfo RelatedPRI;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,46,var Object OptionalObject;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,47,var float EndOfLife;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,48,var float LifeTime;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,49,var bool bDrawing;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,50,var int numLines;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,51,var string StringMessage;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,52,var color DrawColor;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,53,var font StringFont;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,54,"var float XL, YL;"
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,55,var float YPos;
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,57,var string TextMessages[4];
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,58,var float MessageLife[4];
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,67,Super.PostBeginPlay();
+1306,HUD,STP,ref/v1407-stp/Engine/Classes/HUD.uc,HUDLocalizedMessage,68,PlayerOwner = PlayerController(Owner);
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,56,var Class<LocalMessage> Message;
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,57,var int Switch;
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,58,var PlayerReplicationInfo RelatedPRI;
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,59,var Object OptionalObject;
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,60,var float EndOfLife;
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,61,var float LifeTime;
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,62,var bool bDrawing;
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,63,var int numLines;
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,64,var string StringMessage;
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,65,var color DrawColor;
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,66,var font StringFont;
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,67,"var float XL, YL;"
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,68,var float YPos;
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,70,var string TextMessages[4];
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,71,var float MessageLife[4];
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,82,Super.PostBeginPlay();
+1306,HUD,Kizoky,ref/v1407-kizoky/Engine/Classes/HUD.uc,HUDLocalizedMessage,83,PlayerOwner = PlayerController(Owner);

@@ -1,0 +1,2301 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+1319,Ladder,STP,13,14,PARSED,LadderList,"
+var Ladder LadderList;","
+var Ladder LadderList;",
+1319,Ladder,Kizoky,13,14,PARSED,LadderList,"
+var Ladder LadderList;","
+var Ladder LadderList;",
+1320,AIController,STP,10,12,PARSED,bHunting,"
+
+var		bool		bHunting;","
+
+var		bool		bHunting;",
+1320,AIController,STP,12,15,PARSED,bAdjustFromWalls,"			// tells navigation code that pawn is hunting another pawn,
+										//	so fall back to finding a path to a visible pathnode if none
+										//	are reachable
+var		bool		bAdjustFromWalls;","			                                                            
+										                                                                
+										                 
+var		bool		bAdjustFromWalls;",
+1320,AIController,STP,15,18,PARSED,MyScript,"	// auto-adjust around corners, with no hitwall notification for controller or pawn
+										// if wall is hit during a MoveTo() or MoveToward() latent execution.
+
+var		AIScript MyScript;","	                                                                                   
+										                                                                      
+
+var		AIScript MyScript;",
+1320,AIController,STP,18,19,PARSED,Skill,"
+var     float		Skill;","
+var     float		Skill;",
+1320,AIController,Kizoky,10,12,PARSED,bHunting,"
+
+var		bool		bHunting;","
+
+var		bool		bHunting;",
+1320,AIController,Kizoky,12,15,PARSED,bAdjustFromWalls,"			// tells navigation code that pawn is hunting another pawn,
+										//	so fall back to finding a path to a visible pathnode if none
+										//	are reachable
+var		bool		bAdjustFromWalls;","			                                                           
+										                                                               
+										                
+var		bool		bAdjustFromWalls;",
+1320,AIController,Kizoky,15,18,PARSED,MyScript,"	// auto-adjust around corners, with no hitwall notification for controller or pawn
+										// if wall is hit during a MoveTo() or MoveToward() latent execution.
+
+var		AIScript MyScript;","	                                                                                  
+										                                                                     
+
+var		AIScript MyScript;",
+1320,AIController,Kizoky,18,19,PARSED,Skill,"
+var     float		Skill;","
+var     float		Skill;",
+1322,MatSubAction,STP,27,29,PARSED,Delay,"
+
+var(Time)		float		Delay;","
+
+var(Time)		float		Delay;",
+1322,MatSubAction,STP,29,30,PARSED,Duration,"		// Seconds before it actually executes
+var(Time)		float		Duration;","		                                       
+var(Time)		float		Duration;",
+1322,MatSubAction,STP,30,32,PARSED,Icon,"	// How many seconds it should take to complete
+
+var				texture		Icon;","	                                               
+
+var				texture		Icon;",
+1322,MatSubAction,STP,32,33,PARSED,Status,"		// The icon to use in the matinee UI
+var				ESAStatus	Status;","		                                     
+var				ESAStatus	Status;",
+1322,MatSubAction,STP,33,34,PARSED,Desc,"		// The status of this subaction
+var	localized	string		Desc;","		                                
+var	localized	string		Desc;",localized
+1322,MatSubAction,STP,34,36,PARSED,PctStarting,"		// Desc used by the editor and engine stats
+
+var				transient float		PctStarting;","		                                            
+
+var				transient float		PctStarting;",transient
+1322,MatSubAction,STP,36,37,PARSED,PctEnding,"
+var				transient float		PctEnding;","
+var				transient float		PctEnding;",transient
+1322,MatSubAction,STP,37,38,PARSED,PctDuration,"
+var				transient float		PctDuration;","
+var				transient float		PctDuration;",transient
+1322,MatSubAction,Kizoky,27,29,PARSED,Delay,"
+
+var(Time)		float		Delay;","
+
+var(Time)		float		Delay;",
+1322,MatSubAction,Kizoky,29,30,PARSED,Duration,"		// Seconds before it actually executes
+var(Time)		float		Duration;","		                                      
+var(Time)		float		Duration;",
+1322,MatSubAction,Kizoky,30,32,PARSED,Icon,"	// How many seconds it should take to complete
+
+var				texture		Icon;","	                                              
+
+var				texture		Icon;",
+1322,MatSubAction,Kizoky,32,33,PARSED,Status,"		// The icon to use in the matinee UI
+var				ESAStatus	Status;","		                                    
+var				ESAStatus	Status;",
+1322,MatSubAction,Kizoky,33,34,PARSED,Desc,"		// The status of this subaction
+var	localized	string		Desc;","		                               
+var	localized	string		Desc;",localized
+1322,MatSubAction,Kizoky,34,36,PARSED,PctStarting,"		// Desc used by the editor and engine stats
+
+var				transient float		PctStarting;","		                                           
+
+var				transient float		PctStarting;",transient
+1322,MatSubAction,Kizoky,36,37,PARSED,PctEnding,"
+var				transient float		PctEnding;","
+var				transient float		PctEnding;",transient
+1322,MatSubAction,Kizoky,37,38,PARSED,PctDuration,"
+var				transient float		PctDuration;","
+var				transient float		PctDuration;",transient
+1324,GameStats,STP,14,16,PARSED,TempLog,"
+
+var FileLog TempLog;","
+
+var FileLog TempLog;",
+1324,GameStats,STP,16,17,PARSED,GRI,"		
+var GameReplicationInfo GRI;","		
+var GameReplicationInfo GRI;",
+1324,GameStats,STP,17,18,PARSED,LogFileName,"
+var string LogFileName;","
+var string LogFileName;",
+1324,GameStats,Kizoky,14,16,PARSED,TempLog,"
+
+var FileLog TempLog;","
+
+var FileLog TempLog;",
+1324,GameStats,Kizoky,16,17,PARSED,GRI,"		
+var GameReplicationInfo GRI;","		
+var GameReplicationInfo GRI;",
+1324,GameStats,Kizoky,17,18,PARSED,LogFileName,"
+var string LogFileName;","
+var string LogFileName;",
+1325,InteractionMaster,STP,17,19,PARSED,Client,"
+
+var transient Client Client;","
+
+var transient Client Client;",transient
+1325,InteractionMaster,STP,19,21,PARSED,BaseMenu,"
+
+var transient const Interaction BaseMenu;","
+
+var transient const Interaction BaseMenu;",transient|const
+1325,InteractionMaster,STP,21,22,PARSED,Console,"	// Holds a pointer to the base menu system 
+var transient const Interaction Console;","	                                            
+var transient const Interaction Console;",transient|const
+1325,InteractionMaster,STP,22,23,PARSED,GlobalInteractions,"	// Holds the special Interaction that acts as the console
+var transient array<Interaction> GlobalInteractions;","	                                                          
+var transient array<Interaction> GlobalInteractions;",transient
+1325,InteractionMaster,Kizoky,17,19,PARSED,Client,"
+
+var transient Client Client;","
+
+var transient Client Client;",transient
+1325,InteractionMaster,Kizoky,19,21,PARSED,BaseMenu,"
+
+var transient const Interaction BaseMenu;","
+
+var transient const Interaction BaseMenu;",transient|const
+1325,InteractionMaster,Kizoky,21,22,PARSED,Console,"	// Holds a pointer to the base menu system 
+var transient const Interaction Console;","	                                           
+var transient const Interaction Console;",transient|const
+1325,InteractionMaster,Kizoky,22,23,PARSED,GlobalInteractions,"	// Holds the special Interaction that acts as the console
+var transient array<Interaction> GlobalInteractions;","	                                                         
+var transient array<Interaction> GlobalInteractions;",transient
+1326,Movie,Kizoky,10,12,PARSED,FMovie,"
+
+var const transient int FMovie;","
+
+var const transient int FMovie;",const|transient
+1327,MovieTexture,Kizoky,9,13,PARSED,Movie,"
+
+// TODO Al: Make this extend UBitmapMaterial, if possible
+
+var const transient Movie Movie;","
+
+                                                         
+
+var const transient Movie Movie;",const|transient
+1327,MovieTexture,Kizoky,13,15,PARSED,MovieFilename,"
+
+var() String MovieFilename;","
+
+var() String MovieFilename;",
+1327,MovieTexture,Kizoky,15,16,PARSED,FrameRate,"
+var() int FrameRate;","
+var() int FrameRate;",
+1328,TeamInfo,STP,6,9,PARSED,TeamName,"
+
+// RWS CHANGE: Made localized per UT2003
+var localized string TeamName;","
+
+                                         
+var localized string TeamName;",localized
+1328,TeamInfo,STP,9,10,PARSED,Size,"
+var int Size;","
+var int Size;",
+1328,TeamInfo,STP,10,11,PARSED,Score," //number of players on this team in the level
+var float Score;","                                               
+var float Score;",
+1328,TeamInfo,STP,11,12,PARSED,TeamIndex,"
+var int TeamIndex;","
+var int TeamIndex;",
+1328,TeamInfo,STP,12,13,PARSED,TeamColor|AltTeamColor,"
+var color TeamColor, AltTeamColor;","
+var color TeamColor, AltTeamColor;",
+1328,TeamInfo,STP,13,14,PARSED,TeamIcon,"
+var texture TeamIcon;","
+var texture TeamIcon;",
+1328,TeamInfo,STP,14,16,PARSED,HomeBase,"
+// RWS CHANGE: Renamed to more generic name per UT2003
+var Actor HomeBase;","
+                                                       
+var Actor HomeBase;",
+1328,TeamInfo,STP,16,17,PARSED,DefaultPlayerClass,"			// key objective associated with this team
+var() class<Pawn> DefaultPlayerClass;","			                                           
+var() class<Pawn> DefaultPlayerClass;",
+1328,TeamInfo,STP,17,18,PARSED,ColorNames,"
+var localized string ColorNames[4];","
+var localized string ColorNames[4];",localized
+1328,TeamInfo,Kizoky,6,9,PARSED,TeamName,"
+
+// RWS CHANGE: Made localized per UT2003
+var localized string TeamName;","
+
+                                        
+var localized string TeamName;",localized
+1328,TeamInfo,Kizoky,9,10,PARSED,Size,"
+var int Size;","
+var int Size;",
+1328,TeamInfo,Kizoky,10,11,PARSED,Score," //number of players on this team in the level
+var float Score;","                                              
+var float Score;",
+1328,TeamInfo,Kizoky,11,12,PARSED,TeamIndex,"
+var int TeamIndex;","
+var int TeamIndex;",
+1328,TeamInfo,Kizoky,12,13,PARSED,TeamColor|AltTeamColor,"
+var color TeamColor, AltTeamColor;","
+var color TeamColor, AltTeamColor;",
+1328,TeamInfo,Kizoky,13,14,PARSED,TeamIcon,"
+var texture TeamIcon;","
+var texture TeamIcon;",
+1328,TeamInfo,Kizoky,14,16,PARSED,HomeBase,"
+// RWS CHANGE: Renamed to more generic name per UT2003
+var Actor HomeBase;","
+                                                      
+var Actor HomeBase;",
+1328,TeamInfo,Kizoky,16,17,PARSED,DefaultPlayerClass,"			// key objective associated with this team
+var() class<Pawn> DefaultPlayerClass;","			                                          
+var() class<Pawn> DefaultPlayerClass;",
+1328,TeamInfo,Kizoky,17,18,PARSED,ColorNames,"
+var localized string ColorNames[4];","
+var localized string ColorNames[4];",localized
+1329,SceneManager,STP,49,52,PARSED,Actions,"
+
+// Exposed vars
+var()	export	editinline	array<MatAction>	Actions;","
+
+                
+var()	export	editinline	array<MatAction>	Actions;",export|editinline
+1329,SceneManager,STP,52,57,PARSED,Affect,"
+var()	config	enum EAffect
+{
+	AFFECT_ViewportCamera,
+	AFFECT_Actor,
+} Affect;","
+var()	config	enum EAffect
+{
+	AFFECT_ViewportCamera,
+	AFFECT_Actor,
+} Affect;",config
+1329,SceneManager,STP,57,58,PARSED,AffectedActor,"
+var()	Actor	AffectedActor;","
+var()	Actor	AffectedActor;",
+1329,SceneManager,STP,58,59,PARSED,bLooping,"			// The name of the actor which will follow the matinee path (if Affect==AFFECT_Actor)
+var()	bool	bLooping;","			                                                                                      
+var()	bool	bLooping;",
+1329,SceneManager,STP,59,60,PARSED,bCinematicView,"				// If this is TRUE, the path will looping endlessly
+var()	bool	bCinematicView;","				                                                    
+var()	bool	bCinematicView;",
+1329,SceneManager,STP,60,61,PARSED,PlayerScriptTag,"			// Should the screen go into letterbox mode when playing this scene?
+var()   name	PlayerScriptTag;","			                                                                     
+var()   name	PlayerScriptTag;",
+1329,SceneManager,STP,61,62,PARSED,NextSceneTag,"		// Tag of sequence that player's pawn should use during sequence
+var()	name	NextSceneTag;","		                                                                 
+var()	name	NextSceneTag;",
+1329,SceneManager,STP,62,64,PARSED,bLetPlayerSkip,"			// The tag of the next scenemanager to execute when this one finishes
+// RWS CHANGE - add flag to determine whether player can skip this scene
+var()	bool	bLetPlayerSkip;","			                                                                      
+                                                                         
+var()	bool	bLetPlayerSkip;",
+1329,SceneManager,STP,64,66,PARSED,PrecedingScenesPawn,"
+// RWS CHANGE - add this so we can avoid unwanted screen updates between two scenes
+var()	Pawn	PrecedingScenesPawn;","
+                                                                                    
+var()	Pawn	PrecedingScenesPawn;",
+1329,SceneManager,STP,66,69,PARSED,PctSceneComplete,"
+
+// These vars are set by the SceneManager in it's Tick function.  Don't mess with them directly.
+var		transient float PctSceneComplete;","
+
+                                                                                                 
+var		transient float PctSceneComplete;",transient
+1329,SceneManager,STP,69,70,PARSED,CurrentAction,"			// How much of the scene has finished running
+var		transient mataction	CurrentAction;","			                                              
+var		transient mataction	CurrentAction;",transient
+1329,SceneManager,STP,70,71,PARSED,SceneSpeed,"			// The currently executing action
+var		transient float SceneSpeed;","			                                  
+var		transient float SceneSpeed;",transient
+1329,SceneManager,STP,71,72,PARSED,TotalSceneTime,"
+var		transient float	TotalSceneTime;","
+var		transient float	TotalSceneTime;",transient
+1329,SceneManager,STP,72,73,PARSED,Viewer,"				// The total time the scene will take to run (in seconds)
+var		transient Actor	Viewer;","				                                                          
+var		transient Actor	Viewer;",transient
+1329,SceneManager,STP,73,74,PARSED,OldPawn,"						// The actor viewing this scene (the one being affected by the actions)
+var		transient Pawn OldPawn;","						                                                                        
+var		transient Pawn OldPawn;",transient
+1329,SceneManager,STP,74,75,PARSED,bIsRunning,"						// The pawn we need to repossess when scene is over
+var		transient bool bIsRunning;","						                                                    
+var		transient bool bIsRunning;",transient
+1329,SceneManager,STP,75,76,PARSED,bIsSceneStarted,"					// If TRUE, this scene is executing.
+var		transient bool bIsSceneStarted;","					                                     
+var		transient bool bIsSceneStarted;",transient
+1329,SceneManager,STP,76,77,PARSED,CurrentTime,"				// If TRUE, the scene has been initialized and is running
+var		transient float CurrentTime;","				                                                          
+var		transient float CurrentTime;",transient
+1329,SceneManager,STP,77,78,PARSED,SampleLocations,"				// Keeps track of the current time using the DeltaTime passed to Tick
+var		transient array<vector> SampleLocations;","				                                                                      
+var		transient array<vector> SampleLocations;",transient
+1329,SceneManager,STP,78,79,PARSED,SubActions,"	// Sampled locations for camera movement
+var		transient array<MatSubAction> SubActions;","	                                         
+var		transient array<MatSubAction> SubActions;",transient
+1329,SceneManager,STP,79,80,PARSED,CamOrientation,"	// The list of sub actions which will execute during this scene
+var		transient Orientation CamOrientation;","	                                                                
+var		transient Orientation CamOrientation;",transient
+1329,SceneManager,STP,80,81,PARSED,PrevOrientation,"		// The current camera orientation
+var		transient Orientation PrevOrientation;","		                                  
+var		transient Orientation PrevOrientation;",transient
+1329,SceneManager,STP,81,82,PARSED,RotInterpolator,"		// The previous orientation that was set
+var		transient Interpolator RotInterpolator;","		                                         
+var		transient Interpolator RotInterpolator;",transient
+1329,SceneManager,STP,82,83,PARSED,CameraShake,"		// Interpolation helper for rotations
+var		transient vector CameraShake;","		                                      
+var		transient vector CameraShake;",transient
+1329,SceneManager,STP,83,84,PARSED,DollyOffset,"				// The SubActionCameraShake effect fills this var in each frame
+var		transient vector DollyOffset;","				                                                                
+var		transient vector DollyOffset;",transient
+1329,SceneManager,Kizoky,49,52,PARSED,Actions,"
+
+// Exposed vars
+var()	export	editinline	array<MatAction>	Actions;","
+
+               
+var()	export	editinline	array<MatAction>	Actions;",export|editinline
+1329,SceneManager,Kizoky,52,57,PARSED,Affect,"
+var()	config	enum EAffect
+{
+	AFFECT_ViewportCamera,
+	AFFECT_Actor,
+} Affect;","
+var()	config	enum EAffect
+{
+	AFFECT_ViewportCamera,
+	AFFECT_Actor,
+} Affect;",config
+1329,SceneManager,Kizoky,57,58,PARSED,AffectedActor,"
+var()	Actor	AffectedActor;","
+var()	Actor	AffectedActor;",
+1329,SceneManager,Kizoky,58,59,PARSED,bLooping,"			// The name of the actor which will follow the matinee path (if Affect==AFFECT_Actor)
+var()	bool	bLooping;","			                                                                                     
+var()	bool	bLooping;",
+1329,SceneManager,Kizoky,59,60,PARSED,bCinematicView,"				// If this is TRUE, the path will looping endlessly
+var()	bool	bCinematicView;","				                                                   
+var()	bool	bCinematicView;",
+1329,SceneManager,Kizoky,60,61,PARSED,PlayerScriptTag,"			// Should the screen go into letterbox mode when playing this scene?
+var()   name	PlayerScriptTag;","			                                                                    
+var()   name	PlayerScriptTag;",
+1329,SceneManager,Kizoky,61,62,PARSED,NextSceneTag,"		// Tag of sequence that player's pawn should use during sequence
+var()	name	NextSceneTag;","		                                                                
+var()	name	NextSceneTag;",
+1329,SceneManager,Kizoky,62,64,PARSED,bLetPlayerSkip,"			// The tag of the next scenemanager to execute when this one finishes
+// RWS CHANGE - add flag to determine whether player can skip this scene
+var()	bool	bLetPlayerSkip;","			                                                                     
+                                                                        
+var()	bool	bLetPlayerSkip;",
+1329,SceneManager,Kizoky,64,65,PARSED,bLetPlayerFastForward,"			// Determines whether player can skip the cutscene outright
+var()	bool	bLetPlayerFastForward;","			                                                           
+var()	bool	bLetPlayerFastForward;",
+1329,SceneManager,Kizoky,65,66,PARSED,bLetPlayerSkipIfSeen,"	// If bLetPlayerSkip is false, player can fast-forward instead
+var()	bool	bLetPlayerSkipIfSeen;","	                                                              
+var()	bool	bLetPlayerSkipIfSeen;",
+1329,SceneManager,Kizoky,66,68,PARSED,PrecedingScenesPawn,"	// Allows the player to skip this cutscene if it's already been seen at least once.
+// RWS CHANGE - add this so we can avoid unwanted screen updates between two scenes
+var()	Pawn	PrecedingScenesPawn;","	                                                                                   
+                                                                                   
+var()	Pawn	PrecedingScenesPawn;",
+1329,SceneManager,Kizoky,68,71,PARSED,PctSceneComplete,"
+
+// These vars are set by the SceneManager in it's Tick function.  Don't mess with them directly.
+var		transient float PctSceneComplete;","
+
+                                                                                                
+var		transient float PctSceneComplete;",transient
+1329,SceneManager,Kizoky,71,72,PARSED,CurrentAction,"			// How much of the scene has finished running
+var		transient mataction	CurrentAction;","			                                             
+var		transient mataction	CurrentAction;",transient
+1329,SceneManager,Kizoky,72,73,PARSED,SceneSpeed,"			// The currently executing action
+var		transient float SceneSpeed;","			                                 
+var		transient float SceneSpeed;",transient
+1329,SceneManager,Kizoky,73,74,PARSED,TotalSceneTime,"
+var		transient float	TotalSceneTime;","
+var		transient float	TotalSceneTime;",transient
+1329,SceneManager,Kizoky,74,75,PARSED,Viewer,"				// The total time the scene will take to run (in seconds)
+var		transient Actor	Viewer;","				                                                         
+var		transient Actor	Viewer;",transient
+1329,SceneManager,Kizoky,75,76,PARSED,OldPawn,"						// The actor viewing this scene (the one being affected by the actions)
+var		transient Pawn OldPawn;","						                                                                       
+var		transient Pawn OldPawn;",transient
+1329,SceneManager,Kizoky,76,77,PARSED,bIsRunning,"						// The pawn we need to repossess when scene is over
+var		transient bool bIsRunning;","						                                                   
+var		transient bool bIsRunning;",transient
+1329,SceneManager,Kizoky,77,78,PARSED,bIsSceneStarted,"					// If TRUE, this scene is executing.
+var		transient bool bIsSceneStarted;","					                                    
+var		transient bool bIsSceneStarted;",transient
+1329,SceneManager,Kizoky,78,79,PARSED,CurrentTime,"				// If TRUE, the scene has been initialized and is running
+var		transient float CurrentTime;","				                                                         
+var		transient float CurrentTime;",transient
+1329,SceneManager,Kizoky,79,80,PARSED,SampleLocations,"				// Keeps track of the current time using the DeltaTime passed to Tick
+var		transient array<vector> SampleLocations;","				                                                                     
+var		transient array<vector> SampleLocations;",transient
+1329,SceneManager,Kizoky,80,81,PARSED,SubActions,"	// Sampled locations for camera movement
+var		transient array<MatSubAction> SubActions;","	                                        
+var		transient array<MatSubAction> SubActions;",transient
+1329,SceneManager,Kizoky,81,82,PARSED,CamOrientation,"	// The list of sub actions which will execute during this scene
+var		transient Orientation CamOrientation;","	                                                               
+var		transient Orientation CamOrientation;",transient
+1329,SceneManager,Kizoky,82,83,PARSED,PrevOrientation,"		// The current camera orientation
+var		transient Orientation PrevOrientation;","		                                 
+var		transient Orientation PrevOrientation;",transient
+1329,SceneManager,Kizoky,83,84,PARSED,RotInterpolator,"		// The previous orientation that was set
+var		transient Interpolator RotInterpolator;","		                                        
+var		transient Interpolator RotInterpolator;",transient
+1329,SceneManager,Kizoky,84,85,PARSED,CameraShake,"		// Interpolation helper for rotations
+var		transient vector CameraShake;","		                                     
+var		transient vector CameraShake;",transient
+1329,SceneManager,Kizoky,85,86,PARSED,DollyOffset,"				// The SubActionCameraShake effect fills this var in each frame
+var		transient vector DollyOffset;","				                                                               
+var		transient vector DollyOffset;",transient
+1329,SceneManager,Kizoky,86,87,PARSED,TimeDilation,"				// How far away we are from the actor we are locked to
+var		transient float TimeDilation;","				                                                      
+var		transient float TimeDilation;",transient
+1329,SceneManager,Kizoky,87,90,PARSED,bForbidPausing,"
+
+// Kamek change - allows SceneManagers to disable pausing/menu
+var()	bool	bForbidPausing;","
+
+                                                              
+var()	bool	bForbidPausing;",
+1329,SceneManager,Kizoky,90,93,PARSED,CantSkipMessage,"
+
+// Added ""can't skip"" messages
+var() array<String> CantSkipMessage;","
+
+                              
+var() array<String> CantSkipMessage;",
+1330,Projectile,STP,8,14,PARSED,Speed,"
+
+//-----------------------------------------------------------------------------
+// Projectile variables.
+
+// Motion information.
+var		float   Speed;","
+
+                                                                                
+                         
+
+                       
+var		float   Speed;",
+1330,Projectile,STP,14,15,PARSED,MaxSpeed,"               // Initial speed of projectile.
+var		float   MaxSpeed;","                                               
+var		float   MaxSpeed;",
+1330,Projectile,STP,15,16,PARSED,TossZ,"            // Limit on speed of projectile (0 means no limit)
+var		float	TossZ;","                                                               
+var		float	TossZ;",
+1330,Projectile,STP,16,19,PARSED,Damage,"
+
+// Damage attributes.
+var   float    Damage;","
+
+                      
+var   float    Damage;",
+1330,Projectile,STP,19,20,PARSED,DamageRadius," 
+var	  float	   DamageRadius;"," 
+var	  float	   DamageRadius;",
+1330,Projectile,STP,20,21,PARSED,MomentumTransfer,"        
+var   float	   MomentumTransfer;","        
+var   float	   MomentumTransfer;",
+1330,Projectile,STP,21,22,PARSED,MyDamageType," // Momentum magnitude imparted by impacting projectile.
+var   class<DamageType>	   MyDamageType;","                                                         
+var   class<DamageType>	   MyDamageType;",
+1330,Projectile,STP,22,25,PARSED,SpawnSound,"
+
+// Projectile sound effects
+var   sound    SpawnSound;","
+
+                            
+var   sound    SpawnSound;",
+1330,Projectile,STP,25,26,PARSED,ImpactSound,"		// Sound made when projectile is spawned.
+var   sound	   ImpactSound;","		                                          
+var   sound	   ImpactSound;",
+1330,Projectile,STP,26,29,PARSED,ExplosionDecal,"		// Sound made when projectile hits something.
+
+// explosion effects
+var   class<Projector> ExplosionDecal;","		                                              
+
+                     
+var   class<Projector> ExplosionDecal;",
+1330,Projectile,STP,29,30,PARSED,ExploWallOut,"
+var   float		ExploWallOut;","
+var   float		ExploWallOut;",
+1330,Projectile,Kizoky,8,14,PARSED,Speed,"
+
+//-----------------------------------------------------------------------------
+// Projectile variables.
+
+// Motion information.
+var		float   Speed;","
+
+                                                                               
+                        
+
+                      
+var		float   Speed;",
+1330,Projectile,Kizoky,14,15,PARSED,MaxSpeed,"               // Initial speed of projectile.
+var		float   MaxSpeed;","                                              
+var		float   MaxSpeed;",
+1330,Projectile,Kizoky,15,16,PARSED,TossZ,"            // Limit on speed of projectile (0 means no limit)
+var		float	TossZ;","                                                              
+var		float	TossZ;",
+1330,Projectile,Kizoky,16,19,PARSED,Damage,"
+
+// Damage attributes.
+var   float    Damage;","
+
+                     
+var   float    Damage;",
+1330,Projectile,Kizoky,19,20,PARSED,DamageRadius," 
+var	  float	   DamageRadius;"," 
+var	  float	   DamageRadius;",
+1330,Projectile,Kizoky,20,21,PARSED,MomentumTransfer,"        
+var   float	   MomentumTransfer;","        
+var   float	   MomentumTransfer;",
+1330,Projectile,Kizoky,21,22,PARSED,MyDamageType," // Momentum magnitude imparted by impacting projectile.
+var   class<DamageType>	   MyDamageType;","                                                        
+var   class<DamageType>	   MyDamageType;",
+1330,Projectile,Kizoky,22,25,PARSED,SpawnSound,"
+
+// Projectile sound effects
+var   sound    SpawnSound;","
+
+                           
+var   sound    SpawnSound;",
+1330,Projectile,Kizoky,25,26,PARSED,ImpactSound,"		// Sound made when projectile is spawned.
+var   sound	   ImpactSound;","		                                         
+var   sound	   ImpactSound;",
+1330,Projectile,Kizoky,26,29,PARSED,ExplosionDecal,"		// Sound made when projectile hits something.
+
+// explosion effects
+var   class<Projector> ExplosionDecal;","		                                             
+
+                    
+var   class<Projector> ExplosionDecal;",
+1330,Projectile,Kizoky,29,30,PARSED,ExploWallOut,"
+var   float		ExploWallOut;","
+var   float		ExploWallOut;",
+1331,Door,STP,13,14,PARSED,MyDoor,"				// tag of mover associated with this node
+var	 mover MyDoor;","				                                          
+var	 mover MyDoor;",
+1331,Door,STP,14,15,PARSED,DoorTrigger,"
+var() name DoorTrigger;","
+var() name DoorTrigger;",
+1331,Door,STP,15,16,PARSED,RecommendedTrigger,"			// recommended trigger to use (if door is triggerable)
+var actor RecommendedTrigger;","			                                                       
+var actor RecommendedTrigger;",
+1331,Door,STP,16,17,PARSED,bInitiallyClosed,"
+var() bool bInitiallyClosed;","
+var() bool bInitiallyClosed;",
+1331,Door,STP,17,18,PARSED,bBlockedWhenClosed,"	// if true, means that the initial position of the mover blocks navigation
+var() bool bBlockedWhenClosed;","	                                                                           
+var() bool bBlockedWhenClosed;",
+1331,Door,STP,18,19,PARSED,bDoorOpen,"	// don't even try to go through this path if door is closed
+var bool bDoorOpen;","	                                                            
+var bool bDoorOpen;",
+1331,Door,STP,19,20,PARSED,bTempNoCollide,"
+var bool bTempNoCollide;","
+var bool bTempNoCollide;",
+1331,Door,Kizoky,13,14,PARSED,MyDoor,"				// tag of mover associated with this node
+var	 mover MyDoor;","				                                         
+var	 mover MyDoor;",
+1331,Door,Kizoky,14,15,PARSED,DoorTrigger,"
+var() name DoorTrigger;","
+var() name DoorTrigger;",
+1331,Door,Kizoky,15,16,PARSED,RecommendedTrigger,"			// recommended trigger to use (if door is triggerable)
+var actor RecommendedTrigger;","			                                                      
+var actor RecommendedTrigger;",
+1331,Door,Kizoky,16,17,PARSED,bInitiallyClosed,"
+var() bool bInitiallyClosed;","
+var() bool bInitiallyClosed;",
+1331,Door,Kizoky,17,18,PARSED,bBlockedWhenClosed,"	// if true, means that the initial position of the mover blocks navigation
+var() bool bBlockedWhenClosed;","	                                                                          
+var() bool bBlockedWhenClosed;",
+1331,Door,Kizoky,18,19,PARSED,bDoorOpen,"	// don't even try to go through this path if door is closed
+var bool bDoorOpen;","	                                                           
+var bool bDoorOpen;",
+1331,Door,Kizoky,19,20,PARSED,bTempNoCollide,"
+var bool bTempNoCollide;","
+var bool bTempNoCollide;",
+1333,TexModifier,STP,16,34,PARSED,TexCoordSource,"
+
+var enum ETexCoordSrc
+{
+	TCS_Stream0,
+	TCS_Stream1,
+	TCS_Stream2,
+	TCS_Stream3,
+	TCS_Stream4,
+	TCS_Stream5,
+	TCS_Stream6,
+	TCS_Stream7,
+	TCS_WorldCoords,
+	TCS_CameraCoords,
+	TCS_WorldE","
+
+var enum ETexCoordSrc
+{
+	TCS_Stream0,
+	TCS_Stream1,
+	TCS_Stream2,
+	TCS_Stream3,
+	TCS_Stream4,
+	TCS_Stream5,
+	TCS_Stream6,
+	TCS_Stream7,
+	TCS_WorldCoords,
+	TCS_CameraCoords,
+	TCS_WorldE",
+1333,TexModifier,STP,34,41,PARSED,TexCoordCount,"
+
+var enum ETexCoordCount
+{
+	TCN_2DCoords,
+	TCN_3DCoords,
+	TCN_4DCoords
+} TexCoordCount;","
+
+var enum ETexCoordCount
+{
+	TCN_2DCoords,
+	TCN_3DCoords,
+	TCN_4DCoords
+} TexCoordCount;",
+1333,TexModifier,STP,41,43,PARSED,TexCoordProjected,"
+
+var bool TexCoordProjected;","
+
+var bool TexCoordProjected;",
+1333,TexModifier,Kizoky,16,34,PARSED,TexCoordSource,"
+
+var enum ETexCoordSrc
+{
+	TCS_Stream0,
+	TCS_Stream1,
+	TCS_Stream2,
+	TCS_Stream3,
+	TCS_Stream4,
+	TCS_Stream5,
+	TCS_Stream6,
+	TCS_Stream7,
+	TCS_WorldCoords,
+	TCS_CameraCoords,
+	TCS_WorldEnvMapCoords,
+	","
+
+var enum ETexCoordSrc
+{
+	TCS_Stream0,
+	TCS_Stream1,
+	TCS_Stream2,
+	TCS_Stream3,
+	TCS_Stream4,
+	TCS_Stream5,
+	TCS_Stream6,
+	TCS_Stream7,
+	TCS_WorldCoords,
+	TCS_CameraCoords,
+	TCS_WorldEnvMapCoords,
+	",
+1333,TexModifier,Kizoky,34,41,PARSED,TexCoordCount,"
+
+var enum ETexCoordCount
+{
+	TCN_2DCoords,
+	TCN_3DCoords,
+	TCN_4DCoords
+} TexCoordCount;","
+
+var enum ETexCoordCount
+{
+	TCN_2DCoords,
+	TCN_3DCoords,
+	TCN_4DCoords
+} TexCoordCount;",
+1333,TexModifier,Kizoky,41,43,PARSED,TexCoordProjected,"
+
+var bool TexCoordProjected;","
+
+var bool TexCoordProjected;",
+1334,JumpDest,STP,14,16,PARSED,NumUpstreamPaths,"
+
+var int NumUpstreamPaths;","
+
+var int NumUpstreamPaths;",
+1334,JumpDest,STP,16,17,PARSED,UpstreamPaths,"
+var ReachSpec UpstreamPaths[8];","
+var ReachSpec UpstreamPaths[8];",
+1334,JumpDest,STP,17,18,PARSED,NeededJump,"
+var vector NeededJump[8];","
+var vector NeededJump[8];",
+1334,JumpDest,Kizoky,14,16,PARSED,NumUpstreamPaths,"
+
+var int NumUpstreamPaths;","
+
+var int NumUpstreamPaths;",
+1334,JumpDest,Kizoky,16,17,PARSED,UpstreamPaths,"
+var ReachSpec UpstreamPaths[8];","
+var ReachSpec UpstreamPaths[8];",
+1334,JumpDest,Kizoky,17,18,PARSED,NeededJump,"
+var vector NeededJump[8];","
+var vector NeededJump[8];",
+1335,LadderVolume,STP,7,9,PARSED,ClimbingAnimation|TopAnimation,"
+
+var() name ClimbingAnimation, TopAnimation;","
+
+var() name ClimbingAnimation, TopAnimation;",
+1335,LadderVolume,STP,9,10,PARSED,WallDir,"	// name of animation to play when climbing this ladder
+var() rotator WallDir;","	                                                       
+var() rotator WallDir;",
+1335,LadderVolume,STP,10,11,PARSED,LookDir,"
+var vector LookDir;","
+var vector LookDir;",
+1335,LadderVolume,STP,11,12,PARSED,ClimbDir,"
+var vector ClimbDir;","
+var vector ClimbDir;",
+1335,LadderVolume,STP,12,13,PARSED,LadderList,"	// pawn can move in this direction (or reverse)
+var const Ladder LadderList;","	                                                
+var const Ladder LadderList;",const
+1335,LadderVolume,STP,13,14,PARSED,bNoPhysicalLadder,"		// list of Ladder actors associated with this LadderVolume
+var() bool	bNoPhysicalLadder;","		                                                           
+var() bool	bNoPhysicalLadder;",
+1335,LadderVolume,STP,14,15,PARSED,bAutoPath,"	// if true, won't push into/keep player against geometry in lookdir
+var() bool	bAutoPath;","	                                                                    
+var() bool	bAutoPath;",
+1335,LadderVolume,STP,15,16,PARSED,PendingClimber,"			// add top and bottom ladders automatically
+var Pawn PendingClimber;","			                                            
+var Pawn PendingClimber;",
+1335,LadderVolume,Kizoky,7,9,PARSED,ClimbingAnimation|TopAnimation,"
+
+var() name ClimbingAnimation, TopAnimation;","
+
+var() name ClimbingAnimation, TopAnimation;",
+1335,LadderVolume,Kizoky,9,10,PARSED,WallDir,"	// name of animation to play when climbing this ladder
+var() rotator WallDir;","	                                                      
+var() rotator WallDir;",
+1335,LadderVolume,Kizoky,10,11,PARSED,LookDir,"
+var vector LookDir;","
+var vector LookDir;",
+1335,LadderVolume,Kizoky,11,12,PARSED,ClimbDir,"
+var vector ClimbDir;","
+var vector ClimbDir;",
+1335,LadderVolume,Kizoky,12,13,PARSED,LadderList,"	// pawn can move in this direction (or reverse)
+var const Ladder LadderList;","	                                               
+var const Ladder LadderList;",const
+1335,LadderVolume,Kizoky,13,14,PARSED,bNoPhysicalLadder,"		// list of Ladder actors associated with this LadderVolume
+var() bool	bNoPhysicalLadder;","		                                                          
+var() bool	bNoPhysicalLadder;",
+1335,LadderVolume,Kizoky,14,15,PARSED,bAutoPath,"	// if true, won't push into/keep player against geometry in lookdir
+var() bool	bAutoPath;","	                                                                   
+var() bool	bAutoPath;",
+1335,LadderVolume,Kizoky,15,16,PARSED,PendingClimber,"			// add top and bottom ladders automatically
+var Pawn PendingClimber;","			                                           
+var Pawn PendingClimber;",
+1336,Effects,STP,5,7,PARSED,EffectSound1,"
+
+var() sound 	EffectSound1;","
+
+var() sound 	EffectSound1;",
+1336,Effects,Kizoky,5,7,PARSED,EffectSound1,"
+
+var() sound 	EffectSound1;","
+
+var() sound 	EffectSound1;",
+1338,DynamicShadowInfo,Kizoky,7,9,PARSED,PC,"
+
+var PlayerController PC;","
+
+var PlayerController PC;",
+1338,DynamicShadowInfo,Kizoky,9,10,PARSED,MatNum,"
+var int MatNum;","
+var int MatNum;",
+1338,DynamicShadowInfo,Kizoky,10,14,PARSED,Sun1|Sun2|Sun3|Sun4|Sun5|Sun6,"
+
+///////////////////////////////////////////////////////
+
+var SUNOBJ Sun1,Sun2,Sun3,Sun4,Sun5,Sun6;","
+
+                                                       
+
+var SUNOBJ Sun1,Sun2,Sun3,Sun4,Sun5,Sun6;",
+1338,DynamicShadowInfo,Kizoky,14,15,PARSED,SunPos,"
+var (ADLevelOptions)  vector SunPos;","
+var (ADLevelOptions)  vector SunPos;",
+1338,DynamicShadowInfo,Kizoky,15,16,PARSED,Sun1Tex1|Sun1Tex2|Sun1Tex3|Sun1Tex4|Sun1Tex5|Sun1Tex6,"
+var (ADLevelOptions)  Material Sun1Tex1,Sun1Tex2,Sun1Tex3,Sun1Tex4,Sun1Tex5,Sun1Tex6;","
+var (ADLevelOptions)  Material Sun1Tex1,Sun1Tex2,Sun1Tex3,Sun1Tex4,Sun1Tex5,Sun1Tex6;",
+1338,DynamicShadowInfo,Kizoky,16,17,PARSED,Sun1Size1|Sun1Size2|Sun1Size3|Sun1Size4|Sun1Size5|Sun1Size6,"
+var (ADLevelOptions)  float Sun1Size1,Sun1Size2,Sun1Size3,Sun1Size4,Sun1Size5,Sun1Size6;","
+var (ADLevelOptions)  float Sun1Size1,Sun1Size2,Sun1Size3,Sun1Size4,Sun1Size5,Sun1Size6;",
+1338,DynamicShadowInfo,Kizoky,17,18,PARSED,SUNActive,"
+var (ADLevelOptions)  Bool SUNActive;","
+var (ADLevelOptions)  Bool SUNActive;",
+1339,AIScript,STP,10,12,PARSED,ControllerClass,"
+
+var()	class<AIController> ControllerClass;","
+
+var()	class<AIController> ControllerClass;",
+1339,AIScript,STP,12,13,PARSED,bNavigate,"
+var		bool		bNavigate;","
+var		bool		bNavigate;",
+1339,AIScript,STP,13,14,PARSED,bLoggingEnabled,"				// if true, put an associated path in the navigation network
+var		bool		bLoggingEnabled;","				                                                             
+var		bool		bLoggingEnabled;",
+1339,AIScript,STP,14,15,PARSED,myMarker,"	
+var		AIMarker	myMarker;","	
+var		AIMarker	myMarker;",
+1339,AIScript,Kizoky,14,15,PARSED,bNavigate,"// Class of AIController to spawn (AIScript only, this does nothing in ScriptedSequence or ScriptedTrigger)
+var		bool		bNavigate;","                                                                                                           
+var		bool		bNavigate;",
+1339,AIScript,Kizoky,15,16,PARSED,bLoggingEnabled,"				// if true, put an associated path in the navigation network
+var		bool		bLoggingEnabled;","				                                                            
+var		bool		bLoggingEnabled;",
+1339,AIScript,Kizoky,16,17,PARSED,myMarker,"	
+var		AIMarker	myMarker;","	
+var		AIMarker	myMarker;",
+1340,AnimNotify,STP,6,8,PARSED,Revision,"
+
+var transient int Revision;","
+
+var transient int Revision;",transient
+1340,AnimNotify,Kizoky,6,8,PARSED,Revision,"
+
+var transient int Revision;","
+
+var transient int Revision;",transient
+1342,Trigger,STP,22,25,PARSED,Message,"
+
+// Human readable triggering message.
+var() localized string Message;","
+
+                                      
+var() localized string Message;",localized
+1342,Trigger,STP,25,28,PARSED,bTriggerOnceOnly,"
+
+// Only trigger once and then go dormant.
+var() bool bTriggerOnceOnly;","
+
+                                          
+var() bool bTriggerOnceOnly;",
+1342,Trigger,STP,28,31,PARSED,bInitiallyActive,"
+
+// For triggers that are activated/deactivated by other triggers.
+var() bool bInitiallyActive;","
+
+                                                                  
+var() bool bInitiallyActive;",
+1342,Trigger,STP,31,33,PARSED,ClassProximityType,"
+
+var() class<actor> ClassProximityType;","
+
+var() class<actor> ClassProximityType;",
+1342,Trigger,STP,33,35,PARSED,RepeatTriggerTime,"
+
+var() float	RepeatTriggerTime;","
+
+var() float	RepeatTriggerTime;",
+1342,Trigger,STP,35,36,PARSED,ReTriggerDelay," //if > 0, repeat trigger message at this interval is still touching other
+var() float ReTriggerDelay;","                                                                           
+var() float ReTriggerDelay;",
+1342,Trigger,STP,36,37,PARSED,TriggerTime," //minimum time before trigger can be triggered again
+var	  float TriggerTime;","                                                      
+var	  float TriggerTime;",
+1342,Trigger,STP,37,38,PARSED,DamageThreshold,"
+var() float DamageThreshold;","
+var() float DamageThreshold;",
+1342,Trigger,STP,38,41,PARSED,TriggerActor," //minimum damage to trigger if TT_Shoot
+
+// AI vars
+var	actor TriggerActor;","                                         
+
+           
+var	actor TriggerActor;",
+1342,Trigger,STP,41,42,PARSED,TriggerActor2,"	// actor that triggers this trigger
+var actor TriggerActor2;","	                                    
+var actor TriggerActor2;",
+1342,Trigger,STP,42,46,PARSED,bSavedInitialCollision,"
+
+// store for reset
+
+var bool bSavedInitialCollision;","
+
+                   
+
+var bool bSavedInitialCollision;",
+1342,Trigger,STP,46,47,PARSED,bSavedInitialActive,"
+var bool bSavedInitialActive;","
+var bool bSavedInitialActive;",
+1342,Trigger,Kizoky,22,25,PARSED,Message,"			// Trigger type.
+
+
+var() localized string Message;","			                
+
+
+var() localized string Message;",localized
+1342,Trigger,Kizoky,25,26,PARSED,bTriggerOnceOnly,"	// Human readable triggering message.
+var() bool bTriggerOnceOnly;","	                                     
+var() bool bTriggerOnceOnly;",
+1342,Trigger,Kizoky,26,27,PARSED,bInitiallyActive,"	// Only trigger once and then go dormant.
+var() bool bInitiallyActive;","	                                         
+var() bool bInitiallyActive;",
+1342,Trigger,Kizoky,27,28,PARSED,ClassProximityType,"	// For triggers that are activated/deactivated by other triggers.
+var() class<actor> ClassProximityType;","	                                                                 
+var() class<actor> ClassProximityType;",
+1342,Trigger,Kizoky,28,29,PARSED,RepeatTriggerTime,"
+var() float	RepeatTriggerTime;","
+var() float	RepeatTriggerTime;",
+1342,Trigger,Kizoky,29,30,PARSED,ReTriggerDelay," //if > 0, repeat trigger message at this interval is still touching other
+var() float ReTriggerDelay;","                                                                          
+var() float ReTriggerDelay;",
+1342,Trigger,Kizoky,30,31,PARSED,TriggerTime," //minimum time before trigger can be triggered again
+var	  float TriggerTime;","                                                     
+var	  float TriggerTime;",
+1342,Trigger,Kizoky,31,32,PARSED,DamageThreshold,"
+var() float DamageThreshold;","
+var() float DamageThreshold;",
+1342,Trigger,Kizoky,32,35,PARSED,TriggerActor," //minimum damage to trigger if TT_Shoot
+
+// AI vars
+var	actor TriggerActor;","                                        
+
+          
+var	actor TriggerActor;",
+1342,Trigger,Kizoky,35,36,PARSED,TriggerActor2,"	// actor that triggers this trigger
+var actor TriggerActor2;","	                                   
+var actor TriggerActor2;",
+1342,Trigger,Kizoky,36,39,PARSED,bSavedInitialCollision,"
+
+// store for reset
+var bool bSavedInitialCollision;","
+
+                  
+var bool bSavedInitialCollision;",
+1342,Trigger,Kizoky,39,40,PARSED,bSavedInitialActive,"
+var bool bSavedInitialActive;","
+var bool bSavedInitialActive;",
+1343,KActor,STP,8,10,PARSED,bKTakeShot,"
+
+var (Karma)		bool		bKTakeShot;","
+
+var (Karma)		bool		bKTakeShot;",
+1343,KActor,STP,10,12,PARSED,ImpactSounds,"
+// RWS Change 01/12/03	Added impact effect code
+var() array<sound>		ImpactSounds;","
+                                                
+var() array<sound>		ImpactSounds;",
+1343,KActor,STP,12,13,PARSED,ImpactVolume,"
+var() float				ImpactVolume;","
+var() float				ImpactVolume;",
+1343,KActor,STP,13,18,PARSED,ImpactInterval,"
+
+//var() class<actor>		ImpactEffect;
+//var() bool				bOrientImpactEffect;
+
+var() float				ImpactInterval;","
+
+                                    
+                                     
+
+var() float				ImpactInterval;",
+1343,KActor,STP,18,19,PARSED,LastImpactTime,"
+var transient float		LastImpactTime;","
+var transient float		LastImpactTime;",transient
+1343,KActor,STP,19,21,PARSED,bPawnMovesMe,"
+
+var() bool				bPawnMovesMe;","
+
+var() bool				bPawnMovesMe;",
+1343,KActor,Kizoky,9,11,PARSED,bKTakeShot,"
+
+var (Karma)		bool		bKTakeShot;","
+
+var (Karma)		bool		bKTakeShot;",
+1343,KActor,Kizoky,11,13,PARSED,ImpactSounds,"
+// RWS Change 01/12/03	Added impact effect code
+var() array<sound>		ImpactSounds;","
+                                               
+var() array<sound>		ImpactSounds;",
+1343,KActor,Kizoky,13,14,PARSED,ImpactVolume,"
+var() float				ImpactVolume;","
+var() float				ImpactVolume;",
+1343,KActor,Kizoky,14,19,PARSED,ImpactInterval,"
+
+//var() class<actor>		ImpactEffect;
+//var() bool				bOrientImpactEffect;
+
+var() float				ImpactInterval;","
+
+                                   
+                                    
+
+var() float				ImpactInterval;",
+1343,KActor,Kizoky,19,20,PARSED,LastImpactTime,"
+var transient float		LastImpactTime;","
+var transient float		LastImpactTime;",transient
+1343,KActor,Kizoky,20,22,PARSED,bPawnMovesMe,"
+
+var() bool				bPawnMovesMe;","
+
+var() bool				bPawnMovesMe;",
+1344,LiftCenter,STP,10,11,PARSED,MyLift,"
+var	 mover MyLift;","
+var	 mover MyLift;",
+1344,LiftCenter,STP,11,12,PARSED,LiftTrigger,"
+var() name LiftTrigger;","
+var() name LiftTrigger;",
+1344,LiftCenter,STP,12,13,PARSED,RecommendedTrigger,"
+var trigger RecommendedTrigger;","
+var trigger RecommendedTrigger;",
+1344,LiftCenter,STP,13,14,PARSED,MaxDist2D,"
+var float MaxDist2D;","
+var float MaxDist2D;",
+1344,LiftCenter,STP,14,15,PARSED,LiftOffset,"
+var vector LiftOffset;","
+var vector LiftOffset;",
+1344,LiftCenter,Kizoky,10,11,PARSED,MyLift,"
+var	 mover MyLift;","
+var	 mover MyLift;",
+1344,LiftCenter,Kizoky,11,12,PARSED,LiftTrigger,"
+var() name LiftTrigger;","
+var() name LiftTrigger;",
+1344,LiftCenter,Kizoky,12,13,PARSED,RecommendedTrigger,"
+var trigger RecommendedTrigger;","
+var trigger RecommendedTrigger;",
+1344,LiftCenter,Kizoky,13,14,PARSED,MaxDist2D,"
+var float MaxDist2D;","
+var float MaxDist2D;",
+1344,LiftCenter,Kizoky,14,15,PARSED,LiftOffset,"
+var vector LiftOffset;","
+var vector LiftOffset;",
+1345,ObjectPool,Kizoky,1,3,PARSED,Objects,"
+
+var Array<Object>	Objects;","
+
+var Array<Object>	Objects;",
+1346,CubemapMaker,Kizoky,1,3,PARSED,bEnabled,"
+
+var() bool bEnabled;","
+
+var() bool bEnabled;",
+1346,CubemapMaker,Kizoky,3,5,PARSED,Player,"			// If true, playing this map will automatically take a cubemap screenshot at this location. NORMAL PLAY WILL BE IMPOSSIBLE.
+
+var PlayerController Player;","			                                                                                                                           
+
+var PlayerController Player;",
+1346,CubemapMaker,Kizoky,5,7,PARSED,Rotations,"
+
+var array<Rotator> Rotations;","
+
+var array<Rotator> Rotations;",
+1347,JumpPad,STP,6,8,PARSED,JumpVelocity,"
+
+var vector JumpVelocity;","
+
+var vector JumpVelocity;",
+1347,JumpPad,STP,8,9,PARSED,JumpTarget,"
+var Actor JumpTarget;","
+var Actor JumpTarget;",
+1347,JumpPad,STP,9,10,PARSED,JumpModifier,"
+var() vector JumpModifier;","
+var() vector JumpModifier;",
+1347,JumpPad,Kizoky,6,8,PARSED,JumpVelocity,"
+
+var vector JumpVelocity;","
+
+var vector JumpVelocity;",
+1347,JumpPad,Kizoky,8,9,PARSED,JumpTarget,"
+var Actor JumpTarget;","
+var Actor JumpTarget;",
+1347,JumpPad,Kizoky,9,10,PARSED,JumpModifier,"
+var() vector JumpModifier;","
+var() vector JumpModifier;",
+1349,UseTrigger,STP,5,7,PARSED,Message,"
+
+var() localized string Message;","
+
+var() localized string Message;",localized
+1349,UseTrigger,Kizoky,11,12,PARSED,HUDIcon,"	// Message to display in HUD when player is in range to activate this trigger.
+var() Texture HUDIcon;","	                                                                              
+var() Texture HUDIcon;",
+1349,UseTrigger,Kizoky,12,13,PARSED,bTriggerOnceOnly,"			// Icon to display in HUD when player is in range to activate this trigger.
+var() bool bTriggerOnceOnly;","			                                                                           
+var() bool bTriggerOnceOnly;",
+1349,UseTrigger,Kizoky,13,14,PARSED,bInitiallyActive,"	// Only trigger once and then go dormant.
+var() bool bInitiallyActive;","	                                         
+var() bool bInitiallyActive;",
+1349,UseTrigger,Kizoky,14,15,PARSED,ReTriggerDelay,"	// For triggers that are activated/deactivated by other triggers.
+var() float ReTriggerDelay;","	                                                                 
+var() float ReTriggerDelay;",
+1349,UseTrigger,Kizoky,15,18,PARSED,bSavedInitialCollision," 	// minimum time before trigger can be triggered again
+
+// store for reset
+var bool bSavedInitialCollision;"," 	                                                     
+
+                  
+var bool bSavedInitialCollision;",
+1349,UseTrigger,Kizoky,18,19,PARSED,bSavedInitialActive,"
+var bool bSavedInitialActive;","
+var bool bSavedInitialActive;",
+1351,KConstraint,STP,13,16,PARSED,KConstraintActor1,"
+
+// Actors joined effected by this constraint (could be NULL for 'World')
+var(KarmaConstraint) edfindable Actor KConstraintActor1;","
+
+                                                                         
+var(KarmaConstraint) edfindable Actor KConstraintActor1;",edfindable
+1351,KConstraint,STP,16,17,PARSED,KConstraintActor2,"
+var(KarmaConstraint) edfindable Actor KConstraintActor2;","
+var(KarmaConstraint) edfindable Actor KConstraintActor2;",edfindable
+1351,KConstraint,STP,17,20,PARSED,bKDisableCollision,"
+
+// Disable collision between joined
+var(KarmaConstraint) const bool bKDisableCollision;","
+
+                                    
+var(KarmaConstraint) const bool bKDisableCollision;",const
+1351,KConstraint,STP,20,27,PARSED,KPos1,"
+
+
+// Constraint position/orientation, as defined in each body's local reference frame
+// These are in KARMA scale!
+
+// Body1 ref frame
+var vector KPos1;","
+
+
+                                                                                    
+                             
+
+                   
+var vector KPos1;",
+1351,KConstraint,STP,27,28,PARSED,KPriAxis1,"
+var vector KPriAxis1;","
+var vector KPriAxis1;",
+1351,KConstraint,STP,28,29,PARSED,KSecAxis1,"
+var vector KSecAxis1;","
+var vector KSecAxis1;",
+1351,KConstraint,STP,29,32,PARSED,KPos2,"
+
+// Body2 ref frame
+var vector KPos2;","
+
+                   
+var vector KPos2;",
+1351,KConstraint,STP,32,33,PARSED,KPriAxis2,"
+var vector KPriAxis2;","
+var vector KPriAxis2;",
+1351,KConstraint,STP,33,34,PARSED,KSecAxis2,"
+var vector KSecAxis2;","
+var vector KSecAxis2;",
+1351,KConstraint,STP,34,38,PARSED,bKForceFrameUpdate,"
+
+// Force constraint to re-calculate its position/axis in local ref frames
+// Usually true for constraints saved out of UnrealEd, false for everything else
+var const bool bKForceFrameUpdate;","
+
+                                                                          
+                                                                                 
+var const bool bKForceFrameUpdate;",const
+1351,KConstraint,STP,38,41,PARSED,KForceThreshold,"
+
+// [see KForceExceed below]
+var(KarmaConstraint) float KForceThreshold;","
+
+                            
+var(KarmaConstraint) float KForceThreshold;",
+1351,KConstraint,Kizoky,13,16,PARSED,KConstraintActor1,"
+
+// Actors joined effected by this constraint (could be NULL for 'World')
+var(KarmaConstraint) edfindable Actor KConstraintActor1;","
+
+                                                                        
+var(KarmaConstraint) edfindable Actor KConstraintActor1;",edfindable
+1351,KConstraint,Kizoky,16,17,PARSED,KConstraintActor2,"
+var(KarmaConstraint) edfindable Actor KConstraintActor2;","
+var(KarmaConstraint) edfindable Actor KConstraintActor2;",edfindable
+1351,KConstraint,Kizoky,17,20,PARSED,bKDisableCollision,"
+
+// Disable collision between joined
+var(KarmaConstraint) const bool bKDisableCollision;","
+
+                                   
+var(KarmaConstraint) const bool bKDisableCollision;",const
+1351,KConstraint,Kizoky,20,27,PARSED,KPos1,"
+
+
+// Constraint position/orientation, as defined in each body's local reference frame
+// These are in KARMA scale!
+
+// Body1 ref frame
+var vector KPos1;","
+
+
+                                                                                   
+                            
+
+                  
+var vector KPos1;",
+1351,KConstraint,Kizoky,27,28,PARSED,KPriAxis1,"
+var vector KPriAxis1;","
+var vector KPriAxis1;",
+1351,KConstraint,Kizoky,28,29,PARSED,KSecAxis1,"
+var vector KSecAxis1;","
+var vector KSecAxis1;",
+1351,KConstraint,Kizoky,29,32,PARSED,KPos2,"
+
+// Body2 ref frame
+var vector KPos2;","
+
+                  
+var vector KPos2;",
+1351,KConstraint,Kizoky,32,33,PARSED,KPriAxis2,"
+var vector KPriAxis2;","
+var vector KPriAxis2;",
+1351,KConstraint,Kizoky,33,34,PARSED,KSecAxis2,"
+var vector KSecAxis2;","
+var vector KSecAxis2;",
+1351,KConstraint,Kizoky,34,38,PARSED,bKForceFrameUpdate,"
+
+// Force constraint to re-calculate its position/axis in local ref frames
+// Usually true for constraints saved out of UnrealEd, false for everything else
+var const bool bKForceFrameUpdate;","
+
+                                                                         
+                                                                                
+var const bool bKForceFrameUpdate;",const
+1351,KConstraint,Kizoky,38,41,PARSED,KForceThreshold,"
+
+// [see KForceExceed below]
+var(KarmaConstraint) float KForceThreshold;","
+
+                           
+var(KarmaConstraint) float KForceThreshold;",
+1352,KHinge,STP,10,19,PARSED,KHingeType,"
+
+// Spatial light effect to use.
+var(KarmaConstraint) enum EHingeType
+{
+	HT_Normal,
+	HT_Springy,
+	HT_Motor,
+    HT_Controlled
+} KHingeType;","
+
+                                
+var(KarmaConstraint) enum EHingeType
+{
+	HT_Normal,
+	HT_Springy,
+	HT_Motor,
+    HT_Controlled
+} KHingeType;",
+1352,KHinge,STP,19,23,PARSED,KStiffness,"
+
+
+// SPRINGY - around hinge axis, default position being KDesiredAngle (below)
+var(KarmaConstraint) float KStiffness;","
+
+
+                                                                             
+var(KarmaConstraint) float KStiffness;",
+1352,KHinge,STP,23,24,PARSED,KDamping,"
+var(KarmaConstraint) float KDamping;","
+var(KarmaConstraint) float KDamping;",
+1352,KHinge,STP,24,27,PARSED,KDesiredAngVel,"
+
+// MOTOR - tries to achieve angular velocity
+var(KarmaConstraint) float KDesiredAngVel;","
+
+                                             
+var(KarmaConstraint) float KDesiredAngVel;",
+1352,KHinge,STP,27,28,PARSED,KMaxTorque," // 65535 = 1 rotation per second
+var(KarmaConstraint) float KMaxTorque;","                                  
+var(KarmaConstraint) float KMaxTorque;",
+1352,KHinge,STP,28,33,PARSED,KDesiredAngle,"
+
+// CONTROLLED - achieve a certain angle
+// Uses AngularVelocity and MaxForce from above.
+// Within 'ProportionalGap' of DesiredAngle, 
+var(KarmaConstraint) float KDesiredAngle;","
+
+                                        
+                                                 
+                                              
+var(KarmaConstraint) float KDesiredAngle;",
+1352,KHinge,STP,33,34,PARSED,KProportionalGap," // 65535 = 360 degrees
+var(KarmaConstraint) float KProportionalGap;","                        
+var(KarmaConstraint) float KProportionalGap;",
+1352,KHinge,STP,34,38,PARSED,KAltDesiredAngle," // 65535 = 360 degrees
+
+// This is the alternative 'desired' angle, and the bool that indicates whether to use it.
+// See ToggleDesired and ControlDesired below.
+var(KarmaConstraint) float KAltDe","                        
+
+                                                                                           
+                                               
+var(KarmaConstraint) float KAltDe",
+1352,KHinge,STP,38,39,PARSED,KUseAltDesired," // 65535 = 360 degrees
+var					 bool  KUseAltDesired;","                        
+var					 bool  KUseAltDesired;",
+1352,KHinge,STP,39,42,PARSED,KCurrentAngle,"
+
+// output - current angular position of joint // 65535 = 360 degrees
+var const float KCurrentAngle;","
+
+                                                                     
+var const float KCurrentAngle;",const
+1352,KHinge,Kizoky,10,19,PARSED,KHingeType,"
+
+// Spatial light effect to use.
+var(KarmaConstraint) enum EHingeType
+{
+	HT_Normal,
+	HT_Springy,
+	HT_Motor,
+    HT_Controlled
+} KHingeType;","
+
+                               
+var(KarmaConstraint) enum EHingeType
+{
+	HT_Normal,
+	HT_Springy,
+	HT_Motor,
+    HT_Controlled
+} KHingeType;",
+1352,KHinge,Kizoky,19,23,PARSED,KStiffness,"
+
+
+// SPRINGY - around hinge axis, default position being KDesiredAngle (below)
+var(KarmaConstraint) float KStiffness;","
+
+
+                                                                            
+var(KarmaConstraint) float KStiffness;",
+1352,KHinge,Kizoky,23,24,PARSED,KDamping,"
+var(KarmaConstraint) float KDamping;","
+var(KarmaConstraint) float KDamping;",
+1352,KHinge,Kizoky,24,27,PARSED,KDesiredAngVel,"
+
+// MOTOR - tries to achieve angular velocity
+var(KarmaConstraint) float KDesiredAngVel;","
+
+                                            
+var(KarmaConstraint) float KDesiredAngVel;",
+1352,KHinge,Kizoky,27,28,PARSED,KMaxTorque," // 65535 = 1 rotation per second
+var(KarmaConstraint) float KMaxTorque;","                                 
+var(KarmaConstraint) float KMaxTorque;",
+1352,KHinge,Kizoky,28,33,PARSED,KDesiredAngle,"
+
+// CONTROLLED - achieve a certain angle
+// Uses AngularVelocity and MaxForce from above.
+// Within 'ProportionalGap' of DesiredAngle, 
+var(KarmaConstraint) float KDesiredAngle;","
+
+                                       
+                                                
+                                             
+var(KarmaConstraint) float KDesiredAngle;",
+1352,KHinge,Kizoky,33,34,PARSED,KProportionalGap," // 65535 = 360 degrees
+var(KarmaConstraint) float KProportionalGap;","                       
+var(KarmaConstraint) float KProportionalGap;",
+1352,KHinge,Kizoky,34,38,PARSED,KAltDesiredAngle," // 65535 = 360 degrees
+
+// This is the alternative 'desired' angle, and the bool that indicates whether to use it.
+// See ToggleDesired and ControlDesired below.
+var(KarmaConstraint) float KAltDesire","                       
+
+                                                                                          
+                                              
+var(KarmaConstraint) float KAltDesire",
+1352,KHinge,Kizoky,38,39,PARSED,KUseAltDesired," // 65535 = 360 degrees
+var					 bool  KUseAltDesired;","                       
+var					 bool  KUseAltDesired;",
+1352,KHinge,Kizoky,39,42,PARSED,KCurrentAngle,"
+
+// output - current angular position of joint // 65535 = 360 degrees
+var const float KCurrentAngle;","
+
+                                                                    
+var const float KCurrentAngle;",const
+1353,WeaponPickup,STP,3,5,PARSED,bWeaponStay,"
+
+var() bool	  bWeaponStay;","
+
+var() bool	  bWeaponStay;",
+1354,ReachSpec,STP,8,10,PARSED,Distance,"
+
+var	int		Distance;","
+
+var	int		Distance;",
+1354,ReachSpec,STP,10,11,PARSED,Start," 
+var	const NavigationPoint	Start;"," 
+var	const NavigationPoint	Start;",const
+1354,ReachSpec,STP,11,12,PARSED,End,"		// navigationpoint at start of this path
+var	const NavigationPoint	End;","		                                         
+var	const NavigationPoint	End;",const
+1354,ReachSpec,STP,12,13,PARSED,CollisionRadius,"		// navigationpoint at endpoint of this path (next waypoint or goal)
+var	int		CollisionRadius;","		                                                                    
+var	int		CollisionRadius;",
+1354,ReachSpec,STP,13,14,PARSED,CollisionHeight," 
+var	int		CollisionHeight;"," 
+var	int		CollisionHeight;",
+1354,ReachSpec,STP,14,15,PARSED,reachFlags," 
+var	int		reachFlags;"," 
+var	int		reachFlags;",
+1354,ReachSpec,STP,15,16,PARSED,MaxLandingVelocity,"			// see EReachSpecFlags definition in UnPath.h
+var	int		MaxLandingVelocity;","			                                              
+var	int		MaxLandingVelocity;",
+1354,ReachSpec,STP,16,17,PARSED,bPruned,"
+var	byte	bPruned;","
+var	byte	bPruned;",
+1354,ReachSpec,STP,17,18,PARSED,bForced,"
+var	const bool	bForced;","
+var	const bool	bForced;",const
+1354,ReachSpec,Kizoky,8,10,PARSED,Distance,"
+
+var	int		Distance;","
+
+var	int		Distance;",
+1354,ReachSpec,Kizoky,10,11,PARSED,Start," 
+var	const NavigationPoint	Start;"," 
+var	const NavigationPoint	Start;",const
+1354,ReachSpec,Kizoky,11,12,PARSED,End,"		// navigationpoint at start of this path
+var	const NavigationPoint	End;","		                                        
+var	const NavigationPoint	End;",const
+1354,ReachSpec,Kizoky,12,13,PARSED,CollisionRadius,"		// navigationpoint at endpoint of this path (next waypoint or goal)
+var	int		CollisionRadius;","		                                                                   
+var	int		CollisionRadius;",
+1354,ReachSpec,Kizoky,13,14,PARSED,CollisionHeight," 
+var	int		CollisionHeight;"," 
+var	int		CollisionHeight;",
+1354,ReachSpec,Kizoky,14,15,PARSED,reachFlags," 
+var	int		reachFlags;"," 
+var	int		reachFlags;",
+1354,ReachSpec,Kizoky,15,16,PARSED,MaxLandingVelocity,"			// see EReachSpecFlags definition in UnPath.h
+var	int		MaxLandingVelocity;","			                                             
+var	int		MaxLandingVelocity;",
+1354,ReachSpec,Kizoky,16,17,PARSED,bPruned,"
+var	byte	bPruned;","
+var	byte	bPruned;",
+1354,ReachSpec,Kizoky,17,18,PARSED,bForced,"
+var	const bool	bForced;","
+var	const bool	bForced;",const
+1355,CameraEffect,STP,5,7,PARSED,Alpha,"
+
+var float	Alpha;","
+
+var float	Alpha;",
+1355,CameraEffect,STP,7,8,PARSED,FinalEffect,"			// Used to transition camera effects. 0 = no effect, 1 = full effect
+var bool	FinalEffect;","			                                                                     
+var bool	FinalEffect;",
+1355,CameraEffect,Kizoky,5,7,PARSED,Alpha,"
+
+var float	Alpha;","
+
+var float	Alpha;",
+1355,CameraEffect,Kizoky,7,8,PARSED,FinalEffect,"			// Used to transition camera effects. 0 = no effect, 1 = full effect
+var bool	FinalEffect;","			                                                                    
+var bool	FinalEffect;",
+1356,CheatManager,STP,8,10,PARSED,LockedRotation,"
+
+var rotator LockedRotation;","
+
+var rotator LockedRotation;",
+1356,CheatManager,Kizoky,8,10,PARSED,LockedRotation,"
+
+var rotator LockedRotation;","
+
+var rotator LockedRotation;",
+1357,PlayerStart,STP,13,14,PARSED,bSinglePlayerStart,"			// what team can spawn at this start
+var() bool bSinglePlayerStart;","			                                     
+var() bool bSinglePlayerStart;",
+1357,PlayerStart,STP,14,15,PARSED,bCoopStart,"	// use first start encountered with this true for single player
+var() bool bCoopStart;","	                                                                
+var() bool bCoopStart;",
+1357,PlayerStart,STP,15,16,PARSED,bEnabled,"			// start can be used in coop games	
+var() bool bEnabled;","			                                    
+var() bool bEnabled;",
+1357,PlayerStart,STP,16,18,PARSED,bPrimaryStart," 
+// RWS CHANGE: Merged from UT2003
+var() bool bPrimaryStart;"," 
+                                  
+var() bool bPrimaryStart;",
+1357,PlayerStart,STP,18,19,PARSED,LastSpawnCampTime,"		// None primary starts used only if no primary start available
+var() float LastSpawnCampTime;","		                                                               
+var() float LastSpawnCampTime;",
+1357,PlayerStart,Kizoky,13,14,PARSED,bSinglePlayerStart,"			// what team can spawn at this start
+var() bool bSinglePlayerStart;","			                                    
+var() bool bSinglePlayerStart;",
+1357,PlayerStart,Kizoky,14,15,PARSED,bCoopStart,"	// use first start encountered with this true for single player
+var() bool bCoopStart;","	                                                               
+var() bool bCoopStart;",
+1357,PlayerStart,Kizoky,15,16,PARSED,bEnabled,"			// start can be used in coop games	
+var() bool bEnabled;","			                                   
+var() bool bEnabled;",
+1357,PlayerStart,Kizoky,16,18,PARSED,bPrimaryStart," 
+// RWS CHANGE: Merged from UT2003
+var() bool bPrimaryStart;"," 
+                                 
+var() bool bPrimaryStart;",
+1357,PlayerStart,Kizoky,18,19,PARSED,LastSpawnCampTime,"		// None primary starts used only if no primary start available
+var() float LastSpawnCampTime;","		                                                              
+var() float LastSpawnCampTime;",
+1358,GameMessage,STP,1,3,PARSED,SwitchLevelMessage,"
+
+var localized string	      SwitchLevelMessage;","
+
+var localized string	      SwitchLevelMessage;",localized
+1358,GameMessage,STP,3,4,PARSED,LeftMessage,"
+var localized string	      LeftMessage;","
+var localized string	      LeftMessage;",localized
+1358,GameMessage,STP,4,5,PARSED,FailedTeamMessage,"
+var localized string	      FailedTeamMessage;","
+var localized string	      FailedTeamMessage;",localized
+1358,GameMessage,STP,5,6,PARSED,FailedPlaceMessage,"
+var localized string	      FailedPlaceMessage;","
+var localized string	      FailedPlaceMessage;",localized
+1358,GameMessage,STP,6,7,PARSED,FailedSpawnMessage,"
+var localized string	      FailedSpawnMessage;","
+var localized string	      FailedSpawnMessage;",localized
+1358,GameMessage,STP,7,8,PARSED,EnteredMessage,"
+var localized string	      EnteredMessage;","
+var localized string	      EnteredMessage;",localized
+1358,GameMessage,STP,8,9,PARSED,MaxedOutMessage,"
+var	localized string	      MaxedOutMessage;","
+var	localized string	      MaxedOutMessage;",localized
+1358,GameMessage,STP,9,10,PARSED,OvertimeMessage,"
+var localized string OvertimeMessage;","
+var localized string OvertimeMessage;",localized
+1358,GameMessage,STP,10,11,PARSED,GlobalNameChange,"
+var localized string GlobalNameChange;","
+var localized string GlobalNameChange;",localized
+1358,GameMessage,STP,11,12,PARSED,NewTeamMessage,"
+var localized string NewTeamMessage;","
+var localized string NewTeamMessage;",localized
+1358,GameMessage,STP,12,13,PARSED,NewTeamMessageTrailer,"
+var localized string NewTeamMessageTrailer;","
+var localized string NewTeamMessageTrailer;",localized
+1358,GameMessage,STP,13,14,PARSED,NoNameChange,"
+var localized string	NoNameChange;","
+var localized string	NoNameChange;",localized
+1358,GameMessage,Kizoky,1,3,PARSED,SwitchLevelMessage,"
+
+var localized string	      SwitchLevelMessage;","
+
+var localized string	      SwitchLevelMessage;",localized
+1358,GameMessage,Kizoky,3,4,PARSED,LeftMessage,"
+var localized string	      LeftMessage;","
+var localized string	      LeftMessage;",localized
+1358,GameMessage,Kizoky,4,5,PARSED,FailedTeamMessage,"
+var localized string	      FailedTeamMessage;","
+var localized string	      FailedTeamMessage;",localized
+1358,GameMessage,Kizoky,5,6,PARSED,FailedPlaceMessage,"
+var localized string	      FailedPlaceMessage;","
+var localized string	      FailedPlaceMessage;",localized
+1358,GameMessage,Kizoky,6,7,PARSED,FailedSpawnMessage,"
+var localized string	      FailedSpawnMessage;","
+var localized string	      FailedSpawnMessage;",localized
+1358,GameMessage,Kizoky,7,8,PARSED,EnteredMessage,"
+var localized string	      EnteredMessage;","
+var localized string	      EnteredMessage;",localized
+1358,GameMessage,Kizoky,8,9,PARSED,MaxedOutMessage,"
+var	localized string	      MaxedOutMessage;","
+var	localized string	      MaxedOutMessage;",localized
+1358,GameMessage,Kizoky,9,10,PARSED,OvertimeMessage,"
+var localized string OvertimeMessage;","
+var localized string OvertimeMessage;",localized
+1358,GameMessage,Kizoky,10,11,PARSED,GlobalNameChange,"
+var localized string GlobalNameChange;","
+var localized string GlobalNameChange;",localized
+1358,GameMessage,Kizoky,11,12,PARSED,NewTeamMessage,"
+var localized string NewTeamMessage;","
+var localized string NewTeamMessage;",localized
+1358,GameMessage,Kizoky,12,13,PARSED,NewTeamMessageTrailer,"
+var localized string NewTeamMessageTrailer;","
+var localized string NewTeamMessageTrailer;",localized
+1358,GameMessage,Kizoky,13,14,PARSED,NoNameChange,"
+var localized string	NoNameChange;","
+var localized string	NoNameChange;",localized
+1359,VehiclePart,STP,4,6,PARSED,bUpdating,"
+
+var bool bUpdating;","
+
+var bool bUpdating;",
+1359,VehiclePart,Kizoky,4,6,PARSED,bUpdating,"
+
+var bool bUpdating;","
+
+var bool bUpdating;",
+1360,AdminBase,STP,9,11,PARSED,bAdmin,"
+
+var bool bAdmin;","
+
+var bool bAdmin;",
+1360,AdminBase,Kizoky,9,11,PARSED,bAdmin,"
+
+var bool bAdmin;","
+
+var bool bAdmin;",
+1361,MapList,STP,8,10,PARSED,Maps,"
+
+var(Maps) config string Maps[32];","
+
+var(Maps) config string Maps[32];",config
+1361,MapList,STP,10,11,PARSED,MapNum,"
+var config int MapNum;","
+var config int MapNum;",config
+1361,MapList,Kizoky,8,10,PARSED,Maps,"
+
+var(Maps) config string Maps[32];","
+
+var(Maps) config string Maps[32];",config
+1361,MapList,Kizoky,10,11,PARSED,MapNum,"
+var config int MapNum;","
+var config int MapNum;",config
+1363,LiftExit,STP,10,11,PARSED,MyLift,"
+var	Mover MyLift;","
+var	Mover MyLift;",
+1363,LiftExit,STP,11,12,PARSED,SuggestedKeyFrame,"
+var() byte SuggestedKeyFrame;","
+var() byte SuggestedKeyFrame;",
+1363,LiftExit,STP,12,13,PARSED,KeyFrame,"	// mover keyframe associated with this exit - optional
+var byte KeyFrame;","	                                                       
+var byte KeyFrame;",
+1363,LiftExit,Kizoky,10,11,PARSED,MyLift,"
+var	Mover MyLift;","
+var	Mover MyLift;",
+1363,LiftExit,Kizoky,11,12,PARSED,SuggestedKeyFrame,"
+var() byte SuggestedKeyFrame;","
+var() byte SuggestedKeyFrame;",
+1363,LiftExit,Kizoky,12,13,PARSED,KeyFrame,"	// mover keyframe associated with this exit - optional
+var byte KeyFrame;","	                                                      
+var byte KeyFrame;",
+1365,ScoreBoard,STP,4,6,PARSED,RegFont,"
+
+var font RegFont;","
+
+var font RegFont;",
+1365,ScoreBoard,STP,6,7,PARSED,OwnerHUD,"
+var HUD OwnerHUD;","
+var HUD OwnerHUD;",
+1365,ScoreBoard,Kizoky,4,6,PARSED,RegFont,"
+
+var font RegFont;","
+
+var font RegFont;",
+1365,ScoreBoard,Kizoky,6,7,PARSED,OwnerHUD,"
+var HUD OwnerHUD;","
+var HUD OwnerHUD;",
+1366,Shader,STP,3,5,UNPARSED,,"
+
+var() editinlineuse Material Diffuse;","
+
+var() editinlineuse Material Diffuse;",
+1366,Shader,STP,5,6,UNPARSED,,"
+var() editinlineuse Material Opacity;","
+var() editinlineuse Material Opacity;",
+1366,Shader,STP,6,8,UNPARSED,,"
+
+var() editinlineuse Material Specular;","
+
+var() editinlineuse Material Specular;",
+1366,Shader,STP,8,9,UNPARSED,,"
+var() editinlineuse Material SpecularityMask;","
+var() editinlineuse Material SpecularityMask;",
+1366,Shader,STP,9,11,UNPARSED,,"
+
+var() editinlineuse Material SelfIllumination;","
+
+var() editinlineuse Material SelfIllumination;",
+1366,Shader,STP,11,12,UNPARSED,,"
+var() editinlineuse Material SelfIlluminationMask;","
+var() editinlineuse Material SelfIlluminationMask;",
+1366,Shader,STP,12,14,UNPARSED,,"
+
+var() editinlineuse Material Detail;","
+
+var() editinlineuse Material Detail;",
+1366,Shader,STP,14,25,PARSED,OutputBlending,"
+
+var() enum EOutputBlending
+{
+	OB_Normal,
+	OB_Masked,
+	OB_Modulate,
+	OB_Translucent,
+	OB_Invisible,
+	OB_Brighten,
+	OB_Darken
+} OutputBlending;","
+
+var() enum EOutputBlending
+{
+	OB_Normal,
+	OB_Masked,
+	OB_Modulate,
+	OB_Translucent,
+	OB_Invisible,
+	OB_Brighten,
+	OB_Darken
+} OutputBlending;",
+1366,Shader,STP,25,27,PARSED,TwoSided,"
+
+var() bool TwoSided;","
+
+var() bool TwoSided;",
+1366,Shader,STP,27,28,PARSED,Wireframe,"
+var() bool Wireframe;","
+var() bool Wireframe;",
+1366,Shader,STP,28,29,PARSED,ModulateStaticLighting2X,"
+var   bool ModulateStaticLighting2X;","
+var   bool ModulateStaticLighting2X;",
+1366,Shader,STP,29,30,PARSED,PerformLightingOnSpecularPass,"
+var() bool PerformLightingOnSpecularPass;","
+var() bool PerformLightingOnSpecularPass;",
+1366,Shader,Kizoky,3,5,UNPARSED,,"
+
+var() editinlineuse Material Diffuse;","
+
+var() editinlineuse Material Diffuse;",
+1366,Shader,Kizoky,5,6,UNPARSED,,"
+var() editinlineuse Material Opacity;","
+var() editinlineuse Material Opacity;",
+1366,Shader,Kizoky,6,8,UNPARSED,,"
+
+var() editinlineuse Material Specular;","
+
+var() editinlineuse Material Specular;",
+1366,Shader,Kizoky,8,9,UNPARSED,,"
+var() editinlineuse Material SpecularityMask;","
+var() editinlineuse Material SpecularityMask;",
+1366,Shader,Kizoky,9,11,UNPARSED,,"
+
+var() editinlineuse Material SelfIllumination;","
+
+var() editinlineuse Material SelfIllumination;",
+1366,Shader,Kizoky,11,12,UNPARSED,,"
+var() editinlineuse Material SelfIlluminationMask;","
+var() editinlineuse Material SelfIlluminationMask;",
+1366,Shader,Kizoky,12,14,UNPARSED,,"
+
+var() editinlineuse Material Detail;","
+
+var() editinlineuse Material Detail;",
+1366,Shader,Kizoky,14,16,UNPARSED,,"
+
+var() editinlineuse float    DetailScale;","
+
+var() editinlineuse float    DetailScale;",
+1366,Shader,Kizoky,16,27,PARSED,OutputBlending,"
+
+var() enum EOutputBlending
+{
+	OB_Normal,
+	OB_Masked,
+	OB_Modulate,
+	OB_Translucent,
+	OB_Invisible,
+	OB_Brighten,
+	OB_Darken
+} OutputBlending;","
+
+var() enum EOutputBlending
+{
+	OB_Normal,
+	OB_Masked,
+	OB_Modulate,
+	OB_Translucent,
+	OB_Invisible,
+	OB_Brighten,
+	OB_Darken
+} OutputBlending;",
+1366,Shader,Kizoky,27,29,PARSED,TwoSided,"
+
+var() bool TwoSided;","
+
+var() bool TwoSided;",
+1366,Shader,Kizoky,29,30,PARSED,Wireframe,"
+var() bool Wireframe;","
+var() bool Wireframe;",
+1366,Shader,Kizoky,30,31,PARSED,ModulateStaticLighting2X,"
+var   bool ModulateStaticLighting2X;","
+var   bool ModulateStaticLighting2X;",
+1366,Shader,Kizoky,31,32,PARSED,PerformLightingOnSpecularPass,"
+var() bool PerformLightingOnSpecularPass;","
+var() bool PerformLightingOnSpecularPass;",
+1367,BroadcastHandler,STP,12,14,PARSED,SentText,"
+
+var	int			    SentText;","
+
+var	int			    SentText;",
+1367,BroadcastHandler,STP,14,15,PARSED,bMuteSpectators,"
+var config bool		bMuteSpectators;","
+var config bool		bMuteSpectators;",config
+1367,BroadcastHandler,Kizoky,12,14,PARSED,SentText,"
+
+var	int			    SentText;","
+
+var	int			    SentText;",
+1367,BroadcastHandler,Kizoky,14,15,PARSED,bMuteSpectators,"
+var config bool		bMuteSpectators;","
+var config bool		bMuteSpectators;",config
+1371,Emitter,STP,11,13,PARSED,AutoDestroy,"
+
+var		(Global)	bool				AutoDestroy;","
+
+var		(Global)	bool				AutoDestroy;",
+1371,Emitter,STP,13,14,PARSED,AutoReset,"
+var		(Global)	bool				AutoReset;","
+var		(Global)	bool				AutoReset;",
+1371,Emitter,STP,14,15,PARSED,DisableFogging,"
+var		(Global)	bool				DisableFogging;","
+var		(Global)	bool				DisableFogging;",
+1371,Emitter,STP,15,16,PARSED,GlobalOffsetRange,"
+var		(Global)	rangevector			GlobalOffsetRange;","
+var		(Global)	rangevector			GlobalOffsetRange;",
+1371,Emitter,STP,16,17,PARSED,TimeTillResetRange,"
+var		(Global)	range				TimeTillResetRange;","
+var		(Global)	range				TimeTillResetRange;",
+1371,Emitter,STP,17,19,PARSED,Initialized,"
+
+var		transient	int					Initialized;","
+
+var		transient	int					Initialized;",transient
+1371,Emitter,STP,19,20,PARSED,BoundingBox,"
+var		transient	box					BoundingBox;","
+var		transient	box					BoundingBox;",transient
+1371,Emitter,STP,20,21,PARSED,EmitterRadius,"
+var		transient	float				EmitterRadius;","
+var		transient	float				EmitterRadius;",transient
+1371,Emitter,STP,21,22,PARSED,EmitterHeight,"
+var		transient	float				EmitterHeight;","
+var		transient	float				EmitterHeight;",transient
+1371,Emitter,STP,22,23,PARSED,ActorForcesEnabled,"
+var		transient	bool				ActorForcesEnabled;","
+var		transient	bool				ActorForcesEnabled;",transient
+1371,Emitter,STP,23,24,PARSED,GlobalOffset,"
+var		transient	vector				GlobalOffset;","
+var		transient	vector				GlobalOffset;",transient
+1371,Emitter,STP,24,25,PARSED,TimeTillReset,"
+var		transient	float				TimeTillReset;","
+var		transient	float				TimeTillReset;",transient
+1371,Emitter,STP,25,26,PARSED,UseParticleProjectors,"
+var		transient	bool				UseParticleProjectors;","
+var		transient	bool				UseParticleProjectors;",transient
+1371,Emitter,STP,26,27,PARSED,ParticleMaterial,"
+var		transient	ParticleMaterial	ParticleMaterial;","
+var		transient	ParticleMaterial	ParticleMaterial;",transient
+1371,Emitter,STP,27,28,PARSED,DeleteParticleEmitters,"
+var		transient	bool				DeleteParticleEmitters;","
+var		transient	bool				DeleteParticleEmitters;",transient
+1371,Emitter,Kizoky,11,13,PARSED,AutoDestroy,"
+
+var		(Global)	bool				AutoDestroy;","
+
+var		(Global)	bool				AutoDestroy;",
+1371,Emitter,Kizoky,13,14,PARSED,AutoReset,"
+var		(Global)	bool				AutoReset;","
+var		(Global)	bool				AutoReset;",
+1371,Emitter,Kizoky,14,15,PARSED,DisableFogging,"
+var		(Global)	bool				DisableFogging;","
+var		(Global)	bool				DisableFogging;",
+1371,Emitter,Kizoky,15,16,PARSED,GlobalOffsetRange,"
+var		(Global)	rangevector			GlobalOffsetRange;","
+var		(Global)	rangevector			GlobalOffsetRange;",
+1371,Emitter,Kizoky,16,17,PARSED,TimeTillResetRange,"
+var		(Global)	range				TimeTillResetRange;","
+var		(Global)	range				TimeTillResetRange;",
+1371,Emitter,Kizoky,17,19,PARSED,Initialized,"
+
+var		transient	int					Initialized;","
+
+var		transient	int					Initialized;",transient
+1371,Emitter,Kizoky,19,20,PARSED,BoundingBox,"
+var		transient	box					BoundingBox;","
+var		transient	box					BoundingBox;",transient
+1371,Emitter,Kizoky,20,21,PARSED,EmitterRadius,"
+var		transient	float				EmitterRadius;","
+var		transient	float				EmitterRadius;",transient
+1371,Emitter,Kizoky,21,22,PARSED,EmitterHeight,"
+var		transient	float				EmitterHeight;","
+var		transient	float				EmitterHeight;",transient
+1371,Emitter,Kizoky,22,23,PARSED,ActorForcesEnabled,"
+var		transient	bool				ActorForcesEnabled;","
+var		transient	bool				ActorForcesEnabled;",transient
+1371,Emitter,Kizoky,23,24,PARSED,GlobalOffset,"
+var		transient	vector				GlobalOffset;","
+var		transient	vector				GlobalOffset;",transient
+1371,Emitter,Kizoky,24,25,PARSED,TimeTillReset,"
+var		transient	float				TimeTillReset;","
+var		transient	float				TimeTillReset;",transient
+1371,Emitter,Kizoky,25,26,PARSED,UseParticleProjectors,"
+var		transient	bool				UseParticleProjectors;","
+var		transient	bool				UseParticleProjectors;",transient
+1371,Emitter,Kizoky,26,27,PARSED,ParticleMaterial,"
+var		transient	ParticleMaterial	ParticleMaterial;","
+var		transient	ParticleMaterial	ParticleMaterial;",transient
+1371,Emitter,Kizoky,27,28,PARSED,DeleteParticleEmitters,"
+var		transient	bool				DeleteParticleEmitters;","
+var		transient	bool				DeleteParticleEmitters;",transient
+1372,Fragment,STP,4,6,PARSED,Fragments,"
+
+var() MESH Fragments[11];","
+
+var() MESH Fragments[11];",
+1372,Fragment,STP,6,7,PARSED,numFragmentTypes,"
+var int numFragmentTypes;","
+var int numFragmentTypes;",
+1372,Fragment,STP,7,8,PARSED,bFirstHit,"
+var bool bFirstHit;","
+var bool bFirstHit;",
+1372,Fragment,STP,8,9,PARSED,ImpactSound|AltImpactSound,"
+var() sound    ImpactSound, AltImpactSound;","
+var() sound    ImpactSound, AltImpactSound;",
+1372,Fragment,STP,9,10,PARSED,SplashTime,"		
+var()	float  SplashTime;","		
+var()	float  SplashTime;",
+1372,Fragment,Kizoky,4,6,PARSED,Fragments,"
+
+var() MESH Fragments[11];","
+
+var() MESH Fragments[11];",
+1372,Fragment,Kizoky,6,7,PARSED,numFragmentTypes,"
+var int numFragmentTypes;","
+var int numFragmentTypes;",
+1372,Fragment,Kizoky,7,8,PARSED,bFirstHit,"
+var bool bFirstHit;","
+var bool bFirstHit;",
+1372,Fragment,Kizoky,8,9,PARSED,ImpactSound|AltImpactSound,"
+var() sound    ImpactSound, AltImpactSound;","
+var() sound    ImpactSound, AltImpactSound;",
+1372,Fragment,Kizoky,9,10,PARSED,SplashTime,"		
+var()	float  SplashTime;","		
+var()	float  SplashTime;",
+1373,MaterialSwitch,STP,10,12,PARSED,Current,"
+
+var() int Current;","
+
+var() int Current;",
+1373,MaterialSwitch,STP,12,13,PARSED,Materials,"
+var() editinline array<Material> Materials;","
+var() editinline array<Material> Materials;",editinline
+1373,MaterialSwitch,Kizoky,10,12,PARSED,Current,"
+
+var() int Current;","
+
+var() int Current;",
+1373,MaterialSwitch,Kizoky,12,13,PARSED,Materials,"
+var() editinline array<Material> Materials;","
+var() editinline array<Material> Materials;",editinline
+1374,WeaponAttachment,STP,3,5,PARSED,FlashCount,"
+
+var		byte	FlashCount;","
+
+var		byte	FlashCount;",
+1374,WeaponAttachment,STP,5,6,PARSED,bAutoFire,"			// when incremented, draw muzzle flash for current frame
+var		bool	bAutoFire;","			                                                         
+var		bool	bAutoFire;",
+1374,WeaponAttachment,STP,6,7,PARSED,FiringMode,"			// When set to true.. begin auto fire sequence (used to play looping anims)
+var		name	FiringMode;","			                                                                            
+var		name	FiringMode;",
+1374,WeaponAttachment,STP,7,8,PARSED,FiringSpeed,"			// replicated to identify what type of firing/reload animations to play
+var		float	FiringSpeed;","			                                                                        
+var		float	FiringSpeed;",
+1374,WeaponAttachment,Kizoky,3,5,PARSED,FlashCount,"
+
+var		byte	FlashCount;","
+
+var		byte	FlashCount;",
+1374,WeaponAttachment,Kizoky,5,6,PARSED,bAutoFire,"			// when incremented, draw muzzle flash for current frame
+var		bool	bAutoFire;","			                                                        
+var		bool	bAutoFire;",
+1374,WeaponAttachment,Kizoky,6,7,PARSED,FiringMode,"			// When set to true.. begin auto fire sequence (used to play looping anims)
+var		name	FiringMode;","			                                                                           
+var		name	FiringMode;",
+1374,WeaponAttachment,Kizoky,7,8,PARSED,FiringSpeed,"			// replicated to identify what type of firing/reload animations to play
+var		float	FiringSpeed;","			                                                                       
+var		float	FiringSpeed;",
+1375,MatAction,STP,7,9,PARSED,IntPoint,"
+
+var()		interpolationpoint	IntPoint;","
+
+var()		interpolationpoint	IntPoint;",
+1375,MatAction,STP,9,10,PARSED,Comment,"	// The interpolation point that we want to move to/wait at.
+var()		string				Comment;","	                                                            
+var()		string				Comment;",
+1375,MatAction,STP,10,12,PARSED,Duration,"	// User can enter a comment here that will appear on the GUI viewport
+
+var(Time)	float	Duration;","	                                                                      
+
+var(Time)	float	Duration;",
+1375,MatAction,STP,12,14,PARSED,SubActions,"		// How many seconds this action should take
+
+var(Sub)	export	editinline	array<MatSubAction>	SubActions;","		                                            
+
+var(Sub)	export	editinline	array<MatSubAction>	SubActions;",export|editinline
+1375,MatAction,STP,14,16,PARSED,bSmoothCorner,"		// Sub actions are actions to perform while the main action is happening
+
+var(Path) bool		bSmoothCorner;","		                                                                         
+
+var(Path) bool		bSmoothCorner;",
+1375,MatAction,STP,16,17,PARSED,StartControlPoint,"			// true by default - when one control point is adjusted, other is moved to keep tangents the same
+var(Path) vector	StartControlPoint;","			                                                                                                  
+var(Path) vector	StartControlPoint;",
+1375,MatAction,STP,17,18,PARSED,EndControlPoint,"		// Offset from the current interpolation point
+var(Path) vector	EndControlPoint;","		                                               
+var(Path) vector	EndControlPoint;",
+1375,MatAction,STP,18,19,PARSED,bConstantPathVelocity,"		// Offset from the interpolation point we're moving to (InPointName)
+var(Path) bool		bConstantPathVelocity;","		                                                                     
+var(Path) bool		bConstantPathVelocity;",
+1375,MatAction,STP,19,20,PARSED,PathVelocity,"
+var(Path) float		PathVelocity;","
+var(Path) float		PathVelocity;",
+1375,MatAction,STP,20,22,PARSED,PathLength,"
+
+var		float		PathLength;","
+
+var		float		PathLength;",
+1375,MatAction,STP,22,24,PARSED,SampleLocations,"
+
+var		transient array<vector> SampleLocations;","
+
+var		transient array<vector> SampleLocations;",transient
+1375,MatAction,STP,24,25,PARSED,PctStarting,"
+var		transient float	PctStarting;","
+var		transient float	PctStarting;",transient
+1375,MatAction,STP,25,26,PARSED,PctEnding,"
+var		transient float	PctEnding;","
+var		transient float	PctEnding;",transient
+1375,MatAction,STP,26,27,PARSED,PctDuration,"
+var		transient float	PctDuration;","
+var		transient float	PctDuration;",transient
+1375,MatAction,Kizoky,7,9,PARSED,IntPoint,"
+
+var()		interpolationpoint	IntPoint;","
+
+var()		interpolationpoint	IntPoint;",
+1375,MatAction,Kizoky,9,10,PARSED,Comment,"	// The interpolation point that we want to move to/wait at.
+var()		string				Comment;","	                                                           
+var()		string				Comment;",
+1375,MatAction,Kizoky,10,12,PARSED,Duration,"	// User can enter a comment here that will appear on the GUI viewport
+
+var(Time)	float	Duration;","	                                                                     
+
+var(Time)	float	Duration;",
+1375,MatAction,Kizoky,12,14,PARSED,SubActions,"		// How many seconds this action should take
+
+var(Sub)	export	editinline	array<MatSubAction>	SubActions;","		                                           
+
+var(Sub)	export	editinline	array<MatSubAction>	SubActions;",export|editinline
+1375,MatAction,Kizoky,14,16,PARSED,bSmoothCorner,"		// Sub actions are actions to perform while the main action is happening
+
+var(Path) bool		bSmoothCorner;","		                                                                        
+
+var(Path) bool		bSmoothCorner;",
+1375,MatAction,Kizoky,16,17,PARSED,StartControlPoint,"			// true by default - when one control point is adjusted, other is moved to keep tangents the same
+var(Path) vector	StartControlPoint;","			                                                                                                 
+var(Path) vector	StartControlPoint;",
+1375,MatAction,Kizoky,17,18,PARSED,EndControlPoint,"		// Offset from the current interpolation point
+var(Path) vector	EndControlPoint;","		                                              
+var(Path) vector	EndControlPoint;",
+1375,MatAction,Kizoky,18,19,PARSED,bConstantPathVelocity,"		// Offset from the interpolation point we're moving to (InPointName)
+var(Path) bool		bConstantPathVelocity;","		                                                                    
+var(Path) bool		bConstantPathVelocity;",
+1375,MatAction,Kizoky,19,20,PARSED,PathVelocity,"
+var(Path) float		PathVelocity;","
+var(Path) float		PathVelocity;",
+1375,MatAction,Kizoky,20,22,PARSED,PathLength,"
+
+var		float		PathLength;","
+
+var		float		PathLength;",
+1375,MatAction,Kizoky,22,24,PARSED,SampleLocations,"
+
+var		transient array<vector> SampleLocations;","
+
+var		transient array<vector> SampleLocations;",transient
+1375,MatAction,Kizoky,24,25,PARSED,PctStarting,"
+var		transient float	PctStarting;","
+var		transient float	PctStarting;",transient
+1375,MatAction,Kizoky,25,26,PARSED,PctEnding,"
+var		transient float	PctEnding;","
+var		transient float	PctEnding;",transient
+1375,MatAction,Kizoky,26,27,PARSED,PctDuration,"
+var		transient float	PctDuration;","
+var		transient float	PctDuration;",transient
+1377,SubtitleManager,Kizoky,17,20,PARSED,SubSound,"
+
+// Subtitle info
+var() config Array<Sound> SubSound;","
+
+                
+var() config Array<Sound> SubSound;",config
+1377,SubtitleManager,Kizoky,20,21,PARSED,TextColor,"
+var() config Array<Color> TextColor;","
+var() config Array<Color> TextColor;",config
+1377,SubtitleManager,Kizoky,21,22,PARSED,NameColor,"
+var() config Array<Color> NameColor;","
+var() config Array<Color> NameColor;",config
+1377,SubtitleManager,Kizoky,22,23,PARSED,Subtitle,"
+var() config Array<SubT> Subtitle;","
+var() config Array<SubT> Subtitle;",config
+1377,SubtitleManager,Kizoky,23,24,PARSED,SpeakerName,"
+var() config Array<SubT> SpeakerName;","
+var() config Array<SubT> SpeakerName;",config
+1377,SubtitleManager,Kizoky,24,25,PARSED,DisplayTime,"
+var() config Array<DispT> DisplayTime;","
+var() config Array<DispT> DisplayTime;",config
+1377,SubtitleManager,Kizoky,25,26,PARSED,Priority,"
+var() config Array<int> Priority;","
+var() config Array<int> Priority;",config
+1377,SubtitleManager,Kizoky,26,27,PARSED,SubTag,"
+var() config Array<String> SubTag;","
+var() config Array<String> SubTag;",config
+1377,SubtitleManager,Kizoky,27,31,PARSED,ActorID,"
+// end
+
+// Actors info
+var() config Array<name> ActorID;","
+      
+
+              
+var() config Array<name> ActorID;",config
+1377,SubtitleManager,Kizoky,31,32,PARSED,ActorTextColor,"
+var() config Array<Color> ActorTextColor;","
+var() config Array<Color> ActorTextColor;",config
+1377,SubtitleManager,Kizoky,32,33,PARSED,ActorName,"
+var() config Array<SubT> ActorName;","
+var() config Array<SubT> ActorName;",config
+1377,SubtitleManager,Kizoky,33,34,PARSED,ActorNameColor,"
+var() config Array<Color> ActorNameColor;","
+var() config Array<Color> ActorNameColor;",config
+1377,SubtitleManager,Kizoky,34,37,PARSED,DefaultColor,"
+// end
+
+var	config Color DefaultColor;","
+      
+
+var	config Color DefaultColor;",config
+1377,SubtitleManager,Kizoky,37,38,PARSED,DefaultNameColor,"
+var	config Color DefaultNameColor;","
+var	config Color DefaultNameColor;",config
+1377,SubtitleManager,Kizoky,38,39,PARSED,AppealForPlayerColor,"
+var	config Color AppealForPlayerColor;","
+var	config Color AppealForPlayerColor;",config
+1377,SubtitleManager,Kizoky,39,40,PARSED,EnemyColor,"
+var	config Color EnemyColor;","
+var	config Color EnemyColor;",config
+1377,SubtitleManager,Kizoky,40,41,PARSED,PlayerColor,"
+var	config Color PlayerColor;","
+var	config Color PlayerColor;",config
+1377,SubtitleManager,Kizoky,47,49,PARSED,InvalidSounds,"
+
+var Array<SoundFilter> InvalidSounds;","
+
+var Array<SoundFilter> InvalidSounds;",
+1377,SubtitleManager,Kizoky,49,50,PARSED,InvalidTime,"
+var () float InvalidTime;","
+var () float InvalidTime;",
+1377,SubtitleManager,Kizoky,59,61,PARSED,PendingSounds,"
+
+var Array<PendingSound> PendingSounds;","
+
+var Array<PendingSound> PendingSounds;",
+1378,Decoration,STP,7,10,PARSED,EffectWhenDestroyed,"
+
+// If set, the pyrotechnic or explosion when item is damaged.
+var()  class<actor> EffectWhenDestroyed;","
+
+                                                              
+var()  class<actor> EffectWhenDestroyed;",
+1378,Decoration,STP,10,11,PARSED,bPushable,"
+var() bool bPushable;","
+var() bool bPushable;",
+1378,Decoration,STP,11,12,PARSED,bDamageable,"
+var() bool bDamageable;","
+var() bool bDamageable;",
+1378,Decoration,STP,12,13,PARSED,bPushSoundPlaying,"
+var bool bPushSoundPlaying;","
+var bool bPushSoundPlaying;",
+1378,Decoration,STP,13,14,PARSED,bSplash,"
+var bool bSplash;","
+var bool bSplash;",
+1378,Decoration,STP,14,16,PARSED,PushSound|EndPushSound,"
+
+var() sound PushSound, EndPushSound;","
+
+var() sound PushSound, EndPushSound;",
+1378,Decoration,STP,16,17,PARSED,numLandings,"
+var const int	 numLandings;","
+var const int	 numLandings;",const
+1378,Decoration,STP,17,18,PARSED,contents,"		// Used by engine physics.
+var() class<inventory> contents;","		                           
+var() class<inventory> contents;",
+1378,Decoration,STP,18,20,PARSED,NumFrags,"	// spawned when destroyed
+
+var()	int		NumFrags;","	                          
+
+var()	int		NumFrags;",
+1378,Decoration,STP,20,21,PARSED,FragSkin,"		// number of fragments to spawn when destroyed
+var()	texture	FragSkin;","		                                               
+var()	texture	FragSkin;",
+1378,Decoration,STP,21,22,PARSED,FragType,"		// skin to use for fragments
+var()	class<Fragment> FragType;","		                             
+var()	class<Fragment> FragType;",
+1378,Decoration,STP,22,23,PARSED,FragMomentum,"	// type of fragment to use
+var		vector FragMomentum;","	                           
+var		vector FragMomentum;",
+1378,Decoration,STP,23,24,PARSED,Health,"		// momentum to be imparted to frags when destroyed
+var()	int		Health;","		                                                   
+var()	int		Health;",
+1378,Decoration,STP,24,25,PARSED,SplashTime,"
+var()	float  SplashTime;","
+var()	float  SplashTime;",
+1378,Decoration,Kizoky,7,9,PARSED,EffectWhenDestroyed,"
+
+var()  class<actor> EffectWhenDestroyed;","
+
+var()  class<actor> EffectWhenDestroyed;",
+1378,Decoration,Kizoky,9,10,PARSED,bPushable,"	// If set, the pyrotechnic or explosion when item is damaged.
+var() bool bPushable;","	                                                             
+var() bool bPushable;",
+1378,Decoration,Kizoky,10,11,PARSED,bDamageable,"
+var() bool bDamageable;","
+var() bool bDamageable;",
+1378,Decoration,Kizoky,11,12,PARSED,bPushSoundPlaying,"
+var bool bPushSoundPlaying;","
+var bool bPushSoundPlaying;",
+1378,Decoration,Kizoky,12,13,PARSED,bSplash,"
+var bool bSplash;","
+var bool bSplash;",
+1378,Decoration,Kizoky,13,15,PARSED,PushSound|EndPushSound,"
+
+var() sound PushSound, EndPushSound;","
+
+var() sound PushSound, EndPushSound;",
+1378,Decoration,Kizoky,15,16,PARSED,numLandings,"
+var const int	 numLandings;","
+var const int	 numLandings;",const
+1378,Decoration,Kizoky,16,17,PARSED,contents,"		// Used by engine physics.
+var() class<inventory> contents;","		                          
+var() class<inventory> contents;",
+1378,Decoration,Kizoky,17,19,PARSED,NumFrags,"	// spawned when destroyed
+
+var()	int		NumFrags;","	                         
+
+var()	int		NumFrags;",
+1378,Decoration,Kizoky,19,20,PARSED,FragSkin,"		// number of fragments to spawn when destroyed
+var()	texture	FragSkin;","		                                              
+var()	texture	FragSkin;",
+1378,Decoration,Kizoky,20,21,PARSED,FragType,"		// skin to use for fragments
+var()	class<Fragment> FragType;","		                            
+var()	class<Fragment> FragType;",
+1378,Decoration,Kizoky,21,22,PARSED,FragMomentum,"	// type of fragment to use
+var		vector FragMomentum;","	                          
+var		vector FragMomentum;",
+1378,Decoration,Kizoky,22,23,PARSED,Health,"		// momentum to be imparted to frags when destroyed
+var()	int		Health;","		                                                  
+var()	int		Health;",
+1378,Decoration,Kizoky,23,24,PARSED,SplashTime,"
+var()	float  SplashTime;","
+var()	float  SplashTime;",

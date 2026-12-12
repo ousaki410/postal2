@@ -1,0 +1,11 @@
+edge_id,edge_type,src_node,src_label,dst_node,dst_label,certainty,restriction,evidence_basis,full_name
+E-E001,DIRECT_CALL,SYSTEM_DEATH,PlayerDeath,SYSTEM_PLAYER_STATE,RespawnInitialize,CONFIRMED,No runtime ordering claim,traceability A/B,PlayerDeath -> RespawnInitialize
+E-E002,EVENT_DISPATCH,SYSTEM_DEATH,PawnDestroyed,SYSTEM_ECONOMY,ConsumptionComplete,CONFIRMED,AddComponent not re-traced,call-site evidence A/B,PawnDestroyed -> ConsumptionComplete
+E-E003,DIRECT_CALL,SYSTEM_REPAWN,RespawnInitialize,SYSTEM_COMBAT,WeaponPickup,CONFIRMED,,traceability A/B,RespawnInitialize -> WeaponPickup
+E-E004,EVENT_DISPATCH,SYSTEM_SAVE_LOAD,SaveGameTrigger,SYSTEM_PLAYER_STATE,LoadGame,CONFIRMED,,traceability A/B,SaveGameTrigger -> LoadGame
+E-E005,DIRECT_CALL,SYSTEM_LEVEL_TRAVEL,TelepadTravel,SYSTEM_INVENTORY,ConsumptionComplete,CONFIRMED,,traceability A/B,TelepadTravel -> ConsumptionComplete
+E-E006,DIRECT_CALL,SYSTEM_INVENTORY,WeaponPickup,SYSTEM_ECONOMY,ConsumptionComplete,CONFIRMED,,traceability A/B,WeaponPickup -> ConsumptionComplete
+E-E007,DIRECT_CALL,SYSTEM_PLAYER_STATE,LoadGame,SYSTEM_LEVEL_TRAVEL,TelepadTravel,CONFIRMED,,traceability A/B,LoadGame -> TelepadTravel
+E-E008,EVENT_DISPATCH,SYSTEM_DAY_TRANSITION,DayStart,SYSTEM_INVENTORY,ConsumptionComplete,CONFIRMED,,traceability A/B,DayStart -> ConsumptionComplete
+E-E009,EVENT_DISPATCH,SYSTEM_NEUTRAL,DayEnd,SYSTEM_ECONOMY,ConsumptionComplete,CONFIRMED,,traceability A/B,DayEnd -> ConsumptionComplete
+E-E010,DIRECT_CALL,SYSTEM_COMBAT,WeaponPickup,SYSTEM_INVENTORY,ConsumptionComplete,CONFIRMED,,traceability A/B,WeaponPickup -> ConsumptionComplete

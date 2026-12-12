@@ -1,0 +1,25 @@
+metric,count,identity_key,scope,notes
+db_property_rows,1088,db_property_id,"Batch 02 classes only",Each row is a unique DB property record
+db_distinct_logical,1088,"(class_id, property_name)","Batch 02 classes only",All DB properties have unique names per class
+v21_class_level_rows,1125,"(class_id, property_name)","Batch 02 classes only",Parser V2.1 class-level var declarations
+v21_distinct_logical,1125,"(class_id, property_name)","Batch 02 classes only",All V2.1 class-level properties unique per class
+exact_match_intersection,994,"(class_id, property_name)","Batch 02 classes only",Logical properties present in both DB and V2.1
+db_only_logical,94,"(class_id, property_name)","Batch 02 classes only",In DB but not in V2.1 class-level
+v21_only_logical,131,"(class_id, property_name)","Batch 02 classes only",In V2.1 class-level but not in DB
+property_detail_rows,1219,"(class_id, property_name, classification)","Batch 02 classes only",994 MATCH + 94 DB_ONLY_UNEXPLAINED + 131 V21_ONLY_UNEXPLAINED
+stp_statement_rows,754,"(class_id, property_name, source_tree)","Batch 02 classes only",STP source-specific evidence
+kizoky_statement_rows,1070,"(class_id, property_name, source_tree)","Batch 02 classes only",Kizoky source-specific evidence
+stp_distinct_logical,754,"(class_id, property_name)","Batch 02 classes only",Unique STP logical properties
+kizoky_distinct_logical,1070,"(class_id, property_name)","Batch 02 classes only",Unique Kizoky logical properties
+source_union_logical,1070,"(class_id, property_name)","Batch 02 classes only",Union of STP and Kizoky logical properties
+dual_tree_logical,754,"(class_id, property_name)","Batch 02 classes only",Properties appearing in both STP and Kizoky
+struct_member_rows,136,"(class_id, struct_member_name, source_tree)","Batch 02 classes only",Source-specific struct member evidence
+struct_distinct_logical,69,"(class_id, struct_member_name)","Batch 02 classes only",Unique struct members across both trees
+struct_stp_logical,67,"(class_id, struct_member_name)","Batch 02 classes only",Unique STP struct members
+struct_kizoky_logical,69,"(class_id, struct_member_name)","Batch 02 classes only",Unique Kizoky struct members
+struct_union_logical,69,"(class_id, struct_member_name)","Batch 02 classes only",Union of STP and Kizoky struct members
+struct_dual_tree_logical,67,"(class_id, struct_member_name)","Batch 02 classes only",Struct members in both STP and Kizoky
+struct_class_overlap,0,"(class_id, name)","Batch 02 classes only",Zero overlap between struct members and class-level properties
+classes_with_structs,5,"class_id","Batch 02 classes only",Classes that have struct definitions with members
+total_db_all_classes,10354,db_property_id,"All 1133 classes",Full database property count for reference
+total_db_logical_all,10354,"(class_id, property_name)","All 1133 classes",Full database logical property count

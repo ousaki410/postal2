@@ -1,0 +1,29 @@
+%% P3-WP03 Graph 1 — Errand completion vs day transition
+%% Solid edges: script-visible calls. Dashed edges: sequencing/association only, not a proven native call.
+flowchart TD
+    subgraph EC["ERRAND_COMPLETION"]
+        A["ErrandBase.CheckForCompletion"] --> B["DayBase.CheckForErrandCompletion"]
+        B --> C["P2GameInfoSingle.CheckForErrandCompletion<br/>line 18"]
+        C --> D["ErrandsCompletedToday++<br/>line 27"]
+        C --> E["SaveCompletedErrand<br/>CompletedErrands append<br/>lines 25-28"]
+        C --> F{"SendToURL non-empty<br/>and !IsWeekend?"}
+        F -->|yes| G["SendPlayerTo request<br/>lines 40-42"]
+        F -->|no| H["DisplayMapCrossOut<br/>line 46"]
+        C --> R["Recursive re-check<br/>line 49"]
+    end
+
+    subgraph DT["DAY_TRANSITION"]
+        I["ACTION_NextDayNoSend.InitActionFor<br/>line 13"] --> J["IncrementDay<br/>CurrentDay = NextDay<br/>lines 12-16"]
+        K["SendPlayerToNextDay / SendPlayerToFirstDay<br/>StartGame / StartGame2 / SetDay"] --> L["bChangeDayPostTravel = true<br/>NextDay = pending day"]
+        L --> M["LEVEL_TRAVEL_REQUEST<br/>SendPlayerTo"]
+        M -.->|native dispatch<br/>not proven| N["PostTravel day block<br/>bChangeDayPostTravel true"]
+        N --> O["CurrentDay = NextDay<br/>line 214"]
+        N --> P["bFirstLevelOfDay = true<br/>ErrandsCompletedToday = 0<br/>lines 215-218"]
+    end
+
+    G -.->|may request travel,<br/>but does not increment day| M
+    J -.->|counter-only:<br/>no travel, no reset| Q["No map load<br/>No errand reset<br/>No inventory day take/give"]
+
+    style G fill:#fff3cd,stroke:#b8860b
+    style J fill:#fff3cd,stroke:#b8860b
+    style Q fill:#f8d7da,stroke:#b02a37

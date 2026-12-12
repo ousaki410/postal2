@@ -1,0 +1,5 @@
+certainty,definition,evidence_required,upgrade_prohibited
+CONFIRMED,Direct script/binary/call-site evidence with no gaps,SCRIPT_DIRECT or BINARY_DIRECT or CALLSITE_DIRECT or EVENT_DISPATCH_DIRECT or PROPERTY_ASSIGNMENT or OBJECT_CREATION_DIRECT or SERIALIZATION_DIRECT or DESERIALIZATION_DIRECT or STATE_TRANSITION_DIRECT or TRAVEL_DEFINITION,Never upgraded from PARTIALLY_CONFIRMED/INFERRED without new direct evidence
+PARTIALLY_CONFIRMED,Partial direct evidence with known gaps,SCRIPT_DIRECT with missing body or PROPERTY_DECLARATION without assignment proof,Never upgraded to CONFIRMED without gap closure
+INFERRED,Inferred from structural patterns without direct call-site evidence,INFERRED_DEPENDENCY or structural pattern matching,Never upgraded to PARTIALLY_CONFIRMED/CONFIRMED without direct evidence
+UNRESOLVED,Evidence gap requiring runtime observation or disassembly,None available in static scope,Never upgraded; preserved as open finding

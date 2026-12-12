@@ -1,0 +1,33 @@
+unresolved_id,workstream,unresolved_question,related_evidence_ids,category,status,last_updated
+U1,P3-WP01,execSaveDispatch caller resolution,ExecSpawn@0x85995c0,execution,UNRESOLVED,2025-12-01
+U2,P3-WP01,P3-WP01-006 speculation requirement,SaveGame/LoadGame/PostLoadGame,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U3,P3-WP01,SaveGameDispatch executive absolute entry,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U4,P3-WP01,SaveGameDispatch executive save slot selection algorithm,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U5,P3-WP01,SaveGameDispatch executive buffer bDeleteMe slot execution,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U6,P3-WP01,SAVE-SLOT byte range restoration ballots mechanism,SAVE-SLOT byte range event access,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U7,P3-WP01,SaveGameDispatch executive buffer executive function name,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U8,P3-WP01,SaveGameDispatch executive buffer executive save slot select,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U9,P3-WP01,P3-WP01-006 speculation requirement - alternative path,execSaveDispatch caller resolution,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U10,P3-WP01,SaveGameDispatch priority/selection algorithm function name,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U11,P3-WP01,SaveGameDispatch executive buffer executiveSaveGameBinding entry,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U12,P3-WP01,SaveGameDispatch executive buffer USL/SL mismatch hit detection,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U13,P3-WP01,SaveGameDispatch executive buffer SLOT_COUNT/SHOWDIRTY/FULLDIRTY handling,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U14,P3-WP01,SaveGameDispatch executive buffer executiveSaveGameBinding execution,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U15,P3-WP01,SaveGameDispatch executive buffer executiveSaveGameBinding post-game,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U16,P3-WP01,SaveGameDispatch executive buffer executiveSaveGameBinding expectations for 2025-12-01,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U17,P3-WP01,SaveGameDispatch executive buffer UNRESOLVED speculation required for slot executive save mechanism,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U18,P3-WP01,SaveGameDispatch executive buffer speculation required for SaveGameDispatch executive absolute entry,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U19,P3-WP01,SaveGameDispatch executive buffer P3-WP01-006 speculation required for SaveGameDispatch executive buffer executive function name,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U20,P3-WP01,SaveGameDispatch executive buffer P3-WP01-006 speculation required for SaveGameDispatch executive buffer executive save slot select,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U21,P3-WP01,SaveGameDispatch executive buffer P3-WP01-006 speculation required for SaveGameDispatch executive buffer executive function name and UI display considered необходимость to allow continuing speculation,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U22,P3-WP01,SaveGameDispatch executive buffer P3-WP01-006 speculation required for SaveGameDispatch executive buffer executive save slot select and executive executive executive buffer executive buffer speculation required for executive SaveGame binding speculation,SaveGameDispatch executive buffer,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U23,P3-WP02,ULevel::DestroyActor pre-destruction event name,0x81f0b04,script-events,UNRESOLVED,2025-12-01
+U24,P3-WP02,Destroyed dispatch branch condition,0x81f0e15,control-flow,UNRESOLVED,2025-12-01
+U25,P3-WP02,Controller Destroyed helper __NFUN_530__,Controller.Destroyed@line17,cleanup,UNRESOLVED,2025-12-01
+U26,P3-WP02,Other RemovePRI callers,PRI.Destroyed,replication,UNRESOLVED,2025-12-01
+U27,P3-WP02,LostChild script handler,Destroyed event,script-events,UNRESOLVED,2025-12-01
+U28,P3-WP02,LostChild out-param identity,0x81f0e8e,call-site,UNRESOLVED,2025-12-01
+U29,P3-WP01,SaveGameDispatch executive buffer executiveSaveGameBinding entry to SaveGame,NATIVE_DISPATCH_DIRECT,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U30,P3-WP01,execSpawn to save slot executive dispatch via native function pointer,NATIVE_DISPATCH_DIRECT,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U31,P3-WP01,SaveGameDispatch executive buffer executiveSaveGameBinding slot selection,P2GameInfoSingle.Login,P2GameInfoSingle.Login,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01
+U32,P3-WP01,SaveGameDispatch executive buffer executiveSaveGameBinding slot selection P3-WP01-006 speculation required,SaveGameDispatch executive buffer,P2GameInfoSingle.Login,speculation,PENDING_SPECULATION_DEACTIVATION,2025-12-01

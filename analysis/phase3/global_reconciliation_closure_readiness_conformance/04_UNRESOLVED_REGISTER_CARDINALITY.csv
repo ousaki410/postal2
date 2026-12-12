@@ -1,0 +1,105 @@
+record_id,record_type,source_scope,original_id,global_ids,global_count,classification_code,runtime_required,authorization_limited,split_basis,status,explanation
+CARD-01,SUMMARY,ALL,59 WP-level unresolved items,,59,ALL,N/A,N/A,12 WP01 + 10 WP02 + 24 WP03 + 13 WP04 = 59,CONFIRMED,The four work-package unresolved registers contain exactly 59 original items. Each maps to one GUR entry; no original item is missing.
+CARD-02,SUMMARY,ALL,89 global unresolved entries,GUR-001..GUR-089,89,ALL,YES=15; PARTIAL=2; NO=72,YES=5,59 WP items + 30 global/errata-only entries = 89,CONFIRMED,All 89 GUR IDs are unique and the six primary classes sum to 89.
+CARD-03,SUMMARY,ALL,F1 primary class,F1,13,F1,N/A,N/A,F1 count from the global register,CONFIRMED,F1 has 13 entries; the six counts sum to 89.
+CARD-04,SUMMARY,ALL,F2 primary class,F2,18,F2,N/A,N/A,F2 count from the global register,CONFIRMED,F2 has 18 entries; the six counts sum to 89.
+CARD-05,SUMMARY,ALL,F3 primary class,F3,7,F3,N/A,N/A,F3 count from the global register,CONFIRMED,F3 has 7 entries; the six counts sum to 89.
+CARD-06,SUMMARY,ALL,F4 primary class,F4,26,F4,N/A,N/A,F4 count from the global register,CONFIRMED,F4 has 26 entries; the six counts sum to 89.
+CARD-07,SUMMARY,ALL,F5 primary class,F5,20,F5,N/A,N/A,F5 count from the global register,CONFIRMED,F5 has 20 entries; the six counts sum to 89.
+CARD-08,SUMMARY,ALL,F6 primary class,F6,5,F6,N/A,N/A,F6 count from the global register,CONFIRMED,F6 has 5 entries; the six counts sum to 89.
+CARD-09,CROSS_LABEL,ALL,runtime_required=YES,GUR-002; GUR-004; GUR-012; GUR-013; GUR-031; GUR-032; GUR-048; GUR-049; GUR-058; GUR-059; GUR-060; GUR-071; GUR-079; GUR-084; GUR-085,15,CROSS_LABEL,YES=15,NO,"12 F1 + 2 F6 + 1 F4 (GUR-071); all 13 F1 includes GUR-069, which is environment-limited, not runtime",CROSS_LABEL_NOT_ADDITIVE,"15 is a cross-label, not a seventh primary class and not a subset of F1. The 13 F1 entries are not all runtime-required: GUR-069 (Mermaid rendering) is NOT runtime. Do not add 15 to the F counts."
+CARD-10,CROSS_LABEL,ALL,authorization-limited,GUR-002; GUR-047; GUR-050; GUR-078; GUR-084,5,CROSS_LABEL,N/A,YES=5,"Exactly the five F6 entries: 2 .usa authorization, 2 WP01 handoffs, 1 WP05/Phase 3.3 non-authorization",CROSS_LABEL_NOT_ADDITIVE,5 is a scope/authorization cross-label that coincides with F6 in this register. It is not an independent seventh class; do not add 5 to the F counts.
+CARD-11,SUMMARY,ALL,global/errata-only entries,GUR-013; GUR-014; GUR-015; GUR-026; GUR-027; GUR-028; GUR-053; GUR-054; GUR-055; GUR-069; GUR-070; GUR-071; GUR-072; GUR-073; GUR-074; GUR-075; GUR-076; GUR-077; GUR-078; GUR-079; GUR-080; GUR-081; GUR-082; GUR-083; GUR-084; GUR-085; GUR-086; GUR-087; GUR-088; GUR-089,30,MIXED,MIXED,MIXED,3 WP01 + 3 WP02 + 3 WP03 + 4 WP04 + 17 Phase 2/global = 30,GLOBAL_ONLY,"These 30 entries are not mappings of WP URs. They cover aggregate claims, historical reports, manifest/errata findings, Phase 2 mapping gaps and global authorization limits."
+CARD-12,SUMMARY,ALL,one-to-one mappings,,59,ALL,N/A,N/A,59 original URs -> 59 GUR IDs,CONFIRMED_ONE_TO_ONE,"No original unresolved item was split into multiple GUR entries. Some GUR rows cross-reference related IDs, but those are cross-links, not splits."
+CARD-13,SUMMARY,ALL,one-to-many mappings,,0,ALL,N/A,N/A,0 splits,CONFIRMED_ZERO_SPLITS,"No original UR has multiple primary GUR entries. If a future register splits an item, the split basis must be recorded here."
+CARD-14,SUMMARY,ALL,F1 composition,GUR-004; GUR-012; GUR-013; GUR-031; GUR-032; GUR-048; GUR-049; GUR-058; GUR-059; GUR-060; GUR-069; GUR-079; GUR-085,13,F1,12 YES + 1 NO,NO,12 runtime + 1 environment/rendering,CONFIRMED,"F1 is a primary class, not identical to the runtime cross-label."
+CARD-15,SUMMARY,ALL,F6 composition,GUR-002; GUR-047; GUR-050; GUR-078; GUR-084,5,F6,2 YES + 3 NO,YES,2 .usa + 2 handoffs + 1 WP05/Phase 3.3,CONFIRMED,F6 is the primary scope/authorization class; it includes handoffs that do not require runtime access.
+MAP-WP01-UR-01,WP_ITEM_MAP,WP01,UR-01,GUR-001,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Which exact per-property serializer path writes player-state fields?
+MAP-WP01-UR-02,WP_ITEM_MAP,WP01,UR-02,GUR-002,1,F6,YES,YES,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Does a .usa save file exist and what does it contain?
+MAP-WP01-UR-03,WP_ITEM_MAP,WP01,UR-03,GUR-003,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Do object references resolve to the same identity after load?
+MAP-WP01-UR-04,WP_ITEM_MAP,WP01,UR-04,GUR-004,1,F1,YES,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Does PostLoadGame execute and succeed after a real load?
+MAP-WP01-UR-05,WP_ITEM_MAP,WP01,UR-05,GUR-005,1,F3,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Where are GameState.TimeElapsed/TimeStart/bNoEDWeapons/bNoHolidays declared?
+MAP-WP01-UR-06,WP_ITEM_MAP,WP01,UR-06,GUR-006,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,"Is P2Player.CurrentClothes serialized, reconstructed, or defaulted?"
+MAP-WP01-UR-07,WP_ITEM_MAP,WP01,UR-07,GUR-007,1,F3,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Do all 183 v5100 inventory classes serialize consistently?
+MAP-WP01-UR-08,WP_ITEM_MAP,WP01,UR-08,GUR-008,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Do GameState.WeaponsArr/PowerupsArr/PawnsArr persist?
+MAP-WP01-UR-09,WP_ITEM_MAP,WP01,UR-09,GUR-009,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Is KParams excluded from serialization by the PreSaveGame swap?
+MAP-WP01-UR-10,WP_ITEM_MAP,WP01,UR-10,GUR-010,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What does the script SaveResult actually represent?
+MAP-WP01-UR-11,WP_ITEM_MAP,WP01,UR-11,GUR-011,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,How does the ?load= URL map to a package/file?
+MAP-WP01-UR-12,WP_ITEM_MAP,WP01,UR-12,GUR-012,1,F1,YES,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Can death-respawn-save-day ordering be established statically?
+MAP-WP02-UR-01,WP_ITEM_MAP,WP02,UR-01,GUR-016,1,F3,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What is the name of the pre-destruction event at FName index 0x13d?
+MAP-WP02-UR-02,WP_ITEM_MAP,WP02,UR-02,GUR-017,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Does DestroyActor Destroyed dispatch (0x81f0e15) run on every destruction path?
+MAP-WP02-UR-03,WP_ITEM_MAP,WP02,UR-03,GUR-018,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Is the script Spawn intrinsic (execSpawn) bridged to ULevel::SpawnActor?
+MAP-WP02-UR-04,WP_ITEM_MAP,WP02,UR-04,GUR-019,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What is Controller.Destroyed line 17 helper __NFUN_530__?
+MAP-WP02-UR-05,WP_ITEM_MAP,WP02,UR-05,GUR-020,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Are there other RemovePRI callers besides PRI.Destroyed?
+MAP-WP02-UR-06,WP_ITEM_MAP,WP02,UR-06,GUR-021,1,F3,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Does LostChild have any script handler in the extracted source?
+MAP-WP02-UR-07,WP_ITEM_MAP,WP02,UR-07,GUR-022,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What is the out-param identity for the LostChild dispatch?
+MAP-WP02-UR-08,WP_ITEM_MAP,WP02,UR-08,GUR-023,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Which branch guards the PostScriptDestroyed call in DestroyActor?
+MAP-WP02-UR-09,WP_ITEM_MAP,WP02,UR-09,GUR-024,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Does ULevel::DestroyActor execute the pre-destruction event on every path?
+MAP-WP02-UR-10,WP_ITEM_MAP,WP02,UR-10,GUR-025,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What is the exact AActor::Destroy touching-reference cleanup loop?
+MAP-WP03-UR-01,WP_ITEM_MAP,WP03,UR-01,GUR-029,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Is the DudePlayer first-level predicate exactly bFirstLevelOfDay && !bLoadedSavedGame?
+MAP-WP03-UR-02,WP_ITEM_MAP,WP03,UR-02,GUR-030,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What does native super.SendPlayerEx do for ?load= travel and map selection?
+MAP-WP03-UR-03,WP_ITEM_MAP,WP03,UR-03,GUR-031,1,F1,YES,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,In what order and to which actors are TravelPreAccept/TravelPostAccept dispatched?
+MAP-WP03-UR-04,WP_ITEM_MAP,WP03,UR-04,GUR-032,1,F1,YES,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,"Does PostLoadGame run before, after, or interleaved with PostTravel/TravelPostAccept?"
+MAP-WP03-UR-05,WP_ITEM_MAP,WP03,UR-05,GUR-033,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,"Who calls SavePawnForTeleport, and when relative to Telepad.Touch?"
+MAP-WP03-UR-06,WP_ITEM_MAP,WP03,UR-06,GUR-034,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,"Who calls CheckToTransferPlayerInventory, and does it run during jail/travel?"
+MAP-WP03-UR-07,WP_ITEM_MAP,WP03,UR-07,GUR-035,1,F3,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Are bStartDayPostTravel/startday truly GameState properties?
+MAP-WP03-UR-08,WP_ITEM_MAP,WP03,UR-08,GUR-036,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What are the real targets of __NFUN_130__/114__/119__/129__/154__/279__/281__?
+MAP-WP03-UR-09,WP_ITEM_MAP,WP03,UR-09,GUR-037,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What exact fields do PersistentSave/PersistentRestore store for weapon/powerup pickups?
+MAP-WP03-UR-10,WP_ITEM_MAP,WP03,UR-10,GUR-038,1,F3,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What are the concrete PlayerInvList/TakeFromPlayerList/LoadoutDays entries?
+MAP-WP03-UR-11,WP_ITEM_MAP,WP03,UR-11,GUR-039,1,F3,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Do configured day/next-day/finished-day/jail map URLs resolve to existing levels?
+MAP-WP03-UR-12,WP_ITEM_MAP,WP03,UR-12,GUR-040,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Who reads bCrossOutErrandDuringLoad/ErrandCompletedDuringLoad?
+MAP-WP03-UR-13,WP_ITEM_MAP,WP03,UR-13,GUR-041,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,How are duplicate door/window/trigger names or pawn tags handled during restoration?
+MAP-WP03-UR-14,WP_ITEM_MAP,WP03,UR-14,GUR-042,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Can IncrementDay and PostTravel day commit both run for one next-day request?
+MAP-WP03-UR-15,WP_ITEM_MAP,WP03,UR-15,GUR-043,1,F4,PARTIAL,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Is Health/Armor actually carried across a level by native travel?
+MAP-WP03-UR-16,WP_ITEM_MAP,WP03,UR-16,GUR-044,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Do TriggersArr/WeaponsArr/PowerupsArr survive a new day and reappear?
+MAP-WP03-UR-17,WP_ITEM_MAP,WP03,UR-17,GUR-045,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,How do AWPGameInfo/TWPGameInfo weekend modes change day/errand/travel behavior?
+MAP-WP03-UR-18,WP_ITEM_MAP,WP03,UR-18,GUR-046,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Is object identity ever preserved beyond the stored key match?
+MAP-WP03-UR-19,WP_ITEM_MAP,WP03,UR-19,GUR-047,1,F6,NO,YES,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What is the full save serialization contract for GameState/player/inventory?
+MAP-WP03-UR-20,WP_ITEM_MAP,WP03,UR-20,GUR-048,1,F1,YES,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Did any requested map load or travel actually succeed at runtime?
+MAP-WP03-UR-21,WP_ITEM_MAP,WP03,UR-21,GUR-049,1,F1,YES,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What happens to day/errand/object state on player death and respawn?
+MAP-WP03-UR-22,WP_ITEM_MAP,WP03,UR-22,GUR-050,1,F6,NO,YES,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Does autosave interact with the day commit or first-level initialization?
+MAP-WP03-UR-23,WP_ITEM_MAP,WP03,UR-23,GUR-051,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Does ConvertToNewGameState copy every field needed by the new GameState class?
+MAP-WP03-UR-24,WP_ITEM_MAP,WP03,UR-24,GUR-052,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Is the money/interest economy fully preserved across day and travel?
+MAP-WP04-UR-WP04-01,WP_ITEM_MAP,WP04,UR-WP04-01,GUR-056,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What is the polarity of __NFUN_129__?
+MAP-WP04-UR-WP04-02,WP_ITEM_MAP,WP04,UR-WP04-02,GUR-057,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,What is the exact compound predicate in DudePlayer.TravelPostAccept line 16?
+MAP-WP04-UR-WP04-03,WP_ITEM_MAP,WP04,UR-WP04-03,GUR-058,1,F1,YES,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Relative runtime order of PostLoadGame and PostTravel.
+MAP-WP04-UR-WP04-04,WP_ITEM_MAP,WP04,UR-WP04-04,GUR-059,1,F1,YES,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Native mechanism delivering server-issued ClientTravel to a remote client.
+MAP-WP04-UR-WP04-05,WP_ITEM_MAP,WP04,UR-WP04-05,GUR-060,1,F1,YES,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Did any requested map load/travel callback succeed at runtime?
+MAP-WP04-UR-WP04-06,WP_ITEM_MAP,WP04,UR-WP04-06,GUR-061,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,"Where is UPendingLevel constructed/populated, and how is inventory transferred natively?"
+MAP-WP04-UR-WP04-07,WP_ITEM_MAP,WP04,UR-WP04-07,GUR-062,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Semantic name/condition of LoadMap PostLoadGame guard local [ebp-0x48bc].
+MAP-WP04-UR-WP04-08,WP_ITEM_MAP,WP04,UR-WP04-08,GUR-063,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Can IncrementDay and deferred PostTravel commit both run for one request?
+MAP-WP04-UR-WP04-09,WP_ITEM_MAP,WP04,UR-WP04-09,GUR-064,1,F5,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Preflight asserts TriggersArr cleared; current body does not show it.
+MAP-WP04-UR-WP04-10,WP_ITEM_MAP,WP04,UR-WP04-10,GUR-065,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Do ENetRole value 2 and script TravelType 0/2 share an enum space?
+MAP-WP04-UR-WP04-11,WP_ITEM_MAP,WP04,UR-WP04-11,GUR-066,1,F2,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Mappings of decompiler helper tokens generally.
+MAP-WP04-UR-WP04-12,WP_ITEM_MAP,WP04,UR-WP04-12,GUR-067,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Is object identity ever preserved beyond stored keys/opaque records?
+MAP-WP04-UR-WP04-13,WP_ITEM_MAP,WP04,UR-WP04-13,GUR-068,1,F4,NO,NO,NO_SPLIT: one original UR -> one GUR,MAPPED_ONE_TO_ONE,Awaiting accepted-actor list membership rule in SpawnPlayActor.
+EXTRA-GUR-013,GLOBAL_ONLY,WP01,SG2-09,GUR-013,1,F1,YES,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Was a .usa file created and is it load-compatible?
+EXTRA-GUR-014,GLOBAL_ONLY,WP01,SG2-10,GUR-014,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Does an executive SaveGame binding ensure slot execution order?
+EXTRA-GUR-015,GLOBAL_ONLY,WP01,WP01 report,GUR-015,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Historical 12-file and 28-check/6-check totals.
+EXTRA-GUR-026,GLOBAL_ONLY,WP02,NL2 aggregate,GUR-026,1,F4,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Is completed destruction proven for the 30 native-lifecycle claims?
+EXTRA-GUR-027,GLOBAL_ONLY,WP02,PRI/GRI lifecycle,GUR-027,1,F4,PARTIAL,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Is PRI/GRI cleanup unconditional and runtime-complete?
+EXTRA-GUR-028,GLOBAL_ONLY,WP02,WP02 report,GUR-028,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Historical 9-file and 20-check totals.
+EXTRA-GUR-053,GLOBAL_ONLY,WP03,WP03 report line 9 / line 376,GUR-053,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Historical 43-row and 45-unique-trace headlines.
+EXTRA-GUR-054,GLOBAL_ONLY,WP03,WP03-STALE-01; WP03-STALE-02,GUR-054,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,WP03 manifest does not verify 30/30.
+EXTRA-GUR-055,GLOBAL_ONLY,WP03/WP04,D14; ERR-T01..ERR-T10,GUR-055,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,TriggersArr was claimed cleared by RemovePersistanceForNewDay.
+EXTRA-GUR-069,GLOBAL_ONLY,WP04,D16,GUR-069,1,F1,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Mermaid graph rendering.
+EXTRA-GUR-070,GLOBAL_ONLY,WP04,SV13; TB-04,GUR-070,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,TB-04 effect statement was globally overbroad.
+EXTRA-GUR-071,GLOBAL_ONLY,WP04,D06; TB-09,GUR-071,1,F4,YES,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Browse-internal per-session LoadMap branch selection.
+EXTRA-GUR-072,GLOBAL_ONLY,RIDE23,ride_23,GUR-072,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,17 of 22 recorded digests do not match and 3 locators cannot be verified.
+EXTRA-GUR-073,GLOBAL_ONLY,PHASE2,49 claims,GUR-073,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Same-ID register rows are different claims (ID collision only).
+EXTRA-GUR-074,GLOBAL_ONLY,PHASE2,15 claims,GUR-074,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,No register row and no alternative mapping.
+EXTRA-GUR-075,GLOBAL_ONLY,PHASE2,CLM-0047; CLM-0048; CLM-0058..CLM-0075,GUR-075,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Twenty Phase 2 IDs absent from the 55-row register.
+EXTRA-GUR-076,GLOBAL_ONLY,PHASE2,75 claims vs 55 register rows,GUR-076,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Zero exact claim-text matches between matrix and register.
+EXTRA-GUR-077,GLOBAL_ONLY,PHASE2/INTEGRATION-C,Integration C 406/164/75,GUR-077,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Integration C graph units were conflated with WP03 trace units.
+EXTRA-GUR-078,GLOBAL_ONLY,PHASE3,Phase 3.3 / WP05,GUR-078,1,F6,NO,YES,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Phase 3.3 and WP05 were not authorized.
+EXTRA-GUR-079,GLOBAL_ONLY,ALL,Aggregate,GUR-079,1,F1,YES,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Zero runtime outcomes were verified across all work packages.
+EXTRA-GUR-080,GLOBAL_ONLY,WP01/CLOSURE,SaveGame executive binding,GUR-080,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Executive binding/order claim withdrawn.
+EXTRA-GUR-081,GLOBAL_ONLY,PHASE3.2,89/50/58 evidence totals,GUR-081,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Historical evidence headlines do not match the 97-row accounting.
+EXTRA-GUR-082,GLOBAL_ONLY,PHASE3.2,22/28/37/6 validation totals,GUR-082,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Historical validation totals do not match the 77-check accounting.
+EXTRA-GUR-083,GLOBAL_ONLY,VERIFICATION REGISTER,5 CSV files,GUR-083,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Register CSVs show row-width/status-column schema defects.
+EXTRA-GUR-084,GLOBAL_ONLY,ALL,.usa,GUR-084,1,F6,YES,YES,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,"Save files were not read, created, or modified."
+EXTRA-GUR-085,GLOBAL_ONLY,ALL,Cross-WP ordering,GUR-085,1,F1,YES,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,PostLoadGame/PostTravel/TravelPostAccept runtime chain.
+EXTRA-GUR-086,GLOBAL_ONLY,ALL,__NFUN_* family,GUR-086,1,F2,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,General decompiler helper-token identity map.
+EXTRA-GUR-087,GLOBAL_ONLY,ALL,Conservation/lifecycle,GUR-087,1,F4,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Subsystem-wide object conservation and lifecycle completeness.
+EXTRA-GUR-088,GLOBAL_ONLY,WP04,WP04 report acceptance,GUR-088,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Report says CLOSED_WITH_UNRESOLVED_EVIDENCE; effective status is PARTIAL.
+EXTRA-GUR-089,GLOBAL_ONLY,ALL,D13; D14; SV13; SV06; SV10; SV11; AUD-V20; AUD-V21,GUR-089,1,F5,NO,NO,GLOBAL_ONLY: not a WP UR mapping,GLOBAL_ONLY,Historical FAIL ledger.

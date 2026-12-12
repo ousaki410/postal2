@@ -1,0 +1,24 @@
+check_id,validation_check,expected_result,actual_result,status,evidence_command,notes
+AUD-V01,Original WP04 inventory (23 files: 5 preflight + 17 deliverables + manifest),23 files,23 files independently inventoried (01_ARTIFACT_INVENTORY.csv),PASS,os.listdir + size/hash recomputation,
+AUD-V02,Original 22-entry manifest verifies and excludes itself,22/22 verify; self absent,sha256sum -c exit 0; 22 entries; manifest name absent,PASS,sha256sum -c P3_WP04_SHA256_MANIFEST.sha256,Manifest verification alone does not confer acceptance.
+AUD-V03,Five preflight hashes byte-identical,5/5 match recorded values,5/5 PASS (02 AUD-P01..P05),PASS,Independent sha256 recomputation,
+AUD-V04,Binary/database/disassembly baselines,3/3 match,3/3 PASS (02 AUD-B01..B03),PASS,Independent sha256 recomputation,
+AUD-V05,Native call-site locators (instruction addresses exist),All claimed instruction addresses present,All trace instruction addresses resolve in disassembly address set (980313 parsed); FName globals resolve via nm,PASS,Disassembly address-set membership; nm symbol table,
+AUD-V06,Viewport writes and Tick reads same fields,Write/read pairing per field,+0x118/+0x11c/+0x120/+0x124/+0x128 paired (04 AUD-S01..S03),PASS,Disassembly store/load enumeration,
+AUD-V07,Tick gates and LoadMap parameters,Gate conjunction + exact call args at 0x81ddc52,Confirmed (04 AUD-S06/S07; 03 AUD-N05); vtable+0xdc ELF-read = LoadMap,PASS,Disassembly + ELF vtable read,
+AUD-V08,Callback dispatch types and receivers,Mechanism/receiver per callback,AUD-C01..C09; ELF vtable reads corroborate slots,PASS,03/05 audit CSVs,Correction: XLevel (+0x84) not Level in execClientTravel Engine path (AUD-N02).
+AUD-V09,PostTravel has no native dispatch (universal negative),Proven absence,nm search empty; located-search only — universal nonexistence NOT_VERIFIABLE,NOT_VERIFIABLE,nm | grep -i posttravel (empty); script edge TravelPostAccept.uc:33 verified,WP04 claim acceptable only in located-search form (CB-09).
+AUD-V10,Old/new Level selection and boundary mechanisms,Selection + carrier chain located,Selection PASS (AUD-N06); carriers script-confirmed; PendingLevel construction NOT_VERIFIABLE in scope,PASS,06_OLD_NEW_LEVEL_BOUNDARY_AUDIT.csv,
+AUD-V11,PRI/GRI continuity,Evidence-backed statement,No PRI/GRI locator in WP04 evidence,NOT_VERIFIABLE,grep PRI/GRI over WP04 CSV/MD (no substantive hits),Gap AUD-L07; WP04 makes no claim.
+AUD-V12,Day commit relationships classified,Both writers + internal orders classified,Script-internal orders PASS; joint firing UNKNOWN (07 AUD-D05),PASS,07_DAY_COMMIT_TRAVEL_ORDER_AUDIT.csv,
+AUD-V13,IncrementDay+PostTravel joint firing / PostLoadGame order,Runtime determination,Not determinable under static-only authorization,NOT_VERIFIABLE,UR-WP04-03/08,
+AUD-V14,Travel modes CS-01..CS-10 reviewed distinctly,10/10 classified,10/10 in 08_TRAVEL_MODE_AND_BRANCH_AUDIT.csv,PASS,08 audit CSV,
+AUD-V15,Remote ClientTravel RPC delivery,Located mechanism,Not located by targeted search,NOT_VERIFIABLE,AUD-N02/CS-10/TR-WP04-029,
+AUD-V16,30 WP04 traces: source/hash/locator,"30/30 exist, hashes match, locators resolve",30/30 exist + hash-match; locators resolve; 3 PARTIAL + 1 NOT_VERIFIABLE by design,PASS,10_TRACEABILITY_AUDIT.csv,
+AUD-V17,Graph endpoint integrity,No dangling endpoints in 4 graphs,Independent parse: 0 missing endpoints in all four,PASS,11_GRAPH_DIAGRAM_RECONCILIATION.csv,
+AUD-V18,Diagram rendering,Rendered graphs,No approved local renderer; none installed/used,NOT_VERIFIABLE,Environment limitation in 11,
+AUD-V19,Unresolved register preservation (13 entries),"13/13 present, predicates unresolved",13/13 unique; UR-WP04-01/02/03 preserved,PASS,12_UNRESOLVED_REGISTER_AUDIT.csv,
+AUD-V20,WP03 headline counts literal reproducibility (45/30),45 unique traces; 30 groups,"Recount: 44 unique trace strings (47 rows, TR-040 absent, 3 duplicates); 34 groups",FAIL,09 AUD-BASE05/06 recount,"Headline values are baseline metadata conventions, not literal recounts."
+AUD-V21,TriggersArr cleared at RemovePersistanceForNewDay.uc line 16,TriggersArr.Remove at line 16,Line 16 is WindowsArr.Remove; TriggersArr absent from body,FAIL,RemovePersistanceForNewDay.uc:13-16,UR-WP04-09 confirmed.
+AUD-V22,Source hashes after audit (WP04 unchanged),Post-audit == initial for 23 files + 3 baselines,Mismatches: [],PASS,Repeat sha256 after audit generation,Audit wrote only under independent_acceptance/P3-WP04.
+AUD-V23,"New audit manifest (14 content files, excludes itself)","14 entries, self-excluded, verifies",Generated last from explicit file list,PASS,P3_WP04_INDEPENDENT_AUDIT_SHA256_MANIFEST.sha256,

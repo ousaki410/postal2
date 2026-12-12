@@ -1,0 +1,19 @@
+flowchart TD
+    A["Old level: PreLevelChange scan<br/>doors/windows/triggers/pawns/pickups"]
+    A --> B{"Line138 branch<br/>__NFUN_129__ polarity UNRESOLVED"}
+    B -->|"package body lines144-284"| C["TravelInv carriers<br/>batched 25 on PlayerPawn inventory"]
+    B -->|"else body line287"| D["RemovePersistanceForNewDay<br/>clears Gotten/Pawns/Doors/Windows only"]
+    C --> E["Pawns/Weapons/Powerups packaging lines289-330"]
+    D --> E
+    E --> F["GameState/AddInventory on Pawn<br/>SendPlayerTo lines106-120"]
+    F --> G["Native staging + Tick pending gate"]
+    G --> H["LoadMap: IsServer selects GLevel/GEntry"]
+    H --> I["MatchViewports -> SpawnPlayActor new level"]
+    I --> J["PostTravel recovers GameState from inventory"]
+    J --> K["PostLevelChange consume TravelInv lines13-152"]
+    K --> L{"bFirstLevelOfDay?<br/>lines184-188"}
+    L -->|"yes"| M["RemovePersistanceForNewDay wipe"]
+    L -->|"no"| N["Restore loops by LevelName/name/tag"]
+    M --> N
+    N --> O["Weapons/Powerups conditional delete<br/>restore then Remove on match"]
+    O --> P["No pointer identity crosses<br/>keys and opaque records only"]

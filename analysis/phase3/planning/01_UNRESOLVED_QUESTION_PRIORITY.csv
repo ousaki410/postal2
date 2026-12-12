@@ -1,0 +1,23 @@
+question_id,originating_phase,question,priority_group,architectural_impact,cross_system_dependency,evidence_feasibility,expected_research_value,estimated_analysis_complexity,risk_of_misleading_conclusions,verification_method,reason_unresolved,phase3_required,notes
+UQ-03,Integration A,Does the PlayerController PreBeginPlay path guard access to Level.Game.BaseMutator?,P1,4,4,3,4,3,3,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+UQ-05,Integration A,What is the initial Level.NetMode value before spawn on non-client paths?,P1,3,3,4,3,2,2,STATIC_BINARY,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+UQ-06,Integration A,What is the initial bGameRelevant value for actors?,P1,3,2,4,3,2,2,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+UQ-07,Integration A,What happens when Actor.PreBeginPlay evaluates Level.Game.BaseMutator.CheckRelevance(self) with null?,P1,4,3,3,4,3,3,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+UQ-08,Integration A,Is there a distinct late-join player path in v5100?,P2,3,2,3,3,2,2,STATIC_SOURCE,NOT_FOUND_IN_SCOPE_UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+P008,Integration A,Are SQLite auxiliary WAL/SHM files byte-identical to a pre-query baseline?,P2,2,2,5,2,2,1,STATIC_BINARY,NOT_VERIFIABLE,YES,Open research question; counted in the 22 open-question aggregate.
+S002,Integration A,Is non-execution of the game and no save-file writes provable from the filesystem alone?,P2,1,1,5,1,1,1,NOT_RESOLVABLE_WITH_CURRENT_INPUTS,NOT_VERIFIABLE,YES,Open research question; counted in the 22 open-question aggregate.
+B-E041,Integration B,Actor.Destroyed native call/dispatch timing not re-traced,P0,5,5,2,5,4,4,STATIC_BINARY,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+B-E042,Integration B,Save routine bodies and save file format not in inspected script subset,P0,5,5,2,5,4,4,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+B-E043,Integration B,Runtime ordering death→respawn→save→day transition cannot be established statically,P0,5,5,1,5,4,5,NOT_RESOLVABLE_WITH_CURRENT_INPUTS,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+B-E044,Integration B,Day-transition write sites beyond IsWeekend/ChangeSkyByDay not fully enumerated,P1,4,3,3,4,3,3,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+UQ-09,Integration C (C-only),No ItemDropped trace record; edge definition not found,P2,3,3,3,3,3,2,STATIC_SOURCE,UNKNOWN,YES,Open research question new to C; counted in the 22 open-question aggregate.
+UQ-10,Integration C (C-only),Agent-clock not found in PickupConfig,P2,2,2,3,2,2,2,STATIC_SOURCE,UNKNOWN,YES,Open research question new to C; counted in the 22 open-question aggregate.
+UQ-11,Integration C (C-only),No AI decision body found; name-level stubs only,P2,3,3,2,3,4,3,STATIC_SOURCE,UNKNOWN,YES,Open research question new to C; counted in the 22 open-question aggregate.
+2G-Q01,Phase 2G,Where money is displayed on the HUD,P2,2,2,3,2,2,2,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+2G-Q02,Phase 2G,Whether death drops or destroys inventory,P1,4,4,3,4,3,3,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+2G-Q03,Phase 2G,The exact item set a day boundary removes,P2,3,3,3,3,3,2,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+2G-Q04,Phase 2G,Whether money survives a normal (non-cheat) day change,P2,3,3,3,3,2,2,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+2G-Q05,Phase 2G,What ATMTrigger is actually used for in maps,P2,2,2,3,2,2,1,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+2G-Q06,Phase 2G,Whether an infinite-ammo path bypasses AmmoCountPerShot,P2,3,3,3,3,2,2,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+2G-Q07,Phase 2G,Save/load serialisation of inventory,P0,5,5,2,5,4,4,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.
+2G-Q08,Phase 2G,Property coverage for 183 v5100 inventory classes,P2,2,1,4,2,2,1,STATIC_SOURCE,UNRESOLVED,YES,Open research question; counted in the 22 open-question aggregate.

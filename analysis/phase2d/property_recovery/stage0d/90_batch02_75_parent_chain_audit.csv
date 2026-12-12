@@ -1,0 +1,76 @@
+db_property_id,class_id,package_id,class_name,property_name,parent_class,inheritance_level,proposed_classification,evidence_notes
+13861,748,postal2__AIPack__e6594bec78de,DogController,run,AnimalController,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent AnimalController has source but property not found; likely from grandparent+ ancestor
+13860,748,postal2__AIPack__e6594bec78de,DogController,trot,AnimalController,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent AnimalController has source but property not found; likely from grandparent+ ancestor
+2195,949,postal2__AWPStuffToo__84a6b0fdb466,HolyExplosion,BlowOffMom,GrenadeExplosion,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent GrenadeExplosion has source but property not found; likely from grandparent+ ancestor
+2196,951,postal2__AWPStuffToo__84a6b0fdb466,NukeExplosion,BlowOffMom,RocketExplosion,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent RocketExplosion has source but property not found; likely from grandparent+ ancestor
+14408,1046,postal2__BaseFX__814aca2c276b,Explosion,damage,Wemitter,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent Wemitter has source but property not found; likely from grandparent+ ancestor
+14421,1046,postal2__BaseFX__814aca2c276b,Explosion,keep,Wemitter,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent Wemitter has source but property not found; likely from grandparent+ ancestor
+14543,1115,postal2__BasePeople__544e8d32aa67,Head,notice,BodyPart,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent BodyPart has source but property not found; likely from grandparent+ ancestor
+14762,1208,postal2__Core__7b466767cc9a,Locale,ISO3Language,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+14769,1208,postal2__Core__7b466767cc9a,Locale,ShowAMPM,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+14891,1271,postal2__Editor__a669a70f2618,EditorEngine,Level,Engine,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent Engine has source but property not found; likely from grandparent+ ancestor
+15229,1273,postal2__Engine__892b95e71d76,Pawn,Back,Actor,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Actor has source but property not found; likely from grandparent+ ancestor
+2697,1273,postal2__Engine__892b95e71d76,Pawn,Controller,Actor,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Actor has source but property not found; likely from grandparent+ ancestor
+15230,1273,postal2__Engine__892b95e71d76,Pawn,Left,Actor,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Actor has source but property not found; likely from grandparent+ ancestor
+15231,1273,postal2__Engine__892b95e71d76,Pawn,Right,Actor,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Actor has source but property not found; likely from grandparent+ ancestor
+3295,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Color,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3294,1348,postal2__Engine__892b95e71d76,ParticleEmitter,ColorMultiplier,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3300,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Flags,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3299,1348,postal2__Engine__892b95e71d76,ParticleEmitter,HitCount,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3286,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Location,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3298,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Mass,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3297,1348,postal2__Engine__892b95e71d76,ParticleEmitter,MaxLifetime,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3287,1348,postal2__Engine__892b95e71d76,ParticleEmitter,OldLocation,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+16235,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Probability,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+16231,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Radius,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+16211,1348,postal2__Engine__892b95e71d76,ParticleEmitter,RelativeSize,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+16210,1348,postal2__Engine__892b95e71d76,ParticleEmitter,RelativeTime,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3292,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Size,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+16230,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Sound,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3290,1348,postal2__Engine__892b95e71d76,ParticleEmitter,SpinsPerSecond,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3293,1348,postal2__Engine__892b95e71d76,ParticleEmitter,StartLocation,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3289,1348,postal2__Engine__892b95e71d76,ParticleEmitter,StartSize,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3291,1348,postal2__Engine__892b95e71d76,ParticleEmitter,StartSpin,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3301,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Subdivision,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3296,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Time,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3288,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Velocity,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+16234,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Volume,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+16233,1348,postal2__Engine__892b95e71d76,ParticleEmitter,Weight,Object,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent Object has source but property not found; likely from grandparent+ ancestor
+3503,1486,postal2__FPSGame__a3749870bd4c,FPSHUD,FontSize,HUD,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent HUD has source but property not found; likely from grandparent+ ancestor
+3500,1486,postal2__FPSGame__a3749870bd4c,FPSHUD,HAlign,HUD,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent HUD has source but property not found; likely from grandparent+ ancestor
+17095,1486,postal2__FPSGame__a3749870bd4c,FPSHUD,Message,HUD,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent HUD has source but property not found; likely from grandparent+ ancestor
+3508,1486,postal2__FPSGame__a3749870bd4c,FPSHUD,RelatedPRI_1,HUD,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent HUD has source but property not found; likely from grandparent+ ancestor
+3509,1486,postal2__FPSGame__a3749870bd4c,FPSHUD,RelatedPRI_2,HUD,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent HUD has source but property not found; likely from grandparent+ ancestor
+3502,1486,postal2__FPSGame__a3749870bd4c,FPSHUD,Stack,HUD,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent HUD has source but property not found; likely from grandparent+ ancestor
+3501,1486,postal2__FPSGame__a3749870bd4c,FPSHUD,VAlign,HUD,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent HUD has source but property not found; likely from grandparent+ ancestor
+3498,1486,postal2__FPSGame__a3749870bd4c,FPSHUD,XP,HUD,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent HUD has source but property not found; likely from grandparent+ ancestor
+3499,1486,postal2__FPSGame__a3749870bd4c,FPSHUD,YP,HUD,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent HUD has source but property not found; likely from grandparent+ ancestor
+3505,1486,postal2__FPSGame__a3749870bd4c,FPSHUD,bAlwaysUseColor,HUD,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent HUD has source but property not found; likely from grandparent+ ancestor
+3514,1486,postal2__FPSGame__a3749870bd4c,FPSHUD,bDrawn,HUD,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent HUD has source but property not found; likely from grandparent+ ancestor
+3504,1486,postal2__FPSGame__a3749870bd4c,FPSHUD,bPlainFont,HUD,1st-level (direct parent),INHERITED_DECLARATION_HYPOTHESIS,Parent HUD has source but property not found; likely from grandparent+ ancestor
+3527,1487,postal2__FPSGame__a3749870bd4c,FPSGameInfo,Actor,GameInfo,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent GameInfo has source but property not found; likely from grandparent+ ancestor
+3522,1487,postal2__FPSGame__a3749870bd4c,FPSGameInfo,Length,GameInfo,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent GameInfo has source but property not found; likely from grandparent+ ancestor
+3531,1487,postal2__FPSGame__a3749870bd4c,FPSGameInfo,Pitch,GameInfo,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent GameInfo has source but property not found; likely from grandparent+ ancestor
+3530,1487,postal2__FPSGame__a3749870bd4c,FPSGameInfo,Radius,GameInfo,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent GameInfo has source but property not found; likely from grandparent+ ancestor
+3526,1487,postal2__FPSGame__a3749870bd4c,FPSGameInfo,RealHandle,GameInfo,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent GameInfo has source but property not found; likely from grandparent+ ancestor
+3528,1487,postal2__FPSGame__a3749870bd4c,FPSGameInfo,Song,GameInfo,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent GameInfo has source but property not found; likely from grandparent+ ancestor
+3529,1487,postal2__FPSGame__a3749870bd4c,FPSGameInfo,Volume,GameInfo,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent GameInfo has source but property not found; likely from grandparent+ ancestor
+3521,1487,postal2__FPSGame__a3749870bd4c,FPSGameInfo,node,GameInfo,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent GameInfo has source but property not found; likely from grandparent+ ancestor
+3801,1835,postal2__FX2__f7d0f532e473,WeatherZone,MyWeather,ZoneInfo,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent ZoneInfo has source but property not found; likely from grandparent+ ancestor
+17666,1835,postal2__FX2__f7d0f532e473,WeatherZone,ViewOffset,ZoneInfo,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent ZoneInfo has source but property not found; likely from grandparent+ ancestor
+3815,1841,postal2__Fire__f1889d6e752e,FireTexture,ByteA,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3816,1841,postal2__Fire__f1889d6e752e,FireTexture,ByteB,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3817,1841,postal2__Fire__f1889d6e752e,FireTexture,ByteC,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3818,1841,postal2__Fire__f1889d6e752e,FireTexture,ByteD,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3812,1841,postal2__Fire__f1889d6e752e,FireTexture,Heat,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3811,1841,postal2__Fire__f1889d6e752e,FireTexture,Type,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3813,1841,postal2__Fire__f1889d6e752e,FireTexture,X,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3814,1841,postal2__Fire__f1889d6e752e,FireTexture,Y,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3806,1840,postal2__Fire__f1889d6e752e,WaterTexture,ByteA,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3807,1840,postal2__Fire__f1889d6e752e,WaterTexture,ByteB,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3808,1840,postal2__Fire__f1889d6e752e,WaterTexture,ByteC,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3809,1840,postal2__Fire__f1889d6e752e,WaterTexture,ByteD,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3803,1840,postal2__Fire__f1889d6e752e,WaterTexture,Depth,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3802,1840,postal2__Fire__f1889d6e752e,WaterTexture,Type,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3804,1840,postal2__Fire__f1889d6e752e,WaterTexture,X,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor
+3805,1840,postal2__Fire__f1889d6e752e,WaterTexture,Y,FractalTexture,2nd-level,INHERITED_DECLARATION_HYPOTHESIS,Parent FractalTexture has source but property not found; likely from grandparent+ ancestor

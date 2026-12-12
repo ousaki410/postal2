@@ -1,0 +1,11 @@
+requirement_id,workstream,deliverable,status,evidence,notes
+REQ-A,A Native travel entry/dispatch,01_NATIVE_ENTRY_DISPATCH_LEDGER.csv; 02_CALLBACK_DISPATCH_MATRIX.csv (CB-01/CB-10),COMPLETE_WITH_UNRESOLVED,NE-01..NE-15; execClientTravel/SetClientTravel/Tick/LoadMap exact callsites,Remote RPC delivery remains UR-WP04-04.
+REQ-B,B Travel callback dispatch,02_CALLBACK_DISPATCH_MATRIX.csv,COMPLETE_WITH_UNRESOLVED,"CB-01..CB-12 with receivers, mechanisms, addresses, line mappings",PostLoadGame order UR-WP04-03; compound predicate UR-WP04-02.
+REQ-C,C Old/new Level boundary,03_LEVEL_BOUNDARY_LEDGER.csv,COMPLETE,LB-01..LB-10; IsServer GLevel/GEntry selection resolved NE-06,UPendingLevel construction UR-WP04-06.
+REQ-D,D Day commit/travel ordering,04_DAY_ORDERING_LEDGER.csv,COMPLETE_WITH_UNRESOLVED,DO-01..DO-10; deferred vs immediate writers separated,Mutual exclusivity UR-WP04-08.
+REQ-E,E Client/server and travel-mode matrix,05_CLIENT_SERVER_TRAVEL_MATRIX.csv,COMPLETE_WITH_UNRESOLVED,"CS-01..CS-10 incl ?load=, ?RESTART partial, ProcessServerTravel, ServerTravel callers",Remote delivery UR-WP04-04; Tick ?RESTART partial UR-WP04-11.
+REQ-F,F Unified mechanism graph,P3_WP04_GRAPH_*.mmd (4 files); report section 9,COMPLETE,"Entry, callback, level-boundary, day/unified graphs",Unresolved edges explicitly labelled in graphs.
+REQ-G,Report actual findings checklist,P3_WP04_NATIVE_TRAVEL_CALLBACK_MAP_LOAD_REPORT.md sections 3-8,COMPLETE,SetClientTravel/LoadMap/PreClientTravel/TravelPreAccept/TravelPostAccept/boundary/PostTravel+PostLevelChange/IncrementDay/client-server all reported,Existence/call-site/dispatch/order/runtime kept separate.
+REQ-H,Restrictions,09_VALIDATION.csv V-004; 00 inventory read-only flags,COMPLETE,No execution/save/.usa/modification/NEW_PHASE_512/WP05; no broad CFG,Unresolved branches stopped with explicit findings.
+REQ-I,Manifest + preflight preservation,P3_WP04_SHA256_MANIFEST.sha256; 08_PROTECTED_HASH_RECHECK.csv,COMPLETE,22 entries excl. manifest; 5/5 preflight hashes PASS,Totals recalculated from filesystem at generation (23 files).
+REQ-J,WP03 baseline use without repeating reconciliation,06 TR-WP04-030; 09 V-006,COMPLETE,45-claim baseline consumed; independent recount recorded as metadata,Duplicate-ID collision with WP03-C040-C042 noted.

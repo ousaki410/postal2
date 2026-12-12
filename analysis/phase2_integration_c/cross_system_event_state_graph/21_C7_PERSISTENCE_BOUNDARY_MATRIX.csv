@@ -1,0 +1,8 @@
+boundary,RETAINED_CONFIRMED,DESTROYED_CONFIRMED,RECREATED_CONFIRMED,RESET_CONFIRMED,SERIALIZED_CONFIRMED,DESERIALIZED_CONFIRMED,PARTIAL,UNKNOWN,UNRESOLVED
+DEATH,"Inventory,Weapon,Ammo","Pawn,Health,TempState",—,—,—,—,—,—,—
+PAWN_DESTRUCTION,—,"PawnActor,Components",—,—,—,—,—,—,DestroyedDispatch(B-E041)
+RESPAWN,"PlayerState,Inventory,Weapons",—,"Pawn,Controller,PRI","NetMode(UQ-05),GRI/PRI",—,—,—,—,—
+SAVE,"Inventory,Weapon,Ammo,Day,Pos",—,—,—,SaveGame(B-E042),—,—,SaveFormat(B-E042),—
+LOAD,—,—,"Pawn,Controller,PRI","NetMode,DayURL",—,SaveGame(B-E042),—,SaveFormat(B-E042),—
+DAY_TRANSITION,"Inventory,Weapon,Ammo,Pos",—,"DayBase,Sky,Week",—,DayURLFields,—,—,DayWriteSites(B-E044),—
+LEVEL_TRAVEL,"Inventory,Weapon,Ammo,TravelInv",—,"Pawn,Controller,PRI",—,TravelInvPayload,—,—,—,—

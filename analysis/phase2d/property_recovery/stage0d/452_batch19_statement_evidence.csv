@@ -1,0 +1,2754 @@
+class_id,class_name,tree,statement_start,statement_end,statement_status,names,raw_statement,masked_statement,modifiers
+2574,MenuConnecting,STP,11,17,PARSED,Msg1|Msg2,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var string Msg1, Msg2;","
+
+                                                                                
+                                   
+                                                                                
+
+var string Msg1, Msg2;",
+2574,MenuConnecting,STP,17,18,PARSED,ConnectingText,"
+var localized string ConnectingText;","
+var localized string ConnectingText;",localized
+2574,MenuConnecting,STP,18,20,PARSED,Message1,"
+
+var ShellTextControl Message1;","
+
+var ShellTextControl Message1;",
+2574,MenuConnecting,STP,20,21,PARSED,Message2,"
+var ShellTextControl Message2;","
+var ShellTextControl Message2;",
+2574,MenuConnecting,STP,21,23,PARSED,CancelChoice,"
+
+var ShellMenuChoice CancelChoice;","
+
+var ShellMenuChoice CancelChoice;",
+2574,MenuConnecting,STP,23,25,PARSED,InitialLevel,"
+
+var string InitialLevel;","
+
+var string InitialLevel;",
+2574,MenuConnecting,STP,25,27,PARSED,bReceivingFile,"
+
+var bool bReceivingFile;","
+
+var bool bReceivingFile;",
+2574,MenuConnecting,Kizoky,11,17,PARSED,Msg1|Msg2,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var string Msg1, Msg2;","
+
+                                                                               
+                                  
+                                                                               
+
+var string Msg1, Msg2;",
+2574,MenuConnecting,Kizoky,17,18,PARSED,ConnectingText,"
+var localized string ConnectingText;","
+var localized string ConnectingText;",localized
+2574,MenuConnecting,Kizoky,18,20,PARSED,Message1,"
+
+var ShellTextControl Message1;","
+
+var ShellTextControl Message1;",
+2574,MenuConnecting,Kizoky,20,21,PARSED,Message2,"
+var ShellTextControl Message2;","
+var ShellTextControl Message2;",
+2574,MenuConnecting,Kizoky,21,23,PARSED,CancelChoice,"
+
+var ShellMenuChoice CancelChoice;","
+
+var ShellMenuChoice CancelChoice;",
+2574,MenuConnecting,Kizoky,23,25,PARSED,InitialLevel,"
+
+var string InitialLevel;","
+
+var string InitialLevel;",
+2574,MenuConnecting,Kizoky,25,27,PARSED,bReceivingFile,"
+
+var bool bReceivingFile;","
+
+var bool bReceivingFile;",
+2576,ExpansionMenuStart,Kizoky,5,10,PARSED,StartGameChoice,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var ShellMenuChoice		StartGameChoice;","
+
+                                                                               
+                                  
+                                                                               
+var ShellMenuChoice		StartGameChoice;",
+2576,ExpansionMenuStart,Kizoky,10,11,PARSED,StartGameText,"		// This is the choice the player will select to actually start the game.
+var localized string	StartGameText;","		                                                                        
+var localized string	StartGameText;",localized
+2576,ExpansionMenuStart,Kizoky,11,13,PARSED,QuitGameChoice,"
+
+var ShellMenuChoice		QuitGameChoice;","
+
+var ShellMenuChoice		QuitGameChoice;",
+2576,ExpansionMenuStart,Kizoky,13,14,PARSED,QuitGameText,"			// This is the choice the player will select to quit and go back to POSTAL 2 Complete.
+var localized string	QuitGameText;","			                                                                                      
+var localized string	QuitGameText;",localized
+2576,ExpansionMenuStart,Kizoky,14,16,PARSED,DefaultLoadingTexture,"
+
+var Texture DefaultLoadingTexture;","
+
+var Texture DefaultLoadingTexture;",
+2577,WorkshopMapListCW,Kizoky,1,3,PARSED,DefaultText,"
+
+var localized string DefaultText;","
+
+var localized string DefaultText;",localized
+2578,MenuAdminGameType,STP,11,17,PARSED,GameTypeTitle,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string	GameTypeTitle;","
+
+
+                                                                                
+                                   
+                                                                                
+var localized string	GameTypeTitle;",localized
+2578,MenuAdminGameType,STP,17,19,PARSED,GameTypeCombo,"
+
+var UWindowComboControl	GameTypeCombo;","
+
+var UWindowComboControl	GameTypeCombo;",
+2578,MenuAdminGameType,STP,19,20,PARSED,GameTypeText,"
+var localized string	GameTypeText;","
+var localized string	GameTypeText;",localized
+2578,MenuAdminGameType,STP,20,21,PARSED,GameTypeHelp,"
+var localized string	GameTypeHelp;","
+var localized string	GameTypeHelp;",localized
+2578,MenuAdminGameType,STP,21,23,PARSED,MapCombo,"
+
+var UWindowComboControl	MapCombo;","
+
+var UWindowComboControl	MapCombo;",
+2578,MenuAdminGameType,STP,23,24,PARSED,MapText,"
+var localized string	MapText;","
+var localized string	MapText;",localized
+2578,MenuAdminGameType,STP,24,25,PARSED,MapHelp,"
+var localized string	MapHelp;","
+var localized string	MapHelp;",localized
+2578,MenuAdminGameType,STP,25,27,PARSED,ApplyChoice,"
+
+var ShellMenuChoice		ApplyChoice;","
+
+var ShellMenuChoice		ApplyChoice;",
+2578,MenuAdminGameType,STP,27,28,PARSED,ApplyText,"
+var localized string	ApplyText;","
+var localized string	ApplyText;",localized
+2578,MenuAdminGameType,STP,28,29,PARSED,ApplyHelp,"
+var localized string	ApplyHelp;","
+var localized string	ApplyHelp;",localized
+2578,MenuAdminGameType,STP,29,31,PARSED,bInitialized,"
+
+var bool				bInitialized;","
+
+var bool				bInitialized;",
+2578,MenuAdminGameType,Kizoky,11,17,PARSED,GameTypeTitle,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string	GameTypeTitle;","
+
+
+                                                                               
+                                  
+                                                                               
+var localized string	GameTypeTitle;",localized
+2578,MenuAdminGameType,Kizoky,17,19,PARSED,GameTypeCombo,"
+
+var UWindowComboControl	GameTypeCombo;","
+
+var UWindowComboControl	GameTypeCombo;",
+2578,MenuAdminGameType,Kizoky,19,20,PARSED,GameTypeText,"
+var localized string	GameTypeText;","
+var localized string	GameTypeText;",localized
+2578,MenuAdminGameType,Kizoky,20,21,PARSED,GameTypeHelp,"
+var localized string	GameTypeHelp;","
+var localized string	GameTypeHelp;",localized
+2578,MenuAdminGameType,Kizoky,21,23,PARSED,MapCombo,"
+
+var UWindowComboControl	MapCombo;","
+
+var UWindowComboControl	MapCombo;",
+2578,MenuAdminGameType,Kizoky,23,24,PARSED,MapText,"
+var localized string	MapText;","
+var localized string	MapText;",localized
+2578,MenuAdminGameType,Kizoky,24,25,PARSED,MapHelp,"
+var localized string	MapHelp;","
+var localized string	MapHelp;",localized
+2578,MenuAdminGameType,Kizoky,25,27,PARSED,ApplyChoice,"
+
+var ShellMenuChoice		ApplyChoice;","
+
+var ShellMenuChoice		ApplyChoice;",
+2578,MenuAdminGameType,Kizoky,27,28,PARSED,ApplyText,"
+var localized string	ApplyText;","
+var localized string	ApplyText;",localized
+2578,MenuAdminGameType,Kizoky,28,29,PARSED,ApplyHelp,"
+var localized string	ApplyHelp;","
+var localized string	ApplyHelp;",localized
+2578,MenuAdminGameType,Kizoky,29,31,PARSED,bInitialized,"
+
+var bool				bInitialized;","
+
+var bool				bInitialized;",
+2579,MenuInput,STP,38,45,PARSED,InputTitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string InputTitleText;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var localized string InputTitleText;",localized
+2579,MenuInput,STP,52,53,PARSED,SenseInGameSlider,"
+var UWindowHSliderControl SenseInGameSlider;","
+var UWindowHSliderControl SenseInGameSlider;",
+2579,MenuInput,STP,53,54,PARSED,SenseInGameText,"
+var localized string SenseInGameText;","
+var localized string SenseInGameText;",localized
+2579,MenuInput,STP,54,55,PARSED,SenseInGameHelp,"
+var localized string SenseInGameHelp;","
+var localized string SenseInGameHelp;",localized
+2579,MenuInput,STP,55,58,PARSED,SenseInMenuText,"
+
+//var UWindowHSliderControl SenseInMenuSlider;
+var localized string SenseInMenuText;","
+
+                                               
+var localized string SenseInMenuText;",localized
+2579,MenuInput,STP,58,59,PARSED,SenseInMenuHelp,"
+var localized string SenseInMenuHelp;","
+var localized string SenseInMenuHelp;",localized
+2579,MenuInput,STP,61,62,PARSED,AutoSlopeCheckbox,"
+var UWindowCheckbox AutoSlopeCheckbox;","
+var UWindowCheckbox AutoSlopeCheckbox;",
+2579,MenuInput,STP,62,63,PARSED,AutoSlopeText,"
+var localized string AutoSlopeText;","
+var localized string AutoSlopeText;",localized
+2579,MenuInput,STP,63,64,PARSED,AutoSlopeHelp,"
+var localized string AutoSlopeHelp;","
+var localized string AutoSlopeHelp;",localized
+2579,MenuInput,STP,66,67,PARSED,InvertMouseCheckbox,"
+var UWindowCheckbox InvertMouseCheckbox;","
+var UWindowCheckbox InvertMouseCheckbox;",
+2579,MenuInput,STP,67,68,PARSED,InvertMouseText,"
+var localized string InvertMouseText;","
+var localized string InvertMouseText;",localized
+2579,MenuInput,STP,68,69,PARSED,InvertMouseHelp,"
+var localized string InvertMouseHelp;","
+var localized string InvertMouseHelp;",localized
+2579,MenuInput,STP,71,72,PARSED,MouseSmoothCheckbox,"
+var UWindowCheckbox MouseSmoothCheckbox;","
+var UWindowCheckbox MouseSmoothCheckbox;",
+2579,MenuInput,STP,72,73,PARSED,MouseSmoothText,"
+var localized string MouseSmoothText;","
+var localized string MouseSmoothText;",localized
+2579,MenuInput,STP,73,74,PARSED,MouseSmoothHelp,"
+var localized string MouseSmoothHelp;","
+var localized string MouseSmoothHelp;",localized
+2579,MenuInput,STP,76,77,PARSED,EnableJoystickCheckbox,"
+var UWindowCheckbox EnableJoystickCheckbox;","
+var UWindowCheckbox EnableJoystickCheckbox;",
+2579,MenuInput,STP,77,78,PARSED,EnableJoystickText,"
+var localized string EnableJoystickText;","
+var localized string EnableJoystickText;",localized
+2579,MenuInput,STP,78,79,PARSED,EnableJoystickHelp,"
+var localized string EnableJoystickHelp;","
+var localized string EnableJoystickHelp;",localized
+2579,MenuInput,STP,79,81,PARSED,bUpdate,"
+
+var bool bUpdate;","
+
+var bool bUpdate;",
+2579,MenuInput,STP,81,82,PARSED,bAsk,"
+var bool bAsk;","
+var bool bAsk;",
+2579,MenuInput,STP,82,84,PARSED,SaveRes,"
+
+var string SaveRes;","
+
+var string SaveRes;",
+2579,MenuInput,STP,84,85,PARSED,SaveDepth,"
+var string SaveDepth;","
+var string SaveDepth;",
+2579,MenuInput,Kizoky,38,45,PARSED,InputTitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string InputTitleText;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var localized string InputTitleText;",localized
+2579,MenuInput,Kizoky,52,53,PARSED,SenseInGameSlider,"
+var UWindowHSliderControl SenseInGameSlider;","
+var UWindowHSliderControl SenseInGameSlider;",
+2579,MenuInput,Kizoky,53,54,PARSED,SenseInGameText,"
+var localized string SenseInGameText;","
+var localized string SenseInGameText;",localized
+2579,MenuInput,Kizoky,54,55,PARSED,SenseInGameHelp,"
+var localized string SenseInGameHelp;","
+var localized string SenseInGameHelp;",localized
+2579,MenuInput,Kizoky,55,58,PARSED,SenseInMenuText,"
+
+//var UWindowHSliderControl SenseInMenuSlider;
+var localized string SenseInMenuText;","
+
+                                              
+var localized string SenseInMenuText;",localized
+2579,MenuInput,Kizoky,58,59,PARSED,SenseInMenuHelp,"
+var localized string SenseInMenuHelp;","
+var localized string SenseInMenuHelp;",localized
+2579,MenuInput,Kizoky,61,62,PARSED,AutoSlopeCheckbox,"
+var UWindowCheckbox AutoSlopeCheckbox;","
+var UWindowCheckbox AutoSlopeCheckbox;",
+2579,MenuInput,Kizoky,62,63,PARSED,AutoSlopeText,"
+var localized string AutoSlopeText;","
+var localized string AutoSlopeText;",localized
+2579,MenuInput,Kizoky,63,64,PARSED,AutoSlopeHelp,"
+var localized string AutoSlopeHelp;","
+var localized string AutoSlopeHelp;",localized
+2579,MenuInput,Kizoky,66,67,PARSED,InvertMouseCheckbox,"
+var UWindowCheckbox InvertMouseCheckbox;","
+var UWindowCheckbox InvertMouseCheckbox;",
+2579,MenuInput,Kizoky,67,68,PARSED,InvertMouseText,"
+var localized string InvertMouseText;","
+var localized string InvertMouseText;",localized
+2579,MenuInput,Kizoky,68,69,PARSED,InvertMouseHelp,"
+var localized string InvertMouseHelp;","
+var localized string InvertMouseHelp;",localized
+2579,MenuInput,Kizoky,71,72,PARSED,MouseSmoothCheckbox,"
+var UWindowCheckbox MouseSmoothCheckbox;","
+var UWindowCheckbox MouseSmoothCheckbox;",
+2579,MenuInput,Kizoky,72,73,PARSED,MouseSmoothText,"
+var localized string MouseSmoothText;","
+var localized string MouseSmoothText;",localized
+2579,MenuInput,Kizoky,73,74,PARSED,MouseSmoothHelp,"
+var localized string MouseSmoothHelp;","
+var localized string MouseSmoothHelp;",localized
+2579,MenuInput,Kizoky,76,77,PARSED,EnableJoystickCheckbox,"
+var UWindowCheckbox EnableJoystickCheckbox;","
+var UWindowCheckbox EnableJoystickCheckbox;",
+2579,MenuInput,Kizoky,77,78,PARSED,EnableJoystickText,"
+var localized string EnableJoystickText;","
+var localized string EnableJoystickText;",localized
+2579,MenuInput,Kizoky,78,79,PARSED,EnableJoystickHelp,"
+var localized string EnableJoystickHelp;","
+var localized string EnableJoystickHelp;",localized
+2579,MenuInput,Kizoky,81,82,PARSED,EnableXJoystickCheckbox,"
+var UWindowCheckbox EnableXJoystickCheckbox;","
+var UWindowCheckbox EnableXJoystickCheckbox;",
+2579,MenuInput,Kizoky,82,83,PARSED,EnableXJoystickText,"
+var localized string EnableXJoystickText;","
+var localized string EnableXJoystickText;",localized
+2579,MenuInput,Kizoky,83,84,PARSED,EnableXJoystickHelp,"
+var localized string EnableXJoystickHelp;","
+var localized string EnableXJoystickHelp;",localized
+2579,MenuInput,Kizoky,86,87,PARSED,EnableXJoystickCheckboxLinux,"
+var UWindowCheckbox EnableXJoystickCheckboxLinux;","
+var UWindowCheckbox EnableXJoystickCheckboxLinux;",
+2579,MenuInput,Kizoky,87,88,PARSED,EnableXJoystickTextLinux,"
+var localized string EnableXJoystickTextLinux;","
+var localized string EnableXJoystickTextLinux;",localized
+2579,MenuInput,Kizoky,88,89,PARSED,EnableXJoystickHelpLinux,"
+var localized string EnableXJoystickHelpLinux;","
+var localized string EnableXJoystickHelpLinux;",localized
+2579,MenuInput,Kizoky,89,91,PARSED,JoystickTypeCombo,"
+
+var UWindowComboControl JoystickTypeCombo;","
+
+var UWindowComboControl JoystickTypeCombo;",
+2579,MenuInput,Kizoky,91,92,PARSED,JoystickTypeText,"
+var localized string JoystickTypeText;","
+var localized string JoystickTypeText;",localized
+2579,MenuInput,Kizoky,92,93,PARSED,JoystickTypeHelp,"
+var localized string JoystickTypeHelp;","
+var localized string JoystickTypeHelp;",localized
+2579,MenuInput,Kizoky,93,95,PARSED,bUpdate,"
+
+var bool bUpdate;","
+
+var bool bUpdate;",
+2579,MenuInput,Kizoky,95,96,PARSED,bAsk,"
+var bool bAsk;","
+var bool bAsk;",
+2579,MenuInput,Kizoky,96,98,PARSED,SaveRes,"
+
+var string SaveRes;","
+
+var string SaveRes;",
+2579,MenuInput,Kizoky,98,99,PARSED,SaveDepth,"
+var string SaveDepth;","
+var string SaveDepth;",
+2580,MenuTheyHateMe,STP,9,16,PARSED,HateTitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string		HateTitleText;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var localized string		HateTitleText;",localized
+2580,MenuTheyHateMe,STP,16,18,PARSED,Msg,"
+
+var localized string		Msg[7];","
+
+var localized string		Msg[7];",localized
+2580,MenuTheyHateMe,STP,18,20,PARSED,StartChoice,"
+
+var ShellMenuChoice			StartChoice;","
+
+var ShellMenuChoice			StartChoice;",
+2580,MenuTheyHateMe,STP,20,22,PARSED,bUpdate,"
+
+var bool bUpdate;","
+
+var bool bUpdate;",
+2580,MenuTheyHateMe,Kizoky,9,16,PARSED,HateTitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string		HateTitleText;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var localized string		HateTitleText;",localized
+2580,MenuTheyHateMe,Kizoky,16,18,PARSED,Msg,"
+
+var localized string		Msg[7];","
+
+var localized string		Msg[7];",localized
+2580,MenuTheyHateMe,Kizoky,18,20,PARSED,StartChoice,"
+
+var ShellMenuChoice			StartChoice;","
+
+var ShellMenuChoice			StartChoice;",
+2580,MenuTheyHateMe,Kizoky,20,22,PARSED,bUpdate,"
+
+var bool bUpdate;","
+
+var bool bUpdate;",
+2580,MenuTheyHateMe,Kizoky,22,24,PARSED,MyMenuStart,"
+
+var MenuStart MyMenuStart;","
+
+var MenuStart MyMenuStart;",
+2580,MenuTheyHateMe,Kizoky,24,26,PARSED,MsgColor,"
+
+var Color MsgColor;","
+
+var Color MsgColor;",
+2580,MenuTheyHateMe,Kizoky,26,27,PARSED,MsgHeight,"
+var int MsgHeight;","
+var int MsgHeight;",
+2581,MenuHolidays,Kizoky,3,7,PARSED,TitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////
+var localized string TitleText;","
+
+                                                                               
+                                                                               
+var localized string TitleText;",localized
+2581,MenuHolidays,Kizoky,7,8,PARSED,Msg,"
+var localized string Msg[7];","
+var localized string Msg[7];",localized
+2581,MenuHolidays,Kizoky,8,10,PARSED,HolidayCheckbox,"
+
+var array<UWindowCheckbox> HolidayCheckbox;","
+
+var array<UWindowCheckbox> HolidayCheckbox;",
+2582,MenuSeekrit,Kizoky,4,6,PARSED,NPCDifficultySliderMax,"
+
+var config int NPCDifficultySliderMax;","
+
+var config int NPCDifficultySliderMax;",config
+2582,MenuSeekrit,Kizoky,6,8,PARSED,NPCDifficultySlider,"
+
+var UWindowHSliderControl NPCDifficultySlider;","
+
+var UWindowHSliderControl NPCDifficultySlider;",
+2582,MenuSeekrit,Kizoky,8,9,PARSED,NPCDifficultyText|NPCDifficultyHelp,"
+var localized string NPCDifficultyText, NPCDifficultyHelp;","
+var localized string NPCDifficultyText, NPCDifficultyHelp;",localized
+2582,MenuSeekrit,Kizoky,9,10,PARSED,ViolenceModeCombo,"
+var UWindowComboControl ViolenceModeCombo;","
+var UWindowComboControl ViolenceModeCombo;",
+2582,MenuSeekrit,Kizoky,10,11,PARSED,ViolenceModeText|ViolenceModeHelp,"	// Combobar for selecting Liebermode, Hestonworld etc.
+var localized string ViolenceModeText, ViolenceModeHelp;","	                                                      
+var localized string ViolenceModeText, ViolenceModeHelp;",localized
+2582,MenuSeekrit,Kizoky,11,12,PARSED,TheyHateMeCheckbox,"
+var UWindowCheckbox TheyHateMeCheckbox;","
+var UWindowCheckbox TheyHateMeCheckbox;",
+2582,MenuSeekrit,Kizoky,12,13,PARSED,TheyHateMeText|TheyHateMeHelp,"		// Checkbox for They Hate Me Mode
+var localized string TheyHateMeText, TheyHateMeHelp;","		                                 
+var localized string TheyHateMeText, TheyHateMeHelp;",localized
+2582,MenuSeekrit,Kizoky,13,14,PARSED,ExpertCheckbox,"
+var UWindowCheckbox ExpertCheckbox;","
+var UWindowCheckbox ExpertCheckbox;",
+2582,MenuSeekrit,Kizoky,14,15,PARSED,ExpertText|ExpertHelp,"			// Checkbox for Expert mode
+var localized string ExpertText, ExpertHelp;","			                           
+var localized string ExpertText, ExpertHelp;",localized
+2582,MenuSeekrit,Kizoky,15,16,PARSED,VeteranCheckbox,"
+var UWindowCheckbox VeteranCheckbox;","
+var UWindowCheckbox VeteranCheckbox;",
+2582,MenuSeekrit,Kizoky,16,17,PARSED,VeteranText|VeteranHelp,"			// Checkbox for Veteran mode
+var localized string VeteranText, VeteranHelp;","			                            
+var localized string VeteranText, VeteranHelp;",localized
+2582,MenuSeekrit,Kizoky,17,18,PARSED,MasochistCheckbox,"
+var UWindowCheckbox MasochistCheckbox;","
+var UWindowCheckbox MasochistCheckbox;",
+2582,MenuSeekrit,Kizoky,18,19,PARSED,MasochistText|MasochistHelp,"			// Checkbox for Masochist mode
+var localized string MasochistText, MasochistHelp;","			                              
+var localized string MasochistText, MasochistHelp;",localized
+2582,MenuSeekrit,Kizoky,19,20,PARSED,HardLiebermodeCheckbox,"
+var UWindowCheckbox HardLiebermodeCheckbox;","
+var UWindowCheckbox HardLiebermodeCheckbox;",
+2582,MenuSeekrit,Kizoky,20,21,PARSED,HardLiebermodeText|HardLiebermodeHelp,"			// Checkbox for Melee mode
+var localized string HardLiebermodeText, HardLiebermodeHelp;","			                          
+var localized string HardLiebermodeText, HardLiebermodeHelp;",localized
+2582,MenuSeekrit,Kizoky,21,23,PARSED,TextItem,"
+
+var ShellTextControl TextItem;","
+
+var ShellTextControl TextItem;",
+2582,MenuSeekrit,Kizoky,23,25,PARSED,ViolenceModes,"
+
+var localized array<string> ViolenceModes;","
+
+var localized array<string> ViolenceModes;",localized
+2582,MenuSeekrit,Kizoky,25,27,PARSED,bStartWith30Lives,"
+
+var bool bStartWith30Lives;","
+
+var bool bStartWith30Lives;",
+2583,ACTION_ShellMenu,STP,17,19,PARSED,Command,"
+
+var(Action) EShellCommand			Command;","
+
+var(Action) EShellCommand			Command;",
+2583,ACTION_ShellMenu,STP,19,20,PARSED,WhichMenu,"	// Command
+var(Action) class<ShellMenuCW>		WhichMenu;","	           
+var(Action) class<ShellMenuCW>		WhichMenu;",
+2583,ACTION_ShellMenu,Kizoky,17,19,PARSED,Command,"
+
+var(Action) EShellCommand			Command;","
+
+var(Action) EShellCommand			Command;",
+2583,ACTION_ShellMenu,Kizoky,19,20,PARSED,WhichMenu,"	// Command
+var(Action) class<ShellMenuCW>		WhichMenu;","	          
+var(Action) class<ShellMenuCW>		WhichMenu;",
+2585,WorkshopGameModsPage,Kizoky,1,3,PARSED,OnMouseList,"
+
+var UMenuMutatorListBox OnMouseList;","
+
+var UMenuMutatorListBox OnMouseList;",
+2586,DebugShellMapListCW_StartNew,Kizoky,5,7,PARSED,LaunchGameType,"
+
+var string LaunchGameType;","
+
+var string LaunchGameType;",
+2589,MenuAdminMessage,STP,11,17,PARSED,MessageControl,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var UWindowEditControl	MessageControl;","
+
+
+                                                                                
+                                   
+                                                                                
+var UWindowEditControl	MessageControl;",
+2589,MenuAdminMessage,STP,17,19,PARSED,SayChoice,"
+
+var ShellMenuChoice		SayChoice;","
+
+var ShellMenuChoice		SayChoice;",
+2589,MenuAdminMessage,STP,19,20,PARSED,SayText,"
+var localized string	SayText;","
+var localized string	SayText;",localized
+2589,MenuAdminMessage,Kizoky,11,17,PARSED,MessageControl,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var UWindowEditControl	MessageControl;","
+
+
+                                                                               
+                                  
+                                                                               
+var UWindowEditControl	MessageControl;",
+2589,MenuAdminMessage,Kizoky,17,19,PARSED,SayChoice,"
+
+var ShellMenuChoice		SayChoice;","
+
+var ShellMenuChoice		SayChoice;",
+2589,MenuAdminMessage,Kizoky,19,20,PARSED,SayText,"
+var localized string	SayText;","
+var localized string	SayText;",localized
+2590,ShellSliderControl,Kizoky,1,6,PARSED,bActive,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var bool	bActive;","
+
+                                                                               
+                                  
+                                                                               
+var bool	bActive;",
+2591,DLCList,Kizoky,1,3,PARSED,Cost,"
+
+var float Cost;","
+
+var float Cost;",
+2592,AW7MenuNightmare,Kizoky,9,16,PARSED,HateTitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string		HateTitleText;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var localized string		HateTitleText;",localized
+2592,AW7MenuNightmare,Kizoky,16,18,PARSED,Msg,"
+
+var localized string		Msg[7];","
+
+var localized string		Msg[7];",localized
+2592,AW7MenuNightmare,Kizoky,18,20,PARSED,StartChoice,"
+
+var ShellMenuChoice			StartChoice;","
+
+var ShellMenuChoice			StartChoice;",
+2592,AW7MenuNightmare,Kizoky,20,22,PARSED,bUpdate,"
+
+var bool bUpdate;","
+
+var bool bUpdate;",
+2593,MenuEula,STP,39,46,PARSED,AcceptChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice		AcceptChoice;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var ShellMenuChoice		AcceptChoice;",
+2593,MenuEula,STP,46,47,PARSED,ExitChoice,"
+var ShellMenuChoice		ExitChoice;","
+var ShellMenuChoice		ExitChoice;",
+2593,MenuEula,STP,47,49,PARSED,Msg,"
+
+var array<string> Msg;","
+
+var array<string> Msg;",
+2593,MenuEula,Kizoky,39,46,PARSED,AcceptChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice		AcceptChoice;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var ShellMenuChoice		AcceptChoice;",
+2593,MenuEula,Kizoky,46,47,PARSED,ExitChoice,"
+var ShellMenuChoice		ExitChoice;","
+var ShellMenuChoice		ExitChoice;",
+2593,MenuEula,Kizoky,47,49,PARSED,Msg,"
+
+var array<string> Msg;","
+
+var array<string> Msg;",
+2594,MenuAdminKickBan,STP,11,17,PARSED,KickTitle,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string KickTitle;","
+
+
+                                                                                
+                                   
+                                                                                
+var localized string KickTitle;",localized
+2594,MenuAdminKickBan,STP,17,19,PARSED,PlayerCombo,"
+
+var UWindowComboControl PlayerCombo;","
+
+var UWindowComboControl PlayerCombo;",
+2594,MenuAdminKickBan,STP,19,20,PARSED,PlayerText,"
+var localized string	PlayerText;","
+var localized string	PlayerText;",localized
+2594,MenuAdminKickBan,STP,20,21,PARSED,PlayerHelp,"
+var localized string	PlayerHelp;","
+var localized string	PlayerHelp;",localized
+2594,MenuAdminKickBan,STP,21,23,PARSED,KickChoice,"
+
+var ShellMenuChoice		KickChoice;","
+
+var ShellMenuChoice		KickChoice;",
+2594,MenuAdminKickBan,STP,23,24,PARSED,KickText,"
+var localized string	KickText;","
+var localized string	KickText;",localized
+2594,MenuAdminKickBan,STP,24,25,PARSED,KickHelp,"
+var localized string	KickHelp;","
+var localized string	KickHelp;",localized
+2594,MenuAdminKickBan,STP,25,27,PARSED,BanChoice,"
+
+var ShellMenuChoice		BanChoice;","
+
+var ShellMenuChoice		BanChoice;",
+2594,MenuAdminKickBan,STP,27,28,PARSED,BanText,"
+var localized string	BanText;","
+var localized string	BanText;",localized
+2594,MenuAdminKickBan,STP,28,29,PARSED,BanHelp,"
+var localized string	BanHelp;","
+var localized string	BanHelp;",localized
+2594,MenuAdminKickBan,Kizoky,11,17,PARSED,KickTitle,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string KickTitle;","
+
+
+                                                                               
+                                  
+                                                                               
+var localized string KickTitle;",localized
+2594,MenuAdminKickBan,Kizoky,17,19,PARSED,PlayerCombo,"
+
+var UWindowComboControl PlayerCombo;","
+
+var UWindowComboControl PlayerCombo;",
+2594,MenuAdminKickBan,Kizoky,19,20,PARSED,PlayerText,"
+var localized string	PlayerText;","
+var localized string	PlayerText;",localized
+2594,MenuAdminKickBan,Kizoky,20,21,PARSED,PlayerHelp,"
+var localized string	PlayerHelp;","
+var localized string	PlayerHelp;",localized
+2594,MenuAdminKickBan,Kizoky,21,23,PARSED,KickChoice,"
+
+var ShellMenuChoice		KickChoice;","
+
+var ShellMenuChoice		KickChoice;",
+2594,MenuAdminKickBan,Kizoky,23,24,PARSED,KickText,"
+var localized string	KickText;","
+var localized string	KickText;",localized
+2594,MenuAdminKickBan,Kizoky,24,25,PARSED,KickHelp,"
+var localized string	KickHelp;","
+var localized string	KickHelp;",localized
+2594,MenuAdminKickBan,Kizoky,25,27,PARSED,BanChoice,"
+
+var ShellMenuChoice		BanChoice;","
+
+var ShellMenuChoice		BanChoice;",
+2594,MenuAdminKickBan,Kizoky,27,28,PARSED,BanText,"
+var localized string	BanText;","
+var localized string	BanText;",localized
+2594,MenuAdminKickBan,Kizoky,28,29,PARSED,BanHelp,"
+var localized string	BanHelp;","
+var localized string	BanHelp;",localized
+2595,xPatchCW,Kizoky,1,7,PARSED,ClassicTabText,"
+
+// Window
+//var localized string MainTabText;
+//var localized string BloodTabText;
+//var localized string WeaponsTabText;
+var localized string ClassicTabText;","
+
+         
+                                   
+                                    
+                                      
+var localized string ClassicTabText;",localized
+2595,xPatchCW,Kizoky,7,8,PARSED,ClassicRGTabText,"
+var localized string ClassicRGTabText;","
+var localized string ClassicRGTabText;",localized
+2595,xPatchCW,Kizoky,8,12,PARSED,ResetText,"
+//var localized string SkinsTabText;
+//var localized string InfoTabText;
+
+var localized string ResetText;","
+                                    
+                                   
+
+var localized string ResetText;",localized
+2595,xPatchCW,Kizoky,12,13,PARSED,BackText,"
+var localized string BackText;","
+var localized string BackText;",localized
+2595,xPatchCW,Kizoky,13,15,PARSED,Pages,"
+
+var UWindowPageControl Pages;","
+
+var UWindowPageControl Pages;",
+2595,xPatchCW,Kizoky,15,16,PARSED,ResetButton,"
+var UWindowSmallButton ResetButton;","
+var UWindowSmallButton ResetButton;",
+2595,xPatchCW,Kizoky,16,17,PARSED,CloseButton,"
+var UWindowSmallButton CloseButton;","
+var UWindowSmallButton CloseButton;",
+2595,xPatchCW,Kizoky,17,19,PARSED,LastTab,"
+
+var config string LastTab;","
+
+var config string LastTab;",config
+2597,MenuPassword,STP,11,17,PARSED,URL,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var string URL;","
+
+                                                                                
+                                   
+                                                                                
+
+var string URL;",
+2597,MenuPassword,STP,17,18,PARSED,PWTitleText,"
+var localized string PWTitleText;","
+var localized string PWTitleText;",localized
+2597,MenuPassword,STP,18,20,PARSED,PW,"
+
+var UWindowEditControl PW;","
+
+var UWindowEditControl PW;",
+2597,MenuPassword,STP,20,21,PARSED,PWText,"
+var localized string PWText;","
+var localized string PWText;",localized
+2597,MenuPassword,STP,21,22,PARSED,PWHelp,"
+var localized string PWHelp;","
+var localized string PWHelp;",localized
+2597,MenuPassword,STP,22,24,PARSED,Join,"
+
+var ShellMenuChoice Join;","
+
+var ShellMenuChoice Join;",
+2597,MenuPassword,STP,24,26,PARSED,bDontCancel,"
+
+var bool bDontCancel;","
+
+var bool bDontCancel;",
+2597,MenuPassword,Kizoky,11,17,PARSED,URL,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var string URL;","
+
+                                                                               
+                                  
+                                                                               
+
+var string URL;",
+2597,MenuPassword,Kizoky,17,18,PARSED,PWTitleText,"
+var localized string PWTitleText;","
+var localized string PWTitleText;",localized
+2597,MenuPassword,Kizoky,18,20,PARSED,PW,"
+
+var UWindowEditControl PW;","
+
+var UWindowEditControl PW;",
+2597,MenuPassword,Kizoky,20,21,PARSED,PWText,"
+var localized string PWText;","
+var localized string PWText;",localized
+2597,MenuPassword,Kizoky,21,22,PARSED,PWHelp,"
+var localized string PWHelp;","
+var localized string PWHelp;",localized
+2597,MenuPassword,Kizoky,22,24,PARSED,Join,"
+
+var ShellMenuChoice Join;","
+
+var ShellMenuChoice Join;",
+2597,MenuPassword,Kizoky,24,26,PARSED,bDontCancel,"
+
+var bool bDontCancel;","
+
+var bool bDontCancel;",
+2598,P2DebugMenu_AWP,Kizoky,8,13,PARSED,TitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string TitleText;","
+
+                                                                               
+                                  
+                                                                               
+var localized string TitleText;",localized
+2598,P2DebugMenu_AWP,Kizoky,13,15,PARSED,ResetCopsChoice,"
+
+var ShellMenuChoice ResetCopsChoice;","
+
+var ShellMenuChoice ResetCopsChoice;",
+2598,P2DebugMenu_AWP,Kizoky,15,16,PARSED,ResetCopsText|ResetCopsHelp,"
+var localized string ResetCopsText, ResetCopsHelp;","
+var localized string ResetCopsText, ResetCopsHelp;",localized
+2598,P2DebugMenu_AWP,Kizoky,16,18,PARSED,WarpChoice,"
+
+var ShellMenuChoice WarpChoice;","
+
+var ShellMenuChoice WarpChoice;",
+2598,P2DebugMenu_AWP,Kizoky,18,19,PARSED,WarpText|WarpHelp,"
+var localized string WarpText, WarpHelp;","
+var localized string WarpText, WarpHelp;",localized
+2598,P2DebugMenu_AWP,Kizoky,19,21,PARSED,MondayChoice|TuesdayChoice|WednesdayChoice|ThursdayChoice|FridayChoice|ApocalypseChoice|ShowdownChoice|DisableDebugChoice,"
+
+var ShellMenuChoice MondayChoice, TuesdayChoice, WednesdayChoice, ThursdayChoice, FridayChoice, ApocalypseChoice, ShowdownChoice, DisableDebugChoice;","
+
+var ShellMenuChoice MondayChoice, TuesdayChoice, WednesdayChoice, ThursdayChoice, FridayChoice, ApocalypseChoice, ShowdownChoice, DisableDebugChoice;",
+2598,P2DebugMenu_AWP,Kizoky,21,22,PARSED,MondayText|TuesdayText|WednesdayText|ThursdayText|FridayText|ApocalypseText|ShowdownText|DisableDebugText,"
+var localized string MondayText, TuesdayText, WednesdayText, ThursdayText, FridayText, ApocalypseText, ShowdownText, DisableDebugText;","
+var localized string MondayText, TuesdayText, WednesdayText, ThursdayText, FridayText, ApocalypseText, ShowdownText, DisableDebugText;",localized
+2598,P2DebugMenu_AWP,Kizoky,22,23,PARSED,MondayHelp|TuesdayHelp|WednesdayHelp|ThursdayHelp|FridayHelp|ApocalypseHelp|ShowdownHelp|DisableDebugHelp,"
+var localized string MondayHelp, TuesdayHelp, WednesdayHelp, ThursdayHelp, FridayHelp, ApocalypseHelp, ShowdownHelp, DisableDebugHelp;","
+var localized string MondayHelp, TuesdayHelp, WednesdayHelp, ThursdayHelp, FridayHelp, ApocalypseHelp, ShowdownHelp, DisableDebugHelp;",localized
+2598,P2DebugMenu_AWP,Kizoky,23,24,PARSED,MondayChoice2|TuesdayChoice2|WednesdayChoice2|ThursdayChoice2|FridayChoice2|ApocalypseChoice2|ShowdownChoice2,"
+var ShellMenuChoice MondayChoice2, TuesdayChoice2, WednesdayChoice2, ThursdayChoice2, FridayChoice2, ApocalypseChoice2, ShowdownChoice2;","
+var ShellMenuChoice MondayChoice2, TuesdayChoice2, WednesdayChoice2, ThursdayChoice2, FridayChoice2, ApocalypseChoice2, ShowdownChoice2;",
+2598,P2DebugMenu_AWP,Kizoky,24,25,PARSED,MondayText2|TuesdayText2|WednesdayText2|ThursdayText2|FridayText2|ApocalypseText2|ShowdownText2,"
+var localized string MondayText2, TuesdayText2, WednesdayText2, ThursdayText2, FridayText2, ApocalypseText2, ShowdownText2;","
+var localized string MondayText2, TuesdayText2, WednesdayText2, ThursdayText2, FridayText2, ApocalypseText2, ShowdownText2;",localized
+2598,P2DebugMenu_AWP,Kizoky,25,26,PARSED,MondayHelp2|TuesdayHelp2|WednesdayHelp2|ThursdayHelp2|FridayHelp2|ApocalypseHelp2|ShowdownHelp2,"
+var localized string MondayHelp2, TuesdayHelp2, WednesdayHelp2, ThursdayHelp2, FridayHelp2, ApocalypseHelp2, ShowdownHelp2;","
+var localized string MondayHelp2, TuesdayHelp2, WednesdayHelp2, ThursdayHelp2, FridayHelp2, ApocalypseHelp2, ShowdownHelp2;",localized
+2598,P2DebugMenu_AWP,Kizoky,26,28,PARSED,CompleteTodaysErrandsChoice,"
+
+var ShellMenuChoice CompleteTodaysErrandsChoice;","
+
+var ShellMenuChoice CompleteTodaysErrandsChoice;",
+2598,P2DebugMenu_AWP,Kizoky,28,29,PARSED,CompleteTodaysErrandsText|CompleteTodaysErrandsHelp,"
+var localized string CompleteTodaysErrandsText, CompleteTodaysErrandsHelp;","
+var localized string CompleteTodaysErrandsText, CompleteTodaysErrandsHelp;",localized
+2598,P2DebugMenu_AWP,Kizoky,29,31,PARSED,RestartChoice,"
+
+var ShellMenuChoice RestartChoice;","
+
+var ShellMenuChoice RestartChoice;",
+2598,P2DebugMenu_AWP,Kizoky,31,32,PARSED,RestartText|RestartHelp,"
+var localized string RestartText, RestartHelp;","
+var localized string RestartText, RestartHelp;",localized
+2598,P2DebugMenu_AWP,Kizoky,32,34,PARSED,LoadoutChoice,"
+
+var ShellMenuChoice LoadoutChoice;","
+
+var ShellMenuChoice LoadoutChoice;",
+2598,P2DebugMenu_AWP,Kizoky,34,35,PARSED,LoadoutText|LoadoutHelp,"
+var localized string LoadoutText, LoadoutHelp;","
+var localized string LoadoutText, LoadoutHelp;",localized
+2598,P2DebugMenu_AWP,Kizoky,35,37,PARSED,CustomMapWidth,"
+
+var int					CustomMapWidth;","
+
+var int					CustomMapWidth;",
+2598,P2DebugMenu_AWP,Kizoky,37,38,PARSED,CustomMapHeight,"
+var int					CustomMapHeight;","
+var int					CustomMapHeight;",
+2599,ShellHSliderControl,STP,21,22,PARSED,strFormat,"	// Token that gets replaced.
+var string strFormat;","	                             
+var string strFormat;",
+2599,ShellHSliderControl,Kizoky,21,22,PARSED,strFormat,"	// Token that gets replaced.
+var string strFormat;","	                            
+var string strFormat;",
+2600,MenuUpgrade,STP,11,17,PARSED,UpgradeString|UpgradeQuestion,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var array<string> UpgradeString, UpgradeQuestion;","
+
+                                                                                
+                                   
+                                                                                
+
+var array<string> UpgradeString, UpgradeQuestion;",
+2600,MenuUpgrade,STP,17,18,PARSED,UpgradeURL,"
+var string UpgradeURL;","
+var string UpgradeURL;",
+2600,MenuUpgrade,STP,18,20,PARSED,UpgradeControl,"
+
+var ShellWrappedTextControl UpgradeControl;","
+
+var ShellWrappedTextControl UpgradeControl;",
+2600,MenuUpgrade,STP,20,21,PARSED,UpgradeQuestionControl,"
+var ShellWrappedTextControl UpgradeQuestionControl;","
+var ShellWrappedTextControl UpgradeQuestionControl;",
+2600,MenuUpgrade,STP,21,23,PARSED,UpgradeChoice,"
+
+var ShellMenuChoice UpgradeChoice;","
+
+var ShellMenuChoice UpgradeChoice;",
+2600,MenuUpgrade,STP,23,24,PARSED,CancelChoice,"
+var ShellMenuChoice CancelChoice;","
+var ShellMenuChoice CancelChoice;",
+2600,MenuUpgrade,Kizoky,11,17,PARSED,UpgradeString|UpgradeQuestion,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var array<string> UpgradeString, UpgradeQuestion;","
+
+                                                                               
+                                  
+                                                                               
+
+var array<string> UpgradeString, UpgradeQuestion;",
+2600,MenuUpgrade,Kizoky,17,18,PARSED,UpgradeURL,"
+var string UpgradeURL;","
+var string UpgradeURL;",
+2600,MenuUpgrade,Kizoky,18,20,PARSED,UpgradeControl,"
+
+var ShellWrappedTextControl UpgradeControl;","
+
+var ShellWrappedTextControl UpgradeControl;",
+2600,MenuUpgrade,Kizoky,20,21,PARSED,UpgradeQuestionControl,"
+var ShellWrappedTextControl UpgradeQuestionControl;","
+var ShellWrappedTextControl UpgradeQuestionControl;",
+2600,MenuUpgrade,Kizoky,21,23,PARSED,UpgradeChoice,"
+
+var ShellMenuChoice UpgradeChoice;","
+
+var ShellMenuChoice UpgradeChoice;",
+2600,MenuUpgrade,Kizoky,23,24,PARSED,CancelChoice,"
+var ShellMenuChoice CancelChoice;","
+var ShellMenuChoice CancelChoice;",
+2601,MenuDLCLaunch,Kizoky,7,9,PARSED,AppID,"
+
+var int AppID;","
+
+var int AppID;",
+2601,MenuDLCLaunch,Kizoky,9,11,PARSED,LaunchAndCreateShortcutChoice,"			// AppID of this DLC
+
+var ShellMenuChoice LaunchAndCreateShortcutChoice;","			                    
+
+var ShellMenuChoice LaunchAndCreateShortcutChoice;",
+2601,MenuDLCLaunch,Kizoky,11,12,PARSED,LaunchAndCreateShortcutText,"		// Launch DLC and create direct shortcut on desktop.
+var localized string LaunchAndCreateShortcutText;","		                                                    
+var localized string LaunchAndCreateShortcutText;",localized
+2601,MenuDLCLaunch,Kizoky,12,13,PARSED,LaunchAndCreateShortcutHelp,"
+var localized string LaunchAndCreateShortcutHelp;","
+var localized string LaunchAndCreateShortcutHelp;",localized
+2601,MenuDLCLaunch,Kizoky,13,15,PARSED,LaunchFailedTitle,"
+
+var localized string LaunchFailedTitle;","
+
+var localized string LaunchFailedTitle;",localized
+2601,MenuDLCLaunch,Kizoky,15,16,PARSED,LaunchFailedMessage,"
+var localized string LaunchFailedMessage;","
+var localized string LaunchFailedMessage;",localized
+2601,MenuDLCLaunch,Kizoky,16,18,PARSED,TitleText,"
+
+var localized string TitleText;","
+
+var localized string TitleText;",localized
+2601,MenuDLCLaunch,Kizoky,18,20,PARSED,LaunchOnlyChoice,"
+
+var ShellMenuChoice	LaunchOnlyChoice;","
+
+var ShellMenuChoice	LaunchOnlyChoice;",
+2603,P2DebugMenu_AW,Kizoky,8,13,PARSED,TitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string TitleText;","
+
+                                                                               
+                                  
+                                                                               
+var localized string TitleText;",localized
+2603,P2DebugMenu_AW,Kizoky,13,15,PARSED,ResetCopsChoice,"
+
+var ShellMenuChoice ResetCopsChoice;","
+
+var ShellMenuChoice ResetCopsChoice;",
+2603,P2DebugMenu_AW,Kizoky,15,16,PARSED,ResetCopsText|ResetCopsHelp,"
+var localized string ResetCopsText, ResetCopsHelp;","
+var localized string ResetCopsText, ResetCopsHelp;",localized
+2603,P2DebugMenu_AW,Kizoky,16,18,PARSED,WarpChoice,"
+
+var ShellMenuChoice WarpChoice;","
+
+var ShellMenuChoice WarpChoice;",
+2603,P2DebugMenu_AW,Kizoky,18,19,PARSED,WarpText|WarpHelp,"
+var localized string WarpText, WarpHelp;","
+var localized string WarpText, WarpHelp;",localized
+2603,P2DebugMenu_AW,Kizoky,19,21,PARSED,MondayChoice|TuesdayChoice|WednesdayChoice|ThursdayChoice|FridayChoice|ApocalypseChoice|ShowdownChoice|DisableDebugChoice,"
+
+var ShellMenuChoice MondayChoice, TuesdayChoice, WednesdayChoice, ThursdayChoice, FridayChoice, ApocalypseChoice, ShowdownChoice, DisableDebugChoice;","
+
+var ShellMenuChoice MondayChoice, TuesdayChoice, WednesdayChoice, ThursdayChoice, FridayChoice, ApocalypseChoice, ShowdownChoice, DisableDebugChoice;",
+2603,P2DebugMenu_AW,Kizoky,21,22,PARSED,MondayText|TuesdayText|WednesdayText|ThursdayText|FridayText|ApocalypseText|ShowdownText|DisableDebugText,"
+var localized string MondayText, TuesdayText, WednesdayText, ThursdayText, FridayText, ApocalypseText, ShowdownText, DisableDebugText;","
+var localized string MondayText, TuesdayText, WednesdayText, ThursdayText, FridayText, ApocalypseText, ShowdownText, DisableDebugText;",localized
+2603,P2DebugMenu_AW,Kizoky,22,23,PARSED,MondayHelp|TuesdayHelp|WednesdayHelp|ThursdayHelp|FridayHelp|ApocalypseHelp|ShowdownHelp|DisableDebugHelp,"
+var localized string MondayHelp, TuesdayHelp, WednesdayHelp, ThursdayHelp, FridayHelp, ApocalypseHelp, ShowdownHelp, DisableDebugHelp;","
+var localized string MondayHelp, TuesdayHelp, WednesdayHelp, ThursdayHelp, FridayHelp, ApocalypseHelp, ShowdownHelp, DisableDebugHelp;",localized
+2603,P2DebugMenu_AW,Kizoky,23,24,PARSED,MondayChoice2|TuesdayChoice2|WednesdayChoice2|ThursdayChoice2|FridayChoice2|ApocalypseChoice2|ShowdownChoice2,"
+var ShellMenuChoice MondayChoice2, TuesdayChoice2, WednesdayChoice2, ThursdayChoice2, FridayChoice2, ApocalypseChoice2, ShowdownChoice2;","
+var ShellMenuChoice MondayChoice2, TuesdayChoice2, WednesdayChoice2, ThursdayChoice2, FridayChoice2, ApocalypseChoice2, ShowdownChoice2;",
+2603,P2DebugMenu_AW,Kizoky,24,25,PARSED,MondayText2|TuesdayText2|WednesdayText2|ThursdayText2|FridayText2|ApocalypseText2|ShowdownText2,"
+var localized string MondayText2, TuesdayText2, WednesdayText2, ThursdayText2, FridayText2, ApocalypseText2, ShowdownText2;","
+var localized string MondayText2, TuesdayText2, WednesdayText2, ThursdayText2, FridayText2, ApocalypseText2, ShowdownText2;",localized
+2603,P2DebugMenu_AW,Kizoky,25,26,PARSED,MondayHelp2|TuesdayHelp2|WednesdayHelp2|ThursdayHelp2|FridayHelp2|ApocalypseHelp2|ShowdownHelp2,"
+var localized string MondayHelp2, TuesdayHelp2, WednesdayHelp2, ThursdayHelp2, FridayHelp2, ApocalypseHelp2, ShowdownHelp2;","
+var localized string MondayHelp2, TuesdayHelp2, WednesdayHelp2, ThursdayHelp2, FridayHelp2, ApocalypseHelp2, ShowdownHelp2;",localized
+2603,P2DebugMenu_AW,Kizoky,26,28,PARSED,CompleteTodaysErrandsChoice,"
+
+var ShellMenuChoice CompleteTodaysErrandsChoice;","
+
+var ShellMenuChoice CompleteTodaysErrandsChoice;",
+2603,P2DebugMenu_AW,Kizoky,28,29,PARSED,CompleteTodaysErrandsText|CompleteTodaysErrandsHelp,"
+var localized string CompleteTodaysErrandsText, CompleteTodaysErrandsHelp;","
+var localized string CompleteTodaysErrandsText, CompleteTodaysErrandsHelp;",localized
+2603,P2DebugMenu_AW,Kizoky,29,31,PARSED,RestartChoice,"
+
+var ShellMenuChoice RestartChoice;","
+
+var ShellMenuChoice RestartChoice;",
+2603,P2DebugMenu_AW,Kizoky,31,32,PARSED,RestartText|RestartHelp,"
+var localized string RestartText, RestartHelp;","
+var localized string RestartText, RestartHelp;",localized
+2603,P2DebugMenu_AW,Kizoky,32,34,PARSED,LoadoutChoice,"
+
+var ShellMenuChoice LoadoutChoice;","
+
+var ShellMenuChoice LoadoutChoice;",
+2603,P2DebugMenu_AW,Kizoky,34,35,PARSED,LoadoutText|LoadoutHelp,"
+var localized string LoadoutText, LoadoutHelp;","
+var localized string LoadoutText, LoadoutHelp;",localized
+2603,P2DebugMenu_AW,Kizoky,35,37,PARSED,CustomMapWidth,"
+
+var int					CustomMapWidth;","
+
+var int					CustomMapWidth;",
+2603,P2DebugMenu_AW,Kizoky,37,38,PARSED,CustomMapHeight,"
+var int					CustomMapHeight;","
+var int					CustomMapHeight;",
+2604,P2DebugMenu_P2,Kizoky,8,13,PARSED,TitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string TitleText;","
+
+                                                                               
+                                  
+                                                                               
+var localized string TitleText;",localized
+2604,P2DebugMenu_P2,Kizoky,13,15,PARSED,ResetCopsChoice,"
+
+var ShellMenuChoice ResetCopsChoice;","
+
+var ShellMenuChoice ResetCopsChoice;",
+2604,P2DebugMenu_P2,Kizoky,15,16,PARSED,ResetCopsText|ResetCopsHelp,"
+var localized string ResetCopsText, ResetCopsHelp;","
+var localized string ResetCopsText, ResetCopsHelp;",localized
+2604,P2DebugMenu_P2,Kizoky,16,18,PARSED,WarpChoice,"
+
+var ShellMenuChoice WarpChoice;","
+
+var ShellMenuChoice WarpChoice;",
+2604,P2DebugMenu_P2,Kizoky,18,19,PARSED,WarpText|WarpHelp,"
+var localized string WarpText, WarpHelp;","
+var localized string WarpText, WarpHelp;",localized
+2604,P2DebugMenu_P2,Kizoky,19,21,PARSED,MondayChoice|TuesdayChoice|WednesdayChoice|ThursdayChoice|FridayChoice|ApocalypseChoice|ShowdownChoice|DisableDebugChoice,"
+
+var ShellMenuChoice MondayChoice, TuesdayChoice, WednesdayChoice, ThursdayChoice, FridayChoice, ApocalypseChoice, ShowdownChoice, DisableDebugChoice;","
+
+var ShellMenuChoice MondayChoice, TuesdayChoice, WednesdayChoice, ThursdayChoice, FridayChoice, ApocalypseChoice, ShowdownChoice, DisableDebugChoice;",
+2604,P2DebugMenu_P2,Kizoky,21,22,PARSED,MondayText|TuesdayText|WednesdayText|ThursdayText|FridayText|ApocalypseText|ShowdownText|DisableDebugText,"
+var localized string MondayText, TuesdayText, WednesdayText, ThursdayText, FridayText, ApocalypseText, ShowdownText, DisableDebugText;","
+var localized string MondayText, TuesdayText, WednesdayText, ThursdayText, FridayText, ApocalypseText, ShowdownText, DisableDebugText;",localized
+2604,P2DebugMenu_P2,Kizoky,22,23,PARSED,MondayHelp|TuesdayHelp|WednesdayHelp|ThursdayHelp|FridayHelp|ApocalypseHelp|ShowdownHelp|DisableDebugHelp,"
+var localized string MondayHelp, TuesdayHelp, WednesdayHelp, ThursdayHelp, FridayHelp, ApocalypseHelp, ShowdownHelp, DisableDebugHelp;","
+var localized string MondayHelp, TuesdayHelp, WednesdayHelp, ThursdayHelp, FridayHelp, ApocalypseHelp, ShowdownHelp, DisableDebugHelp;",localized
+2604,P2DebugMenu_P2,Kizoky,23,24,PARSED,MondayChoice2|TuesdayChoice2|WednesdayChoice2|ThursdayChoice2|FridayChoice2|ApocalypseChoice2|ShowdownChoice2,"
+var ShellMenuChoice MondayChoice2, TuesdayChoice2, WednesdayChoice2, ThursdayChoice2, FridayChoice2, ApocalypseChoice2, ShowdownChoice2;","
+var ShellMenuChoice MondayChoice2, TuesdayChoice2, WednesdayChoice2, ThursdayChoice2, FridayChoice2, ApocalypseChoice2, ShowdownChoice2;",
+2604,P2DebugMenu_P2,Kizoky,24,25,PARSED,MondayText2|TuesdayText2|WednesdayText2|ThursdayText2|FridayText2|ApocalypseText2|ShowdownText2,"
+var localized string MondayText2, TuesdayText2, WednesdayText2, ThursdayText2, FridayText2, ApocalypseText2, ShowdownText2;","
+var localized string MondayText2, TuesdayText2, WednesdayText2, ThursdayText2, FridayText2, ApocalypseText2, ShowdownText2;",localized
+2604,P2DebugMenu_P2,Kizoky,25,26,PARSED,MondayHelp2|TuesdayHelp2|WednesdayHelp2|ThursdayHelp2|FridayHelp2|ApocalypseHelp2|ShowdownHelp2,"
+var localized string MondayHelp2, TuesdayHelp2, WednesdayHelp2, ThursdayHelp2, FridayHelp2, ApocalypseHelp2, ShowdownHelp2;","
+var localized string MondayHelp2, TuesdayHelp2, WednesdayHelp2, ThursdayHelp2, FridayHelp2, ApocalypseHelp2, ShowdownHelp2;",localized
+2604,P2DebugMenu_P2,Kizoky,26,28,PARSED,CompleteTodaysErrandsChoice,"
+
+var ShellMenuChoice CompleteTodaysErrandsChoice;","
+
+var ShellMenuChoice CompleteTodaysErrandsChoice;",
+2604,P2DebugMenu_P2,Kizoky,28,29,PARSED,CompleteTodaysErrandsText|CompleteTodaysErrandsHelp,"
+var localized string CompleteTodaysErrandsText, CompleteTodaysErrandsHelp;","
+var localized string CompleteTodaysErrandsText, CompleteTodaysErrandsHelp;",localized
+2604,P2DebugMenu_P2,Kizoky,29,31,PARSED,RestartChoice,"
+
+var ShellMenuChoice RestartChoice;","
+
+var ShellMenuChoice RestartChoice;",
+2604,P2DebugMenu_P2,Kizoky,31,32,PARSED,RestartText|RestartHelp,"
+var localized string RestartText, RestartHelp;","
+var localized string RestartText, RestartHelp;",localized
+2604,P2DebugMenu_P2,Kizoky,32,34,PARSED,LoadoutChoice,"
+
+var ShellMenuChoice LoadoutChoice;","
+
+var ShellMenuChoice LoadoutChoice;",
+2604,P2DebugMenu_P2,Kizoky,34,35,PARSED,LoadoutText|LoadoutHelp,"
+var localized string LoadoutText, LoadoutHelp;","
+var localized string LoadoutText, LoadoutHelp;",localized
+2604,P2DebugMenu_P2,Kizoky,35,37,PARSED,CustomMapWidth,"
+
+var int					CustomMapWidth;","
+
+var int					CustomMapWidth;",
+2604,P2DebugMenu_P2,Kizoky,37,38,PARSED,CustomMapHeight,"
+var int					CustomMapHeight;","
+var int					CustomMapHeight;",
+2605,WorkshopGameCW,Kizoky,1,4,PARSED,MapsTabText,"
+
+// Window
+var localized string MapsTabText;","
+
+         
+var localized string MapsTabText;",localized
+2605,WorkshopGameCW,Kizoky,4,5,PARSED,ModsTabText,"
+var localized string ModsTabText;","
+var localized string ModsTabText;",localized
+2605,WorkshopGameCW,Kizoky,5,7,PARSED,Pages,"
+
+var UWindowPageControl Pages;","
+
+var UWindowPageControl Pages;",
+2606,MenuMulti,STP,23,30,PARSED,JoinChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice		JoinChoice;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var ShellMenuChoice		JoinChoice;",
+2606,MenuMulti,STP,30,31,PARSED,JoinBrowserWindow,"
+var UBrowserMainWindow	JoinBrowserWindow;","
+var UBrowserMainWindow	JoinBrowserWindow;",
+2606,MenuMulti,STP,31,33,PARSED,HostChoice,"
+
+var ShellMenuChoice		HostChoice;","
+
+var ShellMenuChoice		HostChoice;",
+2606,MenuMulti,STP,33,34,PARSED,HostText,"
+var localized string	HostText;","
+var localized string	HostText;",localized
+2606,MenuMulti,STP,34,35,PARSED,HostHelp,"
+var localized string	HostHelp;","
+var localized string	HostHelp;",localized
+2606,MenuMulti,STP,35,37,PARSED,OpenChoice,"
+
+var ShellMenuChoice		OpenChoice;","
+
+var ShellMenuChoice		OpenChoice;",
+2606,MenuMulti,STP,37,39,PARSED,PlayerChoice,"
+
+var ShellMenuChoice		PlayerChoice;","
+
+var ShellMenuChoice		PlayerChoice;",
+2606,MenuMulti,STP,39,41,PARSED,MultiPlayerName,"
+
+var config string		MultiPlayerName;","
+
+var config string		MultiPlayerName;",config
+2606,MenuMulti,STP,41,42,PARSED,MultiPlayerClass,"
+var config string		MultiPlayerClass;","
+var config string		MultiPlayerClass;",config
+2606,MenuMulti,STP,42,44,PARSED,bUpdate,"
+
+var bool bUpdate;","
+
+var bool bUpdate;",
+2606,MenuMulti,Kizoky,23,30,PARSED,JoinChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice		JoinChoice;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var ShellMenuChoice		JoinChoice;",
+2606,MenuMulti,Kizoky,30,31,PARSED,JoinBrowserWindow,"
+var UBrowserMainWindow	JoinBrowserWindow;","
+var UBrowserMainWindow	JoinBrowserWindow;",
+2606,MenuMulti,Kizoky,31,33,PARSED,HostChoice,"
+
+var ShellMenuChoice		HostChoice;","
+
+var ShellMenuChoice		HostChoice;",
+2606,MenuMulti,Kizoky,33,34,PARSED,HostText,"
+var localized string	HostText;","
+var localized string	HostText;",localized
+2606,MenuMulti,Kizoky,34,35,PARSED,HostHelp,"
+var localized string	HostHelp;","
+var localized string	HostHelp;",localized
+2606,MenuMulti,Kizoky,35,37,PARSED,OpenChoice,"
+
+var ShellMenuChoice		OpenChoice;","
+
+var ShellMenuChoice		OpenChoice;",
+2606,MenuMulti,Kizoky,37,39,PARSED,PlayerChoice,"
+
+var ShellMenuChoice		PlayerChoice;","
+
+var ShellMenuChoice		PlayerChoice;",
+2606,MenuMulti,Kizoky,39,41,PARSED,MultiPlayerName,"
+
+var config string		MultiPlayerName;","
+
+var config string		MultiPlayerName;",config
+2606,MenuMulti,Kizoky,41,42,PARSED,MultiPlayerClass,"
+var config string		MultiPlayerClass;","
+var config string		MultiPlayerClass;",config
+2606,MenuMulti,Kizoky,42,44,PARSED,bUpdate,"
+
+var bool bUpdate;","
+
+var bool bUpdate;",
+2607,MenuImageBuy,STP,26,33,PARSED,strExitText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string strExitText;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var localized string strExitText;",localized
+2607,MenuImageBuy,STP,33,34,PARSED,strBuyText,"
+var localized string strBuyText;","
+var localized string strBuyText;",localized
+2607,MenuImageBuy,STP,34,35,PARSED,strBuyLink,"
+var localized string strBuyLink;","
+var localized string strBuyLink;",localized
+2607,MenuImageBuy,STP,35,37,PARSED,BuyChoice,"
+
+var ShellMenuChoice BuyChoice;","
+
+var ShellMenuChoice BuyChoice;",
+2607,MenuImageBuy,STP,37,38,PARSED,ExitChoice,"
+var ShellMenuChoice	ExitChoice;","
+var ShellMenuChoice	ExitChoice;",
+2607,MenuImageBuy,STP,38,40,PARSED,SongHandle,"
+
+var transient int	SongHandle;","
+
+var transient int	SongHandle;",transient
+2607,MenuImageBuy,Kizoky,8,15,PARSED,strExitText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string strExitText;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var localized string strExitText;",localized
+2607,MenuImageBuy,Kizoky,15,16,PARSED,strBuyText,"
+var localized string strBuyText;","
+var localized string strBuyText;",localized
+2607,MenuImageBuy,Kizoky,16,17,PARSED,strBuyLink,"
+var localized string strBuyLink;","
+var localized string strBuyLink;",localized
+2607,MenuImageBuy,Kizoky,17,19,PARSED,BuyChoice,"
+
+var ShellMenuChoice BuyChoice;","
+
+var ShellMenuChoice BuyChoice;",
+2607,MenuImageBuy,Kizoky,19,20,PARSED,ExitChoice,"
+var ShellMenuChoice	ExitChoice;","
+var ShellMenuChoice	ExitChoice;",
+2607,MenuImageBuy,Kizoky,20,22,PARSED,SongHandle,"
+
+var transient int	SongHandle;","
+
+var transient int	SongHandle;",transient
+2607,MenuImageBuy,Kizoky,22,24,PARSED,BuyImageName,"
+
+var name BuyImageName[3];","
+
+var name BuyImageName[3];",
+2607,MenuImageBuy,Kizoky,24,25,PARSED,BuyNum,"
+var int BuyNum;","
+var int BuyNum;",
+2608,MenuImageBusted,Kizoky,7,12,PARSED,RestartChoice,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var ShellMenuChoice		RestartChoice;","
+
+                                                                               
+                                  
+                                                                               
+var ShellMenuChoice		RestartChoice;",
+2608,MenuImageBusted,Kizoky,12,13,PARSED,QuitChoice,"
+var ShellMenuChoice 	QuitChoice;","
+var ShellMenuChoice 	QuitChoice;",
+2608,MenuImageBusted,Kizoky,13,15,PARSED,RestartText,"
+
+var localized string 	RestartText;","
+
+var localized string 	RestartText;",localized
+2608,MenuImageBusted,Kizoky,15,16,PARSED,QuitText,"
+var localized string 	QuitText;","
+var localized string 	QuitText;",localized
+2608,MenuImageBusted,Kizoky,16,18,PARSED,JailDoorClosingSound,"
+
+var() Sound				JailDoorClosingSound;","
+
+var() Sound				JailDoorClosingSound;",
+2608,MenuImageBusted,Kizoky,18,19,PARSED,JailDoorClosedSound,"
+var() Sound				JailDoorClosedSound;","
+var() Sound				JailDoorClosedSound;",
+2608,MenuImageBusted,Kizoky,19,21,PARSED,TimeBegin|TimeEnd,"
+
+var float TimeBegin, TimeEnd;","
+
+var float TimeBegin, TimeEnd;",
+2610,MenuAdminLogin,STP,11,17,PARSED,PasswordControl,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var UWindowEditControl	PasswordControl;","
+
+
+                                                                                
+                                   
+                                                                                
+var UWindowEditControl	PasswordControl;",
+2610,MenuAdminLogin,STP,17,18,PARSED,PasswordText,"
+var localized string	PasswordText;","
+var localized string	PasswordText;",localized
+2610,MenuAdminLogin,STP,18,20,PARSED,LoginChoice,"
+
+var ShellMenuChoice		LoginChoice;","
+
+var ShellMenuChoice		LoginChoice;",
+2610,MenuAdminLogin,STP,20,21,PARSED,LoginText,"
+var localized string	LoginText;","
+var localized string	LoginText;",localized
+2610,MenuAdminLogin,STP,21,23,PARSED,Timer,"
+
+var float				Timer;","
+
+var float				Timer;",
+2610,MenuAdminLogin,STP,23,24,PARSED,bWaiting,"
+var bool				bWaiting;","
+var bool				bWaiting;",
+2610,MenuAdminLogin,Kizoky,11,17,PARSED,PasswordControl,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var UWindowEditControl	PasswordControl;","
+
+
+                                                                               
+                                  
+                                                                               
+var UWindowEditControl	PasswordControl;",
+2610,MenuAdminLogin,Kizoky,17,18,PARSED,PasswordText,"
+var localized string	PasswordText;","
+var localized string	PasswordText;",localized
+2610,MenuAdminLogin,Kizoky,18,20,PARSED,LoginChoice,"
+
+var ShellMenuChoice		LoginChoice;","
+
+var ShellMenuChoice		LoginChoice;",
+2610,MenuAdminLogin,Kizoky,20,21,PARSED,LoginText,"
+var localized string	LoginText;","
+var localized string	LoginText;",localized
+2610,MenuAdminLogin,Kizoky,21,23,PARSED,Timer,"
+
+var float				Timer;","
+
+var float				Timer;",
+2610,MenuAdminLogin,Kizoky,23,24,PARSED,bWaiting,"
+var bool				bWaiting;","
+var bool				bWaiting;",
+2611,MenuDisconnectConfirmation,STP,16,18,PARSED,LeaveGameVerifyText,"
+
+var localized string		LeaveGameVerifyText;","
+
+var localized string		LeaveGameVerifyText;",localized
+2611,MenuDisconnectConfirmation,STP,18,19,PARSED,EndGameExplainText,"
+var localized string		EndGameExplainText;","
+var localized string		EndGameExplainText;",localized
+2611,MenuDisconnectConfirmation,STP,19,20,PARSED,YesChoice,"
+var ShellMenuChoice			YesChoice;","
+var ShellMenuChoice			YesChoice;",
+2611,MenuDisconnectConfirmation,Kizoky,16,18,PARSED,LeaveGameVerifyText,"
+
+var localized string		LeaveGameVerifyText;","
+
+var localized string		LeaveGameVerifyText;",localized
+2611,MenuDisconnectConfirmation,Kizoky,18,19,PARSED,EndGameExplainText,"
+var localized string		EndGameExplainText;","
+var localized string		EndGameExplainText;",localized
+2611,MenuDisconnectConfirmation,Kizoky,19,20,PARSED,YesChoice,"
+var ShellMenuChoice			YesChoice;","
+var ShellMenuChoice			YesChoice;",
+2612,ShellTrigger,STP,34,36,PARSED,Command,"
+
+var(Title) EShellCommands	Command;","
+
+var(Title) EShellCommands	Command;",
+2612,ShellTrigger,Kizoky,34,36,PARSED,Command,"
+
+var(Title) EShellCommands	Command;","
+
+var(Title) EShellCommands	Command;",
+2613,MenuQuitExitConfirmation,STP,16,18,PARSED,ConfirmText,"
+
+var localized string		ConfirmText;","
+
+var localized string		ConfirmText;",localized
+2613,MenuQuitExitConfirmation,STP,18,19,PARSED,ConfirmTitleText,"
+var string					ConfirmTitleText;","
+var string					ConfirmTitleText;",
+2613,MenuQuitExitConfirmation,STP,19,20,PARSED,ExitText,"
+var localized string		ExitText;","
+var localized string		ExitText;",localized
+2613,MenuQuitExitConfirmation,STP,20,21,PARSED,QuitText,"
+var localized string		QuitText;","
+var localized string		QuitText;",localized
+2613,MenuQuitExitConfirmation,STP,21,22,PARSED,YesChoice,"
+var ShellMenuChoice			YesChoice;","
+var ShellMenuChoice			YesChoice;",
+2613,MenuQuitExitConfirmation,Kizoky,16,18,PARSED,ConfirmText,"
+
+var localized string		ConfirmText;","
+
+var localized string		ConfirmText;",localized
+2613,MenuQuitExitConfirmation,Kizoky,18,19,PARSED,ConfirmTitleText,"
+var string					ConfirmTitleText;","
+var string					ConfirmTitleText;",
+2613,MenuQuitExitConfirmation,Kizoky,19,20,PARSED,ExitText,"
+var localized string		ExitText;","
+var localized string		ExitText;",localized
+2613,MenuQuitExitConfirmation,Kizoky,20,21,PARSED,QuitText,"
+var localized string		QuitText;","
+var localized string		QuitText;",localized
+2613,MenuQuitExitConfirmation,Kizoky,21,22,PARSED,YesChoice,"
+var ShellMenuChoice			YesChoice;","
+var ShellMenuChoice			YesChoice;",
+2614,MenuControlsEditAdvTeamSay,Kizoky,8,14,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                               
+                                  
+                                                                               
+
+var localized string ControlsTitleText;",localized
+2614,MenuControlsEditAdvTeamSay,Kizoky,14,16,PARSED,Msg,"
+
+var localized string	Msg[6];","
+
+var localized string	Msg[6];",localized
+2615,MenuControlsEditAdvSay,Kizoky,8,14,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                               
+                                  
+                                                                               
+
+var localized string ControlsTitleText;",localized
+2615,MenuControlsEditAdvSay,Kizoky,14,16,PARSED,Msg,"
+
+var localized string	Msg[6];","
+
+var localized string	Msg[6];",localized
+2616,MenuDemoArrested,STP,9,16,PARSED,TitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string    TitleText;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var localized string    TitleText;",localized
+2616,MenuDemoArrested,STP,16,18,PARSED,Msg,"
+
+var localized string	Msg[7];","
+
+var localized string	Msg[7];",localized
+2616,MenuDemoArrested,STP,18,20,PARSED,MainMenuText,"
+
+var localized string    MainMenuText;","
+
+var localized string    MainMenuText;",localized
+2616,MenuDemoArrested,Kizoky,9,16,PARSED,TitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string    TitleText;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var localized string    TitleText;",localized
+2616,MenuDemoArrested,Kizoky,16,18,PARSED,Msg,"
+
+var localized string	Msg[7];","
+
+var localized string	Msg[7];",localized
+2616,MenuDemoArrested,Kizoky,18,20,PARSED,MainMenuText,"
+
+var localized string    MainMenuText;","
+
+var localized string    MainMenuText;",localized
+2617,MenuPerformanceWizard,STP,45,52,PARSED,YesChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice		YesChoice;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var ShellMenuChoice		YesChoice;",
+2617,MenuPerformanceWizard,STP,52,54,PARSED,TitleText,"
+
+var localized string    TitleText;","
+
+var localized string    TitleText;",localized
+2617,MenuPerformanceWizard,STP,54,56,PARSED,Msg,"
+
+var localized string	Msg[14];","
+
+var localized string	Msg[14];",localized
+2617,MenuPerformanceWizard,STP,56,58,PARSED,OptionsUpdatedTitle,"
+
+var localized string    OptionsUpdatedTitle;","
+
+var localized string    OptionsUpdatedTitle;",localized
+2617,MenuPerformanceWizard,STP,58,59,PARSED,OptionsUpdatedText,"
+var localized string    OptionsUpdatedText;","
+var localized string    OptionsUpdatedText;",localized
+2617,MenuPerformanceWizard,STP,59,60,PARSED,OptionsUpdatedBox,"
+var UWindowMessageBox	OptionsUpdatedBox;","
+var UWindowMessageBox	OptionsUpdatedBox;",
+2617,MenuPerformanceWizard,Kizoky,45,52,PARSED,YesChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice		YesChoice;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var ShellMenuChoice		YesChoice;",
+2617,MenuPerformanceWizard,Kizoky,52,54,PARSED,TitleText,"
+
+var localized string    TitleText;","
+
+var localized string    TitleText;",localized
+2617,MenuPerformanceWizard,Kizoky,54,56,PARSED,Msg,"
+
+var localized string	Msg[14];","
+
+var localized string	Msg[14];",localized
+2617,MenuPerformanceWizard,Kizoky,56,58,PARSED,OptionsUpdatedTitle,"
+
+var localized string    OptionsUpdatedTitle;","
+
+var localized string    OptionsUpdatedTitle;",localized
+2617,MenuPerformanceWizard,Kizoky,58,59,PARSED,OptionsUpdatedText,"
+var localized string    OptionsUpdatedText;","
+var localized string    OptionsUpdatedText;",localized
+2617,MenuPerformanceWizard,Kizoky,59,60,PARSED,OptionsUpdatedBox,"
+var UWindowMessageBox	OptionsUpdatedBox;","
+var UWindowMessageBox	OptionsUpdatedBox;",
+2618,MenuDemoTimedOut,STP,8,15,PARSED,TitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string    TitleText;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var localized string    TitleText;",localized
+2618,MenuDemoTimedOut,STP,15,17,PARSED,Msg,"
+
+var localized string	Msg[2];","
+
+var localized string	Msg[2];",localized
+2618,MenuDemoTimedOut,STP,17,19,PARSED,MainMenuText,"
+
+var localized string    MainMenuText;","
+
+var localized string    MainMenuText;",localized
+2618,MenuDemoTimedOut,Kizoky,8,15,PARSED,TitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string    TitleText;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var localized string    TitleText;",localized
+2618,MenuDemoTimedOut,Kizoky,15,17,PARSED,Msg,"
+
+var localized string	Msg[2];","
+
+var localized string	Msg[2];",localized
+2618,MenuDemoTimedOut,Kizoky,17,19,PARSED,MainMenuText,"
+
+var localized string    MainMenuText;","
+
+var localized string    MainMenuText;",localized
+2619,MenuDifficultyPatch,STP,10,17,PARSED,DiffTitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string		DiffTitleText;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var localized string		DiffTitleText;",localized
+2619,MenuDifficultyPatch,STP,17,19,PARSED,Msg,"
+
+var localized string		Msg[8];","
+
+var localized string		Msg[8];",localized
+2619,MenuDifficultyPatch,STP,19,21,PARSED,StartChoice,"
+
+var ShellMenuChoice			StartChoice;","
+
+var ShellMenuChoice			StartChoice;",
+2619,MenuDifficultyPatch,STP,21,23,PARSED,bUpdate,"
+
+var bool bUpdate;","
+
+var bool bUpdate;",
+2619,MenuDifficultyPatch,Kizoky,10,17,PARSED,DiffTitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string		DiffTitleText;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var localized string		DiffTitleText;",localized
+2619,MenuDifficultyPatch,Kizoky,17,19,PARSED,Msg,"
+
+var localized string		Msg[8];","
+
+var localized string		Msg[8];",localized
+2619,MenuDifficultyPatch,Kizoky,19,21,PARSED,StartChoice,"
+
+var ShellMenuChoice			StartChoice;","
+
+var ShellMenuChoice			StartChoice;",
+2619,MenuDifficultyPatch,Kizoky,21,23,PARSED,bUpdate,"
+
+var bool bUpdate;","
+
+var bool bUpdate;",
+2620,MenuEnhanced,STP,9,16,PARSED,EnhancedTitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string		EnhancedTitleText;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var localized string		EnhancedTitleText;",localized
+2620,MenuEnhanced,STP,16,18,PARSED,Msg,"
+
+var localized string		Msg[5];","
+
+var localized string		Msg[5];",localized
+2620,MenuEnhanced,STP,18,20,PARSED,StartChoice,"
+
+var ShellMenuChoice			StartChoice;","
+
+var ShellMenuChoice			StartChoice;",
+2620,MenuEnhanced,STP,20,22,PARSED,bUpdate,"
+
+var bool bUpdate;","
+
+var bool bUpdate;",
+2620,MenuEnhanced,Kizoky,9,15,PARSED,EnhancedTitleText,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string		EnhancedTitleText;","
+
+
+                                                                               
+                                  
+                                                                               
+var localized string		EnhancedTitleText;",localized
+2620,MenuEnhanced,Kizoky,15,16,PARSED,Msg,"
+var localized string		Msg[5];","
+var localized string		Msg[5];",localized
+2620,MenuEnhanced,Kizoky,16,17,PARSED,StartChoice,"
+var ShellMenuChoice			StartChoice;","
+var ShellMenuChoice			StartChoice;",
+2620,MenuEnhanced,Kizoky,17,18,PARSED,bUpdate,"
+var bool bUpdate;","
+var bool bUpdate;",
+2620,MenuEnhanced,Kizoky,18,20,PARSED,MsgColor,"
+
+var Color MsgColor;","
+
+var Color MsgColor;",
+2620,MenuEnhanced,Kizoky,20,21,PARSED,PickStartMenu,"
+var class<ShellMenuCW> 		PickStartMenu;","
+var class<ShellMenuCW> 		PickStartMenu;",
+2621,MenuOptions,STP,22,29,PARSED,CreditsChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice		CreditsChoice;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var ShellMenuChoice		CreditsChoice;",
+2621,MenuOptions,STP,29,30,PARSED,CreditsText,"
+var localized string	CreditsText;","
+var localized string	CreditsText;",localized
+2621,MenuOptions,STP,30,31,PARSED,CreditsHelp,"
+var localized string	CreditsHelp;","
+var localized string	CreditsHelp;",localized
+2621,MenuOptions,STP,31,33,PARSED,CustomMapChoice,"
+
+var ShellMenuChoice		CustomMapChoice;","
+
+var ShellMenuChoice		CustomMapChoice;",
+2621,MenuOptions,STP,33,34,PARSED,CustomMapText,"
+var localized string	CustomMapText;","
+var localized string	CustomMapText;",localized
+2621,MenuOptions,STP,34,35,PARSED,CustomMapHelp,"
+var localized string	CustomMapHelp;","
+var localized string	CustomMapHelp;",localized
+2621,MenuOptions,STP,35,37,PARSED,CustomMapWidth,"
+
+var int					CustomMapWidth;","
+
+var int					CustomMapWidth;",
+2621,MenuOptions,STP,37,38,PARSED,CustomMapHeight,"
+var int					CustomMapHeight;","
+var int					CustomMapHeight;",
+2621,MenuOptions,Kizoky,22,28,PARSED,AchChoice,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice     AchChoice;","
+
+                                                                               
+                                  
+                                                                               
+
+var ShellMenuChoice     AchChoice;",
+2621,MenuOptions,Kizoky,28,29,PARSED,AchText,"
+var localized string	AchText;","
+var localized string	AchText;",localized
+2621,MenuOptions,Kizoky,29,30,PARSED,AchHelp,"
+var localized string	AchHelp;","
+var localized string	AchHelp;",localized
+2621,MenuOptions,Kizoky,30,32,PARSED,CreditsChoice,"
+
+var ShellMenuChoice		CreditsChoice;","
+
+var ShellMenuChoice		CreditsChoice;",
+2621,MenuOptions,Kizoky,32,33,PARSED,CreditsText,"
+var localized string	CreditsText;","
+var localized string	CreditsText;",localized
+2621,MenuOptions,Kizoky,33,34,PARSED,CreditsHelp,"
+var localized string	CreditsHelp;","
+var localized string	CreditsHelp;",localized
+2621,MenuOptions,Kizoky,34,36,PARSED,CustomMapChoice,"
+
+var ShellMenuChoice		CustomMapChoice;","
+
+var ShellMenuChoice		CustomMapChoice;",
+2621,MenuOptions,Kizoky,36,37,PARSED,CustomMapText,"
+var localized string	CustomMapText;","
+var localized string	CustomMapText;",localized
+2621,MenuOptions,Kizoky,37,38,PARSED,CustomMapHelp,"
+var localized string	CustomMapHelp;","
+var localized string	CustomMapHelp;",localized
+2621,MenuOptions,Kizoky,38,40,PARSED,LockedChoice,"
+
+var ShellMenuChoice		LockedChoice;","
+
+var ShellMenuChoice		LockedChoice;",
+2621,MenuOptions,Kizoky,40,41,PARSED,LockedText,"
+var localized string	LockedText;","
+var localized string	LockedText;",localized
+2621,MenuOptions,Kizoky,41,42,PARSED,LockedHelp,"
+var localized string	LockedHelp;","
+var localized string	LockedHelp;",localized
+2621,MenuOptions,Kizoky,42,44,PARSED,UnlockedChoice,"
+
+var ShellMenuChoice		UnlockedChoice;","
+
+var ShellMenuChoice		UnlockedChoice;",
+2621,MenuOptions,Kizoky,44,45,PARSED,UnlockedText,"
+var localized string	UnlockedText;","
+var localized string	UnlockedText;",localized
+2621,MenuOptions,Kizoky,45,46,PARSED,UnlockedHelp,"
+var localized string	UnlockedHelp;","
+var localized string	UnlockedHelp;",localized
+2621,MenuOptions,Kizoky,46,48,PARSED,PurgeChoice,"
+
+var ShellMenuChoice		PurgeChoice;","
+
+var ShellMenuChoice		PurgeChoice;",
+2621,MenuOptions,Kizoky,48,49,PARSED,PurgeText,"
+var localized string	PurgeText;","
+var localized string	PurgeText;",localized
+2621,MenuOptions,Kizoky,49,50,PARSED,PurgeHelp,"
+var localized string	PurgeHelp;","
+var localized string	PurgeHelp;",localized
+2621,MenuOptions,Kizoky,52,55,PARSED,CustomMapWidth,"
+//const UNLOCK_ACHIEVEMENT = 'PissInFace';
+
+var int					CustomMapWidth;","
+                                          
+
+var int					CustomMapWidth;",
+2621,MenuOptions,Kizoky,55,56,PARSED,CustomMapHeight,"
+var int					CustomMapHeight;","
+var int					CustomMapHeight;",
+2621,MenuOptions,Kizoky,56,58,PARSED,RollCreditsURL,"
+
+var string RollCreditsURL;","
+
+var string RollCreditsURL;",
+2621,MenuOptions,Kizoky,58,59,PARSED,BlackBackground,"
+var Texture BlackBackground;","
+var Texture BlackBackground;",
+2621,MenuOptions,Kizoky,59,62,PARSED,xPatchChoice,"
+
+// xPatch:
+var ShellMenuChoice		xPatchChoice;","
+
+          
+var ShellMenuChoice		xPatchChoice;",
+2621,MenuOptions,Kizoky,62,63,PARSED,xPatchText,"
+var localized string	xPatchText;","
+var localized string	xPatchText;",localized
+2621,MenuOptions,Kizoky,63,64,PARSED,xPatchHelp,"
+var localized string	xPatchHelp;","
+var localized string	xPatchHelp;",localized
+2621,MenuOptions,Kizoky,64,66,PARSED,ClassicChoice,"
+
+var ShellMenuChoice		ClassicChoice;","
+
+var ShellMenuChoice		ClassicChoice;",
+2621,MenuOptions,Kizoky,66,67,PARSED,ClassicText,"
+var localized string	ClassicText;","
+var localized string	ClassicText;",localized
+2621,MenuOptions,Kizoky,67,68,PARSED,ClassicHelp,"
+var localized string	ClassicHelp;","
+var localized string	ClassicHelp;",localized
+2621,MenuOptions,Kizoky,68,70,PARSED,MyTextColor,"
+
+var color MyTextColor;","
+
+var color MyTextColor;",
+2621,MenuOptions,Kizoky,70,71,PARSED,MyHighlightColor,"
+var color MyHighlightColor;","
+var color MyHighlightColor;",
+2622,MenuGame,STP,22,29,PARSED,ResumeChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice		ResumeChoice;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var ShellMenuChoice		ResumeChoice;",
+2622,MenuGame,STP,29,30,PARSED,ResumeText,"
+var localized string	ResumeText;","
+var localized string	ResumeText;",localized
+2622,MenuGame,STP,30,32,PARSED,CheatsChoice,"
+
+var ShellMenuChoice		CheatsChoice;","
+
+var ShellMenuChoice		CheatsChoice;",
+2622,MenuGame,STP,32,33,PARSED,CheatsText,"
+var localized string	CheatsText;","
+var localized string	CheatsText;",localized
+2622,MenuGame,STP,33,34,PARSED,CheatsHelp,"
+var localized string	CheatsHelp;","
+var localized string	CheatsHelp;",localized
+2622,MenuGame,STP,34,36,PARSED,LoadChoice,"
+
+var ShellMenuChoice		LoadChoice;","
+
+var ShellMenuChoice		LoadChoice;",
+2622,MenuGame,STP,36,38,PARSED,SaveChoice,"
+
+var ShellMenuChoice		SaveChoice;","
+
+var ShellMenuChoice		SaveChoice;",
+2622,MenuGame,STP,38,39,PARSED,SaveText,"
+var localized string	SaveText;","
+var localized string	SaveText;",localized
+2622,MenuGame,STP,39,41,PARSED,QuitChoice,"
+
+var ShellMenuChoice		QuitChoice;","
+
+var ShellMenuChoice		QuitChoice;",
+2622,MenuGame,STP,41,42,PARSED,QuitText,"
+var localized string	QuitText;","
+var localized string	QuitText;",localized
+2622,MenuGame,STP,42,44,PARSED,DisabledForCinematicHelpText,"
+
+var localized string	DisabledForCinematicHelpText;","
+
+var localized string	DisabledForCinematicHelpText;",localized
+2622,MenuGame,STP,44,45,PARSED,DisabledNowText,"
+var localized string	DisabledNowText;","
+var localized string	DisabledNowText;",localized
+2622,MenuGame,Kizoky,24,31,PARSED,ResumeChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice		ResumeChoice;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var ShellMenuChoice		ResumeChoice;",
+2622,MenuGame,Kizoky,31,32,PARSED,ResumeText,"
+var localized string	ResumeText;","
+var localized string	ResumeText;",localized
+2622,MenuGame,Kizoky,32,34,PARSED,CheatsChoice,"
+
+var ShellMenuChoice		CheatsChoice;","
+
+var ShellMenuChoice		CheatsChoice;",
+2622,MenuGame,Kizoky,34,35,PARSED,CheatsText,"
+var localized string	CheatsText;","
+var localized string	CheatsText;",localized
+2622,MenuGame,Kizoky,35,36,PARSED,CheatsHelp,"
+var localized string	CheatsHelp;","
+var localized string	CheatsHelp;",localized
+2622,MenuGame,Kizoky,36,38,PARSED,AchChoice,"
+
+var ShellMenuChoice		AchChoice;","
+
+var ShellMenuChoice		AchChoice;",
+2622,MenuGame,Kizoky,38,39,PARSED,AchText,"
+var localized string	AchText;","
+var localized string	AchText;",localized
+2622,MenuGame,Kizoky,39,40,PARSED,AchHelpText,"
+var localized string	AchHelpText;","
+var localized string	AchHelpText;",localized
+2622,MenuGame,Kizoky,40,42,PARSED,LoadChoice,"
+
+var ShellMenuChoice		LoadChoice;","
+
+var ShellMenuChoice		LoadChoice;",
+2622,MenuGame,Kizoky,42,44,PARSED,SaveChoice,"
+
+var ShellMenuChoice		SaveChoice;","
+
+var ShellMenuChoice		SaveChoice;",
+2622,MenuGame,Kizoky,44,45,PARSED,SaveText,"
+var localized string	SaveText;","
+var localized string	SaveText;",localized
+2622,MenuGame,Kizoky,45,47,PARSED,QuitChoice,"
+
+var ShellMenuChoice		QuitChoice;","
+
+var ShellMenuChoice		QuitChoice;",
+2622,MenuGame,Kizoky,47,48,PARSED,QuitText,"
+var localized string	QuitText;","
+var localized string	QuitText;",localized
+2622,MenuGame,Kizoky,48,50,PARSED,DesktopQuitChoice,"
+
+var ShellMenuChoice		DesktopQuitChoice;","
+
+var ShellMenuChoice		DesktopQuitChoice;",
+2622,MenuGame,Kizoky,50,51,PARSED,DesktopQuitText,"
+var localized string	DesktopQuitText;","
+var localized string	DesktopQuitText;",localized
+2622,MenuGame,Kizoky,51,53,PARSED,DisabledForCinematicHelpText,"
+
+var localized string	DisabledForCinematicHelpText;","
+
+var localized string	DisabledForCinematicHelpText;",localized
+2622,MenuGame,Kizoky,53,54,PARSED,DisabledNowText,"
+var localized string	DisabledNowText;","
+var localized string	DisabledNowText;",localized
+2622,MenuGame,Kizoky,56,57,PARSED,CheatWarningTitle|CheatWarningText,"
+var localized string CheatWarningTitle, CheatWarningText;","
+var localized string CheatWarningTitle, CheatWarningText;",localized
+2622,MenuGame,Kizoky,57,59,PARSED,DebugChoice,"
+
+var ShellMenuChoice		DebugChoice;","
+
+var ShellMenuChoice		DebugChoice;",
+2622,MenuGame,Kizoky,59,60,PARSED,DebugText,"
+var localized string	DebugText;","
+var localized string	DebugText;",localized
+2622,MenuGame,Kizoky,60,61,PARSED,DebugHelp,"
+var localized string	DebugHelp;","
+var localized string	DebugHelp;",localized
+2622,MenuGame,Kizoky,61,64,PARSED,WorkshopChoice,"
+
+// xPatch: In-Game Workshop Menu
+var ShellMenuChoice		WorkshopChoice;","
+
+                                
+var ShellMenuChoice		WorkshopChoice;",
+2622,MenuGame,Kizoky,64,65,PARSED,WorkshopText|WorkshopHelpText,"
+var localized string	WorkshopText, WorkshopHelpText;","
+var localized string	WorkshopText, WorkshopHelpText;",localized
+2622,MenuGame,Kizoky,65,66,PARSED,WaitforWorkshopTitle|WaitforWorkshopText,"
+var localized string 	WaitforWorkshopTitle, WaitforWorkshopText;","
+var localized string 	WaitforWorkshopTitle, WaitforWorkshopText;",localized
+2623,xPatchMenuWelcome,Kizoky,4,9,PARSED,TitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string		TitleText;","
+
+                                                                               
+                                  
+                                                                               
+var localized string		TitleText;",localized
+2623,xPatchMenuWelcome,Kizoky,9,10,PARSED,Msg,"
+var localized string		Msg[4];","
+var localized string		Msg[4];",localized
+2623,xPatchMenuWelcome,Kizoky,10,11,PARSED,OkayChoice,"
+var ShellMenuChoice			OkayChoice;","
+var ShellMenuChoice			OkayChoice;",
+2623,xPatchMenuWelcome,Kizoky,11,12,PARSED,MsgColor,"
+var Color MsgColor;","
+var Color MsgColor;",
+2623,xPatchMenuWelcome,Kizoky,12,13,PARSED,MsgHeight,"
+var int MsgHeight;","
+var int MsgHeight;",
+2626,MenuImageH2P,Kizoky,8,15,PARSED,StartChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice		StartChoice;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var ShellMenuChoice		StartChoice;",
+2627,MenuControlsEditMulti,Kizoky,13,19,PARSED,ControlsTitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string ControlsTitleText;","
+
+                                                                               
+                                  
+                                                                               
+
+var localized string ControlsTitleText;",localized
+2627,MenuControlsEditMulti,Kizoky,19,21,PARSED,AdvSayChoice,"
+
+var ShellMenuChoice		AdvSayChoice;","
+
+var ShellMenuChoice		AdvSayChoice;",
+2627,MenuControlsEditMulti,Kizoky,21,22,PARSED,AdvSayText,"
+var localized string	AdvSayText;","
+var localized string	AdvSayText;",localized
+2627,MenuControlsEditMulti,Kizoky,22,23,PARSED,AdvSayHelp,"
+var localized string	AdvSayHelp;","
+var localized string	AdvSayHelp;",localized
+2627,MenuControlsEditMulti,Kizoky,23,25,PARSED,AdvTeamSayChoice,"
+
+var ShellMenuChoice		AdvTeamSayChoice;","
+
+var ShellMenuChoice		AdvTeamSayChoice;",
+2627,MenuControlsEditMulti,Kizoky,25,26,PARSED,AdvTeamSayText,"
+var localized string	AdvTeamSayText;","
+var localized string	AdvTeamSayText;",localized
+2627,MenuControlsEditMulti,Kizoky,26,27,PARSED,AdvTeamSayHelp,"
+var localized string	AdvTeamSayHelp;","
+var localized string	AdvTeamSayHelp;",localized
+2627,MenuControlsEditMulti,Kizoky,27,30,PARSED,EmptyChoice,"
+
+// Only here to bump the line down a notch.
+var ShellMenuChoice		EmptyChoice;","
+
+                                           
+var ShellMenuChoice		EmptyChoice;",
+2627,MenuControlsEditMulti,Kizoky,30,31,PARSED,EmptyText,"
+var localized string	EmptyText;","
+var localized string	EmptyText;",localized
+2627,MenuControlsEditMulti,Kizoky,31,32,PARSED,EmptyHelp,"
+var localized string	EmptyHelp;","
+var localized string	EmptyHelp;",localized
+2628,P2DebugMenu_Main,Kizoky,8,13,PARSED,TitleText,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var localized string TitleText;","
+
+                                                                               
+                                  
+                                                                               
+var localized string TitleText;",localized
+2628,P2DebugMenu_Main,Kizoky,13,15,PARSED,StartGameAW7,"
+
+var ShellMenuChoice StartGameAW7;","
+
+var ShellMenuChoice StartGameAW7;",
+2628,P2DebugMenu_Main,Kizoky,15,16,PARSED,StartGameWeekend,"
+var ShellMenuChoice StartGameWeekend;","
+var ShellMenuChoice StartGameWeekend;",
+2628,P2DebugMenu_Main,Kizoky,16,17,PARSED,StartGameMF,"
+var ShellMenuChoice StartGameMF;","
+var ShellMenuChoice StartGameMF;",
+2628,P2DebugMenu_Main,Kizoky,17,19,PARSED,StartAW7Text,"
+
+var localized string StartAW7Text;","
+
+var localized string StartAW7Text;",localized
+2628,P2DebugMenu_Main,Kizoky,19,20,PARSED,StartMFText,"
+var localized string StartMFText;","
+var localized string StartMFText;",localized
+2628,P2DebugMenu_Main,Kizoky,20,21,PARSED,StartWeekendText,"
+var localized string StartWeekendText;","
+var localized string StartWeekendText;",localized
+2628,P2DebugMenu_Main,Kizoky,21,22,PARSED,StartAW7Help,"
+var localized string StartAW7Help;","
+var localized string StartAW7Help;",localized
+2628,P2DebugMenu_Main,Kizoky,22,23,PARSED,StartMFHelp,"
+var localized string StartMFHelp;","
+var localized string StartMFHelp;",localized
+2628,P2DebugMenu_Main,Kizoky,23,24,PARSED,StartWeekendHelp,"
+var localized string StartWeekendHelp;","
+var localized string StartWeekendHelp;",localized
+2628,P2DebugMenu_Main,Kizoky,24,27,PARSED,CustomMapWidth,"
+
+
+var int					CustomMapWidth;","
+
+
+var int					CustomMapWidth;",
+2628,P2DebugMenu_Main,Kizoky,27,28,PARSED,CustomMapHeight,"
+var int					CustomMapHeight;","
+var int					CustomMapHeight;",
+2629,MenuGameMulti,STP,14,21,PARSED,ResumeChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice		ResumeChoice;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var ShellMenuChoice		ResumeChoice;",
+2629,MenuGameMulti,STP,21,22,PARSED,ResumeText,"
+var localized string	ResumeText;","
+var localized string	ResumeText;",localized
+2629,MenuGameMulti,STP,22,23,PARSED,ResumeHelp,"
+var localized string	ResumeHelp;","
+var localized string	ResumeHelp;",localized
+2629,MenuGameMulti,STP,23,25,PARSED,JoinChoice,"
+
+var ShellMenuChoice		JoinChoice;","
+
+var ShellMenuChoice		JoinChoice;",
+2629,MenuGameMulti,STP,25,26,PARSED,JoinBrowserWindow,"
+var UBrowserMainWindow	JoinBrowserWindow;","
+var UBrowserMainWindow	JoinBrowserWindow;",
+2629,MenuGameMulti,STP,26,27,PARSED,JoinAnotherText,"
+var localized string	JoinAnotherText;","
+var localized string	JoinAnotherText;",localized
+2629,MenuGameMulti,STP,27,29,PARSED,PlayerChoice,"
+
+var ShellMenuChoice		PlayerChoice;","
+
+var ShellMenuChoice		PlayerChoice;",
+2629,MenuGameMulti,STP,29,31,PARSED,AdminChoice,"
+
+var ShellMenuChoice		AdminChoice;","
+
+var ShellMenuChoice		AdminChoice;",
+2629,MenuGameMulti,STP,31,32,PARSED,AdminLoginChoice,"
+var ShellMenuChoice		AdminLoginChoice;","
+var ShellMenuChoice		AdminLoginChoice;",
+2629,MenuGameMulti,STP,32,34,PARSED,QuitChoice,"
+
+var ShellMenuChoice		QuitChoice;","
+
+var ShellMenuChoice		QuitChoice;",
+2629,MenuGameMulti,STP,34,35,PARSED,LeaveGameHlep,"
+var localized string	LeaveGameHlep;","
+var localized string	LeaveGameHlep;",localized
+2629,MenuGameMulti,Kizoky,14,21,PARSED,ResumeChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var ShellMenuChoice		ResumeChoice;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var ShellMenuChoice		ResumeChoice;",
+2629,MenuGameMulti,Kizoky,21,22,PARSED,ResumeText,"
+var localized string	ResumeText;","
+var localized string	ResumeText;",localized
+2629,MenuGameMulti,Kizoky,22,23,PARSED,ResumeHelp,"
+var localized string	ResumeHelp;","
+var localized string	ResumeHelp;",localized
+2629,MenuGameMulti,Kizoky,23,25,PARSED,JoinChoice,"
+
+var ShellMenuChoice		JoinChoice;","
+
+var ShellMenuChoice		JoinChoice;",
+2629,MenuGameMulti,Kizoky,25,26,PARSED,JoinBrowserWindow,"
+var UBrowserMainWindow	JoinBrowserWindow;","
+var UBrowserMainWindow	JoinBrowserWindow;",
+2629,MenuGameMulti,Kizoky,26,27,PARSED,JoinAnotherText,"
+var localized string	JoinAnotherText;","
+var localized string	JoinAnotherText;",localized
+2629,MenuGameMulti,Kizoky,27,29,PARSED,PlayerChoice,"
+
+var ShellMenuChoice		PlayerChoice;","
+
+var ShellMenuChoice		PlayerChoice;",
+2629,MenuGameMulti,Kizoky,29,31,PARSED,AdminChoice,"
+
+var ShellMenuChoice		AdminChoice;","
+
+var ShellMenuChoice		AdminChoice;",
+2629,MenuGameMulti,Kizoky,31,32,PARSED,AdminLoginChoice,"
+var ShellMenuChoice		AdminLoginChoice;","
+var ShellMenuChoice		AdminLoginChoice;",
+2629,MenuGameMulti,Kizoky,32,34,PARSED,QuitChoice,"
+
+var ShellMenuChoice		QuitChoice;","
+
+var ShellMenuChoice		QuitChoice;",
+2629,MenuGameMulti,Kizoky,34,35,PARSED,LeaveGameHlep,"
+var localized string	LeaveGameHlep;","
+var localized string	LeaveGameHlep;",localized
+2631,MenuGameMode,Kizoky,8,13,PARSED,AWPChoice|P2Choice|AWChoice|CustomDifficultyChoice|OldStartChoice,"
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var ShellMenuChoice		AWPChoice, P2Choice, AWChoice, CustomDifficultyChoice, OldStartChoice;","
+
+                                                                               
+                                  
+                                                                               
+var ShellMenuChoice		AWPChoice, P2Choice, AWChoice, CustomDifficultyChoice, OldStartChoice;",
+2631,MenuGameMode,Kizoky,13,14,PARSED,OldStartText|CustomDifficultyText,"
+var localized string	OldStartText, CustomDifficultyText;","
+var localized string	OldStartText, CustomDifficultyText;",localized
+2631,MenuGameMode,Kizoky,14,16,PARSED,StartMenuClass,"
+
+var class<ShellMenuCW> StartMenuClass;","
+
+var class<ShellMenuCW> StartMenuClass;",
+2632,MenuSave,STP,16,23,PARSED,SavedGameTitle,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string	SavedGameTitle;","
+
+
+                                                                                
+                                   
+                                                                                
+
+var localized string	SavedGameTitle;",localized
+2632,MenuSave,STP,23,24,PARSED,SavedGameText,"
+var localized string	SavedGameText;","
+var localized string	SavedGameText;",localized
+2632,MenuSave,STP,24,26,PARSED,ReplaceGameTitle,"
+
+var localized string	ReplaceGameTitle;","
+
+var localized string	ReplaceGameTitle;",localized
+2632,MenuSave,STP,26,27,PARSED,ReplaceGameText,"
+var localized string	ReplaceGameText;","
+var localized string	ReplaceGameText;",localized
+2632,MenuSave,STP,27,29,PARSED,iCurSlot,"
+
+var int					iCurSlot;","
+
+var int					iCurSlot;",
+2632,MenuSave,Kizoky,16,23,PARSED,SavedGameTitle,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+
+var localized string	SavedGameTitle;","
+
+
+                                                                               
+                                  
+                                                                               
+
+var localized string	SavedGameTitle;",localized
+2632,MenuSave,Kizoky,23,24,PARSED,SavedGameText,"
+var localized string	SavedGameText;","
+var localized string	SavedGameText;",localized
+2632,MenuSave,Kizoky,24,26,PARSED,ReplaceGameTitle,"
+
+var localized string	ReplaceGameTitle;","
+
+var localized string	ReplaceGameTitle;",localized
+2632,MenuSave,Kizoky,26,27,PARSED,ReplaceGameText,"
+var localized string	ReplaceGameText;","
+var localized string	ReplaceGameText;",localized
+2632,MenuSave,Kizoky,27,29,PARSED,SavedGameFailTitle,"
+
+var localized string    SavedGameFailTitle;","
+
+var localized string    SavedGameFailTitle;",localized
+2632,MenuSave,Kizoky,29,30,PARSED,SavedGameFailText,"
+var localized string    SavedGameFailText;","
+var localized string    SavedGameFailText;",localized
+2632,MenuSave,Kizoky,30,32,PARSED,iCurSlot,"
+
+var int					iCurSlot;","
+
+var int					iCurSlot;",
+2632,MenuSave,Kizoky,32,34,PARSED,SaveConfirmationBox,"
+
+var UWindowMessageBox	SaveConfirmationBox;","
+
+var UWindowMessageBox	SaveConfirmationBox;",
+2632,MenuSave,Kizoky,34,35,PARSED,SaveCompleteBox,"
+var UWindowMessageBox	SaveCompleteBox;","
+var UWindowMessageBox	SaveCompleteBox;",
+2634,MenuAdmin,STP,11,17,PARSED,RestartChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var ShellMenuChoice		RestartChoice;","
+
+
+                                                                                
+                                   
+                                                                                
+var ShellMenuChoice		RestartChoice;",
+2634,MenuAdmin,STP,17,18,PARSED,RestartText,"
+var localized string	RestartText;","
+var localized string	RestartText;",localized
+2634,MenuAdmin,STP,18,19,PARSED,RestartHelp,"
+var localized string	RestartHelp;","
+var localized string	RestartHelp;",localized
+2634,MenuAdmin,STP,19,21,PARSED,GameMapChoice,"
+
+var ShellMenuChoice		GameMapChoice;","
+
+var ShellMenuChoice		GameMapChoice;",
+2634,MenuAdmin,STP,21,22,PARSED,GameMapText,"
+var localized string	GameMapText;","
+var localized string	GameMapText;",localized
+2634,MenuAdmin,STP,22,23,PARSED,GameMapHelp,"
+var localized string	GameMapHelp;","
+var localized string	GameMapHelp;",localized
+2634,MenuAdmin,STP,23,25,PARSED,NextChoice,"
+
+var ShellMenuChoice		NextChoice;","
+
+var ShellMenuChoice		NextChoice;",
+2634,MenuAdmin,STP,25,26,PARSED,NextText,"
+var localized string	NextText;","
+var localized string	NextText;",localized
+2634,MenuAdmin,STP,26,27,PARSED,NextHelp,"
+var localized string	NextHelp;","
+var localized string	NextHelp;",localized
+2634,MenuAdmin,STP,27,29,PARSED,KickChoice,"
+
+var ShellMenuChoice		KickChoice;","
+
+var ShellMenuChoice		KickChoice;",
+2634,MenuAdmin,STP,29,30,PARSED,KickText,"
+var localized string	KickText;","
+var localized string	KickText;",localized
+2634,MenuAdmin,STP,30,31,PARSED,KickHelp,"
+var localized string	KickHelp;","
+var localized string	KickHelp;",localized
+2634,MenuAdmin,STP,31,33,PARSED,MessageChoice,"
+
+var ShellMenuChoice		MessageChoice;","
+
+var ShellMenuChoice		MessageChoice;",
+2634,MenuAdmin,STP,33,34,PARSED,MessageHelp,"
+var localized string	MessageHelp;","
+var localized string	MessageHelp;",localized
+2634,MenuAdmin,Kizoky,11,17,PARSED,RestartChoice,"
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Vars, structs, consts, enums...
+///////////////////////////////////////////////////////////////////////////////
+var ShellMenuChoice		RestartChoice;","
+
+
+                                                                               
+                                  
+                                                                               
+var ShellMenuChoice		RestartChoice;",
+2634,MenuAdmin,Kizoky,17,18,PARSED,RestartText,"
+var localized string	RestartText;","
+var localized string	RestartText;",localized
+2634,MenuAdmin,Kizoky,18,19,PARSED,RestartHelp,"
+var localized string	RestartHelp;","
+var localized string	RestartHelp;",localized
+2634,MenuAdmin,Kizoky,19,21,PARSED,GameMapChoice,"
+
+var ShellMenuChoice		GameMapChoice;","
+
+var ShellMenuChoice		GameMapChoice;",
+2634,MenuAdmin,Kizoky,21,22,PARSED,GameMapText,"
+var localized string	GameMapText;","
+var localized string	GameMapText;",localized
+2634,MenuAdmin,Kizoky,22,23,PARSED,GameMapHelp,"
+var localized string	GameMapHelp;","
+var localized string	GameMapHelp;",localized
+2634,MenuAdmin,Kizoky,23,25,PARSED,NextChoice,"
+
+var ShellMenuChoice		NextChoice;","
+
+var ShellMenuChoice		NextChoice;",
+2634,MenuAdmin,Kizoky,25,26,PARSED,NextText,"
+var localized string	NextText;","
+var localized string	NextText;",localized
+2634,MenuAdmin,Kizoky,26,27,PARSED,NextHelp,"
+var localized string	NextHelp;","
+var localized string	NextHelp;",localized
+2634,MenuAdmin,Kizoky,27,29,PARSED,KickChoice,"
+
+var ShellMenuChoice		KickChoice;","
+
+var ShellMenuChoice		KickChoice;",
+2634,MenuAdmin,Kizoky,29,30,PARSED,KickText,"
+var localized string	KickText;","
+var localized string	KickText;",localized
+2634,MenuAdmin,Kizoky,30,31,PARSED,KickHelp,"
+var localized string	KickHelp;","
+var localized string	KickHelp;",localized
+2634,MenuAdmin,Kizoky,31,33,PARSED,MessageChoice,"
+
+var ShellMenuChoice		MessageChoice;","
+
+var ShellMenuChoice		MessageChoice;",
+2634,MenuAdmin,Kizoky,33,34,PARSED,MessageHelp,"
+var localized string	MessageHelp;","
+var localized string	MessageHelp;",localized

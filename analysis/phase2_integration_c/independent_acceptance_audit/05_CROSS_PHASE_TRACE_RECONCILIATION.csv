@@ -1,0 +1,8 @@
+phase,source_register,source_unit,raw_row_count,unique_identifier_count,duplicate_count,classification_summary,overlap,notes
+Integration A,REMEDIATION_EVIDENCE_TRACEABILITY.csv,trace records,169,169,0,"145 HIGH, 15 MEDIUM, 8 NONE, 1 LOW",N/A,169 trace records; C report/statistics claim 58
+Integration B,REMEDIATION_EVIDENCE_TRACEABILITY.csv,trace records,46,46,0,"CONFIRMED: 41 CONFIRMED, 1 PARTIALLY_CONFIRMED, 4 UNRESOLVED",N/A,46 trace records; C report/statistics claim 58
+Integration C,05_CROSS_PHASE_TRACEABILITY.csv,trace records,215,215,0,INFERRED: 166/215 are INFERRED,"A=169, B=46",215 records (169 A + 46 B); C report/statistics claim 116 (58+58)
+Phase 2D,06_unresolved_evidence_register.csv,unresolved register rows,647,647,0,"329 UNRESOLVED_INHERITANCE_HYPOTHESIS, 299 UNEXPLAINED, 19 other",N/A,647 register rows; Phase 2D final report claims 628; Integration C records 647
+Phase 2E NPC,14_unresolved_items.csv,unresolved items,191,191,0,"UNKNOWN/CORROBORATED: 142 unknown, 49 corroborated",N/A,"191 items, not independent issues"
+Phase 2G,19_unresolved_questions.csv,open questions,8,8,0,UNRESOLVED: 8 open questions,N/A,"8 questions, matches C report"
+Integration C,06_UNRESOLVED_REGISTER.csv,unresolved findings,12,12,0,UNRESOLVED: 5 A + 3 C + 4 B = 12,N/A,"12 entries, not 14 as claimed"

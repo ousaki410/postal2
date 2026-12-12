@@ -1,0 +1,39 @@
+[
+  {
+    "decode_result": {
+      "text": "/*=============================================================================\r\n// Ladders are associated with the LadderVolume that encompasses them, and provide AI navigation \r\n// support for ladder volumes.  Direction should be the direction that climbing pawns\r\n// should face\r\n============================================================================= */\r\n\r\nclass Ladder extends SmallNavigationPoint\r\n\tplaceable\r\n\tnative;\r\n\r\n#exec Texture Import File=Textures\\Ladder.pcx Name=S_Ladder Mips=Off MASKED=1\r\n\r\nvar LadderVolume MyLadder;\r\nvar Ladder LadderList;\r\n\r\n/* \r\nCheck if ladder is already occupied\r\n*/\r\nevent bool SuggestMovePreparation(Pawn Other)\r\n{\r\n\tif ( MyLadder == None )\r\n\t\treturn false;\r\n\r\n\tif ( !MyLadder.InUse(Other) )\r\n\t{\r\n\t\tMyLadder.PendingClimber = Other;\r\n\t\treturn false;\r\n\t}\r\n\r\n\tOther.Controller.bPreparingMove = true;\r\n\tOther.Acceleration = vect(0,0,0);\r\n\treturn true;\r\n}\r\n\r\ndefaultproperties\r\n{\r\n\tTexture=S_Ladder\r\n\tbSpecialMove=true\r\n\tbNotBased=true\r\n\tbDirectional=true\r\n}\r\n",
+      "encoding": "utf-8",
+      "bom_present": false,
+      "byte_length": 1004,
+      "text_length": 1004,
+      "decode_status": "OK"
+    },
+    "masked": "                                                                                \n                                                                                                  \n                                                                                      \n               \n                                                                                \r\n\r\nclass Ladder extends SmallNavigationPoint\r\n\tplaceable\r\n\tnative;\r\n\r\n#exec Texture Import File=Textures\\Ladder.pcx Name=S_Ladder Mips=Off MASKED=1\r\n\r\nvar LadderVolume MyLadder;\r\nvar Ladder LadderList;\r\n\r\n    \n                                    \n  \r\nevent bool SuggestMovePreparation(Pawn Other)\r\n{\r\n\tif ( MyLadder == None )\r\n\t\treturn false;\r\n\r\n\tif ( !MyLadder.InUse(Other) )\r\n\t{\r\n\t\tMyLadder.PendingClimber = Other;\r\n\t\treturn false;\r\n\t}\r\n\r\n\tOther.Controller.bPreparingMove = true;\r\n\tOther.Acceleration = vect(0,0,0);\r\n\treturn true;\r\n}\r\n\r\ndefaultproperties\r\n{\r\n\tTexture=S_Ladder\r\n\tbSpecialMove=true\r\n\tbNotBased=true\r\n\tbDirectional=true\r\n}\r\n",
+    "class_found": true,
+    "statements": [
+      {
+        "kind": "var",
+        "edit_group": "",
+        "modifiers": [],
+        "raw_type": "Ladder",
+        "normalized_type": "Ladder",
+        "names": [
+          "LadderList"
+        ],
+        "array_dims": {},
+        "status": "PARSED",
+        "reason": "",
+        "raw_statement": "\r\nvar Ladder LadderList;",
+        "masked_statement": "\r\nvar Ladder LadderList;",
+        "start_offset": 541,
+        "end_offset": 565,
+        "start_line": 13,
+        "end_line": 14
+      }
+    ],
+    "dp_offset": 903,
+    "hi": 903,
+    "status": "class=Ladder; parsed=1; unparsed=0; names=1",
+    "encoding": "utf-8"
+  }
+]

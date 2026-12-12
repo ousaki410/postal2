@@ -1,0 +1,102 @@
+```mermaid
+graph TD
+    classDef INPUT fill:#f9f,stroke:#333,stroke-width:2px
+    classDef SYSTEM fill:#bbf,stroke:#333,stroke-width:2px
+    classDef ENTITY fill:#bfb,stroke:#333,stroke-width:2px
+    classDef EDGE fill:#ffe,stroke:#333,stroke-width:1px
+
+    subgraph Inputs[Input Phases]
+    D2D[Phase 2D: Global Closure
+1,133 id, 10k+ props]:::INPUT
+    D2E[Phase 2E: NPC/AI/Weapons
+374 cls, 8.6k funcs]:::INPUT
+    D2F[Phase 2F: World/Level/Day
+109 maps, 222 pads]:::INPUT
+    D2G[Phase 2G: Inventory/Economy
+570 cls, 4.7k pickups]:::INPUT
+    IA[Integration A: Lifecycle
+58 traces, 5 UQ]:::INPUT
+    IB[Integration B: Persistence
+58 traces, 4 UQ]:::INPUT
+    end
+
+    subgraph Systems[Game Systems]
+    Death[Death]:::SYSTEM
+    Respawn[Respawn]:::SYSTEM
+    SaveLoad[Save/Load]:::SYSTEM
+    DayTrans[Day Transition]:::SYSTEM
+    LevelTravel[Level Travel]:::SYSTEM
+    Inventory[Inventory]:::SYSTEM
+    Economy[Economy]:::SYSTEM
+    Combat[Combat]:::SYSTEM
+    NPC_AI[NPC AI]:::SYSTEM
+    PlayerState[Player State]:::SYSTEM
+    end
+
+    subgraph Entities[Entity Categories]
+    Actor[Actor]:::ENTITY
+    Item[Item]:::ENTITY
+    Weapon[Weapon]:::ENTITY
+    PlayerEnt[Player]:::ENTITY
+    NPC[NPC]:::ENTITY
+    Env[Environment]:::ENTITY
+    Pickup[Pickup]:::ENTITY
+    end
+
+    D2D --> Death
+    D2D --> Respawn
+    D2D --> SaveLoad
+    D2D --> DayTrans
+    D2D --> LevelTravel
+    D2D --> Inventory
+    D2D --> Economy
+    D2D --> Combat
+    D2D --> NPC_AI
+    D2D --> PlayerState
+
+    D2E --> Combat
+    D2E --> NPC_AI
+    D2E --> Respawn
+
+    D2F --> LevelTravel
+    D2F --> DayTrans
+    D2F --> SaveLoad
+
+    D2G --> Inventory
+    D2G --> Economy
+    D2G --> Combat
+    D2G --> SaveLoad
+
+    IA --> PlayerState
+    IA --> Respawn
+    IA --> SaveLoad
+
+    IB --> PlayerState
+    IB --> SaveLoad
+    IB --> DayTrans
+    IB --> Respawn
+    IB --> LevelTravel
+
+    %% Edge Type Legend (19 types)
+    subgraph EdgeTypes[Edge Taxonomy (19 types)]
+    E1[DIRECT_CALL]:::EDGE
+    E2[NATIVE_CALL]:::EDGE
+    E3[EVENT_DISPATCH]:::EDGE
+    E4[CALLBACK]:::EDGE
+    E5[STATE_READ]:::EDGE
+    E6[STATE_WRITE]:::EDGE
+    E7[STATE_TRANSITION]:::EDGE
+    E8[OBJECT_CREATE]:::EDGE
+    E9[OBJECT_DESTROY_REQUEST]:::EDGE
+    E10[REFERENCE_ASSIGNMENT]:::EDGE
+    E11[OWNERSHIP_RELATION]:::EDGE
+    E12[POSSESSION]:::EDGE
+    E13[REPLICATION_ASSOCIATION]:::EDGE
+    E14[INVENTORY_TRANSFER]:::EDGE
+    E15[SERIALIZE]:::EDGE
+    E16[DESERIALIZE]:::EDGE
+    E17[DAY_TRANSITION]:::EDGE
+    E18[LEVEL_TRAVEL]:::EDGE
+    E19[INFERRED_DEPENDENCY]:::EDGE
+    end
+```

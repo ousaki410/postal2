@@ -1,0 +1,11 @@
+playercontroller_pawn_pri_startup_timeline.csv
+entity,event,timing,dependencies,level_game_state,base_mutator_state,pri_state,pawn_state,guid_exposure_status,evidence_grade,resolution_status
+AccessControl.PreLogin,prelogin,pre Login,gameInfo init,none,none,"unassigned","unassigned",NOT EXPOSED,V5100_DIRECT,INIT_READY
+GameInfo.Login,login,Login starts,InitGame init,mutated,none,"unassigned","unassigned",NOT EXPOSED,V5100_DIRECT,LOGIN_START
+GameInfo.Login.modifyLogin,read BaseMutator,Login line 26,InitGame init,mutated,V5100_DIRECT,mutator built,"unassigned",NOT EXPOSED,V5100_DIRECT,MUTATOR_READY
+GameInfo.Login,spawn PlayerController,Line 68,Login start,mutated,"mutator chain",PlayerController,PlayerController spawned,NOT EXPOSED,V5100_DIRECT,PRI_SPAWN_TIMING
+GameInfo.Login,assign GRI to controller,Line 77,Login spawn,mutated,"mutator chain","GRI assigned",PlayerController,NOT EXPOSED,V5100_DIRECT,GRI inherits Actor
+Controller.PostBeginPlay,spawn PRI,Line 15,PlayerController spawn,mutated,"mutator chain","PRI spawned","PlayerController",PRI inherits Actor,NOT EXPOSED,V5100_DIRECT,PRI_SPAWN_TIMING
+Controller.PostBeginPlay,init PRI name,Line 16,PRI spawn,mutated,"mutator chain","PRI with name","PlayerController",PRI safe timing,NOT EXPOSED,V5100_DIRECT,PRI_SPAWN_TIMING
+GameInfo.Login,finish login,PostLogin,Login spawns,mutated,"mutator chain","PRI ready","PlayerController ready",NOT EXPOSED,V5100_DIRECT,LOGIN_END
+GameInfo.RestartPlayer,pawn respawn,RestartPlayer,InitGame completed,mutated,"mutator chain","PRI ready","Pawn spawned",NOT EXPOSED,V5100_DIRECT,PAWN_SPAWN

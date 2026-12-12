@@ -1,0 +1,8 @@
+exclusion_id,excluded_activity,authorization_status,required_future_action,notes
+E01,Game runtime research,NOT_AUTHORIZED,Separate explicit authorization,No game process or runtime test was performed in this closure.
+E02,.usa save-file access,NOT_AUTHORIZED,Separate explicit authorization,"No .usa file was read, created or modified."
+E03,A new WP05,NOT_AUTHORIZED,Separate explicit authorization,"No WP05 scope, artifact or work was started."
+E04,Phase 3.3,NOT_AUTHORIZED,Separate explicit authorization,No Phase 3.3 artifact or activity exists.
+E05,New CFG reconstruction,NOT_AUTHORIZED,Separate explicit authorization,No CFG was reconstructed.
+E06,Modification of original work packages or historical manifests,PROHIBITED,No authorization contemplated by this record,All prior artifacts remain byte-identical per the directory attestation.
+E07,Upgrading any unresolved mechanism to proven,PROHIBITED,Requires new evidence and separate authorization,All 89 unresolved entries and all historical findings remain visible.

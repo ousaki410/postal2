@@ -1,0 +1,14 @@
+graph LR
+  P["Pawn"] -->|Inventory| I1["Item 1"]
+  I1 -->|Inventory| I2["Item 2"]
+  I2 -->|Inventory| I3["Item 3"]
+  I3 -->|Inventory| N["none (tail)"]
+  P -.->|Last| I3
+  P -.->|SelectedItem| I2
+  P -.->|Weapon| I1
+  subgraph AddInventory
+    A1["walk list"] --> A2["identity check"]
+    A2 --> A3["append at tail"]
+  end
+  %% Pawn.AddInventory walks Inventory, rejects only the same object,
+  %% and appends. Iteration is capped at 5000.

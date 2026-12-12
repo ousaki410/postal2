@@ -1,0 +1,9 @@
+originating_phase,source_register,source_unit,raw_row_count,unique_identifier_count,duplicate_count,unresolved_classification,overlap,notes
+Integration A,INTEGRATION_A_UNRESOLVED_REGISTER.csv,unresolved questions,10,10,0,UQ-01..UQ-08 + P008 + S002,None,"10 entries, not 5"
+Integration B,INTEGRATION_B_UNRESOLVED_REGISTER.csv,unresolved findings,4,4,0,B-E041..B-E044,None,"4 entries, matches"
+Phase 2D,06_unresolved_evidence_register.csv,unresolved register rows,647,647,0,329 inheritance + 299 unexplained + 19 other,None,647 rows; Phase 2D final report claims 628; Integration C records 647
+Phase 2E NPC,14_unresolved_items.csv,unresolved items,191,191,0,142 UNKNOWN + 49 CORROBORATED,None,"191 items; status: 133 no_ref_source, 49 ref_mismatch, 9 placeholder"
+Phase 2F,17_unresolved_items.csv,unresolved items,5479,N/A (no ID column),N/A,"5,438 nfun_macro + 21 unresolved_receiver + 20 lost_signature; all UNKNOWN",Not included in 855+ sum,"5,479 items; 5,438 are __NFUN_* macro tokens; not independent issues; not part of 855+"
+Phase 2G,19_unresolved_questions.csv,open questions,8,8,0,8 questions,None,8 questions
+Integration C,06_UNRESOLVED_REGISTER.csv,unresolved findings,12,12,0,5 A (UQ-03/05/06/07/08) + 3 C (UQ-09/10/11) + 4 B,Overlaps A/B,12 entries; C report claims 14 and 6 unique A IDs
+TOTAL,Multiple,mixed units,860,N/A (no cross-phase stable ID),N/A,"INVALID: mixed units; 850/855/860 variants; 2F 5,479 excluded",Significant A/B/C overlap; 2D/2E/2F units distinct,"Report claims 855+; arithmetic: 647+191+8+10+4=860; using 628 instead of 647: 628+191+8+5+4=836; using A=5: 647+191+8+5+4=855; 2F 5,479 items not in sum; units are register rows vs items vs questions vs findings"

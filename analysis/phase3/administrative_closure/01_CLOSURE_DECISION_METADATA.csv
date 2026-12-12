@@ -1,0 +1,29 @@
+field_id,field,value,enum_or_unit,evidence_locator,status
+CDM-01,record_id,P3-AC-2026-12-10,ID,this record,CONFIRMED
+CDM-02,record_title,Phase 3 Administrative Closure Record,title,this record,CONFIRMED
+CDM-03,decision_type,ADMINISTRATIVE_CLOSURE_WITH_UNRESOLVED_EVIDENCE,enum,approved decision text,APPROVED
+CDM-04,approved_disposition,READY_FOR_ADMINISTRATIVE_CLOSURE_WITH_UNRESOLVED_EVIDENCE,enum,conformance 05_FINAL_CLOSURE_DISPOSITION.csv D01,APPROVED
+CDM-05,approval_status,APPROVED,enum,"project-owner approval statement, 2026-12-10",APPROVED
+CDM-06,approval_source,Explicit project-owner approval in session,text,approval statement quoted in the record Appendix A,CONFIRMED
+CDM-07,approval_date,2026-12-10,date,"approval statement, 2026-12-10",CONFIRMED
+CDM-08,authorized_output,analysis/phase3/administrative_closure/,path,project-owner authorization,CONFIRMED
+CDM-09,execution_status,EXECUTED,enum,this record; Section 8 execution log,EXECUTED
+CDM-10,effective_record_state,ADMINISTRATIVE_CLOSURE_RECORDED,enum,this record; Section 10,EFFECTIVE
+CDM-11,research_completeness,PARTIAL,enum,conformance 05_FINAL_CLOSURE_DISPOSITION.csv D02,RETAINED
+CDM-12,gate_summary,9 PASS / 1 PARTIAL / 0 FAIL / 0 NOT_VERIFIABLE,summary,conformance 01_GATE_STATUS_NORMALIZATION.csv G01..G10,RETAINED
+CDM-13,wp01_status,CLOSED_WITH_UNRESOLVED_EVIDENCE,enum,conformance 05_FINAL_CLOSURE_DISPOSITION.csv D08,RETAINED
+CDM-14,wp02_status,CLOSED_WITH_UNRESOLVED_EVIDENCE,enum,conformance 05_FINAL_CLOSURE_DISPOSITION.csv D08,RETAINED
+CDM-15,wp03_status,CLOSED_WITH_UNRESOLVED_EVIDENCE,enum,conformance 05_FINAL_CLOSURE_DISPOSITION.csv D08,RETAINED
+CDM-16,wp04_status,PARTIAL,enum,conformance 05_FINAL_CLOSURE_DISPOSITION.csv D08,RETAINED
+CDM-17,unresolved_register_entries,89,entries,06_GLOBAL_UNRESOLVED_EVIDENCE_REGISTER.csv GUR-001..GUR-089,RETAINED
+CDM-18,unresolved_primary_classes,F1=13; F2=18; F3=7; F4=26; F5=20; F6=5,summary,conformance 04_UNRESOLVED_REGISTER_CARDINALITY.csv CARD-03..CARD-08,RETAINED
+CDM-19,runtime_outcomes_verified,0,outcome,conformance 05_FINAL_CLOSURE_DISPOSITION.csv D06,RETAINED
+CDM-20,wp03_stale_entries_retained,2,entries,conformance 02_FILE_MANIFEST_SCOPE_RECONCILIATION.csv FM-STALE-01/02,RETAINED
+CDM-21,historical_fail_findings_retained,10,findings,conformance 05_FINAL_CLOSURE_DISPOSITION.csv D05,RETAINED
+CDM-22,protected_baselines_matched,4,baselines,05_PROTECTED_BASELINE_ATTESTATION.csv BL-01..BL-04,MATCH
+CDM-23,audited_directories_drift,0,directories,05_PROTECTED_BASELINE_ATTESTATION.csv DIR-01..DIR-15,MATCH
+CDM-24,conformance_package_files,7,files,analysis/phase3/global_reconciliation_closure_readiness_conformance/,SEALED
+CDM-25,conformance_manifest_check,6/6 OK,manifest,conformance MANIFEST.sha256,VERIFIED
+CDM-26,closure_principle,Administrative closure does not imply technical completeness,principle,approved decision text; Section 6,RETAINED
+CDM-27,supersession,None; all prior artifacts unchanged,state,Section 8 execution log; directory attestation,CONFIRMED
+CDM-28,record_manifest,MANIFEST.sha256 covers the other six files and excludes itself,manifest,this directory MANIFEST.sha256,VERIFIED

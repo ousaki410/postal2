@@ -1,0 +1,404 @@
+{
+  "section1": {
+    "manifest_65_sha256": "15e9c87fbc9c5a1dd2a782a0f340480fe0eda54ddcd7273e0ac72f2c66a0f23d",
+    "manifest_65_rows": 1083,
+    "manifest_65_unique_keys": 1083,
+    "manifest_65_duplicate_keys": 0,
+    "b01_rows": 50,
+    "b01_unique": 50,
+    "b02_rows": 50,
+    "b02_unique": 50,
+    "b03_rows": 50,
+    "b03_unique": 50,
+    "intersection_b01_b02": 0,
+    "intersection_b01_b03": 0,
+    "intersection_b02_b03": 0,
+    "intersection_triple": 0,
+    "processed_union": 150,
+    "processed_not_in_65": [
+      [
+        "1",
+        "postal2__Postal2Game__system"
+      ],
+      [
+        "1027",
+        "postal2__AWShell__92f27a84124e"
+      ],
+      [
+        "1036",
+        "postal2__BaseFX__814aca2c276b"
+      ],
+      [
+        "1096",
+        "postal2__BaseFX__814aca2c276b"
+      ],
+      [
+        "1113",
+        "postal2__BasePeople__544e8d32aa67"
+      ],
+      [
+        "1114",
+        "postal2__BasePeople__544e8d32aa67"
+      ],
+      [
+        "1202",
+        "postal2__Core__7b466767cc9a"
+      ],
+      [
+        "1209",
+        "postal2__EDStuff__8bdac56b0397"
+      ],
+      [
+        "1256",
+        "postal2__Editor__a669a70f2618"
+      ],
+      [
+        "1272",
+        "postal2__Engine__892b95e71d76"
+      ],
+      [
+        "1288",
+        "postal2__Engine__892b95e71d76"
+      ],
+      [
+        "1480",
+        "postal2__FPSGame__a3749870bd4c"
+      ],
+      [
+        "1489",
+        "postal2__FPSGame__a3749870bd4c"
+      ],
+      [
+        "1610",
+        "postal2__FX__4d8c7718fb12"
+      ],
+      [
+        "1695",
+        "postal2__FX__4d8c7718fb12"
+      ],
+      [
+        "1803",
+        "postal2__FX2__f7d0f532e473"
+      ],
+      [
+        "1839",
+        "postal2__Fire__f1889d6e752e"
+      ],
+      [
+        "1846",
+        "postal2__GameTypes__d1df12206436"
+      ],
+      [
+        "1852",
+        "postal2__GameTypes__d1df12206436"
+      ],
+      [
+        "1903",
+        "postal2__Inventory__8e8955e7aead"
+      ],
+      [
+        "1906",
+        "postal2__Inventory__8e8955e7aead"
+      ],
+      [
+        "2160",
+        "postal2__IpDrv__336e7962ff4d"
+      ],
+      [
+        "2167",
+        "postal2__MoreGame__e151c5d370cf"
+      ],
+      [
+        "2168",
+        "postal2__MoreGame__e151c5d370cf"
+      ],
+      [
+        "2233",
+        "postal2__MultiBase__4f4f384732a1"
+      ],
+      [
+        "2266",
+        "postal2__MultiBase__4f4f384732a1"
+      ],
+      [
+        "2288",
+        "postal2__MultiGame__ccde064e14ac"
+      ],
+      [
+        "2347",
+        "postal2__MultiStuff__1fbee97f8c39"
+      ],
+      [
+        "2383",
+        "postal2__P2R__09d0ae625c57"
+      ],
+      [
+        "2393",
+        "postal2__People__4a611f040ae1"
+      ],
+      [
+        "2394",
+        "postal2__People__4a611f040ae1"
+      ],
+      [
+        "2427",
+        "postal2__Postal2Extras__b80659fe3337"
+      ],
+      [
+        "2443",
+        "postal2__Postal2Holidays__b74b1dc869bd"
+      ],
+      [
+        "2493",
+        "postal2__PostalArcade__cef0eddfd6e9"
+      ],
+      [
+        "2514",
+        "postal2__ReopeningJune2016Scr__cddc31f008a2"
+      ],
+      [
+        "2518",
+        "postal2__Shell__3e3f48ed45b6"
+      ],
+      [
+        "2676",
+        "postal2__UBrowser__91dc2b28fdda"
+      ],
+      [
+        "2739",
+        "postal2__UDebugMenu__4ca08029e345"
+      ],
+      [
+        "2751",
+        "postal2__UTBrowser__5684ac05d8a9"
+      ],
+      [
+        "2815",
+        "postal2__UTServerAdmin__b336b56a6a4d"
+      ],
+      [
+        "2819",
+        "postal2__UWeb__c4676a8d4728"
+      ],
+      [
+        "2826",
+        "postal2__UWindow__af3806a2cdbe"
+      ],
+      [
+        "4",
+        "postal2__Postal2Game__system"
+      ],
+      [
+        "741",
+        "postal2__AIPack__e6594bec78de"
+      ],
+      [
+        "750",
+        "postal2__AIPack__e6594bec78de"
+      ],
+      [
+        "784",
+        "postal2__AWEffects__317ae503610a"
+      ],
+      [
+        "838",
+        "postal2__AWInventory__7c428528e208"
+      ],
+      [
+        "869",
+        "postal2__AWPStuff__76cd19736f8b"
+      ],
+      [
+        "940",
+        "postal2__AWPStuffToo__84a6b0fdb466"
+      ],
+      [
+        "955",
+        "postal2__AWPawns__ac5e31fa24a9"
+      ]
+    ],
+    "post_b03_remaining": 983,
+    "assigned_batch_counts": {
+      "PENDING": 1033,
+      "B02": 50
+    },
+    "pending_equals_remaining": false
+  },
+  "section2": {
+    "primary_tree_counts": {
+      "Kizoky": 10,
+      "STP": 40
+    },
+    "rows": 50
+  },
+  "section3": {
+    "row_counts": {
+      "100_batch03_parsed_properties.csv": 50,
+      "101_batch03_statement_evidence.csv": 3036,
+      "102_batch03_struct_member_evidence.csv": 204,
+      "110_batch03_db_reconciliation.csv": 50,
+      "111_batch03_property_detail.csv": 1884,
+      "113_batch03_surplus_attribution.csv": 75
+    },
+    "columns": {
+      "110": [
+        "class_id",
+        "package_name",
+        "class_name",
+        "parent_class_name",
+        "primary_tree",
+        "db_property_count",
+        "v21_class_level_count",
+        "v21_struct_member_count",
+        "exact_match_count",
+        "db_surplus_count",
+        "v21_surplus_count",
+        "reconciliation_status",
+        "db_surplus_names",
+        "v21_surplus_names",
+        "struct_member_names"
+      ],
+      "111": [
+        "class_id",
+        "class_name",
+        "property_name",
+        "in_database",
+        "in_v21_class_level",
+        "in_struct_member",
+        "classification"
+      ],
+      "113": [
+        "class_id",
+        "class_name",
+        "property_name",
+        "attribution",
+        "evidence"
+      ]
+    }
+  },
+  "section4": {
+    "rows": 12,
+    "items": [
+      {
+        "deliverable_id": "97",
+        "filename": "97_batch03_worklist.csv",
+        "file_exists": "Y",
+        "file_size_bytes": "12820",
+        "sha256": "8ba9dceca93c3232e24d814b2e53cceb8ef1a63528bd6dae6ee52680a570ccc8",
+        "structure_valid": "Y",
+        "validation_detail": "OK (51 rows)",
+        "audit_timestamp": "2026-11-24T04:52:06.132295Z"
+      },
+      {
+        "deliverable_id": "98",
+        "filename": "98_batch03_reference_resolution.csv",
+        "file_exists": "Y",
+        "file_size_bytes": "8723",
+        "sha256": "b4004b1bdf92cc7ec9a3666b035911ee6d3125bd1db2385940e07a8bcdb416cb",
+        "structure_valid": "Y",
+        "validation_detail": "OK (51 rows)",
+        "audit_timestamp": "2026-11-24T04:52:06.132624Z"
+      },
+      {
+        "deliverable_id": "99",
+        "filename": "99_batch03_parsed_properties.json",
+        "file_exists": "Y",
+        "file_size_bytes": "988016",
+        "sha256": "8edb17dd61abdc82cde630176220d4fe11ea2bc83e687ced445de4ee939cffcc",
+        "structure_valid": "Y",
+        "validation_detail": "OK (90 entries)",
+        "audit_timestamp": "2026-11-24T04:52:06.141458Z"
+      },
+      {
+        "deliverable_id": "100",
+        "filename": "100_batch03_parsed_properties.csv",
+        "file_exists": "Y",
+        "file_size_bytes": "38445",
+        "sha256": "63c2ec5615828390c4a0bbcba8bd3a26623ba3ab7fb8480ca51ede71b39991c3",
+        "structure_valid": "Y",
+        "validation_detail": "OK (51 rows)",
+        "audit_timestamp": "2026-11-24T04:52:06.141876Z"
+      },
+      {
+        "deliverable_id": "101",
+        "filename": "101_batch03_statement_evidence.csv",
+        "file_exists": "Y",
+        "file_size_bytes": "397960",
+        "sha256": "e9950f1365c9ca8111b3720a750bfa9613e0ca837979199175279d986e2642cf",
+        "structure_valid": "Y",
+        "validation_detail": "OK (3037 rows)",
+        "audit_timestamp": "2026-11-24T04:52:06.146331Z"
+      },
+      {
+        "deliverable_id": "102",
+        "filename": "102_batch03_struct_member_evidence.csv",
+        "file_exists": "Y",
+        "file_size_bytes": "6019",
+        "sha256": "15fdbd34c355af4c8edfddb3047ff614876bc901874b3ef0ee4b12da5acdec00",
+        "structure_valid": "Y",
+        "validation_detail": "OK (205 rows)",
+        "audit_timestamp": "2026-11-24T04:52:06.146544Z"
+      },
+      {
+        "deliverable_id": "110",
+        "filename": "110_batch03_db_reconciliation.csv",
+        "file_exists": "Y",
+        "file_size_bytes": "12326",
+        "sha256": "a14cc07a592810aa9443428f5892bc889caf73f135e58b84802d6641d51d1d08",
+        "structure_valid": "Y",
+        "validation_detail": "OK (51 rows)",
+        "audit_timestamp": "2026-11-24T04:52:06.146723Z"
+      },
+      {
+        "deliverable_id": "111",
+        "filename": "111_batch03_property_detail.csv",
+        "file_exists": "Y",
+        "file_size_bytes": "85704",
+        "sha256": "3005faa83dba0cf95d4eb82f5c532f8bf764cb6e248b8887db28f2e3b690221f",
+        "structure_valid": "Y",
+        "validation_detail": "OK (1885 rows)",
+        "audit_timestamp": "2026-11-24T04:52:06.147818Z"
+      },
+      {
+        "deliverable_id": "112",
+        "filename": "112_batch03_parent_declaration_evidence.csv",
+        "file_exists": "Y",
+        "file_size_bytes": "7222",
+        "sha256": "6c02bf015ddeec8604c112fcbd433077b54accb75f4a8f67f65bade083d642c6",
+        "structure_valid": "Y",
+        "validation_detail": "OK (76 rows)",
+        "audit_timestamp": "2026-11-24T04:52:06.147982Z"
+      },
+      {
+        "deliverable_id": "113",
+        "filename": "113_batch03_surplus_attribution.csv",
+        "file_exists": "Y",
+        "file_size_bytes": "6844",
+        "sha256": "8f5f686716a7f41d4a96341ed2490899d02fb6e1503ea84c5e0d331af89cb7bd",
+        "structure_valid": "Y",
+        "validation_detail": "OK (76 rows)",
+        "audit_timestamp": "2026-11-24T04:52:06.148118Z"
+      },
+      {
+        "deliverable_id": "114",
+        "filename": "114_batch03_final_manifest.sha256",
+        "file_exists": "Y",
+        "file_size_bytes": "1818",
+        "sha256": "98845729d41dfe235e2d3ecc24a66abd5363db33dee48f164c2ae4d65d216437",
+        "structure_valid": "Y",
+        "validation_detail": "OK (16 entries)",
+        "audit_timestamp": "2026-11-24T04:52:06.148211Z"
+      },
+      {
+        "deliverable_id": "115",
+        "filename": "115_batch03_validation.csv",
+        "file_exists": "Y",
+        "file_size_bytes": "1981",
+        "sha256": "11b9fd373352f9ea6a1350c4ad3adf3a04e0de52bbfe50af1dc5c07ed94db055",
+        "structure_valid": "Y",
+        "validation_detail": "OK (20 rows)",
+        "audit_timestamp": "2026-11-24T04:52:06.148305Z"
+      }
+    ]
+  }
+}

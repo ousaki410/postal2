@@ -1,0 +1,107 @@
+{
+  "category_counts": {
+    "DAY": 1,
+    "ERRAND": 1,
+    "ERRAND_GOAL": 14,
+    "GAMEINFO": 31,
+    "GAMESTATE": 9,
+    "LEVELINFO": 4,
+    "MAP_UI": 3,
+    "MARKER": 72,
+    "NAME_CANDIDATE": 163,
+    "NAVIGATION": 28,
+    "TRAVEL": 3,
+    "TRAVEL_ANCHOR": 1,
+    "TRAVEL_INV": 9,
+    "TRIGGER": 30,
+    "TRIGGER_VOLUME": 1,
+    "VOLUME": 21
+  },
+  "classes_absent_from_both_refs": 37,
+  "confidence_counts": {
+    "CONFIRMED": 228,
+    "INFERRED": 163
+  },
+  "destination_actor_counts": {
+    "Telepad": 222
+  },
+  "destination_count": 222,
+  "destination_kind_counts": {
+    "CROSS_LEVEL": 222
+  },
+  "discovery_route_counts": {
+    "NAME_PATTERN_CANDIDATE": 163,
+    "ROOT_DESCENDANT": 228
+  },
+  "gameinfo_roles": {
+    "APOCALYPSE_WEEKEND": 4,
+    "BASE_CLASS": 2,
+    "DEMO": 5,
+    "RETAIL_SINGLE_PLAYER": 5,
+    "TEST_OR_EMPTY": 4
+  },
+  "gameinfo_url_default_rows": 20,
+  "map_file_count": 109,
+  "map_variant_counts": {
+    "DAY": 79,
+    "NIGHT_VARIANT": 30
+  },
+  "maps_referenced_by_code": 1,
+  "maps_weakly_mentioned": 2,
+  "navigation_class_count": 105,
+  "navigation_kind_counts": {
+    "INTEREST": 4,
+    "MARKER": 68,
+    "NAVIGATION": 33
+  },
+  "package_class_counts": {
+    "(name_conflict)_PLGame": 7,
+    "AIPack": 5,
+    "AWEffects": 2,
+    "AWInventory": 1,
+    "AWPStuffToo": 2,
+    "AWPawns": 5,
+    "AWShell": 1,
+    "BaseFX": 3,
+    "BasePeople": 3,
+    "Core": 1,
+    "EDStuff": 4,
+    "Engine": 69,
+    "FPSGame": 33,
+    "FX": 14,
+    "FX2": 4,
+    "GameTypes": 27,
+    "Inventory": 4,
+    "MoreGame": 36,
+    "MultiBase": 15,
+    "MultiGame": 13,
+    "PLBase": 5,
+    "PLGame": 9,
+    "PLInventory": 4,
+    "PLPawns": 6,
+    "PLShell": 4,
+    "People": 1,
+    "Postal2Extras": 7,
+    "Postal2Game": 65,
+    "Postal2Holidays": 4,
+    "PostalArcade": 3,
+    "RevSkr02": 2,
+    "Shell": 32
+  },
+  "transition_edge_count": 183,
+  "travel_call_edge_count": 76,
+  "travel_function_count": 365,
+  "travel_inventory_classes": 4,
+  "trigger_class_count": 52,
+  "trigger_kind_counts": {
+    "TRIGGER": 31,
+    "VOLUME": 21
+  },
+  "version_label_counts": {
+    "KIZOKY_ONLY": 115,
+    "V5100_ONLY": 37,
+    "VERIFIED_CONSERVED": 239
+  },
+  "world_class_count": 391,
+  "world_package_count": 32
+}

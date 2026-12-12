@@ -1,0 +1,12 @@
+check_name,expected_value,actual_value,status,description
+TOTAL_ROW_COUNT,215,215,PASS,Total audited rows must equal 215
+DISTINCT_ROW_IDENTITY,215,215,PASS,"All (class_id,source_tree,property_name) row identities must be unique"
+DISTINCT_PID_PER_TREE,215,215,PASS,"All (db_property_id,source_tree) pairs must be unique"
+DISTINCT_DB_PROP_IDS,161,161,PASS,161 unique DB property IDs (54 audited in both trees)
+ONE_PRIMARY_CAUSE_PER_ROW,215,215,PASS,Every row carries exactly one primary cause
+COMMENT_BASED_COUNT,16,16,PASS,16 comment-based false positives verified
+STRUCT_MEMBER_COUNT,196,196,PASS,196 struct-member false positives verified
+PARENT_DECLARED_COUNT,2,2,PASS,2 parent-declared properties verified
+SOURCE_TREE_ALT_COUNT,1,1,PASS,1 source tree alternative property verified
+UNEXPLAINED_COUNT,0,0,PASS,Zero unexplained records
+VERIFICATION_STATUS_ALL_VERIFIED,215,215,PASS,All 215 rows status = VERIFIED

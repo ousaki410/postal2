@@ -1,0 +1,21 @@
+graph TD
+  subgraph "carried across level travel"
+    T1["TravelInv subclasses (7)"]
+    T2["P2PowerupInv.Amount (var travel)"]
+    T3["P2PowerupInv.Tainted (var travel)"]
+    T4["P2PowerupInv.UseForErrands (var travel)"]
+    T5["RobbedInv stolen records"]
+  end
+  subgraph "restored after travel"
+    R1["Inventory.TravelPostAccept -> PickupFunction"]
+    R2["OwnedInv.TravelPostAccept -> LegalOwner by tag"]
+  end
+  subgraph "day boundary"
+    D1["DayBase.TakeInventoryFromPlayer"]
+    D2["DayBase.AddInStartingInventory"]
+  end
+  T1 --> R1
+  T2 --> R1
+  R2 --> R1
+  D1 --> D2
+  %% SetDay is cheat-gated and can wipe inventory on a backward day

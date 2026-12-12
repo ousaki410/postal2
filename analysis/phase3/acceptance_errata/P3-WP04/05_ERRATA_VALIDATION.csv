@@ -1,0 +1,17 @@
+check_id,validation_check,expected_result,actual_result,status,evidence_command,notes
+EV01,Errata directory contains only authorized deliverables,Exactly 7 files (report + 01-05 CSV + MANIFEST.sha256),7 files present after generation; no auxiliaries,PASS,ls -1 errata dir,
+EV02,WP03/WP04/audit SHA-256 before == after,Zero mismatches across 31+23+15 files,Zero mismatches (repeat snapshot diff empty),PASS,python sha256 snapshot diff (initial vs post),
+EV03,DB/ELF/Parser baselines match authorized hashes,"3/3 match (a2180db5…, 324c3916…, 4246ec91…)",3/3 match; Parser file identified via 17_parser_v2_1_manifest.sha256 entry 2,PASS,sha256sum three inputs,
+EV04,TriggersArr correction has whole-file basis,Full-file read + occurrence count,27-line file read; TriggersArr count = 0; lines 13-16 quoted verbatim in 01,PASS,cat -n RemovePersistanceForNewDay.uc; grep -c TriggersArr (=0),
+EV05,WP03 trace counting rules reproducible (execution),Recount executed with stated rules,47 rows / 44 unique / 34 groups reproduced; historical 45/30 marked NOT_REPRODUCIBLE,PASS,python csv recount (02),Validation PASS = check executed correctly; historical values FAIL separately (D13).
+EV06,Tick matrix rows each have disassembly locator,TB-01..TB-08 all located,8/8 rows carry instruction addresses verified in disassembly,PASS,postal2_disasm.txt address membership,
+EV07,Disposition covers 18 required dimensions,18/18 items,18/18 (D01..D18),PASS,04_WP04_ACCEPTANCE_DISPOSITION.csv row count,
+EV08,Status enums legal,"Disposition in {PASS,PARTIAL,FAIL,NOT_VERIFIABLE,NOT_APPLICABLE}; validation in {PASS,FAIL,NOT_VERIFIABLE}",All rows conform,PASS,Distinct-value scan of status columns,
+EV09,"CSV headers/widths consistent, UTF-8",Unique headers; uniform row widths,Verified by csv parser for 01-05,PASS,python csv parse,
+EV10,No duplicate claim/branch/disposition IDs,"Unique ERR-T*, TB-*, D*",10 + 8 + 18 IDs all unique,PASS,Distinct-value scan,
+EV11,Errata manifest hashes correct,sha256sum -c passes,Manifest generated from computed hashes; verified exit 0 in session,PASS,sha256sum -c MANIFEST.sha256,
+EV12,Manifest excludes itself,Self-name absent from entries,Absent by construction; grep count 0,PASS,grep MANIFEST.sha256 MANIFEST.sha256,
+EV13,No unauthorized modification,WP03/WP04/audit/DB/ELF/Parser unchanged,Unchanged (EV02/EV03),PASS,Snapshot diff,
+EV14,No runtime/save/network access,Static methods only,Static reads + hashes + recounts only,PASS,Method attestation (report section 1),
+EV15,Mermaid rendering (inherited item),Rendered graphs,No approved renderer; none installed/used,NOT_VERIFIABLE,Inherited from audit AUD-V18,
+EV16,Original WP04 manifest still verifies,22/22,sha256sum -c in WP04 dir exit 0,PASS,sha256sum -c (read-only),

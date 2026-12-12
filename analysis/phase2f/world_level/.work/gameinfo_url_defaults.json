@@ -1,0 +1,64 @@
+{
+ "FPSGame.u": {
+  "class_count": 202,
+  "defaults": {}
+ },
+ "GameTypes.u": {
+  "class_count": 279,
+  "defaults": {
+   "AWGameSP": {
+    "IntroURL": "MovieIntro.fuk",
+    "MainMenuURL": "AWstartup",
+    "StartFirstDayURL": "Hospital.fuk",
+    "StartNextDayURL": "custest.fuk"
+   },
+   "EmptyGameInfo": {
+    "FinishedDayURL": "homeatnight",
+    "JailURL": "police.fuk#cell",
+    "StartFirstDayURL": "suburbs-3",
+    "StartNextDayURL": "suburbs-3"
+   },
+   "GameSinglePlayer": {
+    "FinishedDayURL": "homeatnight",
+    "IntroURL": "intro.fuk",
+    "JailURL": "police.fuk#cell",
+    "StartFirstDayURL": "suburbs-3",
+    "StartNextDayURL": "suburbs-3"
+   },
+   "GameSinglePlayerDemo": {
+    "FinishedDayURL": "HomeAtNight.fuk",
+    "IntroURL": "Intro.fuk",
+    "JailURL": "Police.fuk#cell",
+    "StartFirstDayURL": "Suburbs-demo.fuk",
+    "StartNextDayURL": "Suburbs-demo.fuk"
+   }
+  }
+ },
+ "MoreGame.u": {
+  "class_count": 143,
+  "defaults": {}
+ },
+ "MultiBase.u": {
+  "class_count": 137,
+  "defaults": {}
+ },
+ "MultiGame.u": {
+  "class_count": 180,
+  "defaults": {}
+ },
+ "Postal2Extras.u": {
+  "class_count": 123,
+  "defaults": {}
+ },
+ "Postal2Game.u": {
+  "class_count": 325,
+  "defaults": {
+   "P2GameInfo": {
+    "MainMenuURL": "Startup"
+   },
+   "P2GameInfoSingle": {
+    "MapScreenClassName": "Postal2Game.MapScreen"
+   }
+  }
+ }
+}
