@@ -125,7 +125,7 @@ Whether a single-player local URL satisfies Browse's internal conditions to reac
 
 ---
 
-## 3. Native inventory transfer — no native helper exists
+## 3. Native inventory transfer — no native helper located within reviewed scope
 
 ### 3.1 `ExportTravel` (`0x81d6860`) — text export only
 
