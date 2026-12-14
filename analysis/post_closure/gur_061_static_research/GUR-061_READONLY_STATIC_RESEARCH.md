@@ -129,7 +129,7 @@ Whether a single-player local URL satisfies Browse's internal conditions to reac
 
 ### 3.1 `ExportTravel` (`0x81d6860`) — text export only
 
-`ExportTravel(FOutputDevice&, AActor*)` is invoked from `Tick` at two sites (main actor list `0x81ddfca`; actor inventory chain `0x81dde0b` / `0x81ddfe8`). Its behaviour:
+`ExportTravel(FOutputDevice&, AActor*)` is invoked from `Tick` in two logical regions comprising four static call instructions: main actor list (initial call `0x81ddfca`; inventory-chain loop call `0x81ddfe8`) and actor inventory chain (initial call `0x81dde0b`; inventory-chain loop call `0x81dde30`). Its behaviour:
 
 1. Tests `BYTE PTR [actor+0x1a8] & 0x8` — the `bTravel` flag. If clear, returns immediately (no export).
 2. Logs the actor path name (`GetPathName`) under `Exporting travelling actor of class %s`.
@@ -140,7 +140,7 @@ This is **textual property export**, not binary serialisation. It does not const
 
 ### 3.2 `ULevel::SpawnPlayActor` (`0x81f2c20`) — accepted-actor list + travel callbacks
 
-Parses `TArray<FAcceptInfo>` from URL options and, for each accepted actor, invokes `TravelPreAccept` (`[vtable+0x14]`) and `TravelPostAccept` (`[vtable+0x10]`). This is the native carrier of the travel callback sequence; it is **not** an inventory serialiser.
+Parses `TArray<FAcceptInfo>` from URL options and, for each accepted actor, invokes `TravelPreAccept` (`[vtable+0x14]`) and `TravelPostAccept` (`[vtable+0x14]`). Both callbacks dispatch through the ProcessEvent slot; the event wrapper selects the callback by FName. This is the native carrier of the travel callback sequence; it is **not** an inventory serialiser.
 
 ### 3.3 Script-layer carriers (reference semantics, not re-implemented)
 
