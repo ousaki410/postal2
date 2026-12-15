@@ -8,6 +8,8 @@
 **Target GUR:** GUR-061 — "Where is UPendingLevel constructed/populated, and how is inventory transferred natively?"  
 **Output root:** `analysis/post_closure/gur_061_static_research/`  
 **Completion status:** `MECHANISM_PARTIAL` (read-only reconnaissance; scope definition only)  
+**Q1b sub-status:** `CONFIRMED (static)` — ordinary local travel takes the `IsLocalInternal()` → `LoadMap` branch; `?load=` takes the save-load `LoadMap` branch; neither constructs `UNetPendingLevel`. Formal closure: `analysis/post_closure/independent_acceptance/GUR-061-Q1B/`.
+
 **Related unresolved register:** `analysis/phase3/global_reconciliation_closure_readiness/06_GLOBAL_UNRESOLVED_EVIDENCE_REGISTER.csv`, row GUR-061 / UR-WP04-06  
 **Pre-existing baseline reused:** `analysis/phase3/workstreams/P3-WP04-native-travel-callback-map-load/` (WP04 native travel baseline) and `/tmp/opencode/postal2_disasm.txt` (55 MB ELF disassembly baseline).  
 **Isolation:** This directory is additive and separate; the sealed PCE-WS-03 package (9 files) and Phase 2/3 historical deliveries are untouched and read-only.
@@ -76,7 +78,7 @@ The Tick pending gate at `0x81ddbb8` proceeds to `LoadMap` (vtable `+0xdc` call 
 - After the call returns, the temporary `FURL` is destroyed and the viewport TravelURL is cleared (`0x81dd633`–`0x81dd652`).
 - `UGameEngine::Tick` pending branch (`0x81dd730`) reads `[Engine+0x118]` (GPendingLevel); when NULL it jumps to `0x81dd910` — the independent no-pending path.
 
-**Conclusion (Q1):** `UPendingLevel` is constructed in the `Browse` path via `UNetPendingLevel::UNetPendingLevel` (`0x830c8b0`, stored to `[Engine+0x118]` GPendingLevel), and in the demo playback path via `UDemoPlayPendingLevel` ctor → base `UPendingLevel` ctor (`0x830bf90`, xref `0x8302f2c`). `SetClientTravel` alone does not write GPendingLevel, but `Tick` routes local-travel URL through `UGameEngine::Browse` (`[vtable+0xd8]` at `0x81dd631`), and Browse internally contains the `UNetPendingLevel` construction call (`0x81d3b05` → `0x830c8b0`) guarded by `FURL::IsInternal()` and `GIsClient` checks. Whether a single-player local URL satisfies Browse's internal conditions to construct `UNetPendingLevel` has **not** been fully resolved in this read-only research; it cannot be ruled out solely because `SetClientTravel` does not directly write GPendingLevel. `Success`/`SentJoin`/`FilesNeeded` are populated only by the network pending receive callbacks (`NotifyReceivedText`/`NotifyReceivedFile`/`SendJoin`), not by local travel directly.
+**Conclusion (Q1):** `UPendingLevel` is constructed in the `Browse` path via `UNetPendingLevel::UNetPendingLevel` (`0x830c8b0`, stored to `[Engine+0x118]` GPendingLevel), and in the demo playback path via `UDemoPlayPendingLevel` ctor → base `UPendingLevel` ctor (`0x830bf90`, xref `0x8302f2c`). `SetClientTravel` alone does not write GPendingLevel, but `Tick` routes local-travel URL through `UGameEngine::Browse` (`[vtable+0xd8]` at `0x81dd631`), and Browse internally contains the `UNetPendingLevel` construction call (`0x81d3b05` → `0x830c8b0`) guarded by `FURL::IsLocalInternal()` false / `FURL::IsInternal()` / `GIsClient` checks. Q1b is now resolved statically: a single-machine local travel URL satisfies `FURL::IsLocalInternal()` (default protocol `postal2`, empty host) and takes the local `LoadMap` branch (`0x81d387b`); `?load=` takes the earlier save-load branch (`0x81d3d3c`). Neither branch constructs `UNetPendingLevel` nor writes `[Engine+0x118]`; the construction at `0x81d3b05` is reached only for a non-local internal URL with `GIsClient != 0`. Runtime observation was not performed; formal closure is in `analysis/post_closure/independent_acceptance/GUR-061-Q1B/`. `Success`/`SentJoin`/`FilesNeeded` are populated only by the network pending receive callbacks (`NotifyReceivedText`/`NotifyReceivedFile`/`SendJoin`), not by local travel directly.
 
 ---
 
@@ -118,10 +120,10 @@ Disassembly of the call target:
 ```
 
 The local-travel branch therefore **does call `UGameEngine::Browse`** (via `[vtable+0xd8]`), passing the constructed temporary `FURL`. After `Browse` returns, the temporary `FURL` is destroyed and the viewport TravelURL is cleared. `Browse` internally contains:
-- `UNetPendingLevel` construction at `0x81d3b05` (call to `0x830c8b0`), stored to `[Engine+0x118]` (GPendingLevel), guarded by `FURL::IsInternal()` and `GIsClient`.
-- Two `LoadMap` vtable call sites: `0x81d387b` (`[vtable+0xdc]`, guarded by `IsLocalInternal() != 0`) and `0x81d3d3c` (`[vtable+0xdc]`).
+- `UNetPendingLevel` construction at `0x81d3b05` (call to `0x830c8b0`), stored to `[Engine+0x118]` (GPendingLevel), reached only after `FURL::IsLocalInternal()` returns false and `FURL::IsInternal()`/`GIsClient` are true.
+- Two direct `LoadMap` vtable call sites: `0x81d387b` (`[vtable+0xdc]`, guarded by `IsLocalInternal() != 0`; ordinary local travel) and `0x81d3d3c` (`[vtable+0xdc]`; `?load=` save path).
 
-Whether a single-player local URL satisfies Browse's internal conditions to reach `UNetPendingLevel` construction or either `LoadMap` call site has **not** been fully resolved in this read-only research. The `Tick → Browse → LoadMap` static call relationship confirmed by WP04 remains valid; this report does not overturn it. The cleared viewport TravelURL after the `Browse` call is a post-call side effect, not evidence that `Browse` was never invoked.
+Q1b is resolved statically: a single-player local URL satisfies `FURL::IsLocalInternal()` and reaches the `LoadMap` call at `0x81d387b`; a `?load=` URL reaches the earlier save-load `LoadMap` at `0x81d3d3c`; neither reaches `UNetPendingLevel` construction at `0x81d3b05`. The `Tick → Browse → LoadMap` static call relationship confirmed by WP04 remains valid. The cleared viewport TravelURL after the `Browse` call is a post-call side effect, not evidence that `Browse` was never invoked. See `analysis/post_closure/independent_acceptance/GUR-061-Q1B/`.
 
 ---
 
@@ -173,7 +175,7 @@ Consistent with the sealed PCE-WS-03 disposition and the authoritative GUR-061 r
 | Question | Static finding | Status |
 |----------|----------------|--------|
 | Q1a: Where is `UPendingLevel` constructed? | `UGameEngine::Browse` → `UNetPendingLevel` ctor (`0x830c8b0`, stored to `[Engine+0x118]`); `UDemoPlayPendingLevel` ctor → base `UPendingLevel` ctor (`0x830bf90`, xref `0x8302f2c`). Only two sites. | CONFIRMED (static) |
-| Q1b: Does local travel construct/populate `UPendingLevel`? | `Tick` routes local-travel URL through `UGameEngine::Browse` (`[vtable+0xd8]` at `0x81dd631`). Browse internally contains `UNetPendingLevel` construction (`0x81d3b05` → `0x830c8b0`) guarded by `IsInternal()`/`GIsClient`. Whether a single-player local URL satisfies Browse's internal conditions to construct `UNetPendingLevel` is **not fully resolved**; cannot be ruled out solely because `SetClientTravel` does not directly write GPendingLevel. | OPEN (within reviewed scope) |
+| Q1b: Does local travel construct/populate `UPendingLevel`? | `Tick` routes local-travel URL through `UGameEngine::Browse` (`[vtable+0xd8]` at `0x81dd631`). Browse's local paths call `LoadMap` directly (`[vtable+0xdc]`): `?load=` at `0x81d3d3c` (CS1) and `IsLocalInternal()` at `0x81d387b` (CS2). `IsLocalInternal` = `IsInternal()` (`Protocol == DefaultProtocol` `postal2`) && `Host.ArrayNum <= 1`; default/relative single-machine URLs preserve both. The `UNetPendingLevel` construction at `0x81d3b05` / `[Engine+0x118]` write at `0x81d3b0d` is reached only after `IsLocalInternal()` is false and `IsInternal() && GIsClient`; local URLs do not reach it. Static only; runtime not observed. Formal closure: `analysis/post_closure/independent_acceptance/GUR-061-Q1B/`. | CONFIRMED (static) |
 | Q1c: Who writes `Success`/`SentJoin`/`FilesNeeded`? | Network pending callbacks only: `SendJoin` (`+0x90`=1), `NotifyReceivedText` (`+0x8c`=1, `+0x98`++), `NotifyReceivedFile` (`+0x98`--). | CONFIRMED (static, network path) |
 | Q2a: Is there a native inventory-transfer helper? | No independent native inventory-transfer helper located within the reviewed scope (`ExportTravel`, `SpawnPlayActor`, Tick/Browse entry points). Scope-bounded negative finding (`NO_HELPER_LOCATED_WITHIN_REVIEWED_SCOPE`); not a strict proof of absence across the whole ELF. | NO_HELPER_LOCATED_WITHIN_REVIEWED_SCOPE |
 | Q2b: How is inventory transferred? | Script-layer `TravelInv` packing + `GameState` carrier in pawn inventory chain; native `bTravel` flag + `ExportTravel` text export + `TravelPreAccept`/`TravelPostAccept` callbacks. | CONFIRMED (mechanism location) |
@@ -198,6 +200,7 @@ No protected resource was modified by this research.
 ## 7. Governance statement
 
 - **GUR-061 authoritative row** in `06_GLOBAL_UNRESOLVED_EVIDENCE_REGISTER.csv` is **not edited**; it remains `OPEN_BLOCKED_BY_NATIVE` / disposition `PRESERVED` / notes `Not reconstructed`.
+- **Q1b sub-question** is `CONFIRMED (static)` in §5; the authoritative GUR-061 row and the overall `MECHANISM_PARTIAL` completeness are unchanged.
 - **No register, closure, or work-package status was changed** by this report.
 - **Phase 3 administrative closure** (`P3-AC-2026-12-10`) and WP01–WP04 statuses are unchanged; WP04 remains `PARTIAL` with `UR-WP04-06` unresolved.
 - **Sealed PCE-WS-03 package** (9 files, `analysis/post_closure/native_inventory_transfer/PCE-WS-03/` and `analysis/post_closure/independent_acceptance/PCE-WS-03/`) is untouched and read-only.
