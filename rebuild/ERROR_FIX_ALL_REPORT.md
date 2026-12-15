@@ -25,11 +25,18 @@ main
 
 ### 0.1 远端分支实证
 
-> 本步所有产出都已推送到 `origin` 的 `rebuild/postal2game-pilot` 分支，且经 `git ls-remote` 从远端查得该分支真实存在。实测命令与输出（推送完成后补录）：
+> 本步所有产出都已推送到 `origin` 的 `rebuild/postal2game-pilot` 分支，且经 `git ls-remote` 从远端查得该分支真实存在。实测命令与输出：
 
 ```text
-（推送后补录 `git ls-remote origin rebuild/postal2game-pilot` 输出。）
+$ git push origin rebuild/postal2game-pilot
+To github.com:ousaki410/postal2.git
+   fb761cd8..2c355fe3  rebuild/postal2game-pilot -> rebuild/postal2game-pilot
+
+$ git ls-remote origin rebuild/postal2game-pilot
+2c355fe37c356cf4a8a4b764f6a73351c3d85dce	refs/heads/rebuild/postal2game-pilot
 ```
+
+输出证明远端 `refs/heads/rebuild/postal2game-pilot` 存在并指向本步修复提交 `2c355fe3`。随后仅将本段实证输出补录进报告，形成同一分支上的最终报告提交并再次推送；本步未直推 `main`、未合并。
 
 ---
 
