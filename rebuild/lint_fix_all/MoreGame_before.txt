@@ -1,0 +1,570 @@
+warning[N004]: Boolean variable name "ChangeBoolean" should begin with a "b" [bool-name-prefix]
+  --> rebuild/MoreGame/Classes/ACTION_ChangeNPCValue.uc:21:18
+   |
+21 | var(Action) bool    ChangeBoolean;
+   |                     -------------
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/MoreGame/Classes/ACTION_Errand.uc:15:35
+   |
+15 |       EEA_ActivateErrand_UniqueName,          // Activate an errand.  This is used to turn
+   |  _____________________________________________-
+16 | |                                             // on new errands in response to something
+17 | |                                             // happening in the game.
+   | |_____________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/MoreGame/Classes/ACTION_Errand.uc:19:33
+   |
+19 |       EEA_ErrandGoalMet_UniqueTag,            // An errand goal has been met.  This can be
+   |  _____________________________________________-
+20 | |                                             // used to complete errand goals that are
+21 | |                                             // based on ErrrandGoalTag.
+   | |_______________________________________________________________________-
+   |
+
+warning[N004]: Boolean variable name "Is" should begin with a "b" [bool-name-prefix]
+  --> rebuild/MoreGame/Classes/ACTION_IfGameState.uc:29:18
+   |
+29 | var(Action) bool Is;
+   |                  --
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/MoreGame/Classes/ACTION_IfGameState.uc:44:16
+   |
+44 |                 bResult = (game.TheGameState.bFirstLevelOfGame == Is);
+   |                            -----------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/MoreGame/Classes/ACTION_IfGameState.uc:48:16
+   |
+48 |                 bResult = (game.TheGameState.bFirstLevelOfDay == Is);
+   |                            ----------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/MoreGame/Classes/ACTION_IfGameState.uc:52:16
+   |
+52 |                 bResult = (game.TheGameState.bNiceDude == Is);
+   |                            ---------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/MoreGame/Classes/ACTION_IfGameState.uc:56:16
+   |
+56 |                 bResult = ((game.GetCurrentDay() == Number-1) == Is);
+   |                            ----------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/MoreGame/Classes/ACTION_IfGameState.uc:60:16
+   |
+60 |                 bResult = (game.IsDay(Name) == Is);
+   |                            ----------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/MoreGame/Classes/ACTION_IfGameState.uc:64:16
+   |
+64 |                 bResult = (game.IsErrandCompleted(Name) == Is);
+   |                            ----------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/MoreGame/Classes/ACTION_IfGameState.uc:68:16
+   |
+68 |                 bResult = (game.IsErrandActivate(Name) == Is);
+   |                            ---------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/MoreGame/Classes/ACTION_IfGameState.uc:72:16
+   |
+72 |                 bResult = ((game.TheGameState.CopsWantPlayer() > 0) == Is);
+   |                            ----------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/MoreGame/Classes/ACTION_IfGameState.uc:76:16
+   |
+76 |                 bResult = (game.TheGameState.bIsApocalypse == Is);
+   |                            -------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/MoreGame/Classes/ACTION_IfGameState.uc:84:16
+   |
+84 |                 bResult = (game.InLudicrousDifficulty()) == Is;
+   |                            ----------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/MoreGame/Classes/ACTION_IfPlayerWeaponState.uc:20:14
+   |
+20 |         bResult = (p2p.MyPawn.Weapon.class == WeaponClass);
+   |                    --------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/MoreGame/Classes/ACTION_Notify.uc:16:28
+   |
+16 |       ENT_ArrestPlayerInJail,         // The player has hit a trigger which we want to call a function
+   |  _____________________________________-
+17 | |                                     // that makes all cops that see him want to arrest him. Because he's
+18 | |                                     // either escaped jail or illegally back around the cells.
+   | |______________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/MoreGame/Classes/ACTION_Notify.uc:19:31
+   |
+19 |       ENT_DontArrestPlayerInJail,     // It's okay again if the player walks around in this area of the jail.
+   |  _____________________________________-
+20 | |                                     // So set the variable back.
+   | |________________________________________________________________-
+   |
+
+warning[R004]: Redundant specification of default value (0) of variable (NewHealth) declared in this class [redundant-default-value]
+  --> rebuild/MoreGame/Classes/ACTION_PawnHealth.uc:99:2
+   |
+99 |     NewHealth=0
+   |     -----------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (NewHealthMax) declared in this class [redundant-default-value]
+   --> rebuild/MoreGame/Classes/ACTION_PawnHealth.uc:100:2
+    |
+100 |     NewHealthMax=0
+    |     --------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bNewHealthMaxAsPercent) declared in this class [redundant-default-value]
+   --> rebuild/MoreGame/Classes/ACTION_PawnHealth.uc:102:2
+    |
+102 |     bNewHealthMaxAsPercent=false
+    |     ----------------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+error[syntax]: expected unqualified_identifier, numeric_literal, literal, class_type, default_access, static_access, global_call, monadic_pre_verb, parenthetical_expression, or new
+  --> rebuild/MoreGame/Classes/ACTION_PropAnimated.uc:35:3
+   |
+35 |         {
+   |         ^
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/MoreGame/Classes/ACTION_SuppressWeaponChangeSound.uc:14:31
+   |
+14 |         P2Pawn(C.Pawn).SpawnTime = (C.Level.TimeSeconds + SuppressDuration - 1.0);
+   |                                     --------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/CatnipMarker.uc:10:1
+   |
+10 | / defaultproperties
+11 | | {
+12 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+error[syntax]: expected unqualified_identifier, numeric_literal, literal, class_type, default_access, static_access, global_call, monadic_pre_verb, parenthetical_expression, or new
+   --> rebuild/MoreGame/Classes/ChangeViewTrigger.uc:170:2
+    |
+170 |     {
+    |     ^
+    |
+
+warning[R009]: Local variable "LockedThisSide" is never used [unused-local]
+  --> rebuild/MoreGame/Classes/DudeDoor.uc:35:13
+   |
+35 |     local byte LockedThisSide;
+   |                --------------
+   |
+
+warning[N004]: Boolean variable name "ret" should begin with a "b" [bool-name-prefix]
+  --> rebuild/MoreGame/Classes/DudeDoor.uc:36:13
+   |
+36 |     local bool ret;
+   |                ---
+   |
+
+warning[R009]: Local variable "ret" is never used [unused-local]
+  --> rebuild/MoreGame/Classes/DudeDoor.uc:36:13
+   |
+36 |     local bool ret;
+   |                ---
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/DudeDoor.uc:69:1
+   |
+69 | / defaultproperties
+70 | | {
+71 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalCompleteSuberrands.uc:44:1
+   |
+44 | / defaultproperties
+45 | | {
+46 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R017]: CheckForErrandUse only returns the default value, which it would return without a body [redundant-default-return]
+  --> rebuild/MoreGame/Classes/ErrandGoalDropOffPickup.uc:54:2
+   |
+54 |     return false;
+   |     -------------
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalDropOffPickup.uc:58:1
+   |
+58 | / defaultproperties
+59 | | {
+60 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalGetAmmoMax.uc:70:1
+   |
+70 | / defaultproperties
+71 | | {
+72 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalGetInvClass.uc:35:1
+   |
+35 | / defaultproperties
+36 | | {
+37 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/MoreGame/Classes/ErrandGoalGetInvClassFromPerson.uc:14:27
+   |
+14 |   var ()name TalkToMeTag;         // If the person you're talking to is has
+   |  _________________________________-
+15 | |                                 // this tag, then you're done
+   | |_____________________________________________________________-
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalGetInvClassFromPerson.uc:38:1
+   |
+38 | / defaultproperties
+39 | | {
+40 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/MoreGame/Classes/ErrandGoalGetPickup.uc:13:30
+   |
+13 |   var () Name PickupClassName;    // Class of item we want to trigger
+   |  _________________________________-
+14 | |                                 // the end of the errand
+   | |________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/MoreGame/Classes/ErrandGoalGetPickup.uc:15:26
+   |
+15 |   var () Name PickupTag;          // Tag for specific item we want to trigger, if this
+   |  _________________________________-
+16 | |                                 // isn't set, then the pickup class type must be 
+   | |_________________________________________________________________________________-
+   |
+
+warning[N006]: "Pick" is declared as "pick" [identifier-case-mismatch]
+  --> rebuild/MoreGame/Classes/ErrandGoalGetPickup.uc:39:30
+   |
+39 |                 if ((pick != pcheck) && (Pick.Tag == PickupTag || (PickupClassName != '' && Pick.IsA(PickupClassName))))
+   |                                          ----
+   |
+   = help: Replace with `pick` (fixable with --fix)
+
+warning[N006]: "Pick" is declared as "pick" [identifier-case-mismatch]
+  --> rebuild/MoreGame/Classes/ErrandGoalGetPickup.uc:39:81
+   |
+39 |                 if ((pick != pcheck) && (Pick.Tag == PickupTag || (PickupClassName != '' && Pick.IsA(PickupClassName))))
+   |                                                                                             ----
+   |
+   = help: Replace with `pick` (fixable with --fix)
+
+warning[N006]: "Pick" is declared as "pick" [identifier-case-mismatch]
+  --> rebuild/MoreGame/Classes/ErrandGoalGetPickup.uc:41:26
+   |
+41 |                     if (P2PowerupPickup(Pick) != None)
+   |                                         ----
+   |
+   = help: Replace with `pick` (fixable with --fix)
+
+warning[N006]: "Pick" is declared as "pick" [identifier-case-mismatch]
+  --> rebuild/MoreGame/Classes/ErrandGoalGetPickup.uc:42:23
+   |
+42 |                         P2PowerupPickup(Pick).bUseForErrands = false;
+   |                                         ----
+   |
+   = help: Replace with `pick` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalGetPickup.uc:64:1
+   |
+64 | / defaultproperties
+65 | | {
+66 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/MoreGame/Classes/ErrandGoalGiveInventory.uc:13:28
+   |
+13 |   var () Name InvClassName;       // Class of item we want to trigger
+   |  _________________________________-
+14 | |                                 // the end of the errand
+   | |________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/MoreGame/Classes/ErrandGoalGiveInventory.uc:15:27
+   |
+15 |   var () Name GiveToMeTag;        // If this is specified, check it to make sure the
+   |  _________________________________-
+16 | |                                 // person you're giving this to, is the right one
+   | |_________________________________________________________________________________-
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalGiveInventory.uc:60:1
+   |
+60 | / defaultproperties
+61 | | {
+62 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/MoreGame/Classes/ErrandGoalKillMe.uc:13:25
+   |
+13 |   var ()name KillMeTag;           // Uniquely tagged person that must die for you
+   |  _________________________________-
+14 | |                                 // to complete the errand. 
+   | |___________________________________________________________-
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalKillMe.uc:31:1
+   |
+31 | / defaultproperties
+32 | | {
+33 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalTag.uc:38:1
+   |
+38 | / defaultproperties
+39 | | {
+40 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/MoreGame/Classes/ErrandGoalTalkTo.uc:14:27
+   |
+14 |   var ()name TalkToMeTag;         // If the person you're talking to is has
+   |  _________________________________-
+15 | |                                 // this tag, then you're done
+   | |_____________________________________________________________-
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalTalkTo.uc:31:1
+   |
+31 | / defaultproperties
+32 | | {
+33 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalTriggeredAction.uc:10:1
+   |
+10 | / defaultproperties
+11 | | {
+12 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalUrineQuotaMet.uc:30:1
+   |
+30 | / defaultproperties
+31 | | {
+32 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/MoreGame/Classes/ErrandGoalUseUpInventory.uc:59:1
+   |
+59 | / defaultproperties
+60 | | {
+61 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (AmountToAdd) declared in this class [redundant-default-value]
+   --> rebuild/MoreGame/Classes/PickupSpawner.uc:144:2
+    |
+144 |     AmountToAdd=0
+    |     -------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bTainted) declared in this class [redundant-default-value]
+   --> rebuild/MoreGame/Classes/PickupSpawner.uc:145:2
+    |
+145 |     bTainted=False
+    |     --------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[N006]: "TimetoShrinkTarget" is declared as "TimeToShrinkTarget" [identifier-case-mismatch]
+   --> rebuild/MoreGame/Classes/ResizeHelper.uc:104:45
+    |
+104 |         if (Level.TimeSeconds - ShrinkTimeStart > TimetoShrinkTarget)
+    |                                                   ------------------
+    |
+    = help: Replace with `TimeToShrinkTarget` (fixable with --fix)
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> rebuild/MoreGame/Classes/Strippers.uc:5:7
+   |
+ 5 |   var() enum ActionType
+   |  _______-
+ 6 | | {
+ 7 | |     AT_None,
+ 8 | |     AT_OnBed,
+ 9 | |     AT_Stand,
+10 | |     AT_Dance
+11 | | } MyAction;
+   | |_-
+   |
+
+warning[S016]: GetAnimCheer returns a value, but not every path through it ends in `return` [missing-return]
+  --> rebuild/MoreGame/Classes/Strippers.uc:31:25
+   |
+31 | simulated function name GetAnimCheer()
+   |                         ------------
+   |
+
+warning[R009]: Local variable "p2p" is never used [unused-local]
+  --> rebuild/MoreGame/Classes/TriggerApocalypse.uc:22:17
+   |
+22 |     local P2Player p2p;
+   |                    ---
+   |
+
+warning[R009]: Local variable "hud" is never used [unused-local]
+  --> rebuild/MoreGame/Classes/TriggerApocalypse.uc:23:14
+   |
+23 |     local P2HUD hud;
+   |                 ---
+   |
+
+warning[R009]: Local variable "hud" is never used [unused-local]
+  --> rebuild/MoreGame/Classes/TriggerMapReminder.uc:30:14
+   |
+30 |     local P2HUD hud;
+   |                 ---
+   |
+
+warning[R009]: Local variable "p2p" is never used [unused-local]
+  --> rebuild/MoreGame/Classes/TriggeredHint.uc:28:17
+   |
+28 |     local P2Player p2p;
+   |                    ---
+   |
+
+warning[R009]: Local variable "hud" is never used [unused-local]
+  --> rebuild/MoreGame/Classes/TriggeredHint.uc:29:14
+   |
+29 |     local P2HUD hud;
+   |                 ---
+   |
+
+37 problems can be fixed with `usagi lint --fix` (preview with `--diff`)
+D001   continued-trailing-comment                     11 problems in      7 files
+N003   enum-name-prefix                                1 problems in      1 files
+N004   bool-name-prefix                                3 problems in      3 files
+N006   identifier-case-mismatch                        5 problems in      2 files
+R002   redundant-parentheses                          12 problems in      3 files
+R004   redundant-default-value                         5 problems in      2 files
+R005   empty-defaultproperties                        15 problems in     15 files
+R009   unused-local                                    7 problems in      4 files
+R017   redundant-default-return                        1 problems in      1 files
+S016   missing-return                                  1 problems in      1 files
+syntax syntax-error                                    2 problems in      2 files
+project: 64 classes
+  classes that extend a class that isn't in the project: 60
+    Actor                                         2
+    BlockingVolume                                1
+    DesiredThingMarker                            1
+    DoorMover                                     1
+    ErrandGoal                                   10
+    Keypoint                                      2
+    LineOfSightTrigger                            1
+    P2ScriptedAction                             23
+    PhysicsVolume                                 1
+    Projector                                     1
+    Prop                                          2
+    ScriptedAction                                5
+    Spawner                                       1
+    TimedMarker                                   2
+    Trigger                                       6
+    Triggers                                      1

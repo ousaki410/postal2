@@ -1,0 +1,1889 @@
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/GameTypes/Classes/AWCheatManager.uc:8:1
+   |
+ 8 | / defaultproperties
+ 9 | | {
+10 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/GameTypes/Classes/AWDoorMover.uc:8:1
+   |
+ 8 | / defaultproperties
+ 9 | | {
+10 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/GameTypes/Classes/AWDudePlayer.uc:83:7
+   |
+83 |     if ((P2GameInfoSingle(Level.Game).TheGameState).bDualWield)
+   |          -----------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "GWeap" is declared as "Gweap" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/AWDudePlayer.uc:245:4
+    |
+245 |             GWeap = GaryHeadWeapon(AWDude(Pawn).FindInventoryType(GWeapClass));
+    |             -----
+    |
+    = help: Replace with `Gweap` (fixable with --fix)
+
+warning[N006]: "GWeap" is declared as "Gweap" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/AWDudePlayer.uc:246:7
+    |
+246 |             if(GWeap != None)
+    |                -----
+    |
+    = help: Replace with `Gweap` (fixable with --fix)
+
+warning[N006]: "GWeap" is declared as "Gweap" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/AWDudePlayer.uc:250:6
+    |
+250 |                     GWeap.RemoveMe();
+    |                     -----
+    |
+    = help: Replace with `Gweap` (fixable with --fix)
+
+warning[N006]: "GWeap" is declared as "Gweap" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/AWDudePlayer.uc:252:6
+    |
+252 |                     GWeap.RemoveMe2();
+    |                     -----
+    |
+    = help: Replace with `Gweap` (fixable with --fix)
+
+warning[R009]: Local variable "checkcoords" is never used [unused-local]
+   --> rebuild/GameTypes/Classes/AWDudePlayer.uc:326:15
+    |
+326 |     local coords checkcoords;
+    |                  -----------
+    |
+
+warning[N006]: "HeadStartEffects" is declared as "headstarteffects" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/AWDudePlayer.uc:386:4
+    |
+386 |             HeadStartEffects = spawn(HeadStartClass,MyPawn,,MyPawn.Location);
+    |             ----------------
+    |
+    = help: Replace with `headstarteffects` (fixable with --fix)
+
+warning[N006]: "HeadStartEffects" is declared as "headstarteffects" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/AWDudePlayer.uc:387:4
+    |
+387 |             HeadStartEffects.SetBase(MyPawn);
+    |             ----------------
+    |
+    = help: Replace with `headstarteffects` (fixable with --fix)
+
+warning[R017]: AllowReminderHints only returns the default value, which it would return without a body [redundant-default-return]
+  --> rebuild/GameTypes/Classes/AWGameSP.uc:20:2
+   |
+20 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[S010]: PlayerInvList(0) is assigned more than once; only the last value is used [duplicate-default-property]
+   --> rebuild/GameTypes/Classes/AWGameSP.uc:115:3
+    |
+115 |         PlayerInvList(0)=(InvClassName="Inventory.RocketCamInv",bEnhancedOnly=true)
+    |         ---------------------------------------------------------------------------
+    |
+
+warning[N006]: "SundayURL" is declared as "SundayUrl" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/AWGameSP.uc:124:2
+    |
+124 |     SundayURL="VincesHouse.fuk#Pad1?peer"
+    |     ---------
+    |
+    = help: Replace with `SundayUrl` (fixable with --fix)
+
+warning[N006]: "invadd" is declared as "InvAdd" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/AWGameSPFinal.uc:24:4
+   |
+24 |             invadd = PlayerPawn.CreateInventoryByClass(class'RadarInv');
+   |             ------
+   |
+   = help: Replace with `InvAdd` (fixable with --fix)
+
+warning[N006]: "invadd" is declared as "InvAdd" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/AWGameSPFinal.uc:27:25
+   |
+27 |             ppinv = P2PowerupInv(invadd);
+   |                                  ------
+   |
+   = help: Replace with `InvAdd` (fixable with --fix)
+
+warning[N006]: "CheckDudeHeadSkin" is declared as "CheckDudeHeadskin" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/AWGameSPFinal.uc:43:2
+   |
+43 |     CheckDudeHeadSkin();    // xPatch:
+   |     -----------------
+   |
+   = help: Replace with `CheckDudeHeadskin` (fixable with --fix)
+
+warning[N006]: "CheckDudeHeadSkin" is declared as "CheckDudeHeadskin" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/AWGameSPFinal.uc:88:2
+   |
+88 |     CheckDudeHeadSkin();
+   |     -----------------
+   |
+   = help: Replace with `CheckDudeHeadskin` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/GameTypes/Classes/AWGameState.uc:13:33
+   |
+13 |   var travel int BryanSurvived;           // If RWS Bryan doesn't get killed in the Vince House level
+   |  _________________________________________-
+14 | |                                         // defaults to 1.0, which says he's alive. When he dies
+15 | |                                         // he tells the player about it so he can count it up.
+   | |______________________________________________________________________________________________-
+   |
+
+warning[R018]: FinishKillCount has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/GameTypes/Classes/AWGameState.uc:64:1
+   |
+64 | / {
+65 | |     /*
+66 | |     //log(self$" finish kill count, time "$KillTime$" tag "$KillTag$" cow tag "$CowKillTag);
+67 | |     if(KillTag == CowKillTag)
+68 | |         KillCowsTime = KillTime;
+69 | |     else if(KillTag == ElephantsKillTag)
+70 | |         KillElephantsTime = KillTime;
+71 | |     //log(self$" cow time "$KillCowsTime$" ele "$KillElephantsTime);
+72 | | */
+73 | | }
+   | |_-
+   |
+
+warning[R012]: Redundant `self.` qualifier [redundant-self]
+  --> rebuild/GameTypes/Classes/AWMover.uc:22:4
+   |
+22 |             self.Trigger(self, instigatedBy);
+   |             -----
+   |
+   = help: Remove `self.` (fixable with --fix)
+
+warning[R017]: WeekendOnlyGame only returns the default value, which it would return without a body [redundant-default-return]
+  --> rebuild/GameTypes/Classes/AWPGameInfo.uc:45:2
+   |
+45 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "SundayURL" is declared as "SundayUrl" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/AWPGameInfo.uc:177:2
+    |
+177 |     SundayURL="VincesHouse.fuk#Pad1?peer"
+    |     ---------
+    |
+    = help: Replace with `SundayUrl` (fixable with --fix)
+
+warning[R009]: Local variable "i" is never used [unused-local]
+  --> rebuild/GameTypes/Classes/AWPStatsScreen.uc:10:12
+   |
+10 |     local int i, CheckStatNum;
+   |               -
+   |
+
+warning[N006]: "UseInfo" is declared as "useinfo" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/AWPStatsScreen.uc:19:2
+   |
+19 |     UseInfo = GetGameSingle();
+   |     -------
+   |
+   = help: Replace with `useinfo` (fixable with --fix)
+
+warning[N006]: "canvas" is declared as "Canvas" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/AWPStatsScreen.uc:33:63
+   |
+33 |     NearestFourByThree = GetPlayer().GetFourByThreeResolution(canvas);
+   |                                                               ------
+   |
+   = help: Replace with `Canvas` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/GameTypes/Classes/AWPStatsScreen.uc:34:13
+   |
+34 |     OffsetX = ((canvas.ClipX - NearestFourByThree) /2);
+   |                --------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "canvas" is declared as "Canvas" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/AWPStatsScreen.uc:34:14
+   |
+34 |     OffsetX = ((canvas.ClipX - NearestFourByThree) /2);
+   |                 ------
+   |
+   = help: Replace with `Canvas` (fixable with --fix)
+
+warning[N006]: "UseInfo" is declared as "useinfo" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/AWPStatsScreen.uc:268:6
+    |
+268 |     if (UseInfo.FinallyOver())
+    |         -------
+    |
+    = help: Replace with `useinfo` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/GameTypes/Classes/AWPlayer.uc:9:1
+   |
+ 9 | / defaultproperties
+10 | | {
+11 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/AWPostalDude.uc:465:14
+    |
+465 |     TossVel.z+=(FRand()*255);
+    |                 -----------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (ADJUST_RELATIVE_HEAD_Y_OLD) declared in this class [redundant-default-value]
+   --> rebuild/GameTypes/Classes/AWPostalDude.uc:510:2
+    |
+510 |     ADJUST_RELATIVE_HEAD_Y_OLD=0
+    |     ----------------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R009]: Local variable "i" is never used [unused-local]
+  --> rebuild/GameTypes/Classes/AWStatsScreen.uc:81:12
+   |
+81 |     local int i, CheckStatNum;
+   |               -
+   |
+
+warning[N006]: "canvas" is declared as "Canvas" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/AWStatsScreen.uc:109:63
+    |
+109 |     NearestFourByThree = GetPlayer().GetFourByThreeResolution(canvas);
+    |                                                               ------
+    |
+    = help: Replace with `Canvas` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/AWStatsScreen.uc:110:13
+    |
+110 |     OffsetX = ((canvas.ClipX - NearestFourByThree) /2);
+    |                --------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "canvas" is declared as "Canvas" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/AWStatsScreen.uc:110:14
+    |
+110 |     OffsetX = ((canvas.ClipX - NearestFourByThree) /2);
+    |                 ------
+    |
+    = help: Replace with `Canvas` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/GameTypes/Classes/AWTrigger.uc:11:30
+   |
+11 |   var ()int TimesTillTrigger;     // Number of times you can be triggered before you trigger
+   |  _________________________________-
+12 | |                                 // your event. Must be in CountTriggers state to work.
+   | |______________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/GameTypes/Classes/AWTrigger.uc:14:22
+   |
+14 |   var int UseTimes;               // To preserve TimesTillTrigger as the max, we use this during
+   |  _________________________________-
+15 | |                                 // actual triggers
+   | |__________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/GameTypes/Classes/AWTrigger.uc:16:29
+   |
+16 |   var DudePlayer      PlayerWatch;// If a dude player is using us to count kills, notify him when
+   |  _________________________________-
+17 | |                                 // we're done
+   | |_____________________________________________-
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/GameTypes/Classes/AWTrigger.uc:27:8
+   |
+27 |         if ((bUniqueActorsOnly) && (LastTriggerActor == Other))
+   |              -----------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "usetex" is never used [unused-local]
+  --> rebuild/GameTypes/Classes/AWWrapHUD.uc:24:16
+   |
+24 |     local Texture usetex;
+   |                   ------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "ACH_Y_1"). [const-name-case]
+  --> rebuild/GameTypes/Classes/AchievementHUD.uc:15:1
+   |
+15 | const ACH_Y1 = 0.83;
+   | --------------------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/GameTypes/Classes/AchievementHUD.uc:84:12
+   |
+84 |         PosX += (AchIcon.USize * Scale + SPACING_X * CanvasWidth);
+   |                  -----------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+  --> rebuild/GameTypes/Classes/ChameleonPlus.uc:83:10
+   |
+83 | function dlog(string S, optional name N)
+   |          ----
+   |
+
+warning[S005]: `if` condition is a constant [constant-condition]
+  --> rebuild/GameTypes/Classes/ChameleonPlus.uc:85:6
+   |
+85 |     if (false)
+   |         -----
+   |
+
+warning[R009]: Local variable "bUse" is never used [unused-local]
+  --> rebuild/GameTypes/Classes/ChameleonPlus.uc:98:13
+   |
+98 |     local bool bUse;
+   |                ----
+   |
+
+warning[R009]: Local variable "bHasHat" is never used [unused-local]
+  --> rebuild/GameTypes/Classes/ChameleonPlus.uc:99:13
+   |
+99 |     local bool bHasHat;
+   |                -------
+   |
+
+warning[R009]: Local variable "bHasGlasses" is never used [unused-local]
+   --> rebuild/GameTypes/Classes/ChameleonPlus.uc:100:13
+    |
+100 |     local bool bHasGlasses;
+    |                -----------
+    |
+
+warning[R009]: Local variable "NewScale" is never used [unused-local]
+   --> rebuild/GameTypes/Classes/ChameleonPlus.uc:101:15
+    |
+101 |     local vector NewScale;
+    |                  --------
+    |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> rebuild/GameTypes/Classes/CreditsGameInfoP2.uc:5:7
+  |
+5 | class CreditsGameInfoP2 extends GameSinglePlayer;
+  |       -----------------
+  |
+
+warning[R017]: IsPreGame only returns the default value, which it would return without a body [redundant-default-return]
+  --> rebuild/GameTypes/Classes/CreditsGameInfoP2.uc:30:2
+   |
+30 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+error[syntax]: expected var_size
+  --> rebuild/GameTypes/Classes/DialogLoader.uc:21:24
+   |
+21 | var ()globalconfig int PreloadDialogOnStartup;
+   |                        ^
+   |
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/DudePlayer.uc:232:22
+    |
+232 |     if (class<P2Damage>(DamageType) != None)
+    |                         ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/DudePlayer.uc:233:26
+    |
+233 |         return class<P2Damage>(DamageType).Default.bDamageStopsPiss;        
+    |                                ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/DudePlayer.uc:252:23
+    |
+252 |             && DamageStopsPiss(DamageType))
+    |                                ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[R009]: Local variable "inv" is never used [unused-local]
+   --> rebuild/GameTypes/Classes/DudePlayer.uc:321:18
+    |
+321 |     local Inventory inv;
+    |                     ---
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/DudePlayer.uc:474:10
+    |
+474 |     return (class<ClothesInv>(CurrentClothes).Default.bIsCopUniform);
+    |             -------------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/DudePlayer.uc:482:10
+    |
+482 |     return (ClassIsChildOf(CurrentClothes, class'GimpClothesInv'));
+    |             -----------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "PossiblePendingWeapon" is never used [unused-local]
+   --> rebuild/GameTypes/Classes/DudePlayer.uc:696:17
+    |
+696 |     local P2Weapon PossiblePendingWeapon;
+    |                    ---------------------
+    |
+
+warning[R009]: Local variable "usedot" is never used [unused-local]
+   --> rebuild/GameTypes/Classes/DudePlayer.uc:962:35
+    |
+962 |     local float keepdist, checkdist, usedot;
+    |                                      ------
+    |
+
+warning[N006]: "checkpawn" is declared as "CheckPawn" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:1325:8
+     |
+1325 |         if (!checkpawn.bPlayer
+     |              ---------
+     |
+     = help: Replace with `CheckPawn` (fixable with --fix)
+
+warning[R010]: Local variable "useoffset" is assigned to, but its value is never used [local-set-but-never-used]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:1474:14
+     |
+1474 |     local float useoffset;
+     |                 ---------
+     |
+
+warning[R018]: GetKillCountVals has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:1701:2
+     |
+1701 | /     {
+1702 | |         UseMax = KillTrigger.TimesTillTrigger;
+1703 | |         UseCount = KillTrigger.UseTimes;
+1704 | |     }
+1705 | |     */
+1706 | | }
+     | |_-
+     |
+
+warning[N006]: "StartTime" is declared as "starttime" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:1725:26
+     |
+1725 |     Super.SetupDualWielding(StartTime);
+     |                             ---------
+     |
+     = help: Replace with `starttime` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:1985:34
+     |
+1985 |     if((WeaponSelector != None) && (WeaponSelector.ValidIndexesSelected())
+     |                                     -------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2000:34
+     |
+2000 |     if((WeaponSelector != None) && (WeaponSelector.ValidIndexesSelected())
+     |                                     -------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R010]: Local variable "peoplecount" is assigned to, but its value is never used [local-set-but-never-used]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2081:12
+     |
+2081 |     local int peoplecount;
+     |               -----------
+     |
+
+warning[S003]: Variable is assigned to itself [self-assignment]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2249:4
+     |
+2249 |             ViewDist = ViewDist;
+     |             -------------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2259:31
+     |
+2259 | static final function rotator xRotatorSpringInterpFixed(rotator Dest, rotator Current, float Delta, optional float SpringConst)
+     |                               -------------------------
+     |
+
+warning[N006]: "deltaTime" is declared as "DeltaTime" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2314:13
+     |
+2314 |         ViewShake(deltaTime);
+     |                   ---------
+     |
+     = help: Replace with `DeltaTime` (fixable with --fix)
+
+warning[N006]: "deltaTime" is declared as "DeltaTime" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2411:12
+     |
+2411 |     ViewShake(deltaTime);
+     |               ---------
+     |
+     = help: Replace with `DeltaTime` (fixable with --fix)
+
+warning[N006]: "deltaTime" is declared as "DeltaTime" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2412:12
+     |
+2412 |     ViewFlash(deltaTime);
+     |               ---------
+     |
+     = help: Replace with `DeltaTime` (fixable with --fix)
+
+warning[N006]: "NewRotation" is declared as "newRotation" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2414:2
+     |
+2414 |     NewRotation = ViewRotation;
+     |     -----------
+     |
+     = help: Replace with `newRotation` (fixable with --fix)
+
+warning[N006]: "NewRotation" is declared as "newRotation" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2415:2
+     |
+2415 |     NewRotation.Roll = Rotation.Roll;
+     |     -----------
+     |
+     = help: Replace with `newRotation` (fixable with --fix)
+
+warning[N006]: "NewRotation" is declared as "newRotation" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2418:18
+     |
+2418 |         FaceRotationEx(NewRotation, deltatime);
+     |                        -----------
+     |
+     = help: Replace with `newRotation` (fixable with --fix)
+
+warning[N006]: "deltatime" is declared as "DeltaTime" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2418:31
+     |
+2418 |         FaceRotationEx(NewRotation, deltatime);
+     |                                     ---------
+     |
+     = help: Replace with `DeltaTime` (fixable with --fix)
+
+warning[N006]: "BestDist" is declared as "bestDist" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2450:3
+     |
+2450 |         BestDist = VSize(BestTarget.Location - Pawn.Location);
+     |         --------
+     |
+     = help: Replace with `bestDist` (fixable with --fix)
+
+warning[N006]: "BestDist" is declared as "bestDist" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2512:3
+     |
+2512 |         BestDist = vsize(BestTarget.Location + BestTarget.Velocity * FMin(2, 0.02 + BestDist/projSpeed) - projStart);
+     |         --------
+     |
+     = help: Replace with `bestDist` (fixable with --fix)
+
+warning[N006]: "BestDist" is declared as "bestDist" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2512:79
+     |
+2512 |         BestDist = vsize(BestTarget.Location + BestTarget.Velocity * FMin(2, 0.02 + BestDist/projSpeed) - projStart);
+     |                                                                                     --------
+     |
+     = help: Replace with `bestDist` (fixable with --fix)
+
+warning[N006]: "projSpeed" is declared as "projspeed" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2512:88
+     |
+2512 |         BestDist = vsize(BestTarget.Location + BestTarget.Velocity * FMin(2, 0.02 + BestDist/projSpeed) - projStart);
+     |                                                                                              ---------
+     |
+     = help: Replace with `projspeed` (fixable with --fix)
+
+warning[N006]: "BestDist" is declared as "bestDist" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2514:72
+     |
+2514 |         FireDir = BestTarget.Location + BestTarget.Velocity * FMin(2, 0.02 + BestDist/projSpeed) - projStart;
+     |                                                                              --------
+     |
+     = help: Replace with `bestDist` (fixable with --fix)
+
+warning[N006]: "projSpeed" is declared as "projspeed" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2514:81
+     |
+2514 |         FireDir = BestTarget.Location + BestTarget.Velocity * FMin(2, 0.02 + BestDist/projSpeed) - projStart;
+     |                                                                                       ---------
+     |
+     = help: Replace with `projspeed` (fixable with --fix)
+
+warning[N006]: "BestDist" is declared as "bestDist" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2518:49
+     |
+2518 |             && ((BestTarget.Velocity != vect(0,0,0)) || (BestDist > 1500)) )
+     |                                                          --------
+     |
+     = help: Replace with `bestDist` (fixable with --fix)
+
+warning[N006]: "projstart" is declared as "projStart" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/DudePlayer.uc:2522:44
+     |
+2522 |                 && FastTrace(HitLocation + vect(0,0,4),projstart) )
+     |                                                        ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "invadd" is declared as "InvAdd" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/EmptyGameInfo.uc:25:3
+   |
+25 |         invadd = PlayerPawn.CreateInventoryByClass(class'RadarInv');
+   |         ------
+   |
+   = help: Replace with `InvAdd` (fixable with --fix)
+
+warning[N006]: "invadd" is declared as "InvAdd" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/EmptyGameInfo.uc:28:24
+   |
+28 |         ppinv = P2PowerupInv(invadd);
+   |                              ------
+   |
+   = help: Replace with `InvAdd` (fixable with --fix)
+
+warning[N006]: "CheckDudeHeadSkin" is declared as "CheckDudeHeadskin" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/GameSinglePlayer.uc:46:2
+   |
+46 |     CheckDudeHeadSkin();
+   |     -----------------
+   |
+   = help: Replace with `CheckDudeHeadskin` (fixable with --fix)
+
+warning[R009]: Local variable "clothes" is never used [unused-local]
+  --> rebuild/GameTypes/Classes/GameSinglePlayer.uc:72:22
+   |
+72 |     local ClothesPickup clothes;
+   |                         -------
+   |
+
+warning[N006]: "invadd" is declared as "InvAdd" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/GameSinglePlayer.uc:95:5
+   |
+95 |                 invadd = PlayerPawn.FindInventoryType(class'RadarInv');
+   |                 ------
+   |
+   = help: Replace with `InvAdd` (fixable with --fix)
+
+warning[N006]: "invadd" is declared as "InvAdd" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/GameSinglePlayer.uc:96:8
+   |
+96 |                 if(invadd == None)
+   |                    ------
+   |
+   = help: Replace with `InvAdd` (fixable with --fix)
+
+warning[N006]: "invadd" is declared as "InvAdd" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/GameSinglePlayer.uc:97:6
+   |
+97 |                     invadd = PlayerPawn.CreateInventoryByClass(class'RadarInv');
+   |                     ------
+   |
+   = help: Replace with `InvAdd` (fixable with --fix)
+
+warning[N006]: "invadd" is declared as "InvAdd" [identifier-case-mismatch]
+  --> rebuild/GameTypes/Classes/GameSinglePlayer.uc:99:26
+   |
+99 |                 ppinv = P2PowerupInv(invadd);
+   |                                      ------
+   |
+   = help: Replace with `InvAdd` (fixable with --fix)
+
+warning[N006]: "invadd" is declared as "InvAdd" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/GameSinglePlayer.uc:107:4
+    |
+107 |             invadd = PlayerPawn.CreateInventoryByClass(class'RadarInv');
+    |             ------
+    |
+    = help: Replace with `InvAdd` (fixable with --fix)
+
+warning[N006]: "invadd" is declared as "InvAdd" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/GameSinglePlayer.uc:110:25
+    |
+110 |             ppinv = P2PowerupInv(invadd);
+    |                                  ------
+    |
+    = help: Replace with `InvAdd` (fixable with --fix)
+
+warning[N006]: "CheckDudeHeadSkin" is declared as "CheckDudeHeadskin" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/GameSinglePlayer.uc:147:2
+    |
+147 |     CheckDudeHeadSkin();
+    |     -----------------
+    |
+    = help: Replace with `CheckDudeHeadskin` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/GameSinglePlayer.uc:279:14
+    |
+279 |                 tempf = (0.5*CAT_MAKE_RANGE_XY);
+    |                          ---------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "Dir" is declared as "dir" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/GameSinglePlayer.uc:292:6
+    |
+292 |                     Dir = vector(catr.Rotation);
+    |                     ---
+    |
+    = help: Replace with `dir` (fixable with --fix)
+
+warning[N006]: "Dir" is declared as "dir" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/GameSinglePlayer.uc:293:39
+    |
+293 |                     catr.Velocity = CAT_RAIN_SPEED * Dir;
+    |                                                      ---
+    |
+    = help: Replace with `dir` (fixable with --fix)
+
+error[syntax]: expected var_size
+  --> rebuild/GameTypes/Classes/MeshLoader.uc:20:24
+   |
+20 | var ()globalconfig int PreloadMeshesOnStartup;
+   |                        ^
+   |
+
+warning[S021]: this loop never goes round again: every path through its body leaves it [loop-runs-once]
+  --> rebuild/GameTypes/Classes/P2AchievementManager.uc:21:2
+   |
+21 |     while (i < Achievements.Length)
+   |     -----
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/P2AchievementManager.uc:289:7
+    |
+289 |         || (P2GameInfoSingle(Statter.Level.Game).TheGameState.DidPlayerCheat())
+    |             ------------------------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/P2AchievementManager.uc:304:7
+    |
+304 |         || (P2GameInfoSingle(Statter.Level.Game).TheGameState.DidPlayerCheat())
+    |             ------------------------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "i" is never used [unused-local]
+  --> rebuild/GameTypes/Classes/P2CheatManager.uc:69:12
+   |
+69 |     local int i;
+   |               -
+   |
+
+warning[R009]: Local variable "day" is never used [unused-local]
+  --> rebuild/GameTypes/Classes/P2CheatManager.uc:70:12
+   |
+70 |     local int day;
+   |               ---
+   |
+
+warning[R009]: Local variable "Dude" is never used [unused-local]
+  --> rebuild/GameTypes/Classes/P2CheatManager.uc:71:15
+   |
+71 |     local P2Pawn Dude;
+   |                  ----
+   |
+
+warning[R009]: Local variable "inv" is never used [unused-local]
+  --> rebuild/GameTypes/Classes/P2CheatManager.uc:72:18
+   |
+72 |     local Inventory inv;
+   |                     ---
+   |
+
+warning[N006]: "Target" is declared as "target" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:303:30
+    |
+303 |     if (!RecordCheater("WarpTo"@Target,false))
+    |                                 ------
+    |
+    = help: Replace with `target` (fixable with --fix)
+
+warning[N006]: "ActorClass" is declared as "actorclass" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:308:24
+    |
+308 |     foreach DynamicActors(ActorClass, TestActor)
+    |                           ----------
+    |
+    = help: Replace with `actorclass` (fixable with --fix)
+
+warning[N006]: "TestActor" is declared as "testactor" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:308:36
+    |
+308 |     foreach DynamicActors(ActorClass, TestActor)
+    |                                       ---------
+    |
+    = help: Replace with `testactor` (fixable with --fix)
+
+warning[N006]: "TestActor" is declared as "testactor" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:310:17
+    |
+310 |         HitLocation = TestActor.Location;
+    |                       ---------
+    |
+    = help: Replace with `testactor` (fixable with --fix)
+
+warning[N006]: "ThisInv" is declared as "thisinv" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:335:6
+    |
+335 |     if (ThisInv != None)
+    |         -------
+    |
+    = help: Replace with `thisinv` (fixable with --fix)
+
+warning[R018]: AllWeapons has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:394:1
+    |
+394 | / {
+395 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: AllAmmo has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:397:1
+    |
+397 | / {
+398 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: Invisible has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:400:1
+    |
+400 | / {
+401 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: God has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:403:1
+    |
+403 | / {
+404 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: SetJumpZ has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:406:1
+    |
+406 | / {
+407 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: SetGravity has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:409:1
+    |
+409 | / {
+410 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: SetSpeed has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:412:1
+    |
+412 | / {
+413 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: KillAll has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:415:1
+    |
+415 | / {
+416 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: KillPawns has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:418:1
+    |
+418 | / {
+419 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: Loaded has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:450:1
+    |
+450 | / {
+451 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "thisinv" is declared as "ThisInv" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:647:2
+    |
+647 |     thisinv = P2Pawn(Pawn).Inventory;
+    |     -------
+    |
+    = help: Replace with `ThisInv` (fixable with --fix)
+
+warning[N006]: "thisinv" is declared as "ThisInv" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:648:8
+    |
+648 |     while(thisinv != None)
+    |           -------
+    |
+    = help: Replace with `ThisInv` (fixable with --fix)
+
+warning[N006]: "thisinv" is declared as "ThisInv" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:650:15
+    |
+650 |         if(P2Weapon(thisinv) != None)
+    |                     -------
+    |
+    = help: Replace with `ThisInv` (fixable with --fix)
+
+warning[N006]: "thisinv" is declared as "ThisInv" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:652:13
+    |
+652 |             P2Weapon(thisinv).bJustMade=false;
+    |                      -------
+    |
+    = help: Replace with `ThisInv` (fixable with --fix)
+
+warning[N006]: "thisinv" is declared as "ThisInv" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:654:3
+    |
+654 |         thisinv = thisinv.inventory;
+    |         -------
+    |
+    = help: Replace with `ThisInv` (fixable with --fix)
+
+warning[N006]: "thisinv" is declared as "ThisInv" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:654:13
+    |
+654 |         thisinv = thisinv.inventory;
+    |                   -------
+    |
+    = help: Replace with `ThisInv` (fixable with --fix)
+
+warning[R009]: Local variable "TestClass" is never used [unused-local]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:665:25
+    |
+665 |     local class<Inventory> TestClass;
+    |                            ---------
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:666:12
+    |
+666 |     local int i;
+    |               -
+    |
+
+warning[R009]: Local variable "Inv" is never used [unused-local]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:766:18
+    |
+766 |     local Inventory Inv;
+    |                     ---
+    |
+
+warning[N006]: "AlaMode" is declared as "Alamode" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:772:3
+    |
+772 |         AlaMode();
+    |         -------
+    |
+    = help: Replace with `Alamode` (fixable with --fix)
+
+warning[N006]: "LotsaPussy" is declared as "LotsAPussy" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:951:2
+    |
+951 |     LotsaPussy();
+    |     ----------
+    |
+    = help: Replace with `LotsAPussy` (fixable with --fix)
+
+warning[N006]: "LotsaPussy" is declared as "LotsAPussy" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:955:2
+    |
+955 |     LotsaPussy();
+    |     ----------
+    |
+    = help: Replace with `LotsAPussy` (fixable with --fix)
+
+warning[N006]: "LotsaPussy" is declared as "LotsAPussy" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:959:2
+    |
+959 |     LotsaPussy(1);
+    |     ----------
+    |
+    = help: Replace with `LotsAPussy` (fixable with --fix)
+
+warning[R010]: Local variable "invadd" is assigned to, but its value is never used [local-set-but-never-used]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:967:18
+    |
+967 |     local Inventory invadd;
+    |                     ------
+    |
+
+warning[R010]: Local variable "invadd" is assigned to, but its value is never used [local-set-but-never-used]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:981:18
+    |
+981 |     local Inventory invadd;
+    |                     ------
+    |
+
+warning[R010]: Local variable "invadd" is assigned to, but its value is never used [local-set-but-never-used]
+   --> rebuild/GameTypes/Classes/P2CheatManager.uc:996:18
+    |
+996 |     local Inventory invadd;
+    |                     ------
+    |
+
+warning[R009]: Local variable "invadd" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1011:18
+     |
+1011 |     local Inventory invadd;
+     |                     ------
+     |
+
+warning[R009]: Local variable "ppinv" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1012:21
+     |
+1012 |     local P2PowerupInv ppinv;
+     |                        -----
+     |
+
+warning[N006]: "Inv" is declared as "inv" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1198:2
+     |
+1198 |     Inv = MachinegunWeapon(P2Player(Outer).MyPawn.FindInventoryType(class'MachineGunWeapon'));
+     |     ---
+     |
+     = help: Replace with `inv` (fixable with --fix)
+
+warning[N006]: "Inv" is declared as "inv" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1200:5
+     |
+1200 |     if(Inv != None)
+     |        ---
+     |
+     = help: Replace with `inv` (fixable with --fix)
+
+warning[N006]: "First" is declared as "first" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1310:31
+     |
+1310 |                 ClientMessage(ViewingFrom@First.GetHumanReadableName(), 'Event');
+     |                                           -----
+     |
+     = help: Replace with `first` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1315:19
+     |
+1315 |         bBehindView = ( ViewTarget != outer );
+     |                         -------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1513:13
+     |
+1513 |         thisinv = P2P.CreateInventoryByClass(class'MightyFootWeapon');
+     |                   ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1515:13
+     |
+1515 |         thisinv = P2P.CreateInventoryByClass(class'FootWeapon');
+     |                   ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1518:3
+     |
+1518 |         P2P.MyFoot = P2Weapon(thisinv);
+     |         ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1519:3
+     |
+1519 |         P2P.MyFoot.GotoState('Idle');
+     |         ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1520:3
+     |
+1520 |         P2P.MyFoot.bJustMade=false;
+     |         ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1521:6
+     |
+1521 |         if(P2P.Controller != None)
+     |            ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1522:4
+     |
+1522 |             P2P.Controller.NotifyAddInventory(P2P.MyFoot);
+     |             ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1522:38
+     |
+1522 |             P2P.Controller.NotifyAddInventory(P2P.MyFoot);
+     |                                               ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1523:3
+     |
+1523 |         P2P.ClientSetFoot(P2Weapon(thisinv));
+     |         ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "Inv" is declared as "inv" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1541:11
+     |
+1541 |     P2Weapon(Inv).bJustMade = False;
+     |              ---
+     |
+     = help: Replace with `inv` (fixable with --fix)
+
+warning[R009]: Local variable "C" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1592:19
+     |
+1592 |     local Controller C;
+     |                      -
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1890:15
+     |
+1890 | exec function oldTheQuick()
+     |               -----------
+     |
+
+warning[R009]: Local variable "thisinv" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1892:18
+     |
+1892 |     local inventory thisinv;
+     |                     -------
+     |
+
+warning[R009]: Local variable "thisinv" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:1949:18
+     |
+1949 |     local inventory thisinv;
+     |                     -------
+     |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2040:12
+     |
+2040 |     local int i;
+     |               -
+     |
+
+warning[R009]: Local variable "ppinv" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2150:21
+     |
+2150 |     local P2PowerupInv ppinv;
+     |                        -----
+     |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2171:36
+     |
+2171 |     P2Player(Outer).MyPawn.Health += (TWENTY * P2Player(Outer).MyPawn.HealthMax / 100);
+     |                                       -----------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+error[C002]: functions with the exec modifier cannot correctly parse consecutive float arguments when invoked from the console [exec-consecutive-float-arguments]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2190:52
+     |
+2190 | exec function Animate(name Anim, optional float a, optional float b)
+     |                                                    ^^^^^^^^^^^^^^^^
+     |
+
+warning[N006]: "anim" is declared as "Anim" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2198:7
+     |
+2198 |         if (anim == 's_laugh')
+     |             ----
+     |
+     = help: Replace with `Anim` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2219:14
+     |
+2219 |             thisinv = P2P.CreateInventoryByClass(class'MightyFootWeapon');
+     |                       ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2221:14
+     |
+2221 |             thisinv = P2P.CreateInventoryByClass(class'FootWeapon');
+     |                       ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2224:4
+     |
+2224 |             P2P.MyFoot = P2Weapon(thisinv);
+     |             ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2225:4
+     |
+2225 |             P2P.MyFoot.GotoState('Idle');
+     |             ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2226:4
+     |
+2226 |             P2P.MyFoot.bJustMade=false;
+     |             ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2227:7
+     |
+2227 |             if(P2P.Controller != None)
+     |                ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2228:5
+     |
+2228 |                 P2P.Controller.NotifyAddInventory(P2P.MyFoot);
+     |                 ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2228:39
+     |
+2228 |                 P2P.Controller.NotifyAddInventory(P2P.MyFoot);
+     |                                                   ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N006]: "P2P" is declared as "p2p" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2229:4
+     |
+2229 |             P2P.ClientSetFoot(P2Weapon(thisinv));
+     |             ---
+     |
+     = help: Replace with `p2p` (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2264:15
+     |
+2264 | exec function step1()
+     |               -----
+     |
+
+warning[N006]: "Damage" is declared as "damage" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2283:62
+     |
+2283 |                     P.ChopInHalf(Outer.Pawn, class'ScytheDamage', Momentum, Damage, HitLocation);
+     |                                                                             ------
+     |
+     = help: Replace with `damage` (fixable with --fix)
+
+warning[N006]: "Damage" is declared as "damage" [identifier-case-mismatch]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2285:18
+     |
+2285 |                 P.TakeDamage(Damage, Outer.Pawn, HitLocation, Momentum, class'Crushed');
+     |                              ------
+     |
+     = help: Replace with `damage` (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2290:15
+     |
+2290 | exec function step2()
+     |               -----
+     |
+
+warning[R009]: Local variable "P2" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2293:19
+     |
+2293 |     local PeoplePart P2;
+     |                      --
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2315:15
+     |
+2315 | exec function step3profit()
+     |               -----------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2329:15
+     |
+2329 | exec function crashme()
+     |               -------
+     |
+
+warning[R009]: Local variable "TestClass" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2372:25
+     |
+2372 |     local class<Inventory> TestClass;
+     |                            ---------
+     |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2373:12
+     |
+2373 |     local int i;
+     |               -
+     |
+
+warning[R009]: Local variable "TestClass" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2409:25
+     |
+2409 |     local class<Inventory> TestClass;
+     |                            ---------
+     |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2410:12
+     |
+2410 |     local int i;
+     |               -
+     |
+
+warning[R009]: Local variable "TestClass" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2451:25
+     |
+2451 |     local class<Inventory> TestClass;
+     |                            ---------
+     |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2452:12
+     |
+2452 |     local int i;
+     |               -
+     |
+
+warning[R009]: Local variable "TestClass" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2482:25
+     |
+2482 |     local class<Inventory> TestClass;
+     |                            ---------
+     |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2483:12
+     |
+2483 |     local int i;
+     |               -
+     |
+
+warning[R009]: Local variable "invadd" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2528:27
+     |
+2528 |     local Inventory thisinv, invadd;
+     |                              ------
+     |
+
+warning[R009]: Local variable "TestClass" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2529:25
+     |
+2529 |     local class<Inventory> TestClass;
+     |                            ---------
+     |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2530:12
+     |
+2530 |     local int i;
+     |               -
+     |
+
+warning[R009]: Local variable "ppinv" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2532:21
+     |
+2532 |     local P2PowerupInv ppinv;
+     |                        -----
+     |
+
+warning[R009]: Local variable "bShouldDualWield" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2634:13
+     |
+2634 |     local bool bShouldDualWield;
+     |                ----------------
+     |
+
+warning[R009]: Local variable "Inv" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2666:18
+     |
+2666 |     local Inventory Inv, Next, Link;
+     |                     ---
+     |
+
+warning[R009]: Local variable "Next" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2666:23
+     |
+2666 |     local Inventory Inv, Next, Link;
+     |                          ----
+     |
+
+warning[R009]: Local variable "Link" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2666:29
+     |
+2666 |     local Inventory Inv, Next, Link;
+     |                                ----
+     |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+    --> rebuild/GameTypes/Classes/P2CheatManager.uc:2702:12
+     |
+2702 |     local int i;
+     |               -
+     |
+
+warning[N004]: Boolean variable name "FancyFont" should begin with a "b" [bool-name-prefix]
+  --> rebuild/GameTypes/Classes/P2InventorySelector.uc:72:23
+   |
+72 | var globalconfig bool FancyFont;
+   |                       ---------
+   |
+
+warning[R010]: Local variable "Powerup" is assigned to, but its value is never used [local-set-but-never-used]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:136:21
+    |
+136 |     local P2PowerupInv Powerup;
+    |                        -------
+    |
+
+warning[R009]: Local variable "UseCol" is never used [unused-local]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:138:20
+    |
+138 |     local int UseRow, UseCol, UseSort;          // Temp vars
+    |                       ------
+    |
+
+warning[R009]: Local variable "j" is never used [unused-local]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:270:15
+    |
+270 |     local int i, j, ColPos, amount;
+    |                  -
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:306:27
+    |
+306 |     CanvasDimensions.X = ((4.0f / 3.0f) * Canvas.ClipY);
+    |                           ----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:418:25
+    |
+418 |                 PosY = IconYSize * (DisplayItems[i].RowIndex);
+    |                                     ------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:760:10
+    |
+760 | function execMenuButton()
+    |          --------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:764:10
+    |
+764 | function execConfirmButton()
+    |          -----------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:768:10
+    |
+768 | function execBackButton()
+    |          --------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:772:10
+    |
+772 | function execMenuUpButton()
+    |          ----------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:776:10
+    |
+776 | function execMenuDownButton()
+    |          ------------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:780:10
+    |
+780 | function execMenuLeftButton()
+    |          ------------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:784:10
+    |
+784 | function execMenuRightButton()
+    |          -------------------
+    |
+
+warning[parse]: defaultproperties: invalid line was ignored: `InvDescDrawInfo=(Pos=(X=0.15,Y=0.85),Scale=(X=0.7,Y=0.05)`
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:916:2
+    |
+916 |     InvDescDrawInfo=(Pos=(X=0.15,Y=0.85),Scale=(X=0.7,Y=0.05)
+    |     ---------------------------------------------------------
+    |
+
+warning[R004]: Redundant specification of default value () of variable (HelpTitle) declared in this class [redundant-default-value]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:929:2
+    |
+929 |     HelpTitle=""
+    |     ------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (HelpText) declared in this class [redundant-default-value]
+   --> rebuild/GameTypes/Classes/P2InventorySelector.uc:930:2
+    |
+930 |     HelpText=""
+    |     -----------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:100:21
+    |
+100 |     if((W == None) || (W.bDeleteMe))
+    |                        -----------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:103:69
+    |
+103 | ...Weapon(W).bIsSlave)) ||*/ (W.IsA('UrethraWeapon') || W.IsA('CellPhoneWeapon') || W.IsA('FootWeapon')) );
+    |                              ---------------------------------------------------------------------------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:191:17
+    |
+191 |     WeaponAngle = (360.0 / WeaponGroups.Length);
+    |                    ---------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "HandsOffset" is never used [unused-local]
+   --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:349:13
+    |
+349 |     local byte HandsOffset;
+    |                -----------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:654:17
+    |
+654 |     CanvasScale = (Canvas.ClipY / 768);
+    |                    ------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:828:21
+    |
+828 |             IconScaleFact = (512.0 / IconTex.VSize);
+    |                              ---------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:830:21
+    |
+830 |             IconScaleFact = (512.0 / IconTex.USize);
+    |                              ---------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:931:17
+    |
+931 |             CurPos.X -= (CurCarouselWLOffset + (CurGroupCellSize.X / 2));
+    |                          ----------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "bFullscreen" is declared as "bFullScreen" [identifier-case-mismatch]
+   --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:971:6
+    |
+971 |     if (bFullscreen)
+    |         -----------
+    |
+    = help: Replace with `bFullScreen` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:1081:46
+     |
+1081 |             if((WeaponGroups[i].WList[j] == None) || (WeaponGroups[i].WList[j].bDeleteMe)
+     |                                                       ----------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:1207:7
+     |
+1207 |         && (P2Screen(ViewportOwner.LocalInteractions[i]).IsRunning()))
+     |             --------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:1299:10
+     |
+1299 | function execMenuButton();
+     |          --------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:1300:10
+     |
+1300 | function execConfirmButton();
+     |          -----------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:1301:10
+     |
+1301 | function execBackButton();
+     |          --------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:1302:10
+     |
+1302 | function execMenuUpButton()
+     |          ----------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:1320:10
+     |
+1320 | function execMenuDownButton()
+     |          ------------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:1338:10
+     |
+1338 | function execMenuLeftButton()
+     |          ------------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:1357:10
+     |
+1357 | function execMenuRightButton()
+     |          -------------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:1408:10
+     |
+1408 | function xCoopRefreshList()
+     |          ----------------
+     |
+
+warning[R004]: Redundant specification of default value (0) of variable (TimeoutDelayNormal) declared in this class [redundant-default-value]
+    --> rebuild/GameTypes/Classes/P2WeaponSelector.uc:1557:2
+     |
+1557 |     TimeoutDelayNormal=0.000000
+     |     ---------------------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/GameTypes/Classes/PreLoader.uc:55:1
+   |
+55 | / defaultproperties
+56 | |     {
+57 | |     }
+   | |_____-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/GameTypes/Classes/ProjSpawner.uc:70:22
+   |
+70 |             proj.Velocity += (ExitSpeedRange*VRand());
+   |                               ----------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/GameTypes/Classes/ProjSpawner.uc:79:22
+   |
+79 |             proj.Velocity += (ExitSpeedRange*VRand());
+   |                               ----------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+error[syntax]: expected var_size
+  --> rebuild/GameTypes/Classes/TextureLoader.uc:20:24
+   |
+20 | var ()globalconfig int PreloadTexturesOnStartup;
+   |                        ^
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/GameTypes/Classes/TriggerCounter.uc:9:30
+   |
+ 9 |   var ()int TimesTillTrigger;     // Number of times you can be triggered before you trigger
+   |  _________________________________-
+10 | |                                 // your event. Must be in CountTriggers state to work.
+   | |______________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/GameTypes/Classes/TriggerCounter.uc:12:27
+   |
+12 |   var() bool bRepeatable;         // If true, can be triggered over and over again so long
+   |  _________________________________-
+13 | |                                 // as the number of triggers is met
+   | |___________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/GameTypes/Classes/TriggerCounter.uc:15:22
+   |
+15 |   var int UseTimes;               // To preserve TimesTillTrigger as the max, we use this during
+   |  _________________________________-
+16 | |                                 // actual triggers
+   | |__________________________________________________-
+   |
+
+140 problems can be fixed with `usagi lint --fix` (preview with `--diff`)
+C002   exec-consecutive-float-arguments                1 problems in      1 files
+D001   continued-trailing-comment                      7 problems in      3 files
+N001   const-name-case                                 1 problems in      1 files
+N002   function-name-case                             22 problems in      5 files
+N004   bool-name-prefix                                1 problems in      1 files
+N006   identifier-case-mismatch                       91 problems in     11 files
+N007   class-name-ends-in-digit                        1 problems in      1 files
+R002   redundant-parentheses                          28 problems in     13 files
+R004   redundant-default-value                         4 problems in      3 files
+R005   empty-defaultproperties                         4 problems in      4 files
+R009   unused-local                                   47 problems in     10 files
+R010   local-set-but-never-used                        6 problems in      3 files
+R012   redundant-self                                  1 problems in      1 files
+R017   redundant-default-return                        3 problems in      3 files
+R018   empty-function-body                            12 problems in      3 files
+S003   self-assignment                                 1 problems in      1 files
+S005   constant-condition                              1 problems in      1 files
+S010   duplicate-default-property                      1 problems in      1 files
+S021   loop-runs-once                                  1 problems in      1 files
+parse  recovered-problem                               1 problems in      1 files
+syntax syntax-error                                    3 problems in      3 files
+project: 54 classes
+  classes that extend a class that isn't in the project: 43
+    AWDude                                        1
+    AchievementManager                            1
+    Chameleon                                     1
+    CheatManager                                  1
+    DoorMover                                     1
+    GameEventPlus                                 4
+    GameState                                     1
+    Info                                          2
+    Keypoint                                      1
+    Mover                                         1
+    MpPlayer                                      1
+    P2EInteraction                                2
+    P2GameInfoSingle                              4
+    P2HUD                                         1
+    P2ScriptedAction                             16
+    Spawner                                       1
+    StatsScreen                                   1
+    Trigger                                       1
+    TriggerSuper                                  2

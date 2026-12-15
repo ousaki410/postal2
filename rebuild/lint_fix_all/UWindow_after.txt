@@ -1,0 +1,1833 @@
+warning[R009]: Local variable "LastMouseTime" is never used [unused-local]
+  --> rebuild/UWindow/Classes/JoyMouseInteraction.uc:18:58
+   |
+18 |     local float OldMouseX, OldMouseY, UseMouseX, UseMouseY, LastMouseTime;
+   |                                                             -------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "F_NORMAL"). [const-name-case]
+ --> rebuild/UWindow/Classes/UWindowBase.uc:4:1
+  |
+4 | const F_Normal = 0;         // Normal font
+  | -------------------
+  |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "F_BOLD"). [const-name-case]
+ --> rebuild/UWindow/Classes/UWindowBase.uc:5:1
+  |
+5 | const F_Bold = 1;           // Bold font
+  | -----------------
+  |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "F_LARGE"). [const-name-case]
+ --> rebuild/UWindow/Classes/UWindowBase.uc:6:1
+  |
+6 | const F_Large = 2;          // Large font
+  | ------------------
+  |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "F_LARGE_BOLD"). [const-name-case]
+ --> rebuild/UWindow/Classes/UWindowBase.uc:7:1
+  |
+7 | const F_LargeBold = 3;      // Large, Bold font
+  | ----------------------
+  |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "F_FANCY_S"). [const-name-case]
+  --> rebuild/UWindow/Classes/UWindowBase.uc:10:1
+   |
+10 | const F_FancyS = 4;
+   | -------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "F_FANCY_M"). [const-name-case]
+  --> rebuild/UWindow/Classes/UWindowBase.uc:11:1
+   |
+11 | const F_FancyM = 5;
+   | -------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "F_FANCY_L"). [const-name-case]
+  --> rebuild/UWindow/Classes/UWindowBase.uc:12:1
+   |
+12 | const F_FancyL = 6;
+   | -------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "F_FANCY_XL"). [const-name-case]
+  --> rebuild/UWindow/Classes/UWindowBase.uc:13:1
+   |
+13 | const F_FancyXL = 7;
+   | --------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "F_SMALL"). [const-name-case]
+  --> rebuild/UWindow/Classes/UWindowBase.uc:16:1
+   |
+16 | const F_Small = 8;          // Small font
+   | ------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "F_SMALL_BOLD"). [const-name-case]
+  --> rebuild/UWindow/Classes/UWindowBase.uc:17:1
+   |
+17 | const F_SmallBold = 9;      // Small, Bold font
+   | ----------------------
+   |
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> rebuild/UWindow/Classes/UWindowBase.uc:36:1
+   |
+36 | / enum TextAlign
+37 | | {
+38 | |     TA_Left,
+39 | |     TA_Right,
+40 | |     TA_Center,
+41 | |     TA_Custom,      // RWS CHANGE: Custom used for check boxes to align properly
+42 | |     TA_LeftOfText   // RWS CHANGE: Put the checkbox to the left of the text
+43 | | };
+   | |_-
+   |
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> rebuild/UWindow/Classes/UWindowBase.uc:45:1
+   |
+45 | / enum FrameHitTest
+46 | | {
+47 | |     HT_NW,
+48 | |     HT_N,
+49 | |     HT_NE,
+50 | |     HT_W,
+51 | |     HT_E,
+52 | |     HT_SW,
+53 | |     HT_S,
+54 | |     HT_SE,
+55 | |     HT_TitleBar,
+56 | |     HT_DragHandle,
+57 | |     HT_None
+58 | | };
+   | |_-
+   |
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> rebuild/UWindow/Classes/UWindowBase.uc:60:1
+   |
+60 | / enum MenuSound
+61 | | {
+62 | |     MS_MenuPullDown,
+63 | |     MS_MenuCloseUp,
+64 | |     MS_MenuItem,
+65 | |     MS_WindowOpen,
+66 | |     MS_WindowClose,
+67 | |     MS_ChangeTab
+68 | | };
+   | |_-
+   |
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> rebuild/UWindow/Classes/UWindowBase.uc:70:1
+   |
+70 | / enum MessageBoxButtons
+71 | | {
+72 | |     MB_YesNo,
+73 | |     MB_OKCancel,
+74 | |     MB_OK,
+75 | |     MB_YesNoCancel
+76 | | };
+   | |_-
+   |
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> rebuild/UWindow/Classes/UWindowBase.uc:78:1
+   |
+78 | / enum MessageBoxResult
+79 | | {
+80 | |     MR_None,
+81 | |     MR_Yes,
+82 | |     MR_No,
+83 | |     MR_OK,
+84 | |     MR_Cancel   // also if you press the Close box.
+85 | | };
+   | |_-
+   |
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> rebuild/UWindow/Classes/UWindowBase.uc:87:1
+   |
+87 | / enum PropertyCondition
+88 | | {
+89 | |     PC_None,
+90 | |     PC_LessThan,
+91 | |     PC_Equal,
+92 | |     PC_GreaterThan,
+93 | |     PC_NotEqual,
+94 | |     PC_Contains,
+95 | |     PC_NotContains
+96 | | };
+   | |_-
+   |
+
+warning[N006]: "Scale" is declared as "scale" [identifier-case-mismatch]
+  --> rebuild/UWindow/Classes/UWindowBitmap.uc:60:51
+   |
+60 | ...   DrawStretchedTextureSegment(C, (WinWidth - (R.W*Scale))/2, (WinHeight - (R.H*Scale))/2, R.W*Scale, R.H*Scale, R.X, R.Y, R.W, R...
+   |                                                       -----
+   |
+   = help: Replace with `scale` (fixable with --fix)
+
+warning[N006]: "Scale" is declared as "scale" [identifier-case-mismatch]
+  --> rebuild/UWindow/Classes/UWindowBitmap.uc:60:80
+   |
+60 | ...   DrawStretchedTextureSegment(C, (WinWidth - (R.W*Scale))/2, (WinHeight - (R.H*Scale))/2, R.W*Scale, R.H*Scale, R.X, R.Y, R.W, R...
+   |                                                                                    -----
+   |
+   = help: Replace with `scale` (fixable with --fix)
+
+warning[N006]: "Scale" is declared as "scale" [identifier-case-mismatch]
+  --> rebuild/UWindow/Classes/UWindowBitmap.uc:60:95
+   |
+60 | ...   DrawStretchedTextureSegment(C, (WinWidth - (R.W*Scale))/2, (WinHeight - (R.H*Scale))/2, R.W*Scale, R.H*Scale, R.X, R.Y, R.W, R...
+   |                                                                                                   -----
+   |
+   = help: Replace with `scale` (fixable with --fix)
+
+warning[N006]: "Scale" is declared as "scale" [identifier-case-mismatch]
+  --> rebuild/UWindow/Classes/UWindowBitmap.uc:60:106
+   |
+60 | ...   DrawStretchedTextureSegment(C, (WinWidth - (R.W*Scale))/2, (WinHeight - (R.H*Scale))/2, R.W*Scale, R.H*Scale, R.X, R.Y, R.W, R...
+   |                                                                                                              -----
+   |
+   = help: Replace with `scale` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+ --> rebuild/UWindow/Classes/UWindowCheckbox.uc:7:30
+  |
+7 |   var float       CheckBoxAreaW;  // RWS CHANGE: 01/15/03 JMI Added CheckBoxAreaW.
+  |  _________________________________-
+8 | |                                 // Used by look and feel to position checkbox.
+  | |______________________________________________________________________________-
+  |
+
+warning[R018]: Click has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/UWindow/Classes/UWindowComboButton.uc:27:1
+   |
+27 | / {
+28 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/UWindow/Classes/UWindowComboList.uc:45:15
+   |
+45 |       VBorder = 3;    // 01/25/03 JMI Changed from 3 to 9 b/c vertical space was tight below last item.
+   |  _____________________-
+46 | |                     // 07/16/03 CRK Changed back to 3 - everything looks fine.
+   | |______________________________________________________________________________-
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowComboList.uc:240:16
+    |
+240 |     ExtraWidth = ((HBorder + TextBorder) * 2);
+    |                   --------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: OKPressed has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/UWindow/Classes/UWindowDialogClientWindow.uc:11:1
+   |
+11 | / {
+12 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: Notify has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/UWindow/Classes/UWindowDialogClientWindow.uc:15:1
+   |
+15 | / {
+16 | |     // Handle this notification in a subclass.
+17 | | }
+   | |_-
+   |
+
+warning[R017]: ExternalDragOver only returns the default value, which it would return without a body [redundant-default-return]
+  --> rebuild/UWindow/Classes/UWindowDialogControl.uc:91:2
+   |
+91 |     return False;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (Font) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/UWindowDynamicTextArea.uc:416:2
+    |
+416 |     Font=0
+    |     ------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (WrapWidth) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/UWindowDynamicTextArea.uc:417:2
+    |
+417 |     WrapWidth=0
+    |     -----------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (MaxLines) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/UWindowDynamicTextArea.uc:420:2
+    |
+420 |     MaxLines=0
+    |     ----------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bVCenter) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/UWindowDynamicTextArea.uc:422:2
+    |
+422 |     bVCenter=False
+    |     --------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bHCenter) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/UWindowDynamicTextArea.uc:423:2
+    |
+423 |     bHCenter=False
+    |     --------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bAutoScrollbar) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/UWindowDynamicTextArea.uc:424:2
+    |
+424 |     bAutoScrollbar=False
+    |     --------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bVariableRowHeight) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/UWindowDynamicTextArea.uc:425:2
+    |
+425 |     bVariableRowHeight=False
+    |     ------------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R009]: Local variable "K" is never used [unused-local]
+   --> rebuild/UWindow/Classes/UWindowEditBox.uc:320:18
+    |
+320 |     local EInputKey K;
+    |                     -
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowEditBox.uc:515:16
+    |
+515 |         fAlignOff = (WinWidth - fFullW);
+    |                      -----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R014]: `case` falls through to `default`, which runs the same code [redundant-case-before-default]
+   --> rebuild/UWindow/Classes/UWindowEditBox.uc:517:2
+    |
+517 |     case TA_Left:
+    |     -------------
+    |
+    = help: Remove the `case` label (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowEditBox.uc:525:6
+    |
+525 |     if((!bHasKeyboardFocus) || (!bCanEdit))
+    |         ------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowEditBox.uc:525:30
+    |
+525 |     if((!bHasKeyboardFocus) || (!bCanEdit))
+    |                                 ---------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "C" is never used [unused-local]
+ --> rebuild/UWindow/Classes/UWindowEditControl.uc:9:14
+  |
+9 |     local Color C;
+  |                 -
+  |
+
+warning[N006]: "Editbox" is declared as "EditBox" [identifier-case-mismatch]
+  --> rebuild/UWindow/Classes/UWindowEditControl.uc:83:2
+   |
+83 |     Editbox.bDelayedNotify = bDelayedNotify;
+   |     -------
+   |
+   = help: Replace with `EditBox` (fixable with --fix)
+
+warning[R018]: KeyDown has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/UWindow/Classes/UWindowFrameCloseBox.uc:16:1
+   |
+16 | / {
+17 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: PaintColumn has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowGrid.uc:172:1
+    |
+172 | / {
+173 | |     // defined in subclass
+174 | | }
+    | |_-
+    |
+
+warning[R018]: SortColumn has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowGrid.uc:177:1
+    |
+177 | / {
+178 | |     // defined in subclass
+179 | | }
+    | |_-
+    |
+
+warning[R018]: SelectRow has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowGrid.uc:182:1
+    |
+182 | / {
+183 | |     // defined in subclass
+184 | | }
+    | |_-
+    |
+
+warning[R018]: RightClickRow has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowGrid.uc:187:1
+    |
+187 | / {
+188 | |     // defined in subclass
+189 | | }
+    | |_-
+    |
+
+warning[R018]: RightClickRowDown has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowGrid.uc:192:1
+    |
+192 | / {
+193 | |     // defined in subclass
+194 | | }
+    | |_-
+    |
+
+warning[R018]: DoubleClickRow has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowGrid.uc:197:1
+    |
+197 | / {
+198 | |     // defined in subclass
+199 | | }
+    | |_-
+    |
+
+warning[R018]: Created has an empty body, which is the same as no body [empty-function-body]
+ --> rebuild/UWindow/Classes/UWindowGridClient.uc:6:20
+  |
+6 |   function Created() {
+  |  ____________________-
+7 | | }
+  | |_-
+  |
+  = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "R" is never used [unused-local]
+  --> rebuild/UWindow/Classes/UWindowGridColumn.uc:71:15
+   |
+71 |     local Region R;
+   |                  -
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/UWindow/Classes/UWindowHScrollbar.uc:66:15
+   |
+66 |     bDisabled = (MaxPos <= MinPos);
+   |                  ----------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowHScrollbar.uc:161:12
+    |
+161 |         bLeft = (X < ThumbStart);
+    |                  --------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowHScrollbar.uc:162:13
+    |
+162 |         bRight = (X > ThumbStart + ThumbWidth);
+    |                   ---------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowHSliderControl.uc:187:13
+    |
+187 |         fRange = (MaxValue - MinValue);
+    |                   -------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "Oldcolor" is declared as "OldColor" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowHSliderControl.uc:209:3
+    |
+209 |         Oldcolor = C.DrawColor;
+    |         --------
+    |
+    = help: Replace with `OldColor` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (MaxSplitPos) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/UWindowHSplitter.uc:100:2
+    |
+100 |     MaxSplitPos=0
+    |     -------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R018]: OverURL has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowHTMLTextArea.uc:113:1
+    |
+113 | / {
+114 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "bCheckHotKey" is declared as "bCheckHotkey" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowHTMLTextArea.uc:138:34
+    |
+138 |     ClipText(C, DrawX, DrawY, Text, bCheckHotKey);
+    |                                     ------------
+    |
+    = help: Replace with `bCheckHotkey` (fixable with --fix)
+
+warning[R009]: Local variable "W" is never used [unused-local]
+   --> rebuild/UWindow/Classes/UWindowHTMLTextArea.uc:303:14
+    |
+303 |     local float W, LineWidth, NextWordWidth;
+    |                 -
+    |
+
+warning[R009]: Local variable "Temp" is never used [unused-local]
+   --> rebuild/UWindow/Classes/UWindowHTMLTextArea.uc:869:15
+    |
+869 |     local string Temp;
+    |                  ----
+    |
+
+warning[R004]: Redundant specification of default value (0) of variable (RowSpan) declared in this class [redundant-default-value]
+  --> rebuild/UWindow/Classes/UWindowLayoutCell.uc:15:2
+   |
+15 |     RowSpan=0
+   |     ---------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (ColSpan) declared in this class [redundant-default-value]
+  --> rebuild/UWindow/Classes/UWindowLayoutCell.uc:16:2
+   |
+16 |     ColSpan=0
+   |     ---------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[R010]: Local variable "TotalWidth" is assigned to, but its value is never used [local-set-but-never-used]
+  --> rebuild/UWindow/Classes/UWindowLayoutControl.uc:49:14
+   |
+49 |     local float TotalWidth;
+   |                 ----------
+   |
+
+warning[R010]: Local variable "TotalHeight" is assigned to, but its value is never used [local-set-but-never-used]
+  --> rebuild/UWindow/Classes/UWindowLayoutControl.uc:50:14
+   |
+50 |     local float TotalHeight;
+   |                 -----------
+   |
+
+warning[R017]: CalcMinHeight only returns the default value, which it would return without a body [redundant-default-return]
+  --> rebuild/UWindow/Classes/UWindowLayoutRow.uc:26:2
+   |
+26 |     return 0;
+   |     ---------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: Compare only returns the default value, which it would return without a body [redundant-default-return]
+   --> rebuild/UWindow/Classes/UWindowList.uc:159:2
+    |
+159 |     return 0;
+    |     ---------
+    |
+
+warning[N006]: "c" is declared as "C" [identifier-case-mismatch]
+  --> rebuild/UWindow/Classes/UWindowListBox.uc:30:14
+   |
+30 |     I.Caption = c;
+   |                 -
+   |
+   = help: Replace with `C` (fixable with --fix)
+
+warning[S008]: `case` falls through to the next case; end it with `break` [switch-case-fallthrough]
+   --> rebuild/UWindow/Classes/UWindowListBox.uc:360:8
+    |
+360 |         case TA_Left:
+    |              -------
+    |
+
+warning[N006]: "key" is declared as "Key" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowListBox.uc:376:8
+    |
+376 |     if ( (key==0xC8) || (key==78) ) 
+    |           ---
+    |
+    = help: Replace with `Key` (fixable with --fix)
+
+warning[N006]: "key" is declared as "Key" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowListBox.uc:376:23
+    |
+376 |     if ( (key==0xC8) || (key==78) ) 
+    |                          ---
+    |
+    = help: Replace with `Key` (fixable with --fix)
+
+warning[N006]: "key" is declared as "Key" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowListBox.uc:381:13
+    |
+381 |     else if ( (key==0xC9) || (key==80) )
+    |                ---
+    |
+    = help: Replace with `Key` (fixable with --fix)
+
+warning[N006]: "key" is declared as "Key" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowListBox.uc:381:28
+    |
+381 |     else if ( (key==0xC9) || (key==80) )
+    |                               ---
+    |
+    = help: Replace with `Key` (fixable with --fix)
+
+warning[N006]: "key" is declared as "Key" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowListBox.uc:386:13
+    |
+386 |     else if ( (key==0xCD) || (key==0x0d) )
+    |                ---
+    |
+    = help: Replace with `Key` (fixable with --fix)
+
+warning[N006]: "key" is declared as "Key" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowListBox.uc:386:28
+    |
+386 |     else if ( (key==0xCD) || (key==0x0d) )
+    |                               ---
+    |
+    = help: Replace with `Key` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowListBox.uc:388:32
+    |
+388 |         if ( (OwnerWindow!=None) && (OwnerWindow.IsA('UWindowDialogClientWindow')) )
+    |                                      --------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "key" is declared as "Key" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowListBox.uc:394:14
+    |
+394 |     Super.KeyUp(key,x,y);
+    |                 ---
+    |
+    = help: Replace with `Key` (fixable with --fix)
+
+warning[N006]: "x" is declared as "X" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowListBox.uc:394:18
+    |
+394 |     Super.KeyUp(key,x,y);
+    |                     -
+    |
+    = help: Replace with `X` (fixable with --fix)
+
+warning[N006]: "y" is declared as "Y" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowListBox.uc:394:20
+    |
+394 |     Super.KeyUp(key,x,y);
+    |                       -
+    |
+    = help: Replace with `Y` (fixable with --fix)
+
+warning[R018]: DrawItem has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/UWindow/Classes/UWindowListControl.uc:16:1
+   |
+16 | / {
+17 | |     // Declared in Subclass
+18 | | }
+   | |_-
+   |
+
+warning[R018]: Select has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowMenuBar.uc:111:1
+    |
+111 | / {
+112 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: Close has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowMenuBar.uc:178:1
+    |
+178 | / {
+179 | | //  Root.Console.CloseUWindow();
+180 | | }
+    | |_-
+    |
+
+warning[R018]: MenuItemSelected has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowMenuBar.uc:284:1
+    |
+284 | / {
+285 | |     // Should be handled in a child
+286 | |
+287 | | }
+    | |_-
+    |
+
+warning[R004]: Redundant specification of default value (false) of variable (bAltDown) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/UWindowMenuBar.uc:291:2
+    |
+291 |     bAltDown=False
+    |     --------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R010]: Local variable "T" is assigned to, but its value is never used [local-set-but-never-used]
+  --> rebuild/UWindow/Classes/UWindowMessageBoxCW.uc:95:16
+   |
+95 |     local Texture T;
+   |                   -
+   |
+
+warning[R009]: Local variable "UseMouseX" is never used [unused-local]
+   --> rebuild/UWindow/Classes/UWindowMessageBoxCW.uc:104:14
+    |
+104 |     local float UseMouseX, UseMouseY;
+    |                 ---------
+    |
+
+warning[R009]: Local variable "UseMouseY" is never used [unused-local]
+   --> rebuild/UWindow/Classes/UWindowMessageBoxCW.uc:104:25
+    |
+104 |     local float UseMouseX, UseMouseY;
+    |                            ---------
+    |
+
+warning[R018]: RightClickTab has an empty body, which is the same as no body [empty-function-body]
+ --> rebuild/UWindow/Classes/UWindowPageWindow.uc:6:1
+  |
+6 | / {
+7 | | }
+  | |_-
+  |
+  = help: Remove the function's body (fixable with --fix)
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "BLOCK_WIDTH"). [const-name-case]
+ --> rebuild/UWindow/Classes/UWindowProgressBar.uc:4:1
+  |
+4 | const BlockWidth=7;
+  | -------------------
+  |
+
+warning[R018]: Select has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/UWindow/Classes/UWindowPulldownMenu.uc:68:1
+   |
+68 | / {
+69 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "I" is never used [unused-local]
+   --> rebuild/UWindow/Classes/UWindowPulldownMenu.uc:104:32
+    |
+104 |     local UWindowPulldownMenuItem I;
+    |                                   -
+    |
+
+warning[R018]: LMouseDown has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowPulldownMenu.uc:128:1
+    |
+128 | / {
+129 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowPulldownMenu.uc:155:47
+    |
+155 |     if( ((UWindowMenuBarItem(Owner) != None) && (UWindowMenuBarItem(Owner).bHelp)) ||
+    |                                                  -------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[S016]: GetMenuBar returns a value, but not every path through it ends in `return` [missing-return]
+   --> rebuild/UWindow/Classes/UWindowPulldownMenu.uc:227:25
+    |
+227 | function UWindowMenuBar GetMenuBar()
+    |                         ----------
+    |
+
+warning[R018]: Paint has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/UWindow/Classes/UWindowRadioGroup.uc:73:1
+   |
+73 | / {
+74 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[N004]: Boolean variable name "OldFullScreen" should begin with a "b" [bool-name-prefix]
+  --> rebuild/UWindow/Classes/UWindowRootWindow.uc:45:13
+   |
+45 | var bool                OldFullScreen;
+   |                         -------------
+   |
+
+warning[R009]: Local variable "X" is never used [unused-local]
+   --> rebuild/UWindow/Classes/UWindowRootWindow.uc:208:14
+    |
+208 |     local float X, Y;
+    |                 -
+    |
+
+warning[R009]: Local variable "Y" is never used [unused-local]
+   --> rebuild/UWindow/Classes/UWindowRootWindow.uc:208:17
+    |
+208 |     local float X, Y;
+    |                    -
+    |
+
+warning[R018]: HideWindow has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowRootWindow.uc:434:1
+    |
+434 | / {
+435 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[S008]: `case` falls through to the next case; end it with `break` [switch-case-fallthrough]
+   --> rebuild/UWindow/Classes/UWindowRootWindow.uc:605:9
+    |
+605 |             case IST_Axis:
+    |                  --------
+    |
+
+warning[N004]: Boolean variable name "FullScreen" should begin with a "b" [bool-name-prefix]
+   --> rebuild/UWindow/Classes/UWindowRootWindow.uc:626:13
+    |
+626 |     local bool FullScreen;
+    |                ----------
+    |
+
+warning[R018]: GoBack has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowRootWindow.uc:699:1
+    |
+699 | / {
+700 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (LookAndFeelClass) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/UWindowRootWindow.uc:712:2
+    |
+712 |     LookAndFeelClass=""
+    |     -------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/UWindow/Classes/UWindowScrollingDialogClient.uc:65:17
+   |
+65 |     bShowVertSB = (ClientHeight > WinHeight - FixedHeight);
+   |                    --------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/UWindow/Classes/UWindowScrollingDialogClient.uc:66:18
+   |
+66 |     bShowHorizSB = (ClientWidth > WinWidth);
+   |                     ----------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/UWindow/Classes/UWindowScrollingDialogClient.uc:77:18
+   |
+77 |         bShowVertSB = (ClientHeight > WinHeight - LookAndFeel.Size_ScrollbarWidth - FixedHeight);
+   |                        ------------------------------------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: Paint has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowScrollingDialogClient.uc:153:1
+    |
+153 | / {
+154 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bMultiLine) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/UWindowTabControl.uc:147:2
+    |
+147 |     bMultiLine=False
+    |     ----------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R018]: RightClickTab has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/UWindow/Classes/UWindowTabControlItem.uc:21:1
+   |
+21 | / {
+22 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowTabControlTabArea.uc:222:67
+    |
+222 |                 DrawItem(C, I, I.TabLeft, I.TabTop, I.TabWidth, I.TabHeight, (!I.bFlash) || bFlashShown);
+    |                                                                               ---------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bArrangeRowsLikeTimHates) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/UWindowTabControlTabArea.uc:314:2
+    |
+314 |     bArrangeRowsLikeTimHates=False
+    |     ------------------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R009]: Local variable "j" is never used [unused-local]
+  --> rebuild/UWindow/Classes/UWindowTextAreaControl.uc:62:15
+   |
+62 |     local int i, j, Line;
+   |                  -
+   |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> rebuild/UWindow/Classes/UWindowTextAreaControl.uc:137:12
+    |
+137 |     local int i;
+    |               -
+    |
+
+warning[R010]: Local variable "X" is assigned to, but its value is never used [local-set-but-never-used]
+  --> rebuild/UWindow/Classes/UWindowURLTextArea.uc:19:14
+   |
+19 |     local float X, Y, W, H;
+   |                 -
+   |
+
+warning[R010]: Local variable "Y" is assigned to, but its value is never used [local-set-but-never-used]
+  --> rebuild/UWindow/Classes/UWindowURLTextArea.uc:19:17
+   |
+19 |     local float X, Y, W, H;
+   |                    -
+   |
+
+warning[R009]: Local variable "Temp" is never used [unused-local]
+  --> rebuild/UWindow/Classes/UWindowURLTextArea.uc:97:15
+   |
+97 |     local string Temp;
+   |                  ----
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/UWindow/Classes/UWindowVScrollbar.uc:65:15
+   |
+65 |     bDisabled = (MaxPos <= MinPos);
+   |                  ----------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowVScrollbar.uc:204:10
+    |
+204 |         bUp = (Y < ThumbStart);
+    |                --------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowVScrollbar.uc:205:12
+    |
+205 |         bDown = (Y > ThumbStart + ThumbHeight);
+    |                  ----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (MaxSplitPos) declared in this class [redundant-default-value]
+  --> rebuild/UWindow/Classes/UWindowVSplitter.uc:96:2
+   |
+96 |     MaxSplitPos=0
+   |     -------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> rebuild/UWindow/Classes/UWindowWindow.uc:83:1
+   |
+83 | / enum WinMessage
+84 | | {
+85 | |     WM_LMouseDown,
+86 | |     WM_LMouseUp,
+87 | |     WM_MMouseDown,
+88 | |     WM_MMouseUp,
+89 | |     WM_RMouseDown,
+90 | |     WM_RMouseUp,
+91 | |     WM_KeyUp,
+92 | |     WM_KeyDown,
+93 | |     WM_KeyType,
+94 | |     WM_Paint    // Window needs painting
+95 | | };
+   | |_-
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_CREATED"). [const-name-case]
+  --> rebuild/UWindow/Classes/UWindowWindow.uc:98:1
+   |
+98 | const DE_Created = 0;
+   | ---------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_CHANGE"). [const-name-case]
+  --> rebuild/UWindow/Classes/UWindowWindow.uc:99:1
+   |
+99 | const DE_Change  = 1;
+   | ---------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_CLICK"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:100:1
+    |
+100 | const DE_Click   = 2;
+    | ---------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_ENTER"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:101:1
+    |
+101 | const DE_Enter   = 3;
+    | ---------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_EXIT"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:102:1
+    |
+102 | const DE_Exit    = 4;
+    | ---------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_M_CLICK"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:103:1
+    |
+103 | const DE_MClick  = 5;
+    | ---------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_R_CLICK"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:104:1
+    |
+104 | const DE_RClick  = 6;
+    | ---------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_ENTER_PRESSED"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:105:1
+    |
+105 | const DE_EnterPressed = 7;
+    | --------------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_MOUSE_MOVE"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:106:1
+    |
+106 | const DE_MouseMove = 8;
+    | -----------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_MOUSE_LEAVE"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:107:1
+    |
+107 | const DE_MouseLeave = 9;
+    | ------------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_L_MOUSE_DOWN"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:108:1
+    |
+108 | const DE_LMouseDown = 10;
+    | -------------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_DOUBLE_CLICK"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:109:1
+    |
+109 | const DE_DoubleClick = 11;
+    | --------------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_MOUSE_ENTER"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:110:1
+    |
+110 | const DE_MouseEnter = 12;
+    | -------------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_HELP_CHANGED"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:111:1
+    |
+111 | const DE_HelpChanged = 13;
+    | --------------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_WHEEL_UP_PRESSED"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:112:1
+    |
+112 | const DE_WheelUpPressed = 14;
+    | -----------------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DE_WHEEL_DOWN_PRESSED"). [const-name-case]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:113:1
+    |
+113 | const DE_WheelDownPressed = 15;
+    | -------------------------------
+    |
+
+warning[R018]: SaveConfigs has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:180:1
+    |
+180 | / {
+181 | |
+182 | |     // Implemented in a child class
+183 | | }
+    | |_-
+    |
+
+warning[R018]: Resized has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:214:1
+    |
+214 | / {
+215 | |     // Implemented in a child class
+216 | | }
+    | |_-
+    |
+
+warning[R018]: BeforePaint has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:219:1
+    |
+219 | / {
+220 | |     // Implemented in a child class
+221 | | }
+    | |_-
+    |
+
+warning[R018]: AfterPaint has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:224:1
+    |
+224 | / {
+225 | |     // Implemented in a child class
+226 | | }
+    | |_-
+    |
+
+warning[R018]: Paint has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:229:1
+    |
+229 | / {
+230 | |     // Implemented in a child class
+231 | | }
+    | |_-
+    |
+
+warning[R018]: Click has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:234:1
+    |
+234 | / {
+235 | |     // Implemented in a child class
+236 | | }
+    | |_-
+    |
+
+warning[R018]: MClick has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:240:1
+    |
+240 | / {
+241 | |     // Implemented in a child class
+242 | | }
+    | |_-
+    |
+
+warning[R018]: RClick has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:245:1
+    |
+245 | / {
+246 | |     // Implemented in a child class
+247 | | }
+    | |_-
+    |
+
+warning[R018]: DoubleClick has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:250:1
+    |
+250 | / {
+251 | |     // Implemented in a child class
+252 | | }
+    | |_-
+    |
+
+warning[R018]: MDoubleClick has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:255:1
+    |
+255 | / {
+256 | |     // Implemented in a child class
+257 | | }
+    | |_-
+    |
+
+warning[R018]: RDoubleClick has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:260:1
+    |
+260 | / {
+261 | |     // Implemented in a child class
+262 | | }
+    | |_-
+    |
+
+warning[R018]: BeginPlay has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:265:1
+    |
+265 | / {
+266 | |     // Implemented in a child class
+267 | | }
+    | |_-
+    |
+
+warning[R018]: BeforeCreate has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:270:1
+    |
+270 | / {
+271 | |     // Implemented in a child class
+272 | | }
+    | |_-
+    |
+
+warning[R018]: Created has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:275:1
+    |
+275 | / {
+276 | |     // Implemented in a child class
+277 | | }
+    | |_-
+    |
+
+warning[R018]: AfterCreate has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:280:1
+    |
+280 | / {
+281 | |     // Implemented in a child class
+282 | | }
+    | |_-
+    |
+
+warning[R018]: MouseEnter has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:285:1
+    |
+285 | / {
+286 | |     // Implemented in a child class
+287 | | }
+    | |_-
+    |
+
+warning[R018]: Activated has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:290:1
+    |
+290 | / {
+291 | |     // Implemented in a child class
+292 | | }
+    | |_-
+    |
+
+warning[R018]: Deactivated has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:295:1
+    |
+295 | / {
+296 | |     // Implemented in a child class
+297 | | }
+    | |_-
+    |
+
+warning[R018]: MouseMove has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:307:1
+    |
+307 | / {
+308 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: KeyUp has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:311:1
+    |
+311 | / {
+312 | |     // Implemented in child class
+313 | | }
+    | |_-
+    |
+
+warning[R018]: KeyDown has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:316:1
+    |
+316 | / {
+317 | |     // Implemented in child class
+318 | | }
+    | |_-
+    |
+
+warning[R017]: HotKeyDown only returns the default value, which it would return without a body [redundant-default-return]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:324:2
+    |
+324 |     return False;
+    |     -------------
+    |
+
+warning[R017]: HotKeyUp only returns the default value, which it would return without a body [redundant-default-return]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:331:2
+    |
+331 |     return False;
+    |     -------------
+    |
+
+warning[R018]: KeyPressed has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:335:1
+    |
+335 | / {
+336 | |     // Implemented in child class
+337 | | }
+    | |_-
+    |
+
+warning[R018]: ProcessMenuKey has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:340:1
+    |
+340 | / {
+341 | |     // Implemented in child class
+342 | | }
+    | |_-
+    |
+
+warning[R018]: KeyFocusEnter has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:345:1
+    |
+345 | / {
+346 | |     // Implemented in child class
+347 | | }
+    | |_-
+    |
+
+warning[R018]: KeyFocusExit has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:350:1
+    |
+350 | / {
+351 | |     // Implemented in child class
+352 | | }
+    | |_-
+    |
+
+warning[R018]: FocusOtherWindow has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:447:1
+    |
+447 | / {
+448 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "bLeaveOnScreen" is declared as "bLeaveOnscreen" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:514:6
+    |
+514 |         if(bLeaveOnScreen)
+    |            --------------
+    |
+    = help: Replace with `bLeaveOnscreen` (fixable with --fix)
+
+warning[N006]: "bLeaveOnScreen" is declared as "bLeaveOnscreen" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:557:6
+    |
+557 |         if(bLeaveOnScreen)
+    |            --------------
+    |
+    = help: Replace with `bLeaveOnscreen` (fixable with --fix)
+
+warning[N006]: "bLeaveOnScreen" is declared as "bLeaveOnscreen" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:629:6
+    |
+629 |         if(bLeaveOnScreen)
+    |            --------------
+    |
+    = help: Replace with `bLeaveOnscreen` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:637:8
+    |
+637 |                (!Child.CheckMousePassThrough(X-Child.WinLeft, Y-Child.WinTop)))
+    |                 -------------------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "bLeaveOnScreen" is declared as "bLeaveOnscreen" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:665:6
+    |
+665 |         if(bLeaveOnScreen)
+    |            --------------
+    |
+    = help: Replace with `bLeaveOnscreen` (fixable with --fix)
+
+warning[N006]: "bLeaveOnScreen" is declared as "bLeaveOnscreen" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:695:6
+    |
+695 |         if(bLeaveOnScreen)
+    |            --------------
+    |
+    = help: Replace with `bLeaveOnscreen` (fixable with --fix)
+
+warning[N006]: "bLeaveOnScreen" is declared as "bLeaveOnscreen" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:725:6
+    |
+725 |         if(bLeaveOnScreen)
+    |            --------------
+    |
+    = help: Replace with `bLeaveOnscreen` (fixable with --fix)
+
+warning[N006]: "bLeaveOnScreen" is declared as "bLeaveOnscreen" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:752:6
+    |
+752 |         if(bLeaveOnScreen)
+    |            --------------
+    |
+    = help: Replace with `bLeaveOnscreen` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:760:8
+    |
+760 |                (!Child.CheckMousePassThrough(X-Child.WinLeft, Y-Child.WinTop))) 
+    |                 -------------------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:999:8
+    |
+999 |             if((Child.bAlwaysOnTop) || (W == None) || (!W.bAlwaysOnTop))
+    |                 ------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/UWindow/Classes/UWindowWindow.uc:999:47
+    |
+999 |             if((Child.bAlwaysOnTop) || (W == None) || (!W.bAlwaysOnTop))
+    |                                                        ---------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "Key" is never used [unused-local]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1211:47
+     |
+1211 |     local string OutStr,LeftHalf,RightHalf,Macro,Key,TestKey;
+     |                                                  ---
+     |
+
+warning[R009]: Local variable "TestKey" is never used [unused-local]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1211:51
+     |
+1211 |     local string OutStr,LeftHalf,RightHalf,Macro,Key,TestKey;
+     |                                                      -------
+     |
+
+warning[R009]: Local variable "iIter" is never used [unused-local]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1212:21
+     |
+1212 |     local int pos,pos2,iIter,numKeys,i;
+     |                        -----
+     |
+
+warning[R009]: Local variable "numKeys" is never used [unused-local]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1212:27
+     |
+1212 |     local int pos,pos2,iIter,numKeys,i;
+     |                              -------
+     |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1212:35
+     |
+1212 |     local int pos,pos2,iIter,numKeys,i;
+     |                                      -
+     |
+
+warning[R009]: Local variable "bJoyUser" is never used [unused-local]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1213:13
+     |
+1213 |     local bool bJoyUser;
+     |                --------
+     |
+
+warning[R009]: Local variable "UseTex" is never used [unused-local]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1214:16
+     |
+1214 |     local Texture UseTex;
+     |                   ------
+     |
+
+warning[R010]: Local variable "Count" is assigned to, but its value is never used [local-set-but-never-used]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1215:12
+     |
+1215 |     local int Count;
+     |               -----
+     |
+
+warning[R010]: Local variable "TotalPos" is assigned to, but its value is never used [local-set-but-never-used]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1308:38
+     |
+1308 |     local int SpacePos, CRPos, WordPos, TotalPos;
+     |                                         --------
+     |
+
+warning[N006]: "bCheckHotKey" is declared as "bCheckHotkey" [identifier-case-mismatch]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1390:28
+     |
+1390 |             ClipText(C, X, Y, Temp, bCheckHotKey);
+     |                                     ------------
+     |
+     = help: Replace with `bCheckHotkey` (fixable with --fix)
+
+warning[N006]: "bCheckHotKey" is declared as "bCheckHotkey" [identifier-case-mismatch]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1496:60
+     |
+1496 |             ClipText(C, R.X + (R.W - fLineW) / 2, R.Y + Y, strLine, bCheckHotKey);
+     |                                                                     ------------
+     |
+     = help: Replace with `bCheckHotkey` (fixable with --fix)
+
+warning[R017]: CheckMousePassThrough only returns the default value, which it would return without a body [redundant-default-return]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1857:2
+     |
+1857 |     return False;
+     |     -------------
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: MessageBoxDone has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1895:1
+     |
+1895 | / {
+1896 | | }
+     | |_-
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "KeyName" is never used [unused-local]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1958:15
+     |
+1958 |     local string KeyName, KeyBind;
+     |                  -------
+     |
+
+warning[R009]: Local variable "KeyBind" is never used [unused-local]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1958:24
+     |
+1958 |     local string KeyName, KeyBind;
+     |                           -------
+     |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1959:12
+     |
+1959 |     local int i;
+     |               -
+     |
+
+warning[R009]: Local variable "HoldTime" is never used [unused-local]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1961:14
+     |
+1961 |     local float HoldTime;
+     |                 --------
+     |
+
+warning[R010]: Local variable "bShouldRepeat" is assigned to, but its value is never used [local-set-but-never-used]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:1962:13
+     |
+1962 |     local bool bShouldRepeat;
+     |                -------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2145:10
+     |
+2145 | function execMenuButton()
+     |          --------------
+     |
+
+warning[R018]: execMenuButton has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2146:1
+     |
+2146 | / {
+2147 | |     //if (!self.IsA('UDebugRootWindow'))
+2148 | |         //warn(self@"USED DEFAULT EXEC MENU BUTTON!");
+2149 | |     //log(self@"Menu Button");
+2150 | | }
+     | |_-
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2151:10
+     |
+2151 | function execConfirmButton()
+     |          -----------------
+     |
+
+warning[R018]: execConfirmButton has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2152:1
+     |
+2152 | / {
+2153 | |     //if (!self.IsA('UDebugRootWindow'))
+2154 | |         //warn(self@"USED DEFAULT EXEC CONFIRM BUTTON!");
+2155 | |     //log(self@"Confirm Button");
+2156 | | }
+     | |_-
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2157:10
+     |
+2157 | function execBackButton()
+     |          --------------
+     |
+
+warning[R018]: execBackButton has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2158:1
+     |
+2158 | / {
+2159 | |     //if (!self.IsA('UDebugRootWindow'))
+2160 | |         //warn(self@"USED DEFAULT EXEC BACK BUTTON!");
+2161 | |     //log(self@"Back Button");
+2162 | | }
+     | |_-
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2163:10
+     |
+2163 | function execMenuUpButton()
+     |          ----------------
+     |
+
+warning[R018]: execMenuUpButton has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2164:1
+     |
+2164 | / {
+2165 | |     //if (!self.IsA('UDebugRootWindow'))
+2166 | |         //warn(self@"USED DEFAULT EXEC MENU UP BUTTON!");
+2167 | |     //log(self@"Menu Up Button");
+2168 | | }
+     | |_-
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2169:10
+     |
+2169 | function execMenuDownButton()
+     |          ------------------
+     |
+
+warning[R018]: execMenuDownButton has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2170:1
+     |
+2170 | / {
+2171 | |     //if (!self.IsA('UDebugRootWindow'))
+2172 | |         //warn(self@"USED DEFAULT EXEC MENU DOWN BUTTON!");
+2173 | |     //log(self@"Menu Down Button");
+2174 | | }
+     | |_-
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2175:10
+     |
+2175 | function execMenuLeftButton()
+     |          ------------------
+     |
+
+warning[R018]: execMenuLeftButton has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2176:1
+     |
+2176 | / {
+2177 | |     //if (!self.IsA('UDebugRootWindow'))
+2178 | |         //warn(self@"USED DEFAULT EXEC MENU LEFT BUTTON!");
+2179 | |     //log(self@"Menu Left Button");
+2180 | | }
+     | |_-
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2181:10
+     |
+2181 | function execMenuRightButton()
+     |          -------------------
+     |
+
+warning[R018]: execMenuRightButton has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/UWindow/Classes/UWindowWindow.uc:2182:1
+     |
+2182 | / {
+2183 | |     //if (!self.IsA('UDebugRootWindow'))
+2184 | |         //warn(self@"USED DEFAULT EXEC MENU RIGHT BUTTON!");
+2185 | |     //log(self@"Menu Right Button");
+2186 | | }
+     | |_-
+     |
+
+warning[R009]: Local variable "j" is never used [unused-local]
+ --> rebuild/UWindow/Classes/UWindowWrappedTextArea.uc:5:15
+  |
+5 |     local int i, j, Line;
+  |                  -
+  |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "MAX_LINES"). [const-name-case]
+ --> rebuild/UWindow/Classes/WindowConsole.uc:7:1
+  |
+7 | const MaxLines=64;
+  | ------------------
+  |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "TEXT_MSG_SIZE"). [const-name-case]
+ --> rebuild/UWindow/Classes/WindowConsole.uc:8:1
+  |
+8 | const TextMsgSize=128;
+  | ----------------------
+  |
+
+warning[N004]: Boolean variable name "ShowDesktop" should begin with a "b" [bool-name-prefix]
+  --> rebuild/UWindow/Classes/WindowConsole.uc:35:19
+   |
+35 | var config bool         ShowDesktop;
+   |                         -----------
+   |
+
+warning[S008]: `case` falls through to the next case; end it with `break` [switch-case-fallthrough]
+   --> rebuild/UWindow/Classes/WindowConsole.uc:221:8
+    |
+221 |         case IST_Axis:
+    |              --------
+    |
+
+warning[R018]: ToggleUWindow has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/UWindow/Classes/WindowConsole.uc:242:1
+    |
+242 | / {
+243 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "I" is declared as "i" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/WindowConsole.uc:337:7
+    |
+337 |     for (I=0; I<4; I++)
+    |          -
+    |
+    = help: Replace with `i` (fixable with --fix)
+
+warning[N006]: "I" is declared as "i" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/WindowConsole.uc:337:12
+    |
+337 |     for (I=0; I<4; I++)
+    |               -
+    |
+    = help: Replace with `i` (fixable with --fix)
+
+warning[N006]: "I" is declared as "i" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/WindowConsole.uc:337:17
+    |
+337 |     for (I=0; I<4; I++)
+    |                    -
+    |
+    = help: Replace with `i` (fixable with --fix)
+
+warning[N006]: "I" is declared as "i" [identifier-case-mismatch]
+   --> rebuild/UWindow/Classes/WindowConsole.uc:338:81
+    |
+338 |         UWindowConsoleClientWindow(ConsoleWindow.ClientArea).TextArea.AddText(MsgText[I]);
+    |                                                                                       -
+    |
+    = help: Replace with `i` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bShowConsole) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/WindowConsole.uc:463:2
+    |
+463 |     bShowConsole=False
+    |     ------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bLevelChange) declared in this class [redundant-default-value]
+   --> rebuild/UWindow/Classes/WindowConsole.uc:464:2
+    |
+464 |     bLevelChange=False
+    |     ------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+90 problems can be fixed with `usagi lint --fix` (preview with `--diff`)
+D001   continued-trailing-comment                      2 problems in      2 files
+N001   const-name-case                                29 problems in      4 files
+N002   function-name-case                              7 problems in      1 files
+N003   enum-name-prefix                                7 problems in      2 files
+N004   bool-name-prefix                                3 problems in      2 files
+N006   identifier-case-mismatch                       30 problems in      7 files
+R002   redundant-parentheses                          21 problems in     10 files
+R004   redundant-default-value                        17 problems in      9 files
+R009   unused-local                                   26 problems in     12 files
+R010   local-set-but-never-used                        8 problems in      4 files
+R014   redundant-case-before-default                   1 problems in      1 files
+R017   redundant-default-return                        6 problems in      4 files
+R018   empty-function-body                            59 problems in     16 files
+S008   switch-case-fallthrough                         3 problems in      3 files
+S016   missing-return                                  1 problems in      1 files
+project: 81 classes
+  classes that extend a class that isn't in the project: 3
+    Console                                       1
+    Interaction                                   2

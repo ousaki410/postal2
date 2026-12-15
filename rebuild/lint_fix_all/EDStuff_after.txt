@@ -1,0 +1,681 @@
+warning[R010]: Local variable "dirt1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> rebuild/EDStuff/Classes/AxeAmmoInv.uc:22:28
+   |
+22 |     local DirtClodsMachineGun dirt1;
+   |                               -----
+   |
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> rebuild/EDStuff/Classes/AxeAmmoInv.uc:23:27
+   |
+23 |     local SparkHitMachineGun spark1;
+   |                              ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/EDStuff/Classes/AxeAmmoInv.uc:61:16
+   |
+61 |         NewRot.Roll=(65536*FRand());
+   |                      -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: Notify_StopHit has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/EDStuff/Classes/AxeWeapon.uc:270:1
+    |
+270 | / {
+271 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: HitNothing has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/EDStuff/Classes/AxeWeapon.uc:277:1
+    |
+277 | / {
+278 | |     // STUB
+279 | | }
+    | |_-
+    |
+
+warning[R018]: TraceFire has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/EDStuff/Classes/AxeWeapon.uc:286:1
+    |
+286 | / {
+287 | |     // EMPTY
+288 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/AxeWeapon.uc:297:17
+    |
+297 |     local P2Player P;
+    |                    -
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/AxeWeapon.uc:313:25
+    |
+313 |     local PlayerController P;
+    |                            -
+    |
+
+warning[R009]: Local variable "markerpos" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/AxeWeapon.uc:352:15
+    |
+352 |     local vector markerpos, markerpos2;
+    |                  ---------
+    |
+
+warning[R009]: Local variable "markerpos2" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/AxeWeapon.uc:352:26
+    |
+352 |     local vector markerpos, markerpos2;
+    |                             ----------
+    |
+
+warning[N004]: Boolean variable name "secondary" should begin with a "b" [bool-name-prefix]
+   --> rebuild/EDStuff/Classes/AxeWeapon.uc:353:13
+    |
+353 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "secondary" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/AxeWeapon.uc:353:13
+    |
+353 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "UseTime" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/AxeWeapon.uc:360:20
+    |
+360 |     local float dist, UseTime;
+    |                       -------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/EDStuff/Classes/AxeWeapon.uc:413:9
+    |
+413 |                 && (!Victims.bStatic)
+    |                     ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "NewRot" is never used [unused-local]
+  --> rebuild/EDStuff/Classes/BaliAmmoInv.uc:26:16
+   |
+26 |     local Rotator NewRot;
+   |                   ------
+   |
+
+warning[N004]: Boolean variable name "StabFromBehind" should begin with a "b" [bool-name-prefix]
+  --> rebuild/EDStuff/Classes/BaliAmmoInv.uc:28:13
+   |
+28 |     local bool StabFromBehind;
+   |                --------------
+   |
+
+warning[R018]: Notify_StopHit has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/EDStuff/Classes/BaliWeapon.uc:106:1
+    |
+106 | / {
+107 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: HitNothing has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/EDStuff/Classes/BaliWeapon.uc:113:1
+    |
+113 | / {
+114 | |     // STUB
+115 | | }
+    | |_-
+    |
+
+warning[R018]: TraceFire has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/EDStuff/Classes/BaliWeapon.uc:122:1
+    |
+122 | / {
+123 | |     // EMPTY
+124 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/BaliWeapon.uc:133:17
+    |
+133 |     local P2Player P;
+    |                    -
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/BaliWeapon.uc:149:25
+    |
+149 |     local PlayerController P;
+    |                            -
+    |
+
+warning[R009]: Local variable "markerpos" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/BaliWeapon.uc:188:15
+    |
+188 |     local vector markerpos, markerpos2;
+    |                  ---------
+    |
+
+warning[R009]: Local variable "markerpos2" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/BaliWeapon.uc:188:26
+    |
+188 |     local vector markerpos, markerpos2;
+    |                             ----------
+    |
+
+warning[N004]: Boolean variable name "secondary" should begin with a "b" [bool-name-prefix]
+   --> rebuild/EDStuff/Classes/BaliWeapon.uc:189:13
+    |
+189 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "secondary" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/BaliWeapon.uc:189:13
+    |
+189 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "UseTime" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/BaliWeapon.uc:196:20
+    |
+196 |     local float dist, UseTime;
+    |                       -------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/EDStuff/Classes/BaliWeapon.uc:249:9
+    |
+249 |                 && (!Victims.bStatic)
+    |                     ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/EDStuff/Classes/BetaShotgunWeapon.uc:42:25
+   |
+42 |             AI_BurstCountExtra+=(diffoffset/2);
+   |                                  ------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R010]: Local variable "UsePitch" is assigned to, but its value is never used [local-set-but-never-used]
+   --> rebuild/EDStuff/Classes/BetaShotgunWeapon.uc:204:14
+    |
+204 |     local float UsePitch;
+    |                 --------
+    |
+
+warning[R009]: Local variable "exp" is never used [unused-local]
+  --> rebuild/EDStuff/Classes/CatRocketGrenade.uc:54:25
+   |
+54 |     local GrenadeExplosion exp; 
+   |                            ---
+   |
+
+warning[R009]: Local variable "WallHitPoint" is never used [unused-local]
+  --> rebuild/EDStuff/Classes/CatRocketGrenade.uc:55:15
+   |
+55 |     local vector WallHitPoint;
+   |                  ------------
+   |
+
+warning[N006]: "Lifetime" is declared as "LifeTime" [identifier-case-mismatch]
+   --> rebuild/EDStuff/Classes/CatRocketGrenade.uc:100:3
+    |
+100 |      Lifetime=30
+    |      --------
+    |
+    = help: Replace with `LifeTime` (fixable with --fix)
+
+warning[parse]: The file is UTF-8, so UCC reads "ł" as "Å\u{82}"; save it as Windows-1252 or UTF-16
+   --> rebuild/EDStuff/Classes/DynamiteProjectile.uc:103:19
+    |
+103 |     // Chuj, nie działa.
+    |                      -
+    |
+
+warning[R018]: MakeSmokeTrail has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/EDStuff/Classes/DynamiteProjectile.uc:158:1
+    |
+158 | / {
+159 | |   //REMOVED
+160 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "Copy" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/DynamiteProjectile.uc:236:18
+    |
+236 |     local Inventory Copy;
+    |                     ----
+    |
+
+warning[R009]: Local variable "p2weap" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/DynamiteProjectile.uc:237:17
+    |
+237 |     local P2Weapon p2weap;
+    |                    ------
+    |
+
+warning[R018]: ProjectileFire has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/EDStuff/Classes/DynamiteWeapon.uc:40:1
+   |
+40 | / {
+41 | |     // STUB
+42 | | }
+   | |_-
+   |
+
+warning[R018]: ProjectileAltFire has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/EDStuff/Classes/DynamiteWeapon.uc:48:1
+   |
+48 | / {
+49 | |     // STUB
+50 | | }
+   | |_-
+   |
+
+warning[R018]: ThrowGrenade has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/EDStuff/Classes/DynamiteWeapon.uc:56:1
+   |
+56 | / {
+57 | |     // STUB
+58 | | }
+   | |_-
+   |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+  --> rebuild/EDStuff/Classes/DynamiteWeapon.uc:64:51
+   |
+64 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+   |                                                      --------
+   |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/DynamiteWeapon.uc:178:25
+    |
+178 |     local PlayerController P;
+    |                            -
+    |
+
+warning[R010]: Local variable "exp" is assigned to, but its value is never used [local-set-but-never-used]
+   --> rebuild/EDStuff/Classes/DynamiteWeapon.uc:219:27
+    |
+219 |         local DynamiteExplosion exp;
+    |                                 ---
+    |
+
+warning[R008]: Superfluous trailing empty arguments in function call [trailing-empty-arguments]
+   --> rebuild/EDStuff/Classes/DynamiteWeapon.uc:244:17
+    |
+244 |                 exp = spawn(class'DynamiteExplosion',Self,,);
+    |                             -------------------------------
+    |
+    = help: Remove the trailing empty arguments (fixable with --fix)
+
+warning[N004]: Boolean variable name "secondary" should begin with a "b" [bool-name-prefix]
+   --> rebuild/EDStuff/Classes/EDWeapon.uc:182:13
+    |
+182 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "newrot" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/EDWeapon.uc:185:16
+    |
+185 |     local Rotator newrot;
+    |                   ------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/EDStuff/Classes/EDWeapon.uc:197:15
+    |
+197 |     EndTrace += (TraceDist * X);
+    |                  -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/EDStuff/Classes/EDWeapon.uc:210:11
+    |
+210 |         usev = (LastHitLocation - StartTrace);
+    |                 ----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "UsePitch" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/EDWeapon.uc:324:14
+    |
+324 |     local float UsePitch;
+    |                 --------
+    |
+
+warning[R009]: Local variable "StartTrace" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/EDWeapon.uc:325:15
+    |
+325 |     local vector StartTrace, X,Y,Z;
+    |                  ----------
+    |
+
+warning[R009]: Local variable "X" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/EDWeapon.uc:325:27
+    |
+325 |     local vector StartTrace, X,Y,Z;
+    |                              -
+    |
+
+warning[R009]: Local variable "Y" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/EDWeapon.uc:325:29
+    |
+325 |     local vector StartTrace, X,Y,Z;
+    |                                -
+    |
+
+warning[R009]: Local variable "Z" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/EDWeapon.uc:325:31
+    |
+325 |     local vector StartTrace, X,Y,Z;
+    |                                  -
+    |
+
+warning[S016]: HasAmmo returns a value, but not every path through it ends in `return` [missing-return]
+    --> rebuild/EDStuff/Classes/EDWeapon.uc:1010:25
+     |
+1010 | simulated function bool HasAmmo()
+     |                         -------
+     |
+
+warning[S016]: CanFire returns a value, but not every path through it ends in `return` [missing-return]
+    --> rebuild/EDStuff/Classes/EDWeapon.uc:1018:25
+     |
+1018 | simulated function bool CanFire()
+     |                         -------
+     |
+
+warning[N004]: Boolean variable name "CreatedNewAmmoType" should begin with a "b" [bool-name-prefix]
+    --> rebuild/EDStuff/Classes/EDWeapon.uc:1051:13
+     |
+1051 |     local bool CreatedNewAmmoType;
+     |                ------------------
+     |
+
+warning[R004]: Redundant specification of default value (false) of variable (bThreeStageFire) declared in this class [redundant-default-value]
+    --> rebuild/EDStuff/Classes/EDWeapon.uc:1133:3
+     |
+1133 |      bThreeStageFire=False
+     |      ---------------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[R009]: Local variable "NewRot" is never used [unused-local]
+  --> rebuild/EDStuff/Classes/GSelectAmmoInv.uc:16:16
+   |
+16 |     local Rotator NewRot;
+   |                   ------
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+ --> rebuild/EDStuff/Classes/GSelectWeapon.uc:4:26
+  |
+4 |   var bool bCanFireAgain;     // If you're the player and this is set to true, then you
+  |  _____________________________-
+5 | |                             // shoot again if even you're still in NormalFire
+  | |_____________________________________________________________________________-
+  |
+
+warning[R010]: Local variable "UsePitch" is assigned to, but its value is never used [local-set-but-never-used]
+  --> rebuild/EDStuff/Classes/GSelectWeapon.uc:55:14
+   |
+55 |     local float UsePitch;
+   |                 --------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/EDStuff/Classes/GSelectWeapon.uc:139:26
+    |
+139 |                 TraceAccuracySemi = (TraceAccuracySemi + 0.05);
+    |                                      ------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/EDStuff/Classes/GSelectWeapon.uc:149:26
+    |
+149 |                 TraceAccuracySemi = (TraceAccuracySemi + 0.05);
+    |                                      ------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+  --> rebuild/EDStuff/Classes/GrenadeLauncherProjectile.uc:50:15
+   |
+50 |     local vector HitNormal;
+   |                  ---------
+   |
+
+warning[R009]: Local variable "WallHitPoint" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/GrenadeLauncherProjectile.uc:100:15
+    |
+100 |     local vector WallHitPoint;
+    |                  ------------
+    |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/GrenadeLauncherWeapon.uc:165:51
+    |
+165 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z, markerpos;
+    |                                                      --------
+    |
+
+warning[R009]: Local variable "MarkerPos" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/GrenadeLauncherWeapon.uc:301:15
+    |
+301 |     local vector MarkerPos, Dir, UseVel;
+    |                  ---------
+    |
+
+warning[R018]: ShootOffCat has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/EDStuff/Classes/GrenadeLauncherWeapon.uc:362:1
+    |
+362 | / {
+363 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "NewRot" is never used [unused-local]
+  --> rebuild/EDStuff/Classes/MP5AmmoInv.uc:16:16
+   |
+16 |     local Rotator NewRot;
+   |                   ------
+   |
+
+warning[R010]: Local variable "UsePitch" is assigned to, but its value is never used [local-set-but-never-used]
+  --> rebuild/EDStuff/Classes/MP5Weapon.uc:52:14
+   |
+52 |     local float UsePitch;
+   |                 --------
+   |
+
+warning[N006]: "CockSound" is declared as "cocksound" [identifier-case-mismatch]
+   --> rebuild/EDStuff/Classes/MP5Weapon.uc:120:30
+    |
+120 |         Instigator.PlaySound(CockSound, SLOT_None, 1.0, true,,);
+    |                              ---------
+    |
+    = help: Replace with `cocksound` (fixable with --fix)
+
+warning[R008]: Superfluous trailing empty arguments in function call [trailing-empty-arguments]
+   --> rebuild/EDStuff/Classes/MP5Weapon.uc:120:30
+    |
+120 |         Instigator.PlaySound(CockSound, SLOT_None, 1.0, true,,);
+    |                              ---------------------------------
+    |
+    = help: Remove the trailing empty arguments (fixable with --fix)
+
+warning[R009]: Local variable "NewRot" is never used [unused-local]
+  --> rebuild/EDStuff/Classes/NineAmmoInv.uc:22:16
+   |
+22 |     local Rotator NewRot;
+   |                   ------
+   |
+
+warning[R010]: Local variable "dirt1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> rebuild/EDStuff/Classes/ShearsAmmoInv.uc:23:28
+   |
+23 |     local DirtClodsMachineGun dirt1;
+   |                               -----
+   |
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> rebuild/EDStuff/Classes/ShearsAmmoInv.uc:24:27
+   |
+24 |     local SparkHitMachineGun spark1;
+   |                              ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/EDStuff/Classes/ShearsAmmoInv.uc:60:16
+   |
+60 |         NewRot.Roll=(65536*FRand());
+   |                      -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: Notify_StopHit has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/EDStuff/Classes/ShearsWeapon.uc:77:1
+   |
+77 | / {
+78 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: HitNothing has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/EDStuff/Classes/ShearsWeapon.uc:84:1
+   |
+84 | / {
+85 | |     // STUB
+86 | | }
+   | |_-
+   |
+
+warning[R018]: TraceFire has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/EDStuff/Classes/ShearsWeapon.uc:93:1
+   |
+93 | / {
+94 | |     // EMPTY
+95 | | }
+   | |_-
+   |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/ShearsWeapon.uc:105:17
+    |
+105 |     local P2Player P;
+    |                    -
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/ShearsWeapon.uc:121:25
+    |
+121 |     local PlayerController P;
+    |                            -
+    |
+
+warning[R009]: Local variable "markerpos" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/ShearsWeapon.uc:161:15
+    |
+161 |     local vector markerpos, markerpos2;
+    |                  ---------
+    |
+
+warning[R009]: Local variable "markerpos2" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/ShearsWeapon.uc:161:26
+    |
+161 |     local vector markerpos, markerpos2;
+    |                             ----------
+    |
+
+warning[N004]: Boolean variable name "secondary" should begin with a "b" [bool-name-prefix]
+   --> rebuild/EDStuff/Classes/ShearsWeapon.uc:162:13
+    |
+162 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "secondary" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/ShearsWeapon.uc:162:13
+    |
+162 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "UseTime" is never used [unused-local]
+   --> rebuild/EDStuff/Classes/ShearsWeapon.uc:169:20
+    |
+169 |     local float dist, UseTime;
+    |                       -------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/EDStuff/Classes/ShearsWeapon.uc:222:9
+    |
+222 |                 && (!Victims.bStatic)
+    |                     ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[S010]: bBumpStartsFight is assigned more than once; only the last value is used [duplicate-default-property]
+   --> rebuild/EDStuff/Classes/ShearsWeapon.uc:356:6
+    |
+356 |      bBumpStartsFight=False
+    |      ----------------------
+    |
+
+19 problems can be fixed with `usagi lint --fix` (preview with `--diff`)
+D001   continued-trailing-comment                      1 problems in      1 files
+N004   bool-name-prefix                                6 problems in      5 files
+N006   identifier-case-mismatch                        2 problems in      2 files
+R002   redundant-parentheses                          10 problems in      8 files
+R004   redundant-default-value                         1 problems in      1 files
+R008   trailing-empty-arguments                        2 problems in      2 files
+R009   unused-local                                   38 problems in     13 files
+R010   local-set-but-never-used                        8 problems in      6 files
+R018   empty-function-body                            14 problems in      6 files
+S010   duplicate-default-property                      1 problems in      1 files
+S016   missing-return                                  2 problems in      1 files
+parse  recovered-problem                               1 problems in      1 files
+project: 47 classes
+  classes that extend a class that isn't in the project: 40
+    Actor                                         1
+    CatRocket                                     1
+    CatableWeapon                                 1
+    DualCatableWeapon                             2
+    GrenadeExplosion                              1
+    GrenadeProjectile                             2
+    GrenadeWeapon                                 1
+    InfiniteAmmoInv                               2
+    MacheteAmmoInv                                1
+    MachineGunWeapon                              1
+    MuzzleFlashAttachment                         1
+    P2AmmoInv                                     4
+    P2AmmoPickup                                  2
+    P2BloodWeapon                                 3
+    P2DualWeaponAttachment                        2
+    P2DualWieldWeaponPickup                       2
+    P2Emitter                                     1
+    P2WeaponAttachment                            6
+    P2WeaponPickup                                6

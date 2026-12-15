@@ -1,0 +1,2435 @@
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/AIPack/Classes/BandController.uc:10:1
+   |
+10 | / defaultproperties
+11 | | {
+12 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/AIPack/Classes/ButcherController.uc:153:1
+    |
+153 | / defaultproperties
+154 | | {
+155 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/BuyerStandPoint.uc:15:31
+   |
+15 |   var CashierController   CashOp; // Controller for pawn that cares about me
+   |  _________________________________-
+16 | |                                 // This gets linked up by the cashregpoint
+   | |__________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "p2p" is never used [unused-local]
+  --> rebuild/AIPack/Classes/BuyerStandPoint.uc:24:17
+   |
+24 |     local P2Player p2p;
+   |                    ---
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/BystanderController.uc:478:15
+    |
+478 | ...                   dir = (MyPawn.Location - DangerPos);
+    |                              ---------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/AIPack/Classes/BystanderController.uc:538:10
+    |
+538 | function damageAttitudeTo(pawn Other, float Damage)
+    |          ----------------
+    |
+
+warning[R009]: Local variable "dist" is never used [unused-local]
+   --> rebuild/AIPack/Classes/BystanderController.uc:589:14
+    |
+589 |     local float dist;
+    |                 ----
+    |
+
+warning[R009]: Local variable "bAcquireInterest" is never used [unused-local]
+   --> rebuild/AIPack/Classes/BystanderController.uc:591:13
+    |
+591 |     local bool bAcquireInterest;
+    |                ----------------
+    |
+
+warning[N006]: "BlipLoc" is declared as "blipLoc" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/BystanderController.uc:746:27
+    |
+746 |         && ZombiePerimeterCheck(BlipLoc))
+    |                                 -------
+    |
+    = help: Replace with `blipLoc` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/BystanderController.uc:776:10
+    |
+776 |         dir = (MyPawn.Location - DangerPos);
+    |                ---------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> rebuild/AIPack/Classes/BystanderController.uc:791:8
+    |
+791 |               && (//CreatorPawn.Region.Zone.Tag == MyPawn.Region.Zone.Tag
+    |  _________________-
+792 | |                 //|| 
+    | |_____________________-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/BystanderController.uc:793:5
+    |
+793 |                 FastTrace(MyPawn.Location, CreatorPawn.Location))
+    |                 ------------------------------------------------
+    |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+   --> rebuild/AIPack/Classes/BystanderController.uc:984:2
+    |
+984 |     return;
+    |     -------
+    |
+    = help: Remove `return;` (fixable with --fix)
+
+warning[R009]: Local variable "bcheck" is never used [unused-local]
+    --> rebuild/AIPack/Classes/BystanderController.uc:1017:13
+     |
+1017 |     local bool bcheck;
+     |                ------
+     |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/AIPack/Classes/BystanderController.uc:1300:75
+     |
+1300 |                         UseSafeRangeMin = (p2weap.ViolenceRank*0.3)*(MyPawn.SafeRangeMin + (MyPawn.Cowardice)*MyPawn.SafeRangeMin);
+     |                                                                                             ----------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+    --> rebuild/AIPack/Classes/BystanderController.uc:1345:2
+     |
+1345 |     return;
+     |     -------
+     |
+     = help: Remove `return;` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+    --> rebuild/AIPack/Classes/BystanderController.uc:1562:9
+     |
+1562 |               else // Check first for guys yelling at you to get down
+     |  __________________-
+1563 | |                  // See if they are enemies of your friends
+     | |___________________________________________________________-
+     |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+    --> rebuild/AIPack/Classes/BystanderController.uc:1607:9
+     |
+1607 |               else // Check first for guys yelling at you to get down
+     |  __________________-
+1608 | |                  // See if they are enemies of your friends
+     | |___________________________________________________________-
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/BystanderController.uc:2132:11
+     |
+2132 |     function damageAttitudeTo(pawn Other, float Damage)
+     |              ----------------
+     |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+    --> rebuild/AIPack/Classes/BystanderController.uc:2178:16
+     |
+2178 |         local vector dir;
+     |                      ---
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/BystanderController.uc:2341:11
+     |
+2341 |     function damageAttitudeTo(pawn Other, float Damage)
+     |              ----------------
+     |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/AIPack/Classes/BystanderController.uc:2663:31
+     |
+2663 |         else if(FRand() > (2*dist)/(P2Pawn(Attacker).ReportLooksRadius)
+     |                                     ----------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/BystanderController.uc:3650:11
+     |
+3650 |     function damageAttitudeTo(pawn Other, float Damage)
+     |              ----------------
+     |
+
+warning[R009]: Local variable "checkpos" is never used [unused-local]
+    --> rebuild/AIPack/Classes/BystanderController.uc:3661:16
+     |
+3661 |         local vector checkpos;
+     |                      --------
+     |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/AIPack/Classes/BystanderController.uc:3866:44
+     |
+3866 |         UseSafeRangeMin = MyPawn.SafeRangeMin + (MyPawn.Cowardice)*MyPawn.SafeRangeMin;
+     |                                                  ----------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/AIPack/Classes/BystanderController.uc:3936:43
+     |
+3936 |     UseSafeRangeMin = MyPawn.SafeRangeMin + (MyPawn.Cowardice)*MyPawn.SafeRangeMin;
+     |                                              ----------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "LookatMe" is declared as "LookAtMe" [identifier-case-mismatch]
+    --> rebuild/AIPack/Classes/BystanderController.uc:4211:27
+     |
+4211 |         Global.CheckForIntruder(LookatMe, StateChange);
+     |                                 --------
+     |
+     = help: Replace with `LookAtMe` (fixable with --fix)
+
+warning[N006]: "LookatMe" is declared as "LookAtMe" [identifier-case-mismatch]
+    --> rebuild/AIPack/Classes/BystanderController.uc:4216:25
+     |
+4216 |         Global.HandleIntruder(LookatMe);
+     |                               --------
+     |
+     = help: Replace with `LookAtMe` (fixable with --fix)
+
+warning[N006]: "Eventinstigator" is declared as "EventInstigator" [identifier-case-mismatch]
+    --> rebuild/AIPack/Classes/BystanderController.uc:4221:25
+     |
+4221 |         Global.Trigger(Other, Eventinstigator);
+     |                               ---------------
+     |
+     = help: Replace with `EventInstigator` (fixable with --fix)
+
+warning[R009]: Local variable "Reacted" is never used [unused-local]
+    --> rebuild/AIPack/Classes/BystanderController.uc:4311:13
+     |
+4311 |     local byte Reacted;
+     |                -------
+     |
+
+warning[R009]: Local variable "PDiff" is never used [unused-local]
+    --> rebuild/AIPack/Classes/BystanderController.uc:4567:15
+     |
+4567 |         local float PDiff;
+     |                     -----
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/BystanderController.uc:4616:15
+     |
+4616 | function bool nc_PlayerIsEnemy()
+     |               ----------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/BystanderController.uc:4621:15
+     |
+4621 | function bool nc_WantsToKill(Pawn Other)
+     |               --------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/BystanderController.uc:4626:10
+     |
+4626 | function nc_ForceAlertMe(Pawn AlertPawn)
+     |          ---------------
+     |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/CashRegPoint.uc:10:31
+   |
+10 |   var() Name CustomerStandTag;        // Tag for place where customer is told to stand while
+   |  _____________________________________-
+11 | |                                     // they work with me
+   | |________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/CashRegPoint.uc:12:34
+   |
+12 |   var() Name NextOperatorStandTag;    // Tag for StandHerePoint to mark where to stand
+   |  _____________________________________-
+13 | |                                     // for the next guy to work at this cash register
+   | |_____________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/CashRegPoint.uc:17:27
+   |
+17 |   var() int ItemCostMin;              // Min amount the item/deal picked will cost
+   |  _____________________________________-
+18 | |                                     // These max and min costs override the prices on
+19 | |                                     // inventory items such as milk. This so any inventory
+20 | |                                     // item can theoretically be sold, not just ones
+21 | |                                     // the few that extend from p2powerupinv.
+22 | |                                     // Plus it allows certain dealers to charge more or less.
+23 | |                                     // The dude is always charged the max, ItemCostMax, when
+24 | |                                     // he visits. The min is really just there for variation
+25 | |                                     // for hearing other people buy things.
+   | |___________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/CashRegPoint.uc:29:29
+   |
+29 |   var() bool bCanUseStasis;           // This determines if the line/cashregister/cashier can all go into
+   |  _____________________________________-
+30 | |                                     // stasis if it's appropriate. This should only be used for non-errand lines.
+   | |_________________________________________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "Other" is never used [unused-local]
+  --> rebuild/AIPack/Classes/CashRegPoint.uc:50:14
+   |
+50 |     local Actor Other;
+   |                 -----
+   |
+
+warning[R009]: Local variable "Other" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CashRegPoint.uc:110:14
+    |
+110 |     local Actor Other;
+    |                 -----
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/CashierController.uc:36:32
+   |
+36 |   var P2MocapPawn     CustomerPawn;   // Interest pawn as P2Pawn for talking (say is defined in p2pawn, interestpawn
+   |  _____________________________________-
+37 | |                                     // is an FPSPawn)
+   | |_____________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/CashierController.uc:43:37
+   |
+43 |   var P2MocapPawn     LastNPCCustomer;// The last NPC customer we had. We don't take them again right after
+   |  _____________________________________-
+44 | |                                     // having taken them, no matter what
+   | |________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/CashierController.uc:51:28
+   |
+51 |   var bool bSwitchToMoney;            // Even though we might have a different interest class, we 
+   |  _____________________________________-
+52 | |                                     // still want to switch to money when the player shows up, if this
+53 | |                                     // is true.
+   | |_______________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/CashierController.uc:54:30
+   |
+54 |   var bool bPlayerCutInLine;          // If this is true, and the player tries to get handled, then
+   |  _____________________________________-
+55 | |                                     // send him to the back of the line
+   | |_______________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/CashierController.uc:57:31
+   |
+57 |   var float CustomerDoesntBuy;        // If likelihood that the customer gets mad and doesn't
+   |  _____________________________________-
+58 | |                                     // buy the thing.
+   | |_____________________________________________________-
+   |
+
+warning[R017]: HandleNextPerson only returns the default value, which it would return without a body [redundant-default-return]
+   --> rebuild/AIPack/Classes/CashierController.uc:229:2
+    |
+229 |     return false;
+    |     -------------
+    |
+
+warning[R018]: ThisPersonLeftYouWhileHandling has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/AIPack/Classes/CashierController.uc:323:1
+    |
+323 | / {
+324 | |     // STUB
+325 | | }
+    | |_-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/CashierController.uc:378:3
+    |
+378 |         InterestPawn.Controller.IsInState('TalkingWithSomeoneMaster'))))
+    |         -------------------------------------------------------------
+    |
+
+warning[R018]: PersonHoldingUpLine has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/AIPack/Classes/CashierController.uc:392:1
+    |
+392 | / {
+393 | | //  PrintDialogue("Please move forward."$CheckP);
+394 | | //  SayTime = Say(MyPawn.myDialog.lPleaseMoveForward);
+395 | | }
+    | |_-
+    |
+
+warning[R018]: ResetInterests has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/AIPack/Classes/CashierController.uc:487:1
+    |
+487 | / {
+488 | |     // STUB used in wait for customers
+489 | | }
+    | |_-
+    |
+
+warning[R010]: Local variable "dist" is assigned to, but its value is never used [local-set-but-never-used]
+   --> rebuild/AIPack/Classes/CashierController.uc:730:15
+    |
+730 |         local float dist, EndRad;
+    |                     ----
+    |
+
+warning[R009]: Local variable "p2p" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CashierController.uc:732:18
+    |
+732 |         local P2Player p2p;
+    |                        ---
+    |
+
+warning[R009]: Local variable "p2p" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CashierController.uc:816:18
+    |
+816 |         local P2Player p2p;
+    |                        ---
+    |
+
+warning[N006]: "Personc" is declared as "personc" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CashierController.uc:853:7
+    |
+853 |             if(Personc != None)
+    |                -------
+    |
+    = help: Replace with `personc` (fixable with --fix)
+
+warning[N006]: "Personc" is declared as "personc" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CashierController.uc:890:7
+    |
+890 |             if(Personc != None)
+    |                -------
+    |
+    = help: Replace with `personc` (fixable with --fix)
+
+warning[N006]: "Personc" is declared as "personc" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CashierController.uc:892:8
+    |
+892 |                 if(Personc.Attacker != None)
+    |                    -------
+    |
+    = help: Replace with `personc` (fixable with --fix)
+
+warning[N006]: "Personc" is declared as "personc" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CashierController.uc:900:6
+    |
+900 |                     Personc.SetEndPoint(MyQPoint.CounterFront, TIGHT_END_RADIUS);
+    |                     -------
+    |
+    = help: Replace with `personc` (fixable with --fix)
+
+warning[N006]: "Personc" is declared as "personc" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CashierController.uc:901:9
+    |
+901 |                     if(Personc.IsInState('LegMotionToTarget'))
+    |                        -------
+    |
+    = help: Replace with `personc` (fixable with --fix)
+
+warning[N006]: "Personc" is declared as "personc" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CashierController.uc:902:7
+    |
+902 |                         Personc.bPreserveMotionValues=true;
+    |                         -------
+    |
+    = help: Replace with `personc` (fixable with --fix)
+
+warning[N006]: "Personc" is declared as "personc" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CashierController.uc:903:6
+    |
+903 |                     Personc.SetNextState('Thinking');   // Only a fall back, you'll tell them your ready
+    |                     -------
+    |
+    = help: Replace with `personc` (fixable with --fix)
+
+warning[N006]: "Personc" is declared as "personc" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CashierController.uc:905:6
+    |
+905 |                     Personc.InterestPawn = MyPawn;
+    |                     -------
+    |
+    = help: Replace with `personc` (fixable with --fix)
+
+warning[N006]: "Personc" is declared as "personc" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CashierController.uc:907:6
+    |
+907 |                     Personc.GotoStateSave('WalkToCounter');
+    |                     -------
+    |
+    = help: Replace with `personc` (fixable with --fix)
+
+warning[R017]: HandleNextPerson only returns the default value, which it would return without a body [redundant-default-return]
+    --> rebuild/AIPack/Classes/CashierController.uc:1858:3
+     |
+1858 |         return false;
+     |         -------------
+     |
+
+warning[R009]: Local variable "per" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CashierController.uc:1867:26
+     |
+1867 |         local PersonController per;
+     |                                ---
+     |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/CatController.uc:12:30
+   |
+12 |   var sound PickupSound;                          // Noise made when you pickup the cat/pawn and take it
+   |  _________________________________________________-
+13 | |                                                 // into your inventory
+   | |______________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/CatController.uc:14:30
+   |
+14 |   var vector LastNipLoc;                          // Position catnip was when we started to go for it.
+   |  _________________________________________________-
+15 | |                                                 // If it's not here when we start to mess with it, 
+16 | |                                                 // we'll simply run for it.
+   | |___________________________________________________________________________-
+   |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/AIPack/Classes/CatController.uc:106:10
+    |
+106 | function damageAttitudeTo(pawn Other, float Damage)
+    |          ----------------
+    |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CatController.uc:108:15
+    |
+108 |     local vector dir;
+    |                  ---
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/CatController.uc:279:17
+    |
+279 |                 if(dist > ((CheckP.Default.GroundSpeed)/2 + 1)
+    |                             --------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/CatController.uc:280:50
+    |
+280 |                     && (P2MoCapPawn(CheckP) == None || dist > ((P2MoCapPawn(CheckP).Default.GroundSpeedMax)/2 + 1))
+    |                                                                 ------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R017]: ReadyForASniff only returns the default value, which it would return without a body [redundant-default-return]
+   --> rebuild/AIPack/Classes/CatController.uc:309:2
+    |
+309 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: WaitingForASniff only returns the default value, which it would return without a body [redundant-default-return]
+   --> rebuild/AIPack/Classes/CatController.uc:317:2
+    |
+317 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R010]: Local variable "closest" is assigned to, but its value is never used [local-set-but-never-used]
+   --> rebuild/AIPack/Classes/CatController.uc:373:14
+    |
+373 |     local float closest, dist;
+    |                 -------
+    |
+
+warning[R009]: Local variable "HitMomentum" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CatController.uc:470:15
+    |
+470 |     local vector HitMomentum, HitLocation;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CatController.uc:470:28
+    |
+470 |     local vector HitMomentum, HitLocation;
+    |                               -----------
+    |
+
+warning[R009]: Local variable "fcheck" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CatController.uc:473:14
+    |
+473 |     local float fcheck;
+    |                 ------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> rebuild/AIPack/Classes/CatController.uc:493:9
+    |
+493 |                   else// Don't allow this to finish if you don't
+    |  _____________________-
+494 | |                     // have a skin for your cat.
+    | |________________________________________________-
+    |
+
+warning[N006]: "OtherPawn" is declared as "otherpawn" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CatController.uc:514:26
+    |
+514 |                 if (PlayerController(OtherPawn.Controller) != None)
+    |                                      ---------
+    |
+    = help: Replace with `otherpawn` (fixable with --fix)
+
+warning[N006]: "OtherPawn" is declared as "otherpawn" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CatController.uc:515:23
+    |
+515 | ...   PlayerController(OtherPawn.Controller).ReceiveLocalizedMessage( InventoryGiveClass.default.PickupClass.default.MessageClass, ...
+    |                        ---------
+    |
+    = help: Replace with `otherpawn` (fixable with --fix)
+
+warning[N006]: "OtherPawn" is declared as "otherpawn" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CatController.uc:521:19
+    |
+521 |                     if (P2Player(OtherPawn.Controller) != None)
+    |                                  ---------
+    |
+    = help: Replace with `otherpawn` (fixable with --fix)
+
+warning[N006]: "OtherPawn" is declared as "otherpawn" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/CatController.uc:522:16
+    |
+522 |                         P2Player(OtherPawn.Controller).InvChanged();
+    |                                  ---------
+    |
+    = help: Replace with `otherpawn` (fixable with --fix)
+
+warning[R009]: Local variable "Reacted" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CatController.uc:629:13
+    |
+629 |     local byte Reacted;
+    |                -------
+    |
+
+warning[R009]: Local variable "startdir" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1326:16
+     |
+1326 |         local vector startdir, usevect;
+     |                      --------
+     |
+
+warning[R009]: Local variable "usevect" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1326:26
+     |
+1326 |         local vector startdir, usevect;
+     |                                -------
+     |
+
+warning[R009]: Local variable "startdir" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1499:16
+     |
+1499 |         local vector startdir, usevect;
+     |                      --------
+     |
+
+warning[R009]: Local variable "usevect" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1499:26
+     |
+1499 |         local vector startdir, usevect;
+     |                                -------
+     |
+
+warning[R009]: Local variable "HitActor" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1579:15
+     |
+1579 |         local Actor HitActor;
+     |                     --------
+     |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1580:16
+     |
+1580 |         local vector HitLocation, HitNormal;
+     |                      -----------
+     |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1580:29
+     |
+1580 |         local vector HitLocation, HitNormal;
+     |                                   ---------
+     |
+
+warning[R009]: Local variable "HitActor" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1627:15
+     |
+1627 |         local Actor HitActor;
+     |                     --------
+     |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1628:16
+     |
+1628 |         local vector HitLocation, HitNormal;
+     |                      -----------
+     |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1628:29
+     |
+1628 |         local vector HitLocation, HitNormal;
+     |                                   ---------
+     |
+
+warning[S002]: Expression has no effect [useless-expression]
+    --> rebuild/AIPack/Classes/CatController.uc:1632:3
+     |
+1632 |         512*Normal(dir);
+     |         ----------------
+     |
+
+warning[R009]: Local variable "HitActor" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1723:15
+     |
+1723 |         local Actor HitActor;
+     |                     --------
+     |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1724:16
+     |
+1724 |         local vector HitLocation, HitNormal, checkpoint;
+     |                      -----------
+     |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+    --> rebuild/AIPack/Classes/CatController.uc:1724:29
+     |
+1724 |         local vector HitLocation, HitNormal, checkpoint;
+     |                                   ---------
+     |
+
+warning[R009]: Local variable "givemoney" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CitationController.uc:257:21
+    |
+257 |         local MoneyPickup givemoney;
+    |                           ---------
+    |
+
+warning[R009]: Local variable "TotalMoneyToGive" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CitationController.uc:258:15
+    |
+258 |         local float TotalMoneyToGive, TotalItemsToTake;
+    |                     ----------------
+    |
+
+warning[R009]: Local variable "TotalItemsToTake" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CitationController.uc:258:33
+    |
+258 |         local float TotalMoneyToGive, TotalItemsToTake;
+    |                                       ----------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+  --> rebuild/AIPack/Classes/CowController.uc:45:10
+   |
+45 | function damageAttitudeTo(pawn Other, float Damage)
+   |          ----------------
+   |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+  --> rebuild/AIPack/Classes/CowController.uc:47:15
+   |
+47 |     local vector dir;
+   |                  ---
+   |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+  --> rebuild/AIPack/Classes/CowController.uc:84:2
+   |
+84 |     return;
+   |     -------
+   |
+   = help: Remove `return;` (fixable with --fix)
+
+warning[R009]: Local variable "startdir" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CowController.uc:220:16
+    |
+220 |         local vector startdir, usevect;
+    |                      --------
+    |
+
+warning[R009]: Local variable "usevect" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CowController.uc:220:26
+    |
+220 |         local vector startdir, usevect;
+    |                                -------
+    |
+
+warning[R009]: Local variable "HitMomentum" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CowController.uc:236:16
+    |
+236 |         local vector HitMomentum, HitLocation;
+    |                      -----------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CowController.uc:236:29
+    |
+236 |         local vector HitMomentum, HitLocation;
+    |                                   -----------
+    |
+
+warning[R009]: Local variable "fcheck" is never used [unused-local]
+   --> rebuild/AIPack/Classes/CowController.uc:238:15
+    |
+238 |         local float fcheck;
+    |                     ------
+    |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/AIPack/Classes/CowController.uc:581:1
+    |
+581 | / defaultproperties
+582 | | {
+583 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[S016]: AcceptItem returns a value, but not every path through it ends in `return` [missing-return]
+  --> rebuild/AIPack/Classes/DaveController.uc:42:15
+   |
+42 | function bool AcceptItem(P2Pawn Payer, Inventory thisitem, 
+   |               ----------
+   |
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> rebuild/AIPack/Classes/DogController.uc:16:1
+   |
+16 | / enum MoveType{
+17 | |     DOGM_Walk,
+18 | |     DOGM_Trot,
+19 | |     DOGM_Run,
+20 | | };
+   | |_-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/DogController.uc:24:23
+   |
+24 |   var bool bHurtTarget;   // Turn this off and on, so as to only hurt something once
+   |  _________________________-
+25 | |                         // a try
+   | |________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> rebuild/AIPack/Classes/DogController.uc:99:40
+    |
+ 99 |   const DOG_DAMAGE_DIFF_RATIO       = 0.02;   // Factor for each game difficulty change average = 5 to 12?
+    |  _____________________________________________-
+100 | |                                             // that we lower the damage he takes
+    | |________________________________________________________________________________-
+    |
+
+warning[R009]: Local variable "Reacted" is never used [unused-local]
+   --> rebuild/AIPack/Classes/DogController.uc:299:13
+    |
+299 |     local byte Reacted;
+    |                -------
+    |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+   --> rebuild/AIPack/Classes/DogController.uc:401:15
+    |
+401 |     local vector dir;
+    |                  ---
+    |
+
+warning[R009]: Local variable "OldAttacker" is never used [unused-local]
+   --> rebuild/AIPack/Classes/DogController.uc:404:16
+    |
+404 |     local FPSPawn OldAttacker;
+    |                   -----------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/AIPack/Classes/DogController.uc:438:10
+    |
+438 | function damageAttitudeTo(pawn Other, float Damage)
+    |          ----------------
+    |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+   --> rebuild/AIPack/Classes/DogController.uc:440:15
+    |
+440 |     local vector dir;
+    |                  ---
+    |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+   --> rebuild/AIPack/Classes/DogController.uc:658:2
+    |
+658 |     return;
+    |     -------
+    |
+    = help: Remove `return;` (fixable with --fix)
+
+warning[R010]: Local variable "closest" is assigned to, but its value is never used [local-set-but-never-used]
+   --> rebuild/AIPack/Classes/DogController.uc:859:14
+    |
+859 |     local float closest, dist;
+    |                 -------
+    |
+
+warning[R009]: Local variable "catbutt" is never used [unused-local]
+   --> rebuild/AIPack/Classes/DogController.uc:860:15
+    |
+860 |     local vector catbutt;
+    |                  -------
+    |
+
+warning[R009]: Local variable "catbutt" is never used [unused-local]
+   --> rebuild/AIPack/Classes/DogController.uc:909:15
+    |
+909 |     local vector catbutt;
+    |                  -------
+    |
+
+warning[R009]: Local variable "HitMomentum" is never used [unused-local]
+   --> rebuild/AIPack/Classes/DogController.uc:967:15
+    |
+967 |     local vector HitMomentum, HitLocation;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> rebuild/AIPack/Classes/DogController.uc:967:28
+    |
+967 |     local vector HitMomentum, HitLocation;
+    |                               -----------
+    |
+
+warning[R009]: Local variable "fcheck" is never used [unused-local]
+   --> rebuild/AIPack/Classes/DogController.uc:970:14
+    |
+970 |     local float fcheck;
+    |                 ------
+    |
+
+warning[R009]: Local variable "Copy" is never used [unused-local]
+   --> rebuild/AIPack/Classes/DogController.uc:971:21
+    |
+971 |     local P2PowerupInv Copy;
+    |                        ----
+    |
+
+warning[R009]: Local variable "checkg" is never used [unused-local]
+   --> rebuild/AIPack/Classes/DogController.uc:972:20
+    |
+972 |     local FPSGameInfo checkg;
+    |                       ------
+    |
+
+warning[R009]: Local variable "usedskin" is never used [unused-local]
+   --> rebuild/AIPack/Classes/DogController.uc:973:16
+    |
+973 |     local Texture usedskin;
+    |                   --------
+    |
+
+warning[N006]: "UnHookHero" is declared as "UnhookHero" [identifier-case-mismatch]
+    --> rebuild/AIPack/Classes/DogController.uc:1076:3
+     |
+1076 |         UnHookHero();
+     |         ----------
+     |
+     = help: Replace with `UnhookHero` (fixable with --fix)
+
+warning[R009]: Local variable "vel" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:1225:20
+     |
+1225 |     local float dist, vel;
+     |                       ---
+     |
+
+warning[R018]: CheckToTakeCrap has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/AIPack/Classes/DogController.uc:1375:1
+     |
+1375 | / {
+1376 | |     //STUB--handled in legmotion functions
+1377 | | }
+     | |_-
+     |
+
+warning[N006]: "GotoHero" is declared as "GoToHero" [identifier-case-mismatch]
+    --> rebuild/AIPack/Classes/DogController.uc:1541:2
+     |
+1541 |     GotoHero();
+     |     --------
+     |
+     = help: Replace with `GoToHero` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/AIPack/Classes/DogController.uc:2200:11
+     |
+2200 |         pos.z-=(2*MyPawn.CollisionHeight);
+     |                 ------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "GotoHero" is declared as "GoToHero" [identifier-case-mismatch]
+    --> rebuild/AIPack/Classes/DogController.uc:2228:2
+     |
+2228 |     GotoHero();
+     |     --------
+     |
+     = help: Replace with `GoToHero` (fixable with --fix)
+
+warning[R009]: Local variable "startdir" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:2263:16
+     |
+2263 |         local vector startdir, usevect;
+     |                      --------
+     |
+
+warning[R009]: Local variable "usevect" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:2263:26
+     |
+2263 |         local vector startdir, usevect;
+     |                                -------
+     |
+
+warning[N006]: "GotoHero" is declared as "GoToHero" [identifier-case-mismatch]
+    --> rebuild/AIPack/Classes/DogController.uc:2304:4
+     |
+2304 |             GotoHero(,StateChange);     
+     |             --------
+     |
+     = help: Replace with `GoToHero` (fixable with --fix)
+
+warning[R018]: CantFindPath has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/AIPack/Classes/DogController.uc:2316:2
+     |
+2316 | /     {
+2317 | |         //GotoStateSave('WatchHeroHighUp');
+2318 | |     }
+     | |_____-
+     |
+
+warning[N006]: "GotoHero" is declared as "GoToHero" [identifier-case-mismatch]
+    --> rebuild/AIPack/Classes/DogController.uc:2389:4
+     |
+2389 |             GotoHero(,StateChange);
+     |             --------
+     |
+     = help: Replace with `GoToHero` (fixable with --fix)
+
+warning[R018]: CantFindPath has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/AIPack/Classes/DogController.uc:2400:2
+     |
+2400 | /     {
+2401 | |         //GotoStateSave('WatchHeroHighUp');
+2402 | |     }
+     | |_____-
+     |
+
+warning[N006]: "GotoHero" is declared as "GoToHero" [identifier-case-mismatch]
+    --> rebuild/AIPack/Classes/DogController.uc:2520:4
+     |
+2520 |             GotoHero(,StateChange);
+     |             --------
+     |
+     = help: Replace with `GoToHero` (fixable with --fix)
+
+warning[R018]: CantFindPath has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/AIPack/Classes/DogController.uc:2531:2
+     |
+2531 | /     {
+2532 | |         //GotoStateSave('WatchHeroHighUp');
+2533 | |     }
+     | |_____-
+     |
+
+warning[N006]: "GotoHero" is declared as "GoToHero" [identifier-case-mismatch]
+    --> rebuild/AIPack/Classes/DogController.uc:2771:4
+     |
+2771 |             GotoHero(,StateChange);
+     |             --------
+     |
+     = help: Replace with `GoToHero` (fixable with --fix)
+
+warning[R018]: CantFindPath has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/AIPack/Classes/DogController.uc:2864:2
+     |
+2864 | /     {
+2865 | |         //GotoStateSave('AttackTarget');
+2866 | |     }
+     | |_____-
+     |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/AIPack/Classes/DogController.uc:2919:34
+     |
+2919 |             DestPoint = POUNCE_DEST_DIST*(Normal(Attacker.Location - MyPawn.Location)) + MyPawn.Location;
+     |                                           -------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "startdir" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:2967:16
+     |
+2967 |         local vector startdir, usevect;
+     |                      --------
+     |
+
+warning[R009]: Local variable "usevect" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:2967:26
+     |
+2967 |         local vector startdir, usevect;
+     |                                -------
+     |
+
+warning[R009]: Local variable "HitActor" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:3017:15
+     |
+3017 |         local Actor HitActor;
+     |                     --------
+     |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:3018:16
+     |
+3018 |         local vector HitLocation, HitNormal;
+     |                      -----------
+     |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:3018:29
+     |
+3018 |         local vector HitLocation, HitNormal;
+     |                                   ---------
+     |
+
+warning[R009]: Local variable "HitActor" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:3065:15
+     |
+3065 |         local Actor HitActor;
+     |                     --------
+     |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:3066:16
+     |
+3066 |         local vector HitLocation, HitNormal;
+     |                      -----------
+     |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:3066:29
+     |
+3066 |         local vector HitLocation, HitNormal;
+     |                                   ---------
+     |
+
+warning[S002]: Expression has no effect [useless-expression]
+    --> rebuild/AIPack/Classes/DogController.uc:3070:3
+     |
+3070 |         512*Normal(dir);
+     |         ----------------
+     |
+
+warning[R009]: Local variable "HitActor" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:3172:15
+     |
+3172 |         local Actor HitActor;
+     |                     --------
+     |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:3173:16
+     |
+3173 |         local vector HitLocation, HitNormal, checkpoint;
+     |                      -----------
+     |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+    --> rebuild/AIPack/Classes/DogController.uc:3173:29
+     |
+3173 |         local vector HitLocation, HitNormal, checkpoint;
+     |                                   ---------
+     |
+
+warning[N006]: "GotoHero" is declared as "GoToHero" [identifier-case-mismatch]
+    --> rebuild/AIPack/Classes/DogController.uc:3649:2
+     |
+3649 |     GotoHero();
+     |     --------
+     |
+     = help: Replace with `GoToHero` (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+  --> rebuild/AIPack/Classes/ElephantController.uc:42:10
+   |
+42 | function damageAttitudeTo(pawn Other, float Damage)
+   |          ----------------
+   |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+  --> rebuild/AIPack/Classes/ElephantController.uc:44:15
+   |
+44 |     local vector dir;
+   |                  ---
+   |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+  --> rebuild/AIPack/Classes/ElephantController.uc:97:2
+   |
+97 |     return;
+   |     -------
+   |
+   = help: Remove `return;` (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/AIPack/Classes/ElephantController.uc:287:11
+    |
+287 |     function damageAttitudeTo(pawn Other, float Damage)
+    |              ----------------
+    |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+   --> rebuild/AIPack/Classes/ElephantController.uc:289:16
+    |
+289 |         local vector dir;
+    |                      ---
+    |
+
+warning[R009]: Local variable "startdir" is never used [unused-local]
+   --> rebuild/AIPack/Classes/ElephantController.uc:417:16
+    |
+417 |         local vector startdir, usevect;
+    |                      --------
+    |
+
+warning[R009]: Local variable "usevect" is never used [unused-local]
+   --> rebuild/AIPack/Classes/ElephantController.uc:417:26
+    |
+417 |         local vector startdir, usevect;
+    |                                -------
+    |
+
+warning[R009]: Local variable "HitMomentum" is never used [unused-local]
+   --> rebuild/AIPack/Classes/ElephantController.uc:433:16
+    |
+433 |         local vector HitMomentum, HitLocation;
+    |                      -----------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> rebuild/AIPack/Classes/ElephantController.uc:433:29
+    |
+433 |         local vector HitMomentum, HitLocation;
+    |                                   -----------
+    |
+
+warning[R009]: Local variable "fcheck" is never used [unused-local]
+   --> rebuild/AIPack/Classes/ElephantController.uc:435:15
+    |
+435 |         local float fcheck;
+    |                     ------
+    |
+
+warning[R009]: Local variable "startdir" is never used [unused-local]
+   --> rebuild/AIPack/Classes/ElephantController.uc:555:16
+    |
+555 |         local vector startdir, usevect;
+    |                      --------
+    |
+
+warning[R009]: Local variable "usevect" is never used [unused-local]
+   --> rebuild/AIPack/Classes/ElephantController.uc:555:26
+    |
+555 |         local vector startdir, usevect;
+    |                                -------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> rebuild/AIPack/Classes/ElephantController.uc:572:29
+    |
+572 |         local vector HitMomentum, HitLocation;
+    |                                   -----------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/AIPack/Classes/ElephantController.uc:624:11
+    |
+624 |     function damageAttitudeTo(pawn Other, float Damage)
+    |              ----------------
+    |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+   --> rebuild/AIPack/Classes/ElephantController.uc:626:16
+    |
+626 |         local vector dir;
+    |                      ---
+    |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/AIPack/Classes/ElephantController.uc:804:1
+    |
+804 | / defaultproperties
+805 | | {
+806 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R018]: CanStartConversation has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/AIPack/Classes/FanaticController.uc:25:2
+   |
+25 | /     {
+26 | |         // STUBBED OUT
+27 | |     }
+   | |_____-
+   |
+
+warning[R018]: CanStartConversation has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/AIPack/Classes/FanaticController.uc:43:2
+   |
+43 | /     {
+44 | |         // STUBBED OUT
+45 | |     }
+   | |_____-
+   |
+
+warning[R018]: CanStartConversation has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/AIPack/Classes/FanaticController.uc:61:2
+   |
+61 | /     {
+62 | |         // STUBBED OUT
+63 | |     }
+   | |_____-
+   |
+
+warning[R009]: Local variable "CheckP" is never used [unused-local]
+   --> rebuild/AIPack/Classes/FollowPlayerController.uc:104:17
+    |
+104 |     local PathNode CheckP;
+    |                    ------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/FollowPlayerController.uc:115:74
+    |
+115 |         && ((VSize(MyPawn.Location - DudePawn.Location) > CATCH_UP_RADIUS) || (!FastTrace(MyPawn.Location,DudePawn.Location)))
+    |                                                                                ---------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: PerformInterestAction has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/AIPack/Classes/GimpController.uc:27:1
+   |
+27 | / {
+28 | |     // Gimp never does interest point stuff
+29 | | }
+   | |_-
+   |
+
+warning[R018]: TryToGreetPasserby has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/AIPack/Classes/GimpController.uc:35:1
+   |
+35 | / {
+36 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/AIPack/Classes/GimpController.uc:103:1
+    |
+103 | / defaultproperties
+104 | | {
+105 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/KrotchyController.uc:26:32
+   |
+26 |   var float NonDamageTaken;                       // Amount of 'non-damage' from bullets we've not
+   |  _________________________________________________-
+27 | |                                                 // taken. Record how much and when it reaches a threshold
+28 | |                                                 // laugh at the player
+   | |______________________________________________________________________-
+   |
+
+warning[N006]: "instigatedBy" is declared as "InstigatedBy" [identifier-case-mismatch]
+  --> rebuild/AIPack/Classes/KrotchyController.uc:49:7
+   |
+49 |     if ( instigatedBy != pawn)
+   |          ------------
+   |
+   = help: Replace with `InstigatedBy` (fixable with --fix)
+
+warning[N006]: "instigatedBy" is declared as "InstigatedBy" [identifier-case-mismatch]
+  --> rebuild/AIPack/Classes/KrotchyController.uc:52:21
+   |
+52 |             damageAttitudeTo(instigatedBy, Damage);
+   |                              ------------
+   |
+   = help: Replace with `InstigatedBy` (fixable with --fix)
+
+warning[R018]: HandleThisPerson has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/AIPack/Classes/KrotchyController.uc:77:1
+   |
+77 | / {
+78 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[S016]: AcceptItem returns a value, but not every path through it ends in `return` [missing-return]
+   --> rebuild/AIPack/Classes/KrotchyController.uc:120:15
+    |
+120 | function bool AcceptItem(P2Pawn Payer, Inventory thisitem, 
+    |               ----------
+    |
+
+warning[R009]: Local variable "toyitem" is never used [unused-local]
+   --> rebuild/AIPack/Classes/KrotchyController.uc:733:18
+    |
+733 |         local OwnedInv toyitem;
+    |                        -------
+    |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/AIPack/Classes/KumquatController.uc:58:1
+   |
+58 | / defaultproperties
+59 | | {
+60 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/AIPack/Classes/LaundryController.uc:189:1
+    |
+189 | / defaultproperties
+190 | | {
+191 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R017]: ActOnPawnLooks only returns, as it would without a body [redundant-default-return]
+  --> rebuild/AIPack/Classes/LibraryController.uc:40:2
+   |
+40 |     return;
+   |     -------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: DoAttackerCheck has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/AIPack/Classes/MarcherController.uc:156:2
+    |
+156 | /     {
+157 | |     }
+    | |_____-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: DoCopCheck has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/AIPack/Classes/MarcherController.uc:159:2
+    |
+159 | /     {
+160 | |     }
+    | |_____-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/AIPack/Classes/MarcherController.uc:515:1
+    |
+515 | / defaultproperties
+516 | | {
+517 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R018]: DetermineLeader has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:159:1
+    |
+159 | / {
+160 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: FollowLeadersState has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:176:1
+    |
+176 | / {
+177 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: DoLeaderSwap has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:213:4
+    |
+213 | /             {
+214 | |                 CheckP.bTeamLeader=false;
+215 | |                 CheckP.MyLeader=NewLeader;
+216 | |             }
+217 | |         }
+218 | |     }
+219 | |
+220 | |   */
+221 | | }
+    | |_-
+    |
+
+warning[R017]: LeaderSensesWeapon only returns the default value, which it would return without a body [redundant-default-return]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:229:2
+    |
+229 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: PlayerHintDropWeapon has an empty body, which is the same as no body [empty-function-body]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:238:1
+    |
+238 | / {
+239 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:266:13
+    |
+266 |         userad = (DEFAULT_END_RADIUS + MyPawn.CollisionRadius);
+    |                   -------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:285:17
+    |
+285 |         nextpos.x += (userad*dir.y + (useRand*userad)*dir.x);
+    |                       -------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:286:17
+    |
+286 |         nextpos.y += (-userad*dir.x + (useRand*userad)*dir.y);
+    |                       --------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "runaway" is declared as "Runaway" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:314:3
+    |
+314 |         runaway++;
+    |         -------
+    |
+    = help: Replace with `Runaway` (fixable with --fix)
+
+warning[N006]: "runaway" is declared as "Runaway" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:315:7
+    |
+315 |         if (runaway >= 10000)
+    |             -------
+    |
+    = help: Replace with `Runaway` (fixable with --fix)
+
+warning[N006]: "runaway" is declared as "Runaway" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:318:4
+    |
+318 |             runaway = 0;
+    |             -------
+    |
+    = help: Replace with `Runaway` (fixable with --fix)
+
+warning[S001]: Empty `if` body; remove the `;` or add a block [empty-body]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:382:53
+    |
+382 | ...                   class'MachineGunWeapon'.default.GroupOffset));
+    |                                                                    -
+    |
+
+warning[N006]: "hitlocation" is declared as "HitLocation" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/MilitaryController.uc:758:41
+    |
+758 |         LimbChoppedOff(FPSPawn(InstigatedBy), hitlocation);
+    |                                               -----------
+    |
+    = help: Replace with `HitLocation` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/MuggerController.uc:17:30
+   |
+17 |   var float TimeWatchingPrey;     // Vague time you've spent watching your prey. Eventually
+   |  _________________________________-
+18 | |                                 // used to determine to mug them or not
+   | |_______________________________________________________________________-
+   |
+
+warning[R010]: Local variable "ppick" is assigned to, but its value is never used [local-set-but-never-used]
+   --> rebuild/AIPack/Classes/MuggerController.uc:161:24
+    |
+161 |     local P2PowerupPickup ppick;
+    |                           -----
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> rebuild/AIPack/Classes/MuggerController.uc:447:37
+    |
+447 |                   CurrentFloat=0.95*CurrentFloat; // Bring the radius in some, so you can get
+    |  _________________________________________________-
+448 | |                                                 // closer if this doesn't work
+    | |______________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/NapalmController.uc:20:25
+   |
+20 |   var name ErrandEvent1;      // Event specific to this guy that he triggers 
+   |  _____________________________-
+21 | |                             // after successfully taking money from the dude
+   | |____________________________________________________________________________-
+   |
+
+warning[R018]: Trigger has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/AIPack/Classes/NurseController.uc:27:1
+   |
+27 | / {
+28 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/AIPack/Classes/NurseController.uc:208:1
+    |
+208 | / defaultproperties
+209 | | {
+210 | | //  GameHint=""
+211 | | }
+    | |_-
+    |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/AIPack/Classes/ParcelController.uc:193:1
+    |
+193 | / defaultproperties
+194 | | {
+195 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/PoliceController.uc:29:30
+   |
+29 |   var float LastAttackedTime;     // Last Level.TimeSeconds value for when when heard a shot/were attacked.
+   |  _________________________________-
+30 | |                                 // This is only used to make sure the same gunfire/bullet hit pair doesn't  
+31 | |                                 // piss us off twice as much
+   | |____________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/PoliceController.uc:32:28
+   |
+32 |   var bool bReportedPlayer;       // If you've already reported the player to the GameState
+   |  _________________________________-
+33 | |                                 // radio timer.
+   | |_______________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/PoliceController.uc:39:27
+   |
+39 |   var bool bHateAttacker;         // If this is true, then we've probably fought the attacker, or not
+   |  _________________________________-
+40 | |                                 // we're just not taking any more shit from him. This means, if he
+41 | |                                 // pulls a weapon AT ALL anymore, as long as we know him, we'll just attack him
+   | |_______________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/PoliceController.uc:47:25
+   |
+47 |   var bool bAllowHints;           // Though the guy may have been spotted earlier, only allow hints at all
+   |  _________________________________-
+48 | |                                 // if this cop has yelled at the player to freeze or whatever. The cop could
+49 | |                                 // be running to him before yelling--in which case, we don't want the hints just yet.
+50 | |                                 // But once he's yelled once, the hints can come on and act like normal.
+   | |________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/PoliceController.uc:53:31
+   |
+53 |   var bool bIgnoreFutureBribes;   // If they keep bribing us to avoid arrest, just set this and we'll
+   |  _________________________________-
+54 | |                                 // ignore future bribery requests.
+   | |__________________________________________________________________-
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/PoliceController.uc:149:16
+    |
+149 |         WorkFloat = (MyPawn.GetTwitch())/TWITCH_DIVIDER;
+    |                      ------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+   --> rebuild/AIPack/Classes/PoliceController.uc:237:15
+    |
+237 |     local vector dir;
+    |                  ---
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/AIPack/Classes/PoliceController.uc:288:10
+    |
+288 | function damageAttitudeTo(pawn Other, float Damage)
+    |          ----------------
+    |
+
+warning[R009]: Local variable "pawndiff" is never used [unused-local]
+   --> rebuild/AIPack/Classes/PoliceController.uc:314:20
+    |
+314 |     local vector dir, pawndiff, rot, crosscheck;
+    |                       --------
+    |
+
+warning[R009]: Local variable "rot" is never used [unused-local]
+   --> rebuild/AIPack/Classes/PoliceController.uc:314:30
+    |
+314 |     local vector dir, pawndiff, rot, crosscheck;
+    |                                 ---
+    |
+
+warning[R009]: Local variable "crosscheck" is never used [unused-local]
+   --> rebuild/AIPack/Classes/PoliceController.uc:314:35
+    |
+314 |     local vector dir, pawndiff, rot, crosscheck;
+    |                                      ----------
+    |
+
+warning[R009]: Local variable "bcheck" is never used [unused-local]
+   --> rebuild/AIPack/Classes/PoliceController.uc:316:13
+    |
+316 |     local bool bcheck, bRunAway;
+    |                ------
+    |
+
+warning[R009]: Local variable "bIsCop" is never used [unused-local]
+   --> rebuild/AIPack/Classes/PoliceController.uc:318:22
+    |
+318 |     local bool bIsGimp, bIsCop;
+    |                         ------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/PoliceController.uc:519:12
+    |
+519 |                 dir = (MyPawn.Location - DangerPos);
+    |                        ---------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/PoliceController.uc:524:46
+    |
+524 |                 UseSafeRangeMin = MyPawn.SafeRangeMin + (MyPawn.Cowardice)*MyPawn.SafeRangeMin;
+    |                                                          ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+   --> rebuild/AIPack/Classes/PoliceController.uc:579:2
+    |
+579 |     return;
+    |     -------
+    |
+    = help: Remove `return;` (fixable with --fix)
+
+warning[R009]: Local variable "dist" is never used [unused-local]
+   --> rebuild/AIPack/Classes/PoliceController.uc:600:14
+    |
+600 |     local float dist;
+    |                 ----
+    |
+
+warning[N006]: "BlipLoc" is declared as "blipLoc" [identifier-case-mismatch]
+   --> rebuild/AIPack/Classes/PoliceController.uc:709:27
+    |
+709 |         && ZombiePerimeterCheck(BlipLoc))
+    |                                 -------
+    |
+    = help: Replace with `blipLoc` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/PoliceController.uc:740:11
+    |
+740 |             dir = (MyPawn.Location - DangerPos);
+    |                    ---------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/PoliceController.uc:745:45
+    |
+745 |             UseSafeRangeMin = MyPawn.SafeRangeMin + (MyPawn.Cowardice)*MyPawn.SafeRangeMin;
+    |                                                      ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+   --> rebuild/AIPack/Classes/PoliceController.uc:994:2
+    |
+994 |     return;
+    |     -------
+    |
+    = help: Remove `return;` (fixable with --fix)
+
+warning[R018]: HandleSurrender has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/AIPack/Classes/PoliceController.uc:1230:1
+     |
+1230 | / {
+1231 | |     // STUB--defined in ShootAtAttacker
+1232 | | }
+     | |_-
+     |
+
+warning[R018]: NeedToWalkCloser has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/AIPack/Classes/PoliceController.uc:1238:1
+     |
+1238 | / {
+1239 | |     // STUB--defined in OnTheOffensive
+1240 | | }
+     | |_-
+     |
+
+warning[R018]: DecideNextStateBasedOnAttacker has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/AIPack/Classes/PoliceController.uc:1246:1
+     |
+1246 | / {
+1247 | |     // STUB--defined in OnTheOffensive
+1248 | | }
+     | |_-
+     |
+
+warning[R018]: HereAboutBadThing has an empty body, which is the same as no body [empty-function-body]
+    --> rebuild/AIPack/Classes/PoliceController.uc:1476:1
+     |
+1476 | / {
+1477 | |     // STUB
+1478 | | }
+     | |_-
+     |
+
+warning[R009]: Local variable "PickMe" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:1552:23
+     |
+1552 |     local P2Pawn CheckP, PickMe;
+     |                          ------
+     |
+
+warning[R010]: Local variable "closest" is assigned to, but its value is never used [local-set-but-never-used]
+    --> rebuild/AIPack/Classes/PoliceController.uc:1554:14
+     |
+1554 |     local float closest, dist, RadCheck;
+     |                 -------
+     |
+
+warning[R009]: Local variable "dist" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:1554:23
+     |
+1554 |     local float closest, dist, RadCheck;
+     |                          ----
+     |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+    --> rebuild/AIPack/Classes/PoliceController.uc:2105:9
+     |
+2105 |               else // Check first for guys yelling at you to get down
+     |  __________________-
+2106 | |                  // See if they are enemies of your friends
+     | |___________________________________________________________-
+     |
+
+warning[R009]: Local variable "p2p" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:2254:17
+     |
+2254 |     local P2Player p2p;
+     |                    ---
+     |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:2647:16
+     |
+2647 |         local vector dir;
+     |                      ---
+     |
+
+warning[R009]: Local variable "bcheck" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:2648:14
+     |
+2648 |         local bool bcheck;
+     |                    ------
+     |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+    --> rebuild/AIPack/Classes/PoliceController.uc:2707:3
+     |
+2707 |         return;
+     |         -------
+     |
+     = help: Remove `return;` (fixable with --fix)
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:2824:16
+     |
+2824 |         local vector dir;
+     |                      ---
+     |
+
+warning[R009]: Local variable "bcheck" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:2825:14
+     |
+2825 |         local bool bcheck;
+     |                    ------
+     |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+    --> rebuild/AIPack/Classes/PoliceController.uc:2853:3
+     |
+2853 |         return;
+     |         -------
+     |
+     = help: Remove `return;` (fixable with --fix)
+
+warning[R009]: Local variable "disttous" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:3443:15
+     |
+3443 |         local float disttous;
+     |                     --------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/PoliceController.uc:3649:11
+     |
+3649 |     function damageAttitudeTo(pawn Other, float Damage)
+     |              ----------------
+     |
+
+warning[R009]: Local variable "pcont" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:3669:26
+     |
+3669 |         local PoliceController pcont;
+     |                                -----
+     |
+
+warning[R009]: Local variable "runpoint" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:3900:16
+     |
+3900 |         local vector runpoint, diff;
+     |                      --------
+     |
+
+warning[R009]: Local variable "diff" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:3900:26
+     |
+3900 |         local vector runpoint, diff;
+     |                                ----
+     |
+
+warning[R009]: Local variable "prand" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:3901:15
+     |
+3901 |         local float prand;
+     |                     -----
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/PoliceController.uc:4486:11
+     |
+4486 |     function damageAttitudeTo(pawn Other, float Damage)
+     |              ----------------
+     |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+    --> rebuild/AIPack/Classes/PoliceController.uc:4522:3
+     |
+4522 |         return;
+     |         -------
+     |
+     = help: Remove `return;` (fixable with --fix)
+
+warning[R009]: Local variable "dist" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:4537:15
+     |
+4537 |         local float dist;
+     |                     ----
+     |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:4538:16
+     |
+4538 |         local vector dir;
+     |                      ---
+     |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+    --> rebuild/AIPack/Classes/PoliceController.uc:4631:3
+     |
+4631 |         return;
+     |         -------
+     |
+     = help: Remove `return;` (fixable with --fix)
+
+warning[R009]: Local variable "StateChange" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:4991:14
+     |
+4991 |         local byte StateChange;
+     |                    -----------
+     |
+
+warning[R009]: Local variable "disttous" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:5106:15
+     |
+5106 |         local float disttous;
+     |                     --------
+     |
+
+warning[R009]: Local variable "StateChange" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:5225:14
+     |
+5225 |         local byte StateChange;
+     |                    -----------
+     |
+
+warning[S016]: OtherCopsAround returns a value, but not every path through it ends in `return` [missing-return]
+    --> rebuild/AIPack/Classes/PoliceController.uc:5296:15
+     |
+5296 | function bool OtherCopsAround()
+     |               ---------------
+     |
+
+warning[R009]: Local variable "dotcheck" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:5369:15
+     |
+5369 |         local float dotcheck;
+     |                     --------
+     |
+
+warning[R010]: Local variable "dotcheck" is assigned to, but its value is never used [local-set-but-never-used]
+    --> rebuild/AIPack/Classes/PoliceController.uc:5399:15
+     |
+5399 |         local float dotcheck;
+     |                     --------
+     |
+
+warning[S016]: AcceptItem returns a value, but not every path through it ends in `return` [missing-return]
+    --> rebuild/AIPack/Classes/PoliceController.uc:5457:16
+     |
+5457 |     function bool AcceptItem(P2Pawn Payer, Inventory thisitem, 
+     |                   ----------
+     |
+
+warning[N006]: "PreparetoArrestHim" is declared as "PrepareToArrestHim" [identifier-case-mismatch]
+    --> rebuild/AIPack/Classes/PoliceController.uc:5542:29
+     |
+5542 | state RejectedBribe extends PreparetoArrestHim
+     |                             ------------------
+     |
+     = help: Replace with `PrepareToArrestHim` (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/PoliceController.uc:5944:11
+     |
+5944 |     function damageAttitudeTo(pawn Other, float Damage)
+     |              ----------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/PoliceController.uc:6033:11
+     |
+6033 |     function damageAttitudeTo(pawn Other, float Damage)
+     |              ----------------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/PoliceController.uc:6478:11
+     |
+6478 |     function damageAttitudeTo(pawn Other, float Damage)
+     |              ----------------
+     |
+
+warning[R009]: Local variable "dist" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:6781:15
+     |
+6781 |         local float dist;
+     |                     ----
+     |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:6782:16
+     |
+6782 |         local vector dir;
+     |                      ---
+     |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+    --> rebuild/AIPack/Classes/PoliceController.uc:6845:3
+     |
+6845 |         return;
+     |         -------
+     |
+     = help: Remove `return;` (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/PoliceController.uc:6851:11
+     |
+6851 |     function damageAttitudeTo(pawn Other, float Damage)
+     |              ----------------
+     |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+    --> rebuild/AIPack/Classes/PoliceController.uc:6882:3
+     |
+6882 |         return;
+     |         -------
+     |
+     = help: Remove `return;` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/AIPack/Classes/PoliceController.uc:7310:9
+     |
+7310 |             && !(FriendWithMe(FPSPawn(Other)))
+     |                  ----------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> rebuild/AIPack/Classes/PoliceController.uc:7355:9
+     |
+7355 |             && !(FriendWithMe(FPSPawn(Other)))
+     |                  ----------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R010]: Local variable "endpos" is assigned to, but its value is never used [local-set-but-never-used]
+    --> rebuild/AIPack/Classes/PoliceController.uc:7527:26
+     |
+7527 |         local vector checkpos, endpos;
+     |                                ------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> rebuild/AIPack/Classes/PoliceController.uc:7637:11
+     |
+7637 |     function damageAttitudeTo(pawn Other, float Damage)
+     |              ----------------
+     |
+
+warning[R009]: Local variable "checkpos" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:7648:16
+     |
+7648 |         local vector checkpos;
+     |                      --------
+     |
+
+warning[R009]: Local variable "PDiff" is never used [unused-local]
+    --> rebuild/AIPack/Classes/PoliceController.uc:7890:15
+     |
+7890 |         local float PDiff;
+     |                     -----
+     |
+
+warning[R017]: ActOnPawnLooks only returns, as it would without a body [redundant-default-return]
+  --> rebuild/AIPack/Classes/PriestController.uc:26:2
+   |
+26 |     return;
+   |     -------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: GetReadyToReactToDanger only returns, as it would without a body [redundant-default-return]
+  --> rebuild/AIPack/Classes/PriestController.uc:38:2
+   |
+38 |     return;
+   |     -------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/AIPack/Classes/PriestController.uc:240:1
+    |
+240 | / defaultproperties
+241 | | {
+242 | | //  GameHint=""
+243 | | }
+    | |_-
+    |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/AIPack/Classes/ProtestorController.uc:9:1
+   |
+ 9 | / defaultproperties
+10 | | {
+11 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/QStartPoint.uc:11:30
+   |
+11 |   var bool bPlayerValidEntry;     // If true, the player got in the back of the line like he's
+   |  _________________________________-
+12 | |                                 // supposed to.
+   | |_______________________________________________-
+   |
+
+warning[N006]: "ThisPawn" is declared as "thispawn" [identifier-case-mismatch]
+  --> rebuild/AIPack/Classes/QStartPoint.uc:36:36
+   |
+36 |         return Super.CheckToAllow(Other, ThisPawn, PersonC);
+   |                                          --------
+   |
+   = help: Replace with `thispawn` (fixable with --fix)
+
+warning[N006]: "PersonC" is declared as "Personc" [identifier-case-mismatch]
+  --> rebuild/AIPack/Classes/QStartPoint.uc:36:46
+   |
+36 |         return Super.CheckToAllow(Other, ThisPawn, PersonC);
+   |                                                    -------
+   |
+   = help: Replace with `Personc` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/QStartPoint.uc:210:14
+    |
+210 |        breturn = (lambc.ExchangingAtCashRegister() &&
+    |  _________________-
+211 | |         CashierController(lambc) == None);
+    | |________________________________________-
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/QStartPoint.uc:531:23
+    |
+531 |                           bBeingHelped = (CheckA.IsInState('TalkingWithSomeoneMaster')
+    |  _________________________________________-
+532 | |                                         || CheckA.IsInState('WalkToCounter')
+533 | |                                         || CheckA.IsInState('WalkToCustomerStand'));
+    | |__________________________________________________________________________________-
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> rebuild/AIPack/Classes/QStartPoint.uc:595:8
+    |
+595 |           else    // If we've properly entered the line, now check to make sure 
+    |  _________________-
+596 | |                 // we're still in the line somehow. We can't just store the two bystanders
+597 | |                 // in front and behind us, because they have a tendency to cut, or just leave
+598 | |                 // suddenly and it would be very difficult to determine when that happened and update
+599 | |                 // it so we don't not cut, but it tells us we did cut.
+    | |______________________________________________________________________-
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> rebuild/AIPack/Classes/RWSController.uc:200:11
+    |
+200 |     function damageAttitudeTo(pawn Other, float Damage)
+    |              ----------------
+    |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/AIPack/Classes/RWSController.uc:212:1
+    |
+212 | / defaultproperties
+213 | | {
+214 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R009]: Local variable "bcheck" is never used [unused-local]
+  --> rebuild/AIPack/Classes/RedneckController.uc:31:13
+   |
+31 |     local bool bcheck;
+   |                ------
+   |
+
+warning[R009]: Local variable "bIsCop" is never used [unused-local]
+  --> rebuild/AIPack/Classes/RedneckController.uc:32:22
+   |
+32 |     local bool bIsGimp, bIsCop;
+   |                         ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> rebuild/AIPack/Classes/RedneckController.uc:247:75
+    |
+247 |                         UseSafeRangeMin = (p2weap.ViolenceRank*0.3)*(MyPawn.SafeRangeMin + (MyPawn.Cowardice)*MyPawn.SafeRangeMin);
+    |                                                                                             ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+   --> rebuild/AIPack/Classes/RedneckController.uc:286:2
+    |
+286 |     return;
+    |     -------
+    |
+    = help: Remove `return;` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/AIPack/Classes/RedneckController.uc:290:1
+    |
+290 | / defaultproperties
+291 | | {
+292 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R018]: RespondToTalker has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/AIPack/Classes/RobberController.uc:26:1
+   |
+26 | / {
+27 | | //  PrintStateError(" default RespondToTalker called");
+28 | | }
+   | |_-
+   |
+
+warning[R018]: ForceGetDown has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/AIPack/Classes/RobberController.uc:34:1
+   |
+34 | / {
+35 | | //  PrintStateError(" default ForceGetDown called");
+36 | | }
+   | |_-
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> rebuild/AIPack/Classes/SeekerController.uc:48:1
+   |
+48 | / defaultproperties
+49 | | {
+50 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> rebuild/AIPack/Classes/StolenPoint.uc:17:30
+   |
+17 |   var ()class InvClassToCheck;    // Inventory items that of this class will be checked
+   |  _________________________________-
+18 | |                                 // for a paid status
+   | |____________________________________________________-
+   |
+
+warning[R018]: Trigger has an empty body, which is the same as no body [empty-function-body]
+  --> rebuild/AIPack/Classes/VinceController.uc:49:1
+   |
+49 | / {
+50 | |     //STUB
+51 | | }
+   | |_-
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/AIPack/Classes/VinceController.uc:296:1
+    |
+296 | / defaultproperties
+297 | | {
+298 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+101 problems can be fixed with `usagi lint --fix` (preview with `--diff`)
+D001   continued-trailing-comment                     31 problems in     12 files
+N002   function-name-case                             22 problems in      7 files
+N003   enum-name-prefix                                1 problems in      1 files
+N006   identifier-case-mismatch                       35 problems in      8 files
+R002   redundant-parentheses                          26 problems in      9 files
+R005   empty-defaultproperties                        16 problems in     16 files
+R009   unused-local                                  110 problems in     13 files
+R010   local-set-but-never-used                        7 problems in      5 files
+R013   redundant-return                               14 problems in      6 files
+R017   redundant-default-return                        8 problems in      5 files
+R018   empty-function-body                            28 problems in     11 files
+S001   empty-body                                      1 problems in      1 files
+S002   useless-expression                              2 problems in      2 files
+S016   missing-return                                  4 problems in      3 files
+project: 44 classes
+  classes that extend a class that isn't in the project: 9
+    AnimalController                              3
+    KeyPoint                                      2
+    PersonController                              2
+    QPoint                                        1
+    StandHerePoint                                1
