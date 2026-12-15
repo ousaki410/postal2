@@ -1,0 +1,120 @@
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "BLANK_1"). [const-name-case]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuCheats.uc:36:1
+   |
+36 | const BLANK1 = 4;
+   | -----------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "BLANK_1_A"). [const-name-case]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuCheats.uc:37:1
+   |
+37 | const BLANK1A= 5;
+   | -----------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "BLANK_2"). [const-name-case]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuCheats.uc:38:1
+   |
+38 | const BLANK2 = 2;
+   | -----------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "BLANK_3"). [const-name-case]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuCheats.uc:39:1
+   |
+39 | const BLANK3 = 3;
+   | -----------------
+   |
+
+warning[C007]: Index 6 is out of bounds for CheatsChoice, which has 6 elements [array-index-out-of-bounds]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuCheatsMore.uc:89:24
+   |
+89 |                     case CheatsChoice[6]:
+   |                                       -
+   |
+
+warning[C007]: Index 6 is out of bounds for CheatsText, which has 6 elements [array-index-out-of-bounds]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuCheatsMore.uc:90:50
+   |
+90 |                         GetPlayerOwner().ConsoleCommand(CheatsText[6]);
+   |                                                                    -
+   |
+
+warning[C007]: Index 7 is out of bounds for CheatsChoice, which has 6 elements [array-index-out-of-bounds]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuCheatsMore.uc:92:24
+   |
+92 |                     case CheatsChoice[7]:
+   |                                       -
+   |
+
+warning[C007]: Index 7 is out of bounds for CheatsText, which has 6 elements [array-index-out-of-bounds]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuCheatsMore.uc:93:50
+   |
+93 |                         GetPlayerOwner().ConsoleCommand(CheatsText[7]);
+   |                                                                    -
+   |
+
+warning[C007]: Index 8 is out of bounds for CheatsChoice, which has 6 elements [array-index-out-of-bounds]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuCheatsMore.uc:95:24
+   |
+95 |                     case CheatsChoice[8]:
+   |                                       -
+   |
+
+warning[C007]: Index 8 is out of bounds for CheatsText, which has 6 elements [array-index-out-of-bounds]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuCheatsMore.uc:96:50
+   |
+96 |                         GetPlayerOwner().ConsoleCommand(CheatsText[8]);
+   |                                                                    -
+   |
+
+warning[C007]: Index 9 is out of bounds for CheatsChoice, which has 6 elements [array-index-out-of-bounds]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuCheatsMore.uc:98:24
+   |
+98 |                     case CheatsChoice[9]:
+   |                                       -
+   |
+
+warning[C007]: Index 9 is out of bounds for CheatsText, which has 6 elements [array-index-out-of-bounds]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuCheatsMore.uc:99:50
+   |
+99 |                         GetPlayerOwner().ConsoleCommand(CheatsText[9]);
+   |                                                                    -
+   |
+
+warning[R009]: Local variable "val" is never used [unused-local]
+  --> ref/v1407-kizoky/AWShell/Classes/AWMenuStart.uc:48:12
+   |
+48 |     local int val;
+   |               ---
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWShell/Classes/AWRootWindow.uc:106:8
+    |
+106 |         if ((!bShowedEULA) && (P2GameInfo(Root.GetLevel().Game) != None) && (P2GameInfo(Root.GetLevel().Game).GetIssuedTo() != ""))
+    |              ------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "CurRes" is never used [unused-local]
+   --> ref/v1407-kizoky/AWShell/Classes/AWRootWindow.uc:136:16
+    |
+136 |         local String CurRes;
+    |                      ------
+    |
+
+C007   array-index-out-of-bounds                       8 problems in      1 files
+N001   const-name-case                                 4 problems in      1 files
+R002   redundant-parentheses                           1 problems in      1 files
+R009   unused-local                                    2 problems in      2 files
+project: 8 classes
+  classes that extend a class that isn't in the project: 8
+    MenuGame                                      1
+    MenuImageCredits                              1
+    MenuMain                                      1
+    MenuOptions                                   1
+    MenuStart                                     1
+    ShellMenuCW                                   2
+    ShellRootWindow                               1
+1 problem can be fixed with `usagi lint --fix` (preview with `--diff`)

@@ -1,0 +1,225 @@
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MPHead.uc:41:1
+   |
+41 | / defaultproperties
+42 | |     {
+43 | |     }
+   | |_____-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N006]: "momentum" is declared as "Momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MpGary.uc:35:2
+   |
+35 |     momentum = Normal(momentum);
+   |     --------
+   |
+   = help: Replace with `Momentum` (fixable with --fix)
+
+warning[N006]: "momentum" is declared as "Momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MpGary.uc:35:20
+   |
+35 |     momentum = Normal(momentum);
+   |                       --------
+   |
+   = help: Replace with `Momentum` (fixable with --fix)
+
+warning[N006]: "hitlocation" is declared as "HitLocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MpGary.uc:36:19
+   |
+36 |     PercentOfBody = (hitlocation.z - Location.z)/CollisionHeight;
+   |                      -----------
+   |
+   = help: Replace with `HitLocation` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MpGary.uc:38:21
+   |
+38 |         PercentOfBody += (Momentum.z/2);
+   |                           ------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[S004]: Both operands of `||` are the same [identical-operands]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MpGary.uc:69:8
+   |
+69 |                   if(TakesShotgunHeadShot == 0.0
+   |  ____________________-
+70 | |                     || TakesShotgunHeadShot == 0.0
+   | |__________________________________________________-
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiStuff/Classes/MpGary.uc:232:10
+    |
+232 |                     && (class'P2Player'.static.BloodMode())
+    |                         ----------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "MyRot" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiStuff/Classes/MpGary.uc:325:22
+    |
+325 |     local vector XYdir, MyRot;
+    |                         -----
+    |
+
+warning[R009]: Local variable "ZDist" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiStuff/Classes/MpGary.uc:327:14
+    |
+327 |     local float ZDist;
+    |                 -----
+    |
+
+warning[N006]: "instigatedby" is declared as "InstigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiStuff/Classes/MpGary.uc:337:7
+    |
+337 |             && instigatedby.IsPlayerPawn()
+    |                ------------
+    |
+    = help: Replace with `InstigatedBy` (fixable with --fix)
+
+warning[N006]: "instigatedby" is declared as "InstigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiStuff/Classes/MpGary.uc:339:37
+    |
+339 |             && PlayerReplicationInfo.Team == instigatedby.PlayerReplicationInfo.Team))
+    |                                              ------------
+    |
+    = help: Replace with `InstigatedBy` (fixable with --fix)
+
+warning[N006]: "hitlocation" is declared as "HitLocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiStuff/Classes/MpGary.uc:380:20
+    |
+380 |             && IsMPHeadshot(hitlocation))
+    |                             -----------
+    |
+    = help: Replace with `HitLocation` (fixable with --fix)
+
+warning[R018]: JumpOffPawn has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MpMenuPawn.uc:45:1
+   |
+45 | / {
+46 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: AllowRagdoll only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MpMenuPawn.uc:53:2
+   |
+53 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: GetKarmaSkeleton has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MpMenuPawn.uc:57:1
+   |
+57 | / {
+58 | |     // STUB
+59 | | }
+   | |_-
+   |
+
+warning[R009]: Local variable "XYDir" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MutLowGrav.uc:20:18
+   |
+20 |     local vector XYDir;
+   |                  -----
+   |
+
+warning[R009]: Local variable "ZDiff" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MutLowGrav.uc:21:17
+   |
+21 |     local float ZDiff,Time;
+   |                 -----
+   |
+
+warning[R009]: Local variable "Time" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MutLowGrav.uc:21:23
+   |
+21 |     local float ZDiff,Time;
+   |                       ----
+   |
+
+warning[R009]: Local variable "J" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiStuff/Classes/MutLowGrav.uc:22:19
+   |
+22 |     local JumpPad J;
+   |                   -
+   |
+
+warning[R009]: Local variable "randpick" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiStuff/Classes/xMpPawn.uc:49:15
+   |
+49 |     local int i, randpick;
+   |                  --------
+   |
+
+warning[R009]: Local variable "pinv" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiStuff/Classes/xMpPawn.uc:51:21
+   |
+51 |     local P2PowerupInv pinv;
+   |                        ----
+   |
+
+warning[R009]: Local variable "p2weap" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiStuff/Classes/xMpPawn.uc:52:17
+   |
+52 |     local P2Weapon p2weap;
+   |                    ------
+   |
+
+warning[R009]: Local variable "usedam" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiStuff/Classes/xMpPawn.uc:55:12
+   |
+55 |     local int usedam;
+   |               ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiStuff/Classes/xMpPawn.uc:266:33
+    |
+266 |         UseMax = class<KevlarPickup>((P2Player(Controller).HudArmorClass).default.PickupClass).default.ArmorAmount;
+    |                                       ----------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "OldLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiStuff/Classes/xMpPawn.uc:326:16
+    |
+326 |         local vector OldLocation;
+    |                      -----------
+    |
+
+warning[N006]: "damageType" is declared as "DamageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiStuff/Classes/xMpPawn.uc:352:22
+    |
+352 |     if( (ClassIsChildOf(damageType, class'BurnedDamage') || ClassIsChildOf(damageType, class'OnFireDamage')) && !bForbidRagdoll )
+    |                         ----------
+    |
+    = help: Replace with `DamageType` (fixable with --fix)
+
+warning[N006]: "damageType" is declared as "DamageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiStuff/Classes/xMpPawn.uc:352:73
+    |
+352 |     if( (ClassIsChildOf(damageType, class'BurnedDamage') || ClassIsChildOf(damageType, class'OnFireDamage')) && !bForbidRagdoll )
+    |                                                                            ----------
+    |
+    = help: Replace with `DamageType` (fixable with --fix)
+
+N006   identifier-case-mismatch                        8 problems in      2 files
+R002   redundant-parentheses                           3 problems in      2 files
+R005   empty-defaultproperties                         1 problems in      1 files
+R009   unused-local                                   11 problems in      3 files
+R017   redundant-default-return                        1 problems in      1 files
+R018   empty-function-body                             2 problems in      1 files
+S004   identical-operands                              1 problems in      1 files
+project: 36 classes
+  classes that extend a class that isn't in the project: 8
+    DialogFemale                                  1
+    Dude                                          1
+    DudePlayer                                    1
+    Head                                          1
+    Mutator                                       4
+14 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

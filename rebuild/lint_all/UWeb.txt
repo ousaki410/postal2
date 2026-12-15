@@ -1,0 +1,40 @@
+warning[R018]: ProcessHead has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UWeb/Classes/WebConnection.uc:98:1
+    |
+ 98 | / {
+ 99 | | //  Log("Received: "$S);
+100 | | }
+    | |_-
+    |
+
+warning[N006]: "Webserver" is declared as "WebServer" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UWeb/Classes/WebConnection.uc:134:28
+    |
+134 |     if(Application == None && Webserver.DefaultApplication != -1)
+    |                               ---------
+    |
+    = help: Replace with `WebServer` (fixable with --fix)
+
+warning[N006]: "Webserver" is declared as "WebServer" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UWeb/Classes/WebConnection.uc:137:21
+    |
+137 |         Response.Redirect(Webserver.ApplicationPaths[Webserver.DefaultApplication]$"/");
+    |                           ---------
+    |
+    = help: Replace with `WebServer` (fixable with --fix)
+
+warning[N006]: "Webserver" is declared as "WebServer" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UWeb/Classes/WebConnection.uc:137:48
+    |
+137 |         Response.Redirect(Webserver.ApplicationPaths[Webserver.DefaultApplication]$"/");
+    |                                                      ---------
+    |
+    = help: Replace with `WebServer` (fixable with --fix)
+
+N006   identifier-case-mismatch                        3 problems in      1 files
+R018   empty-function-body                             1 problems in      1 files
+project: 7 classes
+  classes that extend a class that isn't in the project: 5
+    Object                                        3
+    TcpLink                                       2
+3 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

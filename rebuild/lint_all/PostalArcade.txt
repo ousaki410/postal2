@@ -1,0 +1,82 @@
+warning[R009]: Local variable "i" is never used [unused-local]
+  --> ref/v1407-kizoky/PostalArcade/Classes/ACTION_AddEnemyHealthBarInteraction.uc:31:16
+   |
+31 |      local int i;
+   |                -
+   |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+  --> ref/v1407-kizoky/PostalArcade/Classes/ACTION_FindTarget.uc:11:15
+   |
+11 |     local int i;
+   |               -
+   |
+
+warning[R017]: InitActionFor only returns the default value, which it would return without a body [redundant-default-return]
+ --> ref/v1407-kizoky/PostalArcade/Classes/ACTION_Nothing.uc:7:6
+  |
+7 |      return false;
+  |      -------------
+  |
+  = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "i" is never used [unused-local]
+  --> ref/v1407-kizoky/PostalArcade/Classes/ACTION_SayList.uc:17:12
+   |
+17 |     local int i;
+   |               -
+   |
+
+warning[R017]: GetActionString only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/PostalArcade/Classes/ACTION_WaitForTimerVariable.uc:29:2
+   |
+29 |     return "";
+   |     ----------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[S015]: Local variable "Player" hides the variable declared on line 6 [shadowed-variable]
+  --> ref/v1407-kizoky/PostalArcade/Classes/ArcadePawnSpawner.uc:48:18
+   |
+48 |     local P2Pawn Player;
+   |                  ------
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/PostalArcade/Classes/ArcadePawnSpawner.uc:96:1
+   |
+96 | / defaultproperties
+97 | | {
+98 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/PostalArcade/Classes/ArcadePointPlus.uc:28:42
+   |
+28 |   var(ArcadeGame) bool bTakeHisInventory;     // Whether to take the player's
+   |  _____________________________________________-
+29 | |                                             // inventory at the new level
+   | |_________________________________________________________________________-
+   |
+
+D001   continued-trailing-comment                      1 problems in      1 files
+R005   empty-defaultproperties                         1 problems in      1 files
+R009   unused-local                                    3 problems in      3 files
+R017   redundant-default-return                        2 problems in      2 files
+S015   shadowed-variable                               1 problems in      1 files
+project: 21 classes
+  classes that extend a class that isn't in the project: 21
+    AWPawnSpawner                                 1
+    Actor                                         2
+    Interaction                                   1
+    Keypoint                                      1
+    LatentScriptedAction                          4
+    MoneyInv                                      1
+    MoneyPickup                                   1
+    P2AmmoPickup                                  1
+    P2TriggerVolume                               1
+    ScriptedAction                                7
+    Triggers                                      1
+3 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

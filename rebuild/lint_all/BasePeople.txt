@@ -1,0 +1,4551 @@
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:28:33
+   |
+28 |   var bool bPlayingFootstepSound; // Set to true when you play a step, false after timer is
+   |  _________________________________-
+29 | |                                 // called again
+   | |_______________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:34:45
+   |
+34 |   var travel int          P2BloodWeaponTextureIndex;  // Index into blood this current weapon
+   |  _____________________________________________________-
+35 | |                                                     // is at, for travelling between levels
+   | |___________________________________________________________________________________________-
+   |
+
+warning[R010]: Local variable "HitActor" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:145:14
+    |
+145 |     local Actor HitActor;
+    |                 --------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:187:41
+    |
+187 |         MakeNoise(FMin(2.0,-0.5 * Velocity.Z/(FMax(JumpZ, 150.0))));
+    |                                               ------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "Cutme" is declared as "cutme" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:275:38
+    |
+275 |     if(P2BloodWeapon(Weapon) != None && Cutme.MyRace < RACE_Automaton)
+    |                                         -----
+    |
+    = help: Replace with `cutme` (fixable with --fix)
+
+warning[N006]: "Cutme" is declared as "cutme" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:285:51
+    |
+285 |     if(P2BloodWeapon(Weapon) != None && (P2MocapPawn(Cutme) == None || P2MocapPawn(Cutme).MyRace < RACE_Automaton))
+    |                                                      -----
+    |
+    = help: Replace with `cutme` (fixable with --fix)
+
+warning[N006]: "Cutme" is declared as "cutme" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:285:81
+    |
+285 |     if(P2BloodWeapon(Weapon) != None && (P2MocapPawn(Cutme) == None || P2MocapPawn(Cutme).MyRace < RACE_Automaton))
+    |                                                                                    -----
+    |
+    = help: Replace with `cutme` (fixable with --fix)
+
+warning[N006]: "Cutme" is declared as "cutme" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:295:51
+    |
+295 |     if(P2BloodWeapon(Weapon) != None && (P2MocapPawn(Cutme) == None || P2MocapPawn(Cutme).MyRace < RACE_Automaton))
+    |                                                      -----
+    |
+    = help: Replace with `cutme` (fixable with --fix)
+
+warning[N006]: "Cutme" is declared as "cutme" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:295:81
+    |
+295 |     if(P2BloodWeapon(Weapon) != None && (P2MocapPawn(Cutme) == None || P2MocapPawn(Cutme).MyRace < RACE_Automaton))
+    |                                                                                    -----
+    |
+    = help: Replace with `cutme` (fixable with --fix)
+
+warning[N006]: "Cutme" is declared as "cutme" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:305:51
+    |
+305 |     if(P2BloodWeapon(Weapon) != None && (P2MocapPawn(Cutme) == None || P2MocapPawn(Cutme).MyRace < RACE_Automaton))
+    |                                                      -----
+    |
+    = help: Replace with `cutme` (fixable with --fix)
+
+warning[N006]: "Cutme" is declared as "cutme" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:305:81
+    |
+305 |     if(P2BloodWeapon(Weapon) != None && (P2MocapPawn(Cutme) == None || P2MocapPawn(Cutme).MyRace < RACE_Automaton))
+    |                                                                                    -----
+    |
+    = help: Replace with `cutme` (fixable with --fix)
+
+warning[R018]: PlayLandingAnimation has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:507:2
+    |
+507 | /     {
+508 | |     // STUB
+509 | |     }
+    | |_____-
+    |
+
+warning[N006]: "instigatedby" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:728:28
+    |
+728 |         Super.TakeDamage(Damage, instigatedby, hitlocation, momentum, damagetype);
+    |                                  ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:728:65
+    |
+728 |         Super.TakeDamage(Damage, instigatedby, hitlocation, momentum, damagetype);
+    |                                                                       ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[R009]: Local variable "usevel" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:767:15
+    |
+767 |     local vector usevel;
+    |                  ------
+    |
+
+warning[R004]: Redundant specification of default value (false) of variable (bLeprechaunMode) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:979:2
+    |
+979 |     bLeprechaunMode=false
+    |     ---------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[N006]: "Grenade" is declared as "grenade" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWDude.uc:989:5
+    |
+989 |     Grenade=StaticMesh'stuff.stuff1.Grenade'
+    |     -------
+    |
+    = help: Replace with `grenade` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWDudeHead.uc:15:25
+   |
+15 |   var int HeadSkinIndex;      // index to use as the head skin--AW dude head is a little
+   |  _____________________________-
+16 | |                             // weird, he uses index 1 instead of 0 for his main head skin
+   | |_________________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWHead.uc:60:15
+   |
+60 |     local vector dir;
+   |                  ---
+   |
+
+warning[R009]: Local variable "DistToMe" is never used [unused-local]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWHead.uc:61:14
+   |
+61 |     local float DistToMe, CheckDist;
+   |                 --------
+   |
+
+warning[R009]: Local variable "CheckDist" is never used [unused-local]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWHead.uc:61:24
+   |
+61 |     local float DistToMe, CheckDist;
+   |                           ---------
+   |
+
+warning[R009]: Local variable "bCheckExplode" is never used [unused-local]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWHead.uc:62:13
+   |
+62 |     local bool bCheckExplode;
+   |                -------------
+   |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWHead.uc:80:15
+   |
+80 |                 if(AWDude(InstigatedBy) != None)
+   |                           ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWHead.uc:81:13
+   |
+81 |                     AWDude(InstigatedBy).CrushedHead(FPSPawn(Owner));
+   |                            ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWHead.uc:82:31
+   |
+82 |                 PinataStyleExplodeEffects(HitLocation, Momentum);
+   |                                           -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWHead.uc:82:44
+   |
+82 |                 PinataStyleExplodeEffects(HitLocation, Momentum);
+   |                                                        --------
+   |
+   = help: Replace with `momentum` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:60:38
+   |
+60 |   var rotator     OldTopHalfRotationAnim; // Rotation of top half cut from my bottom (only valid when cut in
+   |  _________________________________________-
+61 | |                                         // half and you are the bottom half), valid if the bottom needs to animate
+   | |__________________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:63:32
+   |
+63 |   var bool        bBottomHalfNewSpawn;    // If true, the bottom half was just made and needs to be 
+   |  _________________________________________-
+64 | |                                         // evaluated in PlayDying about it's proper rotation/animation/ragdoll
+   | |______________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:65:33
+   |
+65 |   var bool        bBottomWarpDeathAnim;   // If you started out alive and then chopped in half, you'll want to
+   |  _________________________________________-
+66 | |                                         // play the death anim... if not, you'll want to warp to the end of your
+67 | |                                         // death anim. Do that if this is true.
+   | |_______________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:91:33
+   |
+91 |   const SHRINK_PELVIS = 1000.0f;      // in order to get the body to cut in half, we must shrink the whole body by
+   |  _____________________________________-
+92 | |                                     // 1/1000, then grow it just the top half back by 1000. This must be greater than 1.0
+   | |_________________________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:110:25
+    |
+110 |   var float StuckTime;                // How long the player has been 'stuck'. Determined below. If they are not
+    |  _____________________________________-
+111 | |                                     // moving in Z for too long (MAX_STUCK_TIME),
+112 | |                                     // then warp them to the nearest good pathnode.
+    | |___________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:114:33
+    |
+114 |   var PathNode LastUnstuckPoint;      // Save the last point we warped to, after being unstuck. Don't use it
+    |  _____________________________________-
+115 | |                                     // the very next time, to keep us from infinite unsticking--still stuck
+116 | |                                     // scenarios.
+    | |_________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:117:33
+    |
+117 |   var bool bPlayingFootstepSound; // Set to true when you play a step, false after timer is
+    |  _________________________________-
+118 | |                                 // called again
+    | |_______________________________________________-
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "GUTS_PATH"). [const-name-case]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:152:1
+    |
+152 | const GutsPath = "Postal2Game.P2Player GutsType";   
+    | -------------------------------------------------
+    |
+
+warning[R018]: PlayLandingAnimation has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:228:2
+    |
+228 | /     {
+229 | |     // STUB
+230 | |     }
+    | |_____-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:357:17
+    |
+357 |             useloc.z += (CollisionHeight/2);
+    |                          -----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R010]: Local variable "wstyle" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:387:25
+    |
+387 |     local EWeaponHoldStyle wstyle;
+    |                            ------
+    |
+
+warning[N004]: Boolean variable name "StandingStill" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:388:13
+    |
+388 |     local bool StandingStill;
+    |                -------------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:393:19
+    |
+393 |       StandingStill = (NoLegMotion()
+    |  ______________________-
+394 | |                     && (!bPlayer
+395 | |                         || (Controller != None
+396 | |                             && Controller.DesiredRotation == Controller.Rotation)));
+    | |__________________________________________________________________________________-
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[S016]: StartMissingLegs returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:777:15
+    |
+777 | function bool StartMissingLegs()
+    |               ----------------
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:871:12
+    |
+871 |     local int i;
+    |               -
+    |
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:982:2
+    |
+982 |     newme.bPostLoadCalled=true;
+    |     -----
+    |
+    = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:983:2
+    |
+983 |     newme.Health=0;
+    |     -----
+    |
+    = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:984:2
+    |
+984 |     newme.bHidden=true;// Hide him while he animates to the ground, dead
+    |     -----
+    |
+    = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:985:2
+    |
+985 |     newme.PreRagdollRotation = newme.Rotation;
+    |     -----
+    |
+    = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:985:29
+    |
+985 |     newme.PreRagdollRotation = newme.Rotation;
+    |                                -----
+    |
+    = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:987:2
+    |
+987 |     newme.bPersistent=OrigSave.bPersistent;
+    |     -----
+    |
+    = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:988:2
+    |
+988 |     newme.bCanTeleportWithPlayer=OrigSave.bCanTeleportWithPlayer;
+    |     -----
+    |
+    = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:992:2
+    |
+992 |     newme.GotoState('AWLoadedDying');
+    |     -----
+    |
+    = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1000:2
+     |
+1000 |     newme.DestroyHeadBoltons();
+     |     -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1001:2
+     |
+1001 |     newme.MyHead.Destroy();
+     |     -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1002:2
+     |
+1002 |     newme.MyHead = None;
+     |     -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1019:24
+     |
+1019 |             cham.UseCurrentSkin(newme);
+     |                                 -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1022:7
+     |
+1022 |             if(newme.default.HeadSkin == None)
+     |                -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1024:5
+     |
+1024 |                 newme.HeadSkin = None;
+     |                 -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1025:5
+     |
+1025 |                 newme.SetupHead();
+     |                 -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1033:31
+     |
+1033 |         OrigSave.SwapDestroyOldHead(newme);
+     |                                     -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1039:3
+     |
+1039 |         newme.SwapToBurnVictim();
+     |         -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1041:2
+     |
+1041 |     newme.bReportDeath = OrigSave.bReportDeath;
+     |     -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[R010]: Local variable "bHadKarma" is assigned to, but its value is never used [local-set-but-never-used]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1086:13
+     |
+1086 |     local bool bHadKarma;
+     |                ---------
+     |
+
+warning[R010]: Local variable "armdot" is assigned to, but its value is never used [local-set-but-never-used]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1252:14
+     |
+1252 |     local float armdot;
+     |                 ------
+     |
+
+warning[N006]: "hitlocation" is declared as "HitLocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1319:41
+     |
+1319 |             checkdist = VSize(usecoords.origin - hitlocation);
+     |                                                  -----------
+     |
+     = help: Replace with `HitLocation` (fixable with --fix)
+
+warning[N006]: "hitlocation" is declared as "HitLocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1342:42
+     |
+1342 |                 checkdist = VSize(usecoords.origin - hitlocation);
+     |                                                      -----------
+     |
+     = help: Replace with `HitLocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1514:2
+     |
+1514 |     Momentum = LimbMomMag*(Normal(HitLocation - Location) + 0.01*VRand());// + Velocity*Mass;
+     |     --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1514:32
+     |
+1514 |     Momentum = LimbMomMag*(Normal(HitLocation - Location) + 0.01*VRand());// + Velocity*Mass;
+     |                                   -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1516:34
+     |
+1516 |     uselimb = spawn(LimbClass,self,,HitLocation,Rotation);
+     |                                     -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1520:24
+     |
+1520 |         uselimb.GiveMomentum(Momentum);
+     |                              --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1566:12
+     |
+1566 |     if(AWDude(InstigatedBy) != None)
+     |               ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1567:10
+     |
+1567 |         AWDude(InstigatedBy).CutLimb(self);
+     |                ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1580:23
+     |
+1580 |         && PlayerController(InstigatedBy.Controller) != None
+     |                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1583:62
+     |
+1583 | ...   if( Level.NetMode != NM_DedicatedServer ) PlayerController(InstigatedBy.Controller).GetEntryLevel().EvaluateAchievement(Play...
+     |                                                                  ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1583:140
+     |
+1583 | ...er).GetEntryLevel().EvaluateAchievement(PlayerController(InstigatedBy.Controller),'Stumped');       
+     |                                                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1623:26
+     |
+1623 |         ConvertToCuttingDamage(DamageType);     
+     |                                ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1629:30
+     |
+1629 |         cutindex = DecideSeverBone(HitLocation, damageType);
+     |                                    -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1634:26
+     |
+1634 |         ConvertToCuttingDamage(DamageType);
+     |                                ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1649:8
+     |
+1649 |             if (DamageType == class'SuperShotgunBodyDamage'
+     |                 ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1650:23
+     |
+1650 |                 || ClassIsChildOf(DamageType,class'BulletDamage')
+     |                                   ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1651:23
+     |
+1651 |                 || ClassIsChildOf(DamageType,class'ExplodedDamage'))
+     |                                   ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1653:17
+     |
+1653 |                 CutThisLimb(InstigatedBy, cutindex, momentum, 0, 1.0);
+     |                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1655:17
+     |
+1655 |                 CutThisLimb(InstigatedBy, cutindex, momentum, 1.0, 1.0);
+     |                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1656:19
+     |
+1656 |             CheckIfStumped(InstigatedBy);
+     |                            ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1662:27
+     |
+1662 |             ConvertToCuttingDamage(DamageType);
+     |                                    ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1672:4
+     |
+1672 |             Momentum = HeadMomMag*(vect(0,0,1.0) + 0.05*VRand());
+     |             --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1673:15
+     |
+1673 |             PopOffHead(HitLocation, Momentum);
+     |                        -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1673:28
+     |
+1673 |             PopOffHead(HitLocation, Momentum);
+     |                                     --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1677:14
+     |
+1677 |             if(AWDude(InstigatedBy) != None)
+     |                       ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1678:12
+     |
+1678 |                 AWDude(InstigatedBy).CutOffHead(self);
+     |                        ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1683:25
+     |
+1683 |                 && PlayerController(InstigatedBy.Controller) != None)
+     |                                     ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1685:65
+     |
+1685 | ...   if( Level.NetMode != NM_DedicatedServer )   PlayerController(InstigatedBy.Controller).GetEntryLevel().GetAchievementManager(...
+     |                                                                    ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1685:161
+     |
+1685 | ...).GetAchievementManager().UpdateStatInt(PlayerController(InstigatedBy.Controller),'ZombiesBeheaded',1,true);
+     |                                                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1692:27
+     |
+1692 |             ConvertToCuttingDamage(DamageType);
+     |                                    ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1709:21
+     |
+1709 |     if (ClassIsChildOf(DamageType,class'SuperRifleDamage')
+     |                        ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1710:21
+     |
+1710 |         || ClassIsChildOf(DamageType,class'RifleDamage')
+     |                           ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1711:21
+     |
+1711 |         || ClassIsChildOf(DamageType,class'SuperShotgunBodyDamage'))
+     |                           ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1731:28
+     |
+1731 |         Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);      
+     |                                  ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1731:42
+     |
+1731 |         Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);      
+     |                                                -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1735:21
+     |
+1735 |     if((ClassIsChildOf(DamageType,class'MinigunDamage') && FRand() < 0.35)
+     |                        ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1736:21
+     |
+1736 |         || ClassIsChildOf(DamageType,class'SuperShotgunBodyDamage')) 
+     |                           ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1738:23
+     |
+1738 |         if(DecideScytheChop(InstigatedBy, momentum, damageType, Damage, HitLocation))
+     |                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1738:67
+     |
+1738 |         if(DecideScytheChop(InstigatedBy, momentum, damageType, Damage, HitLocation))
+     |                                                                         -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1744:30
+     |
+1744 |         cutindex = DecideSeverBone(HitLocation, damageType);
+     |                                    -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1750:28
+     |
+1750 |         Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                  ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1750:42
+     |
+1750 |         Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                                -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1765:16
+     |
+1765 |             CutThisLimb(InstigatedBy, cutindex, momentum, 0, 1.0);
+     |                         ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1767:19
+     |
+1767 |             CheckIfStumped(InstigatedBy);
+     |                            ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1774:29
+     |
+1774 |             Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                      ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1774:43
+     |
+1774 |             Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                                    -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1782:28
+     |
+1782 |         Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                  ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1782:42
+     |
+1782 |         Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                                -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R009]: Local variable "usev" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1795:23
+     |
+1795 |     local vector usemom, usev;
+     |                          ----
+     |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1837:5
+     |
+1837 |     if(InstigatedBy != None
+     |        ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1838:15
+     |
+1838 |         && P2Player(InstigatedBy.Controller) != None
+     |                     ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1839:15
+     |
+1839 |         && P2Player(InstigatedBy.Controller).bLimbSnapper
+     |                     ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1846:23
+     |
+1846 |         BlowOffHeadAndLimbs(InstigatedBy, momentum, Damage);
+     |                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1847:3
+     |
+1847 |         Momentum.x=Momentum.x*2;
+     |         --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1847:14
+     |
+1847 |         Momentum.x=Momentum.x*2;
+     |                    --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1848:3
+     |
+1848 |         Momentum.y=Momentum.y*2;
+     |         --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1848:14
+     |
+1848 |         Momentum.y=Momentum.y*2;
+     |                    --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1849:3
+     |
+1849 |         Momentum.z=Momentum.z/2;
+     |         --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1849:14
+     |
+1849 |         Momentum.z=Momentum.z/2;
+     |                    --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1856:8
+     |
+1856 |                 && damagetype == class'FlyingSledgeDamage')
+     |                    ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Hitlocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1857:7
+     |
+1857 |             || Hitlocation.z > Location.z
+     |                -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1858:7
+     |
+1858 |             || damagetype == class'SwipeSmashDamage')
+     |                ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1865:16
+     |
+1865 |             ExplodeHead(HitLocation, Momentum);
+     |                         -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1865:29
+     |
+1865 |             ExplodeHead(HitLocation, Momentum);
+     |                                      --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1867:14
+     |
+1867 |             if(AWDude(InstigatedBy) != None)
+     |                       ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1868:12
+     |
+1868 |                 AWDude(InstigatedBy).CrushedHead(self);
+     |                        ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1871:25
+     |
+1871 |             if (PlayerController(InstigatedBy.Controller) != None
+     |                                  ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1873:8
+     |
+1873 |                 && DamageType != class'BaseballBatDamage')
+     |                    ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1875:64
+     |
+1875 | ...   if( Level.NetMode != NM_DedicatedServer ) PlayerController(InstigatedBy.Controller).GetEntryLevel().GetAchievementManager()....
+     |                                                                  ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1875:160
+     |
+1875 | ...).GetAchievementManager().UpdateStatInt(PlayerController(InstigatedBy.Controller),'SledgeFaceshots',1,true);
+     |                                                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[R009]: Local variable "usecoords" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:1942:15
+     |
+1942 |     local coords usecoords;
+     |                  ---------
+     |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2063:14
+     |
+2063 |     momentum = (TopMomMag)*Normal(momentum);
+     |                 ---------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2065:17
+     |
+2065 |     TrueHitLoc.z+=(CollisionHeight/2); // make it hit above the center some for some spin
+     |                    -----------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2079:19
+     |
+2079 |         HitLocation.z+=(1.5*CollisionHeight);
+     |                         -------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "AnimF" is declared as "Animf" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2109:30
+     |
+2109 |         GetAnimParams(0, CurrAnim, AnimF, AnimR);
+     |                                    -----
+     |
+     = help: Replace with `Animf` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2184:6
+     |
+2184 |         if(HitLocation.z > (usecoords.origin.z - HEAD_OFFSET_SCYTHE))
+     |            -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2191:11
+     |
+2191 |         else if(HitLocation.z < Location.z - LEG_OFFSET_SCYTHE)
+     |                 -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2243:15
+     |
+2243 |             ChopInHalf(InstigatedBy, DamageType, momentum, Damage, hitlocation);
+     |                        ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2243:29
+     |
+2243 |             ChopInHalf(InstigatedBy, DamageType, momentum, Damage, hitlocation);
+     |                                      ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2265:22
+     |
+2265 |     if(DecideScytheChop(InstigatedBy, momentum, damageType, Damage, HitLocation))
+     |                         ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2265:66
+     |
+2265 |     if(DecideScytheChop(InstigatedBy, momentum, damageType, Damage, HitLocation))
+     |                                                                     -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2268:24
+     |
+2268 |         if (PlayerController(InstigatedBy.Controller) != None
+     |                              ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2270:8
+     |
+2270 |             && (DamageType == class'ScytheDamage' || DamageType == class'FlyingScytheDamage')
+     |                 ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2270:45
+     |
+2270 |             && (DamageType == class'ScytheDamage' || DamageType == class'FlyingScytheDamage')
+     |                                                      ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2275:63
+     |
+2275 | ...   if( Level.NetMode != NM_DedicatedServer ) PlayerController(InstigatedBy.Controller).GetEntryLevel().GetAchievementManager()....
+     |                                                                  ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2275:159
+     |
+2275 | ...).GetAchievementManager().UpdateStatInt(PlayerController(InstigatedBy.Controller),'PeopleScythed',1,true);
+     |                                                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2281:26
+     |
+2281 |         ConvertToMacheteDamage(DamageType);
+     |                                ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2294:21
+     |
+2294 |     if(DecideSeverBone(HitLocation, class'MacheteDamage') == HEAD_INDEX
+     |                        -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2302:28
+     |
+2302 |         SlitThroat(instigatedBy, HitLocation, Momentum);
+     |                                  -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2302:41
+     |
+2302 |         SlitThroat(instigatedBy, HitLocation, Momentum);
+     |                                               --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[R009]: Local variable "headeffects" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2314:26
+     |
+2314 |     local PoppedHeadEffects headeffects;
+     |                             -----------
+     |
+
+warning[R009]: Local variable "HeadBloodTrail" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2315:18
+     |
+2315 |     local P2Emitter HeadBloodTrail;         // Blood trail I drip if I'm detached.
+     |                     --------------
+     |
+
+warning[R009]: Local variable "startpos" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2398:15
+     |
+2398 |     local vector startpos, X,Y,Z;
+     |                  --------
+     |
+
+warning[R009]: Local variable "X" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2398:25
+     |
+2398 |     local vector startpos, X,Y,Z;
+     |                            -
+     |
+
+warning[R009]: Local variable "Y" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2398:27
+     |
+2398 |     local vector startpos, X,Y,Z;
+     |                              -
+     |
+
+warning[R009]: Local variable "Z" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2398:29
+     |
+2398 |     local vector startpos, X,Y,Z;
+     |                                -
+     |
+
+warning[R009]: Local variable "forward" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2399:15
+     |
+2399 |     local vector forward;
+     |                  -------
+     |
+
+warning[R009]: Local variable "StateChange" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2420:13
+     |
+2420 |     local byte StateChange; 
+     |                -----------
+     |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2473:19
+     |
+2473 |                 bUseSuper = !(HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+     |                               ----------------------------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2473:31
+     |
+2473 |                 bUseSuper = !(HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+     |                                           ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2473:55
+     |
+2473 |                 bUseSuper = !(HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+     |                                                                   ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2473:89
+     |
+2473 |                 bUseSuper = !(HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+     |                                                                                                     -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2475:28
+     |
+2475 |                 ConvertToCuttingDamage(DamageType);
+     |                                        ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2481:19
+     |
+2481 |                 bUseSuper = !(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                               ---------------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2481:32
+     |
+2481 |                 bUseSuper = !(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                            ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2481:56
+     |
+2481 |                 bUseSuper = !(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                                                    ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2481:76
+     |
+2481 |                 bUseSuper = !(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                                                                        -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2489:19
+     |
+2489 |                 bUseSuper = !(HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                               ---------------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2489:32
+     |
+2489 |                 bUseSuper = !(HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                            ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2489:56
+     |
+2489 |                 bUseSuper = !(HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                                                    ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2489:76
+     |
+2489 |                 bUseSuper = !(HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                                                                        -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2491:28
+     |
+2491 |                 ConvertToCuttingDamage(DamageType);
+     |                                        ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2496:19
+     |
+2496 |                 bUseSuper = !(HandleBali(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                               -------------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2496:30
+     |
+2496 |                 bUseSuper = !(HandleBali(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                          ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2496:54
+     |
+2496 |                 bUseSuper = !(HandleBali(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                                                  ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2496:74
+     |
+2496 |                 bUseSuper = !(HandleBali(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                                                                      -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2498:28
+     |
+2498 |                 ConvertToCuttingDamage(DamageType);
+     |                                        ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2502:27
+     |
+2502 |         else if (ClassIsChildOf(DamageType,class'SuperShotgunBodyDamage'))
+     |                                 ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2505:19
+     |
+2505 |                 bUseSuper = !(HandleBulletSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+     |                               ----------------------------------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2505:37
+     |
+2505 |                 bUseSuper = !(HandleBulletSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+     |                                                 ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2505:61
+     |
+2505 |                 bUseSuper = !(HandleBulletSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+     |                                                                         ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2505:95
+     |
+2505 |                 bUseSuper = !(HandleBulletSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+     |                                                                                                           -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2507:28
+     |
+2507 |                 ConvertToCuttingDamage(DamageType);
+     |                                        ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2510:27
+     |
+2510 |         else if (ClassIsChildOf(DamageType,class'SuperRifleDamage'))
+     |                                 ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2540:70
+     |
+2540 |         actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+     |                                                                            -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2540:83
+     |
+2540 |         actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+     |                                                                                         --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2540:93
+     |
+2540 |         actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+     |                                                                                                   ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2543:36
+     |
+2543 |         LastDamageType = class<P2Damage>(DamageType);
+     |                                          ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "instigatedby" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2553:22
+     |
+2553 |             ArmorAbsorbDamage(instigatedby, actualDamage, DamageType, HitLocation);
+     |                               ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2553:50
+     |
+2553 |             ArmorAbsorbDamage(instigatedby, actualDamage, DamageType, HitLocation);
+     |                                                           ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2553:62
+     |
+2553 |             ArmorAbsorbDamage(instigatedby, actualDamage, DamageType, HitLocation);
+     |                                                                       -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2565:44
+     |
+2565 |                 Controller.NotifyTakeHit(instigatedBy, HitLocation, -StartDamage, DamageType, Momentum);
+     |                                                        -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2565:71
+     |
+2565 |                 Controller.NotifyTakeHit(instigatedBy, HitLocation, -StartDamage, DamageType, Momentum);
+     |                                                                                   ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2565:83
+     |
+2565 |                 Controller.NotifyTakeHit(instigatedBy, HitLocation, -StartDamage, DamageType, Momentum);
+     |                                                                                               --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "hitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2570:25
+     |
+2570 |         PlayHit(actualDamage, hitLocation, damageType, Momentum);
+     |                               -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2570:50
+     |
+2570 |         PlayHit(actualDamage, hitLocation, damageType, Momentum);
+     |                                                        --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2580:14
+     |
+2580 |                 Killer = InstigatedBy.GetKillerController();
+     |                          ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2582:23
+     |
+2582 |                 TearOffMomentum = Momentum / Mass;
+     |                                   --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2583:29
+     |
+2583 |             Died(Killer, damageType, HitLocation);
+     |                                      -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2598:44
+     |
+2598 |                 Controller.NotifyTakeHit(instigatedBy, HitLocation, Damage, DamageType, Momentum);
+     |                                                        -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2598:65
+     |
+2598 |                 Controller.NotifyTakeHit(instigatedBy, HitLocation, Damage, DamageType, Momentum);
+     |                                                                             ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2598:77
+     |
+2598 |                 Controller.NotifyTakeHit(instigatedBy, HitLocation, Damage, DamageType, Momentum);
+     |                                                                                         --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2604:28
+     |
+2604 |         Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                  ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2604:42
+     |
+2604 |         Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                                -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2609:49
+     |
+2609 |             MultiplayerDismemberment(OriginalDamageType, HitLocation);
+     |                                                          -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2613:33
+     |
+2613 |                 HandleExplosionDead(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2613:47
+     |
+2613 |                 HandleExplosionDead(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                                           -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R018]: MultiplayerDismemberment has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2621:1
+     |
+2621 | / {
+2622 | |     // STUB
+2623 | | }
+     | |_-
+     |
+
+warning[R009]: Local variable "shotDir" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2632:15
+     |
+2632 |     local vector shotDir, hitLocation, hitNormal, DeathImpulse, DeathVel;
+     |                  -------
+     |
+
+warning[R009]: Local variable "hitLocation" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2632:24
+     |
+2632 |     local vector shotDir, hitLocation, hitNormal, DeathImpulse, DeathVel;
+     |                           -----------
+     |
+
+warning[R009]: Local variable "hitNormal" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2632:37
+     |
+2632 |     local vector shotDir, hitLocation, hitNormal, DeathImpulse, DeathVel;
+     |                                        ---------
+     |
+
+warning[R009]: Local variable "tmpActor" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2633:14
+     |
+2633 |     local actor tmpActor;
+     |                 --------
+     |
+
+warning[R009]: Local variable "maxDim" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2634:14
+     |
+2634 |     local float maxDim;
+     |                 ------
+     |
+
+warning[R009]: Local variable "usevel" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2785:15
+     |
+2785 |     local vector usevel;
+     |                  ------
+     |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2815:16
+     |
+2815 |                 ChopInHalf(InstigatedBy, DamageType, momentum, Damage, hitlocation);
+     |                            ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2815:30
+     |
+2815 |                 ChopInHalf(InstigatedBy, DamageType, momentum, Damage, hitlocation);
+     |                                          ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[R010]: Local variable "wstyle" is assigned to, but its value is never used [local-set-but-never-used]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2827:25
+     |
+2827 |     local EWeaponHoldStyle wstyle;
+     |                            ------
+     |
+
+warning[N006]: "WPAttach" is declared as "wpattach" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2836:6
+     |
+2836 |     if (WPAttach != None
+     |         --------
+     |
+     = help: Replace with `wpattach` (fixable with --fix)
+
+warning[N006]: "WPAttach" is declared as "wpattach" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2837:6
+     |
+2837 |         && WPAttach.FiringMode == 'FISTS')
+     |            --------
+     |
+     = help: Replace with `wpattach` (fixable with --fix)
+
+warning[R010]: Local variable "wstyle" is assigned to, but its value is never used [local-set-but-never-used]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2855:25
+     |
+2855 |     local EWeaponHoldStyle wstyle;
+     |                            ------
+     |
+
+warning[R010]: Local variable "wpattach" is assigned to, but its value is never used [local-set-but-never-used]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2856:25
+     |
+2856 |     local WeaponAttachment wpattach;
+     |                            --------
+     |
+
+warning[R010]: Local variable "hold" is assigned to, but its value is never used [local-set-but-never-used]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2913:25
+     |
+2913 |     local EWeaponHoldStyle hold;
+     |                            ----
+     |
+
+warning[N006]: "WPAttach" is declared as "wpattach" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2926:6
+     |
+2926 |     if (WPAttach != None
+     |         --------
+     |
+     = help: Replace with `wpattach` (fixable with --fix)
+
+warning[N006]: "WPAttach" is declared as "wpattach" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2927:6
+     |
+2927 |         && WPAttach.FiringMode == 'FISTS')
+     |            --------
+     |
+     = help: Replace with `wpattach` (fixable with --fix)
+
+warning[N004]: Boolean variable name "OldWalking" should begin with a "b" [bool-name-prefix]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2965:14
+     |
+2965 |         local bool OldWalking;
+     |                    ----------
+     |
+
+warning[R009]: Local variable "vol" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2982:15
+     |
+2982 |         local float vol, usepitch, userad;
+     |                     ---
+     |
+
+warning[R009]: Local variable "usepitch" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2982:20
+     |
+2982 |         local float vol, usepitch, userad;
+     |                          --------
+     |
+
+warning[R009]: Local variable "userad" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2982:30
+     |
+2982 |         local float vol, usepitch, userad;
+     |                                    ------
+     |
+
+warning[R009]: Local variable "usevel" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2983:16
+     |
+2983 |         local vector usevel;
+     |                      ------
+     |
+
+warning[R009]: Local variable "bOtherMp" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:2984:14
+     |
+2984 |         local bool bOtherMp; // someone other than you
+     |                    --------
+     |
+
+warning[N006]: "damageType" is declared as "DamageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3068:23
+     |
+3068 |                 if(ClassIsChildOf(damageType, class'MacheteDamage'))
+     |                                   ----------
+     |
+     = help: Replace with `DamageType` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3069:20
+     |
+3069 |                     bUseSuper = !(HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+     |                                   ----------------------------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "momentum" is declared as "Momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3069:46
+     |
+3069 |                     bUseSuper = !(HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+     |                                                             --------
+     |
+     = help: Replace with `Momentum` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "DamageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3069:56
+     |
+3069 |                     bUseSuper = !(HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+     |                                                                       ----------
+     |
+     = help: Replace with `DamageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "Hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3069:90
+     |
+3069 |                     bUseSuper = !(HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+     |                                                                                                         -----------
+     |
+     = help: Replace with `Hitlocation` (fixable with --fix)
+
+warning[N006]: "damageType" is declared as "DamageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3070:28
+     |
+3070 |                 else if(ClassIsChildOf(damageType, class'SledgeDamage'))
+     |                                        ----------
+     |
+     = help: Replace with `DamageType` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3071:20
+     |
+3071 |                     bUseSuper = !(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                   ---------------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "momentum" is declared as "Momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3071:47
+     |
+3071 |                     bUseSuper = !(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                                              --------
+     |
+     = help: Replace with `Momentum` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "DamageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3071:57
+     |
+3071 |                     bUseSuper = !(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                                                        ----------
+     |
+     = help: Replace with `DamageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "Hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3071:77
+     |
+3071 |                     bUseSuper = !(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                                                                            -----------
+     |
+     = help: Replace with `Hitlocation` (fixable with --fix)
+
+warning[N006]: "damageType" is declared as "DamageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3072:28
+     |
+3072 |                 else if(ClassIsChildOf(damageType, class'ScytheDamage'))
+     |                                        ----------
+     |
+     = help: Replace with `DamageType` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3073:20
+     |
+3073 |                     bUseSuper = !(HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                   ---------------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "momentum" is declared as "Momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3073:47
+     |
+3073 |                     bUseSuper = !(HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                                              --------
+     |
+     = help: Replace with `Momentum` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "DamageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3073:57
+     |
+3073 |                     bUseSuper = !(HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                                                        ----------
+     |
+     = help: Replace with `DamageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "Hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3073:77
+     |
+3073 |                     bUseSuper = !(HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+     |                                                                                            -----------
+     |
+     = help: Replace with `Hitlocation` (fixable with --fix)
+
+warning[N006]: "momentum" is declared as "Momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3081:39
+     |
+3081 |                         HandleBulletSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation);
+     |                                                         --------
+     |
+     = help: Replace with `Momentum` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "DamageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3081:49
+     |
+3081 |                         HandleBulletSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation);
+     |                                                                   ----------
+     |
+     = help: Replace with `DamageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "Hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3081:83
+     |
+3081 |                         HandleBulletSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation);
+     |                                                                                                     -----------
+     |
+     = help: Replace with `Hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "Hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3082:46
+     |
+3082 |                         Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                                                -----------
+     |
+     = help: Replace with `Hitlocation` (fixable with --fix)
+
+warning[N006]: "momentum" is declared as "Momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3082:59
+     |
+3082 |                         Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                                                             --------
+     |
+     = help: Replace with `Momentum` (fixable with --fix)
+
+warning[N006]: "damageType" is declared as "DamageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3082:69
+     |
+3082 |                         Super.TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                                                                       ----------
+     |
+     = help: Replace with `DamageType` (fixable with --fix)
+
+warning[N006]: "damageType" is declared as "DamageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3096:23
+     |
+3096 |                 if(ClassIsChildOf(damageType, class'CuttingDamage'))
+     |                                   ----------
+     |
+     = help: Replace with `DamageType` (fixable with --fix)
+
+warning[N006]: "damageType" is declared as "DamageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3105:24
+     |
+3105 |                     && ClassIsChildOf(damageType, class'ExplodedDamage'))
+     |                                       ----------
+     |
+     = help: Replace with `DamageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "Hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3106:48
+     |
+3106 |                     HandleExplosionDead(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                                               -----------
+     |
+     = help: Replace with `Hitlocation` (fixable with --fix)
+
+warning[N006]: "momentum" is declared as "Momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3106:61
+     |
+3106 |                     HandleExplosionDead(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                                                            --------
+     |
+     = help: Replace with `Momentum` (fixable with --fix)
+
+warning[N006]: "damageType" is declared as "DamageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3106:71
+     |
+3106 |                     HandleExplosionDead(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                                                                      ----------
+     |
+     = help: Replace with `DamageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "Hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3108:44
+     |
+3108 |                 Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+     |                                                        -----------
+     |
+     = help: Replace with `Hitlocation` (fixable with --fix)
+
+warning[R017]: DiedNormally only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3166:3
+     |
+3166 |         return false;
+     |         -------------
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bNoDismemberment) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWPerson.uc:3349:2
+     |
+3349 |     bNoDismemberment=False
+     |     ----------------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:39:28
+   |
+39 |   var float DissolveRate;             // DissolveRate*DeltaTime is subtracted from the scale each time
+   |  _____________________________________-
+40 | |                                     // so have the time this takes be about the same as DissolveTime
+   | |____________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:69:40
+   |
+69 |   var transient ZombieHead    MyZombieHead;   // Zombie head we have--use to keep track of decapped head
+   |  _____________________________________________-
+70 | |                                             // as I'm destroyed and respawned after ragdolled from an explosion
+71 | |                                             // Set and cleared by ZombieHead
+   | |____________________________________________________________________________-
+   |
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:221:31
+    |
+221 |     ExplodeHead(MyHead.Location, Momentum);
+    |                                  --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[S003]: Variable is assigned to itself [self-assignment]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:483:2
+    |
+483 |     MovementAnims[0]    = MovementAnims[0];
+    |     --------------------------------------
+    |
+
+warning[S003]: Variable is assigned to itself [self-assignment]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:523:2
+    |
+523 |     MovementAnims[0]    = MovementAnims[0];
+    |     --------------------------------------
+    |
+
+warning[S003]: Variable is assigned to itself [self-assignment]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:554:2
+    |
+554 |     MovementAnims[0]    = MovementAnims[0];
+    |     --------------------------------------
+    |
+
+warning[R018]: PlayAnimTourettes has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:710:1
+    |
+710 | / {
+711 | | //  AnimBlendParams(WEAPONCHANNEL, GenAnimSpeed, SWITCH_WEAPON_BLEND_TIME, 0, BONE_NECK);
+712 | | //  PlayAnim(GetAnimTourettes(), GenAnimSpeed, 0.2, WEAPONCHANNEL);
+713 | | }
+    | |_-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:760:17
+    |
+760 |         HitMomentum*=(SWIPE_IMPULSE);
+    |                       -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:787:17
+    |
+787 |         HitMomentum*=(SWIPE_IMPULSE);
+    |                       -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:814:17
+    |
+814 |         HitMomentum*=(SMASH_IMPULSE);
+    |                       -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:844:24
+    |
+844 |             loc = BALL_FORWARD*(vector(Rotation)) + loc;
+    |                                 ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:860:25
+    |
+860 |                 usev = vproj.Speed*(vector(Rotation));
+    |                                     ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "CheckP" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:892:16
+    |
+892 |     local FPSPawn CheckP;
+    |                   ------
+    |
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:923:37
+    |
+923 |         Super.PlayTakeHit(HitLoc, Damage, DamageType);
+    |                                           ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N004]: Boolean variable name "returnval" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:934:13
+    |
+934 |     local bool returnval;
+    |                ---------
+    |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:948:35
+    |
+948 |         MyZombieHead.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, class'ExplodedDamage');
+    |                                         ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:948:49
+    |
+948 |         MyZombieHead.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, class'ExplodedDamage');
+    |                                                       -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:948:62
+    |
+948 |         MyZombieHead.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, class'ExplodedDamage');
+    |                                                                    --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "hitlocation" is declared as "HitLocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:983:22
+    |
+983 |                 PercentUpBody = (hitlocation.z - Location.z)/CollisionHeight;
+    |                                  -----------
+    |
+    = help: Replace with `HitLocation` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1088:16
+     |
+1088 |     if(ZombieHead(newme.MyHead) != None)
+     |                   -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1089:14
+     |
+1089 |         ZombieHead(newme.MyHead).MyZombie = None;   // unhook the zombie pawn
+     |                    -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[N006]: "newme" is declared as "NewMe" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1091:27
+     |
+1091 |     Super.SwapDestroyOldHead(newme);
+     |                              -----
+     |
+     = help: Replace with `NewMe` (fixable with --fix)
+
+warning[R009]: Local variable "bHadKarma" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1105:13
+     |
+1105 |     local bool bHadKarma;
+     |                ---------
+     |
+
+warning[R009]: Local variable "cham" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1107:18
+     |
+1107 |     local Chameleon cham;
+     |                     ----
+     |
+
+warning[N006]: "bdodeathcrawl" is declared as "bDoDeathCrawl" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1188:25
+     |
+1188 |     super.shoulddeathcrawl(bdodeathcrawl);
+     |                            -------------
+     |
+     = help: Replace with `bDoDeathCrawl` (fixable with --fix)
+
+warning[N006]: "heightadjust" is declared as "HeightAdjust" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1193:24
+     |
+1193 |     Super.StartDeathcrawl(heightadjust);
+     |                           ------------
+     |
+     = help: Replace with `HeightAdjust` (fixable with --fix)
+
+warning[N006]: "heightadjust" is declared as "HeightAdjust" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1198:22
+     |
+1198 |     Super.EndDeathcrawl(heightadjust);
+     |                         ------------
+     |
+     = help: Replace with `HeightAdjust` (fixable with --fix)
+
+warning[N006]: "heightadjust" is declared as "HeightAdjust" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1209:20
+     |
+1209 |     Super.StartCrouch(heightadjust);
+     |                       ------------
+     |
+     = help: Replace with `HeightAdjust` (fixable with --fix)
+
+warning[N006]: "heightadjust" is declared as "HeightAdjust" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1214:18
+     |
+1214 |     Super.EndCrouch(heightadjust);
+     |                     ------------
+     |
+     = help: Replace with `HeightAdjust` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1247:16
+     |
+1247 |                 ChopInHalf(InstigatedBy, DamageType, momentum, Damage, hitlocation);
+     |                            ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1247:30
+     |
+1247 |                 ChopInHalf(InstigatedBy, DamageType, momentum, Damage, hitlocation);
+     |                                          ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1260:19
+     |
+1260 |         && AllowRagdoll(DamageType))
+     |                         ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1285:31
+     |
+1285 |             CapKarmaMomentum(momentum, DamageType, 1.0, 1.0);
+     |                                        ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[R009]: Local variable "returnDamage" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1311:12
+     |
+1311 |     local int returnDamage;
+     |               ------------
+     |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1370:16
+     |
+1370 |             HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation);
+     |                         ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1370:40
+     |
+1370 |             HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation);
+     |                                                 ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1370:74
+     |
+1370 |             HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation);
+     |                                                                                   -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1375:20
+     |
+1375 |             if(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation))
+     |                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1375:44
+     |
+1375 |             if(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation))
+     |                                                     ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1375:64
+     |
+1375 |             if(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation))
+     |                                                                         -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1380:17
+     |
+1380 |             HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation);
+     |                          ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1380:41
+     |
+1380 |             HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation);
+     |                                                  ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1380:61
+     |
+1380 |             HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation);
+     |                                                                      -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1384:28
+     |
+1384 |             HandleExplosion(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                     ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1384:42
+     |
+1384 |             HandleExplosion(Damage, InstigatedBy, HitLocation, momentum, damageType);
+     |                                                   -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1390:47
+     |
+1390 |         Damage = ModifyDamageByBodyLocation(Damage, InstigatedBy, HitLocation, 
+     |                                                     ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1390:61
+     |
+1390 |         Damage = ModifyDamageByBodyLocation(Damage, InstigatedBy, HitLocation, 
+     |                                                                   -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1391:21
+     |
+1391 | ...                   momentum, DamageType, HeadShot);
+     |                                 ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1399:3
+     |
+1399 |         Momentum = vect(0, 0, 0);
+     |         --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1403:3
+     |
+1403 |         Momentum = vect(0, 0, 0);
+     |         --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1415:18
+     |
+1415 |     bAlreadyDead = (Health <= 0);
+     |                     -----------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1425:69
+     |
+1425 |     actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+     |                                                                        -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1425:82
+     |
+1425 |     actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+     |                                                                                     --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1425:92
+     |
+1425 |     actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+     |                                                                                               ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "ActualDamage" is declared as "actualDamage" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1436:6
+     |
+1436 |         && ActualDamage > 0)
+     |            ------------
+     |
+     = help: Replace with `actualDamage` (fixable with --fix)
+
+warning[N006]: "instigatedby" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1437:21
+     |
+1437 |         ArmorAbsorbDamage(instigatedby, ActualDamage, DamageType, HitLocation);
+     |                           ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "ActualDamage" is declared as "actualDamage" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1437:35
+     |
+1437 |         ArmorAbsorbDamage(instigatedby, ActualDamage, DamageType, HitLocation);
+     |                                         ------------
+     |
+     = help: Replace with `actualDamage` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1437:49
+     |
+1437 |         ArmorAbsorbDamage(instigatedby, ActualDamage, DamageType, HitLocation);
+     |                                                       ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1437:61
+     |
+1437 |         ArmorAbsorbDamage(instigatedby, ActualDamage, DamageType, HitLocation);
+     |                                                                   -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Actualdamage" is declared as "actualDamage" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1441:5
+     |
+1441 |     if(Actualdamage <= 0)
+     |        ------------
+     |
+     = help: Replace with `actualDamage` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1448:43
+     |
+1448 |             Controller.NotifyTakeHit(instigatedBy, HitLocation, -StartDamage, DamageType, Momentum);
+     |                                                    -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1448:70
+     |
+1448 |             Controller.NotifyTakeHit(instigatedBy, HitLocation, -StartDamage, DamageType, Momentum);
+     |                                                                               ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1448:82
+     |
+1448 |             Controller.NotifyTakeHit(instigatedBy, HitLocation, -StartDamage, DamageType, Momentum);
+     |                                                                                           --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1478:39
+     |
+1478 |                 lambc.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+     |                                                   -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1478:66
+     |
+1478 |                 lambc.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+     |                                                                              ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1478:78
+     |
+1478 |                 lambc.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+     |                                                                                          --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1535:35
+     |
+1535 |     LastDamageType = class<P2Damage>(DamageType);
+     |                                      ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1537:7
+     |
+1537 |     if ( HitLocation == vect(0,0,0) )
+     |          -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1538:3
+     |
+1538 |         HitLocation = Location;
+     |         -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1541:37
+     |
+1541 | ...   Warn(self$" took regular damage "$damagetype$" from "$instigatedby$" while already dead at "$Level.TimeSeconds$" in state "$...
+     |                                         ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "instigatedby" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1541:57
+     |
+1541 | ...   Warn(self$" took regular damage "$damagetype$" from "$instigatedby$" while already dead at "$Level.TimeSeconds$" in state "$...
+     |                                                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1553:4
+     |
+1553 |             Momentum.z = 0.25*Momentum.z;
+     |             --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1553:22
+     |
+1553 |             Momentum.z = 0.25*Momentum.z;
+     |                               --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1582:13
+     |
+1582 |             Killer = InstigatedBy.GetKillerController();
+     |                      ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1585:28
+     |
+1585 |         Died(Killer, damageType, HitLocation);
+     |                                  -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1599:43
+     |
+1599 |             Controller.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+     |                                                    -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1599:70
+     |
+1599 |             Controller.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+     |                                                                               ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1599:82
+     |
+1599 |             Controller.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+     |                                                                                           --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "hitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1603:24
+     |
+1603 |     PlayHit(actualDamage, hitLocation, damageType, OrigMomentum);
+     |                           -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1634:43
+     |
+1634 |             lambc.GetShocked(P2Pawn(instigatedBy), HitLocation);
+     |                                                    -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1639:46
+     |
+1639 |             lambc.WingedByRifle(P2Pawn(instigatedBy), HitLocation);
+     |                                                       -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R018]: AttemptZombieRevival has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1649:1
+     |
+1649 | / {
+1650 | | }
+     | |_-
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "UseDude" is declared as "usedude" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1701:61
+     |
+1701 |     if( Level.NetMode != NM_DedicatedServer ) PlayerController(UseDude.Controller).GetEntryLevel().EvaluateAchievement(PlayerContr...
+     |                                                                -------
+     |
+     = help: Replace with `usedude` (fixable with --fix)
+
+warning[N006]: "UseDude" is declared as "usedude" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1701:134
+     |
+1701 | ...oller).GetEntryLevel().EvaluateAchievement(PlayerController(UseDude.Controller),'Resurrection');
+     |                                                                -------
+     |
+     = help: Replace with `usedude` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1781:21
+     |
+1781 |             HitActor = Trace(HitLocation, HitNormal, endpt, Location, true);
+     |                              -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitNormal" is declared as "hitnormal" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1781:34
+     |
+1781 |             HitActor = Trace(HitLocation, HitNormal, endpt, Location, true);
+     |                                           ---------
+     |
+     = help: Replace with `hitnormal` (fixable with --fix)
+
+warning[R009]: Local variable "StateChange" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1805:13
+     |
+1805 |     local byte StateChange;
+     |                -----------
+     |
+
+warning[N006]: "other" is declared as "Other" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:1862:27
+     |
+1862 | ...   log(self$" body juice "$other$" head "$bhashead$" missing "$bmissingbottomhalf$" left "$BoneArr[LEFT_ARM]$" right "$BoneArr[...
+     |                               -----
+     |
+     = help: Replace with `Other` (fixable with --fix)
+
+warning[R018]: DumpOldVersion has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2030:2
+     |
+2030 | /     {
+2031 | |     }
+     | |_____-
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2078:14
+     |
+2078 |                 Killer = InstigatedBy.GetKillerController();
+     |                          ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2080:23
+     |
+2080 |                 TearOffMomentum = Momentum / Mass;
+     |                                   --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2082:29
+     |
+2082 |             Died(Killer, damageType, HitLocation);
+     |                                      -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R018]: BeginState has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2091:2
+     |
+2091 | /     {
+2092 | |     }
+     | |_____-
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2214:24
+     |
+2214 |                         HitActor = Trace(HitLocation, HitNormal, endpt, Location, true);
+     |                                          -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitNormal" is declared as "hitnormal" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2214:37
+     |
+2214 |                         HitActor = Trace(HitLocation, HitNormal, endpt, Location, true);
+     |                                                       ---------
+     |
+     = help: Replace with `hitnormal` (fixable with --fix)
+
+warning[R001]: Empty statement [empty-statement]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2221:48
+     |
+2221 |                         zfblast.awp = P2Player(Other.Controller);;
+     |                                                                  -
+     |
+     = help: Remove the `;` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2368:12
+     |
+2368 |         newd.z-=(DeltaTime*DissolveRate);
+     |                  ----------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2370:12
+     |
+2370 |         newd.x-=(DeltaTime*DissolveRate*XY_DISSOLVE_RATIO);
+     |                  ----------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2371:12
+     |
+2371 |         newd.y-=(DeltaTime*DissolveRate*XY_DISSOLVE_RATIO);
+     |                  ----------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2394:20
+     |
+2394 |         HitActor = Trace(HitLocation, HitNormal, endpt, loc, true);
+     |                          -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitNormal" is declared as "hitnormal" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2394:33
+     |
+2394 |         HitActor = Trace(HitLocation, HitNormal, endpt, loc, true);
+     |                                       ---------
+     |
+     = help: Replace with `hitnormal` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/AWZombie.uc:2398:10
+     |
+2398 |             loc = HitLocation;
+     |                   -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R009]: Local variable "p2p" is never used [unused-local]
+  --> ref/v1407-kizoky/BasePeople/Classes/AnimalPart.uc:72:17
+   |
+72 |     local P2Player p2p;
+   |                    ---
+   |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+  --> ref/v1407-kizoky/BasePeople/Classes/AnimalPart.uc:74:12
+   |
+74 |     local int i;
+   |               -
+   |
+
+warning[R017]: FeederHitActor only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/BasePeople/Classes/BloodSpoutFeeder.uc:25:2
+   |
+25 |     return 0;
+   |     ---------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: HittingPawn has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/BasePeople/Classes/BloodSpoutFeeder.uc:33:1
+   |
+33 | / {
+34 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: HittingOwner has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/BasePeople/Classes/BloodSpoutFeeder.uc:40:1
+   |
+40 | / {
+41 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/BloodWeapon.uc:11:24
+   |
+11 |   var bool bStopAtDoor;       // If this is set, then we care about hitting doors first and people
+   |  _____________________________-
+12 | |                             // later. This is really for just the foot. Most of the time we kick doors
+13 | |                             // open. If we directly kick a door open, but a person was on the other side
+14 | |                             // we *don't* want them pissed off (attacking) because we couldn't know they    
+15 | |                             // we're on the other side and for the most part we didn't mean to do that.
+   | |_______________________________________________________________________________________________________-
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/BloodWeapon.uc:133:1
+    |
+133 | / defaultproperties
+134 | | {
+135 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[S010]: RandomizedBoltons(11) is assigned more than once; only the last value is used [duplicate-default-property]
+   --> ref/v1407-kizoky/BasePeople/Classes/CopBrown.uc:152:2
+    |
+152 |     RandomizedBoltons(11)=None
+    |     --------------------------
+    |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogBlank.uc:467:1
+    |
+467 | / defaultproperties
+468 | |     {
+469 | |     }
+    | |_____-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogDude.uc:636:1
+    |
+636 | / defaultproperties
+637 | | {
+638 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogDudeLocalized.uc:660:1
+    |
+660 | / defaultproperties
+661 | | {
+662 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogDudeNPC.uc:633:1
+    |
+633 | / defaultproperties
+634 | | {
+635 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogFanatic.uc:627:1
+    |
+627 | / defaultproperties
+628 | |     {
+629 | |     }
+    | |_____-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogFemaleCop.uc:191:1
+    |
+191 | / defaultproperties
+192 | |     {
+193 | |     }
+    | |_____-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogGary.uc:269:1
+    |
+269 | / defaultproperties
+270 | |     {
+271 | |     }
+    | |_____-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R001]: Empty statement [empty-statement]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogGay.uc:311:61
+    |
+311 |     Addto(lhotGreeting,                         "GMaleDialog.gay_sleez_hiv1", 1);;
+    |                                                                                  -
+    |
+    = help: Remove the `;` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogGay.uc:922:1
+    |
+922 | / defaultproperties
+923 | |     {
+924 | |     }
+    | |_____-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/BasePeople/Classes/DialogGeneric.uc:49:1
+   |
+49 | / defaultproperties
+50 | |     {
+51 | |     }
+   | |_____-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogHabib.uc:223:1
+    |
+223 | / defaultproperties
+224 | |     {
+225 | |     }
+    | |_____-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogHabibLocalized.uc:223:1
+    |
+223 | / defaultproperties
+224 | |     {
+225 | |     }
+    | |_____-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/BasePeople/Classes/DialogKrotchy.uc:64:1
+   |
+64 | / defaultproperties
+65 | |     {
+66 | |     }
+   | |_____-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogMaleCop.uc:184:1
+    |
+184 | / defaultproperties
+185 | |     {
+186 | |     }
+    | |_____-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/BasePeople/Classes/DialogMaleMilitary.uc:88:1
+   |
+88 | / defaultproperties
+89 | |     {
+90 | |     }
+   | |_____-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogMikeJ.uc:590:1
+    |
+590 | / defaultproperties
+591 | |     {
+592 | |     }
+    | |_____-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/BasePeople/Classes/DialogPriest.uc:46:1
+   |
+46 | / defaultproperties
+47 | |     {
+48 | |     }
+   | |_____-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogRedneck.uc:115:1
+    |
+115 | / defaultproperties
+116 | |     {
+117 | |     }
+    | |_____-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/BasePeople/Classes/DialogRobber.uc:29:1
+   |
+29 | / defaultproperties
+30 | |     {
+31 | |     }
+   | |_____-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogVince.uc:538:1
+    |
+538 | / defaultproperties
+539 | |     {
+540 | |     }
+    | |_____-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BasePeople/Classes/DialogVinceLocalized.uc:98:1
+    |
+ 98 | / defaultproperties
+ 99 | |     {
+100 | |     }
+    | |_____-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/Dude.uc:30:33
+   |
+30 |   var bool bPlayingFootstepSound; // Set to true when you play a step, false after timer is
+   |  _________________________________-
+31 | |                                 // called again
+   | |_______________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/Dude.uc:36:25
+   |
+36 |   var bool bNoDropItem;           // If false, allow an item to be dropped, if true, don't. Inverse so there's
+   |  _________________________________-
+37 | |                                 // nothing to set it the default properties. 
+38 | |                                 // Used to fix the 'fastfood/health pipe cheat/bug'
+   | |___________________________________________________________________________________-
+   |
+
+warning[R018]: PlayLandingAnimation has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/BasePeople/Classes/Dude.uc:158:2
+    |
+158 | /     {
+159 | |     // STUB
+160 | |     }
+    | |_____-
+    |
+
+warning[N004]: Boolean variable name "OldWalking" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/BasePeople/Classes/Dude.uc:343:14
+    |
+343 |         local bool OldWalking;
+    |                    ----------
+    |
+
+warning[R009]: Local variable "usevel" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Dude.uc:412:16
+    |
+412 |         local vector usevel;
+    |                      ------
+    |
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/Fanatics.uc:33:21
+   |
+33 |     Super.Died(Killer, DamageType, HitLocation);
+   |                        ----------
+   |
+   = help: Replace with `damageType` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:30:24
+   |
+30 |   var bool bChanting;             // If I'm chanting or not. This has the person talking most
+   |  _________________________________-
+31 | |                                 // of the time, but then sometimes stopping to look around some
+   | |_______________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:39:28
+   |
+39 |   var P2Pawn PlayerMovedMe;       // If the head is disembodied and the player knocked us around, notice
+   |  _________________________________-
+40 | |                                 // this, so we can report it to dogs.
+   | |_____________________________________________________________________-
+   |
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:147:4
+    |
+147 |             MyBody = PersonPawn(checkpawn);
+    |             ------
+    |
+    = help: Replace with `myBody` (fixable with --fix)
+
+warning[R009]: Local variable "EffectsType" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:248:12
+    |
+248 |     local int EffectsType;
+    |               -----------
+    |
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:250:5
+    |
+250 |     if(MyBody != None)
+    |        ------
+    |
+    = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:251:3
+    |
+251 |         MyBody.DestroyHeadBoltons();
+    |         ------
+    |
+    = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:286:13
+    |
+286 |     Velocity = Momentum/Mass;
+    |                --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[R009]: Local variable "p2p" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:308:17
+    |
+308 |     local P2Player p2p;
+    |                    ---
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:310:12
+    |
+310 |     local int i;
+    |               -
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:376:64
+    |
+376 |     Velocity = dampval*(( Velocity dot HitNormal ) * HitNormal * (-2.0) + Velocity);   // Reflect off Wall w/damping
+    |                                                                   ----
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:524:10
+    |
+524 |             dir = HitLocation - InstigatedBy.Location;
+    |                   -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:524:24
+    |
+524 |             dir = HitLocation - InstigatedBy.Location;
+    |                                 ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:537:25
+    |
+537 |                     myBody.ExplodeHead(HitLocation, Momentum);
+    |                                        -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:537:38
+    |
+537 |                     myBody.ExplodeHead(HitLocation, Momentum);
+    |                                                     --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:541:32
+    |
+541 |                     PinataStyleExplodeEffects(HitLocation, Momentum);
+    |                                               -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:541:45
+    |
+541 |                     PinataStyleExplodeEffects(HitLocation, Momentum);
+    |                                                            --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:553:16
+    |
+553 |         Instigator = InstigatedBy;
+    |                      ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:568:12
+    |
+568 |         if(VSize(Momentum) > 0 && Dam > 0)
+    |                  --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:569:17
+    |
+569 |             GiveMomentum(Momentum);
+    |                          --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:574:14
+    |
+574 |             if(P2Pawn(InstigatedBy) != None
+    |                       ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:575:15
+    |
+575 |                 && P2Pawn(InstigatedBy).bPlayer)
+    |                           ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:577:28
+    |
+577 |                 PlayerMovedMe = P2Pawn(InstigatedBy);
+    |                                        ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:611:41
+    |
+611 |                 spawn(class'BloodImpactMaker',self,,HitLocation,Rotator(-momentum));
+    |                                                     -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R009]: Local variable "noffset" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:694:15
+    |
+694 |     local vector noffset;
+    |                  -------
+    |
+
+warning[R009]: Local variable "startpos" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:725:15
+    |
+725 |     local vector startpos, X,Y,Z;
+    |                  --------
+    |
+
+warning[S015]: Local variable "startpos" hides the variable declared on line 102 [shadowed-variable]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:725:15
+    |
+725 |     local vector startpos, X,Y,Z;
+    |                  --------
+    |
+
+warning[R009]: Local variable "X" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:725:25
+    |
+725 |     local vector startpos, X,Y,Z;
+    |                            -
+    |
+
+warning[R009]: Local variable "Y" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:725:27
+    |
+725 |     local vector startpos, X,Y,Z;
+    |                              -
+    |
+
+warning[R009]: Local variable "Z" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:725:29
+    |
+725 |     local vector startpos, X,Y,Z;
+    |                                -
+    |
+
+warning[R009]: Local variable "forward" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:726:15
+    |
+726 |     local vector forward;
+    |                  -------
+    |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1198:27
+     |
+1198 |             Global.TakeDamage(Dam, InstigatedBy, hitlocation, momentum, ThisDamage);
+     |                                    ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1214:9
+     |
+1214 |                 && (MyBody == None
+     |                     ------
+     |
+     = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1215:9
+     |
+1215 |                     || MyBody.bDeleteMe
+     |                        ------
+     |
+     = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1216:9
+     |
+1216 |                     || MyBody.Health <= 0) )
+     |                        ------
+     |
+     = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1224:30
+     |
+1224 |             if (!PlayerCanSeeMe() && (MyBody == None || !MyBody.bHasHead))
+     |                                       ------
+     |
+     = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1224:49
+     |
+1224 |             if (!PlayerCanSeeMe() && (MyBody == None || !MyBody.bHasHead))
+     |                                                          ------
+     |
+     = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1227:8
+     |
+1227 |                 if(MyBody != None)
+     |                    ------
+     |
+     = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1228:6
+     |
+1228 |                     MyBody.DestroyHeadBoltons();
+     |                     ------
+     |
+     = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1256:8
+     |
+1256 |             && (MyBody == None || !MyBody.bHasHead) )
+     |                 ------
+     |
+     = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1256:27
+     |
+1256 |             && (MyBody == None || !MyBody.bHasHead) )
+     |                                    ------
+     |
+     = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1304:4
+     |
+1304 |             MyBody, 
+     |             ------
+     |
+     = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1305:4
+     |
+1305 |             MyBody, 
+     |             ------
+     |
+     = help: Replace with `myBody` (fixable with --fix)
+
+warning[N006]: "MyBody" is declared as "myBody" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Head.uc:1347:5
+     |
+1347 |     || MyBody.bDeleteMe 
+     |        ------
+     |
+     = help: Replace with `myBody` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:27:28
+   |
+27 |   var P2Pawn PlayerMovedMe;       // If the limb is disembodied and the player knocked us around, notice
+   |  _________________________________-
+28 | |                                 // this, so we can report it to dogs.
+   | |_____________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:50:28
+   |
+50 |   var float DissolveRate;             // DissolveRate*DeltaTime is subtracted from the scale each time
+   |  _____________________________________-
+51 | |                                     // so have the time this takes be about the same as DissolveTime
+   | |____________________________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "usev" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:215:15
+    |
+215 |     local vector usev, X, Y, Z;
+    |                  ----
+    |
+
+warning[R009]: Local variable "p2p" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:332:17
+    |
+332 |     local P2Player p2p;
+    |                    ---
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:334:12
+    |
+334 |     local int i;
+    |               -
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:395:64
+    |
+395 |     Velocity = dampval*(( Velocity dot HitNormal ) * HitNormal * (-2.0) + Velocity);   // Reflect off Wall w/damping
+    |                                                                   ----
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:559:11
+    |
+559 |                 dir = HitLocation - InstigatedBy.Location;
+    |                       -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:559:25
+    |
+559 |                 dir = HitLocation - InstigatedBy.Location;
+    |                                     ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:565:18
+    |
+565 |                     ExplodeLimb(HitLocation, vect(0,0,0));
+    |                                 -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:574:15
+    |
+574 |     Instigator = InstigatedBy;
+    |                  ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:579:11
+    |
+579 |     if(VSize(Momentum) > 0 && Damage > 0)
+    |              --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:580:16
+    |
+580 |         GiveMomentum(Momentum);
+    |                      --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:589:13
+    |
+589 |         if(P2Pawn(InstigatedBy) != None
+    |                   ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:590:14
+    |
+590 |             && P2Pawn(InstigatedBy).bPlayer)
+    |                       ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:592:27
+    |
+592 |             PlayerMovedMe = P2Pawn(InstigatedBy);
+    |                                    ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:640:16
+    |
+640 |             ExplodeLimb(HitLocation, vect(0,0,0));
+    |                         -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R010]: Local variable "lex" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:662:20
+    |
+662 |     local LimbExplode lex;
+    |                       ---
+    |
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:704:13
+    |
+704 |     Velocity = Momentum/Mass;
+    |                --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[R009]: Local variable "noffset" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:776:15
+    |
+776 |     local vector noffset;
+    |                  -------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:1001:12
+     |
+1001 |         newd.z-=(DeltaTime*DissolveRate);
+     |                  ----------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:1024:20
+     |
+1024 |         HitActor = Trace(HitLocation, HitNormal, endpt, loc, true);
+     |                          -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitNormal" is declared as "hitnormal" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:1024:33
+     |
+1024 |         HitActor = Trace(HitLocation, HitNormal, endpt, loc, true);
+     |                                       ---------
+     |
+     = help: Replace with `hitnormal` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:1028:10
+     |
+1028 |             loc = HitLocation;
+     |                   -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R009]: Local variable "usecoords" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/Limb.uc:1039:16
+     |
+1039 |         local coords usecoords;
+     |                      ---------
+     |
+
+warning[S010]: TakesSledgeDamage is assigned more than once; only the last value is used [duplicate-default-property]
+   --> ref/v1407-kizoky/BasePeople/Classes/Military.uc:107:2
+    |
+107 |     TakesSledgeDamage=0.000000
+    |     --------------------------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:23:43
+   |
+23 |   var (PawnAttributes)byte    FarWeaponIndex;     // for the two weapons to use when determining close and far
+   |  _________________________________________________-
+24 | |                                                 // weapons chosen by WeapChangeDist; Defaults to 0 and 1, but
+25 | |                                                 // Police override this (to accomodate handcuffs and batons)
+   | |____________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:54:38
+   |
+54 |   ...pDifficulties; // Boolean flags for which difficulty levels this item is valid to drop in. If empty, the item will drop in any di...
+   |  ___________________-
+55 | | ...               // Valid difficulty levels are 0-10 for a regular game, and 0-15 for custom difficulties
+56 | | ...               // (note: everything Manic and above counts as 10, there are separate flags for They Hate Me, etc.)
+   | |_____________________________________________________________________________________________________________________-
+   |
+
+warning[N004]: Boolean variable name "NoRandomDrops" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:130:24
+    |
+130 | var (RandomDrops)bool       NoRandomDrops;      // If set to true NPC will not perform any random item drops.
+    |                             -------------
+    |
+
+warning[R009]: Local variable "randpick" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:203:12
+    |
+203 |     local int randpick;
+    |               --------
+    |
+
+warning[N006]: "Inv" is declared as "inv" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:223:25
+    |
+223 |         for (inv = Inventory; Inv != None; Inv = Inv.Inventory)
+    |                               ---
+    |
+    = help: Replace with `inv` (fixable with --fix)
+
+warning[N006]: "Inv" is declared as "inv" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:223:38
+    |
+223 |         for (inv = Inventory; Inv != None; Inv = Inv.Inventory)
+    |                                            ---
+    |
+    = help: Replace with `inv` (fixable with --fix)
+
+warning[N006]: "Inv" is declared as "inv" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:223:44
+    |
+223 |         for (inv = Inventory; Inv != None; Inv = Inv.Inventory)
+    |                                                  ---
+    |
+    = help: Replace with `inv` (fixable with --fix)
+
+warning[N006]: "Inv" is declared as "inv" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:225:17
+    |
+225 |             if (P2Weapon(Inv) != None
+    |                          ---
+    |
+    = help: Replace with `inv` (fixable with --fix)
+
+warning[N006]: "Inv" is declared as "inv" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:226:17
+    |
+226 |                 && P2Weapon(Inv).bMeleeWeapon)
+    |                             ---
+    |
+    = help: Replace with `inv` (fixable with --fix)
+
+warning[R018]: FindSecondaryRangeWeapon has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:407:1
+    |
+407 | / {
+408 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "p2weap" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:428:17
+    |
+428 |     local P2Weapon p2weap;
+    |                    ------
+    |
+
+warning[N004]: Boolean variable name "ClassicWeapons" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:436:13
+    |
+436 |     local bool ClassicWeapons;
+    |                --------------
+    |
+
+warning[N006]: "Urethraclass" is declared as "UrethraClass" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:759:27
+    |
+759 |             CreateInventoryByClass(Urethraclass);
+    |                                    ------------
+    |
+    = help: Replace with `UrethraClass` (fixable with --fix)
+
+warning[N006]: "Duration" is declared as "duration" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1136:6
+     |
+1136 |         && Duration > 0)
+     |            --------
+     |
+     = help: Replace with `duration` (fixable with --fix)
+
+warning[N006]: "amount" is declared as "Amount" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1161:4
+     |
+1161 |             amount = 20;
+     |             ------
+     |
+     = help: Replace with `Amount` (fixable with --fix)
+
+warning[N006]: "amount" is declared as "Amount" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1165:4
+     |
+1165 |             amount = 1;
+     |             ------
+     |
+     = help: Replace with `Amount` (fixable with --fix)
+
+warning[N006]: "amount" is declared as "Amount" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1169:4
+     |
+1169 |             amount = 1;
+     |             ------
+     |
+     = help: Replace with `Amount` (fixable with --fix)
+
+warning[N006]: "amount" is declared as "Amount" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1173:4
+     |
+1173 |             amount = 1;
+     |             ------
+     |
+     = help: Replace with `Amount` (fixable with --fix)
+
+warning[N006]: "amount" is declared as "Amount" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1177:4
+     |
+1177 |             amount = 100;
+     |             ------
+     |
+     = help: Replace with `Amount` (fixable with --fix)
+
+warning[N006]: "amount" is declared as "Amount" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1181:4
+     |
+1181 |             amount = 1;
+     |             ------
+     |
+     = help: Replace with `Amount` (fixable with --fix)
+
+warning[N006]: "amount" is declared as "Amount" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1185:4
+     |
+1185 |             amount = 1;
+     |             ------
+     |
+     = help: Replace with `Amount` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1479:6
+     |
+1479 |       else// Do a special effect if you hit them in the head so they
+     |  _________-
+1480 | |         // can see they did well
+     | |________________________________-
+     |
+
+warning[R009]: Local variable "startpos" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1614:15
+     |
+1614 |     local vector startpos, X,Y,Z;
+     |                  --------
+     |
+
+warning[R009]: Local variable "X" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1614:25
+     |
+1614 |     local vector startpos, X,Y,Z;
+     |                            -
+     |
+
+warning[R009]: Local variable "Y" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1614:27
+     |
+1614 |     local vector startpos, X,Y,Z;
+     |                              -
+     |
+
+warning[R009]: Local variable "Z" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1614:29
+     |
+1614 |     local vector startpos, X,Y,Z;
+     |                                -
+     |
+
+warning[R009]: Local variable "forward" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1615:15
+     |
+1615 |     local vector forward;
+     |                  -------
+     |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1705:15
+     |
+1705 |     local Pickup P;
+     |                  -
+     |
+
+warning[R010]: Local variable "ThrowLocation" is assigned to, but its value is never used [local-set-but-never-used]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1706:15
+     |
+1706 |     local Vector ThrowLocation, ThrowVelocity, X, Y, Z;
+     |                  -------------
+     |
+
+warning[R010]: Local variable "ThrowVelocity" is assigned to, but its value is never used [local-set-but-never-used]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1706:30
+     |
+1706 |     local Vector ThrowLocation, ThrowVelocity, X, Y, Z;
+     |                                 -------------
+     |
+
+warning[R009]: Local variable "Drop" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1831:22
+     |
+1831 |     local RandomDropDef Drop;
+     |                         ----
+     |
+
+warning[R009]: Local variable "seed" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1893:14
+     |
+1893 |     local float seed;
+     |                 ----
+     |
+
+warning[R009]: Local variable "iseed" is never used [unused-local]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:1894:12
+     |
+1894 |     local int iseed;
+     |               -----
+     |
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2071:29
+     |
+2071 |         bCrotchHit = WasCrotchHit(HitLocation, Momentum);
+     |                                   -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2071:42
+     |
+2071 |         bCrotchHit = WasCrotchHit(HitLocation, Momentum);
+     |                                                --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2078:21
+     |
+2078 |         && ClassIsChildOf(DamageType, class'BloodMakingDamage')
+     |                           ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2084:13
+     |
+2084 |         && AWDude(InstigatedBy) != None                         // And the dude done it
+     |                   ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2087:10
+     |
+2087 |         AWDude(InstigatedBy).PeopleBurned++;                    // Say they burned us
+     |                ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2088:14
+     |
+2088 |         if (AWDude(InstigatedBy).PeopleBurned >= 5
+     |                    ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2089:24
+     |
+2089 |             && PlayerController(InstigatedBy.Controller) != None)   // Do the thing
+     |                                 ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2091:63
+     |
+2091 | ...   if( Level.NetMode != NM_DedicatedServer ) PlayerController(InstigatedBy.Controller).GetEntryLevel().EvaluateAchievement(Play...
+     |                                                                  ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2091:141
+     |
+2091 | ...er).GetEntryLevel().EvaluateAchievement(PlayerController(InstigatedBy.Controller),'GoodMorningVietnam');
+     |                                                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2095:27
+     |
+2095 |     Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+     |                              ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2095:41
+     |
+2095 |     Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+     |                                            -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2095:54
+     |
+2095 |     Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+     |                                                         --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2095:64
+     |
+2095 |     Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+     |                                                                   ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2102:21
+     |
+2102 | ...   if (DogController(InstigatedBy.Controller) != None && DogController(InstigatedBy.Controller).Hero.bPlayer && DogController(I...
+     |                         ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2102:71
+     |
+2102 | ...   if (DogController(InstigatedBy.Controller) != None && DogController(InstigatedBy.Controller).Hero.bPlayer && DogController(I...
+     |                                                                           ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2102:126
+     |
+2102 | ...r(InstigatedBy.Controller).Hero.bPlayer && DogController(InstigatedBy.Controller).HeroLove > 0)
+     |                                                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2105:77
+     |
+2105 | ...   if( Level.NetMode != NM_DedicatedServer ) PlayerController(DogController(InstigatedBy.Controller).Hero.Controller).GetEntryL...
+     |                                                                                ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2105:204
+     |
+2105 | ...ntManager().UpdateStatInt(PlayerController(DogController(InstigatedBy.Controller).Hero.Controller),'DogKills',1,true);
+     |                                                             ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (CloseWeaponIndex) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2173:2
+     |
+2173 |     CloseWeaponIndex=0
+     |     ------------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (ADJUST_RELATIVE_HEAD_Y) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2181:2
+     |
+2181 |     ADJUST_RELATIVE_HEAD_Y=0
+     |     ------------------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (ADJUST_RELATIVE_HEAD_Z) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2182:2
+     |
+2182 |     ADJUST_RELATIVE_HEAD_Z=0
+     |     ------------------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bAllowBareHands) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2216:2
+     |
+2216 |     bAllowBareHands=False //true
+     |     ---------------------
+     |
+
+warning[R004]: Redundant specification of default value (false) of variable (bAllowRandomGuns) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/BasePeople/Classes/PersonPawn.uc:2233:2
+     |
+2233 |     bAllowRandomGuns=False  // We set it True for generic Bystanders and few other pawns, everyone else still uses their default i...
+     |     ----------------------
+     |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "BOLTON_PATH"). [const-name-case]
+  --> ref/v1407-kizoky/BasePeople/Classes/Police.uc:16:1
+   |
+16 | const BoltonPath = "GameTypes.ChameleonPlus bUseExtendedBoltons";
+   | -----------------------------------------------------------------
+   |
+
+warning[N006]: "InitSP" is declared as "initsp" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/Protestors.uc:67:22
+   |
+67 |     Super.InitBySpawner(InitSP);
+   |                         ------
+   |
+   = help: Replace with `initsp` (fixable with --fix)
+
+warning[S010]: Boltons(0) is assigned more than once; only the last value is used [duplicate-default-property]
+  --> ref/v1407-kizoky/BasePeople/Classes/RWSStaff.uc:81:3
+   |
+81 | ...   Boltons(0)=(Bone="NODE_Parent",StaticMesh=StaticMesh'Boltons_Package.BaseballCap_M',Skin=Texture'Boltons_Tex.baseballcap_rws2',bAttachToHead=True)
+   |       --------------------------------------------------------------------------------------------------------------------------------------------------
+   |
+
+warning[S010]: Boltons(0) is assigned more than once; only the last value is used [duplicate-default-property]
+  --> ref/v1407-kizoky/BasePeople/Classes/RWSStaff.uc:82:3
+   |
+82 | ...   Boltons(0)=(Bone="NODE_Parent",StaticMesh=StaticMesh'Boltons_Package.BaseballCap_M',Skin=Texture'Boltons_Tex.baseballcap_rws3',bAttachToHead=True)
+   |       --------------------------------------------------------------------------------------------------------------------------------------------------
+   |
+
+warning[S010]: Boltons(0) is assigned more than once; only the last value is used [duplicate-default-property]
+  --> ref/v1407-kizoky/BasePeople/Classes/RWSStaff.uc:83:3
+   |
+83 | ...   Boltons(0)=(Bone="NODE_Parent",StaticMesh=StaticMesh'Boltons_Package.BaseballCap_M',Skin=Texture'Boltons_Tex.baseballcap_rws4',bAttachToHead=True)
+   |       --------------------------------------------------------------------------------------------------------------------------------------------------
+   |
+
+warning[S010]: Boltons(0) is assigned more than once; only the last value is used [duplicate-default-property]
+  --> ref/v1407-kizoky/BasePeople/Classes/RWSStaff.uc:84:3
+   |
+84 | ...   Boltons(0)=(Bone="NODE_Parent",StaticMesh=StaticMesh'Boltons_Package.BaseballCap_M',Skin=Texture'Boltons_Tex.baseballcap_rws5',bAttachToHead=True)
+   |       --------------------------------------------------------------------------------------------------------------------------------------------------
+   |
+
+warning[N004]: Boolean variable name "NoWeaponReplacement" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/BasePeople/Classes/SWAT.uc:11:12
+   |
+11 | var() bool NoWeaponReplacement; // Set to true if you don't want M16 to be replaced with MP5
+   |            -------------------
+   |
+
+warning[N006]: "stumpindex" is declared as "StumpIndex" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/Stump.uc:42:5
+   |
+42 |     if(stumpindex == TorsoI
+   |        ----------
+   |
+   = help: Replace with `StumpIndex` (fixable with --fix)
+
+warning[N006]: "stumpindex" is declared as "StumpIndex" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/Stump.uc:43:6
+   |
+43 |         || stumpindex == PelvisI)
+   |            ----------
+   |
+   = help: Replace with `StumpIndex` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/SuicideBomber.uc:26:21
+   |
+26 |     Super.Died(Killer, DamageType, HitLocation);
+   |                        ----------
+   |
+   = help: Replace with `damageType` (fixable with --fix)
+
+warning[R017]: FeederHitActor only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/BasePeople/Classes/ThroatBloodSpoutFeeder.uc:25:2
+   |
+25 |     return 0;
+   |     ---------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: HittingPawn has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/BasePeople/Classes/ThroatBloodSpoutFeeder.uc:33:1
+   |
+33 | / {
+34 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: HittingOwner has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/BasePeople/Classes/ThroatBloodSpoutFeeder.uc:40:1
+   |
+40 | / {
+41 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/TorsoGuts.uc:121:13
+    |
+121 |             newv.x+=(ScaleSpeed*DeltaTime);
+    |                      --------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/TorsoGuts.uc:128:13
+    |
+128 |             newv.x+=(PosSpeed*DeltaTime);
+    |                      ------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "trailclass" is declared as "TrailClass" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc:35:6
+   |
+35 |         && trailclass != None)
+   |            ----------
+   |
+   = help: Replace with `TrailClass` (fixable with --fix)
+
+warning[N006]: "trailclass" is declared as "TrailClass" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc:40:22
+   |
+40 |             SpitTrail = spawn(trailclass,Owner,,Location); 
+   |                               ----------
+   |
+   = help: Replace with `TrailClass` (fixable with --fix)
+
+warning[N006]: "trailclass" is declared as "TrailClass" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc:45:22
+   |
+45 |             SpitTrail = spawn(trailclass,self,,Location);
+   |                               ----------
+   |
+   = help: Replace with `TrailClass` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc:103:22
+    |
+103 |         GenFlyingExplosion(HitLocation, vect(0, 0, 1), None);
+    |                            -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+   --> ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc:104:2
+    |
+104 |     return;
+    |     -------
+    |
+    = help: Remove `return;` (fixable with --fix)
+
+warning[N006]: "HitNorm" is declared as "hitnorm" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc:121:33
+    |
+121 |         HitActor = Trace(HitLocation, HitNorm, checkpoint, stpt, true);
+    |                                       -------
+    |
+    = help: Replace with `hitnorm` (fixable with --fix)
+
+warning[N006]: "HitNorm" is declared as "hitnorm" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc:126:52
+    |
+126 |             spawn(splatmakerclass,self,,HitLocation,rotator(HitNorm));
+    |                                                             -------
+    |
+    = help: Replace with `hitnorm` (fixable with --fix)
+
+warning[R009]: Local variable "smoke1" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/VomitProjectile.uc:160:21
+    |
+160 |     local SmokeHitPuff smoke1;
+    |                        ------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:11:25
+   |
+11 |   var AWZombie MyZombie;      // Same as MyBody but we keep it becuase
+   |  _____________________________-
+12 | |                             // zombies don't die till the head is dead (usually)
+   | |________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:17:28
+   |
+17 |   var float DissolveRate;             // DissolveRate*DeltaTime is subtracted from the scale each time
+   |  _____________________________________-
+18 | |                                     // so have the time this takes be about the same as DissolveTime
+   | |____________________________________________________________________________________________________-
+   |
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:92:10
+   |
+92 |             dir = HitLocation - InstigatedBy.Location;
+   |                   -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:92:24
+   |
+92 |             dir = HitLocation - InstigatedBy.Location;
+   |                                 ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:106:25
+    |
+106 |                     myBody.ExplodeHead(HitLocation, Momentum);
+    |                                        -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:106:38
+    |
+106 |                     myBody.ExplodeHead(HitLocation, Momentum);
+    |                                                     --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:111:16
+    |
+111 |                     if(AWDude(InstigatedBy) != None)
+    |                               ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:112:14
+    |
+112 |                         AWDude(InstigatedBy).CrushedHead(FPSPawn(Owner));
+    |                                ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:113:32
+    |
+113 |                     PinataStyleExplodeEffects(HitLocation, Momentum);
+    |                                               -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:113:45
+    |
+113 |                     PinataStyleExplodeEffects(HitLocation, Momentum);
+    |                                                            --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "thisdamage" is declared as "ThisDamage" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:121:67
+    |
+121 |     Super(Head).TakeDamage(Dam, instigatedBy, hitlocation, momentum, thisdamage);
+    |                                                                      ----------
+    |
+    = help: Replace with `ThisDamage` (fixable with --fix)
+
+warning[R009]: Local variable "checkpawn" is never used [unused-local]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:128:20
+    |
+128 |     local P2MocapPawn checkpawn;
+    |                       ---------
+    |
+
+warning[R017]: IsDissolving only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:167:2
+    |
+167 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: CallDog only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:176:2
+    |
+176 |     return false;
+    |     -------------
+    |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:197:26
+    |
+197 |         Global.TakeDamage(Dam, InstigatedBy, hitlocation, momentum, ThisDamage);
+    |                                ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:238:26
+    |
+238 |         Global.TakeDamage(Dam, InstigatedBy, hitlocation, momentum, ThisDamage);
+    |                                ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:287:11
+    |
+287 |         usef = (DeltaTime*DissolveRate);
+    |                 ----------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:318:20
+    |
+318 |         HitActor = Trace(HitLocation, HitNormal, endpt, loc, true);
+    |                          -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitNormal" is declared as "hitnormal" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:318:33
+    |
+318 |         HitActor = Trace(HitLocation, HitNormal, endpt, loc, true);
+    |                                       ---------
+    |
+    = help: Replace with `hitnormal` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:322:10
+    |
+322 |             loc = HitLocation;
+    |                   -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BasePeople/Classes/ZombieHead.uc:350:15
+    |
+350 |             stpt.z -= (0.5*default.CollisionHeight);
+    |                        ---------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+D001   continued-trailing-comment                     24 problems in     10 files
+N001   const-name-case                                 2 problems in      2 files
+N004   bool-name-prefix                                7 problems in      5 files
+N006   identifier-case-mismatch                      369 problems in     13 files
+R001   empty-statement                                 2 problems in      2 files
+R002   redundant-parentheses                          30 problems in      7 files
+R004   redundant-default-value                         7 problems in      3 files
+R005   empty-defaultproperties                        21 problems in     21 files
+R009   unused-local                                   62 problems in     11 files
+R010   local-set-but-never-used                       11 problems in      4 files
+R013   redundant-return                                1 problems in      1 files
+R017   redundant-default-return                        5 problems in      4 files
+R018   empty-function-body                            13 problems in      7 files
+S003   self-assignment                                 3 problems in      1 files
+S010   duplicate-default-property                      6 problems in      3 files
+S015   shadowed-variable                               1 problems in      1 files
+S016   missing-return                                  1 problems in      1 files
+project: 89 classes
+  classes that extend a class that isn't in the project: 18
+    BodyPart                                      2
+    GrenadeExplosion                              1
+    LatentScriptedAction                          1
+    MpPawn                                        1
+    P2Dialog                                      1
+    P2Emitter                                     4
+    P2Projectile                                  1
+    P2ScriptedAction                              1
+    P2Weapon                                      1
+    PawnSpawner                                   1
+    PeoplePart                                    1
+    TimedMarker                                   1
+    UrinePourFeeder                               2
+440 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

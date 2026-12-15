@@ -1,0 +1,54 @@
+warning[N004]: Boolean variable name "Detach" should begin with a "b" [bool-name-prefix]
+ --> ref/v1407-kizoky/ReopeningJune2016Scr/Classes/ACTION_AttachActorToBone.uc:9:18
+  |
+9 | var(Action) bool Detach;
+  |                  ------
+  |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/ReopeningJune2016Scr/Classes/ACTION_AttachActorToBone.uc:35:1
+   |
+35 | / defaultproperties
+36 | | {
+37 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/ReopeningJune2016Scr/Classes/ACTION_LinkSkelAnim.uc:15:1
+   |
+15 | / defaultproperties
+16 | | {
+17 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/ReopeningJune2016Scr/Classes/ACTION_SetActorHidden.uc:27:1
+   |
+27 | / defaultproperties
+28 | | {
+29 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/ReopeningJune2016Scr/Classes/DialogMikeJSteme.uc:37:1
+   |
+37 | / defaultproperties
+38 | | {
+39 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+N004   bool-name-prefix                                1 problems in      1 files
+R005   empty-defaultproperties                         4 problems in      4 files
+project: 4 classes
+  classes that extend a class that isn't in the project: 4
+    DialogMikeJ                                   1
+    ScriptedAction                                3
+4 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

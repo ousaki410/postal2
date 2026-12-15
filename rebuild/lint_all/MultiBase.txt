@@ -1,0 +1,2179 @@
+warning[S016]: WeaponPreference returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:186:16
+    |
+186 | function float WeaponPreference(Weapon W)
+    |                ----------------
+    |
+
+warning[N006]: "FallBack" is declared as "Fallback" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:306:14
+    |
+306 |         GotoState('FallBack');
+    |                    --------
+    |
+    = help: Replace with `Fallback` (fixable with --fix)
+
+warning[S001]: Empty `if` body; remove the `;` or add a block [empty-body]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:334:98
+    |
+334 |     if ( !bSeeTarget || !FastTrace(TargetLoc , Enemy.Location + Enemy.BaseEyeHeight * vect(0,0,1)) );
+    |                                                                                                     -
+    |
+
+warning[S006]: Unreachable code [unreachable-code]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:336:2
+    |
+336 | /     if ( (Pawn.Weapon.SplashDamage() && (VSize(Pawn.Location - TargetLoc) < Pawn.Weapon.GetDamageRadius()))
+337 | |         || !FastTrace(TargetLoc + vect(0,0,0.9) * Enemy.CollisionHeight, Pawn.Location) )
+338 | |     {
+339 | |         StopFiring();
+340 | |         return false;
+341 | |     }
+342 | |     return true;
+    | |____-
+    |
+
+warning[N006]: "projStart" is declared as "projstart" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:375:2
+    |
+375 |     projStart = Pawn.Weapon.GetFireStart(X,Y,Z);
+    |     ---------
+    |
+    = help: Replace with `projstart` (fixable with --fix)
+
+warning[N006]: "projStart" is declared as "projstart" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:376:2
+    |
+376 |     projStart = projStart + StartPosition - Pawn.Location;
+    |     ---------
+    |
+    = help: Replace with `projstart` (fixable with --fix)
+
+warning[N006]: "projStart" is declared as "projstart" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:376:14
+    |
+376 |     projStart = projStart + StartPosition - Pawn.Location;
+    |                 ---------
+    |
+    = help: Replace with `projstart` (fixable with --fix)
+
+warning[N006]: "projStart" is declared as "projstart" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:377:2
+    |
+377 |     projStart.Z = projStart.Z - 1.8 * (Pawn.CollisionHeight - Pawn.CrouchHeight); 
+    |     ---------
+    |
+    = help: Replace with `projstart` (fixable with --fix)
+
+warning[N006]: "projStart" is declared as "projstart" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:377:16
+    |
+377 |     projStart.Z = projStart.Z - 1.8 * (Pawn.CollisionHeight - Pawn.CrouchHeight); 
+    |                   ---------
+    |
+    = help: Replace with `projstart` (fixable with --fix)
+
+warning[N006]: "projStart" is declared as "projstart" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:378:61
+    |
+378 |     HitActor =  Trace(HitLocation, HitNormal, TargetPosition , projStart, false);
+    |                                                                ---------
+    |
+    = help: Replace with `projstart` (fixable with --fix)
+
+warning[N006]: "projStart" is declared as "projstart" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:385:2
+    |
+385 |     projStart.Z = projStart.Z + 1.8 * (Pawn.Default.CollisionHeight - Pawn.CrouchHeight);
+    |     ---------
+    |
+    = help: Replace with `projstart` (fixable with --fix)
+
+warning[N006]: "projStart" is declared as "projstart" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:385:16
+    |
+385 |     projStart.Z = projStart.Z + 1.8 * (Pawn.Default.CollisionHeight - Pawn.CrouchHeight);
+    |                   ---------
+    |
+    = help: Replace with `projstart` (fixable with --fix)
+
+warning[N006]: "projStart" is declared as "projstart" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:386:61
+    |
+386 |     HitActor =  Trace(HitLocation, HitNormal, TargetPosition , projStart, false);
+    |                                                                ---------
+    |
+    = help: Replace with `projstart` (fixable with --fix)
+
+warning[N006]: "newVolume" is declared as "NewVolume" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:538:7
+    |
+538 |     if ( newVolume.bWaterVolume )
+    |          ---------
+    |
+    = help: Replace with `NewVolume` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:575:15
+    |
+575 |     bCanDuck = ( Skill >= 5 );
+    |                  ----------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R017]: CheckPathToGoalAround only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:803:2
+    |
+803 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[S016]: AdjustAround returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:821:15
+    |
+821 | function bool AdjustAround(Pawn Other)
+    |               ------------
+    |
+
+warning[N004]: Boolean variable name "success" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:918:13
+    |
+918 |     local bool success;
+    |                -------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:922:13
+    |
+922 |     success = (path != None);   
+    |                ------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "deltaTime" is declared as "deltatime" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:997:78
+    |
+997 |         FutureLoc = Pawn.Location + Pawn.GroundSpeed * Normal(Pawn.Acceleration) * deltaTime;
+    |                                                                                    ---------
+    |
+    = help: Replace with `deltatime` (fixable with --fix)
+
+warning[N006]: "deltaTime" is declared as "deltatime" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1000:37
+     |
+1000 |         FutureLoc += Pawn.Base.Velocity * deltaTime;
+     |                                           ---------
+     |
+     = help: Replace with `deltatime` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1032:16
+     |
+1032 |         aimerror *= (3.3 - 0.4 * (skill + FRand()));
+     |                      -----------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "accuracy" is declared as "Accuracy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1047:27
+     |
+1047 |     if ( !bLeadTargetNow || (accuracy < 0) )
+     |                              --------
+     |
+     = help: Replace with `Accuracy` (fixable with --fix)
+
+warning[N006]: "accuracy" is declared as "Accuracy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1048:26
+     |
+1048 |         aimerror -= aimerror * accuracy;
+     |                                --------
+     |
+     = help: Replace with `Accuracy` (fixable with --fix)
+
+warning[N006]: "projspeed" is declared as "ProjSpeed" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1067:3
+     |
+1067 |         projspeed = FiredAmmunition.ProjectileClass.default.speed;
+     |         ---------
+     |
+     = help: Replace with `ProjSpeed` (fixable with --fix)
+
+warning[N006]: "projstart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1086:37
+     |
+1086 |             return rotator(Target.Location - projstart);
+     |                                              ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1089:45
+     |
+1089 |             FireSpot.Z += AdjustToss(FiredAmmunition,ProjStart,Target.Location);
+     |                                                      ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1090:35
+     |
+1090 |             SetRotation(Rotator(FireSpot - ProjStart));
+     |                                            ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1098:19
+     |
+1098 |     bDefendMelee = ( (Target == Enemy) && DefendMelee(TargetDist) );
+     |                      --------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "projSpeed" is declared as "ProjSpeed" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1113:6
+     |
+1113 |         if(projSpeed > 0)
+     |            ---------
+     |
+     = help: Replace with `ProjSpeed` (fixable with --fix)
+
+warning[N006]: "projSpeed" is declared as "ProjSpeed" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1115:70
+     |
+1115 |             FireSpot += FMin(1, 0.7 + 0.6 * FRand()) * TargetVel * TargetDist/projSpeed;
+     |                                                                               ---------
+     |
+     = help: Replace with `ProjSpeed` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1118:82
+     |
+1118 |         if ( (Target.Physics != PHYS_Falling) && (FRand() < 0.55) && (VSize(FireSpot - ProjStart) > 1000) )
+     |                                                                                        ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1124:15
+     |
+1124 |             bClean = ( ((Vector(TargetLook) Dot Normal(Target.Velocity)) >= 0.71) && FastTrace(FireSpot, ProjStart) );
+     |                        --------------------------------------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1124:97
+     |
+1124 |             bClean = ( ((Vector(TargetLook) Dot Normal(Target.Velocity)) >= 0.71) && FastTrace(FireSpot, ProjStart) );
+     |                                                                                                          ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1127:33
+     |
+1127 |             bClean = FastTrace(FireSpot, ProjStart);
+     |                                          ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1144:14
+     |
+1144 |         bClean = (HitActor == None);
+     |                   ----------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1148:33
+     |
+1148 |             bClean = FastTrace(FireSpot, ProjStart);
+     |                                          ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1151:15
+     |
+1151 |             bClean = ( (Target.Physics == PHYS_Falling) && FastTrace(FireSpot, ProjStart) );
+     |                        ------------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1151:71
+     |
+1151 |             bClean = ( (Target.Physics == PHYS_Falling) && FastTrace(FireSpot, ProjStart) );
+     |                                                                                ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1157:33
+     |
+1157 |         bClean = FastTrace(FireSpot, ProjStart);
+     |                                      ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1162:55
+     |
+1162 |         HitActor = Trace(HitLocation, HitNormal, FireSpot, ProjStart, false);
+     |                                                            ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1175:33
+     |
+1175 |         bClean = FastTrace(FireSpot, ProjStart);
+     |                                      ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1182:55
+     |
+1182 |         HitActor = Trace(HitLocation, HitNormal, FireSpot, ProjStart, false);
+     |                                                            ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1188:57
+     |
+1188 |                 HitActor = Trace(HitLocation, HitNormal, FireSpot, ProjStart, false);
+     |                                                                    ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1199:44
+     |
+1199 |         FireSpot.Z += AdjustToss(FiredAmmunition,ProjStart,Target.Location);
+     |                                                  ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1201:36
+     |
+1201 |     FireRotation = Rotator(FireSpot - ProjStart);
+     |                                       ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1206:33
+     |
+1206 |     FireDist = FMin(VSize(FireSpot-ProjStart), 400);
+     |                                    ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1207:13
+     |
+1207 |     FireSpot = ProjStart + FireDist * FireDir;
+     |                ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1208:53
+     |
+1208 |     HitActor = Trace(HitLocation, HitNormal, FireSpot, ProjStart, false); 
+     |                                                        ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1215:15
+     |
+1215 |             FireSpot = ProjStart + FireDist * FireDir;
+     |                        ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1216:55
+     |
+1216 |             HitActor = Trace(HitLocation, HitNormal, FireSpot, ProjStart, false); 
+     |                                                                ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1223:56
+     |
+1223 |                 HitActor = Trace(HitLocation, HitNormal, FireSpot, ProjStart, false); 
+     |                                                                    ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1227:32
+     |
+1227 |             FireDir = Normal(FireSpot - ProjStart);
+     |                                         ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1288:15
+     |
+1288 |     bSuccess = ( (HitActor == None) || (VSize(HitLocation - Pawn.Location) > 150) );
+     |                  ----------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1294:16
+     |
+1294 |         bSuccess = ( (HitActor == None) || (VSize(HitLocation - Pawn.Location) > 150) );
+     |                      ----------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1326:33
+     |
+1326 |       Skill = FClamp(InSkill, 0, 7);  // KEEP THIS AT SEVEN--THE GAME EXPLODES OTHERWISE. Plus anything past 7
+     |  _____________________________________-
+1327 | |                                     // actually makes the bots stupider.
+     | |________________________________________________________________________-
+     |
+
+warning[R009]: Local variable "ftemp" is never used [unused-local]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1333:14
+     |
+1333 |     local float ftemp;
+     |                 -----
+     |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1336:18
+     |
+1336 |     bLeadTarget = ( Skill >= 4 );
+     |                     ----------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R017]: Formation only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1452:2
+     |
+1452 |     return false;
+     |     -------------
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1641:21
+     |
+1641 |           Pawn.bCanJump = ( (MoveTarget != None) 
+     |  ___________________________-
+1642 | |                     && ((MoveTarget.Physics != PHYS_Falling) || !MoveTarget.IsA('Pickup')) );
+     | |__________________________________________________________________________________________-
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1660:17
+     |
+1660 |             bHaveItem = (Pawn.FindInventoryType(Pickup(MoveTarget).InventoryType) != None);
+     |                          ----------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1689:17
+     |
+1689 |             bOtherHas = (Other.FindInventoryType(Pickup(MoveTarget).InventoryType) != None);
+     |                          -----------------------------------------------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1738:21
+     |
+1738 |           Pawn.bCanJump = ( (MoveTarget != None) 
+     |  ___________________________-
+1739 | |                     && ((MoveTarget.Physics != PHYS_Falling) || !MoveTarget.IsA('Pickup')) );
+     | |__________________________________________________________________________________________-
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "goalstring" is declared as "GoalString" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1791:2
+     |
+1791 |     goalstring = goalstring$" STUCK IN FALLBACK!";
+     |     ----------
+     |
+     = help: Replace with `GoalString` (fixable with --fix)
+
+warning[N006]: "goalstring" is declared as "GoalString" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:1791:15
+     |
+1791 |     goalstring = goalstring$" STUCK IN FALLBACK!";
+     |                  ----------
+     |
+     = help: Replace with `GoalString` (fixable with --fix)
+
+warning[S016]: TryToDuck returns a value, but not every path through it ends in `return` [missing-return]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2088:16
+     |
+2088 |     function bool TryToDuck(vector duckDir, bool bReversed)
+     |                   ---------
+     |
+
+warning[N006]: "sidedir" is declared as "sideDir" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2107:27
+     |
+2107 |         if ( (Pawn.Velocity Dot sidedir) > 0 )
+     |                                 -------
+     |
+     = help: Replace with `sideDir` (fixable with --fix)
+
+warning[N006]: "sidedir" is declared as "sideDir" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2108:4
+     |
+2108 |             sidedir *= -1;
+     |             -------
+     |
+     = help: Replace with `sideDir` (fixable with --fix)
+
+warning[N006]: "Extent" is declared as "extent" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2118:3
+     |
+2118 |         Extent = Pawn.GetCollisionExtent();
+     |         ------
+     |
+     = help: Replace with `extent` (fixable with --fix)
+
+warning[N006]: "Extent" is declared as "extent" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2119:107
+     |
+2119 |         HitActor = Trace(HitLocation, HitNormal, Pawn.Location + MINSTRAFEDIST * sideDir, Pawn.Location, false, Extent);
+     |                                                                                                                 ------
+     |
+     = help: Replace with `extent` (fixable with --fix)
+
+warning[N006]: "Extent" is declared as "extent" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2123:108
+     |
+2123 |             HitActor = Trace(HitLocation, HitNormal, Pawn.Location + MINSTRAFEDIST * sideDir, Pawn.Location, false, Extent);
+     |                                                                                                                     ------
+     |
+     = help: Replace with `extent` (fixable with --fix)
+
+warning[N006]: "Extent" is declared as "extent" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2130:164
+     |
+2130 | ...ect(0,0,1), Pawn.Location + MINSTRAFEDIST * sideDir, false, Extent);
+     |                                                                ------
+     |
+     = help: Replace with `extent` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2145:56
+     |
+2145 |         Super.NotifyTakeHit(InstigatedBy,HitLocation, Damage,DamageType,Momentum);
+     |                                                              ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2147:19
+     |
+2147 |         bWasOnGround = (Pawn.Physics == PHYS_Walking);
+     |                         ----------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "damage" is declared as "Damage" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2150:25
+     |
+2150 |         if ( StrafeFromDamage(damage, damageType, true) )
+     |                               ------
+     |
+     = help: Replace with `Damage` (fixable with --fix)
+
+warning[N006]: "aggressiveness" is declared as "Aggressiveness" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2286:8
+     |
+2286 |         if ( aggressiveness > relativestrength(enemy) )
+     |              --------------
+     |
+     = help: Replace with `Aggressiveness` (fixable with --fix)
+
+warning[N006]: "relativestrength" is declared as "RelativeStrength" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2286:25
+     |
+2286 |         if ( aggressiveness > relativestrength(enemy) )
+     |                               ----------------
+     |
+     = help: Replace with `RelativeStrength` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2327:8
+     |
+2327 |         Y = (enemydir Cross vect(0,0,1));
+     |              --------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "collSpec" is declared as "collspec" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2365:3
+     |
+2365 |         collSpec = Pawn.GetCollisionExtent();
+     |         --------
+     |
+     = help: Replace with `collspec` (fixable with --fix)
+
+warning[N006]: "collSpec" is declared as "collspec" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2366:3
+     |
+2366 |         collSpec.Z = FMax(6, Pawn.CollisionHeight - Pawn.CollisionRadius);
+     |         --------
+     |
+     = help: Replace with `collspec` (fixable with --fix)
+
+warning[N006]: "collSpec" is declared as "collspec" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2368:75
+     |
+2368 |         HitActor = Trace(HitLocation, HitNormal, MinDest, Pawn.Location, false, collSpec);
+     |                                                                                 --------
+     |
+     = help: Replace with `collspec` (fixable with --fix)
+
+warning[N006]: "collSpec" is declared as "collspec" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2374:4
+     |
+2374 |             collSpec.X = FMin(14, 0.5 * Pawn.CollisionRadius);
+     |             --------
+     |
+     = help: Replace with `collspec` (fixable with --fix)
+
+warning[N006]: "collSpec" is declared as "collspec" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2375:4
+     |
+2375 |             collSpec.Y = collSpec.X;
+     |             --------
+     |
+     = help: Replace with `collspec` (fixable with --fix)
+
+warning[N006]: "collSpec" is declared as "collspec" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2375:17
+     |
+2375 |             collSpec.Y = collSpec.X;
+     |                          --------
+     |
+     = help: Replace with `collspec` (fixable with --fix)
+
+warning[N006]: "minDest" is declared as "MinDest" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2376:45
+     |
+2376 | ...   HitActor = Trace(HitLocation, HitNormal, minDest - (Pawn.CollisionRadius + MAXSTEPHEIGHT) * vect(0,0,1), minDest, false, col...
+     |                                                -------
+     |
+     = help: Replace with `MinDest` (fixable with --fix)
+
+warning[N006]: "minDest" is declared as "MinDest" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2376:109
+     |
+2376 | ...   HitActor = Trace(HitLocation, HitNormal, minDest - (Pawn.CollisionRadius + MAXSTEPHEIGHT) * vect(0,0,1), minDest, false, col...
+     |                                                                                                                -------
+     |
+     = help: Replace with `MinDest` (fixable with --fix)
+
+warning[N006]: "collSpec" is declared as "collspec" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2376:125
+     |
+2376 | ...sionRadius + MAXSTEPHEIGHT) * vect(0,0,1), minDest, false, collSpec);
+     |                                                               --------
+     |
+     = help: Replace with `collspec` (fixable with --fix)
+
+warning[N006]: "minDest" is declared as "MinDest" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2397:19
+     |
+2397 |                 Destination = minDest;
+     |                               -------
+     |
+     = help: Replace with `MinDest` (fixable with --fix)
+
+warning[R017]: IsHunting only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2490:2
+     |
+2490 |     return false;
+     |     -------------
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2508:21
+     |
+2508 |           Pawn.bCanJump = ( ((MoveTarget != None) 
+     |  ___________________________-
+2509 | |                     && ((MoveTarget.Physics != PHYS_Falling) || !MoveTarget.IsA('Pickup')))
+2510 | |                     || PointReachable(Destination) );
+     | |__________________________________________________-
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2522:56
+     |
+2522 |         Super.NotifyTakeHit(InstigatedBy,HitLocation, Damage,DamageType,Momentum);
+     |                                                              ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2758:56
+     |
+2758 |         Super.NotifyTakeHit(InstigatedBy,HitLocation, Damage,DamageType,Momentum);
+     |                                                              ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2781:54
+     |
+2781 |         HitActor = Trace(HitLocation, HitNormal, FireSpot, ProjStart, false);
+     |                                                            ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2785:30
+     |
+2785 |             if ( !FastTrace(FireSpot, ProjStart) )
+     |                                       ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[N006]: "ProjStart" is declared as "projStart" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2792:34
+     |
+2792 |         SetRotation(Rotator(FireSpot - ProjStart));
+     |                                        ---------
+     |
+     = help: Replace with `projStart` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2811:12
+     |
+2811 |                 Val = (EnemyDir Dot Dir/Dist);
+     |                        ---------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: Timer has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:2975:19
+     |
+2975 |     function Timer() {}
+     |                      --
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "newHeadVolume" is declared as "NewHeadVolume" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:3022:33
+     |
+3022 |         Global.NotifyHeadVolumeChange(newHeadVolume);
+     |                                       -------------
+     |
+     = help: Replace with `NewHeadVolume` (fixable with --fix)
+
+warning[N006]: "newHeadVolume" is declared as "NewHeadVolume" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:3023:9
+     |
+3023 |         if ( !newHeadVolume.bWaterVolume )
+     |               -------------
+     |
+     = help: Replace with `NewHeadVolume` (fixable with --fix)
+
+warning[R018]: EnemyNotVisible has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:3041:29
+     |
+3041 |     function EnemyNotVisible() {}
+     |                                --
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: Restart has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/MultiBase/Classes/Bot.uc:3144:21
+     |
+3144 |     function Restart() {}
+     |                        --
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: SameTeamTouch has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:99:1
+    |
+ 99 | / {
+100 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "C" is declared as "c" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:162:13
+    |
+162 |         if (C.PlayerReplicationInfo.HasFlag == None)
+    |             -
+    |
+    = help: Replace with `c` (fixable with --fix)
+
+warning[N006]: "C" is declared as "c" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:166:24
+    |
+166 |         flag = CTFFlag(C.PlayerReplicationInfo.HasFlag);
+    |                        -
+    |
+    = help: Replace with `c` (fixable with --fix)
+
+warning[N006]: "C" is declared as "c" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:167:39
+    |
+167 |         CTFGame(Level.Game).ScoreFlag(C, flag);
+    |                                       -
+    |
+    = help: Replace with `c` (fixable with --fix)
+
+warning[N006]: "C" is declared as "c" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:169:40
+    |
+169 |         TriggerEvent(HomeBase.Event,HomeBase,C.Pawn);
+    |                                              -
+    |
+    = help: Replace with `c` (fixable with --fix)
+
+warning[N006]: "C" is declared as "c" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:170:17
+    |
+170 |         if (Bot(C) != None)
+    |                 -
+    |
+    = help: Replace with `c` (fixable with --fix)
+
+warning[N006]: "C" is declared as "c" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:171:17
+    |
+171 |             Bot(C).Squad.SetAlternatePath();
+    |                 -
+    |
+    = help: Replace with `c` (fixable with --fix)
+
+warning[N006]: "C" is declared as "c" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:176:53
+    |
+176 |         BroadcastLocalizedMessage( MessageClass, 6, C.PlayerReplicationInfo, None, Team );
+    |                                                     -
+    |
+    = help: Replace with `c` (fixable with --fix)
+
+warning[N006]: "C" is declared as "c" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:177:73
+    |
+177 |         MpGameInfo(Level.Game).GameEvent("flag_taken",""$Team.TeamIndex,C.PlayerReplicationInfo);
+    |                                                                         -
+    |
+    = help: Replace with `c` (fixable with --fix)
+
+warning[N006]: "C" is declared as "c" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:249:34
+    |
+249 |             CTFGame(Level.Game).ScoreFlag(C, self);
+    |                                           -
+    |
+    = help: Replace with `c` (fixable with --fix)
+
+warning[N006]: "C" is declared as "c" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:256:74
+    |
+256 |         MpGameInfo(Level.Game).GameEvent("flag_pickup",""$Team.TeamIndex,C.PlayerReplicationInfo);
+    |                                                                          -
+    |
+    = help: Replace with `c` (fixable with --fix)
+
+warning[N006]: "C" is declared as "c" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:257:53
+    |
+257 |         BroadcastLocalizedMessage( MessageClass, 4, C.PlayerReplicationInfo, None, Team );
+    |                                                     -
+    |
+    = help: Replace with `c` (fixable with --fix)
+
+warning[N006]: "timer" is declared as "Timer" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFFlag.uc:284:13
+    |
+284 |             timer();
+    |             -----
+    |
+    = help: Replace with `Timer` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:76:18
+   |
+76 |     bLastMan = ( Reason ~= "LastMan" );
+   |                  -------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:147:13
+    |
+147 |         FlagLoc = TheFlag.Position().Location;
+    |                   -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:148:26
+    |
+148 |         Dist = vsize(FlagLoc - TheFlag.HomeBase.Location);
+    |                                -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:150:7
+    |
+150 |         if (TheFlag.TeamNum==0)
+    |             -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:156:88
+    |
+156 |         BroadcastLocalizedMessage( class'CTFMessage', 1, Scorer.PlayerReplicationInfo, None, TheFlag.Team );
+    |                                                                                              -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:184:6
+    |
+184 |     if (TheFlag.FirstTouch!=None)   // Original Player to Touch it gets 5
+    |         -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:186:14
+    |
+186 |         ScoreEvent(TheFlag.FirstTouch.PlayerReplicationInfo,5,"flag_cap_1st_touch");
+    |                    -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:187:3
+    |
+187 |         TheFlag.FirstTouch.PlayerReplicationInfo.Score += 5;
+    |         -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:196:13
+    |
+196 |     for (i=0;i<TheFlag.Assists.length;i++)
+    |                -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:198:7
+    |
+198 |         if (TheFlag.Assists[i]!=None)
+    |             -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:204:13
+    |
+204 |     for (i=0;i<TheFlag.Assists.length;i++)
+    |                -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:206:7
+    |
+206 |         if (TheFlag.Assists[i]!=None)
+    |             -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:208:15
+    |
+208 |             ScoreEvent(TheFlag.Assists[i].PlayerReplicationInfo,ppp,"flag_cap_assist");
+    |                        -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:209:4
+    |
+209 |             TheFlag.Assists[i].PlayerReplicationInfo.Score += int(ppp);
+    |             -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "theflag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:217:31
+    |
+217 |     GameEvent("flag_captured",""$theflag.Team.TeamIndex,Scorer.PlayerReplicationInfo);
+    |                                  -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[N006]: "TheFlag" is declared as "theFlag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:219:87
+    |
+219 |     BroadcastLocalizedMessage( class'CTFMessage', 0, Scorer.PlayerReplicationInfo, None, TheFlag.Team );
+    |                                                                                          -------
+    |
+    = help: Replace with `theFlag` (fixable with --fix)
+
+warning[R009]: Local variable "bgirl1" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:243:13
+    |
+243 |     local bool bgirl1, bgirl2;
+    |                ------
+    |
+
+warning[R009]: Local variable "bgirl2" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:243:21
+    |
+243 |     local bool bgirl1, bgirl2;
+    |                        ------
+    |
+
+warning[R018]: ScoreFlag has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFGame.uc:347:2
+    |
+347 | /     {
+348 | |     }
+    | |_____-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+ --> ref/v1407-kizoky/MultiBase/Classes/CTFGameReplicationInfo.uc:5:1
+  |
+5 | / defaultproperties
+6 | | {
+7 | | }
+  | |_-
+  |
+  = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/MultiBase/Classes/CTFMessage2.uc:1:7
+  |
+1 | class CTFMessage2 extends CriticalEventPlus;
+  |       -----------
+  |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFSquadAI.uc:119:14
+    |
+119 |                 return ( FindPathToObjective(B,FriendlyFlag.Holder) );
+    |                          ------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/CTFSquadAI.uc:169:9
+    |
+169 |                 && (SquadLeader.InLatentExecution(SquadLeader.LATENT_MOVETOWARD)) )
+    |                     ------------------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[S016]: GetAnimCheer returns a value, but not every path through it ends in `return` [missing-return]
+  --> ref/v1407-kizoky/MultiBase/Classes/Cheerleaders.uc:53:25
+   |
+53 | simulated function name GetAnimCheer()
+   |                         ------------
+   |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/MultiBase/Classes/CheerleadersBlue2.uc:6:7
+  |
+6 | class CheerleadersBlue2 extends Cheerleaders;
+  |       -----------------
+  |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/MultiBase/Classes/CheerleadersHot.uc:8:1
+   |
+ 8 | / defaultproperties
+ 9 | | {
+10 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/MultiBase/Classes/CheerleadersHotBlue2.uc:6:7
+  |
+6 | class CheerleadersHotBlue2 extends CheerleadersHot;
+  |       --------------------
+  |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/MultiBase/Classes/CheerleadersHotRed2.uc:6:7
+  |
+6 | class CheerleadersHotRed2 extends CheerleadersHot;
+  |       -------------------
+  |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/MultiBase/Classes/CheerleadersRed2.uc:6:7
+  |
+6 | class CheerleadersRed2 extends Cheerleaders;
+  |       ----------------
+  |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/MultiBase/Classes/DMMutator.uc:13:12
+   |
+13 |         return ( NextMutator.AlwaysKeep(Other) );
+   |                  -----------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R017]: ShouldDeferTo only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/MultiBase/Classes/DMSquad.uc:43:2
+   |
+43 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: CheckSquadObjectives only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/MultiBase/Classes/DMSquad.uc:48:2
+   |
+48 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: WaitAtThisPosition only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/MultiBase/Classes/DMSquad.uc:53:2
+   |
+53 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: FriendlyToward only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/MultiBase/Classes/DMSquad.uc:91:2
+   |
+91 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: PriorityObjective only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/MultiBase/Classes/DMSquad.uc:96:2
+   |
+96 |     return 0;
+   |     ---------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: BotVoiceMessage has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/MultiBase/Classes/DMSquad.uc:100:1
+    |
+100 | / {
+101 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: CallForHelp has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/MultiBase/Classes/DMSquad.uc:122:1
+    |
+122 | / {
+123 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: HandleHelpMessageFrom only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/MultiBase/Classes/DMSquad.uc:127:2
+    |
+127 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:113:25
+    |
+113 |     bWaitForNetPlayers = ( Level.NetMode != NM_StandAlone );
+    |                            ------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "Countdown" is declared as "CountDown" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:116:22
+    |
+116 |     CountDown = Default.Countdown;
+    |                         ---------
+    |
+    = help: Replace with `CountDown` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:234:18
+    |
+234 |         bTournament = (GetIntOption( Options, "Tournament", 1 ) > 0);
+    |                        --------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:236:18
+    |
+236 |         bTournament = (GetIntOption( Options, "Tournament", 0 ) > 0);
+    |                        --------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:240:25
+    |
+240 |     bWaitForNetPlayers = ( Level.NetMode != NM_StandAlone );
+    |                            ------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:295:18
+    |
+295 |     bLastMan = ( Reason ~= "LastMan" );
+    |                  -------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R010]: Local variable "Temp" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:521:14
+    |
+521 |     local Actor Temp;
+    |                 ----
+    |
+
+warning[N006]: "s" is declared as "S" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:832:26
+    |
+832 |         GameEvent("NameChange",s,Other.PlayerReplicationInfo);
+    |                                -
+    |
+    = help: Replace with `S` (fixable with --fix)
+
+warning[N006]: "Resultset" is declared as "ResultSet" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:876:3
+    |
+876 |         Resultset = ResultSet$"\\minplayers\\"$MinPlayers;
+    |         ---------
+    |
+    = help: Replace with `ResultSet` (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1164:14
+     |
+1164 |     function beginstate()
+     |              ----------
+     |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1214:11
+     |
+1214 |     function beginstate()
+     |              ----------
+     |
+
+warning[R018]: RestartPlayer has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1230:47
+     |
+1230 |     function RestartPlayer( Controller aPlayer ) {}
+     |                                                  --
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ScoreKill has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1231:58
+     |
+1231 |     function ScoreKill(Controller Killer, Controller Other) {}
+     |                                                             --
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: ReduceDamage only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1234:3
+     |
+1234 |         return 0;
+     |         ---------
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: ChangeTeam only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1239:3
+     |
+1239 |         return false;
+     |         -------------
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: NeedPlayers only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1262:3
+     |
+1262 |         return false;
+     |         -------------
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "C" is never used [unused-local]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1267:20
+     |
+1267 |         local Controller C;
+     |                          -
+     |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1268:26
+     |
+1268 |         local PlayerController P;
+     |                                -
+     |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1315:15
+     |
+1315 |                 Score -= (10000.0 - NextDist);
+     |                           ------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "killer" is declared as "Killer" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1420:8
+     |
+1420 |     if ( (killer == None) || (Other == None) )
+     |           ------
+     |
+     = help: Replace with `Killer` (fixable with --fix)
+
+warning[N006]: "killer" is declared as "Killer" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1423:24
+     |
+1423 |     if ( bAdjustSkill && (killer.IsA('PlayerController') || Other.IsA('PlayerController')) )
+     |                           ------
+     |
+     = help: Replace with `Killer` (fixable with --fix)
+
+warning[N006]: "killer" is declared as "Killer" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1425:14
+     |
+1425 |         if ( killer.IsA('AIController') )
+     |              ------
+     |
+     = help: Replace with `Killer` (fixable with --fix)
+
+warning[N006]: "killer" is declared as "Killer" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1426:38
+     |
+1426 |             AdjustSkill(AIController(killer), PlayerController(Other),true);
+     |                                      ------
+     |
+     = help: Replace with `Killer` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1469:48
+     |
+1469 |     Damage = Super.ReduceDamage( Damage, injured, InstigatedBy, HitLocation, Momentum, DamageType );
+     |                                                   ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "instigatedby" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1476:46
+     |
+1476 |         if ( injured.IsPlayerPawn() && (injured == instigatedby) && (Level.NetMode == NM_Standalone) )
+     |                                                    ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bTournament) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1542:2
+     |
+1542 |     bTournament=false
+     |     -----------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (InitialBots) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1545:2
+     |
+1545 |     InitialBots=0
+     |     -------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bPlayersMustBeReady) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/MultiBase/Classes/DeathMatch.uc:1548:2
+     |
+1548 |     bPlayersMustBeReady=false
+     |     -------------------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/MultiBase/Classes/GBMessage.uc:34:37
+   |
+34 |     return Default.GrabbedABagString1@(usescore)@Default.GrabbedABagString2;
+   |                                        --------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/MultiBase/Classes/GBMessage2.uc:1:7
+  |
+1 | class GBMessage2 extends CriticalEventPlus;
+  |       ----------
+  |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/MultiBase/Classes/GBMessage3.uc:1:7
+  |
+1 | class GBMessage3 extends GBMessage;
+  |       ----------
+  |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/MultiBase/Classes/GBMessage3.uc:20:40
+   |
+20 |     return Default.GrabbedABagString1@(usescore)@Default.GrabbedABagString2;
+   |                                        --------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "c" is declared as "C" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/GameObject.uc:44:14
+   |
+44 |     LogTaken(c);
+   |              -
+   |
+   = help: Replace with `C` (fixable with --fix)
+
+warning[R017]: IsHome only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/MultiBase/Classes/GameObject.uc:161:5
+    |
+161 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "C" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/GameObject.uc:204:19
+    |
+204 |     local Controller C;
+    |                      -
+    |
+
+warning[R018]: BaseChange has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/MultiBase/Classes/GameObject.uc:223:1
+    |
+223 | / {
+224 | |     //log(self$" BaseChange, Base="$Base, 'GameObject');
+225 | | }
+    | |_-
+    |
+
+warning[R017]: GetDifficulty only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/MultiBase/Classes/GameObjective.uc:31:2
+   |
+31 |     return 0;
+   |     ---------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (ObjectiveStringPrefix) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/MultiBase/Classes/GameObjective.uc:204:2
+    |
+204 |     ObjectiveStringPrefix=""
+    |     ------------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (ObjectiveName) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/MultiBase/Classes/GameObjective.uc:213:2
+    |
+213 |     ObjectiveName=""
+    |     ----------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (LocationPostfix) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/MultiBase/Classes/GameObjective.uc:215:2
+    |
+215 |     LocationPostfix=""
+    |     ------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[N006]: "killer" is declared as "Killer" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/GrabBagGame.uc:18:10
+   |
+18 |     if( (killer == Other) || (killer == None) )
+   |          ------
+   |
+   = help: Replace with `Killer` (fixable with --fix)
+
+warning[N006]: "killer" is declared as "Killer" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/GrabBagGame.uc:18:31
+   |
+18 |     if( (killer == Other) || (killer == None) )
+   |                               ------
+   |
+   = help: Replace with `Killer` (fixable with --fix)
+
+warning[N006]: "killer" is declared as "Killer" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/GrabBagGame.uc:26:15
+   |
+26 |     else if ( killer.PlayerReplicationInfo != None )
+   |               ------
+   |
+   = help: Replace with `Killer` (fixable with --fix)
+
+warning[R018]: MaintainBagCount has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/MultiBase/Classes/GrabBagGame.uc:88:1
+   |
+88 | / {
+89 | |     // STUB
+90 | | }
+   | |_-
+   |
+
+warning[R004]: Redundant specification of default value (false) of variable (bSpawnInTeamArea) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/MultiBase/Classes/LevelGameRules.uc:36:2
+   |
+36 |     bSpawnInTeamArea=false
+   |     ----------------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[N006]: "Pris" is declared as "PRIs" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/MPGameStats.uc:96:15
+   |
+96 |             for (j=0;j<Pris.Length-1;j++)
+   |                        ----
+   |
+   = help: Replace with `PRIs` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/MultiBase/Classes/MPGameStats.uc:278:1
+    |
+278 | / defaultproperties
+279 | | {
+280 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R018]: Run has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/MultiBase/Classes/MatchIntro.uc:154:1
+    |
+154 | / {
+155 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpGameInfo.uc:14:35
+   |
+14 |   var string                      MapNameGameCode;        // A character which preceeds the "-" in a map name to
+   |  _________________________________________________________-
+15 | |                                                         // indicate that map is compatible with one or more games
+16 | |                                                         // Ex: ABC-MyMap is compatible with "A", "B" and "C" games
+   | |__________________________________________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "TPRI" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpGameInfo.uc:35:32
+   |
+35 |     local MpPlayerReplicationInfo TPRI;
+   |                                   ----
+   |
+
+warning[N006]: "KillType" is declared as "Killtype" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpGameInfo.uc:51:23
+   |
+51 |         GameStats.KillEvent(KillType, Killer, Victim, Damage);
+   |                             --------
+   |
+   = help: Replace with `Killtype` (fixable with --fix)
+
+warning[R009]: Local variable "TPRI" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpGameInfo.uc:56:32
+   |
+56 |     local MpPlayerReplicationInfo TPRI;
+   |                                   ----
+   |
+
+warning[N006]: "killer" is declared as "Killer" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpGameInfo.uc:95:10
+   |
+95 |         if(!(((killer == Other) || (killer == None)) && (Other != None)))
+   |                ------
+   |
+   = help: Replace with `Killer` (fixable with --fix)
+
+warning[N006]: "killer" is declared as "Killer" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpGameInfo.uc:95:31
+   |
+95 |         if(!(((killer == Other) || (killer == None)) && (Other != None)))
+   |                                     ------
+   |
+   = help: Replace with `Killer` (fixable with --fix)
+
+warning[R017]: ShouldRespawn only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpGameInfo.uc:127:2
+    |
+127 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "A" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpGameInfo.uc:146:14
+    |
+146 |     local Actor A;
+    |                 -
+    |
+
+warning[N006]: "Item" is declared as "item" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpGameInfo.uc:206:45
+    |
+206 |         return !Other.Inventory.HandlePickupQuery(Item);
+    |                                                   ----
+    |
+    = help: Replace with `item` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bTeamScoreRounds) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpGameInfo.uc:234:2
+    |
+234 |     bTeamScoreRounds=false
+    |     ----------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpHUDBase.uc:79:1
+   |
+79 | / defaultproperties
+80 | | {
+81 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N006]: "Count" is declared as "count" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpPawn.uc:52:4
+   |
+52 |             Count++;
+   |             -----
+   |
+   = help: Replace with `count` (fixable with --fix)
+
+warning[N006]: "Count" is declared as "count" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpPawn.uc:53:9
+   |
+53 |             if ( Count > 5000 )
+   |                  -----
+   |
+   = help: Replace with `count` (fixable with --fix)
+
+warning[R009]: Local variable "count" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpPawn.uc:67:12
+   |
+67 |     local int count;
+   |               -----
+   |
+
+warning[R018]: AddDefaultInventory has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPawn.uc:127:1
+    |
+127 | / {
+128 | |     // RWS CHANGE: Not doing anything here because we do something very 
+129 | |     // different in a higher-level class (PersonPawn) and I don't want
+130 | |     // this to conflict with it.  However, note that UnrealPawn does
+131 | |     // a whole lot of shit, some of it to do with replication, that
+132 | |     // we may need to do as well.
+133 | | }
+    | |_-
+    |
+
+warning[N006]: "GameObj" is declared as "gameObj" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPawn.uc:139:3
+    |
+139 |         GameObj.SetPhysics(PHYS_Rotating);
+    |         -------
+    |
+    = help: Replace with `gameObj` (fixable with --fix)
+
+warning[N006]: "GameObj" is declared as "gameObj" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPawn.uc:140:3
+    |
+140 |         GameObj.SetLocation(Location);
+    |         -------
+    |
+    = help: Replace with `gameObj` (fixable with --fix)
+
+warning[N006]: "GameObj" is declared as "gameObj" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPawn.uc:141:3
+    |
+141 |         GameObj.SetBase(self);
+    |         -------
+    |
+    = help: Replace with `gameObj` (fixable with --fix)
+
+warning[N006]: "GameObj" is declared as "gameObj" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPawn.uc:142:3
+    |
+142 |         GameObj.SetRelativeLocation(vect(0,0,0));
+    |         -------
+    |
+    = help: Replace with `gameObj` (fixable with --fix)
+
+warning[R009]: Local variable "OldDamage" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPawn.uc:233:12
+    |
+233 |     local int OldDamage;
+    |               ---------
+    |
+
+warning[R009]: Local variable "useloc" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPawn.uc:325:16
+    |
+325 |         local vector useloc;
+    |                      ------
+    |
+
+warning[R009]: Local variable "N" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpPlayer.uc:87:24
+   |
+87 |     local NavigationPoint N;
+   |                           -
+   |
+
+warning[R009]: Local variable "rnd" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPlayer.uc:161:14
+    |
+161 |     local float rnd;
+    |                 ---
+    |
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPlayer.uc:163:54
+    |
+163 |     Super.NotifyTakeHit(InstigatedBy,HitLocation,Damage,DamageType,Momentum);
+    |                                                         ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "hitLocation" is declared as "HitLocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPlayer.uc:176:21
+    |
+176 |         ClientPlayTakeHit(hitLocation - Pawn.Location, iDam, damageType); 
+    |                           -----------
+    |
+    = help: Replace with `HitLocation` (fixable with --fix)
+
+warning[R009]: Local variable "Atten" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPlayer.uc:357:14
+    |
+357 |     local float Atten;
+    |                 -----
+    |
+
+warning[R018]: NotifyGotHealth has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPlayer.uc:388:1
+    |
+388 | / {
+389 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "checkcoords" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPlayer.uc:425:16
+    |
+425 |         local coords checkcoords;
+    |                      -----------
+    |
+
+warning[N006]: "P" is declared as "p" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpPlayer.uc:465:40
+    |
+465 |         ForEach DynamicActors(class'MpPawn', P)
+    |                                              -
+    |
+    = help: Replace with `p` (fixable with --fix)
+
+warning[N006]: "Priority" is declared as "priority" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpScriptedSequence.uc:88:36
+   |
+88 |     if ( (S == None) || (S.Priority < Priority) )
+   |                                       --------
+   |
+   = help: Replace with `priority` (fixable with --fix)
+
+warning[N006]: "Priority" is declared as "priority" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpScriptedSequence.uc:90:20
+   |
+90 |     if ( S.Priority > Priority )
+   |                       --------
+   |
+   = help: Replace with `priority` (fixable with --fix)
+
+warning[R017]: AllBotsSpawned only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/MultiBase/Classes/MpTeamInfo.uc:61:2
+   |
+61 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: AlreadyExistsEntry only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpTeamInfo.uc:105:2
+    |
+105 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "bGrudge" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/MpTeamInfo.uc:233:13
+    |
+233 |     local bool bGrudge;
+    |                -------
+    |
+
+warning[N006]: "InternalStartup" is declared as "InternalStartUp" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/PartyHardMusic.uc:50:14
+   |
+50 |         GotoState('InternalStartup');
+   |                    ---------------
+   |
+   = help: Replace with `InternalStartUp` (fixable with --fix)
+
+warning[S005]: `if` condition is a constant [constant-condition]
+   --> ref/v1407-kizoky/MultiBase/Classes/PartyHardMusic.uc:164:6
+    |
+164 |     if (true)
+    |         ----
+    |
+
+warning[S016]: SetFormation returns a value, but not every path through it ends in `return` [missing-return]
+  --> ref/v1407-kizoky/MultiBase/Classes/RestingFormation.uc:15:15
+   |
+15 | function bool SetFormation(Bot B, Int Pos, bool bFullCheck)
+   |               ------------
+   |
+
+warning[R004]: Redundant specification of default value (0) of variable (Accuracy) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/MultiBase/Classes/RosterEntry.uc:54:2
+   |
+54 |     Accuracy=+0.0
+   |     -------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[R017]: MustKeepEnemy only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/MultiBase/Classes/SquadAI.uc:151:2
+    |
+151 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: PriorityObjective only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/MultiBase/Classes/SquadAI.uc:221:2
+    |
+221 |     return 0;
+    |     ---------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/SquadAI.uc:432:11
+    |
+432 |     return ( B.NeedAmmo() );
+    |              ------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/SquadAI.uc:464:11
+    |
+464 |     return ( P.Controller.LineOfSightTo(Center) );
+    |              ----------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/SquadAI.uc:494:11
+    |
+494 |     return ( P.Controller.LineOfSightTo(SquadLeader.Pawn) );
+    |              --------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R017]: BeDevious only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/MultiBase/Classes/SquadAI.uc:1129:2
+     |
+1129 |     return false;
+     |     -------------
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R010]: Local variable "DirZ" is assigned to, but its value is never used [local-set-but-never-used]
+    --> ref/v1407-kizoky/MultiBase/Classes/SquadAI.uc:1173:14
+     |
+1173 |     local float DirZ;
+     |                 ----
+     |
+
+warning[R017]: CautiousAdvance only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/MultiBase/Classes/SquadAI.uc:1208:2
+     |
+1208 |     return false;
+     |     -------------
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (SupportStringTrailer) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/MultiBase/Classes/SquadAI.uc:1222:3
+     |
+1222 |      SupportStringTrailer=""
+     |      -----------------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[S010]: FreelanceString is assigned more than once; only the last value is used [duplicate-default-property]
+    --> ref/v1407-kizoky/MultiBase/Classes/SquadAI.uc:1227:3
+     |
+1227 |      FreelanceString="freelancing"
+     |      -----------------------------
+     |
+
+warning[N006]: "switch" is declared as "Switch" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/StartupMessage.uc:36:12
+   |
+36 |     else if ( switch == 1 )
+   |               ------
+   |
+   = help: Replace with `Switch` (fixable with --fix)
+
+warning[S016]: FindHumanSquad returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamAI.uc:182:18
+    |
+182 | function SquadAI FindHumanSquad()
+    |                  --------------
+    |
+
+warning[S016]: AddHumanSquad returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamAI.uc:191:18
+    |
+191 | function SquadAI AddHumanSquad()
+    |                  -------------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:297:18
+    |
+297 |     bLastMan = ( Reason ~= "LastMan" );
+    |                  -------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "Player" is declared as "player" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:358:8
+    |
+358 |         if ( Player != None )
+    |              ------
+    |
+    = help: Replace with `player` (fixable with --fix)
+
+warning[N006]: "Player" is declared as "player" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:360:19
+    |
+360 |             PlayWinMessage(Player, (Player.PlayerReplicationInfo.Team == GameReplicationInfo.Winner));
+    |                            ------
+    |
+    = help: Replace with `player` (fixable with --fix)
+
+warning[N006]: "Player" is declared as "player" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:360:28
+    |
+360 |             PlayWinMessage(Player, (Player.PlayerReplicationInfo.Team == GameReplicationInfo.Winner));
+    |                                     ------
+    |
+    = help: Replace with `player` (fixable with --fix)
+
+warning[N006]: "Player" is declared as "player" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:364:5
+    |
+364 |                 Player.ClientSetViewTarget(EndGameFocus);
+    |                 ------
+    |
+    = help: Replace with `player` (fixable with --fix)
+
+warning[N006]: "Player" is declared as "player" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:365:17
+    |
+365 |                 Player.SetViewTarget(EndGameFocus);
+    |                 ------
+    |
+    = help: Replace with `player` (fixable with --fix)
+
+warning[R009]: Local variable "Target" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:601:13
+    |
+601 |     local Pawn Target;
+    |                ------
+    |
+
+warning[N006]: "Injured" is declared as "injured" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:678:16
+    |
+678 |     InjuredTeam = Injured.GetTeam();
+    |                   -------
+    |
+    = help: Replace with `injured` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:689:20
+    |
+689 |         InstigatorTeam = InstigatedBy.GetTeam();
+    |                          ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Injured" is declared as "injured" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:699:10
+    |
+699 |                     Bot(Injured.Controller).YellAt(instigatedBy);
+    |                         -------
+    |
+    = help: Replace with `injured` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:720:17
+    |
+720 |         return( false );
+    |                 -----
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "team" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:744:12
+    |
+744 |     local int team, otherteam;
+    |               ----
+    |
+
+warning[R009]: Local variable "otherteam" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:744:18
+    |
+744 |     local int team, otherteam;
+    |                     ---------
+    |
+
+warning[R004]: Redundant specification of default value (0) of variable (TeamSelectionMode) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/MultiBase/Classes/TeamGame.uc:787:2
+    |
+787 |     TeamSelectionMode=0
+    |     -------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[N006]: "SleepTime" is declared as "Sleeptime" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/WillowWhisp.uc:44:2
+   |
+44 |     SleepTime = VSize(WayPoints[Position] - Location)/1000;
+   |     ---------
+   |
+   = help: Replace with `Sleeptime` (fixable with --fix)
+
+warning[N006]: "SleepTime" is declared as "Sleeptime" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiBase/Classes/WillowWhisp.uc:52:8
+   |
+52 |     Sleep(SleepTime);
+   |           ---------
+   |
+   = help: Replace with `Sleeptime` (fixable with --fix)
+
+warning[parse]: defaultproperties: `End Object` has no matching `Begin`
+  --> ref/v1407-kizoky/MultiBase/Classes/WillowWhisp.uc:95:5
+   |
+95 |     End Object
+   |     ----------
+   |
+
+D001   continued-trailing-comment                      2 problems in      2 files
+N002   function-name-case                              2 problems in      1 files
+N004   bool-name-prefix                                1 problems in      1 files
+N006   identifier-case-mismatch                      137 problems in     15 files
+N007   class-name-ends-in-digit                        7 problems in      7 files
+R002   redundant-parentheses                          35 problems in      9 files
+R004   redundant-default-value                        11 problems in      7 files
+R005   empty-defaultproperties                         4 problems in      4 files
+R009   unused-local                                   20 problems in      9 files
+R010   local-set-but-never-used                        2 problems in      2 files
+R017   redundant-default-return                       21 problems in      8 files
+R018   empty-function-body                            14 problems in     10 files
+S001   empty-body                                      1 problems in      1 files
+S005   constant-condition                              1 problems in      1 files
+S006   unreachable-code                                1 problems in      1 files
+S010   duplicate-default-property                      1 problems in      1 files
+S016   missing-return                                  7 problems in      4 files
+parse  recovered-problem                               1 problems in      1 files
+project: 53 classes
+  classes that extend a class that isn't in the project: 30
+    Actor                                         3
+    CriticalEventPlus                             4
+    Decoration                                    1
+    Emitter                                       1
+    GameEventPlus                                 1
+    GameReplicationInfo                           1
+    GameStats                                     1
+    Info                                          4
+    Mutator                                       1
+    NavigationPoint                               2
+    Object                                        1
+    P2GameInfoMulti                               1
+    P2HUD                                         1
+    P2MoCapPawn                                   1
+    P2Player                                      1
+    PlayerReplicationInfo                         1
+    ReplicationInfo                               1
+    ScriptedController                            1
+    ScriptedSequence                              1
+    TeamInfo                                      1
+    Volume                                        1
+219 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

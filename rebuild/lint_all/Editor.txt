@@ -1,0 +1,518 @@
+warning[R015]: The category "BrushBuilder" is the class's name, which `var()` uses already [redundant-var-category]
+  --> ref/v1407-kizoky/Editor/Classes/BrushBuilder.uc:20:4
+   |
+20 | var(BrushBuilder) string BitmapFilename;
+   |    --------------
+   |
+   = help: Replace with `var()` (fixable with --fix)
+
+warning[R015]: The category "BrushBuilder" is the class's name, which `var()` uses already [redundant-var-category]
+  --> ref/v1407-kizoky/Editor/Classes/BrushBuilder.uc:21:4
+   |
+21 | var(BrushBuilder) string ToolTip;
+   |    --------------
+   |
+   = help: Replace with `var()` (fixable with --fix)
+
+warning[N004]: Boolean variable name "MergeCoplanars" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/BrushBuilder.uc:34:18
+   |
+34 | var private bool MergeCoplanars;
+   |                  --------------
+   |
+
+warning[N004]: Boolean variable name "AlignToSide" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/ConeBuilder.uc:10:12
+   |
+10 | var() bool AlignToSide, Hollow;
+   |            -----------
+   |
+
+warning[N004]: Boolean variable name "Hollow" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/ConeBuilder.uc:10:25
+   |
+10 | var() bool AlignToSide, Hollow;
+   |                         ------
+   |
+
+warning[S015]: Argument "AlignToSide" hides the variable declared on line 10 [shadowed-variable]
+  --> ref/v1407-kizoky/Editor/Classes/ConeBuilder.uc:12:41
+   |
+12 | function BuildCone( int Direction, bool AlignToSide, int Sides, float Height, float Radius, name Item )
+   |                                         -----------
+   |
+
+warning[S015]: Argument "Sides" hides the variable declared on line 8 [shadowed-variable]
+  --> ref/v1407-kizoky/Editor/Classes/ConeBuilder.uc:12:58
+   |
+12 | function BuildCone( int Direction, bool AlignToSide, int Sides, float Height, float Radius, name Item )
+   |                                                          -----
+   |
+
+warning[S015]: Argument "Height" hides the variable declared on line 7 [shadowed-variable]
+  --> ref/v1407-kizoky/Editor/Classes/ConeBuilder.uc:12:71
+   |
+12 | function BuildCone( int Direction, bool AlignToSide, int Sides, float Height, float Radius, name Item )
+   |                                                                       ------
+   |
+
+warning[R009]: Local variable "j" is never used [unused-local]
+  --> ref/v1407-kizoky/Editor/Classes/ConeBuilder.uc:14:16
+   |
+14 |     local int n,i,j,q,Ofs;
+   |                   -
+   |
+
+warning[R009]: Local variable "q" is never used [unused-local]
+  --> ref/v1407-kizoky/Editor/Classes/ConeBuilder.uc:14:18
+   |
+14 |     local int n,i,j,q,Ofs;
+   |                     -
+   |
+
+warning[R004]: Redundant specification of default value (false) of variable (Hollow) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/Editor/Classes/ConeBuilder.uc:75:2
+   |
+75 |     Hollow=false
+   |     ------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[N004]: Boolean variable name "Hollow" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/CubeBuilder.uc:10:12
+   |
+10 | var() bool Hollow;
+   |            ------
+   |
+
+warning[N004]: Boolean variable name "Tessellated" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/CubeBuilder.uc:11:12
+   |
+11 | var() bool Tessellated;
+   |            -----------
+   |
+
+warning[R004]: Redundant specification of default value (false) of variable (Hollow) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/Editor/Classes/CubeBuilder.uc:73:2
+   |
+73 |     Hollow=false
+   |     ------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (Tessellated) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/Editor/Classes/CubeBuilder.uc:74:2
+   |
+74 |     Tessellated=false
+   |     -----------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[N004]: Boolean variable name "CounterClockwise" should begin with a "b" [bool-name-prefix]
+ --> ref/v1407-kizoky/Editor/Classes/CurvedStairBuilder.uc:9:12
+  |
+9 | var() bool CounterClockwise;
+  |            ----------------
+  |
+
+warning[R009]: Local variable "z" is never used [unused-local]
+  --> ref/v1407-kizoky/Editor/Classes/CurvedStairBuilder.uc:15:15
+   |
+15 |     local int x, z, InnerStart, OuterStart, BottomInnerStart, BottomOuterStart, Adjustment;
+   |                  -
+   |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+  --> ref/v1407-kizoky/Editor/Classes/CurvedStairBuilder.uc:94:12
+   |
+94 |     local int i,j,k;
+   |               -
+   |
+
+warning[R009]: Local variable "j" is never used [unused-local]
+  --> ref/v1407-kizoky/Editor/Classes/CurvedStairBuilder.uc:94:14
+   |
+94 |     local int i,j,k;
+   |                 -
+   |
+
+warning[R009]: Local variable "k" is never used [unused-local]
+  --> ref/v1407-kizoky/Editor/Classes/CurvedStairBuilder.uc:94:16
+   |
+94 |     local int i,j,k;
+   |                   -
+   |
+
+warning[R004]: Redundant specification of default value (0) of variable (AddToFirstStep) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/Editor/Classes/CurvedStairBuilder.uc:115:2
+    |
+115 |     AddToFirstStep=0
+    |     ----------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[N004]: Boolean variable name "AlignToSide" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/CylinderBuilder.uc:10:12
+   |
+10 | var() bool AlignToSide, Hollow;
+   |            -----------
+   |
+
+warning[N004]: Boolean variable name "Hollow" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/CylinderBuilder.uc:10:25
+   |
+10 | var() bool AlignToSide, Hollow;
+   |                         ------
+   |
+
+warning[S015]: Argument "AlignToSide" hides the variable declared on line 10 [shadowed-variable]
+  --> ref/v1407-kizoky/Editor/Classes/CylinderBuilder.uc:12:45
+   |
+12 | function BuildCylinder( int Direction, bool AlignToSide, int Sides, float Height, float Radius )
+   |                                             -----------
+   |
+
+warning[S015]: Argument "Sides" hides the variable declared on line 8 [shadowed-variable]
+  --> ref/v1407-kizoky/Editor/Classes/CylinderBuilder.uc:12:62
+   |
+12 | function BuildCylinder( int Direction, bool AlignToSide, int Sides, float Height, float Radius )
+   |                                                              -----
+   |
+
+warning[S015]: Argument "Height" hides the variable declared on line 7 [shadowed-variable]
+  --> ref/v1407-kizoky/Editor/Classes/CylinderBuilder.uc:12:75
+   |
+12 | function BuildCylinder( int Direction, bool AlignToSide, int Sides, float Height, float Radius )
+   |                                                                           ------
+   |
+
+warning[R009]: Local variable "q" is never used [unused-local]
+  --> ref/v1407-kizoky/Editor/Classes/CylinderBuilder.uc:14:18
+   |
+14 |     local int n,i,j,q,Ofs;
+   |                     -
+   |
+
+warning[R009]: Local variable "k" is never used [unused-local]
+  --> ref/v1407-kizoky/Editor/Classes/CylinderBuilder.uc:34:16
+   |
+34 |     local int i,j,k;
+   |                   -
+   |
+
+warning[R004]: Redundant specification of default value (false) of variable (Hollow) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/Editor/Classes/CylinderBuilder.uc:73:2
+   |
+73 |     Hollow=false
+   |     ------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[N004]: Boolean variable name "GridEnabled" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/EditorEngine.uc:55:23
+   |
+55 | var(Grid) config bool GridEnabled;
+   |                       -----------
+   |
+
+warning[N004]: Boolean variable name "SnapVertices" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/EditorEngine.uc:56:23
+   |
+56 | var(Grid) config bool SnapVertices;
+   |                       ------------
+   |
+
+warning[N004]: Boolean variable name "RotGridEnabled" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/EditorEngine.uc:61:31
+   |
+61 | var(RotationGrid) config bool RotGridEnabled;
+   |                               --------------
+   |
+
+warning[N004]: Boolean variable name "UseSizingBox" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/EditorEngine.uc:65:27
+   |
+65 | var(Advanced) config bool UseSizingBox;
+   |                           ------------
+   |
+
+warning[N004]: Boolean variable name "UseAxisIndicator" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/EditorEngine.uc:66:27
+   |
+66 | var(Advanced) config bool UseAxisIndicator;
+   |                           ----------------
+   |
+
+warning[N004]: Boolean variable name "GodMode" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/EditorEngine.uc:68:27
+   |
+68 | var(Advanced) config bool GodMode;
+   |                           -------
+   |
+
+warning[N004]: Boolean variable name "AutoSave" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/EditorEngine.uc:69:27
+   |
+69 | var(Advanced) config bool AutoSave;
+   |                           --------
+   |
+
+warning[N004]: Boolean variable name "AlwaysShowTerrain" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/EditorEngine.uc:73:27
+   |
+73 | var(Advanced) config bool AlwaysShowTerrain;
+   |                           -----------------
+   |
+
+warning[N004]: Boolean variable name "UseActorRotationGizmo" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/EditorEngine.uc:74:27
+   |
+74 | var(Advanced) config bool UseActorRotationGizmo;
+   |                           ---------------------
+   |
+
+warning[N004]: Boolean variable name "LoadEntirePackageWhenSaving" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/EditorEngine.uc:75:27
+   |
+75 | var(Advanced) config bool LoadEntirePackageWhenSaving;
+   |                           ---------------------------
+   |
+
+warning[N004]: Boolean variable name "PlaceToolbarActorsAtCamera" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/EditorEngine.uc:76:27
+   |
+76 | var(Advanced) config bool PlaceToolbarActorsAtCamera;
+   |                           --------------------------
+   |
+
+warning[N004]: Boolean variable name "ScaleSpritesIn3DViewport" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Editor/Classes/EditorEngine.uc:77:27
+   |
+77 | var(Advanced) config bool ScaleSpritesIn3DViewport;
+   |                           ------------------------
+   |
+
+warning[N006]: "Numsteps" is declared as "NumSteps" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Editor/Classes/LinearStairBuilder.uc:17:6
+   |
+17 |     if( Numsteps<=1 || Numsteps>45 )
+   |         --------
+   |
+   = help: Replace with `NumSteps` (fixable with --fix)
+
+warning[N006]: "Numsteps" is declared as "NumSteps" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Editor/Classes/LinearStairBuilder.uc:17:21
+   |
+17 |     if( Numsteps<=1 || Numsteps>45 )
+   |                        --------
+   |
+   = help: Replace with `NumSteps` (fixable with --fix)
+
+warning[N006]: "Numsteps" is declared as "NumSteps" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Editor/Classes/LinearStairBuilder.uc:48:19
+   |
+48 |     for( i = 0 ; i < Numsteps ; i++ )
+   |                      --------
+   |
+   = help: Replace with `NumSteps` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Editor/Classes/LinearStairBuilder.uc:50:15
+   |
+50 |         CurrentX = (i * StepLength);
+   |                     --------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Editor/Classes/LinearStairBuilder.uc:65:14
+   |
+65 |     LastIdx += (NumSteps*4);
+   |                 ----------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "Numsteps" is declared as "NumSteps" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Editor/Classes/LinearStairBuilder.uc:68:19
+   |
+68 |     for( i = 0 ; i < Numsteps ; i++ )
+   |                      --------
+   |
+   = help: Replace with `NumSteps` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Editor/Classes/LinearStairBuilder.uc:70:15
+   |
+70 |         CurrentX = (i * StepLength);
+   |                     --------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "Numsteps" is declared as "NumSteps" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Editor/Classes/LinearStairBuilder.uc:92:37
+   |
+92 |         Vertex3f( CurrentX + (StepLength*(Numsteps-i)), CurrentY,       CurrentZ - StepHeight - Adjustment );
+   |                                           --------
+   |
+   = help: Replace with `NumSteps` (fixable with --fix)
+
+warning[N006]: "Numsteps" is declared as "NumSteps" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Editor/Classes/LinearStairBuilder.uc:93:37
+   |
+93 |         Vertex3f( CurrentX + (StepLength*(Numsteps-i)), CurrentY,       CurrentZ );
+   |                                           --------
+   |
+   = help: Replace with `NumSteps` (fixable with --fix)
+
+warning[N006]: "Numsteps" is declared as "NumSteps" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Editor/Classes/LinearStairBuilder.uc:103:37
+    |
+103 |         Vertex3f( CurrentX + (StepLength*(Numsteps-i)), CurrentY + StepWidth,       CurrentZ - StepHeight - Adjustment );
+    |                                           --------
+    |
+    = help: Replace with `NumSteps` (fixable with --fix)
+
+warning[N006]: "Numsteps" is declared as "NumSteps" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Editor/Classes/LinearStairBuilder.uc:104:37
+    |
+104 |         Vertex3f( CurrentX + (StepLength*(Numsteps-i)), CurrentY + StepWidth,       CurrentZ );
+    |                                           --------
+    |
+    = help: Replace with `NumSteps` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (AddToFirstStep) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/Editor/Classes/LinearStairBuilder.uc:122:2
+    |
+122 |     AddToFirstStep=0
+    |     ----------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "RF_PUBLIC"). [const-name-case]
+ --> ref/v1407-kizoky/Editor/Classes/MaterialFactory.uc:7:1
+  |
+7 | const RF_Public = 0x0000004;
+  | ----------------------------
+  |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "RF_STANDALONE"). [const-name-case]
+ --> ref/v1407-kizoky/Editor/Classes/MaterialFactory.uc:8:1
+  |
+8 | const RF_Standalone = 0x00080000;
+  | ---------------------------------
+  |
+
+warning[R009]: Local variable "idx" is never used [unused-local]
+  --> ref/v1407-kizoky/Editor/Classes/SheetBuilder.uc:18:32
+   |
+18 |     local int x, y, XStep, YStep, idx, count;
+   |                                   ---
+   |
+
+warning[N004]: Boolean variable name "SlopedCeiling" should begin with a "b" [bool-name-prefix]
+ --> ref/v1407-kizoky/Editor/Classes/SpiralStairBuilder.uc:9:12
+  |
+9 | var() bool SlopedCeiling, SlopedFloor, CounterClockwise;
+  |            -------------
+  |
+
+warning[N004]: Boolean variable name "SlopedFloor" should begin with a "b" [bool-name-prefix]
+ --> ref/v1407-kizoky/Editor/Classes/SpiralStairBuilder.uc:9:27
+  |
+9 | var() bool SlopedCeiling, SlopedFloor, CounterClockwise;
+  |                           -----------
+  |
+
+warning[N004]: Boolean variable name "CounterClockwise" should begin with a "b" [bool-name-prefix]
+ --> ref/v1407-kizoky/Editor/Classes/SpiralStairBuilder.uc:9:40
+  |
+9 | var() bool SlopedCeiling, SlopedFloor, CounterClockwise;
+  |                                        ----------------
+  |
+
+warning[R009]: Local variable "NewRot" is never used [unused-local]
+  --> ref/v1407-kizoky/Editor/Classes/SpiralStairBuilder.uc:13:25
+   |
+13 |     local rotator RotStep, NewRot;
+   |                            ------
+   |
+
+warning[N006]: "Stepheight" is declared as "StepHeight" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Editor/Classes/SpiralStairBuilder.uc:91:46
+   |
+91 |             Vertex3f( NewVtx.x, NewVtx.y, NewVtx.z + (Stepheight * (x + 1)) );
+   |                                                       ----------
+   |
+   = help: Replace with `StepHeight` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (SlopedFloor) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/Editor/Classes/SpiralStairBuilder.uc:115:2
+    |
+115 |     SlopedFloor=false
+    |     -----------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R009]: Local variable "idx" is never used [unused-local]
+  --> ref/v1407-kizoky/Editor/Classes/TerrainBuilder.uc:13:37
+   |
+13 |     local int n,nbottom,ntop,i,j,k,x,y,idx;
+   |                                        ---
+   |
+
+warning[S015]: Argument "Radius" hides the variable declared on line 7 [shadowed-variable]
+  --> ref/v1407-kizoky/Editor/Classes/TetrahedronBuilder.uc:11:61
+   |
+11 | function Extrapolate( int a, int b, int c, int Count, float Radius )
+   |                                                             ------
+   |
+
+warning[S015]: Argument "SphereExtrapolation" hides the variable declared on line 8 [shadowed-variable]
+  --> ref/v1407-kizoky/Editor/Classes/TetrahedronBuilder.uc:28:41
+   |
+28 | function BuildTetrahedron( float R, int SphereExtrapolation )
+   |                                         -------------------
+   |
+
+warning[S015]: Argument "NumSheets" hides the variable declared on line 8 [shadowed-variable]
+  --> ref/v1407-kizoky/Editor/Classes/VolumetricBuilder.uc:11:46
+   |
+11 | function BuildVolumetric( int Direction, int NumSheets, float Height, float Radius )
+   |                                              ---------
+   |
+
+warning[S015]: Argument "Height" hides the variable declared on line 7 [shadowed-variable]
+  --> ref/v1407-kizoky/Editor/Classes/VolumetricBuilder.uc:11:63
+   |
+11 | function BuildVolumetric( int Direction, int NumSheets, float Height, float Radius )
+   |                                                               ------
+   |
+
+warning[S015]: Argument "Radius" hides the variable declared on line 7 [shadowed-variable]
+  --> ref/v1407-kizoky/Editor/Classes/VolumetricBuilder.uc:11:77
+   |
+11 | function BuildVolumetric( int Direction, int NumSheets, float Height, float Radius )
+   |                                                                             ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Editor/Classes/VolumetricBuilder.uc:34:36
+   |
+34 |         if( y >= (NumSheets * 2) ) y -= (NumSheets * 2);
+   |                                          -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+N001   const-name-case                                 2 problems in      1 files
+N004   bool-name-prefix                               23 problems in      7 files
+N006   identifier-case-mismatch                        9 problems in      2 files
+R002   redundant-parentheses                           4 problems in      2 files
+R004   redundant-default-value                         7 problems in      6 files
+R009   unused-local                                   11 problems in      6 files
+R015   redundant-var-category                          2 problems in      1 files
+S015   shadowed-variable                              11 problems in      4 files
+project: 16 classes
+  classes that extend a class that isn't in the project: 4
+    Engine                                        1
+    Object                                        3
+22 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

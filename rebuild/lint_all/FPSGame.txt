@@ -1,0 +1,2257 @@
+warning[R004]: Redundant specification of default value (false) of variable (bShowLoadingMessage) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_ChangeLevel.uc:24:2
+   |
+24 |     bShowLoadingMessage=False
+   |     -------------------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[R009]: Local variable "Inv" is never used [unused-local]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_ChangeWeapon.uc:35:18
+   |
+35 |     local Inventory Inv;
+   |                     ---
+   |
+
+warning[R009]: Local variable "BestOffset" is never used [unused-local]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_ChangeWeapon.uc:36:12
+   |
+36 |     local int BestOffset;
+   |               ----------
+   |
+
+warning[N006]: "newWeapon" is declared as "NewWeapon" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_ChangeWeapon.uc:43:52
+   |
+43 |         SwitchedWeapon = Weapon(C.Pawn.FindInventoryType(newWeapon));
+   |                                                          ---------
+   |
+   = help: Replace with `NewWeapon` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bWaitUntilReady) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_ChangeWeapon.uc:68:2
+   |
+68 |     bWaitUntilReady=false
+   |     ---------------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_DamageActors.uc:18:23
+   |
+18 |     return ActionString@(string(DamageType))@Damage;
+   |                          ------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_DamageInstigator.uc:17:23
+   |
+17 |     return ActionString@(string(DamageType))@Damage;
+   |                          ------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "bBroadCast" is declared as "bBroadcast" [identifier-case-mismatch]
+ --> ref/v1407-kizoky/FPSGame/Classes/ACTION_DisplayMessage.uc:9:7
+  |
+9 |     if ( bBroadCast )
+  |          ----------
+  |
+  = help: Replace with `bBroadcast` (fixable with --fix)
+
+warning[R009]: Local variable "ThisInv" is never used [unused-local]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_GiveInventory.uc:18:18
+   |
+18 |     local Inventory ThisInv;
+   |                     -------
+   |
+
+warning[R004]: Redundant specification of default value (false) of variable (bIgnoreDifficulty) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_GiveInventory.uc:39:2
+   |
+39 |     bIgnoreDifficulty=false
+   |     -----------------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[R017]: GetScript only returns the default value, which it would return without a body [redundant-default-return]
+ --> ref/v1407-kizoky/FPSGame/Classes/ACTION_LeaveSequence.uc:5:2
+  |
+5 |     return None;
+  |     ------------
+  |
+  = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "MoveTarget" is declared as "Movetarget" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_MoveToPoint.uc:49:10
+   |
+49 |         return MoveTarget;
+   |                ----------
+   |
+   = help: Replace with `Movetarget` (fixable with --fix)
+
+warning[N006]: "MoveTarget" is declared as "Movetarget" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_MoveToPoint.uc:51:2
+   |
+51 |     MoveTarget = C.SequenceScript.GetMoveTarget();
+   |     ----------
+   |
+   = help: Replace with `Movetarget` (fixable with --fix)
+
+warning[N006]: "MoveTarget" is declared as "Movetarget" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_MoveToPoint.uc:54:36
+   |
+54 |         ForEach C.AllActors(class'Actor',MoveTarget,DestinationTag)
+   |                                          ----------
+   |
+   = help: Replace with `Movetarget` (fixable with --fix)
+
+warning[N006]: "MoveTarget" is declared as "Movetarget" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_MoveToPoint.uc:57:16
+   |
+57 |     if ( AIScript(MoveTarget) != None )
+   |                   ----------
+   |
+   = help: Replace with `Movetarget` (fixable with --fix)
+
+warning[N006]: "MoveTarget" is declared as "Movetarget" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_MoveToPoint.uc:58:3
+   |
+58 |         MoveTarget = AIScript(MoveTarget).GetMoveTarget();
+   |         ----------
+   |
+   = help: Replace with `Movetarget` (fixable with --fix)
+
+warning[N006]: "MoveTarget" is declared as "Movetarget" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_MoveToPoint.uc:58:25
+   |
+58 |         MoveTarget = AIScript(MoveTarget).GetMoveTarget();
+   |                               ----------
+   |
+   = help: Replace with `Movetarget` (fixable with --fix)
+
+warning[N006]: "MoveTarget" is declared as "Movetarget" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_MoveToPoint.uc:59:9
+   |
+59 |     return MoveTarget;
+   |            ----------
+   |
+   = help: Replace with `Movetarget` (fixable with --fix)
+
+warning[S016]: GetBooleanValueFor returns a value, but not every path through it ends in `return` [missing-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_NavigationPoint.uc:75:15
+   |
+75 | function bool GetBooleanValueFor(bool bUseVal)
+   |               ------------------
+   |
+
+warning[S008]: `case` falls through to the next case; end it with `break` [switch-case-fallthrough]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_NavigationPoint.uc:96:8
+   |
+96 |         case ENPV_Set: TempVal = ActionValueNum;
+   |              --------
+   |
+
+warning[S008]: `case` falls through to the next case; end it with `break` [switch-case-fallthrough]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_NavigationPoint.uc:97:8
+   |
+97 |         case ENPV_Add: TempVal += ActionValueNum;
+   |              --------
+   |
+
+warning[S008]: `case` falls through to the next case; end it with `break` [switch-case-fallthrough]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_NavigationPoint.uc:98:8
+   |
+98 |         case ENPV_Multiply: TempVal *= ActionValueNum;
+   |              -------------
+   |
+
+warning[parse]: defaultproperties block is not closed before the end of the file
+   --> ref/v1407-kizoky/FPSGame/Classes/ACTION_NavigationPoint.uc:111:1
+    |
+111 | / defaultproperties
+112 | | {
+113 | |     ActionString="Set NavigationPoint"
+    | |_______________________________________-
+    |
+
+warning[R009]: Local variable "duration" is never used [unused-local]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_PlayMovie.uc:10:14
+   |
+10 |     local float duration;
+   |                 --------
+   |
+
+warning[R008]: Superfluous trailing empty arguments in function call [trailing-empty-arguments]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_PlayMovie.uc:21:33
+   |
+21 |             C.GetSoundSource().PlaySound(Sound, SLOT_Interact, 1.0, , , , );
+   |                                          ---------------------------------
+   |
+   = help: Remove the trailing empty arguments (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bNoOverride) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_PlaySound.uc:65:2
+   |
+65 |     bNoOverride=false
+   |     -----------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_RemoveNonMoviePawns.uc:10:33
+   |
+10 |   var(Action) name   CenterTag;           // Tag of thing you want to use as the location and radius
+   |  _________________________________________-
+11 | |                                         // around which you'll remove pawns in this level.
+   | |__________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_ShakeCamera.uc:10:35
+   |
+10 |   var(Action) name   ShakeHereTag;        // Tag for actor to shake from. Shake the camera from this point
+   |  _________________________________________-
+11 | |                                         // so the close you are, the more it will shake.
+12 | |                                         // Otherwise, it always shakes the camera by the amount you say
+13 | |                                         // no matter where the player is.
+   | |_________________________________________________________________________-
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/FPSGame/Classes/ACTION_ShakeCamera.uc:43:16
+   |
+43 |                     usemag = ((MaxShakeDistance - usedist)/MaxShakeDistance);
+   |                               ---------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSButtonInfo.uc:21:15
+   |
+21 |       JT_Generic,     // Generic joystick, uses button number prompts.
+   |  _____________________-
+22 | |                     // Also acts as a fallback if an icon is not found
+23 | |                     // for a control scheme (handles keyboard bindings)
+   | |_______________________________________________________________________-
+   |
+
+warning[R004]: Redundant specification of default value (false) of variable (bSteamDeckFirstRun) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSButtonInfo.uc:177:5
+    |
+177 |     bSteamDeckFirstRun = false;
+    |     --------------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[N005]: Non-POD object literal types should begin with a capital letter (e.g., Font) [object-literal-type-case]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSConsole.uc:37:18
+   |
+37 |         Canvas.Font  = font'ConsoleFont';
+   |                        ----
+   |
+
+warning[N005]: Non-POD object literal types should begin with a capital letter (e.g., Texture) [object-literal-type-case]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSConsole.uc:48:20
+   |
+48 |         Canvas.DrawTile( texture 'ConsoleBk', Canvas.ClipX, SlideUp,0,0,32,32);
+   |                          -------
+   |
+
+warning[N005]: Non-POD object literal types should begin with a capital letter (e.g., Texture) [object-literal-type-case]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSConsole.uc:53:20
+   |
+53 |         Canvas.DrawTile( texture 'ConsoleBdr', Canvas.ClipX, 1,0,0,32,32);
+   |                          -------
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSConsole.uc:83:1
+   |
+83 | / defaultproperties
+84 | |     {
+85 | |     }
+   | |_____-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N006]: "ScrollBack" is declared as "Scrollback" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:65:2
+   |
+65 |     ScrollBack.Remove(0,ScrollBack.Length);
+   |     ----------
+   |
+   = help: Replace with `Scrollback` (fixable with --fix)
+
+warning[N006]: "ScrollBack" is declared as "Scrollback" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:65:22
+   |
+65 |     ScrollBack.Remove(0,ScrollBack.Length);
+   |                         ----------
+   |
+   = help: Replace with `Scrollback` (fixable with --fix)
+
+warning[N006]: "ScrollBack" is declared as "Scrollback" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:77:6
+   |
+77 |     if (ScrollBack.Length==MaxScrollBackSize)   // if full, Remove Entry 0
+   |         ----------
+   |
+   = help: Replace with `Scrollback` (fixable with --fix)
+
+warning[N006]: "MaxScrollBackSize" is declared as "MaxScrollbackSize" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:77:25
+   |
+77 |     if (ScrollBack.Length==MaxScrollBackSize)   // if full, Remove Entry 0
+   |                            -----------------
+   |
+   = help: Replace with `MaxScrollbackSize` (fixable with --fix)
+
+warning[N006]: "ScrollBack" is declared as "Scrollback" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:79:3
+   |
+79 |         ScrollBack.Remove(0,1);
+   |         ----------
+   |
+   = help: Replace with `Scrollback` (fixable with --fix)
+
+warning[N006]: "MaxScrollBackSize" is declared as "MaxScrollbackSize" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:80:12
+   |
+80 |         SBHead = MaxScrollBackSize-1;
+   |                  -----------------
+   |
+   = help: Replace with `MaxScrollbackSize` (fixable with --fix)
+
+warning[N006]: "ScrollBack" is declared as "Scrollback" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:85:2
+   |
+85 |     ScrollBack.Length = ScrollBack.Length + 1;
+   |     ----------
+   |
+   = help: Replace with `Scrollback` (fixable with --fix)
+
+warning[N006]: "ScrollBack" is declared as "Scrollback" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:85:22
+   |
+85 |     ScrollBack.Length = ScrollBack.Length + 1;
+   |                         ----------
+   |
+   = help: Replace with `Scrollback` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:132:12
+    |
+132 |             return( true );
+    |                     ----
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:135:11
+    |
+135 |         return( true );
+    |                 ----
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:184:12
+    |
+184 |             return( true );
+    |                     ----
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:210:12
+    |
+210 |             return( true );
+    |                     ----
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:227:12
+    |
+227 |             return( true );
+    |                     ----
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:246:12
+    |
+246 |             return( true );
+    |                     ----
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "key" is declared as "Key" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:249:31
+    |
+249 |         else if ( Key==IK_PageUp || key==IK_MouseWheelUp )
+    |                                     ---
+    |
+    = help: Replace with `Key` (fixable with --fix)
+
+warning[N006]: "ScrollBack" is declared as "Scrollback" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:251:14
+    |
+251 |             if (SBPos<ScrollBack.Length-1)
+    |                       ----------
+    |
+    = help: Replace with `Scrollback` (fixable with --fix)
+
+warning[N006]: "ScrollBack" is declared as "Scrollback" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:258:16
+    |
+258 |                 if (SBPos>=ScrollBack.Length)
+    |                            ----------
+    |
+    = help: Replace with `Scrollback` (fixable with --fix)
+
+warning[N006]: "ScrollBack" is declared as "Scrollback" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:259:14
+    |
+259 |                     SBPos = ScrollBack.Length-1;
+    |                             ----------
+    |
+    = help: Replace with `Scrollback` (fixable with --fix)
+
+warning[N006]: "key" is declared as "Key" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:264:33
+    |
+264 |         else if ( Key==IK_PageDown || key==IK_MouseWheelDown)
+    |                                       ---
+    |
+    = help: Replace with `Key` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:278:11
+    |
+278 |         return( true );
+    |                 ----
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N005]: Non-POD object literal types should begin with a capital letter (e.g., Font) [object-literal-type-case]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:305:18
+    |
+305 |         Canvas.Font  = font'ConsoleFont';
+    |                        ----
+    |
+
+warning[N006]: "canvas" is declared as "Canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:307:11
+    |
+307 |         yclip = canvas.ClipY*0.5;
+    |                 ------
+    |
+    = help: Replace with `Canvas` (fixable with --fix)
+
+warning[N005]: Non-POD object literal types should begin with a capital letter (e.g., Texture) [object-literal-type-case]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:312:19
+    |
+312 |         Canvas.DrawTile(texture 'ConsoleBk',Canvas.ClipX,yClip,0,0,32,32);
+    |                         -------
+    |
+
+warning[N006]: "yClip" is declared as "yclip" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:312:52
+    |
+312 |         Canvas.DrawTile(texture 'ConsoleBk',Canvas.ClipX,yClip,0,0,32,32);
+    |                                                          -----
+    |
+    = help: Replace with `yclip` (fixable with --fix)
+
+warning[N005]: Non-POD object literal types should begin with a capital letter (e.g., Texture) [object-literal-type-case]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:316:19
+    |
+316 |         Canvas.DrawTile(texture 'ConsoleBdr',Canvas.ClipX,1,0,0,32,32);
+    |                         -------
+    |
+
+warning[N006]: "yClip" is declared as "yclip" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:324:7
+    |
+324 |         y = yClip-y-5-(fh*2);
+    |             -----
+    |
+    = help: Replace with `yclip` (fixable with --fix)
+
+warning[N006]: "ScrollBack" is declared as "Scrollback" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSConsoleExt.uc:326:7
+    |
+326 |         if (ScrollBack.Length==0)
+    |             ----------
+    |
+    = help: Replace with `Scrollback` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:10:29
+   |
+10 |   var bool    bPendingStasis; // The pending status of how you want to be in stasis. 
+   |  _____________________________-
+11 | |                             // state, but shouldn't be considered reliable outside that.
+   | |________________________________________________________________________________________-
+   |
+
+warning[R018]: SetToAttackPlayer has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:42:1
+   |
+42 | / {
+43 | |     // STUB
+44 | | }
+   | |_-
+   |
+
+warning[R018]: SetToPanic has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:50:1
+   |
+50 | / {
+51 | |     // STUB
+52 | | }
+   | |_-
+   |
+
+warning[R018]: SetToBeScaredOfPlayer has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:58:1
+   |
+58 | / {
+59 | |     // STUB
+60 | | }
+   | |_-
+   |
+
+warning[R018]: SetToAttackTag has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:65:1
+   |
+65 | / {
+66 | |     // STUB
+67 | | }
+   | |_-
+   |
+
+warning[R018]: SetToBeScaredOfTag has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:73:1
+   |
+73 | / {
+74 | |     // STUB
+75 | | }
+   | |_-
+   |
+
+warning[R018]: SetToDance has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:80:1
+   |
+80 | / {
+81 | |     // STUB
+82 | | }
+   | |_-
+   |
+
+warning[R018]: SetToPlayArcadeGame has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:87:1
+   |
+87 | / {
+88 | |     // STUB
+89 | | }
+   | |_-
+   |
+
+warning[R018]: SetToKeyboardType has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:94:1
+   |
+94 | / {
+95 | |     // STUB
+96 | | }
+   | |_-
+   |
+
+warning[R018]: SetToStandInQ has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:101:1
+    |
+101 | / {
+102 | |     // STUB
+103 | | }
+    | |_-
+    |
+
+warning[R018]: SetToHoldPosition has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:108:1
+    |
+108 | / {
+109 | |     // STUB
+110 | | }
+    | |_-
+    |
+
+warning[R018]: SetToStandWithGun has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:115:1
+    |
+115 | / {
+116 | |     // STUB
+117 | | }
+    | |_-
+    |
+
+warning[R018]: SetToStandWithGunReady has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:122:1
+    |
+122 | / {
+123 | |     // STUB
+124 | | }
+    | |_-
+    |
+
+warning[R018]: SetToTurret has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:129:1
+    |
+129 | / {
+130 | |     // STUB
+131 | | }
+    | |_-
+    |
+
+warning[R018]: SetToKickNearest has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:136:1
+    |
+136 | / {
+137 | |     // STUB
+138 | | }
+    | |_-
+    |
+
+warning[R018]: SetToWatchPlayer has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:143:1
+    |
+143 | / {
+144 | |     // STUB
+145 | | }
+    | |_-
+    |
+
+warning[R018]: SetToConfusedWatchPlayer has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:150:1
+    |
+150 | / {
+151 | |     // STUB
+152 | | }
+    | |_-
+    |
+
+warning[R018]: SetToCheerPlayer has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:157:1
+    |
+157 | / {
+158 | |     // STUB
+159 | | }
+    | |_-
+    |
+
+warning[R018]: SetToLaughAtPlayer has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:164:1
+    |
+164 | / {
+165 | |     // STUB
+166 | | }
+    | |_-
+    |
+
+warning[R018]: SetToFindCop has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:171:1
+    |
+171 | / {
+172 | |     // STUB
+173 | | }
+    | |_-
+    |
+
+warning[R018]: SetToPatrolJail has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:178:1
+    |
+178 | / {
+179 | |     // STUB
+180 | | }
+    | |_-
+    |
+
+warning[R018]: SetToDead has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:185:1
+    |
+185 | / {
+186 | |     // STUB
+187 | | }
+    | |_-
+    |
+
+warning[R018]: SetToCustom has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:192:1
+    |
+192 | / {
+193 | |     // STUB
+194 | | }
+    | |_-
+    |
+
+warning[R018]: SettoGuitar has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:199:1
+    |
+199 | / {
+200 | |     // STUB
+201 | | }
+    | |_-
+    |
+
+warning[R018]: ComeOutOfStasis has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:216:1
+    |
+216 | / {
+217 | |     // STUB--defined in LambController
+218 | | }
+    | |_-
+    |
+
+warning[R018]: ReviveFromStasis has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:225:1
+    |
+225 | / {
+226 | |     // STUB--defined in LambController
+227 | | }
+    | |_-
+    |
+
+warning[R018]: GoIntoSliderStasis has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:234:1
+    |
+234 | / {
+235 | |     // STUB--defined in LambController
+236 | | }
+    | |_-
+    |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSController.uc:238:1
+    |
+238 | / defaultproperties
+239 | | {
+240 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSDialog.uc:40:1
+   |
+40 | / defaultproperties
+41 | |     {
+42 | |     }
+   | |_____-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R017]: StartingUp only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSGameInfo.uc:123:2
+    |
+123 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[S006]: Unreachable code [unreachable-code]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSGameInfo.uc:226:2
+    |
+226 |     StasisPawns++;
+    |     --------------
+    |
+
+warning[S006]: Unreachable code [unreachable-code]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSGameInfo.uc:272:2
+    |
+272 |     StasisPawns--;
+    |     --------------
+    |
+
+warning[R017]: GetSplatDetail only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSGameInfo.uc:310:2
+    |
+310 |     return 0;
+    |     ---------
+    |
+
+warning[R009]: Local variable "str" is never used [unused-local]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSGameInfo.uc:436:15
+    |
+436 |     local string str;
+    |                  ---
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSGameInfo.uc:437:12
+    |
+437 |     local int i, j;
+    |               -
+    |
+
+warning[R009]: Local variable "j" is never used [unused-local]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSGameInfo.uc:437:15
+    |
+437 |     local int i, j;
+    |                  -
+    |
+
+warning[R009]: Local variable "count" is never used [unused-local]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSGameInfo.uc:438:12
+    |
+438 |     local int count;
+    |               -----
+    |
+
+warning[N006]: "canvas" is declared as "Canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSGameInfo.uc:447:16
+    |
+447 |     DrawTextDebug(canvas, "FPSGameInfo (class = "$String(Class)$")");
+    |                   ------
+    |
+    = help: Replace with `Canvas` (fixable with --fix)
+
+warning[N006]: "canvas" is declared as "Canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSGameInfo.uc:448:16
+    |
+448 |     DrawTextDebug(canvas, "StasisPawns/LivePawns: "$StasisPawns$"/"$LivePawns$" = "$StasisPawns/LivePawns$"%", 1);
+    |                   ------
+    |
+    = help: Replace with `Canvas` (fixable with --fix)
+
+warning[N006]: "canvas" is declared as "Canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSGameInfo.uc:449:16
+    |
+449 |     DrawTextDebug(canvas, "MaxStasisPercent: "$MaxStasisPercent$"%", 1);
+    |                   ------
+    |
+    = help: Replace with `Canvas` (fixable with --fix)
+
+warning[N006]: "canvas" is declared as "Canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSGameInfo.uc:450:16
+    |
+450 |     DrawTextDebug(canvas, "");
+    |                   ------
+    |
+    = help: Replace with `Canvas` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSGameState.uc:28:27
+   |
+28 |       var Material    Skin;               // My own skin that I was placed with in the level and must save as I travel
+   |  _________________________________________-
+29 | |                                         // (probably just for cats)
+   | |___________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSGameState.uc:56:32
+   |
+56 |       var StaticMesh  StaticMesh;         // My own mesh that I was placed with in the level and must save as I travel
+   |  _________________________________________-
+57 | |                                         // (probably just for donuts)
+   | |_____________________________________________________________________-
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSGameState.uc:93:1
+   |
+93 | / DefaultProperties
+94 | |     {
+95 | |     }
+   | |_____-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSHUD.uc:19:1
+   |
+19 | / enum TextHorzAlign
+20 | | {
+21 | |     THA_Left,
+22 | |     THA_Center,
+23 | |     THA_Right
+24 | | };
+   | |_-
+   |
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSHUD.uc:26:1
+   |
+26 | / enum TextVertAlign
+27 | | {
+28 | |     TVA_Top,
+29 | |     TVA_Center,
+30 | |     TVA_Bottom
+31 | | };
+   | |_-
+   |
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSHUD.uc:33:1
+   |
+33 | / enum TextStack
+34 | | {
+35 | |     TS_None,
+36 | |     TS_Up,
+37 | |     TS_Down
+38 | | };
+   | |_-
+   |
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSHUD.uc:120:16
+    |
+120 |     CanvasWidth = Canvas.ClipX;
+    |                   ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSHUD.uc:121:17
+    |
+121 |     CanvasHeight = Canvas.ClipY;
+    |                    ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSHUD.uc:142:12
+    |
+142 |     local int i;
+    |               -
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:17:44
+   |
+17 |   var(PawnAttributes) bool    bPlayerIsEnemy;         // They will attack you on sight if they have a weapon, 
+   |  _____________________________________________________-
+18 | |                                                     // or run from you if they don't have a weapon
+   | |__________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:20:44
+   |
+20 |   var(PawnAttributes) bool    bIgnoresSenses;         // Markers and player that tell him about things don't register.
+   |  _____________________________________________________-
+21 | |                                                     // Can't 'see' player with his gun. Doesn't 'hear' gunfire, screams
+22 | |                                                     // around him. But will respond if you bump him with a gun or 
+23 | |                                                     // hurt him.
+24 | |                                                     // Triggering most controllers turns this off.
+   | |__________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:26:38
+   |
+26 |   var(PawnAttributes) string  Gang;                   // What gang I associate with. If you're in a gang, you'll not
+   |  _____________________________________________________-
+27 | |                                                     // fight others in your gang, and you'll even help them.
+28 | |                                                     // People default to gang of None, which means they won't fight together
+29 | |                                                     // with anyone else. But if you set two people to be in the same gang, 
+30 | |                                                     // They'll help each other.
+   | |_______________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:31:41
+   |
+31 |   var(PawnAttributes) float   DonutLove;              // How much they love donuts. 0 - 1.0.
+   |  _____________________________________________________-
+32 | |                                                     // How likely this pawn will go for donuts the player has dropped.
+   | |______________________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:41:20
+   |
+41 |       EP_PatrolJail,              // Patrol walk, but only in a jail--this makes footstep sounds
+   |  _________________________________-
+42 | |                                 // Normal PatrolToTarget takes over cops and the like just by
+43 | |                                 // putting some patrol tags in there.
+   | |_____________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:65:48
+   |
+65 |   var(PawnAttributes) float   StartTimeTillStasis;    // Set in the editor, this determines TimeTillStasis, but only after
+   |  _____________________________________________________-
+66 | |                                                     // the pawn gets started well enough.
+   | |_________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:67:41
+   |
+67 |   var(PawnAttributes) bool    bPersistent;            // Set this to true and Tag this pawn with a unique tag for 
+   |  _____________________________________________________-
+68 | |                                                     // that level. If the pawn dies or travels with the player (like
+69 | |                                                     // an animal friend) it will remember him. It must have
+70 | |                                                     // a unique tag for that level, to save him. 
+71 | |                                                     // If this is true, bUsePawnSlider should be false.
+   | |_______________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:73:42
+   |
+73 |   var(PawnAttributes) float   SeeViewCone;            // -1.0 to 1 float saying how large an area he can see another character
+   |  _____________________________________________________-
+74 | |                                                     // in. 0.75 is about a 30 degree area in front of a pawn. -1.0 would be 180
+   | |_______________________________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:75:48
+   |
+75 |   var(PawnAttributes) bool    bFriendWithAuthority;   // Don't mind getting shot by cops/military, and cops
+   |  _____________________________________________________-
+76 | |                                                     // try not to shoot them.
+   | |_____________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:77:33
+   |
+77 |   var float                   TimeTillStasis;         // How long they have to be not rendered before they'll TRY to go into stasis.
+   |  _____________________________________________________-
+78 | |                                                     // Use 0 to mean they never try for stasis, so they'll always update.
+79 | |                                                     // Player pawns are set to this in the possess function of their player controller.
+   | |_______________________________________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:80:30
+   |
+80 |   var bool                    bAllowStasis;           // While TimeTillStasis == 0 means there will be no stasis, this is used
+   |  _____________________________________________________-
+81 | |                                                     // for things that turn the stasis on and off in script. Everyone should default
+82 | |                                                     // this to true except players.
+   | |___________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:84:42
+   |
+84 |   var(PawnAttributes) float   DamageMult;             // How much more(or less) damage we cause to people when shooting them
+   |  _____________________________________________________-
+85 | |                                                     // Most people default to 1.0. The dude should use something higher like 2.0
+   | |________________________________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:90:45
+   |
+90 |   var(PawnAttributes) bool    bReportDeath;           // Report death (so people get scared/puke when they see a body)
+   |  _____________________________________________________-
+91 | |                                                     // If this is FALSE, then the body will automatically never disappear
+   | |_________________________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:97:44
+    |
+ 97 |   var(PawnAttributes) bool    bUsePawnSlider;         // If this is true, then this pawn's existance is controlled with the
+    |  _____________________________________________________-
+ 98 | |                                                     // Pawn slider in the game info. The slider determines how many
+ 99 | |                                                     // can be alive at once. When one dies, if anyone was in SliderStasis
+100 | |                                                     // then they may be picked to fill the role of the dead person.
+101 | |                                                     // Generic bystanders are usually the only ones to use this
+102 | |                                                     // though cops, dogs, anyone can use it (except CashierController
+103 | |                                                     // codes it to false always for a cashier).
+104 | |                                                     // If this is true, bPersistent should be false.
+    | |____________________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:105:43
+    |
+105 |   var(PawnAttributes) bool    bKeepForMovie;          // If this is true, then when an Action_RemoveNonMoviePawns is
+    |  _____________________________________________________-
+106 | |                                                     // called around this pawn, then this pawn will be spared. All others
+107 | |                                                     // will be turned off and forced to use the pawn slider.
+    | |____________________________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:108:44
+    |
+108 |   var(PawnAttributes) bool    bUseForErrands;         // I'm used for an errand, so for instance, when I die
+    |  _____________________________________________________-
+109 | |                                                     // I'll tell the errand system to check if I completed an errand goal.
+    | |__________________________________________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:112:40
+    |
+112 |   var(PawnAttributes) bool    bRiotMode;              // Used only for the apocalypse--makes them carry their gun
+    |  _____________________________________________________-
+113 | |                                                     // out all the time so as to get in more fights.
+    | |____________________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:119:32
+    |
+119 |   var float       HealthPctConversion;// Ratio of HealthMax/100. Different from the above, because it can go
+    |  _____________________________________-
+120 | |                                     // below 1 if needed.
+    | |_________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:121:28
+    |
+121 |   var bool        bExtraFlammable;    // They've been soaked in gas at some point, so they're extra ready
+    |  _____________________________________-
+122 | |                                     // to burn. Even a match will light them on fire now.
+    | |_________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:123:28
+    |
+123 |   var Emitter     MyBodyFire;         // Torso fire emitter for me.. it hurts! 
+    |  _____________________________________-
+124 | |                                     // If this is not None, then we're on fire
+    | |______________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:132:30
+    |
+132 |   var float       RagDollStartTime;   // The level time when we first got our ragdoll. Use this to find out
+    |  _____________________________________-
+133 | |                                     // if we've had it long enough and someone will take it from us.
+    | |____________________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:134:22
+    |
+134 |   var bool        bPlayer;            // Allows the pawn to say he's the player or not. bIsPlayer is marked
+    |  _____________________________________-
+135 | |                                     // in controllers. This simply set when the pawn is possessed and he's the
+136 | |                                     // player. It's *not* cleared when the pawn is unpossessed. This could be
+137 | |                                     // a problem for some things, but it's good for when he dies, and his controller
+138 | |                                     // is taken away.
+    | |_____________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:141:27
+    |
+141 |   var bool        bSliderStasis;      // If true, this person is in normal stasis, but also hidden, and 
+    |  _____________________________________-
+142 | |                                     // will only come out of stasis when the game info says someone
+143 | |                                     // else has died, and they need to fill that spot of the guy that
+144 | |                                     // just died. This keeps a seemingly large number of people always
+145 | |                                     // alive, but keeps it from too quickly becoming a ghost town
+146 | |                                     // if lots of people are killed. To use this, the pawn just have
+147 | |                                     // bUsePawnSlider set to true.
+    | |__________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:149:28
+    |
+149 |   var FPSPawn     MyNextDead;         // to know who to remove next when it's time to remove a dead pawn (as specified
+    |  _____________________________________-
+150 | |                                     // by P2GameInfo and done by the DeadBodyMarker.
+    | |____________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:155:27
+    |
+155 |   var bool        bIsKnockedOut;      // Set to true when controller is in a knock-out state.
+    |  _____________________________________-
+156 | |                                     // Uses DeathCrawl physics state so we need this flag to differentiate the two
+    | |__________________________________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:162:31
+    |
+162 |   var bool        bIgnoreTimeDilation;// Defaults to false--set to true if you want this pawn to not be
+    |  _____________________________________-
+163 | |                                     // effected by catnip--good for dog friends of player (they lack usefulness
+164 | |                                     // in catnip mode otherwise--they can't catch up with you)
+    | |______________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:168:37
+    |
+168 |   var transient bool bPostLoadCalled; // For pawns spawned during postload, they set this so it doesn't get
+    |  _____________________________________-
+169 | |                                     // called on them again.                                    
+    | |________________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:208:36
+    |
+208 |   var bool                    bTravelledWithPlayer;   // We need to know if they travelled with us already
+    |  _____________________________________________________-
+209 | |                                                     // Set after player brings them through a level transition
+    | |______________________________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:210:33
+    |
+210 |   var string                  OrigLevelName;          // For pawns that get travelled around a lot (like dog
+    |  _____________________________________________________-
+211 | |                                                     // friends) this is the original level you were in. Defaults
+212 | |                                                     // to none, so more than likely this is empty unless someone
+213 | |                                                     // set it--like the player befriending a dog.
+    | |_________________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:214:29
+    |
+214 |   var bool                    bChunkedUp;             // Variably to know that we died instantly from something
+    |  _____________________________________________________-
+215 | |                                                     // so the controller doesn't try to clean us up in the
+216 | |                                                     // normal fashion
+    | |_____________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:228:32
+    |
+228 |   var Emitter                 MyBodyChem;             // Chemical infection effect for when they can tranfer
+    |  _____________________________________________________-
+229 | |                                                     // an infection from a plague rocket
+    | |________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:242:30
+    |
+242 |   const STASIS_RAND_TIME  =   10; // Amount of time people can choose during which to wait to go into
+    |  _________________________________-
+243 | |                                 // stasis, this is picked once and kept set.
+    | |____________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:246:30
+    |
+246 |   const RAGDOLL_USE_TIME  =   10; // Max time for how long someone gets to use a ragdoll before it's allowed to be
+    |  _________________________________-
+247 | |                                 // taken away from him if someone else needs it.
+    | |________________________________________________________________________________-
+    |
+
+warning[R017]: GetHandsClass only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:271:2
+    |
+271 |     return none;
+    |     ------------
+    |
+
+warning[R017]: IsWalking only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:332:2
+    |
+332 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: IsRunning only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:336:2
+    |
+336 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: SetupDeadAfterLoad has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:346:1
+    |
+346 | / {
+347 | |     // STUB
+348 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "HealthDiv" is never used [unused-local]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:390:14
+    |
+390 |     local float HealthDiv;
+    |                 ---------
+    |
+
+warning[R018]: UnhookRagdoll has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:409:1
+    |
+409 | / {
+410 | |     // STUB
+411 | | }
+    | |_-
+    |
+
+warning[R017]: DetermineThreat only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:487:2
+    |
+487 |     return 0.0;
+    |     -----------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:576:30
+    |
+576 |           case EP_StandWithGunReady:  //  Face the direction place, don't move, but have gun out
+    |  _____________________________________-
+577 | |                                     // in combat ready pose
+    | |___________________________________________________________-
+    |
+
+warning[S008]: `case` falls through to the next case; end it with `break` [switch-case-fallthrough]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:613:8
+    |
+613 |         case EP_Custom:
+    |              ---------
+    |
+
+warning[R018]: DropBoltons has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:659:1
+    |
+659 | / {
+660 | |     // STUB
+661 | | }
+    | |_-
+    |
+
+warning[R018]: PrepBeforeStasis has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:705:1
+    |
+705 | / {
+706 | |     // STUB
+707 | | }
+    | |_-
+    |
+
+warning[R018]: PrepAfterStasis has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:712:1
+    |
+712 | / {
+713 | |     // STUB
+714 | | }
+    | |_-
+    |
+
+warning[R018]: RotateTowards has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:761:1
+    |
+761 | / {
+762 | | //  log("i got calleD!");
+763 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "HealthAdded" is never used [unused-local]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:873:14
+    |
+873 |     local float HealthAdded;
+    |                 -----------
+    |
+
+warning[R018]: SetMood has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:940:2
+    |
+940 | /     {
+941 | |     // STUB
+942 | |     }
+    | |_____-
+    |
+
+warning[R018]: SetProtesting has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:989:1
+    |
+989 | / {
+990 | |     // STUB
+991 | | }
+    | |_-
+    |
+
+warning[R018]: SetMarching has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:997:1
+    |
+997 | / {
+998 | |     // STUB
+999 | | }
+    | |_-
+    |
+
+warning[R017]: CreateInventoryByClass only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:1030:2
+     |
+1030 |     return None;
+     |     ------------
+     |
+
+warning[R017]: ViolentWeaponNotEquipped only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:1040:2
+     |
+1040 |     return false;
+     |     -------------
+     |
+
+warning[R017]: HasPantsDown only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:1049:2
+     |
+1049 |     return false;
+     |     -------------
+     |
+
+warning[R017]: HasGasCan only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:1058:2
+     |
+1058 |     return false;
+     |     -------------
+     |
+
+warning[R018]: StartDeathCrawl has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:1098:1
+     |
+1098 | / {
+1099 | |     // STUB
+1100 | | }
+     | |_-
+     |
+
+warning[R018]: EndDeathCrawl has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:1102:1
+     |
+1102 | / {
+1103 | |     // STUB
+1104 | | }
+     | |_-
+     |
+
+warning[R018]: CheckForErrandCompleteOnDeath has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:1225:1
+     |
+1225 | / {
+1226 | | }
+     | |_-
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ExplodeHead has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:1233:1
+     |
+1233 | / {
+1234 | | }
+     | |_-
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bUsePawnSlider) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/FPSGame/Classes/FPSPawn.uc:1328:3
+     |
+1328 |      bUsePawnSlider=false
+     |      --------------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "DEBUG_MENU_PATH"). [const-name-case]
+  --> ref/v1407-kizoky/FPSGame/Classes/FPSPlayer.uc:13:1
+   |
+13 | const DebugMenuPath = "FPSGame.FPSPlayer bEnableDebugMenu"; // ini path
+   | -----------------------------------------------------------
+   |
+
+warning[R018]: NotifyGotHealth has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPlayer.uc:237:1
+    |
+237 | / {
+238 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "Height" is never used [unused-local]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPlayer.uc:245:14
+    |
+245 |     local float Height;
+    |                 ------
+    |
+
+warning[R004]: Redundant specification of default value () of variable (DefEmptySay) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPlayer.uc:279:2
+    |
+279 |     DefEmptySay=""
+    |     --------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (DefEmptyTeamSay) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/FPSGame/Classes/FPSPlayer.uc:280:2
+    |
+280 |     DefEmptyTeamSay=""
+    |     ------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[N006]: "MyHud" is declared as "MyHUD" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:122:6
+    |
+122 |     if (MyHud == None)
+    |         -----
+    |
+    = help: Replace with `MyHUD` (fixable with --fix)
+
+warning[N006]: "MyHud" is declared as "MyHUD" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:134:6
+    |
+134 |     if( MyHud.PlayerOwner != None && MyHud.PlayerOwner.Player != None )
+    |         -----
+    |
+    = help: Replace with `MyHUD` (fixable with --fix)
+
+warning[N006]: "MyHud" is declared as "MyHUD" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:134:35
+    |
+134 |     if( MyHud.PlayerOwner != None && MyHud.PlayerOwner.Player != None )
+    |                                      -----
+    |
+    = help: Replace with `MyHUD` (fixable with --fix)
+
+warning[N006]: "MyHud" is declared as "MyHUD" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:135:49
+    |
+135 | ...   bJoyUser = PlatformIsSteamDeck() || FPSPlayer(MyHud.PlayerOwner).InputTracker.bUsingJoystick || (MyHud.PlayerOwner.Player.Int...
+    |                                                     -----
+    |
+    = help: Replace with `MyHUD` (fixable with --fix)
+
+warning[N006]: "MyHud" is declared as "MyHUD" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:135:100
+    |
+135 | ...   bJoyUser = PlatformIsSteamDeck() || FPSPlayer(MyHud.PlayerOwner).InputTracker.bUsingJoystick || (MyHud.PlayerOwner.Player.Int...
+    |                                                                                                        -----
+    |
+    = help: Replace with `MyHUD` (fixable with --fix)
+
+warning[N006]: "MyHud" is declared as "MyHUD" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:135:198
+    |
+135 | ...aster.BaseMenu.IsInState('MenuShowing') && UWindowRootWindow(MyHud.PlayerOwner.Player.InteractionMaster.BaseMenu).bUsingJoystick);
+    |                                                                 -----
+    |
+    = help: Replace with `MyHUD` (fixable with --fix)
+
+warning[R009]: Local variable "pos" is never used [unused-local]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:338:15
+    |
+338 |     local int i, pos;
+    |                  ---
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:416:9
+    |
+416 |         x -= (XL / 2);
+    |               ------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "MyHud" is declared as "MyHUD" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:434:6
+    |
+434 |     if( MyHud == None 
+    |         -----
+    |
+    = help: Replace with `MyHUD` (fixable with --fix)
+
+warning[N006]: "MyHud" is declared as "MyHUD" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:438:3
+    |
+438 |         MyHud = FPSHud(C.Viewport.Actor.MyHud);
+    |         -----
+    |
+    = help: Replace with `MyHUD` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:467:16
+    |
+467 |         FindMyHudFIX(Canvas);
+    |                      ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "MyHud" is declared as "MyHUD" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:472:40
+    |
+472 |         foreach DynamicActors(class'FPSHud', MyHud)
+    |                                              -----
+    |
+    = help: Replace with `MyHUD` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:476:27
+    |
+476 |         str = ParseForKeys(str, Canvas);
+    |                                 ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:478:6
+    |
+478 |     if (Canvas.Font != None)
+    |         ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:480:11
+    |
+480 |         SaveX = Canvas.CurX;
+    |                 ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:481:11
+    |
+481 |         SaveY = Canvas.CurY;
+    |                 ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:493:16
+    |
+493 |             SaveColor = Canvas.DrawColor;
+    |                         ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:494:16
+    |
+494 |             SaveStyle = Canvas.Style;
+    |                         ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:495:4
+    |
+495 |             Canvas.SetPos(x2, y2);
+    |             ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:496:4
+    |
+496 |             Canvas.Style = ERenderStyle.STY_Alpha;
+    |             ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:497:4
+    |
+497 |             Canvas.DrawColor = ShadowColor;
+    |             ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:500:4
+    |
+500 |             Canvas.DrawColor.A = float(ShadowColor.A) * Fade;
+    |             ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:501:4
+    |
+501 |             Canvas.DrawText(str);
+    |             ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:502:4
+    |
+502 |             Canvas.DrawColor = SaveColor;
+    |             ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:503:4
+    |
+503 |             Canvas.SetPos(SaveX, SaveY);
+    |             ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:504:4
+    |
+504 |             Canvas.Style = SaveStyle;
+    |             ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:507:3
+    |
+507 |         Canvas.DrawText(str);
+    |         ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:509:22
+    |
+509 |             DrawIconsOverText(Canvas);
+    |                               ------
+    |
+    = help: Replace with `canvas` (fixable with --fix)
+
+warning[N006]: "MyHud" is declared as "MyHUD" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:526:40
+    |
+526 |         foreach DynamicActors(class'FPSHud', MyHud)
+    |                                              -----
+    |
+    = help: Replace with `MyHUD` (fixable with --fix)
+
+warning[N006]: "str" is declared as "Str" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:533:3
+    |
+533 |         str = ParseForKeys(str, Canvas);
+    |         ---
+    |
+    = help: Replace with `Str` (fixable with --fix)
+
+warning[N006]: "str" is declared as "Str" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:533:22
+    |
+533 |         str = ParseForKeys(str, Canvas);
+    |                            ---
+    |
+    = help: Replace with `Str` (fixable with --fix)
+
+warning[N006]: "str" is declared as "Str" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:534:26
+    |
+534 |         Canvas.DrawTextClipped(str, bCheckHotkey);
+    |                                ---
+    |
+    = help: Replace with `Str` (fixable with --fix)
+
+warning[N006]: "MyHud" is declared as "MyHUD" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:547:40
+    |
+547 |         foreach DynamicActors(class'FPSHud', MyHud)
+    |                                              -----
+    |
+    = help: Replace with `MyHUD` (fixable with --fix)
+
+warning[N006]: "str" is declared as "Str" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:550:2
+    |
+550 |     str = ParseForKeys(str, Canvas);
+    |     ---
+    |
+    = help: Replace with `Str` (fixable with --fix)
+
+warning[N006]: "str" is declared as "Str" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:550:21
+    |
+550 |     str = ParseForKeys(str, Canvas);
+    |                        ---
+    |
+    = help: Replace with `Str` (fixable with --fix)
+
+warning[N006]: "str" is declared as "Str" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/FontInfo.uc:553:9
+    |
+553 |     return str;
+    |            ---
+    |
+    = help: Replace with `Str` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+ --> ref/v1407-kizoky/FPSGame/Classes/GameMessagePlus.uc:3:1
+  |
+3 | / defaultproperties
+4 | | {
+5 | | }
+  | |_-
+  |
+  = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R017]: CompleteWhenTriggered only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/LatentScriptedAction.uc:23:2
+   |
+23 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: CompleteWhenUnTriggered only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/LatentScriptedAction.uc:28:2
+   |
+28 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: CompleteOnAnim only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/LatentScriptedAction.uc:33:2
+   |
+33 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: CompleteWhenTimer only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/LatentScriptedAction.uc:38:2
+   |
+38 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: WaitForPlayer only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/LatentScriptedAction.uc:43:2
+   |
+43 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: TickedAction only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/LatentScriptedAction.uc:48:2
+   |
+48 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: StillTicking only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/LatentScriptedAction.uc:56:2
+   |
+56 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: MoveToGoal only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/LatentScriptedAction.uc:61:2
+   |
+61 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: TurnToGoal only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/LatentScriptedAction.uc:66:2
+   |
+66 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: GetDistance only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/LatentScriptedAction.uc:76:2
+   |
+76 |     return 0;
+   |     ---------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/FPSGame/Classes/LatentScriptedAction.uc:79:1
+   |
+79 | / defaultproperties
+80 | | {
+81 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/LoopPoint.uc:13:33
+   |
+13 |   var ()float WalkToReductionPct; // Percentage of the pawn's normal speed used when
+   |  _________________________________-
+14 | |                                 // walking *toward* this point.
+15 | |                                 // This determines how much slower we will walk as we move towards this point
+16 | |                                 // It should be 1.0 on straight aways, and less for the group that's tighest
+17 | |                                 // in a turn. 
+   | |______________________________________________-
+   |
+
+warning[R009]: Local variable "checkscript" is never used [unused-local]
+   --> ref/v1407-kizoky/FPSGame/Classes/PawnSpawner.uc:195:17
+    |
+195 |     local AIScript checkscript;
+    |                    -----------
+    |
+
+warning[R010]: Local variable "thisinv" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/FPSGame/Classes/PawnSpawner.uc:196:18
+    |
+196 |     local Inventory thisinv;
+    |                     -------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+ --> ref/v1407-kizoky/FPSGame/Classes/PowerMover.uc:8:25
+  |
+8 |   var ()bool bSnapClosed; // If you want it to not reverse it's keyframes when
+  |  _________________________-
+9 | |                         // closing, and just go straight back to 0, set this to true.
+  | |_____________________________________________________________________________________-
+  |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/FPSGame/Classes/PowerMover.uc:30:1
+   |
+30 | / defaultproperties
+31 | | {
+32 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R017]: InitActionFor only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/ScriptedAction.uc:42:2
+   |
+42 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: EndsSection only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/ScriptedAction.uc:47:2
+   |
+47 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: StartsSection only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/FPSGame/Classes/ScriptedAction.uc:52:2
+   |
+52 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/ScriptedController.uc:50:57
+   |
+50 |     Super.NotifyTakeHit(InstigatedBy, HitLocation, Damage, DamageType, Momentum);
+   |                                                            ----------
+   |
+   = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "InitforNextAction" is declared as "InitForNextAction" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/FPSGame/Classes/ScriptedController.uc:417:2
+    |
+417 |     InitforNextAction();
+    |     -----------------
+    |
+    = help: Replace with `InitForNextAction` (fixable with --fix)
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/FPSGame/Classes/ScriptedSequence.uc:172:13
+    |
+172 |     local Pawn P;
+    |                -
+    |
+
+warning[R018]: GameHasEnded has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/FPSGame/Classes/ScriptedTriggerController.uc:18:25
+   |
+18 | function GameHasEnded() {}
+   |                         --
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ClientGameEnded has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/FPSGame/Classes/ScriptedTriggerController.uc:19:28
+   |
+19 | function ClientGameEnded() {}
+   |                            --
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ClearAnimation has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/FPSGame/Classes/ScriptedTriggerController.uc:27:27
+   |
+27 | function ClearAnimation() {}
+   |                           --
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bAttenuate) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/FPSGame/Classes/SongThing.uc:240:2
+    |
+240 |     bAttenuate=false
+    |     ----------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[N006]: "Source" is declared as "source" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/SoundRepeater.uc:53:40
+   |
+53 |         ForEach AllActors(class'SoundThing', Source, SoundThingTag)
+   |                                              ------
+   |
+   = help: Replace with `source` (fixable with --fix)
+
+warning[N006]: "Source" is declared as "source" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/SoundRepeater.uc:56:7
+   |
+56 |             if(Source != self && SoundRepeater(Source) == None)
+   |                ------
+   |
+   = help: Replace with `source` (fixable with --fix)
+
+warning[N006]: "Source" is declared as "source" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/SoundRepeater.uc:56:39
+   |
+56 |             if(Source != self && SoundRepeater(Source) == None)
+   |                                                ------
+   |
+   = help: Replace with `source` (fixable with --fix)
+
+warning[N006]: "Source" is declared as "source" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/SoundRepeater.uc:59:16
+   |
+59 |                 Settings = Source.Settings;
+   |                            ------
+   |
+   = help: Replace with `source` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/FPSGame/Classes/SoundVolume.uc:61:1
+   |
+61 | / defaultproperties
+62 | | {
+63 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/Spawner.uc:13:26
+   |
+13 |   var ()float SpawnRate;          // How often to spawn. Set SpawnRate to 0 to not spawn automatically
+   |  _________________________________-
+14 | |                                 // but to still allow spawns via a Trigger
+   | |__________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/Spawner.uc:17:26
+   |
+17 |   var ()int  MaxSpawned;          // Total number of this that you spawn
+   |  _________________________________-
+18 | |                                 // When TotalSpawned reaches this, this is destroyed.
+19 | |                                 // 0 is default and means an infinite amount
+   | |____________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/Spawner.uc:20:29
+   |
+20 |   var ()int  NumToKeepAlive;      // How many to make sure are alive in the world
+   |  _________________________________-
+21 | |                                 // 0 means you don't care
+   | |_________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/Spawner.uc:28:28
+   |
+28 |   var ()bool bMonitorWorld;       // If true, then use NumToKeepAlive to monitor all the things with the same tag
+   |  _________________________________-
+29 | |                                 // as SpawnTag. So if there's already a few of this thing in the world, still alive
+30 | |                                 // then don't make any more till they are gone. If it's false, then NumToKeepAlive
+31 | |                                 // applies only locally, in that, that number are made for this spawner, then it waits
+32 | |                                 // till those die to make more.
+   | |_______________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/SplitMover.uc:11:33
+   |
+11 |   var () byte     SecondPathKeyNum;       // Key num index that signifies the second path
+   |  _________________________________________-
+12 | |                                         // To get half of 8 keys, use 4, so it'll be 0-3, and 4-7.
+   | |__________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/SplitMover.uc:13:29
+   |
+13 |   var () bool     bUsedAsDoor;            // Defaults to true, so it's a door, which means it can be damaged
+   |  _________________________________________-
+14 | |                                         // and opened by certain things
+   | |_______________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/SplitMover.uc:16:29
+   |
+16 |   var () bool     bFaceToOpen;            // Defaults to false. If true, you have to be facing the door
+   |  _________________________________________-
+17 | |                                         // to try to open it.
+   | |_____________________________________________________________-
+   |
+
+warning[N004]: Boolean variable name "WasOpened" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/FPSGame/Classes/SplitMover.uc:109:13
+    |
+109 |     local bool WasOpened;
+    |                ---------
+    |
+
+warning[R004]: Redundant specification of default value (false) of variable (bFaceToOpen) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/FPSGame/Classes/SplitMover.uc:555:2
+    |
+555 |     bFaceToOpen=false
+    |     -----------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+ --> ref/v1407-kizoky/FPSGame/Classes/StringMessagePlus.uc:3:1
+  |
+3 | / defaultproperties
+4 | | {
+5 | | }
+  | |_-
+  |
+  = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/FPSGame/Classes/TravelInv.uc:11:1
+   |
+11 | / defaultproperties
+12 | | {
+13 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/FPSGame/Classes/TriggerSuper.uc:15:28
+   |
+15 |   var() bool bBlockFilter;            // true means you'll accept all damages except DamageFilter
+   |  _____________________________________-
+16 | |                                     // false means you'll only accept DamageFilter.(default is false)
+   | |_____________________________________________________________________________________________________-
+   |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/TriggerSuper.uc:55:28
+   |
+55 |         Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+   |                                  ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/TriggerSuper.uc:55:42
+   |
+55 |         Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+   |                                                -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/TriggerSuper.uc:55:55
+   |
+55 |         Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+   |                                                             --------
+   |
+   = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/FPSGame/Classes/TriggerSuper.uc:55:65
+   |
+55 |         Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+   |                                                                       ----------
+   |
+   = help: Replace with `damageType` (fixable with --fix)
+
+D001   continued-trailing-comment                     50 problems in     11 files
+N001   const-name-case                                 1 problems in      1 files
+N003   enum-name-prefix                                3 problems in      1 files
+N004   bool-name-prefix                                1 problems in      1 files
+N005   object-literal-type-case                        6 problems in      2 files
+N006   identifier-case-mismatch                       76 problems in     10 files
+R002   redundant-parentheses                          11 problems in      5 files
+R004   redundant-default-value                        10 problems in      9 files
+R005   empty-defaultproperties                        10 problems in     10 files
+R008   trailing-empty-arguments                        1 problems in      1 files
+R009   unused-local                                   15 problems in     10 files
+R010   local-set-but-never-used                        1 problems in      1 files
+R017   redundant-default-return                       24 problems in      5 files
+R018   empty-function-body                            43 problems in      4 files
+S006   unreachable-code                                2 problems in      1 files
+S008   switch-case-fallthrough                         4 problems in      2 files
+S016   missing-return                                  1 problems in      1 files
+parse  recovered-problem                               1 problems in      1 files
+project: 130 classes
+  classes that extend a class that isn't in the project: 49
+    AIController                                  1
+    AIScript                                      1
+    Actor                                         7
+    BlockingVolume                                2
+    Commandlet                                    1
+    Console                                       1
+    GameInfo                                      1
+    GameMessage                                   1
+    HUD                                           1
+    Info                                          6
+    Interaction                                   1
+    Inventory                                     2
+    KeyPoint                                      1
+    Keypoint                                      1
+    Light                                         3
+    LocalMessage                                  1
+    Modifier                                      1
+    Mover                                         2
+    Object                                        2
+    PathNode                                      1
+    Pawn                                          1
+    PhysicsVolume                                 3
+    PlayerController                              1
+    Projector                                     1
+    StaticMeshActor                               1
+    Trigger                                       2
+    Triggers                                      1
+    UWindowRootWindow                             1
+    actor                                         1
+132 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

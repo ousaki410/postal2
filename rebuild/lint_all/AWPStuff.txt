@@ -1,0 +1,862 @@
+warning[N004]: Boolean variable name "Is" should begin with a "b" [bool-name-prefix]
+ --> ref/v1407-kizoky/AWPStuff/Classes/ACTION_IfPlayerTripsMetalDetector.uc:9:18
+  |
+9 | var(Action) bool Is;    // True means we want to trigger if the player is carrying metal
+  |                  --
+  |
+
+warning[N006]: "c" is declared as "C" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPStuff/Classes/ACTION_IsTwoWeeksGame.uc:19:23
+   |
+19 |         ProceedToSectionEnd(c);
+   |                             -
+   |
+   = help: Replace with `C` (fixable with --fix)
+
+warning[N006]: "c" is declared as "C" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPStuff/Classes/ACTION_IsWeekendGame.uc:15:23
+   |
+15 |         ProceedToSectionEnd(c);
+   |                             -
+   |
+   = help: Replace with `C` (fixable with --fix)
+
+warning[R017]: InitActionFor only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/AWPStuff/Classes/ACTION_WaitForValidGameInfo.uc:10:2
+   |
+10 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+  --> ref/v1407-kizoky/AWPStuff/Classes/AWPDoghouseController.uc:87:2
+   |
+87 |     return;
+   |     -------
+   |
+   = help: Remove `return;` (fixable with --fix)
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:19:1
+   |
+19 | / enum GLFireMode
+20 | | {
+21 | |     FM_Armed,
+22 | |     FM_Unarmed,
+23 | | };
+   | |_-
+   |
+
+warning[N006]: "StartLoc" is declared as "startloc" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:146:3
+    |
+146 |         StartLoc = StartTrace+ ((Instigator.CollisionRadius)*X);
+    |         --------
+    |
+    = help: Replace with `startloc` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:146:28
+    |
+146 |         StartLoc = StartTrace+ ((Instigator.CollisionRadius)*X);
+    |                                  --------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "StartLoc" is declared as "startloc" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:147:3
+    |
+147 |         StartLoc.z+=(Instigator.CollisionRadius*0.5);
+    |         --------
+    |
+    = help: Replace with `startloc` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:147:16
+    |
+147 |         StartLoc.z+=(Instigator.CollisionRadius*0.5);
+    |                      ------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "StartLoc" is declared as "startloc" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:176:7
+    |
+176 |                         StartLoc = StartTrace+(VRand()*45);
+    |                         --------
+    |
+    = help: Replace with `startloc` (fixable with --fix)
+
+warning[N006]: "StartLoc" is declared as "startloc" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:179:60
+    |
+179 |                         gren = spawn(class'GrenadeAltProjectile',Instigator,,StartLoc, AdjustedAim); //Rotator(X)
+    |                                                                              --------
+    |
+    = help: Replace with `startloc` (fixable with --fix)
+
+warning[N006]: "StartLoc" is declared as "startloc" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:181:57
+    |
+181 |                         gren = spawn(class'GrenadeProjectile',Instigator,,StartLoc, AdjustedAim);   //Rotator(X)
+    |                                                                           --------
+    |
+    = help: Replace with `startloc` (fixable with --fix)
+
+warning[R009]: Local variable "p2p" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:256:17
+    |
+256 |     local P2Player p2p;
+    |                    ---
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:269:10
+    |
+269 |         dir = (LastHitLocation - Instigator.Location);
+    |                -------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:273:28
+    |
+273 |         ChargeTime = VSize(dir)/(ChargeDistRatio); // + ((FRand()*AimError) - AimError/2));
+    |                                  ---------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "markerpos" is declared as "MarkerPos" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:312:4
+    |
+312 |             markerpos = Instigator.Location;
+    |             ---------
+    |
+    = help: Replace with `MarkerPos` (fixable with --fix)
+
+warning[N006]: "markerpos" is declared as "MarkerPos" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/AWPGrenadeLauncherWeapon.uc:323:6
+    |
+323 |                     markerpos);
+    |                     ---------
+    |
+    = help: Replace with `MarkerPos` (fixable with --fix)
+
+warning[R010]: Local variable "dirt1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/AWPStuff/Classes/BaseballBatAmmoInv.uc:84:28
+   |
+84 |     local DirtClodsMachineGun dirt1;
+   |                               -----
+   |
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/AWPStuff/Classes/BaseballBatAmmoInv.uc:85:27
+   |
+85 |     local SparkHitMachineGun spark1;
+   |                              ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/BaseballBatAmmoInv.uc:118:16
+    |
+118 |         NewRot.Roll=(65536*FRand());
+    |                      -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "bdoAlt" is declared as "bDoAlt" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/BaseballBatAmmoInv.uc:144:5
+    |
+144 |                 bdoAlt=true;
+    |                 ------
+    |
+    = help: Replace with `bDoAlt` (fixable with --fix)
+
+warning[R010]: Local variable "Feet" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/AWPStuff/Classes/BaseballBatJingleMaker.uc:82:14
+   |
+82 |     local float Feet;
+   |                 ----
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/AWPStuff/Classes/BaseballBatJingleMaker.uc:103:1
+    |
+103 | / defaultproperties
+104 | | {
+105 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc:19:1
+   |
+19 | / enum CFireMode
+20 | | {
+21 | |     FM_Cat,
+22 | |     FM_CatBouncy,
+23 | |     FM_CatNado,
+24 | |     FM_CatGrenade,
+25 | |     FM_CatGrenadeBouncy,
+26 | | };
+   | |_-
+   |
+
+warning[S016]: GetFiringMode returns a value, but not every path through it ends in `return` [missing-return]
+  --> ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc:76:27
+   |
+76 | simulated function string GetFiringMode()
+   |                           -------------
+   |
+
+warning[N006]: "StartLoc" is declared as "startloc" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc:125:3
+    |
+125 |         StartLoc = sTARTTrace+ ((Instigator.CollisionRadius)*X);
+    |         --------
+    |
+    = help: Replace with `startloc` (fixable with --fix)
+
+warning[N006]: "sTARTTrace" is declared as "StartTrace" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc:125:14
+    |
+125 |         StartLoc = sTARTTrace+ ((Instigator.CollisionRadius)*X);
+    |                    ----------
+    |
+    = help: Replace with `StartTrace` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc:125:28
+    |
+125 |         StartLoc = sTARTTrace+ ((Instigator.CollisionRadius)*X);
+    |                                  --------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "StartLoc" is declared as "startloc" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc:126:3
+    |
+126 |         StartLoc.z+=(Instigator.CollisionRadius*0.5);
+    |         --------
+    |
+    = help: Replace with `startloc` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc:126:16
+    |
+126 |         StartLoc.z+=(Instigator.CollisionRadius*0.5);
+    |                      ------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "StartLoc" is declared as "startloc" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc:140:51
+    |
+140 |                 CatProj = spawn(class'CatRocket2',Instigator,,StartLoc, Rotator(X));
+    |                                                               --------
+    |
+    = help: Replace with `startloc` (fixable with --fix)
+
+warning[N006]: "StartLoc" is declared as "startloc" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc:146:43
+    |
+146 |                 CatNdo = spawn(class'CatRocketPawn',,,StartLoc, rotator(X));
+    |                                                       --------
+    |
+    = help: Replace with `startloc` (fixable with --fix)
+
+warning[N006]: "StartLoc" is declared as "startloc" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc:153:51
+    |
+153 |                 CatProj = spawn(class'CatRocket3',Instigator,,StartLoc, Rotator(X));
+    |                                                               --------
+    |
+    = help: Replace with `startloc` (fixable with --fix)
+
+warning[R018]: SetupDualWielding has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPStuff/Classes/CatLauncherWeapon.uc:257:1
+    |
+257 | / {
+258 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+  --> ref/v1407-kizoky/AWPStuff/Classes/CatRocket2.uc:10:7
+   |
+10 | class CatRocket2 extends CatRocket;
+   |       ----------
+   |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+  --> ref/v1407-kizoky/AWPStuff/Classes/CatRocket3.uc:11:7
+   |
+11 | class CatRocket3 extends CatRocket2;
+   |       ----------
+   |
+
+warning[R009]: Local variable "exp" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPStuff/Classes/CatRocket3.uc:80:25
+   |
+80 |     local GrenadeExplosion exp;
+   |                            ---
+   |
+
+warning[R009]: Local variable "WallHitPoint" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPStuff/Classes/CatRocket3.uc:81:15
+   |
+81 |     local vector WallHitPoint;
+   |                  ------------
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/AWPStuff/Classes/CatRocket3.uc:96:1
+   |
+96 | / defaultproperties
+97 | | {
+98 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/AWPStuff/Classes/CatRocketController.uc:97:1
+   |
+97 | / defaultproperties
+98 | | {
+99 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "SHOOTDOWN_1"). [const-name-case]
+  --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:32:1
+   |
+32 | const SHOOTDOWN1    =   'Shoot1Down1';
+   | --------------------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "SHOOTDOWN_2"). [const-name-case]
+  --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:33:1
+   |
+33 | const SHOOTDOWN2    =   'Shoot1Down2';
+   | --------------------------------------
+   |
+
+warning[R009]: Local variable "usedist" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:103:14
+    |
+103 |     local float usedist, aimdot, dirdot;
+    |                 -------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:127:29
+    |
+127 |               const DIR_DOT_MAX   =   0.8;    // angle the player is around the character
+    |  _____________________________________________-
+128 | |                                             // if he's off to the side facing the arm, this
+129 | |                                             // allows him to chop off the arm, even though aimdot says
+130 | |                                             // he's aiming straight at the torso (which he is, but an
+131 | |                                             // arm is in the way)
+    | |_________________________________________________________________-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:137:19
+    |
+137 |             if(hitloc.z < (usev.z)
+    |                            ------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "markerpos" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:186:15
+    |
+186 |     local vector markerpos, markerpos2;
+    |                  ---------
+    |
+
+warning[R009]: Local variable "markerpos2" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:186:26
+    |
+186 |     local vector markerpos, markerpos2;
+    |                             ----------
+    |
+
+warning[N004]: Boolean variable name "secondary" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:187:13
+    |
+187 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "secondary" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:187:13
+    |
+187 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "StraightX" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:189:61
+    |
+189 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, StraightX, X,Y,Z, ExtendTrace;
+    |                                                                ---------
+    |
+
+warning[R009]: Local variable "UseTime" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:193:20
+    |
+193 |     local float dist, UseTime, checkdist, fardist;
+    |                       -------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:245:9
+    |
+245 |                 && (!Victims.bStatic)
+    |                     ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:246:9
+    |
+246 |                 && (Victims.bCollideWorld)
+    |                     ---------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R010]: Local variable "dirt1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:467:28
+    |
+467 |     local DirtClodsMachineGun dirt1;
+    |                               -----
+    |
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:468:27
+    |
+468 |     local SparkHitMachineGun spark1;
+    |                              ------
+    |
+
+warning[R010]: Local variable "Chunks" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:472:23
+    |
+472 |     local WoodChunksDoor Chunks;
+    |                          ------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:493:16
+    |
+493 |         NewRot.Roll=(65536*FRand());
+    |                      -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[S016]: PickAltFireAnim returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/AWPStuff/Classes/ChainsawWeapon.uc:777:15
+    |
+777 | function name PickAltFireAnim()
+    |               ---------------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/FlameProjectile.uc:145:55
+    |
+145 |         ArrowFire.Emitters[0].SizeScale[1].RelativeSize += (FireEffectSizeMod * Delta);
+    |                                                             -------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: SpecificInits has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPStuff/Classes/FlameWeapon.uc:48:1
+   |
+48 | / {
+49 | |     // STUB. Nothing needed here yet.
+50 | | }
+   | |_-
+   |
+
+warning[R009]: Local variable "spark1" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPStuff/Classes/MightyFootAmmoInv.uc:86:27
+   |
+86 |     local SparkHitMachineGun spark1;
+   |                              ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/MightyFootAmmoInv.uc:100:16
+    |
+100 |         NewRot.Roll=(65536*FRand());
+    |                      -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "sblood" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc:22:18
+   |
+22 |     local P2Emitter sblood;
+   |                     ------
+   |
+
+warning[R010]: Local variable "UseMom" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc:24:15
+   |
+24 |     local Vector UseMom;
+   |                  ------
+   |
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc:51:11
+   |
+51 |     UseMom = Momentum + 300*VRand();
+   |              --------
+   |
+   = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc:52:53
+   |
+52 |     uselimb = spawn(BlowOffPawn.LimbClass,BlowOffPawn,,HitLocation,Rotation);
+   |                                                        -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc:56:24
+   |
+56 |         uselimb.GiveMomentum(Momentum);
+   |                              --------
+   |
+   = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc:103:12
+    |
+103 |     if(AWDude(InstigatedBy) != None)
+    |               ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc:104:10
+    |
+104 |         AWDude(InstigatedBy).CutLimb(BlowOffPawn);
+    |                ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[R009]: Local variable "Damage" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc:116:12
+    |
+116 |     local int Damage;
+    |               ------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc:158:8
+    |
+158 |         if( (!Victims.bHidden)
+    |              ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc:182:17
+    |
+182 |                 Momentum = (damageScale * MomMag * dir);
+    |                             --------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPStuff/Classes/MiniNukeExplosion.uc:185:21
+    |
+185 |                     Momentum.z += (MomMag*(1- dist/DamageRadius));
+    |                                    -----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: DrewBlood has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPStuff/Classes/PitchforkWeapon.uc:96:1
+   |
+96 | / {
+97 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "NewRot" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SawnOffAmmoInv.uc:15:16
+   |
+15 |     local Rotator NewRot;
+   |                   ------
+   |
+
+warning[R009]: Local variable "bProj" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SawnOffWeapon.uc:51:13
+   |
+51 |     local bool bProj;
+   |                -----
+   |
+
+warning[R009]: Local variable "returnDamage" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:20:12
+   |
+20 |     local int returnDamage;
+   |               ------------
+   |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:54:46
+   |
+54 |     Damage = ModifyDamageByBodyLocation(Damage, InstigatedBy, HitLocation, momentum, DamageType, HeadShot);
+   |                                                 ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:54:60
+   |
+54 |     Damage = ModifyDamageByBodyLocation(Damage, InstigatedBy, HitLocation, momentum, DamageType, HeadShot);
+   |                                                               -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:54:83
+   |
+54 |     Damage = ModifyDamageByBodyLocation(Damage, InstigatedBy, HitLocation, momentum, DamageType, HeadShot);
+   |                                                                                      ----------
+   |
+   = help: Replace with `damageType` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:69:18
+   |
+69 |     bAlreadyDead = (Health <= 0);
+   |                     -----------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:94:69
+   |
+94 |     actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+   |                                                                        -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:94:82
+   |
+94 |     actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+   |                                                                                     --------
+   |
+   = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:94:92
+   |
+94 |     actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+   |                                                                                               ----------
+   |
+   = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:99:7
+   |
+99 |     if ( HitLocation == vect(0,0,0) )
+   |          -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:100:3
+    |
+100 |         HitLocation = Location;
+    |         -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:104:43
+    |
+104 |         Level.Warn(self$" took regular damage "$damagetype$" from "$instigatedby$" while already dead at "$Level.TimeSeconds);
+    |                                                 ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "instigatedby" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:104:63
+    |
+104 |         Level.Warn(self$" took regular damage "$damagetype$" from "$instigatedby$" while already dead at "$Level.TimeSeconds);
+    |                                                                     ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "hitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:110:24
+    |
+110 |     PlayHit(actualDamage, hitLocation, damageType, OrigMomentum);
+    |                           -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:122:26
+    |
+122 |         TryToChunk(Instigator, DamageType);
+    |                                ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:129:28
+    |
+129 |         Died(Killer, damageType, HitLocation);      
+    |                                  -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:135:43
+    |
+135 |             Controller.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+    |                                                    -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:135:70
+    |
+135 |             Controller.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+    |                                                                               ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:135:82
+    |
+135 |             Controller.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+    |                                                                                           --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:170:21
+    |
+170 |     if (ClassIsChildOf(DamageType, class'KickingDamage') && PlayerController(InstigatedBy.Controller) != None && !bKickedByPlayer &...
+    |                        ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:170:75
+    |
+170 |     if (ClassIsChildOf(DamageType, class'KickingDamage') && PlayerController(InstigatedBy.Controller) != None && !bKickedByPlayer &...
+    |                                                                              ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:173:63
+    |
+173 | ...   if( Level.NetMode != NM_DedicatedServer )   PlayerController(InstigatedBy.Controller).GetEntryLevel().GetAchievementManager()...
+    |                                                                    ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChamp.uc:173:159
+    |
+173 | ...().GetAchievementManager().UpdateStatInt(PlayerController(InstigatedBy.Controller),'DogsKicked',1,true);
+    |                                                              ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SuperChampController.uc:36:10
+   |
+36 | function damageAttitudeTo(pawn Other, float Damage)
+   |          ----------------
+   |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPStuff/Classes/SuperChampController.uc:38:15
+   |
+38 |     local vector dir;
+   |                  ---
+   |
+
+warning[R009]: Local variable "diffoffset" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPStuff/Classes/SuperChampController.uc:143:14
+    |
+143 |     local float diffoffset;
+    |                 ----------
+    |
+
+D001   continued-trailing-comment                      1 problems in      1 files
+N001   const-name-case                                 2 problems in      1 files
+N002   function-name-case                              1 problems in      1 files
+N003   enum-name-prefix                                2 problems in      2 files
+N004   bool-name-prefix                                2 problems in      2 files
+N006   identifier-case-mismatch                       41 problems in      7 files
+N007   class-name-ends-in-digit                        2 problems in      2 files
+R002   redundant-parentheses                          17 problems in      8 files
+R005   empty-defaultproperties                         3 problems in      3 files
+R009   unused-local                                   17 problems in      9 files
+R010   local-set-but-never-used                        7 problems in      4 files
+R013   redundant-return                                1 problems in      1 files
+R017   redundant-default-return                        1 problems in      1 files
+R018   empty-function-body                             3 problems in      3 files
+S016   missing-return                                  2 problems in      2 files
+project: 71 classes
+  classes that extend a class that isn't in the project: 68
+    AWCatController                               1
+    AWCatPawn                                     1
+    AWDogController                               1
+    Actor                                         1
+    BludgeonDamage                                1
+    BoxLauncherProjectile                         1
+    CatRocket                                     1
+    CriticalEventPlus                             1
+    DogController                                 1
+    DogPawn                                       2
+    DualCatableWeapon                             1
+    ExplodedDamage                                1
+    FistsAmmoInv                                  1
+    FistsAttachment                               1
+    FistsWeapon                                   1
+    FootWeapon                                    1
+    GameEventPlus                                 1
+    InfiniteAmmoInv                               2
+    Info                                          1
+    LauncherAttachment                            3
+    LauncherPickup                                1
+    LauncherProjectile                            1
+    LauncherSeekingProjectile                     1
+    LauncherWeapon                                3
+    Light                                         1
+    Mover                                         1
+    P2AmmoInv                                     3
+    P2AmmoPickup                                  2
+    P2Emitter                                     2
+    P2Projectile                                  1
+    P2ScriptedAction                              6
+    P2WeaponAttachment                            5
+    P2WeaponPickup                                8
+    P2WeaponStreaming                             2
+    RocketExplosion                               1
+    ScriptedAction                                2
+    ShovelAmmoInv                                 1
+    ShovelAttachment                              1
+    ShovelWeapon                                  2
+65 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

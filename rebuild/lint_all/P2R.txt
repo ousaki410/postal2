@@ -1,0 +1,88 @@
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/P2R/Classes/CarExplodable_CC.uc:86:8
+   |
+86 |           else    // If we don't have a broken mesh, they don't want to
+   |  _________________-
+87 | |                 // see it anymore, so just destroy it
+   | |_____________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/P2R/Classes/CarExplodable_Taxi.uc:86:8
+   |
+86 |           else    // If we don't have a broken mesh, they don't want to
+   |  _________________-
+87 | |                 // see it anymore, so just destroy it
+   | |_____________________________________________________-
+   |
+
+warning[R010]: Local variable "dirt1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/P2R/Classes/ProtestSignAmmoInv.uc:101:28
+    |
+101 |     local DirtClodsMachineGun dirt1;
+    |                               -----
+    |
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/P2R/Classes/ProtestSignAmmoInv.uc:102:27
+    |
+102 |     local SparkHitMachineGun spark1;
+    |                              ------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/P2R/Classes/ProtestSignAmmoInv.uc:114:16
+    |
+114 |         NewRot.Roll=(65536*FRand());
+    |                      -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: SetBloodTexture has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/P2R/Classes/ProtestSignWeapon.uc:15:1
+   |
+15 | / {
+16 | | // Change by Man Chrzan: Commented out to not change our various skins
+17 | | //  if (A != None)
+18 | | //      A.Skins[BloodSkinIndex] = NewTex;
+19 | | }
+   | |_-
+   |
+
+warning[R018]: CleanWeapon has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/P2R/Classes/ProtestSignWeapon.uc:25:1
+   |
+25 | / {
+26 | | // Change by Man Chrzan: Commented out to not change our various skins 
+27 | | //  BloodTextureIndex = 0;
+28 | | //  SetBloodTexture(A.default.Skins[BloodSkinIndex]);
+29 | |     //log(self$" clean weapon "$BloodTextureIndex$" new skin "$Skins[1]);
+30 | | }
+   | |_-
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+ --> ref/v1407-kizoky/P2R/Classes/ProtestSignWeaponSS.uc:3:1
+  |
+3 | / defaultproperties
+4 | | {
+5 | | }
+  | |_-
+  |
+  = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+D001   continued-trailing-comment                      2 problems in      2 files
+R002   redundant-parentheses                           1 problems in      1 files
+R005   empty-defaultproperties                         1 problems in      1 files
+R010   local-set-but-never-used                        2 problems in      1 files
+R018   empty-function-body                             2 problems in      1 files
+project: 10 classes
+  classes that extend a class that isn't in the project: 8
+    Actor                                         1
+    BludgeonDamage                                1
+    KActorExplodable                              2
+    P2WeaponAttachment                            1
+    P2WeaponPickup                                1
+    ProtestSignWeaponBase                         1
+    ShovelAmmoInv                                 1
+2 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

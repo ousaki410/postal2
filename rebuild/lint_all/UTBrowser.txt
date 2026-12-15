@@ -1,0 +1,647 @@
+warning[R009]: Local variable "NewGame" is never used [unused-local]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuBotmatchClientWindow.uc:102:17
+    |
+102 |     local GameInfo NewGame;
+    |                    -------
+    |
+
+warning[R004]: Redundant specification of default value (false) of variable (bKeepMutators) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuBotmatchClientWindow.uc:186:2
+    |
+186 |     bKeepMutators=False
+    |     -------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[N004]: Boolean variable name "Initialized" should begin with a "b" [bool-name-prefix]
+ --> ref/v1407-kizoky/UTBrowser/Classes/UMenuGameSettingsBase.uc:5:10
+  |
+5 | var bool Initialized;
+  |          -----------
+  |
+
+warning[R009]: Local variable "S" is never used [unused-local]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuGameSettingsBase.uc:36:12
+   |
+36 |     local int S;
+   |               -
+   |
+
+warning[N006]: "bFragEditEnableD" is declared as "bFragEditEnabled" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuGameSettingsBase.uc:83:6
+   |
+83 |     if (bFragEditEnableD)
+   |         ----------------
+   |
+   = help: Replace with `bFragEditEnabled` (fixable with --fix)
+
+warning[R018]: SetupNetworkOptions has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuGameSettingsBase.uc:105:1
+    |
+105 | / {
+106 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: LoadCurrentValues has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuGameSettingsBase.uc:109:1
+    |
+109 | / {
+110 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: FragChanged has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuGameSettingsBase.uc:183:1
+    |
+183 | / {
+184 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: TimeChanged has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuGameSettingsBase.uc:187:1
+    |
+187 | / {
+188 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: MaxPlayersChanged has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuGameSettingsBase.uc:191:1
+    |
+191 | / {
+192 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: MaxSpectatorsChanged has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuGameSettingsBase.uc:195:1
+    |
+195 | / {
+196 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[S010]: PageHeaderText is assigned more than once; only the last value is used [duplicate-default-property]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuGameSettingsBase.uc:213:2
+    |
+213 |     PageHeaderText="Change these settings to control how the game works."
+    |     ---------------------------------------------------------------------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuMutatorCW.uc:51:20
+   |
+51 |     ControlOffset += (ControlHeight * 1.5);
+   |                       -------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "k" is never used [unused-local]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuMutatorCW.uc:151:12
+    |
+151 |     local int k;
+    |               -
+    |
+
+warning[N004]: Boolean variable name "Initialized" should begin with a "b" [bool-name-prefix]
+ --> ref/v1407-kizoky/UTBrowser/Classes/UMenuRosterCW.uc:6:10
+  |
+6 | var bool Initialized;
+  |          -----------
+  |
+
+warning[R018]: LoadCurrentValues has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuRosterCW.uc:110:1
+    |
+110 | / {
+111 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:80:20
+   |
+80 |     ControlOffset += (ControlHeight * 0.75);
+   |                       --------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "IPServerClass" is declared as "IpServerClass" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:87:2
+   |
+87 |     IPServerClass = Class(DynamicLoadObject("IpDrv.UdpServerUplink", class'Class'));
+   |     -------------
+   |
+   = help: Replace with `IpServerClass` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:89:20
+   |
+89 |     ControlOffset += (ControlHeight * 0.75);
+   |                       --------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:99:20
+   |
+99 |     ControlOffset += (ControlHeight * 0.75);
+   |                       --------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:157:2
+    |
+157 |     AdminEmailEdit = UWindowEditControl(CreateControl(class'UWindowEditControl', ControlLeft, ControlOffset, ControlWidth, ControlH...
+    |     --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:158:2
+    |
+158 |     AdminEmailEdit.SetText(AdminEmailText);
+    |     --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[N006]: "AdminEmailText" is declared as "AdminEMailText" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:158:25
+    |
+158 |     AdminEmailEdit.SetText(AdminEmailText);
+    |                            --------------
+    |
+    = help: Replace with `AdminEMailText` (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:159:2
+    |
+159 |     AdminEmailEdit.SetHelpText(AdminEmailHelp);
+    |     --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[N006]: "AdminEmailHelp" is declared as "AdminEMailHelp" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:159:29
+    |
+159 |     AdminEmailEdit.SetHelpText(AdminEmailHelp);
+    |                                --------------
+    |
+    = help: Replace with `AdminEMailHelp` (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:160:2
+    |
+160 |     AdminEmailEdit.SetFont(ControlFont);
+    |     --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:161:2
+    |
+161 |     AdminEmailEdit.SetNumericOnly(False);
+    |     --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:162:2
+    |
+162 |     AdminEmailEdit.SetMaxLength(205);
+    |     --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:163:2
+    |
+163 |     AdminEmailEdit.SetDelayedNotify(True);
+    |     --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:164:2
+    |
+164 |     AdminEmailEdit.SetValue(class'Engine.GameReplicationInfo'.default.AdminEmail);
+    |     --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:239:60
+    |
+239 |                 class'Engine.GameReplicationInfo'.default.AdminEmail = AdminEmailEdit.GetValue();
+    |                                                                        --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[N006]: "IPServerClass" is declared as "IpServerClass" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:264:5
+    |
+264 |                 IPServerClass.Static.StaticSaveConfig();
+    |                 -------------
+    |
+    = help: Replace with `IpServerClass` (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:347:2
+    |
+347 |     AdminEmailEdit.SetSize(ControlWidth, ControlHeight);
+    |     --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:348:2
+    |
+348 |     AdminEmailEdit.WinLeft = ControlLeft;
+    |     --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:349:2
+    |
+349 |     AdminEmailEdit.EditBoxWidth = EditWidth;
+    |     --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[N006]: "AdminEmailEdit" is declared as "AdminEMailEdit" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:380:2
+    |
+380 |     AdminEmailEdit.SetTextColor(TC);
+    |     --------------
+    |
+    = help: Replace with `AdminEMailEdit` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bDedicated) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuServerSetupPage.uc:394:2
+    |
+394 |     bDedicated=false
+    |     ----------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[S008]: `case` falls through to the next case; end it with `break` [switch-case-fallthrough]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuStartGameClientWindow.uc:34:7
+   |
+34 |     case DE_Click:
+   |          --------
+   |
+
+warning[R009]: Local variable "NewGame" is never used [unused-local]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuStartGameClientWindow.uc:53:17
+   |
+53 |     local GameInfo NewGame;
+   |                    -------
+   |
+
+warning[R010]: Local variable "LanPlay" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuStartGameClientWindow.uc:54:15
+   |
+54 |     local string LanPlay;
+   |                  -------
+   |
+
+warning[R009]: Local variable "Checksum" is never used [unused-local]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuStartGameClientWindow.uc:71:20
+   |
+71 |     local string URL, Checksum;
+   |                       --------
+   |
+
+warning[R009]: Local variable "NewGame" is never used [unused-local]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuStartGameClientWindow.uc:72:17
+   |
+72 |     local GameInfo NewGame;
+   |                    -------
+   |
+
+warning[N004]: Boolean variable name "Initialized" should begin with a "b" [bool-name-prefix]
+ --> ref/v1407-kizoky/UTBrowser/Classes/UMenuStartMatchClientWindow.uc:5:10
+  |
+5 | var bool Initialized, InGameChanged;
+  |          -----------
+  |
+
+warning[N004]: Boolean variable name "InGameChanged" should begin with a "b" [bool-name-prefix]
+ --> ref/v1407-kizoky/UTBrowser/Classes/UMenuStartMatchClientWindow.uc:5:23
+  |
+5 | var bool Initialized, InGameChanged;
+  |                       -------------
+  |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuStartMatchClientWindow.uc:45:20
+   |
+45 |     ControlOffset += (ControlHeight * 1.5);
+   |                       -------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "bAlreadyHave" is never used [unused-local]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuStartMatchClientWindow.uc:205:35
+    |
+205 |     local bool bFoundSavedGameClass, bAlreadyHave;
+    |                                      ------------
+    |
+
+warning[R009]: Local variable "X" is never used [unused-local]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuTeamBannerWindow.uc:18:14
+   |
+18 |     local float X, Y, W, H;
+   |                 -
+   |
+
+warning[R009]: Local variable "Y" is never used [unused-local]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UMenuTeamBannerWindow.uc:18:17
+   |
+18 |     local float X, Y, W, H;
+   |                    -
+   |
+
+warning[N004]: Boolean variable name "Initialized" should begin with a "b" [bool-name-prefix]
+ --> ref/v1407-kizoky/UTBrowser/Classes/UMenuTeamsCW.uc:6:10
+  |
+6 | var bool Initialized;
+  |          -----------
+  |
+
+warning[R009]: Local variable "HelpColor" is never used [unused-local]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuTeamsCW.uc:146:14
+    |
+146 |     local Color HelpColor;
+    |                 ---------
+    |
+
+warning[R018]: LoadCurrentValues has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UMenuTeamsCW.uc:155:1
+    |
+155 | / {
+156 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[N004]: Boolean variable name "Initialized" should begin with a "b" [bool-name-prefix]
+ --> ref/v1407-kizoky/UTBrowser/Classes/UTBotConfigCW.uc:5:10
+  |
+5 | var bool Initialized;
+  |          -----------
+  |
+
+warning[R009]: Local variable "S" is never used [unused-local]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTBotConfigCW.uc:40:12
+   |
+40 |     local int S;
+   |               -
+   |
+
+warning[N006]: "SkilLCombo" is declared as "SkillCombo" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTBotConfigCW.uc:71:2
+   |
+71 |     SkilLCombo.SetButtons(true);
+   |     ----------
+   |
+   = help: Replace with `SkillCombo` (fixable with --fix)
+
+warning[R009]: Local variable "W" is never used [unused-local]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UTBotConfigCW.uc:116:14
+    |
+116 |     local float W, H;
+    |                 -
+    |
+
+warning[R009]: Local variable "H" is never used [unused-local]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UTBotConfigCW.uc:116:17
+    |
+116 |     local float W, H;
+    |                    -
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "ST_SERVER"). [const-name-case]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTBrowserServerGrid.uc:27:1
+   |
+27 | const ST_Server     = 0;
+   | ------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "ST_PING"). [const-name-case]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTBrowserServerGrid.uc:28:1
+   |
+28 | const ST_Ping       = 1;    
+   | ------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "ST_MAP_NAME"). [const-name-case]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTBrowserServerGrid.uc:29:1
+   |
+29 | const ST_MapName    = 2;
+   | ------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "ST_PLAYERS"). [const-name-case]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTBrowserServerGrid.uc:30:1
+   |
+30 | const ST_Players    = 3;
+   | ------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "ST_STATS"). [const-name-case]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTBrowserServerGrid.uc:31:1
+   |
+31 | const ST_Stats      = 4;
+   | ------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "ST_VERSION"). [const-name-case]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTBrowserServerGrid.uc:32:1
+   |
+32 | const ST_Version    = 5;
+   | ------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "ST_PASSWORD"). [const-name-case]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTBrowserServerGrid.uc:33:1
+   |
+33 | const ST_Password   = 6;
+   | ------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "ST_GAME_TYPE"). [const-name-case]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTBrowserServerGrid.uc:34:1
+   |
+34 | const ST_GameType   = 7;
+   | ------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "SORT_TYPE_PATH"). [const-name-case]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTBrowserServerGrid.uc:37:1
+   |
+37 | const SortTypePath      = "UTBrowser.UTBrowserServerGrid SortTypeSave";
+   | -----------------------------------------------------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "SORT_DESCEND_PATH"). [const-name-case]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTBrowserServerGrid.uc:40:1
+   |
+40 | const SortDescendPath   = "UTBrowser.UTBrowserServerGrid SortDescendSave";
+   | --------------------------------------------------------------------------
+   |
+
+warning[S016]: Compare returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UTBrowserServerGrid.uc:158:14
+    |
+158 | function int Compare(UBrowserServerList T, UBrowserServerList B)
+    |              -------
+    |
+
+warning[R018]: MessageBoxDone has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UTBrowserServerGrid.uc:273:3
+    |
+273 | /         {
+274 | |             GetPlayerOwner().ngSecretSet = True;
+275 | |             GetPlayerOwner().SaveConfig();
+276 | |             ReallyJoinServer(ConnectToServer, false, false);
+277 | |         }
+278 | |     }*/
+279 | | }
+    | |_-
+    |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTDMSettingsCWindow.uc:67:1
+   |
+67 | / defaultproperties
+68 | | {
+69 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+ --> ref/v1407-kizoky/UTBrowser/Classes/UTMenuStartMatchCW.uc:3:1
+  |
+3 | / defaultproperties
+4 | | {
+5 | | }
+  | |_-
+  |
+  = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTServerSetupPage.uc:56:20
+   |
+56 |     ControlOffset += (ControlHeight * 1.5);
+   |                       -------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "S" is never used [unused-local]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTSettingsCWindow.uc:56:12
+   |
+56 |     local int S;
+   |               -
+   |
+
+warning[S008]: `case` falls through to the next case; end it with `break` [switch-case-fallthrough]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTStartGameCW.uc:32:7
+   |
+32 |     case DE_Click:
+   |          --------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTStartGameCW.uc:50:40
+   |
+50 |                     if ((GetLevel().Game != None) && (GetLevel().Game.Default.bEnableStatLogging))
+   |                                                       ------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "NewGame" is never used [unused-local]
+  --> ref/v1407-kizoky/UTBrowser/Classes/UTStartGameCW.uc:92:17
+   |
+92 |     local GameInfo NewGame;
+   |                    -------
+   |
+
+warning[R009]: Local variable "Checksum" is never used [unused-local]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UTStartGameCW.uc:116:20
+    |
+116 |     local string URL, Checksum;
+    |                       --------
+    |
+
+warning[R009]: Local variable "NewGame" is never used [unused-local]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UTStartGameCW.uc:117:17
+    |
+117 |     local GameInfo NewGame;
+    |                    -------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UTStartGameCW.uc:138:36
+    |
+138 |     if ((GetLevel().Game != None) && (GetLevel().Game.Default.bEnableStatLogging) && JoinStatsPass != "")
+    |                                       ------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "W" is never used [unused-local]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UTTeamSettingsCWindow.uc:115:14
+    |
+115 |     local float W, H;
+    |                 -
+    |
+
+warning[R009]: Local variable "H" is never used [unused-local]
+   --> ref/v1407-kizoky/UTBrowser/Classes/UTTeamSettingsCWindow.uc:115:17
+    |
+115 |     local float W, H;
+    |                    -
+    |
+
+N001   const-name-case                                10 problems in      1 files
+N004   bool-name-prefix                                6 problems in      5 files
+N006   identifier-case-mismatch                       19 problems in      3 files
+R002   redundant-parentheses                           8 problems in      5 files
+R004   redundant-default-value                         2 problems in      2 files
+R005   empty-defaultproperties                         2 problems in      2 files
+R009   unused-local                                   19 problems in     11 files
+R010   local-set-but-never-used                        1 problems in      1 files
+R018   empty-function-body                             9 problems in      4 files
+S008   switch-case-fallthrough                         2 problems in      2 files
+S010   duplicate-default-property                      1 problems in      1 files
+S016   missing-return                                  1 problems in      1 files
+project: 64 classes
+  classes that extend a class that isn't in the project: 31
+    UBrowserFavoriteServers                       1
+    UBrowserMainClientWindow                      1
+    UBrowserMainWindow                            1
+    UBrowserPageWindow                            1
+    UBrowserServerGrid                            1
+    UBrowserServerList                            1
+    UBrowserServerListWindow                      1
+    UBrowserUpdateServerLink                      1
+    UBrowserUpdateServerWindow                    1
+    UWindowDialogClientWindow                     4
+    UWindowFramedWindow                           3
+    UWindowListBox                                2
+    UWindowListBoxItem                            2
+    UWindowPageControl                            1
+    UWindowScrollingDialogClient                 10
+39 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

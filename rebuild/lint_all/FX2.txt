@@ -1,0 +1,117 @@
+warning[R018]: EndState has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/FX2/Classes/EmitterMuzzleFlash.uc:45:2
+   |
+45 | /     {
+46 | |         //STUB
+47 | |     }
+   | |_____-
+   |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/FX2/Classes/MuzzleFlash01.uc:4:7
+  |
+4 | class MuzzleFlash01 extends xMuzzleFlashEmitter;
+  |       -------------
+  |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/FX2/Classes/MuzzleFlash02.uc:4:7
+  |
+4 | class MuzzleFlash02 extends xMuzzleFlashEmitter;
+  |       -------------
+  |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/FX2/Classes/MuzzleFlash03.uc:4:7
+  |
+4 | class MuzzleFlash03 extends xMuzzleFlashEmitter;
+  |       -------------
+  |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/FX2/Classes/MuzzleSmoke01.uc:1:7
+  |
+1 | class MuzzleSmoke01 extends P2Emitter;
+  |       -------------
+  |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/FX2/Classes/MuzzleSmoke02.uc:4:7
+  |
+4 | class MuzzleSmoke02 extends P2Emitter;
+  |       -------------
+  |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/FX2/Classes/MuzzleSmoke03.uc:4:7
+  |
+4 | class MuzzleSmoke03 extends MuzzleFlashEmitter;
+  |       -------------
+  |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+ --> ref/v1407-kizoky/FX2/Classes/Muzzleflash_light.uc:7:10
+  |
+7 | function tick(float deltatime){
+  |          ----
+  |
+
+warning[R012]: Redundant `self.` qualifier [redundant-self]
+  --> ref/v1407-kizoky/FX2/Classes/Muzzleflash_light.uc:12:3
+   |
+12 |   self.LightBrightness -= 20.0;
+   |   -----
+   |
+   = help: Remove `self.` (fixable with --fix)
+
+warning[R012]: Redundant `self.` qualifier [redundant-self]
+  --> ref/v1407-kizoky/FX2/Classes/Muzzleflash_light.uc:13:7
+   |
+13 |   if (self.LightBrightness <= 0)
+   |       -----
+   |
+   = help: Remove `self.` (fixable with --fix)
+
+warning[R012]: Redundant `self.` qualifier [redundant-self]
+  --> ref/v1407-kizoky/FX2/Classes/Muzzleflash_light.uc:14:6
+   |
+14 |      self.Destroy();
+   |      -----
+   |
+   = help: Remove `self.` (fixable with --fix)
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/FX2/Classes/P2Shell_M79.uc:1:7
+  |
+1 | class P2Shell_M79 extends P2ShellCase;
+  |       -----------
+  |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/FX2/Classes/WeatherZone.uc:61:1
+   |
+61 | / defaultproperties
+62 | | {
+63 | | //  Weather=class'RainEffect'
+64 | | //  ViewOffset=(Z=2000)
+65 | | }
+   | |_-
+   |
+
+N002   function-name-case                              1 problems in      1 files
+N007   class-name-ends-in-digit                        7 problems in      7 files
+R005   empty-defaultproperties                         1 problems in      1 files
+R012   redundant-self                                  3 problems in      1 files
+R018   empty-function-body                             1 problems in      1 files
+project: 36 classes
+  classes that extend a class that isn't in the project: 32
+    Emitter                                       4
+    FireEmitter                                   1
+    Light                                         1
+    MuzzleFlashAttachment                         1
+    P2Emitter                                    10
+    P2ShellCase                                   5
+    Volume                                        1
+    ZoneInfo                                      1
+    xMuzzleFlashEmitter                           8
+3 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

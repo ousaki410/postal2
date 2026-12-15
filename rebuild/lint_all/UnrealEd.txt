@@ -1,0 +1,64 @@
+warning[N004]: Boolean variable name "SwitchRedigest" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/UnrealEd/Classes/MeshEditProps.uc:23:16
+   |
+23 |     var() bool    SwitchRedigest;
+   |                   --------------
+   |
+
+warning[N004]: Boolean variable name "ApplyNewSockets" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/UnrealEd/Classes/MeshEditProps.uc:61:19
+   |
+61 | var(Attach) bool  ApplyNewSockets;          // Explicit switch to apply changes 
+   |                   ---------------
+   |
+
+warning[N004]: Boolean variable name "ContinuousUpdate" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/UnrealEd/Classes/MeshEditProps.uc:62:19
+   |
+62 | var(Attach) bool  ContinuousUpdate;         // Continuous updating (to adjust socket angles interactively)
+   |                   ----------------
+   |
+
+warning[R004]: Redundant specification of default value (false) of variable (ApplyNewSockets) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/UnrealEd/Classes/MeshEditProps.uc:69:2
+   |
+69 |     ApplyNewSockets = false;
+   |     -----------------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (ContinuousUpdate) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/UnrealEd/Classes/MeshEditProps.uc:70:2
+   |
+70 |     ContinuousUpdate = false;
+   |     ------------------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/UnrealEd/Classes/SequEditProps.uc:23:1
+   |
+23 | / defaultproperties
+24 | | {   
+25 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (RootZero) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/UnrealEd/Classes/SkelPrefsEditProps.uc:25:2
+   |
+25 |     RootZero = 0;
+   |     ------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+N004   bool-name-prefix                                3 problems in      1 files
+R004   redundant-default-value                         3 problems in      2 files
+R005   empty-defaultproperties                         1 problems in      1 files
+project: 7 classes
+  classes that extend a class that isn't in the project: 7
+    Actor                                         1
+    EditorEngine                                  1
+    Object                                        5
+4 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

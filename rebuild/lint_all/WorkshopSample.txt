@@ -1,0 +1,220 @@
+warning[R009]: Local variable "j" is never used [unused-local]
+  --> ref/v1407-kizoky/WorkshopSample/Classes/AssetReplacer.uc:73:15
+   |
+73 |     local int i, j;
+   |                  -
+   |
+
+warning[R009]: Local variable "NewName" is never used [unused-local]
+  --> ref/v1407-kizoky/WorkshopSample/Classes/AssetReplacer.uc:76:13
+   |
+76 |     local Name NewName;
+   |                -------
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/WorkshopSample/Classes/DudeOnTheRun.uc:32:27
+   |
+32 |       var string GangName;                    // Attackers will be placed in this gang
+   |  _____________________________________________-
+33 | |                                             // For examples, look in BasePeople and People and check their gang tags
+   | |____________________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/WorkshopSample/Classes/DudeOnTheRun.uc:34:33
+   |
+34 |       var array<string> DaysToUse;            // This attack group will only spawn during DayBases matching one of these UniqueNames.
+   |  _____________________________________________-
+35 | |                                             // For example, an Attack Group with DaysToUse values of "DAY_A","DAY_C" would spawn on
+36 | |                                             // Monday and Wednesday, but not Tuesday or any other day.
+   | |______________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/DudeOnTheRun.uc:143:32
+    |
+143 |       if (Other.Controller != None        // 99.999% of the time, this will be false.
+    |  _________________________________________-
+144 | |                                         // However, it's good practice to check for None
+145 | |                                         // when there's even a slight chance that it could
+146 | |                                         // be None (for instance, if it got destroyed by another P2GameMod)
+147 | |                                         // This helps prevent Accessed None log spam and other errors
+    | |_____________________________________________________________________________________________________-
+    |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/DudeOnTheRun.uc:172:37
+    |
+172 |     local Vector RandDir, HitLocation, HitNormal, SpawnLoc, SpawnLocMin, SpawnLocMax, TraceStart, TraceEnd;
+    |                                        ---------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/DudeOnTheRun.uc:230:23
+    |
+230 |                   SpawnAttempts++;        // Keep track of how many spawn attempts we've done.
+    |  _________________________________________-
+231 | |                                         // If we exceed a certain amount without a successful spawn, abort and try again later.
+    | |_______________________________________________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/DudeOnTheRun.uc:238:47
+    |
+238 |                   SpawnLocMax = RandDir * SpawnRadiusMax;         // This funky equation generates a vector of magnitude SpawnRadiusMax
+    |  _________________________________________________________________-
+239 | |                                                                 // pointing in a random direction from the dude on the z-axis.
+240 | |                                                                 // We'll do a TraceActors along this path, looking for a good place to
+241 | |                                                                 // spawn our bad guys.
+    | |______________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/DudeOnTheRun.uc:334:15
+    |
+334 |                       return;     // Abandon ship! You can use return at any point in your function
+    |  _________________________________-
+335 | |                                 // to quit immediately, even if you're in the middle of a loop
+    | |______________________________________________________________________________________________-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/DudeOnTheRun.uc:369:22
+    |
+369 |           SetUpDudeWanted();  // Set up wanted meter and spawns.
+    |  _____________________________-
+370 | |                             // This function also disables Tick, because once
+371 | |                             // the dude is out of jail he's not going back in
+372 | |                             // unless he's in cuffs
+    | |___________________________________________________-
+    |
+
+warning[N004]: Boolean variable name "CustomGimpClothes" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/WorkshopSample/Classes/SamplePlayerMod.uc:46:10
+   |
+46 | var bool CustomGimpClothes;
+   |          -----------------
+   |
+
+warning[N004]: Boolean variable name "CustomCopClothes" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/WorkshopSample/Classes/SamplePlayerMod.uc:47:10
+   |
+47 | var bool CustomCopClothes;
+   |          ----------------
+   |
+
+warning[N004]: Boolean variable name "CustomDialog" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/WorkshopSample/Classes/SamplePlayerMod.uc:48:10
+   |
+48 | var bool CustomDialog;
+   |          ------------
+   |
+
+warning[N004]: Boolean variable name "CustomHUD" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/WorkshopSample/Classes/SamplePlayerMod.uc:49:10
+   |
+49 | var bool CustomHUD;
+   |          ---------
+   |
+
+warning[R004]: Redundant specification of default value (false) of variable (CustomHUD) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/SamplePlayerMod.uc:244:3
+    |
+244 |      CustomHUD=FALSE
+    |      ---------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (CustomCopClothes) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/SamplePlayerMod.uc:258:3
+    |
+258 |      CustomCopClothes=FALSE
+    |      ----------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (CustomGimpClothes) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/SamplePlayerMod.uc:265:3
+    |
+265 |      CustomGimpClothes=FALSE
+    |      -----------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (CustomDialog) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/SamplePlayerMod.uc:272:3
+    |
+272 |      CustomDialog=FALSE
+    |      ------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/WorkshopSample/Classes/SandboxGame.uc:24:33
+   |
+24 |   var bool bStartingApocalypse;           // Internal flag to start the apocalypse only if the player wants
+   |  _________________________________________-
+25 | |                                         // to do so via cheat. Otherwise, ignores StartApocalypse.
+26 | |                                         // We need this flag or else the apocalypse will start on its own
+27 | |                                         // when the Dude runs over any TriggerApocalypse.
+   | |_________________________________________________________________________________________-
+   |
+
+warning[R017]: WillPlayerBeDivertedHome only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/WorkshopSample/Classes/SandboxGame.uc:94:2
+   |
+94 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: AtPlayerHouse has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/SandboxGame.uc:102:1
+    |
+102 | / {
+103 | |     // STUB - do not attempt to do anything here. Let the dude go about his business.
+104 | | }
+    | |_-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/SandboxGame.uc:195:14
+    |
+195 |                 tempf = (0.5*CAT_MAKE_RANGE_XY);
+    |                          ---------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "Dir" is declared as "dir" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/SandboxGame.uc:208:6
+    |
+208 |                     Dir = vector(catr.Rotation);
+    |                     ---
+    |
+    = help: Replace with `dir` (fixable with --fix)
+
+warning[N006]: "Dir" is declared as "dir" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/WorkshopSample/Classes/SandboxGame.uc:209:39
+    |
+209 |                     catr.Velocity = CAT_RAIN_SPEED * Dir;
+    |                                                      ---
+    |
+    = help: Replace with `dir` (fixable with --fix)
+
+D001   continued-trailing-comment                      8 problems in      2 files
+N004   bool-name-prefix                                4 problems in      1 files
+N006   identifier-case-mismatch                        2 problems in      1 files
+R002   redundant-parentheses                           1 problems in      1 files
+R004   redundant-default-value                         4 problems in      1 files
+R009   unused-local                                    3 problems in      2 files
+R017   redundant-default-return                        1 problems in      1 files
+R018   empty-function-body                             1 problems in      1 files
+project: 16 classes
+  classes that extend a class that isn't in the project: 13
+    AWDude                                        1
+    EmptyGameInfo                                 1
+    P2GameMod                                     9
+    PistolBulletAmmoInv                           1
+    PistolWeapon                                  1
+8 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

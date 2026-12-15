@@ -1,0 +1,582 @@
+warning[R009]: Local variable "p2p" is never used [unused-local]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/CrackolaTrigger.uc:19:17
+   |
+19 |     local P2Player p2p;
+   |                    ---
+   |
+
+warning[R012]: Redundant `self.` qualifier [redundant-self]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/CrackolaTrigger.uc:27:44
+   |
+27 |             MyUseTrigger = Spawn(UseTriggerClass,,, self.Location);
+   |                                                     -----
+   |
+   = help: Remove `self.` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/CrackolaTrigger.uc:74:35
+   |
+74 |             ADanger = spawn(DangerMarker,,,HitLocation);
+   |                                            -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/CrackolaTrigger.uc:75:34
+   |
+75 |             ADanger.CreatorPawn = FPSPawn(InstigatedBy);
+   |                                           ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[R018]: TimerFinished has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EAIController.uc:378:33
+    |
+378 |   function TimerFinished(name ID) {
+    |  _________________________________-
+379 | |     // STUB
+380 | | }
+    | |_-
+    |
+
+warning[R018]: PawnSeen has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EAIController.uc:456:31
+    |
+456 |   function PawnSeen(Pawn Other) {
+    |  _______________________________-
+457 | |     // STUB
+458 | | }
+    | |_-
+    |
+
+warning[R018]: SpeedInterpolationFinished has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EAIController.uc:574:39
+    |
+574 |   function SpeedInterpolationFinished() {
+    |  _______________________________________-
+575 | |     // STUB
+576 | | }
+    | |_-
+    |
+
+warning[R018]: LocationInterpolationFinished has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EAIController.uc:581:42
+    |
+581 |   function LocationInterpolationFinished() {
+    |  __________________________________________-
+582 | |     // STUB
+583 | | }
+    | |_-
+    |
+
+warning[N006]: "Interppct" is declared as "InterpPct" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EAIController.uc:671:13
+    |
+671 |             Interppct = class'P2EMath'.static.SineEaseIn(InterpLocTime,
+    |             ---------
+    |
+    = help: Replace with `InterpPct` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bLogDebug) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EAIController.uc:732:5
+    |
+732 |     bLogDebug=false
+    |     ---------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[S006]: Unreachable code [unreachable-code]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EHandsWeapon.uc:124:5
+    |
+124 | /     if (!bEnhancedMode) {
+125 | |
+126 | |         // All Pawns can only be picked up when dead
+127 | |         if (ClassIsChildOf(Other.class, class'Pawn') && Pawn(Other).Health > 0.0f)
+128 | |             return false;
+129 | |
+130 | |         // And finally if the Actor can only be picked up in Enhanced mode
+131 | |         if (ActorPolicies[Index].bEnhancedModeOnly)
+132 | |             return false;
+133 | |     }
+134 | |
+135 | |     // If we're in enhanced, just let them pickup anything
+136 | |     return true;
+    | |____-
+    |
+
+warning[R018]: LeftClick has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:216:22
+    |
+216 |   function LeftClick() {
+    |  ______________________-
+217 | |     // STUB
+218 | | }
+    | |_-
+    |
+
+warning[R018]: RightClick has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:221:23
+    |
+221 |   function RightClick() {
+    |  _______________________-
+222 | |     // STUB
+223 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "KeyName" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:361:15
+    |
+361 |     local string KeyName, KeyBind;
+    |                  -------
+    |
+
+warning[R009]: Local variable "KeyBind" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:361:24
+    |
+361 |     local string KeyName, KeyBind;
+    |                           -------
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:362:12
+    |
+362 |     local int i;
+    |               -
+    |
+
+warning[S016]: GetFontInfo returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:393:19
+    |
+393 | function FontInfo GetFontInfo()
+    |                   -----------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:403:10
+    |
+403 | function execMenuButton();
+    |          --------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:404:10
+    |
+404 | function execConfirmButton();
+    |          -----------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:405:10
+    |
+405 | function execBackButton();
+    |          --------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:406:10
+    |
+406 | function execMenuUpButton();
+    |          ----------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:407:10
+    |
+407 | function execMenuDownButton();
+    |          ------------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:408:10
+    |
+408 | function execMenuLeftButton();
+    |          ------------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EInteraction.uc:409:10
+    |
+409 | function execMenuRightButton();
+    |          -------------------
+    |
+
+warning[R009]: Local variable "yf" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EMath.uc:259:32
+    |
+259 |     local float rad, vi, g, t, yf;
+    |                                --
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EUtils.uc:317:56
+    |
+317 |     if((W == None) || (P2AmmoInv(W.AmmoType) == None) || (P2AmmoInv(W.AmmoType).bInfinite))
+    |                                                           -------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineInteraction.uc:221:8
+    |
+221 |             || (P2AmmoInv(P2Weapon(MyItem).AmmoType).bInfinite))
+    |                 ----------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "bWidescreen" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineInteraction.uc:373:16
+    |
+373 |     local bool bWidescreen, bFoundButton;
+    |                -----------
+    |
+
+warning[R009]: Local variable "ItemSellPos" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineInteraction.uc:383:30
+    |
+383 |     local vector ItemBuyPos, ItemSellPos, ItemInvPos;
+    |                              -----------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineInteraction.uc:416:27
+    |
+416 |     CanvasDimensions.X = ((4.0f / 3.0f) * Canvas.ClipY);
+    |                           ----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineInteraction.uc:434:74
+    |
+434 |     ItemButtonPos.Y = TopLeft.Y * Canvas.ClipY + (/*ItemButton.Pos.Y +*/ ItemButtonScrollCurOffset) * CanvasDimensions.Y;
+    |                                                                          -------------------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineInteraction.uc:854:10
+    |
+854 | function execMenuButton()
+    |          --------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineInteraction.uc:859:10
+    |
+859 | function execConfirmButton()
+    |          -----------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineInteraction.uc:878:10
+    |
+878 | function execBackButton()
+    |          --------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineInteraction.uc:884:10
+    |
+884 | function execMenuUpButton()
+    |          ----------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineInteraction.uc:888:10
+    |
+888 | function execMenuDownButton()
+    |          ------------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineInteraction.uc:892:10
+    |
+892 | function execMenuLeftButton()
+    |          ------------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineInteraction.uc:902:10
+    |
+902 | function execMenuRightButton()
+    |          -------------------
+    |
+
+warning[R009]: Local variable "j" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc:100:18
+    |
+100 |     local int i, j, DayIndex;
+    |                  -
+    |
+
+warning[R009]: Local variable "gs" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc:101:18
+    |
+101 |     local GameState gs;
+    |                     --
+    |
+
+warning[S004]: Both operands of `&&` are the same [identical-operands]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EVendingMachineTrigger.uc:452:5
+    |
+452 |     if(NewEntry.ItemDescription == "" && NewEntry.ItemDescription == "" && NewEntry.ItemDescription == "")
+    |        ----------------------------------------------------------------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeaponSelectionMenu.uc:181:27
+    |
+181 |     CanvasDimensions.X = ((4.0f / 3.0f) * Canvas.ClipY);
+    |                           ----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeaponSelectionMenu.uc:220:24
+    |
+220 |         bIsWideIcon = (Icon.USize / Icon.VSize == 2);
+    |                        ----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeaponSelectionMenu.uc:221:24
+    |
+221 |         bIsTallIcon = (Icon.VSize / Icon.USize == 2);
+    |                        ----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "j" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeaponSelectionMenu.uc:255:18
+    |
+255 |     local int i, j;
+    |                  -
+    |
+
+warning[R009]: Local variable "SelectedPos" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeaponSelectionMenu.uc:260:27
+    |
+260 |     local vector BasePos, SelectedPos, SelectedPosOffset, FinalPos;
+    |                           -----------
+    |
+
+warning[R009]: Local variable "WheelScale" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeaponSelectionMenu.uc:262:17
+    |
+262 |     local float WheelScale;
+    |                 ----------
+    |
+
+warning[R009]: Local variable "WheelPos" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeaponSelectionMenu.uc:263:18
+    |
+263 |     local vector WheelPos;
+    |                  --------
+    |
+
+warning[R009]: Local variable "SlotRadianInterval" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeaponSelectionMenu.uc:265:17
+    |
+265 |     local float SlotRadianInterval, SlotRadianLength, RenderRadian, WeaponScrollRadian;
+    |                 ------------------
+    |
+
+warning[R009]: Local variable "SlotRadianLength" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeaponSelectionMenu.uc:265:37
+    |
+265 |     local float SlotRadianInterval, SlotRadianLength, RenderRadian, WeaponScrollRadian;
+    |                                     ----------------
+    |
+
+warning[R009]: Local variable "RenderRadian" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeaponSelectionMenu.uc:265:55
+    |
+265 |     local float SlotRadianInterval, SlotRadianLength, RenderRadian, WeaponScrollRadian;
+    |                                                       ------------
+    |
+
+warning[R009]: Local variable "WeaponScrollRadian" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeaponSelectionMenu.uc:265:69
+    |
+265 |     local float SlotRadianInterval, SlotRadianLength, RenderRadian, WeaponScrollRadian;
+    |                                                                     ------------------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeaponSelectionMenu.uc:278:27
+    |
+278 |     CanvasDimensions.X = ((4.0f / 3.0f) * Canvas.ClipY);
+    |                           ----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "BurnCurtime" is declared as "BurnCurTime" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedActor.uc:45:5
+   |
+45 |     BurnCurtime = 0.0f;
+   |     -----------
+   |
+   = help: Replace with `BurnCurTime` (fixable with --fix)
+
+warning[S010]: bEdShouldSnap is assigned more than once; only the last value is used [duplicate-default-property]
+   --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedActor.uc:129:5
+    |
+129 |     bEdShouldSnap=true
+    |     ------------------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedFireEmitter.uc:35:40
+   |
+35 |         Emitters[0].StartSizeRange.X.Max += (2 * SizeChange * DeltaTime);
+   |                                              --------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedFireEmitter.uc:36:40
+   |
+36 |         Emitters[0].StartSizeRange.X.Min += (SizeChange * DeltaTime);
+   |                                              ----------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedFireEmitter.uc:37:44
+   |
+37 |         Emitters[0].StartVelocityRange.Z.Max += (VelZChange * DeltaTime);
+   |                                                  ----------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedFireEmitter.uc:38:44
+   |
+38 |         Emitters[0].StartVelocityRange.Z.Min += (VelZChange * DeltaTime);
+   |                                                  ----------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedFireEmitter.uc:39:45
+   |
+39 |         Emitters[0].InitialParticlesPerSecond += (EmissionChange * DeltaTime);
+   |                                                   --------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedFireEmitter.uc:40:38
+   |
+40 |         Emitters[0].ParticlesPerSecond += (EmissionChange * DeltaTime);
+   |                                            --------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedFireEmitter.uc:42:40
+   |
+42 |         Emitters[1].StartSizeRange.X.Max += (2 * SmokeSizeChange * DeltaTime);
+   |                                              -------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedFireEmitter.uc:43:40
+   |
+43 |         Emitters[1].StartSizeRange.X.Min += (SmokeSizeChange * DeltaTime);
+   |                                              ---------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedFireEmitter.uc:44:44
+   |
+44 |         Emitters[1].StartVelocityRange.Z.Max += (SmokeVelZChange * DeltaTime);
+   |                                                  ---------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedFireEmitter.uc:45:44
+   |
+45 |         Emitters[1].StartVelocityRange.Z.Min += (SmokeVelZChange * DeltaTime);
+   |                                                  ---------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedFireEmitter.uc:46:45
+   |
+46 |         Emitters[1].InitialParticlesPerSecond += (SmokeEmissionChange * DeltaTime);
+   |                                                   -------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/P2EWeedFireEmitter.uc:47:38
+   |
+47 |         Emitters[1].ParticlesPerSecond += (SmokeEmissionChange * DeltaTime);
+   |                                            -------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "j" is never used [unused-local]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/xATFRUSVendingMachine.uc:18:18
+   |
+18 |     local int i, j, DayIndex;
+   |                  -
+   |
+
+warning[R009]: Local variable "gs" is never used [unused-local]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/xATFRUSVendingMachine.uc:19:18
+   |
+19 |     local GameState gs;
+   |                     --
+   |
+
+warning[N004]: Boolean variable name "AddDLCWeapons" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Postal2Extras/Classes/xATFRUSVendingMachine.uc:20:13
+   |
+20 |     local bool AddDLCWeapons;
+   |                -------------
+   |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+ --> ref/v1407-kizoky/Postal2Extras/Classes/xCrackolaVendingMachine.uc:9:12
+  |
+9 |     local int i, j, DayIndex;
+  |               -
+  |
+
+warning[R009]: Local variable "j" is never used [unused-local]
+ --> ref/v1407-kizoky/Postal2Extras/Classes/xCrackolaVendingMachine.uc:9:15
+  |
+9 |     local int i, j, DayIndex;
+  |                  -
+  |
+
+N002   function-name-case                             14 problems in      2 files
+N004   bool-name-prefix                                1 problems in      1 files
+N006   identifier-case-mismatch                        4 problems in      3 files
+R002   redundant-parentheses                          20 problems in      4 files
+R004   redundant-default-value                         1 problems in      1 files
+R009   unused-local                                   21 problems in      8 files
+R012   redundant-self                                  1 problems in      1 files
+R018   empty-function-body                             6 problems in      2 files
+S004   identical-operands                              1 problems in      1 files
+S006   unreachable-code                                1 problems in      1 files
+S010   duplicate-default-property                      1 problems in      1 files
+S016   missing-return                                  1 problems in      1 files
+project: 16 classes
+  classes that extend a class that isn't in the project: 10
+    AIController                                  1
+    ATMTrigger                                    1
+    Actor                                         1
+    FireEmitter                                   1
+    HandsWeapon                                   1
+    Interaction                                   1
+    Object                                        2
+    UseTrigger                                    2
+25 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

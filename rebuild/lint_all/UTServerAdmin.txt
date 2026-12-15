@@ -1,0 +1,302 @@
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/ListItem.uc:206:1
+    |
+206 | / defaultproperties
+207 | | {
+208 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/UTServerAdmin/Classes/UTImageServer.uc:20:1
+   |
+20 | / defaultproperties
+21 | | {
+22 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R010]: Local variable "Pos" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:95:18
+   |
+95 |     local int               i, Pos;
+   |                                ---
+   |
+
+warning[R009]: Local variable "j" is never used [unused-local]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:127:12
+    |
+127 |     local int j;
+    |               -
+    |
+
+warning[S015]: Argument "ExcludeMaps" hides the variable declared on line 10 [shadowed-variable]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:217:36
+    |
+217 | function ApplyMapList(out ListItem ExcludeMaps, out ListItem IncludeMaps, String GameType, String MapListType)
+    |                                    -----------
+    |
+
+warning[S015]: Argument "IncludeMaps" hides the variable declared on line 9 [shadowed-variable]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:217:62
+    |
+217 | function ApplyMapList(out ListItem ExcludeMaps, out ListItem IncludeMaps, String GameType, String MapListType)
+    |                                                              -----------
+    |
+
+warning[S015]: Argument "ExcludeMaps" hides the variable declared on line 10 [shadowed-variable]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:252:41
+    |
+252 | function ReloadExcludeMaps(out ListItem ExcludeMaps, String GameType)
+    |                                         -----------
+    |
+
+warning[R009]: Local variable "MapName" is never used [unused-local]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:255:43
+    |
+255 |     local string FirstMap, NextMap, TestMap, MapName;
+    |                                              -------
+    |
+
+warning[S015]: Argument "ExcludeMaps" hides the variable declared on line 10 [shadowed-variable]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:283:41
+    |
+283 | function ReloadIncludeMaps(out ListItem ExcludeMaps, out ListItem IncludeMaps, String GameType)
+    |                                         -----------
+    |
+
+warning[S015]: Argument "IncludeMaps" hides the variable declared on line 9 [shadowed-variable]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:283:67
+    |
+283 | function ReloadIncludeMaps(out ListItem ExcludeMaps, out ListItem IncludeMaps, String GameType)
+    |                                                                   -----------
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:452:12
+    |
+452 |     local int i;
+    |               -
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:512:12
+    |
+512 |     local int i;
+    |               -
+    |
+
+warning[R010]: Local variable "GameType" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:646:21
+    |
+646 |     local String Page, GameType, TempStr;
+    |                        --------
+    |
+
+warning[R009]: Local variable "TempStr" is never used [unused-local]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:646:31
+    |
+646 |     local String Page, GameType, TempStr;
+    |                                  -------
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:713:12
+    |
+713 |     local int i, PawnCount, j;
+    |               -
+    |
+
+warning[R009]: Local variable "j" is never used [unused-local]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:713:26
+    |
+713 |     local int i, PawnCount, j;
+    |                             -
+    |
+
+warning[S015]: Local variable "ExcludeMaps" hides the variable declared on line 10 [shadowed-variable]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:851:17
+    |
+851 |     local ListItem ExcludeMaps, IncludeMaps;
+    |                    -----------
+    |
+
+warning[S015]: Local variable "IncludeMaps" hides the variable declared on line 9 [shadowed-variable]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:851:30
+    |
+851 |     local ListItem ExcludeMaps, IncludeMaps;
+    |                                 -----------
+    |
+
+warning[R009]: Local variable "TempItem" is never used [unused-local]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:911:17
+    |
+911 |     local ListItem TempItem;
+    |                    --------
+    |
+
+warning[S015]: Local variable "ExcludeMaps" hides the variable declared on line 10 [shadowed-variable]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1117:17
+     |
+1117 |     local ListItem ExcludeMaps, IncludeMaps, TempItem;
+     |                    -----------
+     |
+
+warning[S015]: Local variable "IncludeMaps" hides the variable declared on line 9 [shadowed-variable]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1117:30
+     |
+1117 |     local ListItem ExcludeMaps, IncludeMaps, TempItem;
+     |                                 -----------
+     |
+
+warning[R009]: Local variable "FragName" is never used [unused-local]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1263:25
+     |
+1263 |     local String GameType, FragName, FragLimit, TimeLimit, MaxTeams, FriendlyFire, PlayersBalanceTeams, ForceRespawn;
+     |                            --------
+     |
+
+warning[R009]: Local variable "FragLimit" is never used [unused-local]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1263:35
+     |
+1263 |     local String GameType, FragName, FragLimit, TimeLimit, MaxTeams, FriendlyFire, PlayersBalanceTeams, ForceRespawn;
+     |                                      ---------
+     |
+
+warning[R009]: Local variable "TimeLimit" is never used [unused-local]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1263:46
+     |
+1263 |     local String GameType, FragName, FragLimit, TimeLimit, MaxTeams, FriendlyFire, PlayersBalanceTeams, ForceRespawn;
+     |                                                 ---------
+     |
+
+warning[R009]: Local variable "MaxTeams" is never used [unused-local]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1263:57
+     |
+1263 |     local String GameType, FragName, FragLimit, TimeLimit, MaxTeams, FriendlyFire, PlayersBalanceTeams, ForceRespawn;
+     |                                                            --------
+     |
+
+warning[R009]: Local variable "FriendlyFire" is never used [unused-local]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1263:67
+     |
+1263 |     local String GameType, FragName, FragLimit, TimeLimit, MaxTeams, FriendlyFire, PlayersBalanceTeams, ForceRespawn;
+     |                                                                      ------------
+     |
+
+warning[R009]: Local variable "ForceRespawn" is never used [unused-local]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1263:102
+     |
+1263 |     local String GameType, FragName, FragLimit, TimeLimit, MaxTeams, FriendlyFire, PlayersBalanceTeams, ForceRespawn;
+     |                                                                                                         ------------
+     |
+
+warning[R009]: Local variable "MaxTeams" is never used [unused-local]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1388:57
+     |
+1388 |     local String GameType, FragName, FragLimit, TimeLimit, MaxTeams, FriendlyFire, PlayersBalanceTeams, 
+     |                                                            --------
+     |
+
+warning[R009]: Local variable "UseMapDefaults" is never used [unused-local]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1390:42
+     |
+1390 |     local String MaxPlayers, MaxSpectators, UseMapDefaults;
+     |                                             --------------
+     |
+
+warning[R009]: Local variable "RandomOrder" is never used [unused-local]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1552:52
+     |
+1552 |     local String GameType, AutoFill, AutoAdjustSkill, RandomOrder, BalanceTeams, DumbDown;
+     |                                                       -----------
+     |
+
+warning[R009]: Local variable "DumbDown" is never used [unused-local]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1552:79
+     |
+1552 |     local String GameType, AutoFill, AutoAdjustSkill, RandomOrder, BalanceTeams, DumbDown;
+     |                                                                                  --------
+     |
+
+warning[R009]: Local variable "AdminPassword" is never used [unused-local]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1640:108
+     |
+1640 |     local String ServerName, AdminName, AdminEmail, MOTDLine1, MOTDLine2, MOTDLine3, MOTDLine4, GamePassword, AdminPassword;
+     |                                                                                                               -------------
+     |
+
+warning[S015]: Local variable "AdminPassword" hides the variable declared on line 55 [shadowed-variable]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1640:108
+     |
+1640 |     local String ServerName, AdminName, AdminEmail, MOTDLine1, MOTDLine2, MOTDLine3, MOTDLine4, GamePassword, AdminPassword;
+     |                                                                                                               -------------
+     |
+
+warning[R004]: Redundant specification of default value () of variable (AdminUsername) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1833:2
+     |
+1833 |     AdminUsername=""
+     |     ----------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (AdminPassword) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdmin.uc:1834:2
+     |
+1834 |     AdminPassword=""
+     |     ----------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[R018]: ClientVoiceMessage has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdminSpectator.uc:135:1
+    |
+135 | / {
+136 | |     //Log("Admin Received a ClientVoiceMessage");
+137 | |     // do nothing?
+138 | | }
+    | |_-
+    |
+
+warning[R018]: ReceiveLocalizedMessage has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdminSpectator.uc:141:1
+    |
+141 | / {
+142 | |     //Log("Admin Received a LocalizedMessage");
+143 | |     // do nothing?
+144 | | }
+    | |_-
+    |
+
+warning[R018]: ClientGameEnded has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdminSpectator.uc:147:28
+    |
+147 | function ClientGameEnded() {}
+    |                            --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bVoiceMessages) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UTServerAdmin/Classes/UTServerAdminSpectator.uc:160:2
+    |
+160 |     bVoiceMessages=False
+    |     --------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+R004   redundant-default-value                         3 problems in      2 files
+R005   empty-defaultproperties                         2 problems in      2 files
+R009   unused-local                                   19 problems in      1 files
+R010   local-set-but-never-used                        2 problems in      1 files
+R018   empty-function-body                             3 problems in      1 files
+S015   shadowed-variable                              10 problems in      1 files
+project: 4 classes
+  classes that extend a class that isn't in the project: 4
+    ImageServer                                   1
+    MessagingSpectator                            1
+    Object                                        1
+    WebApplication                                1
+6 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

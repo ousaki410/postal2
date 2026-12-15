@@ -1,0 +1,11 @@
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/AWWrapGame/Classes/DummyClass2.uc:2:7
+  |
+2 | class DummyClass2 extends Info
+  |       -----------
+  |
+
+N007   class-name-ends-in-digit                        1 problems in      1 files
+project: 1 classes
+  classes that extend a class that isn't in the project: 1
+    Info                                          1

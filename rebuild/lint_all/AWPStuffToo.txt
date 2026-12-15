@@ -1,0 +1,23 @@
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+ --> ref/v1407-kizoky/AWPStuffToo/Classes/PitchforkDamage.uc:3:1
+  |
+3 | / defaultproperties
+4 | | {
+5 | | }
+  | |_-
+  |
+  = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+R005   empty-defaultproperties                         1 problems in      1 files
+project: 15 classes
+  classes that extend a class that isn't in the project: 14
+    BludgeonDamage                                2
+    DynamicFireStarterRing                        1
+    ExplodedDamage                                2
+    GrenadeDamage                                 1
+    GrenadeExplosion                              1
+    P2Emitter                                     4
+    P2Explosion                                   1
+    PawnBeatenMarker                              1
+    RocketExplosion                               1
+1 problem can be fixed with `usagi lint --fix` (preview with `--diff`)

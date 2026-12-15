@@ -1,0 +1,1530 @@
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWInventory/Classes/AWGrenadeProjectile.uc:64:24
+   |
+64 |     Super.TakeDamage(Dam, InstigatedBy, hitlocation, momentum, damageType);
+   |                           ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/AWInventory/Classes/AWGrenadeProjectile.uc:67:1
+   |
+67 | / defaultproperties
+68 | | {
+69 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+  --> ref/v1407-kizoky/AWInventory/Classes/AWGrenadeWeapon.uc:22:51
+   |
+22 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+   |                                                      --------
+   |
+
+warning[N006]: "instigatedby" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWInventory/Classes/BossMilkProjectile.uc:23:24
+   |
+23 |     Super.TakeDamage(Dam, instigatedby, hitlocation, momentum, damageType);
+   |                           ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitNorm" is declared as "hitnorm" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadHomingProjectile.uc:140:34
+    |
+140 |             HitActor = Trace(HitLocation, HitNorm, checkpoint, stpt, true);
+    |                                           -------
+    |
+    = help: Replace with `hitnorm` (fixable with --fix)
+
+warning[N006]: "HitNorm" is declared as "hitnorm" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadHomingProjectile.uc:145:53
+    |
+145 |                 spawn(splatmakerclass,self,,HitLocation,rotator(HitNorm));
+    |                                                                 -------
+    |
+    = help: Replace with `hitnorm` (fixable with --fix)
+
+warning[N006]: "velmag" is declared as "VelMag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadHomingProjectile.uc:195:42
+    |
+195 |             Velocity = (vect(1,1,1) - SeekAdjust)*velmag*veldir + SeekAdjust*velmag*seekdir;
+    |                                                   ------
+    |
+    = help: Replace with `VelMag` (fixable with --fix)
+
+warning[N006]: "velmag" is declared as "VelMag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadHomingProjectile.uc:195:69
+    |
+195 |             Velocity = (vect(1,1,1) - SeekAdjust)*velmag*veldir + SeekAdjust*velmag*seekdir;
+    |                                                                              ------
+    |
+    = help: Replace with `VelMag` (fixable with --fix)
+
+warning[N006]: "velmag" is declared as "VelMag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadHomingProjectile.uc:220:6
+    |
+220 |      velmag=800.000000
+    |      ------
+    |
+    = help: Replace with `VelMag` (fixable with --fix)
+
+warning[R010]: Local variable "CheckPawn" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadInv.uc:21:16
+   |
+21 |         local P2Pawn CheckPawn;
+   |                      ---------
+   |
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc:66:16
+   |
+66 |         GenExplosion(HitLocation, vect(0, 0, 1), None);
+   |                      -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+  --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc:67:2
+   |
+67 |     return;
+   |     -------
+   |
+   = help: Remove `return;` (fixable with --fix)
+
+warning[R009]: Local variable "stpt" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc:121:15
+    |
+121 |     local vector stpt, checkpoint, HitLocation, hitnorm;
+    |                  ----
+    |
+
+warning[R009]: Local variable "checkpoint" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc:121:21
+    |
+121 |     local vector stpt, checkpoint, HitLocation, hitnorm;
+    |                        ----------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc:121:33
+    |
+121 |     local vector stpt, checkpoint, HitLocation, hitnorm;
+    |                                    -----------
+    |
+
+warning[R009]: Local variable "hitnorm" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc:121:46
+    |
+121 |     local vector stpt, checkpoint, HitLocation, hitnorm;
+    |                                                 -------
+    |
+
+warning[R009]: Local variable "HitActor" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc:122:14
+    |
+122 |     local Actor HitActor;
+    |                 --------
+    |
+
+warning[N006]: "velmag" is declared as "VelMag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc:201:42
+    |
+201 |             Velocity = (vect(1,1,1) - SeekAdjust)*velmag*veldir + SeekAdjust*velmag*seekdir;
+    |                                                   ------
+    |
+    = help: Replace with `VelMag` (fixable with --fix)
+
+warning[N006]: "velmag" is declared as "VelMag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc:201:69
+    |
+201 |             Velocity = (vect(1,1,1) - SeekAdjust)*velmag*veldir + SeekAdjust*velmag*seekdir;
+    |                                                                              ------
+    |
+    = help: Replace with `VelMag` (fixable with --fix)
+
+warning[N006]: "velmag" is declared as "VelMag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadOrbitDude.uc:235:6
+    |
+235 |      velmag=500.000000
+    |      ------
+    |
+    = help: Replace with `VelMag` (fixable with --fix)
+
+warning[N006]: "FireClass" is declared as "fireclass" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadPickup.uc:67:6
+   |
+67 |      FireClass=Class'AWEffects.GaryBookFire'
+   |      ---------
+   |
+   = help: Replace with `fireclass` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadProjectile.uc:30:6
+   |
+30 |         if(InstigatedBy != None)
+   |            ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadProjectile.uc:31:13
+   |
+31 |             useloc = InstigatedBy.Location;
+   |                      ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[R018]: ProjectileFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadWeapon.uc:120:1
+    |
+120 | / {
+121 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ProjectileAltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadWeapon.uc:125:1
+    |
+125 | / {
+126 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadWeapon.uc:132:15
+    |
+132 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadWeapon.uc:132:28
+    |
+132 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                               ---------
+    |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadWeapon.uc:132:51
+    |
+132 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                                                      --------
+    |
+
+warning[R009]: Local variable "Other" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/GaryHeadWeapon.uc:133:14
+    |
+133 |     local actor Other;
+    |                 -----
+    |
+
+warning[R010]: Local variable "dirt1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc:19:28
+   |
+19 |     local DirtClodsMachineGun dirt1;
+   |                               -----
+   |
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc:20:27
+   |
+20 |     local SparkHitMachineGun spark1;
+   |                              ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc:55:16
+   |
+55 |         NewRot.Roll=(65536*FRand());
+   |                      -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "machetehitwall" is declared as "MacheteHitWall" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc:158:6
+    |
+158 |      machetehitwall=Sound'AWSoundFX.Machete.machetehitwall'
+    |      --------------
+    |
+    = help: Replace with `MacheteHitWall` (fixable with --fix)
+
+warning[N006]: "machetehitbot" is declared as "MacheteHitBot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc:159:6
+    |
+159 |      machetehitbot=Sound'AWSoundFX.Machete.machetehitwall'
+    |      -------------
+    |
+    = help: Replace with `MacheteHitBot` (fixable with --fix)
+
+warning[N006]: "machetehitskel" is declared as "MacheteHitSkel" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteAmmoInv.uc:160:6
+    |
+160 |      machetehitskel=Sound'AWSoundFX.Machete.machetehitwall'
+    |      --------------
+    |
+    = help: Replace with `MacheteHitSkel` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:23:27
+   |
+23 |   var float   FlyingTime;         // Cumulative time it's been flying before. When it passes SeekThrowerTime, that
+   |  _________________________________-
+24 | |                                 // much is subtractive and the blade readjusts to seek the thrower again
+   | |________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:25:30
+   |
+25 |   var float   FlyTimeInterval;    // Time spent flying before you reevaulate whether you've flown enough and it's
+   |  _________________________________-
+26 | |                                 // time to return
+   | |_________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:27:25
+   |
+27 |   var int     FlyTimesLeft;       // Number of times you've been through FlyTimeInterval. When it hits 0, you return
+   |  _________________________________-
+28 | |                                 // Time spent flying unless you bounce is FlyTimeInterval*FlyTimesLeft.
+   | |_______________________________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "usetemp" is never used [unused-local]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:51:12
+   |
+51 |     local int usetemp;
+   |               -------
+   |
+
+warning[R009]: Local variable "vel" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:106:15
+    |
+106 |     local vector vel;
+    |                  ---
+    |
+
+warning[R009]: Local variable "norm" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:107:15
+    |
+107 |     local vector norm;
+    |                  ----
+    |
+
+warning[R009]: Local variable "rot" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:108:15
+    |
+108 |     local vector rot;
+    |                  ---
+    |
+
+warning[R009]: Local variable "impulse" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:119:14
+    |
+119 |     local float impulse;
+    |                 -------
+    |
+
+warning[R009]: Local variable "norm" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:121:15
+    |
+121 |     local vector norm;
+    |                  ----
+    |
+
+warning[N006]: "Hitlocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:131:71
+    |
+131 |         spark1 = spawn(class'Fx.SparkHitProjectile',Owner,,Location,rotator(Hitlocation - location));
+    |                                                                             -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:179:17
+    |
+179 |     local SparkHit spark1;
+    |                    ------
+    |
+
+warning[R009]: Local variable "userot" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:204:16
+    |
+204 |     local rotator userot;
+    |                   ------
+    |
+
+warning[R010]: Local variable "smoke1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:206:28
+    |
+206 |     local SmokeHitPuffGeneric smoke1;
+    |                               ------
+    |
+
+warning[R009]: Local variable "sp" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:207:23
+    |
+207 |     local ScissorsPickup sp;
+    |                          --
+    |
+
+warning[R009]: Local variable "attachb" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:285:13
+    |
+285 |     local name attachb;
+    |                -------
+    |
+
+warning[R009]: Local variable "sp" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:286:24
+    |
+286 |     local AnimNotifyActor sp;
+    |                           --
+    |
+
+warning[R009]: Local variable "checkcoords" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:287:15
+    |
+287 |     local coords checkcoords;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "hitpawn" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:288:15
+    |
+288 |     local P2Pawn hitpawn;
+    |                  -------
+    |
+
+warning[R009]: Local variable "rot" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:289:16
+    |
+289 |     local Rotator rot;
+    |                   ---
+    |
+
+warning[R017]: CanTouchThrower only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:490:2
+    |
+490 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:603:46
+    |
+603 |                 Velocity = (1.0-ReturnRatio)*Velocity + (ReturnRatio)*vmag*toThrower; 
+    |                                                          -----------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "machetehitbot" is declared as "MacheteHitBot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:700:6
+    |
+700 |      machetehitbot=Sound'AWSoundFX.Machete.machetehitwall'
+    |      -------------
+    |
+    = help: Replace with `MacheteHitBot` (fixable with --fix)
+
+warning[N006]: "machetehitskel" is declared as "MacheteHitSkel" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteProjectile.uc:701:6
+    |
+701 |      machetehitskel=Sound'AWSoundFX.Machete.machetehitwall'
+    |      --------------
+    |
+    = help: Replace with `MacheteHitSkel` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:12:24
+   |
+12 |   var bool bStopAtDoor;       // If this is set, then we care about hitting doors first and people
+   |  _____________________________-
+13 | |                             // later. This is really for just the foot. Most of the time we kick doors
+14 | |                             // open. If we directly kick a door open, but a person was on the other side
+15 | |                             // we *don't* want them pissed off (attacking) because we couldn't know they    
+16 | |                             // we're on the other side and for the most part we didn't mean to do that.
+   | |_______________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:17:23
+   |
+17 |   var name Shoot1Anim;        // Based on where you first swing, it will decide from 2 downs, one left or right
+   |  _____________________________-
+18 | |                             // and put the name in here to be used
+   | |__________________________________________________________________-
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "SHOOTDOWN_1"). [const-name-case]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:30:1
+   |
+30 | const SHOOTDOWN1    =   'Shoot1Down1';
+   | --------------------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "SHOOTDOWN_2"). [const-name-case]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:31:1
+   |
+31 | const SHOOTDOWN2    =   'Shoot1Down2';
+   | --------------------------------------
+   |
+
+warning[R007]: Duplicate replication reliability and condition [duplicate-replication-condition]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:35:1
+   |
+35 | / replication
+36 | | {
+37 | |     // Functions called by server on client
+38 | |     reliable if(Role == ROLE_Authority)
+39 | |         ClientMacheteShake;
+40 | |
+41 | |     // Change by NickP: MP fix
+42 | |     // Functions called by server on client
+43 | |     reliable if(Role == ROLE_Authority)
+44 | |         ClientWaitMachete, ClientCatchMachete, ClientThrownEmpty;
+45 | |     // functions client sends to server
+46 | |     reliable if (Role < ROLE_Authority)
+47 | |         ServerThrownEmpty;
+48 | |     // End
+49 | | }
+   | |_-
+   |
+
+warning[S016]: PickFireAnim returns a value, but not every path through it ends in `return` [missing-return]
+  --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:99:25
+   |
+99 | simulated function name PickFireAnim()
+   |                         ------------
+   |
+
+warning[N006]: "hitloc" is declared as "HitLoc" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:120:6
+    |
+120 |         if(hitloc.z > (usecoords.origin.z))
+    |            ------
+    |
+    = help: Replace with `HitLoc` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:120:18
+    |
+120 |         if(hitloc.z > (usecoords.origin.z))
+    |                        ------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:237:15
+    |
+237 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:237:28
+    |
+237 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                               ---------
+    |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:237:51
+    |
+237 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                                                      --------
+    |
+
+warning[R009]: Local variable "Other" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:238:14
+    |
+238 |     local actor Other;
+    |                 -----
+    |
+
+warning[R018]: HitNothing has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:304:1
+    |
+304 | / {
+305 | |     // STUB
+306 | | }
+    | |_-
+    |
+
+warning[R018]: TraceFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:313:1
+    |
+313 | / {
+314 | |     // EMPTY
+315 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:324:17
+    |
+324 |     local P2Player P;
+    |                    -
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:350:25
+    |
+350 |     local PlayerController P;
+    |                            -
+    |
+
+warning[R009]: Local variable "usedist" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:388:14
+    |
+388 |     local float usedist, aimdot, dirdot;
+    |                 -------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:412:29
+    |
+412 |               const DIR_DOT_MAX   =   0.8;    // angle the player is around the character
+    |  _____________________________________________-
+413 | |                                             // if he's off to the side facing the arm, this
+414 | |                                             // allows him to chop off the arm, even though aimdot says
+415 | |                                             // he's aiming straight at the torso (which he is, but an
+416 | |                                             // arm is in the way)
+    | |_________________________________________________________________-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:422:19
+    |
+422 |             if(hitloc.z < (usev.z)
+    |                            ------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "markerpos" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:471:15
+    |
+471 |     local vector markerpos, markerpos2;
+    |                  ---------
+    |
+
+warning[R009]: Local variable "markerpos2" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:471:26
+    |
+471 |     local vector markerpos, markerpos2;
+    |                             ----------
+    |
+
+warning[N004]: Boolean variable name "secondary" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:472:13
+    |
+472 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "secondary" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:472:13
+    |
+472 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "StraightX" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:474:61
+    |
+474 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, StraightX, X,Y,Z, ExtendTrace;
+    |                                                                ---------
+    |
+
+warning[R009]: Local variable "UseTime" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:478:20
+    |
+478 |     local float dist, UseTime, checkdist, fardist;
+    |                       -------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:523:9
+    |
+523 |                 && (!Victims.bStatic)
+    |                     ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:524:9
+    |
+524 |                 && (Victims.bCollideWorld)
+    |                     ---------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: Fire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:700:31
+    |
+700 |     function Fire( float Value ) {}
+    |                                  --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: AltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWInventory/Classes/MacheteWeapon.uc:701:34
+    |
+701 |     function AltFire( float Value ) {}
+    |                                     --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R010]: Local variable "dirt1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc:17:28
+   |
+17 |     local DirtClodsMachineGun dirt1;
+   |                               -----
+   |
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc:18:27
+   |
+18 |     local SparkHitMachineGun spark1;
+   |                              ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc:53:16
+   |
+53 |         NewRot.Roll=(65536*FRand());
+   |                      -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "scythehitwall" is declared as "ScytheHitWall" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheAmmoInv.uc:141:6
+    |
+141 |      scythehitwall=Sound'AWSoundFX.Scythe.scythehitwall'
+    |      -------------
+    |
+    = help: Replace with `ScytheHitWall` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:14:26
+   |
+14 |   var bool    bRecordBounce;      // If this is false, it's too allow it to bounce in a tight area
+   |  _________________________________-
+15 | |                                 // for a while before it counts it. If it's true and it bounces 
+16 | |                                 // it'll count against the number of times it can bounce before it sticks.
+17 | |                                 // This allows a longer time to stay alive in tight areas.
+   | |__________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:23:27
+   |
+23 |   var float   FlyingTime;         // Cumulative time it's been flying before. When it passes SeekThrowerTime, that
+   |  _________________________________-
+24 | |                                 // much is subtractive and the blade readjusts to seek the thrower again
+   | |________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:25:30
+   |
+25 |   var float   FlyTimeInterval;    // Time spent flying before you reevaulate whether you've flown enough and it's
+   |  _________________________________-
+26 | |                                 // time to return
+   | |_________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:27:25
+   |
+27 |   var int     FlyTimesLeft;       // Number of times you've been through FlyTimeInterval. When it hits 0, you return
+   |  _________________________________-
+28 | |                                 // Time spent flying unless you bounce is FlyTimeInterval*FlyTimesLeft.
+   | |_______________________________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "usetemp" is never used [unused-local]
+  --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:51:12
+   |
+51 |     local int usetemp;
+   |               -------
+   |
+
+warning[R009]: Local variable "vel" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:119:15
+    |
+119 |     local vector vel;
+    |                  ---
+    |
+
+warning[R009]: Local variable "norm" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:120:15
+    |
+120 |     local vector norm;
+    |                  ----
+    |
+
+warning[R009]: Local variable "rot" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:121:15
+    |
+121 |     local vector rot;
+    |                  ---
+    |
+
+warning[R009]: Local variable "impulse" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:131:14
+    |
+131 |     local float impulse;
+    |                 -------
+    |
+
+warning[R009]: Local variable "norm" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:133:15
+    |
+133 |     local vector norm;
+    |                  ----
+    |
+
+warning[N006]: "Hitlocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:143:71
+    |
+143 |         spark1 = spawn(class'Fx.SparkHitProjectile',Owner,,Location,rotator(Hitlocation - location));
+    |                                                                             -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:191:17
+    |
+191 |     local SparkHit spark1;
+    |                    ------
+    |
+
+warning[R009]: Local variable "userot" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:216:16
+    |
+216 |     local rotator userot;
+    |                   ------
+    |
+
+warning[R010]: Local variable "smoke1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:218:26
+    |
+218 |     local SmokeHitPuffMelee smoke1;
+    |                             ------
+    |
+
+warning[R009]: Local variable "sp" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:219:23
+    |
+219 |     local ScissorsPickup sp;
+    |                          --
+    |
+
+warning[R009]: Local variable "bDoBounce" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:220:13
+    |
+220 |     local bool bDoBounce;
+    |                ---------
+    |
+
+warning[R010]: Local variable "hitdot" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:222:14
+    |
+222 |     local float hitdot;
+    |                 ------
+    |
+
+warning[R009]: Local variable "attachb" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:274:13
+    |
+274 |     local name attachb;
+    |                -------
+    |
+
+warning[R009]: Local variable "sp" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:275:24
+    |
+275 |     local AnimNotifyActor sp;
+    |                           --
+    |
+
+warning[R009]: Local variable "checkcoords" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:276:15
+    |
+276 |     local coords checkcoords;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "hitpawn" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:277:15
+    |
+277 |     local P2Pawn hitpawn;
+    |                  -------
+    |
+
+warning[R009]: Local variable "rot" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:278:16
+    |
+278 |     local Rotator rot;
+    |                   ---
+    |
+
+warning[R017]: CanTouchThrower only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheProjectile.uc:410:2
+    |
+410 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:13:24
+   |
+13 |   var bool bStopAtDoor;       // If this is set, then we care about hitting doors first and people
+   |  _____________________________-
+14 | |                             // later. This is really for just the foot. Most of the time we kick doors
+15 | |                             // open. If we directly kick a door open, but a person was on the other side
+16 | |                             // we *don't* want them pissed off (attacking) because we couldn't know they    
+17 | |                             // we're on the other side and for the most part we didn't mean to do that.
+   | |_______________________________________________________________________________________________________-
+   |
+
+warning[R007]: Duplicate replication reliability and condition [duplicate-replication-condition]
+  --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:31:1
+   |
+31 | / replication
+32 | | {
+33 | |     // functions client sends to server
+34 | |     reliable if (Role < ROLE_Authority)
+35 | |         ThrowIt;
+36 | |     // Functions called by server on client
+37 | |     reliable if(Role == ROLE_Authority)
+38 | |         ClientScytheShake;
+39 | |
+40 | |     // Change by NickP: MP fix
+41 | |     // functions client sends to server
+42 | |     reliable if (Role < ROLE_Authority)
+43 | |         CoopSwingIt;
+44 | |     // Functions called by server on client
+45 | |     reliable if(Role == ROLE_Authority)
+46 | |         ClientThrownEmpty;
+47 | |     // End
+48 | | }
+   | |_-
+   |
+
+warning[R007]: Duplicate replication reliability and condition [duplicate-replication-condition]
+  --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:31:1
+   |
+31 | / replication
+32 | | {
+33 | |     // functions client sends to server
+34 | |     reliable if (Role < ROLE_Authority)
+35 | |         ThrowIt;
+36 | |     // Functions called by server on client
+37 | |     reliable if(Role == ROLE_Authority)
+38 | |         ClientScytheShake;
+39 | |
+40 | |     // Change by NickP: MP fix
+41 | |     // functions client sends to server
+42 | |     reliable if (Role < ROLE_Authority)
+43 | |         CoopSwingIt;
+44 | |     // Functions called by server on client
+45 | |     reliable if(Role == ROLE_Authority)
+46 | |         ClientThrownEmpty;
+47 | |     // End
+48 | | }
+   | |_-
+   |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:133:15
+    |
+133 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:133:28
+    |
+133 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                               ---------
+    |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:133:51
+    |
+133 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                                                      --------
+    |
+
+warning[R009]: Local variable "Other" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:134:14
+    |
+134 |     local actor Other;
+    |                 -----
+    |
+
+warning[R018]: HitNothing has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:204:1
+    |
+204 | / {
+205 | |     // STUB
+206 | | }
+    | |_-
+    |
+
+warning[R018]: TraceFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:213:1
+    |
+213 | / {
+214 | |     // EMPTY
+215 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:225:17
+    |
+225 |     local P2Player P;
+    |                    -
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:241:25
+    |
+241 |     local PlayerController P;
+    |                            -
+    |
+
+warning[R009]: Local variable "markerpos" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:437:15
+    |
+437 |     local vector markerpos, markerpos2;
+    |                  ---------
+    |
+
+warning[R009]: Local variable "markerpos2" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:437:26
+    |
+437 |     local vector markerpos, markerpos2;
+    |                             ----------
+    |
+
+warning[N004]: Boolean variable name "secondary" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:438:13
+    |
+438 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "secondary" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:438:13
+    |
+438 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "StraightX" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:440:61
+    |
+440 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, StraightX, X,Y,Z, ExtendTrace;
+    |                                                                ---------
+    |
+
+warning[R009]: Local variable "SeverHit" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:448:13
+    |
+448 |     local byte SeverHit;
+    |                --------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:488:9
+    |
+488 |                 && (!Victims.bStatic)
+    |                     ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:489:9
+    |
+489 |                 && (Victims.bCollideWorld)
+    |                     ---------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R010]: Local variable "bForce" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:650:13
+    |
+650 |     local bool bForce, bForceAlt;
+    |                ------
+    |
+
+warning[R010]: Local variable "bForceAlt" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:650:21
+    |
+650 |     local bool bForce, bForceAlt;
+    |                        ---------
+    |
+
+warning[R018]: ClientIdleCheckFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:721:1
+    |
+721 | / {
+722 | |     // STUB
+723 | | }
+    | |_-
+    |
+
+warning[S010]: BobDamping is assigned more than once; only the last value is used [duplicate-default-property]
+   --> ref/v1407-kizoky/AWInventory/Classes/ScytheWeapon.uc:989:3
+    |
+989 |      BobDamping=1.10
+    |      ---------------
+    |
+
+warning[R010]: Local variable "dirt1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc:18:28
+   |
+18 |     local DirtClodsMachineGun dirt1;
+   |                               -----
+   |
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc:19:27
+   |
+19 |     local SparkHitMachineGun spark1;
+   |                              ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWInventory/Classes/SledgeAmmoInv.uc:54:16
+   |
+54 |         NewRot.Roll=(65536*FRand());
+   |                      -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:14:26
+   |
+14 |   var bool    bRecordBounce;      // If this is false, it's too allow it to bounce in a tight area
+   |  _________________________________-
+15 | |                                 // for a while before it counts it. If it's true and it bounces 
+16 | |                                 // it'll count against the number of times it can bounce before it sticks.
+17 | |                                 // This allows a longer time to stay alive in tight areas.
+   | |__________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:23:27
+   |
+23 |   var float   FlyingTime;         // Cumulative time it's been flying before. When it passes SeekThrowerTime, that
+   |  _________________________________-
+24 | |                                 // much is subtractive and the blade readjusts to seek the thrower again
+   | |________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:25:30
+   |
+25 |   var float   FlyTimeInterval;    // Time spent flying before you reevaulate whether you've flown enough and it's
+   |  _________________________________-
+26 | |                                 // time to return
+   | |_________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:27:25
+   |
+27 |   var int     FlyTimesLeft;       // Number of times you've been through FlyTimeInterval. When it hits 0, you return
+   |  _________________________________-
+28 | |                                 // Time spent flying unless you bounce is FlyTimeInterval*FlyTimesLeft.
+   | |_______________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:37:25
+   |
+37 |   var bool bMadePickup;           // If we made the pickup we're ready to die. Sometimes you can
+   |  _________________________________-
+38 | |                                 // try to throw the sledge right into someone and it makes it all in PostBeginPlay
+39 | |                                 // but then if we destroy it now, the weapon will think we through it invalidly
+40 | |                                 // into a wall, and leave you with the sledge even though the pickup was made.
+41 | |                                 // We mark it with this in case it happens within the spawn.
+   | |____________________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "usetemp" is never used [unused-local]
+  --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:58:12
+   |
+58 |     local int usetemp;
+   |               -------
+   |
+
+warning[R009]: Local variable "impulse" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:149:14
+    |
+149 |     local float impulse;
+    |                 -------
+    |
+
+warning[R009]: Local variable "norm" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:151:15
+    |
+151 |     local vector norm;
+    |                  ----
+    |
+
+warning[N006]: "Hitlocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:161:71
+    |
+161 |         spark1 = spawn(class'Fx.SparkHitProjectile',Owner,,Location,rotator(Hitlocation - location));
+    |                                                                             -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:202:30
+    |
+202 |             siderand = SIDE_RAND_MAG*(Frand());
+    |                                       -------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:206:18
+    |
+206 |                 usemom.x += (siderand*oldmom.y);
+    |                              -----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:207:18
+    |
+207 |                 usemom.y += (-siderand*oldmom.x);
+    |                              ------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:212:18
+    |
+212 |                 usemom.x += (-siderand*oldmom.y);
+    |                              ------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:213:18
+    |
+213 |                 usemom.y += (siderand*oldmom.x);
+    |                              -----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:251:17
+    |
+251 |     local SparkHit spark1;
+    |                    ------
+    |
+
+warning[R009]: Local variable "userot" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:269:16
+    |
+269 |     local rotator userot;
+    |                   ------
+    |
+
+warning[R010]: Local variable "smoke1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:271:26
+    |
+271 |     local SmokeHitPuffMelee smoke1;
+    |                             ------
+    |
+
+warning[R009]: Local variable "sp" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:272:23
+    |
+272 |     local ScissorsPickup sp;
+    |                          --
+    |
+
+warning[R009]: Local variable "bDoBounce" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:273:13
+    |
+273 |     local bool bDoBounce;
+    |                ---------
+    |
+
+warning[R009]: Local variable "attachb" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:346:13
+    |
+346 |     local name attachb;
+    |                -------
+    |
+
+warning[R009]: Local variable "sp" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:347:24
+    |
+347 |     local AnimNotifyActor sp;
+    |                           --
+    |
+
+warning[R009]: Local variable "checkcoords" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:348:15
+    |
+348 |     local coords checkcoords;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "hitpawn" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:349:15
+    |
+349 |     local P2Pawn hitpawn;
+    |                  -------
+    |
+
+warning[R009]: Local variable "rot" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:350:16
+    |
+350 |     local Rotator rot;
+    |                   ---
+    |
+
+warning[R017]: CanTouchThrower only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeProjectile.uc:513:2
+    |
+513 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:14:24
+   |
+14 |   var bool bStopAtDoor;       // If this is set, then we care about hitting doors first and people
+   |  _____________________________-
+15 | |                             // later. This is really for just the foot. Most of the time we kick doors
+16 | |                             // open. If we directly kick a door open, but a person was on the other side
+17 | |                             // we *don't* want them pissed off (attacking) because we couldn't know they    
+18 | |                             // we're on the other side and for the most part we didn't mean to do that.
+   | |_______________________________________________________________________________________________________-
+   |
+
+warning[R007]: Duplicate replication reliability and condition [duplicate-replication-condition]
+  --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:26:1
+   |
+26 | / replication
+27 | | {
+28 | |     // functions client sends to server
+29 | |     reliable if (Role < ROLE_Authority)
+30 | |         ThrowIt, SwingIt;
+31 | |     // Functions called by server on client
+32 | |     reliable if(Role == ROLE_Authority)
+33 | |         ClientHammerShake;
+34 | |
+35 | |     // Change by NickP: MP fix
+36 | |     // Functions called by server on client
+37 | |     reliable if(Role == ROLE_Authority)
+38 | |         ClientThrownEmpty;
+39 | |     // End
+40 | | }
+   | |_-
+   |
+
+warning[R018]: HitNothing has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:122:1
+    |
+122 | / {
+123 | |     // STUB
+124 | | }
+    | |_-
+    |
+
+warning[R018]: TraceFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:131:1
+    |
+131 | / {
+132 | |     // EMPTY
+133 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:142:17
+    |
+142 |     local P2Player P;
+    |                    -
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:158:25
+    |
+158 |     local PlayerController P;
+    |                            -
+    |
+
+warning[R009]: Local variable "markerpos" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:348:15
+    |
+348 |     local vector markerpos, markerpos2;
+    |                  ---------
+    |
+
+warning[R009]: Local variable "markerpos2" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:348:26
+    |
+348 |     local vector markerpos, markerpos2;
+    |                             ----------
+    |
+
+warning[N004]: Boolean variable name "secondary" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:349:13
+    |
+349 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "secondary" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:349:13
+    |
+349 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:351:15
+    |
+351 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, StraightX, X,Y,Z, ExtendTrace;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "StraightX" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:351:61
+    |
+351 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, StraightX, X,Y,Z, ExtendTrace;
+    |                                                                ---------
+    |
+
+warning[R009]: Local variable "UseTime" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:355:20
+    |
+355 |     local float dist, UseTime, checkdist, fardist;
+    |                       -------
+    |
+
+warning[R009]: Local variable "SeverHit" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:359:13
+    |
+359 |     local byte SeverHit;
+    |                --------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:404:9
+    |
+404 |                 && (!Victims.bStatic)
+    |                     ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:405:9
+    |
+405 |                 && (Victims.bCollideWorld)
+    |                     ---------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:528:15
+    |
+528 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:528:28
+    |
+528 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                               ---------
+    |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:528:51
+    |
+528 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                                                      --------
+    |
+
+warning[R009]: Local variable "Other" is never used [unused-local]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:529:14
+    |
+529 |     local actor Other;
+    |                 -----
+    |
+
+warning[R010]: Local variable "bForce" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:652:13
+    |
+652 |     local bool bForce, bForceAlt;
+    |                ------
+    |
+
+warning[R010]: Local variable "bForceAlt" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:652:21
+    |
+652 |     local bool bForce, bForceAlt;
+    |                        ---------
+    |
+
+warning[R018]: ClientIdleCheckFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWInventory/Classes/SledgeWeapon.uc:726:1
+    |
+726 | / {
+727 | |     // STUB
+728 | | }
+    | |_-
+    |
+
+D001   continued-trailing-comment                     17 problems in      6 files
+N001   const-name-case                                 2 problems in      1 files
+N004   bool-name-prefix                                3 problems in      3 files
+N006   identifier-case-mismatch                       24 problems in     12 files
+R002   redundant-parentheses                          17 problems in      8 files
+R005   empty-defaultproperties                         1 problems in      1 files
+R007   duplicate-replication-condition                 4 problems in      3 files
+R009   unused-local                                   84 problems in      9 files
+R010   local-set-but-never-used                       18 problems in      9 files
+R013   redundant-return                                1 problems in      1 files
+R017   redundant-default-return                        3 problems in      3 files
+R018   empty-function-body                            12 problems in      4 files
+S010   duplicate-default-property                      1 problems in      1 files
+S016   missing-return                                  1 problems in      1 files
+project: 31 classes
+  classes that extend a class that isn't in the project: 27
+    GrenadeProjectile                             1
+    GrenadeWeapon                                 1
+    InfiniteAmmoInv                               4
+    Keypoint                                      1
+    OwnedInv                                      2
+    OwnedPickup                                   2
+    P2BloodWeapon                                 3
+    P2BloodWeaponPickup                           3
+    P2Projectile                                  3
+    P2Weapon                                      1
+    P2WeaponAttachment                            4
+    VomitProjectile                               2
+50 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

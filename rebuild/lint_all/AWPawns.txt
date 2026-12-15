@@ -1,0 +1,2437 @@
+warning[R018]: AskWhereAttackerIs has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWBystanderController.uc:26:1
+   |
+26 | / {
+27 | |     // STUB needs this or it can crash when changing states from RecognizeAttacker
+28 | | }
+   | |_-
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWBystanderController.uc:36:18
+   |
+36 |     DangerPos.x += ((Rand(256)) - 128);
+   |                     -----------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWBystanderController.uc:36:19
+   |
+36 |     DangerPos.x += ((Rand(256)) - 128);
+   |                      ---------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWBystanderController.uc:37:18
+   |
+37 |     DangerPos.y += ((Rand(256)) - 128);
+   |                     -----------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWBystanderController.uc:37:19
+   |
+37 |     DangerPos.y += ((Rand(256)) - 128);
+   |                      ---------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "keepp" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWBystanderController.uc:104:16
+    |
+104 |     local FPSPawn keepp, PlayerP;
+    |                   -----
+    |
+
+warning[R009]: Local variable "PlayerP" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWBystanderController.uc:104:23
+    |
+104 |     local FPSPawn keepp, PlayerP;
+    |                          -------
+    |
+
+warning[R010]: Local variable "useproj" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWBystanderController.uc:178:19
+    |
+178 |     local Projectile useproj;
+    |                      -------
+    |
+
+warning[R018]: DidBlockMelee has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWBystanderController.uc:220:1
+    |
+220 | / {
+221 | |     // STUB
+222 | | }
+    | |_-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:19:23
+   |
+19 |   var bool bForceRun;         // If, after something important happened and we go
+   |  _____________________________-
+20 | |                             // to a think state that may randomly stop or run, this can
+21 | |                             // force it to run once, then get reset
+   | |___________________________________________________________________-
+   |
+
+warning[R010]: Local variable "gamediff" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:85:14
+   |
+85 |     local float gamediff, diffoffset, oldhealth, newhealth;
+   |                 --------
+   |
+
+warning[R009]: Local variable "oldhealth" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:85:36
+   |
+85 |     local float gamediff, diffoffset, oldhealth, newhealth;
+   |                                       ---------
+   |
+
+warning[R009]: Local variable "newhealth" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:85:47
+   |
+85 |     local float gamediff, diffoffset, oldhealth, newhealth;
+   |                                                  ---------
+   |
+
+warning[R009]: Local variable "Mikey" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:86:22
+   |
+86 |     local AWCowBossPawn Mikey;
+   |                         -----
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:100:41
+    |
+100 |         AWCowBossPawn(MyPawn).GenAnimSpeed+= (diffoffset*DIFF_CHANGE_ANIM_SPEED);
+    |                                               ---------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "PlayerP" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:149:23
+    |
+149 |     local FPSPawn keepp, PlayerP;
+    |                          -------
+    |
+
+warning[S016]: Say returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:210:16
+    |
+210 | function float Say(out P2Dialog.SLine line, optional bool bImportant, 
+    |                ---
+    |
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:241:58
+    |
+241 |         Super.NotifyTakeHit(InstigatedBy, HitLocation, Damage, DamageType, Momentum);
+    |                                                                ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:247:10
+    |
+247 | function damageAttitudeTo(pawn Other, float Damage)
+    |          ----------------
+    |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:249:15
+    |
+249 |     local vector dir;
+    |                  ---
+    |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:273:2
+    |
+273 |     return;
+    |     -------
+    |
+    = help: Remove `return;` (fixable with --fix)
+
+warning[R009]: Local variable "HitMomentum" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:334:15
+    |
+334 |     local vector HitMomentum, HitLocation, Rot, dir;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:334:28
+    |
+334 |     local vector HitMomentum, HitLocation, Rot, dir;
+    |                               -----------
+    |
+
+warning[R009]: Local variable "Rot" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:334:41
+    |
+334 |     local vector HitMomentum, HitLocation, Rot, dir;
+    |                                            ---
+    |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:334:46
+    |
+334 |     local vector HitMomentum, HitLocation, Rot, dir;
+    |                                                 ---
+    |
+
+warning[R009]: Local variable "otherpawn" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:335:16
+    |
+335 |     local FPSPawn otherpawn;
+    |                   ---------
+    |
+
+warning[R009]: Local variable "fcheck" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:336:14
+    |
+336 |     local float fcheck, usedam, dot1;
+    |                 ------
+    |
+
+warning[R009]: Local variable "usedam" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:336:22
+    |
+336 |     local float fcheck, usedam, dot1;
+    |                         ------
+    |
+
+warning[R009]: Local variable "dot1" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:336:30
+    |
+336 |     local float fcheck, usedam, dot1;
+    |                                 ----
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:370:28
+    |
+370 |     local vector HitMomentum, HitLocation, Rot, dir;
+    |                               -----------
+    |
+
+warning[R009]: Local variable "fcheck" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:372:14
+    |
+372 |     local float fcheck, usedam, dot1;
+    |                 ------
+    |
+
+warning[R009]: Local variable "startdir" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:769:16
+    |
+769 |         local vector startdir, usevect;
+    |                      --------
+    |
+
+warning[R009]: Local variable "usevect" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:769:26
+    |
+769 |         local vector startdir, usevect;
+    |                                -------
+    |
+
+warning[R009]: Local variable "HitMomentum" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:784:16
+    |
+784 |         local vector HitMomentum, HitLocation;
+    |                      -----------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:784:29
+    |
+784 |         local vector HitMomentum, HitLocation;
+    |                                   -----------
+    |
+
+warning[R009]: Local variable "fcheck" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:786:15
+    |
+786 |         local float fcheck;
+    |                     ------
+    |
+
+warning[R009]: Local variable "StateChange" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossController.uc:994:14
+    |
+994 |         local byte StateChange;
+    |                    -----------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "BONE_UTTER_1"). [const-name-case]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:78:1
+   |
+78 | const BONE_UTTER1       =   'Dummy03';  // utter1
+   | --------------------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "BONE_UTTER_2"). [const-name-case]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:79:1
+   |
+79 | const BONE_UTTER2       =   'Dummy05';  // utter2
+   | --------------------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "BONE_UTTER_3"). [const-name-case]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:80:1
+   |
+80 | const BONE_UTTER3       =   'Dummy04';  // utter3
+   | --------------------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "BONE_UTTER_4"). [const-name-case]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:81:1
+   |
+81 | const BONE_UTTER4       =   'Dummy06';  // utter4
+   | --------------------------------------
+   |
+
+warning[R010]: Local variable "gamediff" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:124:14
+    |
+124 |     local float gamediff, diffoffset;
+    |                 --------
+    |
+
+warning[R009]: Local variable "bLudicrousHealth" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:126:13
+    |
+126 |     local bool bLudicrousHealth;
+    |                ----------------
+    |
+
+warning[R018]: SwapToBurnVictim has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:238:1
+    |
+238 | / {
+239 | |     // STUBBED out for the moment on cows
+240 | | }
+    | |_-
+    |
+
+warning[N006]: "Con" is declared as "con" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:253:23
+    |
+253 |         if(con.bIsPlayer && Con.Pawn!=None
+    |                             ---
+    |
+    = help: Replace with `con` (fixable with --fix)
+
+warning[N006]: "Con" is declared as "con" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:254:7
+    |
+254 |             && Con.Pawn.Physics != PHYS_FALLING)
+    |                ---
+    |
+    = help: Replace with `con` (fixable with --fix)
+
+warning[R018]: SetInfected has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:278:1
+    |
+278 | / {
+279 | |     // STUB
+280 | | }
+    | |_-
+    |
+
+warning[N006]: "damage" is declared as "Damage" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:386:18
+    |
+386 |             AbsorbDamage+=damage;
+    |                           ------
+    |
+    = help: Replace with `Damage` (fixable with --fix)
+
+warning[R010]: Local variable "BlendTime" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:623:26
+    |
+623 |     local float BlendAlpha, BlendTime;
+    |                             ---------
+    |
+
+warning[R009]: Local variable "useloc" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:875:15
+    |
+875 |     local vector useloc;
+    |                  ------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:900:27
+    |
+900 |             usev = milkproj.Speed*(vector(Rotation));
+    |                                    ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "dialogclass" is declared as "DialogClass" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:1145:6
+     |
+1145 |      dialogclass=Class'AWPawns.DialogCowBoss'
+     |      -----------
+     |
+     = help: Replace with `DialogClass` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bFireFootsteps) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowBossPawn.uc:1163:3
+     |
+1163 |      bFireFootsteps=False
+     |      --------------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:14:23
+   |
+14 |   var bool bForceRun;         // If, after something important happened and we go
+   |  _____________________________-
+15 | |                             // to a think state that may randomly stop or run, this can
+16 | |                             // force it to run once, then get reset
+   | |___________________________________________________________________-
+   |
+
+warning[R009]: Local variable "PlayerP" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:64:23
+   |
+64 |     local FPSPawn keepp, PlayerP;
+   |                          -------
+   |
+
+warning[N006]: "instigatedBy" is declared as "InstigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:101:7
+    |
+101 |     if ( instigatedBy != pawn 
+    |          ------------
+    |
+    = help: Replace with `InstigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:104:21
+    |
+104 |         if(ClassIsChildOf(damagetype, class'BurnedDamage')
+    |                           ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:105:22
+    |
+105 |             || ClassIsChildOf(damagetype, class'BurnedDamage')
+    |                               ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:106:22
+    |
+106 |             || ClassIsChildOf(damagetype, class'AnthDamage')
+    |                               ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:107:22
+    |
+107 |             || ClassIsChildOf(damagetype, class'ElectricalDamage'))
+    |                               ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "instigatedBy" is declared as "InstigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:110:20
+    |
+110 |         damageAttitudeTo(instigatedBy, Damage);
+    |                          ------------
+    |
+    = help: Replace with `InstigatedBy` (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:117:10
+    |
+117 | function damageAttitudeTo(pawn Other, float Damage)
+    |          ----------------
+    |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:119:15
+    |
+119 |     local vector dir;
+    |                  ---
+    |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:149:2
+    |
+149 |     return;
+    |     -------
+    |
+    = help: Remove `return;` (fixable with --fix)
+
+warning[R009]: Local variable "fcheck" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:172:14
+    |
+172 |     local float fcheck;
+    |                 ------
+    |
+
+warning[R009]: Local variable "fcheck" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:186:14
+    |
+186 |     local float fcheck;
+    |                 ------
+    |
+
+warning[R009]: Local variable "HitMomentum" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:229:15
+    |
+229 |     local vector HitMomentum, HitLocation, Rot, dir;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:229:28
+    |
+229 |     local vector HitMomentum, HitLocation, Rot, dir;
+    |                               -----------
+    |
+
+warning[R009]: Local variable "otherpawn" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:230:16
+    |
+230 |     local FPSPawn otherpawn;
+    |                   ---------
+    |
+
+warning[R009]: Local variable "fcheck" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:231:14
+    |
+231 |     local float fcheck, usedam, dot1;
+    |                 ------
+    |
+
+warning[R009]: Local variable "usedam" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:231:22
+    |
+231 |     local float fcheck, usedam, dot1;
+    |                         ------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:257:28
+    |
+257 |     local vector HitMomentum, HitLocation, Rot, dir;
+    |                               -----------
+    |
+
+warning[R009]: Local variable "fcheck" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:259:14
+    |
+259 |     local float fcheck, usedam, dot1;
+    |                 ------
+    |
+
+warning[R009]: Local variable "startdir" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:580:16
+    |
+580 |         local vector startdir, usevect;
+    |                      --------
+    |
+
+warning[R009]: Local variable "usevect" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:580:26
+    |
+580 |         local vector startdir, usevect;
+    |                                -------
+    |
+
+warning[R009]: Local variable "HitMomentum" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:596:16
+    |
+596 |         local vector HitMomentum, HitLocation;
+    |                      -----------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:596:29
+    |
+596 |         local vector HitMomentum, HitLocation;
+    |                                   -----------
+    |
+
+warning[R009]: Local variable "fcheck" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowController.uc:598:15
+    |
+598 |         local float fcheck;
+    |                     ------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryController.uc:25:24
+   |
+25 |   var bool bWalkAttack;       // Walks slowly towards you and then blows up on contact, if this
+   |  _____________________________-
+26 | |                             // is false, the *run* towards you and then blow up
+   | |_______________________________________________________________________________-
+   |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryController.uc:35:10
+   |
+35 | function damageAttitudeTo(pawn Other, float Damage)
+   |          ----------------
+   |
+
+warning[R018]: CheckObservePawnLooks has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryController.uc:64:1
+   |
+64 | / {
+65 | |     // STUB
+66 | | }
+   | |_-
+   |
+
+warning[R018]: CatchOnFire has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryController.uc:72:1
+   |
+72 | / {
+73 | |     // STUB
+74 | | }
+   | |_-
+   |
+
+warning[R018]: ChemicalInfection has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryController.uc:80:1
+   |
+80 | / {
+81 | |     // STUB
+82 | | }
+   | |_-
+   |
+
+warning[R018]: WingedByRifle has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryController.uc:88:1
+   |
+88 | / {
+89 | |     // STUB
+90 | | }
+   | |_-
+   |
+
+warning[R018]: GetReadyToReactToDanger has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryController.uc:100:1
+    |
+100 | / {
+101 | |     // STUB
+102 | | }
+    | |_-
+    |
+
+warning[R018]: ForceGetDown has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryController.uc:108:1
+    |
+108 | / {
+109 | |     // STUB
+110 | | }
+    | |_-
+    |
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryPawn.uc:32:16
+   |
+32 |             ExplodeHead(HitLocation, Momentum);
+   |                         -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowHeadGaryPawn.uc:32:29
+   |
+32 |             ExplodeHead(HitLocation, Momentum);
+   |                                      --------
+   |
+   = help: Replace with `momentum` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:29:33
+   |
+29 |   var float HeadExplodeMaxDist2;      // max distance you can be away from the cow and explode damage 2 will still
+   |  _____________________________________-
+30 | |                                     // blow up the head
+   | |_______________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:48:21
+   |
+48 |   var bool bZombie;           // Zombie cows (mad cows), don't take damage from anything, but having their
+   |  _____________________________-
+49 | |                             // head exploded. But they do bleed when shot/cut
+   | |_____________________________________________________________________________-
+   |
+
+warning[R018]: SwapToBurnVictim has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:156:1
+    |
+156 | / {
+157 | |     // STUBBED out for the moment on cows
+158 | | }
+    | |_-
+    |
+
+warning[N006]: "Con" is declared as "con" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:171:23
+    |
+171 |         if(con.bIsPlayer && Con.Pawn!=None
+    |                             ---
+    |
+    = help: Replace with `con` (fixable with --fix)
+
+warning[N006]: "Con" is declared as "con" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:172:7
+    |
+172 |             && Con.Pawn.Physics != PHYS_FALLING)
+    |                ---
+    |
+    = help: Replace with `con` (fixable with --fix)
+
+warning[R018]: SetInfected has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:196:1
+    |
+196 | / {
+197 | |     // STUB
+198 | | }
+    | |_-
+    |
+
+warning[S003]: Variable is assigned to itself [self-assignment]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:359:4
+    |
+359 |             usemom = usemom;
+    |             ---------------
+    |
+
+warning[R009]: Local variable "tempf" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:465:14
+    |
+465 |     local float tempf;
+    |                 -----
+    |
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:523:20
+    |
+523 |     if(ClassIsChildOf(DamageType, class'BloodMakingDamage'))
+    |                       ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:529:23
+    |
+529 |                 if(ClassIsChildOf(DamageType, class'ScytheDamage'))
+    |                                   ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[R009]: Local variable "returnDamage" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:561:12
+    |
+561 |     local int returnDamage;
+    |               ------------
+    |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:595:46
+    |
+595 |     Damage = ModifyDamageByBodyLocation(Damage, InstigatedBy, HitLocation, momentum, DamageType, HeadShot);
+    |                                                 ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:595:60
+    |
+595 |     Damage = ModifyDamageByBodyLocation(Damage, InstigatedBy, HitLocation, momentum, DamageType, HeadShot);
+    |                                                               -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:595:83
+    |
+595 |     Damage = ModifyDamageByBodyLocation(Damage, InstigatedBy, HitLocation, momentum, DamageType, HeadShot);
+    |                                                                                      ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:610:18
+    |
+610 |     bAlreadyDead = (Health <= 0);
+    |                     -----------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:635:69
+    |
+635 |     actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+    |                                                                        -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:635:82
+    |
+635 |     actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+    |                                                                                     --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:635:92
+    |
+635 |     actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+    |                                                                                               ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:641:8
+    |
+641 |         if ( HitLocation == vect(0,0,0) )
+    |              -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:642:4
+    |
+642 |             HitLocation = Location;
+    |             -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:646:44
+    |
+646 |             Level.Warn(self$" took regular damage "$damagetype$" from "$instigatedby$" while already dead at "$Level.TimeSeconds);
+    |                                                     ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "instigatedby" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:646:64
+    |
+646 |             Level.Warn(self$" took regular damage "$damagetype$" from "$instigatedby$" while already dead at "$Level.TimeSeconds);
+    |                                                                         ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "hitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:653:24
+    |
+653 |     PlayHit(actualDamage, hitLocation, damageType, OrigMomentum);
+    |                           -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:667:26
+    |
+667 |         TryToChunk(Instigator, DamageType);
+    |                                ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:674:28
+    |
+674 |         Died(Killer, damageType, HitLocation);
+    |                                  -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:680:43
+    |
+680 |             Controller.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+    |                                                    -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:680:70
+    |
+680 |             Controller.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+    |                                                                               ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:680:82
+    |
+680 |             Controller.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+    |                                                                                           --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:685:42
+    |
+685 |         Controller.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+    |                                                -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:685:69
+    |
+685 |         Controller.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+    |                                                                           ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:685:81
+    |
+685 |         Controller.NotifyTakeHit(instigatedBy, HitLocation, actualDamage, DamageType, Momentum);
+    |                                                                                       --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:706:63
+    |
+706 |         LambController(Controller).GetShocked(P2Pawn(instigatedBy), HitLocation);
+    |                                                                     -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R010]: Local variable "usec" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:721:15
+    |
+721 |     local coords usec;
+    |                  ----
+    |
+
+warning[N006]: "diff" is declared as "Diff" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:738:2
+    |
+738 |     diff = hitlocation - location;
+    |     ----
+    |
+    = help: Replace with `Diff` (fixable with --fix)
+
+warning[N006]: "diff" is declared as "Diff" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:740:16
+    |
+740 |     dmom = Normal(diff);
+    |                   ----
+    |
+    = help: Replace with `Diff` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:751:13
+    |
+751 |             Killer = InstigatedBy.GetKillerController();
+    |                      ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:753:22
+    |
+753 |             TearOffMomentum = Momentum / Mass;
+    |                               --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:754:28
+    |
+754 |         Died(Killer, damageType, HitLocation);
+    |                                  -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:762:14
+    |
+762 |                 && VSize(InstigatedBy.Location - Location) < HeadExplodeMaxDist2))
+    |                          ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:767:17
+    |
+767 |             ExplodedHead(InstigatedBy);
+    |                          ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:770:14
+    |
+770 |                 Killer = InstigatedBy.GetKillerController();
+    |                          ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:772:23
+    |
+772 |                 TearOffMomentum = Momentum / Mass;
+    |                                   --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:773:29
+    |
+773 |             Died(Killer, damageType, HitLocation);
+    |                                      -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:802:16
+    |
+802 |                         Killer = InstigatedBy.GetKillerController();
+    |                                  ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:804:25
+    |
+804 |                         TearOffMomentum = Momentum / Mass;
+    |                                           --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:805:31
+    |
+805 |                     Died(Killer, damageType, HitLocation);
+    |                                              -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:810:48
+    |
+810 |                         MadCowController(Controller).HeadSevered(InstigatedBy);
+    |                                                                  ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:821:10
+    |
+821 |         dmom = Momentum;
+    |                --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:829:29
+    |
+829 |             Diff = Normal(Location - HitLocation);
+    |                                      -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R010]: Local variable "BlendTime" is assigned to, but its value is never used [local-set-but-never-used]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1062:26
+     |
+1062 |     local float BlendAlpha, BlendTime;
+     |                             ---------
+     |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1190:16
+     |
+1190 |     HitMomentum*=(BACKKICK_IMPULSE);
+     |                   ----------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "sblood" is never used [unused-local]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1339:18
+     |
+1339 |     local P2Emitter sblood;
+     |                     ------
+     |
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1404:20
+     |
+1404 |         HitActor = Trace(HitLocation, HitNormal, checkpoint, usec.origin);
+     |                          -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitNormal" is declared as "hitnormal" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1404:33
+     |
+1404 |         HitActor = Trace(HitLocation, HitNormal, checkpoint, usec.origin);
+     |                                       ---------
+     |
+     = help: Replace with `hitnormal` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1408:49
+     |
+1408 |             spawn(class'BloodMachineGunSplatMaker',self,,HitLocation,rotator(HitNormal));
+     |                                                          -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitNormal" is declared as "hitnormal" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1408:69
+     |
+1408 |             spawn(class'BloodMachineGunSplatMaker',self,,HitLocation,rotator(HitNormal));
+     |                                                                              ---------
+     |
+     = help: Replace with `hitnormal` (fixable with --fix)
+
+warning[R009]: Local variable "headeffects" is never used [unused-local]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1426:18
+     |
+1426 |     local P2Emitter headeffects;
+     |                     -----------
+     |
+
+warning[R009]: Local variable "chunkeffects" is never used [unused-local]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1427:25
+     |
+1427 |     local CowHeadChunkFall chunkeffects;
+     |                            ------------
+     |
+
+warning[R009]: Local variable "sprayb" is never used [unused-local]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1432:23
+     |
+1432 |     local SideSprayBlood sprayb;
+     |                          ------
+     |
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1451:20
+     |
+1451 |         HitActor = Trace(HitLocation, HitNormal, checkpoint, usec.origin);
+     |                          -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitNormal" is declared as "hitnormal" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1451:33
+     |
+1451 |         HitActor = Trace(HitLocation, HitNormal, checkpoint, usec.origin);
+     |                                       ---------
+     |
+     = help: Replace with `hitnormal` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1458:49
+     |
+1458 |             spawn(class'BloodMachineGunSplatMaker',self,,HitLocation,rotator(HitNormal));
+     |                                                          -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitNormal" is declared as "hitnormal" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1458:69
+     |
+1458 |             spawn(class'BloodMachineGunSplatMaker',self,,HitLocation,rotator(HitNormal));
+     |                                                                              ---------
+     |
+     = help: Replace with `hitnormal` (fixable with --fix)
+
+warning[N006]: "MyHead" is declared as "myhead" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1461:3
+     |
+1461 |         MyHead = spawn(HeadClass, , , usec.origin, rotator(-usec.ZAxis), Skins[0]);
+     |         ------
+     |
+     = help: Replace with `myhead` (fixable with --fix)
+
+warning[N006]: "MyHead" is declared as "myhead" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1463:6
+     |
+1463 |         if(MyHead != None)
+     |            ------
+     |
+     = help: Replace with `myhead` (fixable with --fix)
+
+warning[N006]: "MyHead" is declared as "myhead" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1465:20
+     |
+1465 |             if(AWHeadMadCow(MyHead) != None)
+     |                             ------
+     |
+     = help: Replace with `myhead` (fixable with --fix)
+
+warning[N006]: "MyHead" is declared as "myhead" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1466:18
+     |
+1466 |                 AWHeadMadCow(MyHead).MyZombie = self;
+     |                              ------
+     |
+     = help: Replace with `myhead` (fixable with --fix)
+
+warning[N006]: "MyHead" is declared as "myhead" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1467:4
+     |
+1467 |             MyHead.GotoState('Dead');
+     |             ------
+     |
+     = help: Replace with `myhead` (fixable with --fix)
+
+warning[N006]: "MyHead" is declared as "myhead" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1470:49
+     |
+1470 |             usemom = (VRand()*HEAD_FLY_SPEED + Velocity)*MyHead.Mass;
+     |                                                          ------
+     |
+     = help: Replace with `myhead` (fixable with --fix)
+
+warning[N006]: "MyHead" is declared as "myhead" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1471:4
+     |
+1471 |             MyHead.GiveMomentum(usemom);
+     |             ------
+     |
+     = help: Replace with `myhead` (fixable with --fix)
+
+warning[R009]: Local variable "dot2" is never used [unused-local]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1501:21
+     |
+1501 |         local float dot1, dot2, StartDamage, HeadDamage;
+     |                           ----
+     |
+
+warning[R009]: Local variable "bBodyHit" is never used [unused-local]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1503:24
+     |
+1503 |         local bool bNoSuper, bBodyHit;
+     |                              --------
+     |
+
+warning[R010]: Local variable "usec" is assigned to, but its value is never used [local-set-but-never-used]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1504:16
+     |
+1504 |         local coords usec;
+     |                      ----
+     |
+
+warning[N006]: "diff" is declared as "Diff" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1510:3
+     |
+1510 |         diff = hitlocation - location;
+     |         ----
+     |
+     = help: Replace with `Diff` (fixable with --fix)
+
+warning[N006]: "diff" is declared as "Diff" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1512:17
+     |
+1512 |         dmom = Normal(diff);
+     |                       ----
+     |
+     = help: Replace with `Diff` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1523:18
+     |
+1523 |                 ExplodedHead(InstigatedBy);
+     |                              ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1549:16
+     |
+1549 |                         Killer = InstigatedBy.GetKillerController();
+     |                                  ------------
+     |
+     = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1551:25
+     |
+1551 |                         TearOffMomentum = Momentum / Mass;
+     |                                           --------
+     |
+     = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWCowPawn.uc:1552:31
+     |
+1552 |                     Died(Killer, damageType, HitLocation);
+     |                                              -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "SledgeRearUp" is declared as "SledgeRearup" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWElephantController.uc:95:13
+   |
+95 |     GotoState('SledgeRearUp');
+   |                ------------
+   |
+   = help: Replace with `SledgeRearup` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantController.uc:109:58
+    |
+109 |         Super.NotifyTakeHit(InstigatedBy, HitLocation, Damage, DamageType, Momentum);
+    |                                                                ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[R009]: Local variable "Diff" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantController.uc:145:21
+    |
+145 |         local vector Rot, Diff, dmom;
+    |                           ----
+    |
+
+warning[R009]: Local variable "dot2" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantController.uc:146:21
+    |
+146 |         local float dot1, dot2;
+    |                           ----
+    |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantController.uc:231:1
+    |
+231 | / defaultproperties
+232 | | {
+233 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:12:39
+   |
+12 |   var class<P2Damage> CloserCutDamage;        // Damage that when hitting you, we need
+   |  _____________________________________________-
+13 | |                                             // to reposition the blood that hits us
+   | |___________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "tempf" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:86:14
+   |
+86 |     local float tempf;
+   |                 -----
+   |
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:144:20
+    |
+144 |     if(ClassIsChildOf(DamageType, class'BloodMakingDamage'))
+    |                       ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:150:23
+    |
+150 |                 if(ClassIsChildOf(DamageType, class'ScytheDamage'))
+    |                                   ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:182:22
+    |
+182 |         if(!ClassIsChildOf(DamageType, class'ScytheDamage'))
+    |                            ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:207:13
+    |
+207 | ...   Damage = ((SledgeDamageHealthRatio*HealthMax)/FPSPawn(InstigatedBy).DamageMult);    // Turns it into health, not original damage
+    |                 --------------------------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:207:57
+    |
+207 | ...   Damage = ((SledgeDamageHealthRatio*HealthMax)/FPSPawn(InstigatedBy).DamageMult);    // Turns it into health, not original damage
+    |                                                             ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:217:10
+    |
+217 |         dmom = InstigatedBy.Location;
+    |                ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:218:11
+    |
+218 |         dmom.z+=InstigatedBy.CollisionHeight;
+    |                 ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "diff" is declared as "Diff" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:219:3
+    |
+219 |         diff = Normal(dmom - Location);
+    |         ----
+    |
+    = help: Replace with `Diff` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:220:3
+    |
+220 |         HitLocation = 0.5*CollisionRadius*diff + Location;
+    |         -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "diff" is declared as "Diff" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:220:37
+    |
+220 |         HitLocation = 0.5*CollisionRadius*diff + Location;
+    |                                           ----
+    |
+    = help: Replace with `Diff` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:225:9
+    |
+225 |     dmom = Momentum;
+    |            --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:232:28
+    |
+232 |         Diff = Normal(Location - HitLocation);
+    |                                  -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:290:11
+    |
+290 |             dmom = InstigatedBy.Location;
+    |                    ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:291:12
+    |
+291 |             dmom.z+=InstigatedBy.CollisionHeight;
+    |                     ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "diff" is declared as "Diff" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:292:4
+    |
+292 |             diff = Normal(dmom - Location);
+    |             ----
+    |
+    = help: Replace with `Diff` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:293:4
+    |
+293 |             HitLocation = 0.5*CollisionRadius*diff + Location;
+    |             -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "diff" is declared as "Diff" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:293:38
+    |
+293 |             HitLocation = 0.5*CollisionRadius*diff + Location;
+    |                                               ----
+    |
+    = help: Replace with `Diff` (fixable with --fix)
+
+warning[N006]: "hitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:308:19
+    |
+308 |         PlayHit(Damage, hitLocation, damageType, Momentum);
+    |                         -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWElephantPawn.uc:308:44
+    |
+308 |         PlayHit(Damage, hitLocation, damageType, Momentum);
+    |                                                  --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+ --> ref/v1407-kizoky/AWPawns/Classes/AWGary.uc:8:28
+  |
+8 |   var float DissolveRate;             // DissolveRate*DeltaTime is subtracted from the scale each time
+  |  _____________________________________-
+9 | |                                     // so have the time this takes be about the same as DissolveTime
+  | |____________________________________________________________________________________________________-
+  |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWGary.uc:150:12
+    |
+150 |         newd.z-=(DeltaTime*DissolveRate);
+    |                  ----------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWGary.uc:152:12
+    |
+152 |         newd.x-=(DeltaTime*DissolveRate*XY_DISSOLVE_RATIO);
+    |                  ----------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWGary.uc:153:12
+    |
+153 |         newd.y-=(DeltaTime*DissolveRate*XY_DISSOLVE_RATIO);
+    |                  ----------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWGary.uc:176:20
+    |
+176 |         HitActor = Trace(HitLocation, HitNormal, endpt, loc, true);
+    |                          -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitNormal" is declared as "hitnormal" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWGary.uc:176:33
+    |
+176 |         HitActor = Trace(HitLocation, HitNormal, endpt, loc, true);
+    |                                       ---------
+    |
+    = help: Replace with `hitnormal` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWGary.uc:180:10
+    |
+180 |             loc = HitLocation;
+    |                   -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "SpinSpeed" is declared as "spinspeed" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWGaryHead.uc:75:6
+   |
+75 |      SpinSpeed=10000.000000
+   |      ---------
+   |
+   = help: Replace with `spinspeed` (fixable with --fix)
+
+warning[R018]: SetupAnims has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWHeadCow.uc:33:1
+   |
+33 | / {
+34 | |     // STUB
+35 | | }
+   | |_-
+   |
+
+warning[R018]: PlayAnimDead has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWHeadCow.uc:41:1
+   |
+41 | / {
+42 | |     // STUB
+43 | | }
+   | |_-
+   |
+
+warning[R018]: BodyJuiceSquirtedOnMe has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWHeadDogController.uc:17:1
+   |
+17 | / {
+18 | |     // STUB
+19 | | }
+   | |_-
+   |
+
+warning[R018]: InterestIsAnnoyingUs has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWHeadDogController.uc:26:1
+   |
+26 | / {
+27 | |     // STUB
+28 | | }
+   | |_-
+   |
+
+warning[R018]: GetHitByDeadThing has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWHeadDogController.uc:34:1
+   |
+34 | / {
+35 | |     // STUB
+36 | | }
+   | |_-
+   |
+
+warning[R018]: GettingDousedInGas has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWHeadDogController.uc:42:1
+   |
+42 | / {
+43 | |     // STUB
+44 | | }
+   | |_-
+   |
+
+warning[R018]: Touch has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWHeadDogController.uc:50:1
+   |
+50 | / {
+51 | |     // STUB
+52 | | }
+   | |_-
+   |
+
+warning[R018]: TakeDamage has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWHeadDogPawn.uc:32:1
+   |
+32 | / {
+33 | |     // STUB
+34 | | }
+   | |_-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWHeadMadCow.uc:9:26
+   |
+ 9 |   var AWCowPawn MyZombie;     // Same as MyBody but we keep it becuase
+   |  _____________________________-
+10 | |                             // zombie cows don't die till the head is dead (usually)
+   | |____________________________________________________________________________________-
+   |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWHeadMadCow.uc:24:24
+   |
+24 |     Super.TakeDamage(Dam, InstigatedBy, HitLocation, momentum, ThisDamage);
+   |                           ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWHeadMadCow.uc:24:38
+   |
+24 |     Super.TakeDamage(Dam, InstigatedBy, HitLocation, momentum, ThisDamage);
+   |                                         -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R018]: AskWhereAttackerIs has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:30:1
+   |
+30 | / {
+31 | |     // STUB needs this or it can crash when changing states from RecognizeAttacker
+32 | | }
+   | |_-
+   |
+
+warning[R009]: Local variable "keepp" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:91:16
+   |
+91 |     local FPSPawn keepp, PlayerP;
+   |                   -----
+   |
+
+warning[R009]: Local variable "PlayerP" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:91:23
+   |
+91 |     local FPSPawn keepp, PlayerP;
+   |                          -------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:171:45
+    |
+171 |             UseSafeRangeMin = MyPawn.SafeRangeMin + (MyPawn.Cowardice)*MyPawn.SafeRangeMin;
+    |                                                      ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R010]: Local variable "useproj" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:278:19
+    |
+278 |     local Projectile useproj;
+    |                      -------
+    |
+
+warning[R018]: DidBlockMelee has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:320:1
+    |
+320 | / {
+321 | |     // STUB
+322 | | }
+    | |_-
+    |
+
+warning[N006]: "hitlocation" is declared as "HitLocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:427:41
+    |
+427 |         LimbChoppedOff(FPSPawn(InstigatedBy), hitlocation);
+    |                                               -----------
+    |
+    = help: Replace with `HitLocation` (fixable with --fix)
+
+warning[R018]: DetermineLeader has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:556:1
+    |
+556 | / {
+557 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: FollowLeadersState has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:573:1
+    |
+573 | / {
+574 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: DoLeaderSwap has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:610:4
+    |
+610 | /             {
+611 | |                 CheckP.bTeamLeader=false;
+612 | |                 CheckP.MyLeader=NewLeader;
+613 | |             }
+614 | |         }
+615 | |     }
+616 | |
+617 | |   */
+618 | | }
+    | |_-
+    |
+
+warning[R017]: LeaderSensesWeapon only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:626:2
+    |
+626 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: PlayerHintDropWeapon has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:635:1
+    |
+635 | / {
+636 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:663:13
+    |
+663 |         userad = (DEFAULT_END_RADIUS + MyPawn.CollisionRadius);
+    |                   -------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:682:17
+    |
+682 |         nextpos.x += (userad*dir.y + (useRand*userad)*dir.x);
+    |                       -------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:683:17
+    |
+683 |         nextpos.y += (-userad*dir.x + (useRand*userad)*dir.y);
+    |                       --------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[S001]: Empty `if` body; remove the `;` or add a block [empty-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWMilitaryController.uc:767:53
+    |
+767 | ...                   class'MachineGunWeapon'.default.GroupOffset));
+    |                                                                    -
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWRWSController.uc:92:11
+   |
+92 |     function damageAttitudeTo(pawn Other, float Damage)
+   |              ----------------
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWRWSController.uc:103:1
+    |
+103 | / defaultproperties
+104 | | {
+105 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWScaredGaryController.uc:24:18
+   |
+24 |     DangerPos.x += ((Rand(256)) - 128);
+   |                     -----------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWScaredGaryController.uc:24:19
+   |
+24 |     DangerPos.x += ((Rand(256)) - 128);
+   |                      ---------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWScaredGaryController.uc:25:18
+   |
+25 |     DangerPos.y += ((Rand(256)) - 128);
+   |                     -----------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWScaredGaryController.uc:25:19
+   |
+25 |     DangerPos.y += ((Rand(256)) - 128);
+   |                      ---------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWScaredGaryController.uc:55:1
+   |
+55 | / defaultproperties
+56 | | {
+57 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:18:32
+   |
+18 |   var bool    bIncreaseAttackSpeed;   // Bump up the attack speed during special situations, 
+   |  _____________________________________-
+19 | |                                     // reduce as soon as it's used
+   | |__________________________________________________________________-
+   |
+
+warning[R010]: Local variable "gamediff" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:101:14
+    |
+101 |     local float gamediff, diffoffset;
+    |                 --------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:109:25
+    |
+109 |         ZPawn.GenAnimSpeed+= (diffoffset*DIFF_CHANGE_ANIM_SPEED);
+    |                               ---------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: SetToPanic has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:244:1
+    |
+244 | / {
+245 | |     // STUB
+246 | | }
+    | |_-
+    |
+
+warning[R018]: SetToBeScaredOfPlayer has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:252:1
+    |
+252 | / {
+253 | |     // STUB
+254 | | }
+    | |_-
+    |
+
+warning[R018]: SetToBeScaredOfTag has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:259:1
+    |
+259 | / {
+260 | |     // STUB
+261 | | }
+    | |_-
+    |
+
+warning[S016]: Say returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:414:16
+    |
+414 | function float Say(out P2Dialog.SLine line, optional bool bImportant, 
+    |                ---
+    |
+
+warning[S016]: SayThisNumber returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:438:16
+    |
+438 | function float SayThisNumber(int NumberToSay, optional bool bPureNumbers, optional bool bImportant, 
+    |                -------------
+    |
+
+warning[R017]: PissingValid only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:507:2
+    |
+507 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: DetermineThreat only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:515:2
+    |
+515 |     return 0.0;
+    |     -----------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "keepp" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:535:16
+    |
+535 |     local FPSPawn keepp, PlayerP;
+    |                   -----
+    |
+
+warning[R009]: Local variable "PlayerP" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:535:23
+    |
+535 |     local FPSPawn keepp, PlayerP;
+    |                          -------
+    |
+
+warning[R009]: Local variable "Reacted" is never used [unused-local]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:556:13
+    |
+556 |     local byte Reacted;
+    |                -------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:747:7
+    |
+747 |         if((!ZPawn.bMissingLegParts)
+    |             -----------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:790:10
+    |
+790 | function damageAttitudeTo(pawn Other, float Damage)
+    |          ----------------
+    |
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:825:2
+    |
+825 |     return;
+    |     -------
+    |
+    = help: Remove `return;` (fixable with --fix)
+
+warning[N006]: "instigatedBy" is declared as "InstigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:841:20
+    |
+841 |         damageAttitudeTo(instigatedBy, Damage);
+    |                          ------------
+    |
+    = help: Replace with `InstigatedBy` (fixable with --fix)
+
+warning[N006]: "hitlocation" is declared as "HitLocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:857:42
+    |
+857 |                 LimbChoppedOff(P2Pawn(InstigatedBy), hitlocation);
+    |                                                      -----------
+    |
+    = help: Replace with `HitLocation` (fixable with --fix)
+
+warning[N006]: "Dir" is declared as "dir" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:881:5
+    |
+881 |                 Dir = Normal(HitLocation - ZPawn.Location);
+    |                 ---
+    |
+    = help: Replace with `dir` (fixable with --fix)
+
+warning[N006]: "Dir" is declared as "dir" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:882:11
+    |
+882 |                 if ( (Dir Dot X) < 0 )
+    |                       ---
+    |
+    = help: Replace with `dir` (fixable with --fix)
+
+warning[N006]: "Dir" is declared as "dir" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:887:13
+    |
+887 |                 else if(Dir Dot Y > 0)
+    |                         ---
+    |
+    = help: Replace with `dir` (fixable with --fix)
+
+warning[R018]: GetHitByDeadThing has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:916:1
+    |
+916 | / {
+917 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: RocketIsAfterMe has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:923:1
+    |
+923 | / {
+924 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: RespondToAnimalCaller has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:965:1
+    |
+965 | / {
+966 | |     // STUB
+967 | | }
+    | |_-
+    |
+
+warning[R018]: GetShocked has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:973:1
+    |
+973 | / {
+974 | |     // STUB
+975 | | }
+    | |_-
+    |
+
+warning[R018]: StartInHalf has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:1011:1
+     |
+1011 | / {
+1012 | | }
+     | |_-
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:1126:25
+     |
+1126 |     HitActor = ZPawn.Trace(HitLocation, HitNormal, endpt, ZPawn.Location, true);
+     |                            -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitNormal" is declared as "hitnormal" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:1126:38
+     |
+1126 |     HitActor = ZPawn.Trace(HitLocation, HitNormal, endpt, ZPawn.Location, true);
+     |                                         ---------
+     |
+     = help: Replace with `hitnormal` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:1127:2
+     |
+1127 |     HitLocation.z-=FLYING_DOWN_SINK_SIZE;
+     |     -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:1130:26
+     |
+1130 |         && (ZPawn.Location.z - HitLocation.z) > FLYING_DOWN_RANGE)
+     |                                -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:1138:15
+     |
+1138 |         SetEndPoint(HitLocation, FLYING_DOWN_END_RADIUS);
+     |                     -----------
+     |
+     = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R009]: Local variable "vel" is never used [unused-local]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:1246:20
+     |
+1246 |     local float dist, vel;
+     |                       ---
+     |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:1298:23
+     |
+1298 |         ZPawn.FloatTime -= (usef - ZPawn.LastFloatTime);
+     |                             --------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "CheckPawn" is declared as "checkpawn" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:1338:68
+     |
+1338 |         !(LambController(checkpawn.Controller) == None || LambController(CheckPawn.Controller).Hero == Hero) &&
+     |                                                                          ---------
+     |
+     = help: Replace with `checkpawn` (fixable with --fix)
+
+warning[R017]: NotifyLanded only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:1480:3
+     |
+1480 |         return false;
+     |         -------------
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "GotoHero" is declared as "GoToHero" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:1602:2
+     |
+1602 |     GotoHero();
+     |     --------
+     |
+     = help: Replace with `GoToHero` (fixable with --fix)
+
+warning[N006]: "instigatedBy" is declared as "InstigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2003:21
+     |
+2003 |             damageAttitudeTo(instigatedBy, Damage);
+     |                              ------------
+     |
+     = help: Replace with `InstigatedBy` (fixable with --fix)
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2014:16
+     |
+2014 |         local vector dir, checkpoint;
+     |                      ---
+     |
+
+warning[R009]: Local variable "checkpoint" is never used [unused-local]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2014:21
+     |
+2014 |         local vector dir, checkpoint;
+     |                           ----------
+     |
+
+warning[R017]: NotifyLanded only returns the default value, which it would return without a body [redundant-default-return]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2095:3
+     |
+2095 |         return false;
+     |         -------------
+     |
+     = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: HitEndPatrol has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2344:2
+     |
+2344 | /     {
+2345 | |         //FPSPawn(Pawn).StopAcc();
+2346 | |     }
+     | |_____-
+     |
+
+warning[R009]: Local variable "StateChange" is never used [unused-local]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2395:14
+     |
+2395 |         local byte StateChange;
+     |                    -----------
+     |
+
+warning[N006]: "bSwiped" is declared as "bswiped" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2485:8
+     |
+2485 | ...                   bSwiped=true;
+     |                       -------
+     |
+     = help: Replace with `bswiped` (fixable with --fix)
+
+warning[N006]: "bSwiped" is declared as "bswiped" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2492:8
+     |
+2492 | ...                   bSwiped=true;
+     |                       -------
+     |
+     = help: Replace with `bswiped` (fixable with --fix)
+
+warning[N006]: "bSwiped" is declared as "bswiped" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2497:8
+     |
+2497 | ...                   bSwiped=true;
+     |                       -------
+     |
+     = help: Replace with `bswiped` (fixable with --fix)
+
+warning[N006]: "bSwiped" is declared as "bswiped" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2502:10
+     |
+2502 |                     if(!bSwiped)
+     |                         -------
+     |
+     = help: Replace with `bswiped` (fixable with --fix)
+
+warning[N006]: "instigatedBy" is declared as "InstigatedBy" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2674:21
+     |
+2674 |             damageAttitudeTo(instigatedBy, Damage);
+     |                              ------------
+     |
+     = help: Replace with `InstigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2686:60
+     |
+2686 |             Global.NotifyTakeHit(InstigatedBy, HitLocation, Damage, DamageType, Momentum);
+     |                                                                     ----------
+     |
+     = help: Replace with `damageType` (fixable with --fix)
+
+warning[R009]: Local variable "StateChange" is never used [unused-local]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2695:14
+     |
+2695 |         local byte StateChange;
+     |                    -----------
+     |
+
+warning[R009]: Local variable "StateChange" is never used [unused-local]
+    --> ref/v1407-kizoky/AWPawns/Classes/AWZombieController.uc:2913:14
+     |
+2913 |         local byte StateChange;
+     |                    -----------
+     |
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc:64:16
+   |
+64 |         GenExplosion(HitLocation, vect(0, 0, 1), None);
+   |                      -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+  --> ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc:65:2
+   |
+65 |     return;
+   |     -------
+   |
+   = help: Remove `return;` (fixable with --fix)
+
+warning[N006]: "HitNorm" is declared as "hitnorm" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc:129:33
+    |
+129 |         HitActor = Trace(HitLocation, HitNorm, checkpoint, stpt, true);
+    |                                       -------
+    |
+    = help: Replace with `hitnorm` (fixable with --fix)
+
+warning[N006]: "HitNorm" is declared as "hitnorm" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc:134:52
+    |
+134 |             spawn(splatmakerclass,self,,HitLocation,rotator(HitNorm));
+    |                                                             -------
+    |
+    = help: Replace with `hitnorm` (fixable with --fix)
+
+warning[N006]: "velmag" is declared as "VelMag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc:218:42
+    |
+218 |             Velocity = (vect(1,1,1) - SeekAdjust)*velmag*veldir + SeekAdjust*velmag*seekdir;
+    |                                                   ------
+    |
+    = help: Replace with `VelMag` (fixable with --fix)
+
+warning[N006]: "velmag" is declared as "VelMag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc:218:69
+    |
+218 |             Velocity = (vect(1,1,1) - SeekAdjust)*velmag*veldir + SeekAdjust*velmag*seekdir;
+    |                                                                              ------
+    |
+    = help: Replace with `VelMag` (fixable with --fix)
+
+warning[N006]: "velmag" is declared as "VelMag" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/AWPawns/Classes/GaryHeadOrbit.uc:245:6
+    |
+245 |      velmag=350.000000
+    |      ------
+    |
+    = help: Replace with `VelMag` (fixable with --fix)
+
+warning[R009]: Local variable "PlayerP" is never used [unused-local]
+  --> ref/v1407-kizoky/AWPawns/Classes/MadCowController.uc:43:23
+   |
+43 |     local FPSPawn keepp, PlayerP;
+   |                          -------
+   |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPawns/Classes/PhraudHogslop.uc:19:27
+   |
+19 |     Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+   |                              ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPawns/Classes/PhraudHogslop.uc:19:41
+   |
+19 |     Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+   |                                            -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPawns/Classes/PhraudHogslop.uc:19:54
+   |
+19 |     Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+   |                                                         --------
+   |
+   = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPawns/Classes/PhraudHogslop.uc:19:64
+   |
+19 |     Super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+   |                                                                   ----------
+   |
+   = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/AWPawns/Classes/PhraudHogslop.uc:28:20
+   |
+28 |         TossMom = Normal(Momentum);
+   |                          --------
+   |
+   = help: Replace with `momentum` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/AWPawns/Classes/RandoPawnSpawner.uc:13:1
+   |
+13 | / defaultproperties
+14 | | {
+15 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWPawns/Classes/TreeKActor.uc:9:31
+   |
+ 9 |   var() bool bBlockBumpFilter;        // True means you'll accept all pawns bumping you except PawnBumpFilter
+   |  _____________________________________-
+10 | |                                     // false means you'll only accept PawnBumpFilter bumping you.(default is false)
+   | |___________________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWPawns/Classes/TreeKActor.uc:13:33
+   |
+13 |   var() bool bBlockDamageFilter;      // True means you'll accept all damages except DamageFilter
+   |  _____________________________________-
+14 | |                                     // false means you'll only accept DamageFilter.(default is false)
+   | |_____________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/AWPawns/Classes/TreeKActor.uc:15:30
+   |
+15 |   var() float MomentumRatio;          // 1.0 is whatever comes is stays the same, we lower it by 
+   |  _____________________________________-
+16 | |                                     // default to make explosions barely knock over trees
+   | |_________________________________________________________________________________________-
+   |
+
+D001   continued-trailing-comment                     12 problems in      9 files
+N001   const-name-case                                 4 problems in      1 files
+N002   function-name-case                              5 problems in      5 files
+N006   identifier-case-mismatch                      131 problems in     14 files
+R002   redundant-parentheses                          23 problems in      9 files
+R004   redundant-default-value                         1 problems in      1 files
+R005   empty-defaultproperties                         4 problems in      4 files
+R009   unused-local                                   64 problems in     10 files
+R010   local-set-but-never-used                        9 problems in      6 files
+R013   redundant-return                                4 problems in      4 files
+R017   redundant-default-return                        5 problems in      2 files
+R018   empty-function-body                            35 problems in      9 files
+S001   empty-body                                      1 problems in      1 files
+S003   self-assignment                                 1 problems in      1 files
+S016   missing-return                                  3 problems in      2 files
+project: 72 classes
+  classes that extend a class that isn't in the project: 51
+    AWBasePawnSpawner                             1
+    AWBystander                                  10
+    AWCatPawn                                     1
+    AWDogController                               1
+    AWHead                                        3
+    AWPerson                                      1
+    AWZombie                                      7
+    AnimalController                              2
+    AnimalPawn                                    1
+    BystanderController                           2
+    CatInv                                        1
+    CatPickup                                     1
+    CowPawn                                       1
+    DialogGary                                    1
+    DialogGeneric                                 3
+    DialogMale                                    1
+    DogPawn                                       1
+    ElephantController                            1
+    ElephantPawn                                  1
+    GaryHeadProjectile                            1
+    JunkyardGuy                                   1
+    KActor                                        1
+    Keypoint                                      2
+    LambController                                1
+    P2Emitter                                     2
+    PeoplePart                                    2
+    PoliceController                              1
+174 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

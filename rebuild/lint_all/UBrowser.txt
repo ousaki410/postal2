@@ -1,0 +1,610 @@
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/UBrowser/Classes/MenuWrappedTextControl.uc:13:25
+   |
+13 |   var float   fTextBorder;        // Text border for automatic text placement.
+   |  _________________________________-
+14 | |                                 // This should be at least as big as the 
+15 | |                                 // shadow offset used.
+   | |______________________________________________________-
+   |
+
+warning[R018]: GotMatch has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserBufferedTCPLink.uc:51:1
+   |
+51 | / {
+52 | |     // called when a match happens  
+53 | | }
+   | |_-
+   |
+
+warning[R018]: GotMatchTimeout has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserBufferedTCPLink.uc:56:1
+   |
+56 | / {
+57 | |     // when a match times out
+58 | | }
+   | |_-
+   |
+
+warning[R009]: Local variable "c" is never used [unused-local]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserBufferedTCPLink.uc:109:12
+    |
+109 |     local int c;
+    |               -
+    |
+
+warning[S007]: Duplicate `case` value [duplicate-switch-case]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserColorIRCTextArea.uc:241:7
+    |
+241 |     case 13:return "#ff00ff"; 
+    |          --
+    |
+
+warning[R009]: Local variable "ControlOffset" is never used [unused-local]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserEditFavoriteCW.uc:20:14
+   |
+20 |     local float ControlOffset, CenterPos, CenterWidth;
+   |                 -------------
+   |
+
+warning[R009]: Local variable "CenterPos" is never used [unused-local]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserEditFavoriteCW.uc:20:29
+   |
+20 |     local float ControlOffset, CenterPos, CenterWidth;
+   |                                ---------
+   |
+
+warning[R009]: Local variable "CenterWidth" is never used [unused-local]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserEditFavoriteCW.uc:20:40
+   |
+20 |     local float ControlOffset, CenterPos, CenterWidth;
+   |                                           -----------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserFavoritesFact.uc:42:57
+   |
+42 |         L.bKeepDescription = ParseOption(Favorites[i], 3) ~= (string(True));
+   |                                                               ------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "i" is declared as "I" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserFavoritesFact.uc:53:47
+   |
+53 |     for(I = UBrowserServerList(PingedList.Next); i!=None; I = UBrowserServerList(I.Next))
+   |                                                  -
+   |
+   = help: Replace with `I` (fixable with --fix)
+
+warning[N006]: "i" is declared as "I" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserFavoritesFact.uc:62:49
+   |
+62 |     for(I = UBrowserServerList(UnPingedList.Next); i!=None; I = UBrowserServerList(I.Next))
+   |                                                    -
+   |
+   = help: Replace with `I` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (MasterServerAddress) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserGSpyFact.uc:42:2
+   |
+42 |     MasterServerAddress=""
+   |     ----------------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (ServerRegion) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserGSpyFact.uc:43:2
+   |
+43 |     ServerRegion=0
+   |     --------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "FOUND_SECURE_REQUEST"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserGSpyLink.uc:20:1
+   |
+20 | const FoundSecureRequest = 1;
+   | -----------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "FOUND_SECRET"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserGSpyLink.uc:21:1
+   |
+21 | const FoundSecret        = 2;
+   | -----------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "NEXT_IP"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserGSpyLink.uc:22:1
+   |
+22 | const NextIP             = 3;
+   | -----------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "NEXT_ADDRESS"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserGSpyLink.uc:23:1
+   |
+23 | const NextAddress        = 4;
+   | -----------------------------
+   |
+
+warning[R018]: Closed has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserGSpyLink.uc:85:1
+   |
+85 | / {
+86 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "CONNECTING"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserHTTPClient.uc:14:1
+   |
+14 | const Connecting        = 0;
+   | ----------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "WAITING_FOR_HEADER"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserHTTPClient.uc:15:1
+   |
+15 | const WaitingForHeader  = 1;
+   | ----------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "RECEIVING_HEADER"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserHTTPClient.uc:16:1
+   |
+16 | const ReceivingHeader   = 2;
+   | ----------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "RECEIVING_DATA"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserHTTPClient.uc:17:1
+   |
+17 | const ReceivingData     = 3;
+   | ----------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "HAD_ERROR"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserHTTPClient.uc:18:1
+   |
+18 | const HadError          = 4;
+   | ----------------------------
+   |
+
+warning[R018]: HTTPReceivedData has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserHTTPClient.uc:127:1
+    |
+127 | / {
+128 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: HTTPError has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserHTTPClient.uc:131:1
+    |
+131 | / {
+132 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "FOUND_HEADER"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserHTTPLink.uc:20:1
+   |
+20 | const FoundHeader = 1;
+   | ----------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "FOUND_SERVER"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserHTTPLink.uc:21:1
+   |
+21 | const FoundServer = 2;
+   | ----------------------
+   |
+
+warning[R018]: Closed has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserHTTPLink.uc:84:1
+   |
+84 | / {
+85 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R013]: `return;` at the end of a function has no effect [redundant-return]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserIRCLink.uc:143:2
+    |
+143 |     return;
+    |     -------
+    |
+    = help: Remove `return;` (fixable with --fix)
+
+warning[R018]: ClosePage has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserIRCPageBase.uc:67:1
+   |
+67 | / {
+68 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[N004]: Boolean variable name "Initialized" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserInfoClientWindow.uc:10:10
+   |
+10 | var bool Initialized;
+   |          -----------
+   |
+
+warning[R001]: Empty statement [empty-statement]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserInfoClientWindow.uc:25:128
+   |
+25 |     VSplitter.BottomClientWindow = UBrowserRulesGrid(HSplitter.CreateWindow(class'UBrowserRulesGrid', 0, 0, WinWidth, WinHeight));;
+   |                                                                                                                                   -
+   |
+   = help: Remove the `;` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserInfoClientWindow.uc:34:39
+   |
+34 |     HSplitter.SplitPos = WinWidth - 7 - (WinHeight);    // RWS CHANGE: Account for splitter size, we want screenshot area perfectly ...
+   |                                          ---------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserInfoClientWindow.uc:39:24
+   |
+39 |     VSplitter.SplitPos = (WinHeight) / 2;
+   |                           ---------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "p" is never used [unused-local]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserLocalLink.uc:16:12
+   |
+16 |     local int p;
+   |               -
+   |
+
+warning[R009]: Local variable "f" is never used [unused-local]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserMainClientWindow.uc:24:15
+   |
+24 |     local int i, f, j;
+   |                  -
+   |
+
+warning[R004]: Redundant specification of default value (false) of variable (bKeepMasterServer) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserMainClientWindow.uc:200:2
+    |
+200 |     bKeepMasterServer=False
+    |     -----------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[S015]: Argument "W" hides the variable declared on line 11 [shadowed-variable]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserMainWindow.uc:77:34
+   |
+77 | function ResolutionChanged(float W, float H)
+   |                                  -
+   |
+
+warning[N004]: Boolean variable name "HistoryItem" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserOpenCW.uc:72:13
+   |
+72 |     local bool HistoryItem;
+   |                -----------
+   |
+
+warning[R009]: Local variable "S" is never used [unused-local]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserPageWindow.uc:32:12
+   |
+32 |     local int S;
+   |               -
+   |
+
+warning[R018]: SelectRow has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserPlayerGrid.uc:178:1
+    |
+178 | / {
+179 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserPlayerList.uc:56:14
+   |
+56 |             Result = (PT.PlayerPing - PB.PlayerPing);
+   |                       -----------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserPlayerList.uc:106:14
+    |
+106 |             Result = (PT.PlayerPing - PB.PlayerPing);
+    |                       -----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bDescending) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserPlayerList.uc:212:2
+    |
+212 |     bDescending=False
+    |     -----------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R018]: SelectRow has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserRulesGrid.uc:118:1
+    |
+118 | / {
+119 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (ValueText) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserRulesGrid.uc:124:2
+    |
+124 |     ValueText=""
+    |     ------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R009]: Local variable "RT" is never used [unused-local]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserRulesList.uc:31:26
+   |
+31 |     local UBrowserRulesList RT, RB;
+   |                             --
+   |
+
+warning[R009]: Local variable "RB" is never used [unused-local]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserRulesList.uc:31:30
+   |
+31 |     local UBrowserRulesList RT, RB;
+   |                                 --
+   |
+
+warning[R004]: Redundant specification of default value (false) of variable (bDescending) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserRulesList.uc:49:2
+   |
+49 |     bDescending=False
+   |     -----------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[N006]: "ScreenShot" is declared as "Screenshot" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserScreenshotCW.uc:29:5
+   |
+29 |                 ScreenShot = None;
+   |                 ----------
+   |
+   = help: Replace with `Screenshot` (fixable with --fix)
+
+warning[N006]: "ScreenShot" is declared as "Screenshot" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserScreenshotCW.uc:52:6
+   |
+52 |                     ScreenShot = None;
+   |                     ----------
+   |
+   = help: Replace with `Screenshot` (fixable with --fix)
+
+warning[N006]: "ScreenShot" is declared as "Screenshot" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserScreenshotCW.uc:61:3
+   |
+61 |         ScreenShot = None;
+   |         ----------
+   |
+   = help: Replace with `Screenshot` (fixable with --fix)
+
+warning[S015]: Argument "Server" hides the variable declared on line 12 [shadowed-variable]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerGrid.uc:287:40
+    |
+287 | function JoinServer(UBrowserServerList Server, bool bPlayAsSpectator, bool bAdmin)
+    |                                        ------
+    |
+
+warning[S015]: Local variable "Server" hides the variable declared on line 12 [shadowed-variable]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerGrid.uc:308:27
+    |
+308 |     local UBrowserServerList Server;
+    |                              ------
+    |
+
+warning[R004]: Redundant specification of default value (0) of variable (MaxSimultaneousPings) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerList.uc:357:2
+    |
+357 |     MaxSimultaneousPings=0
+    |     ----------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R018]: Query has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListFactory.uc:17:1
+   |
+17 | / {
+18 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "MIN_HEIGHT_FOR_SPLITTER"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListWindow.uc:66:1
+   |
+66 | const MinHeightForSplitter = 384;
+   | ---------------------------------
+   |
+
+warning[N006]: "Beveltop" is declared as "BevelTop" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListWindow.uc:184:2
+    |
+184 |     Beveltop = ControlOffset;
+    |     --------
+    |
+    = help: Replace with `BevelTop` (fixable with --fix)
+
+warning[N006]: "Pingall" is declared as "PingAll" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListWindow.uc:202:2
+    |
+202 |     Pingall.SetHelpText(PingAllHelp);
+    |     -------
+    |
+    = help: Replace with `PingAll` (fixable with --fix)
+
+warning[R009]: Local variable "TextW" is never used [unused-local]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListWindow.uc:282:14
+    |
+282 |     local float TextW, TextH;
+    |                 -----
+    |
+
+warning[R009]: Local variable "TextH" is never used [unused-local]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListWindow.uc:282:21
+    |
+282 |     local float TextW, TextH;
+    |                        -----
+    |
+
+warning[R009]: Local variable "oldFont" is never used [unused-local]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListWindow.uc:351:13
+    |
+351 |     local Font oldFont;
+    |                -------
+    |
+
+warning[R004]: Redundant specification of default value (false) of variable (bShowFailedServers) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListWindow.uc:767:2
+    |
+767 |     bShowFailedServers=False
+    |     ------------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (PlayerCountLeader) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListWindow.uc:771:2
+    |
+771 |     PlayerCountLeader=""
+    |     --------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (ServerCountLeader) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListWindow.uc:773:2
+    |
+773 |     ServerCountLeader=""
+    |     --------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[parse]: defaultproperties: invalid line was ignored: `RefreshListHelp"Updates the list of servers.  This is useful if you're waiting for a particular server to become available."`
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListWindow.uc:780:2
+    |
+780 |     RefreshListHelp"Updates the list of servers.  This is useful if you're waiting for a particular server to become available."
+    |     ----------------------------------------------------------------------------------------------------------------------------
+    |
+
+warning[R004]: Redundant specification of default value (false) of variable (bFallbackFactories) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListWindow.uc:788:2
+    |
+788 |     bFallbackFactories=False
+    |     ------------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (FallbackFactory) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserServerListWindow.uc:789:2
+    |
+789 |     FallbackFactory=0
+    |     -----------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bLocalServersOnly) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserSubsetFact.uc:121:2
+    |
+121 |     bLocalServersOnly=False
+    |     -----------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (GameMode) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserSubsetFact.uc:122:2
+    |
+122 |     GameMode=""
+    |     -----------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value () of variable (GameType) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/UBrowser/Classes/UBrowserSubsetFact.uc:123:2
+    |
+123 |     GameType=""
+    |     -----------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "GET_MOTD"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserUpdateServerLink.uc:11:1
+   |
+11 | const GetMOTD = 3;
+   | ------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "GET_FALLBACK"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserUpdateServerLink.uc:12:1
+   |
+12 | const GetFallback = 2;
+   | ----------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "GET_MASTER"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserUpdateServerLink.uc:13:1
+   |
+13 | const GetMaster = 1;
+   | --------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "GET_IRC"). [const-name-case]
+  --> ref/v1407-kizoky/UBrowser/Classes/UBrowserUpdateServerLink.uc:14:1
+   |
+14 | const GetIRC = 0;
+   | -----------------
+   |
+
+D001   continued-trailing-comment                      1 problems in      1 files
+N001   const-name-case                                16 problems in      5 files
+N004   bool-name-prefix                                2 problems in      2 files
+N006   identifier-case-mismatch                        7 problems in      3 files
+R001   empty-statement                                 1 problems in      1 files
+R002   redundant-parentheses                           5 problems in      3 files
+R004   redundant-default-value                        15 problems in      8 files
+R009   unused-local                                   12 problems in      7 files
+R013   redundant-return                                1 problems in      1 files
+R018   empty-function-body                            10 problems in      8 files
+S007   duplicate-switch-case                           1 problems in      1 files
+S015   shadowed-variable                               3 problems in      2 files
+parse  recovered-problem                               1 problems in      1 files
+project: 63 classes
+  classes that extend a class that isn't in the project: 40
+    TcpLink                                       1
+    UWindowButton                                 1
+    UWindowClientWindow                           3
+    UWindowDialogClientWindow                     3
+    UWindowDialogControl                          1
+    UWindowFramedWindow                           4
+    UWindowGrid                                   1
+    UWindowHTMLTextArea                           2
+    UWindowList                                   6
+    UWindowListBox                                1
+    UWindowListBoxItem                            1
+    UWindowPageWindow                             2
+    UWindowRightClickMenu                         7
+    UWindowRootWindow                             1
+    UWindowURLTextArea                            1
+    UWindowWindow                                 3
+    UdpLink                                       2
+37 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

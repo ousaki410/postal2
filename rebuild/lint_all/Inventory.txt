@@ -1,0 +1,3608 @@
+warning[R010]: Local variable "smoke1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/BatonAmmoInv.uc:12:21
+   |
+12 |     local SmokeHitPuff smoke1;
+   |                        ------
+   |
+
+warning[R010]: Local variable "dirt1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/BatonAmmoInv.uc:13:28
+   |
+13 |     local DirtClodsMachineGun dirt1;
+   |                               -----
+   |
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/BatonAmmoInv.uc:14:27
+   |
+14 |     local SparkHitMachineGun spark1;
+   |                              ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/BatonAmmoInv.uc:27:16
+   |
+27 |         NewRot.Roll=(65536*FRand());
+   |                      -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "cashamount" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/BookInv.uc:22:12
+   |
+22 |     local int cashamount;
+   |               ----------
+   |
+
+warning[R010]: Local variable "smoke1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/BouncyProjectile.uc:53:21
+   |
+53 |     local SmokeHitPuff smoke1;
+   |                        ------
+   |
+
+warning[R018]: Explode has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/BouncyProjectile.uc:101:1
+    |
+101 | / {
+102 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Inventory/Classes/BoxLauncherProjectile.uc:17:15
+   |
+17 |     Velocity += (Momentum / Mass);
+   |                  --------
+   |
+   = help: Replace with `momentum` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/BoxLauncherProjectile.uc:17:15
+   |
+17 |     Velocity += (Momentum / Mass);
+   |                  ---------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+ --> ref/v1407-kizoky/Inventory/Classes/BoxLauncherProjectile2.uc:1:7
+  |
+1 | class BoxLauncherProjectile2 extends BoxLauncherProjectile;
+  |       ----------------------
+  |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+ --> ref/v1407-kizoky/Inventory/Classes/BoxLauncherProjectile2.uc:3:26
+  |
+3 |   var int     ControlMult;                // How touchy the controls are, higher, the more you
+  |  _________________________________________-
+4 | |                                         // move with each touch of the player.
+  | |______________________________________________________________________________-
+  |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/BoxLauncherProjectile2.uc:91:16
+   |
+91 |                 usemult = (ROCKET_MOVE_BASE + (ROCKET_MOVE_ADD*ControlMult));
+   |                            ------------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/CatInv.uc:16:42
+   |
+16 |   var travel array<Material> UniqueSkins;     // Keep all the unique skins for each cat in this
+   |  _____________________________________________-
+17 | |                                             // inventory, and travel them
+   | |_________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "thisinv" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CatInv.uc:111:19
+    |
+111 |         local Inventory thisinv;
+    |                         -------
+    |
+
+warning[R009]: Local variable "newgun" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CatInv.uc:112:18
+    |
+112 |         local P2Weapon newgun;
+    |                        ------
+    |
+
+warning[R009]: Local variable "newhit" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:79:15
+   |
+79 |     local vector newhit, newnormal, EndPt;
+   |                  ------
+   |
+
+warning[R009]: Local variable "newnormal" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:79:23
+   |
+79 |     local vector newhit, newnormal, EndPt;
+   |                          ---------
+   |
+
+warning[R009]: Local variable "EndPt" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:79:34
+   |
+79 |     local vector newhit, newnormal, EndPt;
+   |                                     -----
+   |
+
+warning[R009]: Local variable "bStopped" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:80:13
+   |
+80 |     local bool bStopped;
+   |                --------
+   |
+
+warning[R009]: Local variable "speed" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:81:14
+   |
+81 |     local float speed;
+   |                 -----
+   |
+
+warning[R009]: Local variable "spark1" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:82:17
+   |
+82 |     local SparkHit spark1;
+   |                    ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:85:14
+   |
+85 |     Velocity = (Velocity - 2 * HitNormal * (Velocity Dot HitNormal));// + (speed*Frand()*HitNormal);
+   |                 ---------------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:178:18
+    |
+178 |                 NewRot.Roll=(65536*FRand());
+    |                              -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:195:34
+    |
+195 |         local vector BloodOffset, dir, HitLocation, HitNormal, checkpoint;
+    |                                        -----------
+    |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:195:47
+    |
+195 |         local vector BloodOffset, dir, HitLocation, HitNormal, checkpoint;
+    |                                                     ---------
+    |
+
+warning[R009]: Local variable "checkpoint" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:195:58
+    |
+195 |         local vector BloodOffset, dir, HitLocation, HitNormal, checkpoint;
+    |                                                                ----------
+    |
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:213:21
+    |
+213 |         if(ClassIsChildOf(DamageType, class'BloodMakingDamage'))
+    |                           ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:216:14
+    |
+216 |                 BloodHit(HitLocation, Momentum);
+    |                          -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:216:27
+    |
+216 |                 BloodHit(HitLocation, Momentum);
+    |                                       --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[R009]: Local variable "NewLoc" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:253:15
+    |
+253 |     local vector NewLoc;
+    |                  ------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/CatRocket.uc:304:18
+    |
+304 |                 NewRot.Roll=(65536*FRand());
+    |                              -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/CatableWeapon.uc:33:30
+   |
+33 |   var travel int CatAmmoLeft;     // How many shots we've taken with the cat, when this reaches
+   |  _________________________________-
+34 | |                                 // 0, the cat shoots off
+   | |________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/CatableWeapon.uc:43:25
+   |
+43 |   var int CatSkinIndex;           // Index into all catable weapons that the cat skin goes
+   |  _________________________________-
+44 | |                                 // It is necessary to expand the skins array to include
+45 | |                                 // a cat skin for weapons that use the cat, but don't currently have it, and for
+46 | |                                 // weapons that have a cat on it (like shotgun, and shotguncat). The idea is
+47 | |                                 // with the skin used the same, we can swap the skin out for a specific cat skin
+48 | |                                 // for this weapon, because we have several different cat skins. 
+49 | |                                 // We couldn't easily make the cat skin be in Skins[0] becuase none of the
+50 | |                                 // models were originaly built with this in mind.
+   | |_________________________________________________________________________________-
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/CatableWeapon.uc:271:15
+    |
+271 |     StartLoc += ((Instigator.CollisionRadius)*X*1.5);
+    |                  ----------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/CatableWeapon.uc:271:16
+    |
+271 |     StartLoc += ((Instigator.CollisionRadius)*X*1.5);
+    |                   --------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/CatableWeapon.uc:272:15
+    |
+272 |     StartLoc.z+=(Instigator.CollisionRadius*1);
+    |                  ----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "StartTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CatableWeapon.uc:309:15
+    |
+309 |     local vector StartTrace, X,Y,Z;
+    |                  ----------
+    |
+
+warning[R009]: Local variable "X" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CatableWeapon.uc:309:27
+    |
+309 |     local vector StartTrace, X,Y,Z;
+    |                              -
+    |
+
+warning[R009]: Local variable "Y" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CatableWeapon.uc:309:29
+    |
+309 |     local vector StartTrace, X,Y,Z;
+    |                                -
+    |
+
+warning[R009]: Local variable "Z" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CatableWeapon.uc:309:31
+    |
+309 |     local vector StartTrace, X,Y,Z;
+    |                                  -
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Inventory/Classes/CatableWeapon.uc:557:15
+    |
+557 | exec function catpos()
+    |               ------
+    |
+
+warning[R010]: Local variable "CheckPawn" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/CatnipInv.uc:54:16
+   |
+54 |         local P2Pawn CheckPawn;
+   |                      ---------
+   |
+
+warning[R017]: HasAmmo only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/Inventory/Classes/CellPhoneAmmoInv.uc:12:2
+   |
+12 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R017]: HasAmmo only returns the default value, which it would return without a body [redundant-default-return]
+  --> ref/v1407-kizoky/Inventory/Classes/CellPhoneWeapon.uc:23:2
+   |
+23 |     return false;
+   |     -------------
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: PlayAltFiring has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/CellPhoneWeapon.uc:29:2
+   |
+29 | /     {
+30 | |     }
+   | |_____-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ProcessTraceHit has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/ClipboardAmmoInv.uc:27:1
+   |
+27 | / {
+28 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: UseAmmoForShot has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/ClipboardAmmoInv.uc:30:1
+   |
+30 | / {
+31 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/ClipboardPickup.uc:11:34
+   |
+11 |   var ()bool bMoneyGoesToCharity;     // Defaults true. This means the money goes to an errand and
+   |  _____________________________________-
+12 | |                                     // not to your wallet.
+   | |__________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/ClipboardWeapon.uc:15:34
+   |
+15 |   var ()bool bMoneyGoesToCharity;     // Defaults true. This means the money goes to an errand and
+   |  _____________________________________-
+16 | |                                     // not to your wallet.
+   | |__________________________________________________________-
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/ClipboardWeapon.uc:159:15
+    |
+159 |     EndTrace += (TraceDist * X);
+    |                  -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/ClothesInv.uc:12:27
+   |
+12 |   var Texture HandsTexture;   // Texture for the dudes hand's when he's wearing this outfit
+   |  _____________________________-
+13 | |                             // in 1st person mode
+   | |_________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/ClothesInv.uc:21:23
+   |
+21 |   var bool    bAllowSwap;     // If this is true, when the player uses this outfit, they'll
+   |  _____________________________-
+22 | |                             // have their old one put back into their inventory 
+   | |________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/ClothesInv.uc:23:23
+   |
+23 |   var bool    bAllowKeep;     // If this is true, when the player changes outfits, if the
+   |  _____________________________-
+24 | |                             // first one has AllowSwap set to true, then it has to check
+25 | |                             // this to see if it can actually put this outfit back
+   | |__________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/ClothesInv.uc:29:33
+   |
+29 |   ...n; // Optional bolton to set. Always goes in slot 7
+   |  _______-
+30 | | ...   // (dude doesn't have any boltons so it could probably go anywhere, but choosing 7 in case modders want to add boltons to their player pawns)
+   | |___________________________________________________________________________________________________________________________________________________-
+   |
+
+warning[R018]: ChangeWorked has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/ClothesInv.uc:39:1
+   |
+39 | / {
+40 | |     // STUB
+41 | | }
+   | |_-
+   |
+
+warning[R009]: Local variable "CheckPawn" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/ClothesInv.uc:54:16
+   |
+54 |         local P2Pawn CheckPawn;
+   |                      ---------
+   |
+
+warning[R009]: Local variable "CheckPawn" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/ClothesInv.uc:83:16
+   |
+83 |         local P2Pawn CheckPawn;
+   |                      ---------
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/CowHeadProjectile.uc:27:30
+   |
+27 |   var bool bMakeCloudOnBounce;    // Damaging has different rules, but this must be
+   |  _________________________________-
+28 | |                                 // true before it can make a cloud on the move (among other things)
+   | |___________________________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "NewRot" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CowHeadProjectile.uc:141:16
+    |
+141 |     local Rotator NewRot;
+    |                   ------
+    |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/CowHeadProjectile.uc:173:6
+    |
+173 |         if(InstigatedBy != None
+    |            ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/CowHeadProjectile.uc:182:11
+    |
+182 |         else if(InstigatedBy != None)
+    |                 ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/CowHeadProjectile.uc:195:39
+    |
+195 |                 exp = spawn(class'CatExplosion',,,HitLocation);
+    |                                                   -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R009]: Local variable "acloud" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CowHeadProjectile.uc:213:18
+    |
+213 |     local AnthCloud acloud;
+    |                     ------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/CowHeadProjectile.uc:269:14
+    |
+269 |             hitdot = (Velocity Dot HitNormal);
+    |                       ----------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R012]: Redundant `self.` qualifier [redundant-self]
+   --> ref/v1407-kizoky/Inventory/Classes/CowHeadProjectile.uc:286:5
+    |
+286 |                 self.PlaySound(CowHeadBounce,,1.0,false,200.0,GetRandPitch());  // xPatch: Sound Fix
+    |                 -----
+    |
+    = help: Remove `self.` (fixable with --fix)
+
+warning[R012]: Redundant `self.` qualifier [redundant-self]
+   --> ref/v1407-kizoky/Inventory/Classes/CowHeadProjectile.uc:320:3
+    |
+320 |         self.PlaySound(CowHeadBounce,,1.0,false,200.0,GetRandPitch());  // xPatch: Sound Fix
+    |         -----
+    |
+    = help: Remove `self.` (fixable with --fix)
+
+warning[R018]: ProjectileFire has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/CowHeadWeapon.uc:40:1
+   |
+40 | / {
+41 | |     // STUB
+42 | | }
+   | |_-
+   |
+
+warning[R018]: ProjectileAltFire has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/CowHeadWeapon.uc:48:1
+   |
+48 | / {
+49 | |     // STUB
+50 | | }
+   | |_-
+   |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/CowHeadWeapon.uc:66:17
+   |
+66 |     local P2Player P;
+   |                    -
+   |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/CowHeadWeapon.uc:85:25
+   |
+85 |     local PlayerController P;
+   |                            -
+   |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/CowHeadWeapon.uc:104:51
+    |
+104 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                                                      --------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/CrackInv.uc:81:17
+   |
+81 |               Amount -= 1;    // Don't check just yet if we're used up
+   |  _____________________________-
+82 | |                             // but do remove this one from the pile.
+   | |____________________________________________________________________-
+   |
+
+warning[S016]: RateHealingPower returns a value, but not every path through it ends in `return` [missing-return]
+  --> ref/v1407-kizoky/Inventory/Classes/DonutInv.uc:29:26
+   |
+29 | simulated function float RateHealingPower()
+   |                          ----------------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/DonutInv.uc:143:53
+    |
+143 | ...roller) != None) && (class<ClothesInv>(P2Player(CheckPawn.Controller).CurrentClothes).Default.bIsCopUniform))
+    |                         --------------------------------------------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: TransferStateBack has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/DonutPickup.uc:19:1
+   |
+19 | / {
+20 | |     // STUB
+21 | | }
+   | |_-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/DualCatableWeapon.uc:26:30
+   |
+26 |   var travel int CatAmmoLeft;     // How many shots we've taken with the cat, when this reaches
+   |  _________________________________-
+27 | |                                 // 0, the cat shoots off
+   | |________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/DualCatableWeapon.uc:36:25
+   |
+36 |   var int CatSkinIndex;           // Index into all catable weapons that the cat skin goes
+   |  _________________________________-
+37 | |                                 // It is necessary to expand the skins array to include
+38 | |                                 // a cat skin for weapons that use the cat, but don't currently have it, and for
+39 | |                                 // weapons that have a cat on it (like shotgun, and shotguncat). The idea is
+40 | |                                 // with the skin used the same, we can swap the skin out for a specific cat skin
+41 | |                                 // for this weapon, because we have several different cat skins.
+42 | |                                 // We couldn't easily make the cat skin be in Skins[0] becuase none of the
+43 | |                                 // models were originaly built with this in mind.
+   | |_________________________________________________________________________________-
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/DualCatableWeapon.uc:275:15
+    |
+275 |     StartLoc += ((Instigator.CollisionRadius)*X*1.5);
+    |                  ----------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/DualCatableWeapon.uc:275:16
+    |
+275 |     StartLoc += ((Instigator.CollisionRadius)*X*1.5);
+    |                   --------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/DualCatableWeapon.uc:276:15
+    |
+276 |     StartLoc.z+=(Instigator.CollisionRadius*1);
+    |                  ----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "StartTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/DualCatableWeapon.uc:313:15
+    |
+313 |     local vector StartTrace, X,Y,Z;
+    |                  ----------
+    |
+
+warning[R009]: Local variable "X" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/DualCatableWeapon.uc:313:27
+    |
+313 |     local vector StartTrace, X,Y,Z;
+    |                              -
+    |
+
+warning[R009]: Local variable "Y" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/DualCatableWeapon.uc:313:29
+    |
+313 |     local vector StartTrace, X,Y,Z;
+    |                                -
+    |
+
+warning[R009]: Local variable "Z" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/DualCatableWeapon.uc:313:31
+    |
+313 |     local vector StartTrace, X,Y,Z;
+    |                                  -
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Inventory/Classes/DualCatableWeapon.uc:573:15
+    |
+573 | exec function catpos()
+    |               ------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/DualGrenadeWeapon.uc:17:25
+   |
+17 |   var float ChargeTime;           // How long we've been charging the grenade to get ready to throw
+   |  _________________________________-
+18 | |                                 // it. This corresponds to how far it will go
+   | |_____________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/DualGrenadeWeapon.uc:20:29
+   |
+20 |   var name  ChargeWaitState;      // Name of our charge waiting state. Extended classes of this
+   |  _________________________________-
+21 | |                                 // weapon must have their own, in case they extend the base Charging state
+   | |__________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/DualGrenadeWeapon.uc:23:29
+   |
+23 |   var float ChargeDistRatio;      // Ratio used to determine how long AI should make the charge time
+   |  _________________________________-
+24 | |                                 // for this weapon, in order to hit it's target.
+   | |________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/DualGrenadeWeapon.uc:26:29
+   |
+26 |   var float ChargeTimeMinAI;      // Min charge time allowed for AI characters (so they're
+   |  _________________________________-
+27 | |                                 // less likely to hurt themselves).
+   | |___________________________________________________________________-
+   |
+
+warning[R018]: ProjectileFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/DualGrenadeWeapon.uc:134:1
+    |
+134 | / {
+135 | |     // STUB
+136 | | }
+    | |_-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/DualGrenadeWeapon.uc:181:10
+    |
+181 |         dir = (perc.Target.Location - Instigator.Location);
+    |                ------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/DualGrenadeWeapon.uc:210:51
+    |
+210 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                                                      --------
+    |
+
+warning[R018]: ServerAnimEnd has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/DualGrenadeWeapon.uc:395:1
+    |
+395 | / {
+396 | |     // STUB
+397 | | }
+    | |_-
+    |
+
+warning[R017]: ReadyForCat only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/Inventory/Classes/DualGrenadeWeapon.uc:592:2
+    |
+592 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[S016]: RateHealingPower returns a value, but not every path through it ends in `return` [missing-return]
+  --> ref/v1407-kizoky/Inventory/Classes/FastFoodInv.uc:22:26
+   |
+22 | simulated function float RateHealingPower()
+   |                          ----------------
+   |
+
+warning[R010]: Local variable "smoke1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/FistsAmmoInv.uc:21:21
+   |
+21 |     local SmokeHitPuff smoke1;
+   |                        ------
+   |
+
+warning[R010]: Local variable "dirt1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/FistsAmmoInv.uc:22:28
+   |
+22 |     local DirtClodsMachineGun dirt1;
+   |                               -----
+   |
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/FistsAmmoInv.uc:23:27
+   |
+23 |     local SparkHitMachineGun spark1;
+   |                              ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/FistsAmmoInv.uc:52:16
+   |
+52 |         NewRot.Roll=(65536*FRand());
+   |                      -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "DamageHeadpunch" is declared as "DamageHeadPunch" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/FistsAmmoInv.uc:125:20
+    |
+125 | ...                   UseDamage = DamageHeadpunch;
+    |                                   ---------------
+    |
+    = help: Replace with `DamageHeadPunch` (fixable with --fix)
+
+warning[N006]: "DamageHeadpunch" is declared as "DamageHeadPunch" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/FistsAmmoInv.uc:160:20
+    |
+160 | ...                   UseDamage = DamageHeadpunch;
+    |                                   ---------------
+    |
+    = help: Replace with `DamageHeadPunch` (fixable with --fix)
+
+warning[R009]: Local variable "desire" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/FlavinPickup.uc:33:14
+   |
+33 |     local float desire;
+   |                 ------
+   |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/FlavinPickup.uc:57:12
+   |
+57 |     local int i;
+   |               -
+   |
+
+warning[R009]: Local variable "spark1" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/FootAmmoInv.uc:19:27
+   |
+19 |     local SparkHitMachineGun spark1;
+   |                              ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/FootAmmoInv.uc:44:16
+   |
+44 |         NewRot.Roll=(65536*FRand());
+   |                      -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: PlayIdleAnim has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/FootWeapon.uc:50:1
+   |
+50 | / {
+51 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R010]: Local variable "bPlayerOwner" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/Inventory/Classes/FootWeapon.uc:116:13
+    |
+116 |     local bool bPlayerOwner;
+    |                ------------
+    |
+
+warning[N006]: "newRot" is declared as "NewRot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/FootWeapon.uc:153:3
+    |
+153 |         newRot.Roll = 2 * Default.Rotation.Roll;
+    |         ------
+    |
+    = help: Replace with `NewRot` (fixable with --fix)
+
+warning[N006]: "newRot" is declared as "NewRot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/FootWeapon.uc:155:3
+    |
+155 |         newRot.Roll = Default.Rotation.Roll * Hand;
+    |         ------
+    |
+    = help: Replace with `NewRot` (fixable with --fix)
+
+warning[N006]: "newRot" is declared as "NewRot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/FootWeapon.uc:157:14
+    |
+157 |     setRotation(newRot);
+    |                 ------
+    |
+    = help: Replace with `NewRot` (fixable with --fix)
+
+warning[R018]: TraceFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/FootWeapon.uc:204:1
+    |
+204 | / {
+205 | |     // STUB--driven by animation
+206 | | }
+    | |_-
+    |
+
+warning[S010]: MaxRange is assigned more than once; only the last value is used [duplicate-default-property]
+   --> ref/v1407-kizoky/Inventory/Classes/FootWeapon.uc:331:2
+    |
+331 |     MaxRange=275
+    |     ------------
+    |
+
+warning[parse]: defaultproperties: unexpected text after statement was ignored: `)`
+  --> ref/v1407-kizoky/Inventory/Classes/GasCanPickup.uc:46:24
+   |
+46 |     Rotation=(Pitch=48000))
+   |                           -
+   |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+  --> ref/v1407-kizoky/Inventory/Classes/GasCanWeapon.uc:34:10
+   |
+34 | function xCallEndStream()
+   |          --------------
+   |
+
+warning[R018]: TraceFire has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/GasCanWeapon.uc:54:2
+   |
+54 | /     {
+55 | |     // STUB
+56 | |     }
+   | |_____-
+   |
+
+warning[R010]: Local variable "forward" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/GasCanWeapon.uc:64:15
+   |
+64 |     local vector forward;
+   |                  -------
+   |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/GasCanWeapon.uc:89:15
+   |
+89 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+   |                  -----------
+   |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/GasCanWeapon.uc:89:28
+   |
+89 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+   |                               ---------
+   |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/GasCanWeapon.uc:89:51
+   |
+89 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+   |                                                      --------
+   |
+
+warning[R009]: Local variable "Other" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/GasCanWeapon.uc:90:14
+   |
+90 |     local actor Other;
+   |                 -----
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/Inventory/Classes/GonorrheaAmmoInv.uc:15:1
+   |
+15 | / defaultproperties
+16 | | {
+17 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:11:27
+   |
+11 |   var float MinChargeTime;        // What's the min time for how long it can be charged. This 
+   |  _________________________________-
+12 | |                                 // Determines the min velocity.
+   | |_______________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:18:28
+   |
+18 |   var int   SameSpotBounce;       // Number of times we've bounced slowly in the same spot.
+   |  _________________________________-
+19 | |                                 // Counting these up and doing something about it when we're too high
+20 | |                                 // helps us from never settling down.
+   | |_____________________________________________________________________-
+   |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:167:22
+    |
+167 |         TransferInstigator(InstigatedBy);
+    |                            ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:189:19
+    |
+189 |         && !RelatedToMe(InstigatedBy))
+    |                         ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:209:14
+    |
+209 |             Velocity=(Momentum/Mass);
+    |                       --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:209:14
+    |
+209 |             Velocity=(Momentum/Mass);
+    |                       -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:213:15
+    |
+213 |             Velocity+=(Momentum/Mass);
+    |                        --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:213:15
+    |
+213 |             Velocity+=(Momentum/Mass);
+    |                        -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:222:16
+    |
+222 |         GenExplosion(HitLocation, vect(0, 0, 1), None);
+    |                      -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:238:12
+    |
+238 |     addvec = (VRand()*0.05);
+    |               ------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "Copy" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:348:18
+    |
+348 |     local Inventory Copy;
+    |                     ----
+    |
+
+warning[R009]: Local variable "p2weap" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:349:17
+    |
+349 |     local P2Weapon p2weap;
+    |                    ------
+    |
+
+warning[S010]: TransientSoundRadius is assigned more than once; only the last value is used [duplicate-default-property]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeProjectile.uc:511:2
+    |
+511 |     TransientSoundRadius=150
+    |     ------------------------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/GrenadeWeapon.uc:14:25
+   |
+14 |   var float ChargeTime;           // How long we've been charging the grenade to get ready to throw
+   |  _________________________________-
+15 | |                                 // it. This corresponds to how far it will go
+   | |_____________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/GrenadeWeapon.uc:17:29
+   |
+17 |   var name  ChargeWaitState;      // Name of our charge waiting state. Extended classes of this
+   |  _________________________________-
+18 | |                                 // weapon must have their own, in case they extend the base Charging state
+   | |__________________________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/GrenadeWeapon.uc:20:29
+   |
+20 |   var float ChargeDistRatio;      // Ratio used to determine how long AI should make the charge time
+   |  _________________________________-
+21 | |                                 // for this weapon, in order to hit it's target.
+   | |________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/GrenadeWeapon.uc:23:29
+   |
+23 |   var float ChargeTimeMinAI;      // Min charge time allowed for AI characters (so they're
+   |  _________________________________-
+24 | |                                 // less likely to hurt themselves).
+   | |___________________________________________________________________-
+   |
+
+warning[R018]: ProjectileFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeWeapon.uc:133:1
+    |
+133 | / {
+134 | |     // STUB
+135 | | }
+    | |_-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeWeapon.uc:180:10
+    |
+180 |         dir = (perc.Target.Location - Instigator.Location);
+    |                ------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeWeapon.uc:209:51
+    |
+209 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                                                      --------
+    |
+
+warning[R018]: ServerAnimEnd has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeWeapon.uc:406:1
+    |
+406 | / {
+407 | |     // STUB
+408 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeWeapon.uc:612:25
+    |
+612 |     local PlayerController P;
+    |                            -
+    |
+
+warning[R009]: Local variable "tempcat" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/GrenadeWeapon.uc:651:15
+    |
+651 |     local CatInv tempcat;
+    |                  -------
+    |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/Inventory/Classes/HandCuffsAmmoInv.uc:10:1
+   |
+10 | / defaultproperties
+11 | | {
+12 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R018]: ClientIdleCheckFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/HandsWeapon.uc:142:1
+    |
+142 | / {
+143 | |     // STUB this out--no need for continuous fire
+144 | | }
+    | |_-
+    |
+
+warning[R018]: Fire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/HandsWeapon.uc:301:25
+    |
+301 |     function Fire(float F) {}
+    |                            --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: AltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/HandsWeapon.uc:302:28
+    |
+302 |     function AltFire(float F) {} 
+    |                               --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ServerFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/HandsWeapon.uc:303:24
+    |
+303 |     function ServerFire() {}
+    |                           --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ServerAltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/HandsWeapon.uc:304:27
+    |
+304 |     function ServerAltFire() {} 
+    |                              --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: Fire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/HandsWeapon.uc:309:25
+    |
+309 |     function Fire(float F) {}
+    |                            --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: AltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/HandsWeapon.uc:310:28
+    |
+310 |     function AltFire(float F) {} 
+    |                               --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ServerFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/HandsWeapon.uc:311:24
+    |
+311 |     function ServerFire() {}
+    |                           --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ServerAltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/HandsWeapon.uc:312:27
+    |
+312 |     function ServerAltFire() {} 
+    |                              --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R010]: Local variable "bPlayerOwner" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/HandsWeaponLeft.uc:58:13
+   |
+58 |     local bool bPlayerOwner;
+   |                ------------
+   |
+
+warning[N006]: "newRot" is declared as "NewRot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/HandsWeaponLeft.uc:115:3
+    |
+115 |         newRot.Roll = 2 * Default.Rotation.Roll;
+    |         ------
+    |
+    = help: Replace with `NewRot` (fixable with --fix)
+
+warning[N006]: "newRot" is declared as "NewRot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/HandsWeaponLeft.uc:117:3
+    |
+117 |         newRot.Roll = Default.Rotation.Roll * Hand;
+    |         ------
+    |
+    = help: Replace with `NewRot` (fixable with --fix)
+
+warning[N006]: "newRot" is declared as "NewRot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/HandsWeaponLeft.uc:119:14
+    |
+119 |     setRotation(newRot);
+    |                 ------
+    |
+    = help: Replace with `NewRot` (fixable with --fix)
+
+warning[R018]: ProcessTraceHit has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/InfiniteAmmoInv.uc:10:1
+   |
+10 | / {
+11 | |     //AmmoAmount -= 1;
+12 | | }
+   | |_-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/KevlarInv.uc:15:29
+   |
+15 |   var float ArmorAmount;                      // Temp variable to store how much armor
+   |  _____________________________________________-
+16 | |                                             // we had when on the guy, so when he dies, if it was
+17 | |                                             // damaged that lesser value will be copied over
+18 | |                                             // to the pickup to use.
+   | |____________________________________________________________________-
+   |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+  --> ref/v1407-kizoky/Inventory/Classes/KevlarMeshDam1.uc:12:7
+   |
+12 | class KevlarMeshDam1 extends KevlarMesh;
+   |       --------------
+   |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+  --> ref/v1407-kizoky/Inventory/Classes/KevlarMeshDam2.uc:12:7
+   |
+12 | class KevlarMeshDam2 extends KevlarMesh;
+   |       --------------
+   |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+  --> ref/v1407-kizoky/Inventory/Classes/KevlarMeshSicDam1.uc:12:7
+   |
+12 | class KevlarMeshSicDam1 extends KevlarMeshSic;
+   |       -----------------
+   |
+
+warning[N007]: Class names shouldn't end in a digit [class-name-ends-in-digit]
+  --> ref/v1407-kizoky/Inventory/Classes/KevlarMeshSicDam2.uc:12:7
+   |
+12 | class KevlarMeshSicDam2 extends KevlarMeshSic;
+   |       -----------------
+   |
+
+warning[R009]: Local variable "CheckPawn" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/KevlarPickup.uc:56:16
+   |
+56 |         local P2Pawn CheckPawn;
+   |                      ---------
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:28:30
+   |
+28 |   var float   NoDamageTime;               // Let them get going at least a little before you allow
+   |  _________________________________________-
+29 | |                                         // them to be shot
+   | |__________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:33:26
+   |
+33 |   var int     ControlMult;                // How touchy the controls are, higher, the more you
+   |  _________________________________________-
+34 | |                                         // move with each touch of the player.
+   | |______________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:37:31
+   |
+37 |   const FORCE_RAD_CHECK   =   50;         // Distance to the wall to check for attaching
+   |  _________________________________________-
+38 | |                                         // the rocket force to a wall (instead of having the force
+39 | |                                         // applied at the explosion epicenter--this is to make sure
+40 | |                                         // things get thrown up and away more often.
+   | |____________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "newhit" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:202:15
+    |
+202 |     local vector newhit, newnormal, EndPt;
+    |                  ------
+    |
+
+warning[R009]: Local variable "newnormal" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:202:23
+    |
+202 |     local vector newhit, newnormal, EndPt;
+    |                          ---------
+    |
+
+warning[R009]: Local variable "EndPt" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:202:34
+    |
+202 |     local vector newhit, newnormal, EndPt;
+    |                                     -----
+    |
+
+warning[R009]: Local variable "bStopped" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:203:13
+    |
+203 |     local bool bStopped;
+    |                --------
+    |
+
+warning[R009]: Local variable "speed" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:204:14
+    |
+204 |     local float speed;
+    |                 -----
+    |
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:205:17
+    |
+205 |     local SparkHit spark1;
+    |                    ------
+    |
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:244:54
+    |
+244 |             HitNormal = Normal(DEFLECT_RATIO*VRand() + Normal(Momentum));
+    |                                                               --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:246:62
+    |
+246 |             HitNormal = Normal(SEEKING_DEFLECT_RATIO*VRand() + Normal(Momentum));
+    |                                                                       --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:255:17
+    |
+255 |             GenExplosion(HitLocation, vect(0, 0, 1), None);
+    |                          -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:264:34
+    |
+264 |             BounceOffSomething(HitNormal, InstigatedBy);
+    |                                           ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:275:22
+    |
+275 |         TransferInstigator(InstigatedBy);
+    |                            ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:280:17
+    |
+280 |             GenExplosion(HitLocation, vect(0, 0, 1), None);
+    |                          -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:284:14
+    |
+284 |         Velocity+=(Momentum/Mass);
+    |                    --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:284:14
+    |
+284 |         Velocity+=(Momentum/Mass);
+    |                    -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: ClientStartTumbling has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:292:1
+    |
+292 | / {
+293 | |     // STUB
+294 | | }
+    | |_-
+    |
+
+warning[R018]: Tick has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:311:2
+    |
+311 | /     {
+312 | |         // STUB, don't update your rotation here
+313 | |     }
+    | |_____-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:409:16
+    |
+409 |                 usemult = (ROCKET_MOVE_BASE + (ROCKET_MOVE_ADD*ControlMult));
+    |                            ------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:436:24
+    |
+436 |             BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                 ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:436:38
+    |
+436 |             BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                               -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:436:51
+    |
+436 |             BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                                            --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:436:61
+    |
+436 |             BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                                                      ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:612:23
+    |
+612 |         BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                             ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:612:37
+    |
+612 |         BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                           -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:612:50
+    |
+612 |         BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                                        --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherProjectile.uc:612:60
+    |
+612 |         BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                                                  ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectile.uc:21:28
+   |
+21 |   var Actor DirectionTarget;  // Target we're currently aiming towards (usually seekingtarget, but
+   |  _____________________________-
+22 | |                             // sometimes a pathnode to help us steer towards our target better)
+   | |_______________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectile.uc:26:23
+   |
+26 |   var int   BounceMax;        // How many bounces we can sustain, at max or more bounces
+   |  _____________________________-
+27 | |                             // the rocket will finally detonate.
+   | |________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectile.uc:31:35
+   |
+31 |   var float ControlledReadjustFreq;   // If the player starts the controlling the rocket, we let him
+   |  _____________________________________-
+32 | |                                     // and we wait this long to start recontrolling the rocket
+   | |______________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectile.uc:38:24
+   |
+38 |   var float SeekingDot;       // Dot product value inside which the seeking direction and vector between
+   |  _____________________________-
+39 | |                             // me and my target must form before I start seeking again. Randomly picked
+40 | |                             // each time it bounces.
+   | |____________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectile.uc:53:27
+   |
+53 |   const ACC_REGAIN            =   10;     // When you're slow, how much acceleration to get back each iteration
+   |  _________________________________________-
+54 | |                                         // this is only meant as a fail safe to ensure the thing gets going again
+55 | |                                         // eventually
+   | |_____________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectile.uc:56:36
+   |
+56 |   const SEEKING_DOT_RANGE     =   0.05;   // The seeking dot is aiming for -1. A random amount of this value is subtracted
+   |  _________________________________________-
+57 | |                                         // from -0.99 to find the value inside which the rocket must be before it
+58 | |                                         // takes off again after it's prey
+   | |__________________________________________________________________________-
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectile.uc:98:17
+   |
+98 |         Velocity.z +=(FRand()*JumpStartMag);
+   |                       --------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "JumpStartMag" is declared as "JumpstartMag" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectile.uc:98:25
+   |
+98 |         Velocity.z +=(FRand()*JumpStartMag);
+   |                               ------------
+   |
+   = help: Replace with `JumpstartMag` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectile.uc:122:16
+    |
+122 |         Velocity += (FRand()*MinSpeedForBounce*HitNormal);
+    |                      -----------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "num" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectile.uc:222:16
+    |
+222 |         local String num;
+    |                      ---
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectileTrad.uc:23:23
+   |
+23 |   var byte  BounceMax;        // How many bounces we can sustain, at max or more bounces
+   |  _____________________________-
+24 | |                             // the rocket will finally detonate.
+   | |________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectileTrad.uc:27:35
+   |
+27 |   var float ControlledReadjustFreq;   // If the player starts the controlling the rocket, we let him
+   |  _____________________________________-
+28 | |                                     // and we wait this long to start recontrolling the rocket
+   | |______________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectileTrad.uc:32:25
+   |
+32 |   var byte  UpdateCount;      // Number of times you've updatted. Wrap to 0 when you cross the max.
+   |  _____________________________-
+33 | |                             // Default it to start about halfway there, so it alerts people right
+34 | |                             // off the bat sooner, then cycles for a while.
+   | |___________________________________________________________________________-
+   |
+
+warning[R010]: Local variable "keepthreat" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectileTrad.uc:66:48
+   |
+66 |     local float checkdist, keepdist, checkthreat, keepthreat;
+   |                                                   ----------
+   |
+
+warning[R009]: Local variable "newhit" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectileTrad.uc:198:15
+    |
+198 |     local vector newhit, newnormal, EndPt;
+    |                  ------
+    |
+
+warning[R009]: Local variable "newnormal" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectileTrad.uc:198:23
+    |
+198 |     local vector newhit, newnormal, EndPt;
+    |                          ---------
+    |
+
+warning[R009]: Local variable "EndPt" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectileTrad.uc:198:34
+    |
+198 |     local vector newhit, newnormal, EndPt;
+    |                                     -----
+    |
+
+warning[R009]: Local variable "bStopped" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectileTrad.uc:199:13
+    |
+199 |     local bool bStopped;
+    |                --------
+    |
+
+warning[R009]: Local variable "speed" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectileTrad.uc:200:14
+    |
+200 |     local float speed;
+    |                 -----
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectileTrad.uc:290:17
+    |
+290 |                     usemult = (ROCKET_MOVE_BASE + (ROCKET_MOVE_ADD*ControlMult));
+    |                                ------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "num" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectileTrad.uc:332:16
+    |
+332 |         local String num;
+    |                      ---
+    |
+
+warning[C010]: Value 1000 is outside the range of [0..255]; effective value: 232 [byte-value-out-of-range]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherSeekingProjectileTrad.uc:417:2
+    |
+417 |     BounceMax=1000
+    |     --------------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherWeapon.uc:32:26
+   |
+32 |   var Actor   CurrentTarget;  // What we're going to shoot with our seeking rocket
+   |  _____________________________-
+33 | |                             // Try to wait a little while to give them some lee-way when aiming
+34 | |                             // at a target.
+   | |___________________________________________-
+   |
+
+warning[S016]: ValidTarget returns a value, but not every path through it ends in `return` [missing-return]
+  --> ref/v1407-kizoky/Inventory/Classes/LauncherWeapon.uc:87:15
+   |
+87 | function bool ValidTarget(FPSPawn TestTarget)
+   |               -----------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherWeapon.uc:123:18
+    |
+123 |     AmmoRemainder-=(AmmoUseRate*DeltaTime);
+    |                     ---------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: ProjectileFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherWeapon.uc:182:1
+    |
+182 | / {
+183 | |     // STUB
+184 | | }
+    | |_-
+    |
+
+warning[R018]: ProjectileAltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherWeapon.uc:190:1
+    |
+190 | / {
+191 | |     // STUB
+192 | | }
+    | |_-
+    |
+
+warning[R018]: ThrowGrenade has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherWeapon.uc:198:1
+    |
+198 | / {
+199 | |     // STUB
+200 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "dir" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherWeapon.uc:209:15
+    |
+209 |     local vector dir;
+    |                  ---
+    |
+
+warning[R017]: IsZoomed only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherWeapon.uc:556:3
+    |
+556 |         return false;
+    |         -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: SetupMuzzleFlashEmitter has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/LauncherWeapon.uc:945:1
+    |
+945 | / {
+946 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R009]: Local variable "NewRot" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/MachineGunBulletAmmoInv.uc:17:16
+   |
+17 |     local Rotator NewRot;
+   |                   ------
+   |
+
+warning[R009]: Local variable "StartTrace" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/MachineGunWeapon.uc:31:15
+   |
+31 |     local vector StartTrace, X,Y,Z;
+   |                  ----------
+   |
+
+warning[R009]: Local variable "X" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/MachineGunWeapon.uc:31:27
+   |
+31 |     local vector StartTrace, X,Y,Z;
+   |                              -
+   |
+
+warning[R009]: Local variable "Y" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/MachineGunWeapon.uc:31:29
+   |
+31 |     local vector StartTrace, X,Y,Z;
+   |                                -
+   |
+
+warning[R009]: Local variable "Z" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/MachineGunWeapon.uc:31:31
+   |
+31 |     local vector StartTrace, X,Y,Z;
+   |                                  -
+   |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/MachineGunWeapon.uc:160:51
+    |
+160 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                                                      --------
+    |
+
+warning[R009]: Local variable "p2p" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/MachineGunWeapon.uc:163:17
+    |
+163 |     local P2Player p2p;
+    |                    ---
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/MachineGunWeapon.uc:186:12
+    |
+186 |     local int i;
+    |               -
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/MachineGunWeapon.uc:228:25
+    |
+228 |     MuzzleScale = FRand()*(default.MuzzleScale);
+    |                            -------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/MachineGunWeapon.uc:265:12
+    |
+265 |     local int i;
+    |               -
+    |
+
+warning[R009]: Local variable "bProj" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/MachineGunWeapon.uc:266:13
+    |
+266 |     local bool bProj;
+    |                -----
+    |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/MatchesWeapon.uc:57:51
+   |
+57 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+   |                                                      --------
+   |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/MatchesWeapon.uc:83:51
+   |
+83 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+   |                                                      --------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/MatchesWeapon.uc:98:23
+   |
+98 |             AdjustedAim.Yaw = (AdjustedAim.Yaw + int(ANGLE*j/MAX) + FRand() * FUZZ - FUZZ / 2);
+   |                                --------------------------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/MatchesWeapon.uc:99:25
+   |
+99 |             AdjustedAim.Pitch = (AdjustedAim.Pitch + int(ANGLE*i/MAX) + FRand() * FUZZ - FUZZ / 2);
+   |                                  ----------------------------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "temp" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/MatchesWeapon.uc:146:14
+    |
+146 |     local float temp;
+    |                 ----
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+   --> ref/v1407-kizoky/Inventory/Classes/MatchesWeapon.uc:169:17
+    |
+169 |               return 1000;    // if you're a gas can,and you ran out of ammo, you definitely want
+    |  _____________________________-
+170 | |                             // to switch the matches next.
+    | |__________________________________________________________-
+    |
+
+warning[S010]: BobDamping is assigned more than once; only the last value is used [duplicate-default-property]
+   --> ref/v1407-kizoky/Inventory/Classes/MatchesWeapon.uc:246:2
+    |
+246 |     BobDamping=1.12
+    |     ---------------
+    |
+
+warning[R009]: Local variable "uprot" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/MolotovAltProjectile.uc:28:16
+   |
+28 |     local Rotator uprot;
+   |                   -----
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/MolotovProjectile.uc:12:32
+   |
+12 |   var float MaxSafeBounceSpeed;       // If you gently toss the molotov (alt-fire) but it gets
+   |  _____________________________________-
+13 | |                                     // going faster than this and hits something (you gently tossed
+14 | |                                     // out a second story window) it will blow up anyway. Nice going.
+   | |_____________________________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "uprot" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/MolotovProjectile.uc:21:16
+   |
+21 |     local Rotator uprot;
+   |                   -----
+   |
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Inventory/Classes/MolotovProjectile.uc:91:16
+   |
+91 |         GenExplosion(HitLocation, vect(0, 0, 1), None);
+   |                      -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Inventory/Classes/MolotovProjectile.uc:97:13
+   |
+97 |     Velocity+=(Momentum/Mass);
+   |                --------
+   |
+   = help: Replace with `momentum` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/MolotovProjectile.uc:97:13
+   |
+97 |     Velocity+=(Momentum/Mass);
+   |                -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R010]: Local variable "smoke1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/Inventory/Classes/MolotovProjectile.uc:108:21
+    |
+108 |     local SmokeHitPuff smoke1;
+    |                        ------
+    |
+
+warning[R018]: BlowUp has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/MolotovProjectile.uc:187:1
+    |
+187 | / {
+188 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[S010]: Damage is assigned more than once; only the last value is used [duplicate-default-property]
+   --> ref/v1407-kizoky/Inventory/Classes/MolotovProjectile.uc:264:3
+    |
+264 |      Damage=25
+    |      ---------
+    |
+
+warning[R018]: ProjectileFire has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/MolotovWeapon.uc:35:1
+   |
+35 | / {
+36 | |     // STUB
+37 | | }
+   | |_-
+   |
+
+warning[R018]: ProjectileAltFire has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/MolotovWeapon.uc:43:1
+   |
+43 | / {
+44 | |     // STUB
+45 | | }
+   | |_-
+   |
+
+warning[R018]: ThrowGrenade has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/MolotovWeapon.uc:51:1
+   |
+51 | / {
+52 | |     // STUB
+53 | | }
+   | |_-
+   |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/MolotovWeapon.uc:59:51
+   |
+59 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+   |                                                      --------
+   |
+
+warning[S010]: BobDamping is assigned more than once; only the last value is used [duplicate-default-property]
+   --> ref/v1407-kizoky/Inventory/Classes/MolotovWeapon.uc:202:2
+    |
+202 |     BobDamping=1.12 
+    |     ---------------
+    |
+
+warning[R009]: Local variable "Copy" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/MrDKNadeProjectile.uc:14:18
+   |
+14 |     local Inventory Copy;
+   |                     ----
+   |
+
+warning[R009]: Local variable "p2weap" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/MrDKNadeProjectile.uc:15:17
+   |
+15 |     local P2Weapon p2weap;
+   |                    ------
+   |
+
+warning[R018]: ProjectileFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/MrDKNadeWeapon.uc:108:1
+    |
+108 | / {
+109 | |     // STUB
+110 | | }
+    | |_-
+    |
+
+warning[R018]: ProjectileAltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/MrDKNadeWeapon.uc:116:1
+    |
+116 | / {
+117 | |     // STUB
+118 | | }
+    | |_-
+    |
+
+warning[R018]: ThrowGrenade has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/MrDKNadeWeapon.uc:124:1
+    |
+124 | / {
+125 | |     // STUB
+126 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/MrDKNadeWeapon.uc:132:51
+    |
+132 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                                                      --------
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/MrDKNadeWeapon.uc:224:25
+    |
+224 |     local PlayerController P;
+    |                            -
+    |
+
+warning[R018]: TakeDamage has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/MultiPickup.uc:126:1
+    |
+126 | / {
+127 | |     // STUB out--don't let it move
+128 | | }
+    | |_-
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:15:33
+   |
+15 |   var travel bool bMentionedPee;      // Save if you need to say how you need to pee. This is
+   |  _____________________________________-
+16 | |                                     // only if you have gonorrhea. After you pee once, this will
+17 | |                                     // get marked so you don't keep talking about it.
+   | |_____________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:26:27
+   |
+26 |   const FORCE_PICK            =   100;    // Make the auto picking code be very inclined to keep
+   |  _________________________________________-
+27 | |                                         // this weapon while it's active. This weights it so when you
+28 | |                                         // have the urethra out, and you walk across say.. a rocket launcher
+29 | |                                         // it won't auto select the stronger rocket launcher. We say this is
+30 | |                                         // stronger while using it. AutoSwitchPriority will get set back to its
+31 | |                                         // default when we put it away
+   | |______________________________________________________________________-
+   |
+
+warning[R018]: ChangeStream has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:187:1
+    |
+187 | / {
+188 | |     // STUB here, used in firing
+189 | | }
+    | |_-
+    |
+
+warning[R018]: TraceFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:284:1
+    |
+284 | / {
+285 | |     // STUB
+286 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "forward" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:294:15
+    |
+294 |     local vector forward;
+    |                  -------
+    |
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:298:5
+    |
+298 |     if(UrineStream != None
+    |        -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:307:15
+    |
+307 |         startpos = (Instigator.Location + Instigator.EyePosition());
+    |                     ----------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:320:3
+    |
+320 |         UrineStream.SetLocation(startpos);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:321:3
+    |
+321 |         UrineStream.SetRotation(userot);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:324:4
+    |
+324 |             UrineStream.SetDir(Instigator.Location, vector(userot),,bInitArc);
+    |             -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:328:4
+    |
+328 |             UrineStream.ServerSetDir(Instigator.Location, vector(userot),,bInitArc);
+    |             -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:367:5
+    |
+367 |     if(UrineStream != None)
+    |        -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:369:3
+    |
+369 |         UrineStream.ToggleFlow(0.0, false);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:370:3
+    |
+370 |         UrineStream = None;
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:390:3
+    |
+390 |         UrineStream = spawn(class'BloodyUrinePourFeeder',Instigator,,,Rotation);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:395:3
+    |
+395 |         UrineStream = spawn(class'GonorrheaPourFeeder',Instigator,,,Rotation);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:405:4
+    |
+405 |             UrineStream = spawn(class'NapalmPourFeeder', Instigator,,,Rotation);
+    |             -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:406:21
+    |
+406 |             NapalmPourFeeder(UrineStream).InitialPourSpeed=class'UrinePourFeeder'.default.InitialPourSpeed;
+    |                              -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:407:21
+    |
+407 |             NapalmPourFeeder(UrineStream).InitialSpeedZPlus=class'UrinePourFeeder'.default.InitialSpeedZPlus;
+    |                              -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:415:5
+    |
+415 |                 UrineStream = spawn(class'UrinePourFeeder',Instigator,,,Rotation);
+    |                 -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:418:5
+    |
+418 |                 UrineStream = spawn(class'UrinePourFeederMP',Instigator,,,Rotation);
+    |                 -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:424:2
+    |
+424 |     UrineStream.MyDamageType=class'UrinePourFeeder'.default.MyDamageType;
+    |     -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[R009]: Local variable "p2cont" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:620:18
+    |
+620 |         local P2Player p2cont;
+    |                        ------
+    |
+
+warning[R018]: Fire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:678:31
+    |
+678 |     function Fire( float Value ) {}
+    |                                  --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: AltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:679:34
+    |
+679 |     function AltFire( float Value ) {}
+    |                                     --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ServerFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:681:24
+    |
+681 |     function ServerFire() {}
+    |                           --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ServerAltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/NPCUrethraWeapon.uc:682:27
+    |
+682 |     function ServerAltFire() {}
+    |                              --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Inventory/Classes/NapalmProjectile.uc:91:16
+   |
+91 |         GenExplosion(HitLocation, vect(0, 0, 1), None);
+   |                      -----------
+   |
+   = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Inventory/Classes/NapalmProjectile.uc:96:13
+   |
+96 |     Velocity+=(Momentum/Mass);
+   |                --------
+   |
+   = help: Replace with `momentum` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/NapalmProjectile.uc:96:13
+   |
+96 |     Velocity+=(Momentum/Mass);
+   |                -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: ProjectileFire has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/NapalmWeapon.uc:92:1
+   |
+92 | / {
+93 | |     // STUB
+94 | | }
+   | |_-
+   |
+
+warning[R018]: ProjectileAltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/NapalmWeapon.uc:100:1
+    |
+100 | / {
+101 | |     // STUB
+102 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/NapalmWeapon.uc:108:51
+    |
+108 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                                                      --------
+    |
+
+warning[R009]: Local variable "NewRot" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/PistolBulletAmmoInv.uc:27:16
+   |
+27 |     local Rotator NewRot;
+   |                   ------
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/PistolWeapon.uc:27:26
+   |
+27 |   var bool bCanFireAgain;     // If you're the player and this is set to true, then you
+   |  _____________________________-
+28 | |                             // shoot again if even you're still in NormalFire
+   | |_____________________________________________________________________________-
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/PistolWeapon.uc:54:25
+   |
+54 |             AI_BurstCountExtra+=(diffoffset/2);
+   |                                  ------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[S016]: RateHealingPower returns a value, but not every path through it ends in `return` [missing-return]
+  --> ref/v1407-kizoky/Inventory/Classes/PizzaInv.uc:22:16
+   |
+22 | function float RateHealingPower()
+   |                ----------------
+   |
+
+warning[R009]: Local variable "newhit" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/PlagueBounceProjectile.uc:66:15
+   |
+66 |     local vector newhit, newnormal, EndPt;
+   |                  ------
+   |
+
+warning[R009]: Local variable "newnormal" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/PlagueBounceProjectile.uc:66:23
+   |
+66 |     local vector newhit, newnormal, EndPt;
+   |                          ---------
+   |
+
+warning[R009]: Local variable "EndPt" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/PlagueBounceProjectile.uc:66:34
+   |
+66 |     local vector newhit, newnormal, EndPt;
+   |                                     -----
+   |
+
+warning[R009]: Local variable "bStopped" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/PlagueBounceProjectile.uc:67:13
+   |
+67 |     local bool bStopped;
+   |                --------
+   |
+
+warning[R009]: Local variable "speed" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/PlagueBounceProjectile.uc:68:14
+   |
+68 |     local float speed;
+   |                 -----
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:24:30
+   |
+24 |   var float   NoDamageTime;               // Let them get going at least a little before you allow
+   |  _________________________________________-
+25 | |                                         // them to be shot
+   | |__________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:29:26
+   |
+29 |   var int     ControlMult;                // How touchy the controls are, higher, the more you
+   |  _________________________________________-
+30 | |                                         // move with each touch of the player.
+   | |______________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:34:31
+   |
+34 |   const FORCE_RAD_CHECK   =   50;         // Distance to the wall to check for attaching
+   |  _________________________________________-
+35 | |                                         // the rocket force to a wall (instead of having the force
+36 | |                                         // applied at the explosion epicenter--this is to make sure
+37 | |                                         // things get thrown up and away more often.
+   | |____________________________________________________________________________________-
+   |
+
+warning[R018]: BounceOffSomething has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:119:1
+    |
+119 | / {
+120 | |     // STUB
+121 | | }
+    | |_-
+    |
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:208:17
+    |
+208 |             GenExplosion(HitLocation, vect(0, 0, 1), None);
+    |                          -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:217:34
+    |
+217 |             BounceOffSomething(HitNormal, InstigatedBy);
+    |                                           ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:230:17
+    |
+230 |             GenExplosion(HitLocation, vect(0, 0, 1), None);
+    |                          -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:234:14
+    |
+234 |         Velocity+=(Momentum/Mass);
+    |                    --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:234:14
+    |
+234 |         Velocity+=(Momentum/Mass);
+    |                    -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: Tick has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:255:2
+    |
+255 | /     {
+256 | |         // STUB, don't update your rotation here
+257 | |     }
+    | |_____-
+    |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:335:24
+    |
+335 |             BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                 ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:335:38
+    |
+335 |             BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                               -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:335:51
+    |
+335 |             BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                                            --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:335:61
+    |
+335 |             BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                                                      ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[R009]: Local variable "p2p" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:405:18
+    |
+405 |         local P2Player p2p;
+    |                        ---
+    |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:448:23
+    |
+448 |         BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                             ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:448:37
+    |
+448 |         BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                           -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:448:50
+    |
+448 |         BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                                        --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:448:60
+    |
+448 |         BaseTakeDamage(Dam, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                                                  ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (GravAccZ) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueProjectile.uc:485:2
+    |
+485 |     GravAccZ=0
+    |     ----------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/PlagueWeapon.uc:101:51
+    |
+101 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                                                      --------
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/RadarInv.uc:25:29
+   |
+25 |   var travel bool bOperating; // Use this to know if, after a level transition, we should
+   |  _____________________________-
+26 | |                             // automatically turn back on
+   | |_________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/RadarInv.uc:27:20
+   |
+27 |   var int     TimeMod;        // Every time this goes over BEEP_TIME, you make a noise
+   |  _____________________________-
+28 | |                             // in MP to balance the power of the radar
+   | |______________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/RadarInv.uc:29:23
+   |
+29 |   var Sound BeepSound;        // Noise you make as you use the radar so it sort of let's
+   |  _____________________________-
+30 | |                             // others close by know that you're using it.
+   | |_________________________________________________________________________-
+   |
+
+warning[R010]: Local variable "i" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/Inventory/Classes/RadarInv.uc:121:12
+    |
+121 |     local int i;
+    |               -
+    |
+
+warning[R018]: BeginState has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/RadarInv.uc:275:2
+    |
+275 | /     {
+276 | |     }
+    | |_____-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/RifleProjectile.uc:28:31
+   |
+28 |   const FORCE_RAD_CHECK   =   50;         // Distance to the wall to check for attaching
+   |  _________________________________________-
+29 | |                                         // the rocket force to a wall (instead of having the force
+30 | |                                         // applied at the explosion epicenter--this is to make sure
+31 | |                                         // things get thrown up and away more often.
+   | |____________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "ViewThing" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/RifleProjectile.uc:50:14
+   |
+50 |     local Actor ViewThing;
+   |                 ---------
+   |
+
+warning[R009]: Local variable "NewRot" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleProjectile.uc:126:17
+    |
+126 |         local Rotator NewRot;
+    |                       ------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleProjectile.uc:187:30
+    |
+187 |             HitLocation += Direction*(usesize);
+    |                                       -------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[parse]: defaultproperties: invalid line was ignored: `StaticMesh'stuff.stuff1.scissors'`
+   --> ref/v1407-kizoky/Inventory/Classes/RifleProjectile.uc:245:3
+    |
+245 |      StaticMesh'stuff.stuff1.scissors'
+    |      ---------------------------------
+    |
+
+warning[R018]: TellNPCs has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/RifleProjectileSilent.uc:22:2
+   |
+22 | /     {
+23 | |     }
+   | |_____-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:46:24
+   |
+46 |   var float TargetTime;       // After every so often, reduce this again to 0. Use it to update
+   |  _____________________________-
+47 | |                             // the client that they're still in range.
+   | |______________________________________________________________________-
+   |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:181:12
+    |
+181 |     local int i;
+    |               -
+    |
+
+warning[R009]: Local variable "X" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:182:12
+    |
+182 |     local int X,Y;
+    |               -
+    |
+
+warning[R009]: Local variable "Y" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:182:14
+    |
+182 |     local int X,Y;
+    |                 -
+    |
+
+warning[R009]: Local variable "CX" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:183:14
+    |
+183 |     local Float CX,CY,Scale;
+    |                 --
+    |
+
+warning[R009]: Local variable "CY" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:183:17
+    |
+183 |     local Float CX,CY,Scale;
+    |                    --
+    |
+
+warning[R009]: Local variable "OldVR" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:184:16
+    |
+184 |     local Rotator OldVR;
+    |                   -----
+    |
+
+warning[R009]: Local variable "UStart" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:185:32
+    |
+185 |     local float ULength, VLength, UStart, VStart, FixedClipX, OffsetX;
+    |                                   ------
+    |
+
+warning[R009]: Local variable "VStart" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:185:40
+    |
+185 |     local float ULength, VLength, UStart, VStart, FixedClipX, OffsetX;
+    |                                           ------
+    |
+
+warning[N006]: "scale" is declared as "Scale" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:206:3
+    |
+206 |         scale = FixedClipX/EXPECTED_START_RES_WIDTH_RIFLE;
+    |         -----
+    |
+    = help: Replace with `Scale` (fixable with --fix)
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:320:17
+    |
+320 |     local P2Player P;
+    |                    -
+    |
+
+warning[N006]: "ZoomFov" is declared as "ZoomFOV" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:428:50
+    |
+428 |         PlayerController(Instigator.Controller).SetFOV(ZoomFov);
+    |                                                        -------
+    |
+    = help: Replace with `ZoomFOV` (fixable with --fix)
+
+warning[N006]: "ZoomFov" is declared as "ZoomFOV" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:548:52
+    |
+548 |                 PlayerController(Instigator.Controller).SetFOV(ZoomFov);
+    |                                                                -------
+    |
+    = help: Replace with `ZoomFOV` (fixable with --fix)
+
+warning[N006]: "ZoomFov" is declared as "ZoomFOV" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:570:52
+    |
+570 |                 PlayerController(Instigator.Controller).SetFOV(ZoomFov);
+    |                                                                -------
+    |
+    = help: Replace with `ZoomFOV` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:599:15
+    |
+599 |     EndTrace += (TraceDist * X);
+    |                  -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R017]: IsZoomed only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:712:3
+    |
+712 |         return false;
+    |         -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[S016]: DudeBreathes returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:892:17
+    |
+892 |     function float DudeBreathes()
+    |                    ------------
+    |
+
+warning[R004]: Redundant specification of default value (0) of variable (ZoomedTraceAccuracy) declared in this class [redundant-default-value]
+    --> ref/v1407-kizoky/Inventory/Classes/RifleWeapon.uc:1150:2
+     |
+1150 |     ZoomedTraceAccuracy=0.0
+     |     -----------------------
+     |
+     = help: Remove the assignment (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:27:26
+   |
+27 |   var bool    bRecordBounce;      // If this is false, it's too allow it to bounce in a tight area
+   |  _________________________________-
+28 | |                                 // for a while before it counts it. If it's true and it bounces 
+29 | |                                 // it'll count against the number of times it can bounce before it sticks.
+30 | |                                 // This allows a longer time to stay alive in tight areas.
+   | |__________________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "vel" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:82:15
+   |
+82 |     local vector vel;
+   |                  ---
+   |
+
+warning[R009]: Local variable "norm" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:83:15
+   |
+83 |     local vector norm;
+   |                  ----
+   |
+
+warning[R009]: Local variable "rot" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:84:15
+   |
+84 |     local vector rot;
+   |                  ---
+   |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:129:22
+    |
+129 |         TransferInstigator(InstigatedBy);
+    |                            ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:135:19
+    |
+135 |         impulse = VSize(Momentum);
+    |                         --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:136:17
+    |
+136 |         norm = Normal(Momentum);
+    |                       --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:137:13
+    |
+137 |         Velocity=(impulse*norm + (0.1*impulse)*VRand());
+    |                   ------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "Hitlocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:139:71
+    |
+139 |         spark1 = spawn(class'Fx.SparkHitProjectile',Owner,,Location,rotator(Hitlocation - location));
+    |                                                                             -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R009]: Local variable "userot" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:150:16
+    |
+150 |     local rotator userot;
+    |                   ------
+    |
+
+warning[R010]: Local variable "smoke1" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:152:28
+    |
+152 |     local SmokeHitPuffGeneric smoke1;
+    |                               ------
+    |
+
+warning[R009]: Local variable "attachb" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:245:13
+    |
+245 |     local name attachb;
+    |                -------
+    |
+
+warning[R009]: Local variable "sp" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:246:24
+    |
+246 |     local AnimNotifyActor sp;
+    |                           --
+    |
+
+warning[R009]: Local variable "checkcoords" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:247:15
+    |
+247 |     local coords checkcoords;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "hitpawn" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:248:15
+    |
+248 |     local P2Pawn hitpawn;
+    |                  -------
+    |
+
+warning[R009]: Local variable "rot" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsProjectile.uc:249:16
+    |
+249 |     local Rotator rot;
+    |                   ---
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsWeapon.uc:114:17
+    |
+114 |     local P2Player P;
+    |                    -
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsWeapon.uc:131:25
+    |
+131 |     local PlayerController P;
+    |                            -
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsWeapon.uc:148:15
+    |
+148 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                  -----------
+    |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsWeapon.uc:148:28
+    |
+148 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                               ---------
+    |
+
+warning[R009]: Local variable "EndTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsWeapon.uc:148:51
+    |
+148 |     local vector HitLocation, HitNormal, StartTrace, EndTrace, X,Y,Z;
+    |                                                      --------
+    |
+
+warning[R009]: Local variable "Other" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ScissorsWeapon.uc:149:14
+    |
+149 |     local actor Other;
+    |                 -----
+    |
+
+warning[R009]: Local variable "NewRot" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/ShockerAmmoInv.uc:35:16
+   |
+35 |     local Rotator NewRot;
+   |                   ------
+   |
+
+warning[parse]: defaultproperties: unexpected text after statement was ignored: `)`
+  --> ref/v1407-kizoky/Inventory/Classes/ShockerPickup.uc:45:24
+   |
+45 |     Rotation=(Pitch=48000))
+   |                           -
+   |
+
+warning[N004]: Boolean variable name "secondary" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/Inventory/Classes/ShockerWeapon.uc:196:13
+    |
+196 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/ShockerWeapon.uc:209:15
+    |
+209 |     EndTrace += (UseMeleeDist * X);
+    |                  ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/ShotGunBulletAmmoInv.uc:21:30
+   |
+21 |   var travel int CatAmmoLeft;     // How many shots we've taken with the cat, when this reaches
+   |  _________________________________-
+22 | |                                 // 0, the cat shoots off
+   | |________________________________________________________-
+   |
+
+warning[R009]: Local variable "NewRot" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/ShotGunBulletAmmoInv.uc:34:16
+   |
+34 |     local Rotator NewRot;
+   |                   ------
+   |
+
+warning[R018]: TakeDamage has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/ShotGunProjectile.uc:90:1
+   |
+90 | / {
+91 | |     // STUB
+92 | | }
+   | |_-
+   |
+
+warning[R009]: Local variable "StartTrace" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:39:15
+   |
+39 |     local vector StartTrace, X,Y,Z;
+   |                  ----------
+   |
+
+warning[R009]: Local variable "X" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:39:27
+   |
+39 |     local vector StartTrace, X,Y,Z;
+   |                              -
+   |
+
+warning[R009]: Local variable "Y" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:39:29
+   |
+39 |     local vector StartTrace, X,Y,Z;
+   |                                -
+   |
+
+warning[R009]: Local variable "Z" is never used [unused-local]
+  --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:39:31
+   |
+39 |     local vector StartTrace, X,Y,Z;
+   |                                  -
+   |
+
+warning[R009]: Local variable "StartTrace" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:106:15
+    |
+106 |     local vector StartTrace, X,Y,Z;
+    |                  ----------
+    |
+
+warning[R009]: Local variable "X" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:106:27
+    |
+106 |     local vector StartTrace, X,Y,Z;
+    |                              -
+    |
+
+warning[R009]: Local variable "Y" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:106:29
+    |
+106 |     local vector StartTrace, X,Y,Z;
+    |                                -
+    |
+
+warning[R009]: Local variable "Z" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:106:31
+    |
+106 |     local vector StartTrace, X,Y,Z;
+    |                                  -
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:207:25
+    |
+207 |             AI_BurstCountExtra+=(diffoffset/2);
+    |                                  ------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "markerpos" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:295:34
+    |
+295 |     local vector StartTrace, X,Y,Z, markerpos, HitNormal, HitLocation;
+    |                                     ---------
+    |
+
+warning[R009]: Local variable "giveback" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:298:14
+    |
+298 |     local float giveback;
+    |                 --------
+    |
+
+warning[R009]: Local variable "bProj" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:329:13
+    |
+329 |     local bool bProj;
+    |                -----
+    |
+
+warning[R009]: Local variable "bProj" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShotGunWeapon.uc:356:13
+    |
+356 |     local bool bProj;
+    |                -----
+    |
+
+warning[R010]: Local variable "dirt1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/ShovelAmmoInv.uc:25:28
+   |
+25 |     local DirtClodsMachineGun dirt1;
+   |                               -----
+   |
+
+warning[R010]: Local variable "spark1" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Inventory/Classes/ShovelAmmoInv.uc:26:27
+   |
+26 |     local SparkHitMachineGun spark1;
+   |                              ------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Inventory/Classes/ShovelAmmoInv.uc:38:16
+   |
+38 |         NewRot.Roll=(65536*FRand());
+   |                      -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: Notify_StopHit has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/ShovelWeapon.uc:95:1
+   |
+95 | / {
+96 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: HitNothing has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/ShovelWeapon.uc:102:1
+    |
+102 | / {
+103 | |     // STUB
+104 | | }
+    | |_-
+    |
+
+warning[R018]: TraceFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/ShovelWeapon.uc:111:1
+    |
+111 | / {
+112 | |     // EMPTY
+113 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShovelWeapon.uc:122:17
+    |
+122 |     local P2Player P;
+    |                    -
+    |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShovelWeapon.uc:139:25
+    |
+139 |     local PlayerController P;
+    |                            -
+    |
+
+warning[R009]: Local variable "markerpos" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShovelWeapon.uc:236:15
+    |
+236 |     local vector markerpos, markerpos2;
+    |                  ---------
+    |
+
+warning[R009]: Local variable "markerpos2" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShovelWeapon.uc:236:26
+    |
+236 |     local vector markerpos, markerpos2;
+    |                             ----------
+    |
+
+warning[N004]: Boolean variable name "secondary" should begin with a "b" [bool-name-prefix]
+   --> ref/v1407-kizoky/Inventory/Classes/ShovelWeapon.uc:237:13
+    |
+237 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "secondary" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShovelWeapon.uc:237:13
+    |
+237 |     local bool secondary;
+    |                ---------
+    |
+
+warning[R009]: Local variable "UseTime" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/ShovelWeapon.uc:244:20
+    |
+244 |     local float dist, UseTime;
+    |                       -------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/ShovelWeapon.uc:301:9
+    |
+301 |                 && (!Victims.bStatic)
+    |                     ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:53:33
+   |
+53 |   var travel bool bMentionedPee;      // Save if you need to say how you need to pee. This is
+   |  _____________________________________-
+54 | |                                     // only if you have gonorrhea. After you pee once, this will
+55 | |                                     // get marked so you don't keep talking about it.
+   | |_____________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:64:27
+   |
+64 |   const FORCE_PICK            =   100;    // Make the auto picking code be very inclined to keep
+   |  _________________________________________-
+65 | |                                         // this weapon while it's active. This weights it so when you
+66 | |                                         // have the urethra out, and you walk across say.. a rocket launcher
+67 | |                                         // it won't auto select the stronger rocket launcher. We say this is
+68 | |                                         // stronger while using it. AutoSwitchPriority will get set back to its
+69 | |                                         // default when we put it away
+   | |______________________________________________________________________-
+   |
+
+warning[R018]: ChangeStream has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:280:1
+    |
+280 | / {
+281 | |     // STUB here, used in firing
+282 | | }
+    | |_-
+    |
+
+warning[R018]: TraceFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:377:1
+    |
+377 | / {
+378 | |     // STUB
+379 | | }
+    | |_-
+    |
+
+warning[R009]: Local variable "forward" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:387:15
+    |
+387 |     local vector forward;
+    |                  -------
+    |
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:391:5
+    |
+391 |     if(UrineStream != None
+    |        -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:400:15
+    |
+400 |         startpos = (Instigator.Location + Instigator.EyePosition());
+    |                     ----------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:411:3
+    |
+411 |         UrineStream.SetLocation(startpos);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:412:3
+    |
+412 |         UrineStream.SetRotation(userot);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:422:3
+    |
+422 |         UrineStream.SetDir(Instigator.Location, vector(userot),,bInitArc);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:461:5
+    |
+461 |     if(UrineStream != None)
+    |        -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:463:3
+    |
+463 |         UrineStream.ToggleFlow(0.0, false);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:464:3
+    |
+464 |         UrineStream = None;
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:484:3
+    |
+484 |         UrineStream = spawn(class'BloodyUrinePourFeeder',Instigator,,,Rotation);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:489:3
+    |
+489 |         UrineStream = spawn(class'GonorrheaPourFeeder',Instigator,,,Rotation);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:499:3
+    |
+499 |         UrineStream = spawn(UrineFeederClassEnhanced[UrineTypeEnhanced[CurrentUrineType]], Instigator,,,Rotation);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:501:25
+    |
+501 |         FluidPourFeeder(UrineStream).InitialPourSpeed=class'UrinePourFeeder'.default.InitialPourSpeed;
+    |                         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:502:19
+    |
+502 |         FluidPourFeeder(UrineStream).InitialSpeedZPlus=class'UrinePourFeeder'.default.InitialSpeedZPlus;
+    |                         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:503:3
+    |
+503 |         UrineStream.LifeSpan = class'UrinePourFeeder'.default.LifeSpan;
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:522:3
+    |
+522 |         UrineStream = spawn(class'UrinePourFeeder',Instigator,,,Rotation);
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:529:2
+    |
+529 |     UrineStream.MyDamageType=class'UrinePourFeeder'.default.MyDamageType;
+    |     -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:535:25
+    |
+535 |         FluidPourFeeder(UrineStream).InitialPourSpeed = class'UrinePourFeeder'.default.InitialPourSpeed * ElephantPourSpeedMult;
+    |                         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:537:9
+    |
+537 |         UrineStream.Emitters[0].StartVelocityRange.X.Min *= ElephantPourSpeedMult;
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:538:9
+    |
+538 |         UrineStream.Emitters[0].StartVelocityRange.X.Max *= ElephantPourSpeedMult;
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:540:9
+    |
+540 |         UrineStream.Emitters[0].StartSizeRange.X.Min *= ElephantParticleScaleMult;
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[N006]: "UrineStream" is declared as "Urinestream" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:541:9
+    |
+541 |         UrineStream.Emitters[0].StartSizeRange.X.Max *= ElephantParticleScaleMult;
+    |         -----------
+    |
+    = help: Replace with `Urinestream` (fixable with --fix)
+
+warning[R009]: Local variable "p2cont" is never used [unused-local]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:724:18
+    |
+724 |         local P2Player p2cont;
+    |                        ------
+    |
+
+warning[R018]: Fire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:782:31
+    |
+782 |     function Fire( float Value ) {}
+    |                                  --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: AltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:783:34
+    |
+783 |     function AltFire( float Value ) {}
+    |                                     --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ServerFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:785:24
+    |
+785 |     function ServerFire() {}
+    |                           --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ServerAltFire has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:786:27
+    |
+786 |     function ServerAltFire() {}
+    |                              --
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bElephantMode) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:825:2
+    |
+825 |     bElephantMode=false
+    |     -------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (CurrentUrineType) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/Inventory/Classes/UrethraWeapon.uc:972:2
+    |
+972 |     CurrentUrineType=0
+    |     ------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R018]: TakeDamage has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/xCatGrenadeProjectile.uc:14:1
+   |
+14 | / {
+15 | |     // Nope
+16 | | }
+   | |_-
+   |
+
+warning[R018]: HitWall has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/xCatGrenadeProjectile.uc:22:1
+   |
+22 | / {
+23 | |     // Nope
+24 | | }
+   | |_-
+   |
+
+warning[R018]: MakePickup has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/xCatGrenadeProjectile.uc:30:1
+   |
+30 | / {
+31 | |     // Nope
+32 | | }
+   | |_-
+   |
+
+warning[R018]: ProcessTouch has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Inventory/Classes/xCatGrenadeProjectile.uc:39:1
+   |
+39 | / {
+40 | |     // Nope
+41 | | }
+   | |_-
+   |
+
+C010   byte-value-out-of-range                         1 problems in      1 files
+D001   continued-trailing-comment                     55 problems in     28 files
+N002   function-name-case                              3 problems in      3 files
+N004   bool-name-prefix                                2 problems in      2 files
+N006   identifier-case-mismatch                       96 problems in     16 files
+N007   class-name-ends-in-digit                        5 problems in      5 files
+R002   redundant-parentheses                          44 problems in     33 files
+R004   redundant-default-value                         4 problems in      3 files
+R005   empty-defaultproperties                         2 problems in      2 files
+R009   unused-local                                  134 problems in     42 files
+R010   local-set-but-never-used                       18 problems in     13 files
+R012   redundant-self                                  2 problems in      1 files
+R017   redundant-default-return                        5 problems in      5 files
+R018   empty-function-body                            65 problems in     27 files
+S010   duplicate-default-property                      5 problems in      5 files
+S016   missing-return                                  5 problems in      5 files
+parse  recovered-problem                               3 problems in      3 files
+project: 257 classes
+  classes that extend a class that isn't in the project: 175
+    Actor                                         4
+    ExplodedDamage                                1
+    GrenadeExplosion                              1
+    LatentScriptedAction                          1
+    MuzzleFlashAttachment                         7
+    OwnedInv                                     28
+    OwnedPickup                                  26
+    P2AmmoInv                                    18
+    P2AmmoPickup                                  7
+    P2BloodWeapon                                 1
+    P2DualWeaponAttachment                        4
+    P2DualWieldWeapon                             3
+    P2DualWieldWeaponPickup                       4
+    P2PowerupInv                                  5
+    P2PowerupPickup                               4
+    P2Projectile                                 10
+    P2Weapon                                      7
+    P2WeaponAttachment                           20
+    P2WeaponPickup                               15
+    P2WeaponPickupErrand                          1
+    P2WeaponStreaming                             4
+    PeoplePart                                    2
+    ScriptedAction                                1
+    xCatSilencer                                  1
+179 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

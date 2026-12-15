@@ -1,0 +1,475 @@
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BaseFX/Classes/Anth.uc:7:28
+   |
+ 7 |   var     float DamageDistMag;        // How far the radius or trace should go to hurt stuff
+   |  _____________________________________-
+ 8 | |                                     // Make it seperate from the official CollisionRadius 
+ 9 | |                                     // because this is just for damage and the other is const
+10 | |                                     // and this needs to change dynamically sometimes.
+   | |______________________________________________________________________________________-
+   |
+
+warning[R018]: RenderOverlays has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/BaseFX/Classes/Anth.uc:109:2
+    |
+109 | /     {
+110 | |         // show collision radius
+111 | |         //endline = Location + vect(200, 0, 200);
+112 | |         tempcolor.B=255;
+113 | |         Canvas.DrawColor = tempcolor;
+114 | |         Canvas.Draw3Circle(CollisionLocation, DamageDistMag, 0);
+115 | |     }
+116 | |     */
+117 | | }
+    | |_-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/BaseFX/Classes/BulletHitPack.uc:68:16
+   |
+68 |         NewRot.Roll=(65536*FRand());
+   |                      -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BaseFX/Classes/Explosion.uc:29:24
+   |
+29 |   var int   TeamIndex;            // To know who made this on a team, in case we need to keep it from 
+   |  _________________________________-
+30 | |                                 // harming whole teams
+   | |______________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BaseFX/Classes/Explosion.uc:31:27
+   |
+31 |   var Controller Dropper;         // Know who made this, in case the pawn dies and restarts, keep
+   |  _________________________________-
+32 | |                                 // him from dying on 'his own' trap after he respawns. The controller
+33 | |                                 // should stay around.
+   | |______________________________________________________-
+   |
+
+warning[R012]: Redundant `Self.` qualifier [redundant-self]
+   --> ref/v1407-kizoky/BaseFX/Classes/Explosion.uc:182:7
+    |
+182 |         && (Self.IsA('GrenadeHeadExplosion') 
+    |             -----
+    |
+    = help: Remove `Self.` (fixable with --fix)
+
+warning[R012]: Redundant `Self.` qualifier [redundant-self]
+   --> ref/v1407-kizoky/BaseFX/Classes/Explosion.uc:183:7
+    |
+183 |             || Self.IsA('MiniNukeHeadExplosion')))  // xPatch: Fix to allow unlocking this achievement in Enhanced Game too.
+    |                -----
+    |
+    = help: Remove `Self.` (fixable with --fix)
+
+warning[R012]: Redundant `Self.` qualifier [redundant-self]
+   --> ref/v1407-kizoky/BaseFX/Classes/Explosion.uc:193:7
+    |
+193 |         && (Self.IsA('GrenadeHeadExplosion')
+    |             -----
+    |
+    = help: Remove `Self.` (fixable with --fix)
+
+warning[R012]: Redundant `Self.` qualifier [redundant-self]
+   --> ref/v1407-kizoky/BaseFX/Classes/Explosion.uc:194:7
+    |
+194 |             || Self.IsA('MiniNukeHeadExplosion')))  // xPatch: Fix to allow unlocking this achievement in Enhanced Game too.
+    |                -----
+    |
+    = help: Remove `Self.` (fixable with --fix)
+
+warning[R018]: NotifyPawns has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/BaseFX/Classes/Explosion.uc:207:1
+    |
+207 | / {
+208 | |     // STUB, defined in P2Explosion
+209 | | }
+    | |_-
+    |
+
+warning[R004]: Redundant specification of default value (false) of variable (bIgnoreInstigator) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/BaseFX/Classes/Explosion.uc:305:2
+    |
+305 |     bIgnoreInstigator=false
+    |     -----------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BaseFX/Classes/FireEmitter.uc:13:28
+   |
+13 |   var     float DamageDistMag;        // How far the radius or trace should go to hurt stuff
+   |  _____________________________________-
+14 | |                                     // Make it seperate from the official CollisionRadius
+15 | |                                     // because this is just for damage and the other is const
+16 | |                                     // and this needs to change dynamically sometimes.
+   | |______________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BaseFX/Classes/FireEmitter.uc:26:31
+   |
+26 |   var     bool    bAllowDynamicLight; // This is supposed to be a global, like settable
+   |  _____________________________________-
+27 | |                                     // in the menu for the user. Defaults to false, for speed
+   | |_____________________________________________________________________________________________-
+   |
+
+warning[R010]: Local variable "dist" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/BaseFX/Classes/FireEmitter.uc:120:14
+    |
+120 |     local float dist;
+    |                 ----
+    |
+
+warning[R018]: StarterAtEnd has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/BaseFX/Classes/FireEmitter.uc:177:1
+    |
+177 | / {
+178 | |     // STUB for child actor
+179 | | }
+    | |_-
+    |
+
+warning[S015]: Argument "Damage" hides the variable declared on line 12 [shadowed-variable]
+   --> ref/v1407-kizoky/BaseFX/Classes/FireEmitter.uc:200:26
+    |
+200 | function TakeDamage( int Damage, Pawn instigatedBy, Vector hitlocation, 
+    |                          ------
+    |
+
+warning[R018]: Tick has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/BaseFX/Classes/FireEmitter.uc:246:2
+    |
+246 | /     {
+247 | |         // STUB
+248 | |     }
+    | |_____-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BaseFX/Classes/FireEmitter.uc:312:42
+    |
+312 |         Emitters[0].StartVelocityRange.Z.Max+=(VelZChange*DeltaTime);
+    |                                                --------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BaseFX/Classes/FireEmitter.uc:313:42
+    |
+313 |         Emitters[0].StartVelocityRange.Z.Min+=(VelZChange*DeltaTime);
+    |                                                --------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BaseFX/Classes/FireEmitter.uc:324:53
+    |
+324 |         VelZChange=-Emitters[0].StartVelocityRange.Z.Min/(FadeTime);
+    |                                                           --------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/BaseFX/Classes/FireEmitter.uc:325:22
+    |
+325 |         EmissionChange = -(Emitters[0].ParticlesPerSecond)/(2*FadeTime);
+    |                            ------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: Tick has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/BaseFX/Classes/FireEmitter.uc:348:2
+    |
+348 | /     {
+349 | |         // STUB
+350 | |     }
+    | |_____-
+    |
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> ref/v1407-kizoky/BaseFX/Classes/Fluid.uc:7:1
+   |
+ 7 | / enum FluidTypeEnum
+ 8 | | {
+ 9 | |     // update the numbers in comments!
+10 | |     FLUID_TYPE_None,        //0
+11 | |     FLUID_TYPE_Gas,         //1
+12 | |     FLUID_TYPE_Urine,       //2
+13 | |     FLUID_TYPE_Blood,       //3
+14 | |     FLUID_TYPE_Puke,        //4
+15 | |     FLUID_TYPE_BloodyPuke,  //5
+16 | |     FLUID_TYPE_Gonorrhea,   //6
+17 | |     FLUID_TYPE_BloodyUrine, //7
+18 | |     FLUID_TYPE_Napalm,      //8
+19 | | };
+   | |_-
+   |
+
+warning[R018]: SetCanBeDamaged has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/BaseFX/Classes/Fluid.uc:84:1
+   |
+84 | / {
+85 | |     // STUB--don't allow most liquids to change this (make them always 
+86 | |     // undamageable) unless they specifically override this
+87 | | }
+   | |_-
+   |
+
+warning[R018]: FitToNormal has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/BaseFX/Classes/Fluid.uc:91:1
+   |
+91 | / {
+92 | |     // STUB for child actor
+93 | | }
+   | |_-
+   |
+
+warning[R009]: Local variable "bhithere" is never used [unused-local]
+   --> ref/v1407-kizoky/BaseFX/Classes/Fluid.uc:360:13
+    |
+360 |     local bool bhithere;
+    |                --------
+    |
+
+warning[R018]: RenderOverlays has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/BaseFX/Classes/Fluid.uc:407:2
+    |
+407 | /     {
+408 | |         // show collision radius
+409 | |         //endline = Location + vect(200, 0, 200);
+410 | |         tempcolor.R=255;
+411 | |         Canvas.DrawColor = tempcolor;
+412 | |         Canvas.Draw3Circle(Location, UseColRadius, 0);
+413 | |         //Location, endline, 0);
+414 | |         tempcolor.G=255;
+415 | |         tempcolor.R=0;
+416 | | //      Canvas.DrawColor = tempcolor;
+417 | | //      Canvas.Draw3Line(SuperSpriteEmitter(Emitters[0]).LineStart, 
+418 | | //                       Location, 0);
+419 | |         tempcolor.G=0;
+420 | |         tempcolor.B=255;
+421 | |         Canvas.DrawColor = tempcolor;
+422 | |         Canvas.Draw3Line(Location, 
+423 | |                          SuperSpriteEmitter(Emitters[0]).LineEnd, 0);
+424 | |     }
+425 | |         */
+426 | | }
+    | |_-
+    |
+
+warning[R004]: Redundant specification of default value (false) of variable (bCanBeDamaged) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/BaseFX/Classes/Fluid.uc:607:2
+    |
+607 |     bCanBeDamaged=false
+    |     -------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (false) of variable (bStoppedFlow) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/BaseFX/Classes/Fluid.uc:611:2
+    |
+611 |     bStoppedFlow=false
+    |     ------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BaseFX/Classes/P2Damage.uc:11:21
+   |
+11 |   var bool bCanKill;      //  Most things default to true. But some things like
+   |  _________________________-
+12 | |                         // window damage default to false so you don't have cheap kills
+   | |_______________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BaseFX/Classes/P2Damage.uc:13:22
+   |
+13 |   var bool bNonLethal;    // Unlike bCanKill, this is for specific weapons like the bean bag that
+   |  _________________________-
+14 | |                         // are designed not to inflict bodily harm, but cause a knockout.
+   | |_________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BaseFX/Classes/P2Damage.uc:15:25
+   |
+15 |   var bool bNoKillPlayers;//  Similar to above, but defaults to false. When true, it will kill
+   |  _________________________-
+16 | |                         // NPCs if necessary, but *won't* allow players to die by this damage.
+   | |______________________________________________________________________________________________-
+   |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/BaseFX/Classes/P2Damage.uc:20:25
+   |
+20 |   var bool bIgnoreTeams;  // If true then this thing hurts people regardless of being on the same
+   |  _________________________-
+21 | |                         // team or not
+   | |______________________________________-
+   |
+
+warning[R018]: SetDirection has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/BaseFX/Classes/P2Emitter.uc:42:1
+   |
+42 | / {
+43 | |     // STUB
+44 | | }
+   | |_-
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/BaseFX/Classes/SmokeEmitter.uc:49:24
+   |
+49 |     LifeSpan = uselife + (FadeTime);
+   |                           --------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/BaseFX/Classes/SmokeEmitter.uc:63:24
+   |
+63 |     LifeSpan = uselife + (FadeTime);
+   |                           --------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R018]: InitialWallHitX has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/BaseFX/Classes/SmokeEmitter.uc:72:1
+   |
+72 | / {
+73 | |     // STUB
+74 | | }
+   | |_-
+   |
+
+warning[R018]: InitialWallHitY has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/BaseFX/Classes/SmokeEmitter.uc:76:1
+   |
+76 | / {
+77 | |     // STUB
+78 | | }
+   | |_-
+   |
+
+warning[R018]: CheckToMakeCeilingEmitter has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/BaseFX/Classes/SmokeEmitter.uc:124:1
+    |
+124 | / {
+125 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/BaseFX/Classes/SplatMaker.uc:44:16
+   |
+44 |         NewRot.Roll=(65536*FRand());
+   |                      -------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N004]: Boolean variable name "AllowParticleSpawn" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/BaseFX/Classes/StripEmitter.uc:20:25
+   |
+20 | var (Local)         bool                        AllowParticleSpawn;
+   |                                                 ------------------
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+ --> ref/v1407-kizoky/BaseFX/Classes/SuperRifleDamage.uc:4:1
+  |
+4 | / defaultproperties
+5 | | {
+6 | | }
+  | |_-
+  |
+  = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N004]: Boolean variable name "AllowParticleSpawn" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/BaseFX/Classes/SuperSpriteEmitter.uc:33:27
+   |
+33 | var (Local)             bool                            AllowParticleSpawn;
+   |                                                         ------------------
+   |
+
+warning[R009]: Local variable "v1" is never used [unused-local]
+   --> ref/v1407-kizoky/BaseFX/Classes/Wemitter.uc:156:15
+    |
+156 |     local vector v1, v2, center;
+    |                  --
+    |
+
+warning[R009]: Local variable "v2" is never used [unused-local]
+   --> ref/v1407-kizoky/BaseFX/Classes/Wemitter.uc:156:19
+    |
+156 |     local vector v1, v2, center;
+    |                      --
+    |
+
+warning[R009]: Local variable "center" is never used [unused-local]
+   --> ref/v1407-kizoky/BaseFX/Classes/Wemitter.uc:156:23
+    |
+156 |     local vector v1, v2, center;
+    |                          ------
+    |
+
+warning[R009]: Local variable "usedist" is never used [unused-local]
+   --> ref/v1407-kizoky/BaseFX/Classes/Wemitter.uc:157:14
+    |
+157 |     local float usedist, useang;
+    |                 -------
+    |
+
+warning[R009]: Local variable "useang" is never used [unused-local]
+   --> ref/v1407-kizoky/BaseFX/Classes/Wemitter.uc:157:23
+    |
+157 |     local float usedist, useang;
+    |                          ------
+    |
+
+warning[R009]: Local variable "hyp" is never used [unused-local]
+   --> ref/v1407-kizoky/BaseFX/Classes/Wemitter.uc:158:14
+    |
+158 |     local float hyp;
+    |                 ---
+    |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/BaseFX/Classes/Wemitter.uc:184:1
+    |
+184 | / defaultproperties
+185 | | {
+186 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+D001   continued-trailing-comment                      9 problems in      4 files
+N003   enum-name-prefix                                1 problems in      1 files
+N004   bool-name-prefix                                2 problems in      2 files
+R002   redundant-parentheses                           8 problems in      4 files
+R004   redundant-default-value                         3 problems in      2 files
+R005   empty-defaultproperties                         2 problems in      2 files
+R009   unused-local                                    7 problems in      2 files
+R010   local-set-but-never-used                        1 problems in      1 files
+R012   redundant-self                                  4 problems in      1 files
+R018   empty-function-body                            12 problems in      6 files
+S015   shadowed-variable                               1 problems in      1 files
+project: 77 classes
+  classes that extend a class that isn't in the project: 9
+    Actor                                         3
+    DamageType                                    1
+    Emitter                                       1
+    Keypoint                                      1
+    ParticleEmitter                               1
+    Projector                                     1
+    SpriteEmitter                                 1
+18 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

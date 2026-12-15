@@ -1,0 +1,89 @@
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWEffects/Classes/SideSprayBlood.uc:18:10
+   |
+18 |     umin = (SPRAY_SPEED)*dir;
+   |             -----------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWEffects/Classes/VomitSplat.uc:29:15
+   |
+29 |         usescale = (sizerange*FRand() + sizestart);
+   |                     -----------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[S010]: bReplicateMovement is assigned more than once; only the last value is used [duplicate-default-property]
+  --> ref/v1407-kizoky/AWEffects/Classes/VomitTrail.uc:67:2
+   |
+67 |     bReplicateMovement=true
+   |     -----------------------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWEffects/Classes/ZDissolvePuddle.uc:41:46
+   |
+41 |         Emitters[0].StartSizeRange.X.Min += sizer*(Emitters[0].StartSizeRange.X.Min);
+   |                                                    --------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWEffects/Classes/ZDissolvePuddle.uc:42:46
+   |
+42 |         Emitters[0].StartSizeRange.X.Max += sizer*(Emitters[0].StartSizeRange.X.Max);
+   |                                                    --------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWEffects/Classes/ZDissolvePuddle.uc:53:52
+   |
+53 |                 Emitters[i].StartLocationRange.X.Min += sizer*(Emitters[i].StartLocationRange.X.Min);
+   |                                                                ------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWEffects/Classes/ZDissolvePuddle.uc:54:52
+   |
+54 |                 Emitters[i].StartLocationRange.X.Max += sizer*(Emitters[i].StartLocationRange.X.Max);
+   |                                                                ------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWEffects/Classes/ZDissolvePuddle.uc:55:52
+   |
+55 |                 Emitters[i].StartLocationRange.Y.Min += sizer*(Emitters[i].StartLocationRange.Y.Min);
+   |                                                                ------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/AWEffects/Classes/ZDissolvePuddle.uc:56:52
+   |
+56 |                 Emitters[i].StartLocationRange.Y.Max += sizer*(Emitters[i].StartLocationRange.Y.Max);
+   |                                                                ------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+R002   redundant-parentheses                           8 problems in      3 files
+S010   duplicate-default-property                      1 problems in      1 files
+project: 53 classes
+  classes that extend a class that isn't in the project: 50
+    CuttingDamage                                 1
+    ElectricalDamage                              1
+    Explosion                                     1
+    MacheteDamage                                 2
+    P2Damage                                      1
+    P2Emitter                                    36
+    PropBreakable                                 1
+    RocketExplosion                               1
+    ScytheDamage                                  1
+    SmashDamage                                   2
+    SmokeHitPuff                                  1
+    Splat                                         1
+    SplatMaker                                    1
+8 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

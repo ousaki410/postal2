@@ -1,0 +1,623 @@
+warning[R009]: Local variable "Flag" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiGame/Classes/CTFHUD.uc:54:16
+   |
+54 |     local CTFFlag Flag;
+   |                   ----
+   |
+
+warning[S016]: GetString returns a value, but not every path through it ends in `return` [missing-return]
+ --> ref/v1407-kizoky/MultiGame/Classes/KillerMessagePlus.uc:7:24
+  |
+7 | static function string GetString(
+  |                        ---------
+  |
+
+warning[R004]: Redundant specification of default value () of variable (YouKilledTrailer) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/MultiGame/Classes/KillerMessagePlus.uc:29:2
+   |
+29 |     YouKilledTrailer=""
+   |     -------------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[N006]: "Canvas" is declared as "canvas" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:84:17
+   |
+84 |     Super.HUDSetup(Canvas);
+   |                    ------
+   |
+   = help: Replace with `canvas` (fixable with --fix)
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:184:12
+    |
+184 |     local int i;
+    |               -
+    |
+
+warning[R009]: Local variable "XOffset" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:252:25
+    |
+252 |     local float Y, XL, YL, XOffset, X1;
+    |                            -------
+    |
+
+warning[R009]: Local variable "X1" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:252:34
+    |
+252 |     local float Y, XL, YL, XOffset, X1;
+    |                                     --
+    |
+
+warning[R009]: Local variable "Perc" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:255:14
+    |
+255 |     local float Perc;
+    |                 ----
+    |
+
+warning[R017]: SpecialIdentity only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:296:2
+    |
+296 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R010]: Local variable "H" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:316:23
+    |
+316 |     local float X, Y, W, H;
+    |                          -
+    |
+
+warning[N006]: "Str" is declared as "str" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:359:17
+    |
+359 |         Canvas.StrLen(Str, XL, YL);
+    |                       ---
+    |
+    = help: Replace with `str` (fixable with --fix)
+
+warning[N006]: "Str" is declared as "str" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:365:28
+    |
+365 |             MyFont.DrawText(Canvas, Str, BlinkVal);
+    |                                     ---
+    |
+    = help: Replace with `str` (fixable with --fix)
+
+warning[N006]: "Str" is declared as "str" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:371:28
+    |
+371 |             MyFont.DrawText(Canvas, Str, 1.0);
+    |                                     ---
+    |
+    = help: Replace with `str` (fixable with --fix)
+
+warning[N006]: "PlayerPAwn" is declared as "PlayerPawn" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:444:76
+    |
+444 | ...   V = PlayerOwner.Player.Console.WorldToScreen(L, PlayerPawn.Location + (PlayerPAwn.EyeHeight * Vect(0,0,1)), PlayerPawn.Rotati...
+    |                                                                              ----------
+    |
+    = help: Replace with `PlayerPawn` (fixable with --fix)
+
+warning[R017]: PawnIsValid only returns the default value, which it would return without a body [redundant-default-return]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:497:2
+    |
+497 |     return false;
+    |     -------------
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: DrawDeadMessage has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:533:1
+    |
+533 | / {
+534 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:601:20
+    |
+601 |                 bTimeValid = ( bTimeValid || (PlayerOwner.GameReplicationInfo.RemainingTime > 0) ); 
+    |                                -----------------------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "Num" is declared as "num" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:615:57
+    |
+615 |     PlayerOwner.ReceiveLocalizedMessage( TimeMessageClass, Num );
+    |                                                            ---
+    |
+    = help: Replace with `num` (fixable with --fix)
+
+warning[N006]: "LoadOutMessage" is declared as "LoadoutMessage" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:679:2
+    |
+679 |     LoadOutMessage="Your next character:"
+    |     --------------
+    |
+    = help: Replace with `LoadoutMessage` (fixable with --fix)
+
+warning[N006]: "LoadOutCycle" is declared as "LoadoutCycle" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpHUD.uc:680:2
+    |
+680 |     LoadOutCycle=" (F7 cycles)"
+    |     ------------
+    |
+    = help: Replace with `LoadoutCycle` (fixable with --fix)
+
+warning[R009]: Local variable "str" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpScoreboard.uc:385:15
+    |
+385 |     local string str;
+    |                  ---
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpScoreboard.uc:390:12
+    |
+390 |     local int i;
+    |               -
+    |
+
+warning[S001]: Empty `if` body; remove the `;` or add a block [empty-body]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpScoreboard.uc:412:8
+    |
+412 | ...                   ;
+    |                       -
+    |
+
+warning[S001]: Empty `else` body; remove the `;` or add a block [empty-body]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpScoreboard.uc:422:7
+    |
+422 |                         ;
+    |                         -
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpScoreboard.uc:655:19
+    |
+655 |     bLocalPlayer = ( PRI == PlayerOwner.PlayerReplicationInfo );
+    |                      ----------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "PlayerFontSM" is declared as "PlayerFontSm" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpScoreboard.uc:724:18
+    |
+724 |             Canvas.Font = PlayerFontSM;
+    |                           ------------
+    |
+    = help: Replace with `PlayerFontSm` (fixable with --fix)
+
+warning[R009]: Local variable "YL" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpScoreboard.uc:958:18
+    |
+958 |     local float XL, YL;
+    |                     --
+    |
+
+warning[N006]: "PlayerFontMD" is declared as "PlayerFontMd" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/MpScoreboard.uc:979:17
+    |
+979 |         Canvas.Font = PlayerFontMD;
+    |                       ------------
+    |
+    = help: Replace with `PlayerFontMd` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+    --> ref/v1407-kizoky/MultiGame/Classes/MpScoreboard.uc:1031:20
+     |
+1031 |                 AvailableH -= (PlayerFontLgYL + SpacingH);
+     |                                -------------------------
+     |
+     = help: Remove the parentheses (fixable with --fix)
+
+warning[parse]: defaultproperties: invalid line was ignored: `PreGameEndMessage""`
+    --> ref/v1407-kizoky/MultiGame/Classes/MpScoreboard.uc:1062:2
+     |
+1062 |     PreGameEndMessage""
+     |     -------------------
+     |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/MultiGame/Classes/MutNoCrack.uc:18:12
+   |
+18 |         return !(ReplaceWith(Other, "Inventory.PizzaPickup"));
+   |                  -------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/MultiGame/Classes/MutNoSavedHealth.uc:20:12
+   |
+20 |         return !(ReplaceWith(Other, "Inventory.MedKitPickup"));
+   |                  --------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/MultiGame/Classes/MutNoSavedHealth.uc:25:11
+   |
+25 |         return (!ReplaceWith(Other, "Inventory.DonutPickup"));
+   |                 --------------------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/MultiGame/Classes/TDMScoreboard.uc:13:1
+   |
+13 | / defaultproperties
+14 | | {
+15 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R018]: DrawPawnInfo has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamHUD.uc:127:1
+    |
+127 | / {
+128 | | /* RWS CHANGE: Need to decide at some point if we want this crap floating over teammate's heads
+129 | |     // draw range to target info
+130 | |     local int Team, Width, Health;
+131 | |     local string Name, H;
+132 | |     
+133 | |     local float xl,yl,y, perc;
+134 | |     local PlayerReplicationInfo PRI;
+135 | |     local vector TLoc;
+136 | |
+137 | |     Canvas.Font = Canvas.SmallFont;
+138 | |     Canvas.bCenter = false;
+139 | |
+140 | |     PRI = P.PlayerReplicationInfo;
+141 | |     Canvas.StrLen(PRI.PlayerName,xl,yl);
+142 | |     
+143 | |     ScreenY -= YL*2;
+144 | |     
+145 | |     if (PRI.Team != None)
+146 | |         Canvas.DrawColor = PRI.Team.TeamColor;
+147 | |     else
+148 | |         Canvas.DrawColor = MyFont.TextColor;
+149 | |
+150 | |     Canvas.SetPos(screenX - (xl/2),ScreenY);
+151 | |     Canvas.DrawText(PRI.PlayerName, false);
+152 | |     Canvas.Style = 1;
+153 | |
+154 | |     ScreenY+= YL + 3;
+155 | |
+156 | |     Perc = float(FPSPawn(P).GetHealthPercent()) / 100.0;
+157 | |     if (Perc > 1.0)
+158 | |         Perc = 1.0;
+159 | |
+160 | |     DrawPercBar(Canvas, ScreenX, ScreenY, Canvas.ClipX * IdentityHealthPW, Canvas.ClipY * IdentityHealthPH, Canvas.DrawColor, Perc);
+161 | | */
+162 | | }
+    | |_-
+    |
+
+warning[R004]: Redundant specification of default value () of variable (StartupTeamSuffix) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamHUD.uc:181:2
+    |
+181 |     StartupTeamSuffix=""
+    |     --------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R009]: Local variable "str" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamIntro.uc:104:15
+    |
+104 |     local string str;
+    |                  ---
+    |
+
+warning[N006]: "slot" is declared as "Slot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamIntro.uc:294:3
+    |
+294 |         slot = SLOT_None;
+    |         ----
+    |
+    = help: Replace with `Slot` (fixable with --fix)
+
+warning[N006]: "slot" is declared as "Slot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamIntro.uc:296:3
+    |
+296 |         slot = SLOT_Misc;
+    |         ----
+    |
+    = help: Replace with `Slot` (fixable with --fix)
+
+warning[N006]: "slot" is declared as "Slot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamIntro.uc:298:3
+    |
+298 |         slot = SLOT_Pain;
+    |         ----
+    |
+    = help: Replace with `Slot` (fixable with --fix)
+
+warning[N006]: "slot" is declared as "Slot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamIntro.uc:300:3
+    |
+300 |         slot = SLOT_Interact;
+    |         ----
+    |
+    = help: Replace with `Slot` (fixable with --fix)
+
+warning[N006]: "slot" is declared as "Slot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamIntro.uc:304:3
+    |
+304 |         slot = SLOT_Talk;
+    |         ----
+    |
+    = help: Replace with `Slot` (fixable with --fix)
+
+warning[N006]: "slot" is declared as "Slot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamIntro.uc:307:3
+    |
+307 |         slot = SLOT_Interface;
+    |         ----
+    |
+    = help: Replace with `Slot` (fixable with --fix)
+
+warning[N006]: "slot" is declared as "Slot" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamIntro.uc:311:41
+    |
+311 |     PlayerController(Owner).PlaySound(snd, slot, 1.0);
+    |                                            ----
+    |
+    = help: Replace with `Slot` (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (MatchScoreTime1) declared in this class [redundant-default-value]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamIntro.uc:324:2
+    |
+324 |     MatchScoreTime1=0.0
+    |     -------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R009]: Local variable "XL" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiGame/Classes/TeamScoreboard.uc:81:14
+   |
+81 |     local float XL, YL;
+   |                 --
+   |
+
+warning[R009]: Local variable "YL" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiGame/Classes/TeamScoreboard.uc:81:18
+   |
+81 |     local float XL, YL;
+   |                     --
+   |
+
+warning[R009]: Local variable "Time" is never used [unused-local]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamScoreboard.uc:171:12
+    |
+171 |     local int Time;
+    |               ----
+    |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+  --> ref/v1407-kizoky/MultiGame/Classes/TeamSwapMesh.uc:18:24
+   |
+18 |   const SWAP_INDEX = 0;       // always this index that we put the flag texture into
+   |  _____________________________-
+19 | |                             // client doesn't know about any changed variables in the editor
+20 | |                             // so we must extend this class with red/blue and put things in default properties.
+   | |_______________________________________________________________________________________________________________-
+   |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+  --> ref/v1407-kizoky/MultiGame/Classes/TeamSwapMesh.uc:33:13
+   |
+33 |         local int i;
+   |                   -
+   |
+
+warning[N006]: "NumAcks" is declared as "numAcks" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:77:22
+   |
+77 |         SetAckMessage(Rand(NumAcks), Recipient, MessageSound);
+   |                            -------
+   |
+   = help: Replace with `numAcks` (fixable with --fix)
+
+warning[N006]: "recipient" is declared as "Recipient" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:81:8
+   |
+81 |         if ( recipient != None )
+   |              ---------
+   |
+   = help: Replace with `Recipient` (fixable with --fix)
+
+warning[N006]: "recipient" is declared as "Recipient" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:83:46
+   |
+83 |             if ( (Level.NetMode == NM_Standalone) && (recipient.TeamID == 0) )
+   |                                                       ---------
+   |
+   = help: Replace with `Recipient` (fixable with --fix)
+
+warning[N006]: "recipient" is declared as "Recipient" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:85:27
+   |
+85 |                 Phrase[0] = NameSound[recipient.Team.TeamIndex];
+   |                                       ---------
+   |
+   = help: Replace with `Recipient` (fixable with --fix)
+
+warning[N006]: "NumFFires" is declared as "numFFires" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:93:25
+   |
+93 |             SetFFireMessage(Rand(NumFFires), Recipient, MessageSound);
+   |                                  ---------
+   |
+   = help: Replace with `numFFires` (fixable with --fix)
+
+warning[N006]: "recipient" is declared as "Recipient" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:125:8
+    |
+125 |         if ( recipient != None )
+    |              ---------
+    |
+    = help: Replace with `Recipient` (fixable with --fix)
+
+warning[N006]: "recipient" is declared as "Recipient" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:127:46
+    |
+127 |             if ( (Level.NetMode == NM_Standalone) && (recipient.TeamID == 0) )
+    |                                                       ---------
+    |
+    = help: Replace with `Recipient` (fixable with --fix)
+
+warning[N006]: "recipient" is declared as "Recipient" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:129:27
+    |
+129 |                 Phrase[0] = NameSound[recipient.Team.TeamIndex];
+    |                                       ---------
+    |
+    = help: Replace with `Recipient` (fixable with --fix)
+
+warning[N006]: "messageType" is declared as "messagetype" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:134:14
+    |
+134 |         else if ( (messageType == 'OTHER') && (messageIndex == 9) )
+    |                    -----------
+    |
+    = help: Replace with `messagetype` (fixable with --fix)
+
+warning[N006]: "GetCallsign" is declared as "GetCallSign" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:163:55
+    |
+163 |         DelayedResponse = AckString[messageIndex]$CommaText$GetCallsign(Recipient);
+    |                                                             -----------
+    |
+    = help: Replace with `GetCallSign` (fixable with --fix)
+
+warning[N006]: "recipient" is declared as "Recipient" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:170:7
+    |
+170 |         && (recipient.TeamID == 0) && PlayerController(Owner).GameReplicationInfo.bTeamGame )
+    |             ---------
+    |
+    = help: Replace with `Recipient` (fixable with --fix)
+
+warning[N006]: "recipient" is declared as "Recipient" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:178:66
+    |
+178 |     DelayedResponse = AckString[messageIndex]$CommaText$GetCallSign(recipient);
+    |                                                                     ---------
+    |
+    = help: Replace with `Recipient` (fixable with --fix)
+
+warning[N006]: "recipient" is declared as "Recipient" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:181:44
+    |
+181 |     if ( (Level.NetMode == NM_Standalone) && (recipient.TeamID == 0) && PlayerController(Owner).GameReplicationInfo.bTeamGame )
+    |                                               ---------
+    |
+    = help: Replace with `Recipient` (fixable with --fix)
+
+warning[N006]: "recipient" is declared as "Recipient" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/MultiGame/Classes/TeamVoicePack.uc:182:25
+    |
+182 |         Phrase[1] = NameSound[recipient.Team.TeamIndex];
+    |                               ---------
+    |
+    = help: Replace with `Recipient` (fixable with --fix)
+
+warning[S016]: GetString returns a value, but not every path through it ends in `return` [missing-return]
+ --> ref/v1407-kizoky/MultiGame/Classes/TimeMessage.uc:6:24
+  |
+6 | static function string GetString(
+  |                        ---------
+  |
+
+warning[S016]: GetString returns a value, but not every path through it ends in `return` [missing-return]
+ --> ref/v1407-kizoky/MultiGame/Classes/VictimMessage.uc:5:24
+  |
+5 | static function string GetString(
+  |                        ---------
+  |
+
+warning[D001]: an end-of-line comment continued on the lines below it; move it above the code it describes [continued-trailing-comment]
+ --> ref/v1407-kizoky/MultiGame/Classes/xGrabBag.uc:4:22
+  |
+4 |   var int ErrorCount;     // Counts how many times in a row there's an error--when it gets high enough
+  |  _________________________-
+5 | |                         // the error is corrected. 
+  | |___________________________________________________-
+  |
+
+warning[R001]: Empty statement [empty-statement]
+  --> ref/v1407-kizoky/MultiGame/Classes/xGrabBag.uc:36:31
+   |
+36 |                 GoalCount+=fp.AmountToAdd;;
+   |                                           -
+   |
+   = help: Remove the `;` (fixable with --fix)
+
+warning[R018]: PlayerChangedClass has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/MultiGame/Classes/xMutator.uc:14:2
+   |
+14 | /     {
+15 | |         if (W.Owner == aPlayer) // Destroy all Stationary Weapons belonging to this player
+16 | |             W.Explode(W.Location,vect(0,0,0));
+17 | |     }
+18 | | */
+19 | | }
+   | |_-
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/MultiGame/Classes/xMutator.uc:21:1
+   |
+21 | / defaultproperties
+22 | | {
+23 | |
+24 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+D001   continued-trailing-comment                      2 problems in      2 files
+N006   identifier-case-mismatch                       31 problems in      4 files
+R001   empty-statement                                 1 problems in      1 files
+R002   redundant-parentheses                           6 problems in      4 files
+R004   redundant-default-value                         3 problems in      3 files
+R005   empty-defaultproperties                         2 problems in      2 files
+R009   unused-local                                   13 problems in      6 files
+R010   local-set-but-never-used                        1 problems in      1 files
+R017   redundant-default-return                        2 problems in      1 files
+R018   empty-function-body                             3 problems in      3 files
+S001   empty-body                                      2 problems in      1 files
+S016   missing-return                                  3 problems in      3 files
+parse  recovered-problem                               1 problems in      1 files
+project: 61 classes
+  classes that extend a class that isn't in the project: 47
+    CTFBase                                       1
+    CTFFlag                                       1
+    CTFGame                                       1
+    CriticalEventPlus                             2
+    DMMutator                                     1
+    DMRoster                                      1
+    DeathMatch                                    1
+    GameEventPlus                                 1
+    GrabBagGame                                   1
+    LevelGameRules                                1
+    LocalMessagePlus                              1
+    MapList                                       4
+    MatchIntro                                    1
+    MpHUDBase                                     1
+    MpTeamInfo                                   18
+    Mutator                                       7
+    Prop                                          1
+    ScoreBoard                                    1
+    TeamGame                                      1
+    VoicePack                                     1
+46 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

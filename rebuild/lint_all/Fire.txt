@@ -1,0 +1,152 @@
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> ref/v1407-kizoky/Fire/Classes/FireTexture.uc:47:1
+   |
+47 | / enum DMode
+48 | | {
+49 | |     DRAW_Normal  ,
+50 | |     DRAW_Lathe   ,
+51 | |     DRAW_Lathe_2 ,
+52 | |     DRAW_Lathe_3 ,
+53 | |     DRAW_Lathe_4 ,
+54 | | };
+   | |_-
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/Fire/Classes/FireTexture.uc:109:1
+    |
+109 | / defaultproperties
+110 | | {
+111 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/Fire/Classes/FluidTexture.uc:10:1
+   |
+10 | / defaultproperties
+11 | | {
+12 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/Fire/Classes/FractalTexture.uc:21:1
+   |
+21 | / defaultproperties
+22 | | {
+23 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> ref/v1407-kizoky/Fire/Classes/IceTexture.uc:13:1
+   |
+13 | / enum PanningType
+14 | | {
+15 | |     SLIDE_Linear,
+16 | |     SLIDE_Circular,
+17 | |     SLIDE_Gestation,
+18 | |     SLIDE_WavyX,
+19 | |     SLIDE_WavyY,
+20 | | };
+   | |_-
+   |
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> ref/v1407-kizoky/Fire/Classes/IceTexture.uc:24:1
+   |
+24 | / enum TimingType
+25 | | {
+26 | |     TIME_FrameRateSync,
+27 | |     TIME_RealTimeScroll,
+28 | | };
+   | |_-
+   |
+
+warning[N004]: Boolean variable name "MoveIce" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Fire/Classes/IceTexture.uc:42:27
+   |
+42 | var(IceLayer)       bool        MoveIce;
+   |                                 -------
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/Fire/Classes/IceTexture.uc:59:1
+   |
+59 | / defaultproperties
+60 | | {
+61 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N003]: Enumeration types names should be prefixed with the letter "E" [enum-name-prefix]
+  --> ref/v1407-kizoky/Fire/Classes/WaterTexture.uc:15:1
+   |
+15 | / enum WDrop
+16 | | {
+17 | |     DROP_FixedDepth         , // Fixed depth spot, A=depth
+18 | |     DROP_PhaseSpot          , // Phased depth spot, A=frequency B=phase
+19 | |     DROP_ShallowSpot        , // Shallower phased depth spot, A=frequency B=phase
+20 | |     DROP_HalfAmpl           , // Half-amplitude (only 128+ values)
+21 | |     DROP_RandomMover        , // Randomly moves around
+22 | |     DROP_FixedRandomSpot    , // Fixed spot with random output
+23 | |     DROP_WhirlyThing        , // Moves in small circles, A=speed B=depth
+24 | |     DROP_BigWhirly          , // Moves in large circles, A=speed B=depth
+25 | |     DROP_HorizontalLine     , // Horizontal line segment
+26 | |     DROP_VerticalLine       , // Vertical line segment
+27 | |     DROP_DiagonalLine1      , // Diagonal '/'
+28 | |     DROP_DiagonalLine2      , // Diagonal '\'
+29 | |     DROP_HorizontalOsc      , // Horizontal oscillating line segment
+30 | |     DROP_VerticalOsc        , // Vertical oscillating line segment
+31 | |     DROP_DiagonalOsc1       , // Diagonal oscillating '/'
+32 | |     DROP_DiagonalOsc2       , // Diagonal oscillating '\'
+33 | |     DROP_RainDrops          , // General random raindrops, A=depth B=distribution radius
+34 | |     DROP_AreaClamp          , // Clamp spots to indicate shallow/dry areas
+35 | |     DROP_LeakyTap           ,
+36 | |     DROP_DrippyTap          ,
+37 | | };
+   | |_-
+   |
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/Fire/Classes/WaterTexture.uc:83:1
+   |
+83 | / defaultproperties
+84 | | {
+85 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/Fire/Classes/WaveTexture.uc:15:1
+   |
+15 | / defaultproperties
+16 | | {
+17 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/Fire/Classes/WetTexture.uc:14:1
+   |
+14 | / defaultproperties
+15 | | {
+16 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+N003   enum-name-prefix                                4 problems in      3 files
+N004   bool-name-prefix                                1 problems in      1 files
+R005   empty-defaultproperties                         7 problems in      7 files
+project: 7 classes
+  classes that extend a class that isn't in the project: 1
+    Texture                                       1
+7 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

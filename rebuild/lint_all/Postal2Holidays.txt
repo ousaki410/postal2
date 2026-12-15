@@ -1,0 +1,1026 @@
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/BoneSplat.uc:29:15
+   |
+29 |         usescale = (sizerange*FRand() + sizestart);
+   |                     -----------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "Hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunny.uc:242:13
+    |
+242 |             HitLocation, Momentum, DamageType);
+    |             -----------
+    |
+    = help: Replace with `Hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "Hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunny.uc:244:48
+    |
+244 |         super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum,
+    |                                                -----------
+    |
+    = help: Replace with `Hitlocation` (fixable with --fix)
+
+warning[parse]: defaultproperties: invalid line was ignored: `ExtraAnims.Empty`
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunny.uc:267:5
+    |
+267 |     ExtraAnims.Empty
+    |     ----------------
+    |
+
+warning[S010]: ControllerClass is assigned more than once; only the last value is used [duplicate-default-property]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunny.uc:310:2
+    |
+310 |     ControllerClass=class'EasterBunnyController'
+    |     --------------------------------------------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:551:27
+    |
+551 |         HitLocation.Z -= (32 + Pawn.CollisionHeight / 2);
+    |                           -----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:597:27
+    |
+597 |         HitLocation.Z -= (32 + Pawn.CollisionHeight / 2);
+    |                           -----------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R010]: Local variable "FlyDir" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:789:18
+    |
+789 |     local vector FlyDir;
+    |                  ------
+    |
+
+warning[R018]: InterpolationFinished has an empty body, which is the same as no body [empty-function-body]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:1028:34
+     |
+1028 |   function InterpolationFinished() {
+     |  __________________________________-
+1029 | |    // STUB
+1030 | | }
+     | |_-
+     |
+
+warning[N006]: "SmokeBombBolton" is declared as "SmokeBombBoltOn" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:1904:9
+     |
+1904 |     if (SmokeBombBolton != none)
+     |         ---------------
+     |
+     = help: Replace with `SmokeBombBoltOn` (fixable with --fix)
+
+warning[N006]: "SmokeBombBolton" is declared as "SmokeBombBoltOn" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:1905:9
+     |
+1905 |         SmokeBombBolton.Destroy();
+     |         ---------------
+     |
+     = help: Replace with `SmokeBombBoltOn` (fixable with --fix)
+
+warning[N006]: "SmokeBombBolton" is declared as "SmokeBombBoltOn" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:2252:9
+     |
+2252 |         SmokeBombBolton = Spawn(class'BoltonPart');
+     |         ---------------
+     |
+     = help: Replace with `SmokeBombBoltOn` (fixable with --fix)
+
+warning[N006]: "SmokeBombBolton" is declared as "SmokeBombBoltOn" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:2254:13
+     |
+2254 |         if (SmokeBombBolton != none) {
+     |             ---------------
+     |
+     = help: Replace with `SmokeBombBoltOn` (fixable with --fix)
+
+warning[N006]: "SmokeBombBolton" is declared as "SmokeBombBoltOn" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:2255:13
+     |
+2255 |             SmokeBombBolton.SetStaticMesh(SmokeBombStaticMesh);
+     |             ---------------
+     |
+     = help: Replace with `SmokeBombBoltOn` (fixable with --fix)
+
+warning[N006]: "SmokeBombBolton" is declared as "SmokeBombBoltOn" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:2256:13
+     |
+2256 |             SmokeBombBolton.SetDrawType(DT_StaticMesh);
+     |             ---------------
+     |
+     = help: Replace with `SmokeBombBoltOn` (fixable with --fix)
+
+warning[N006]: "SmokeBombBolton" is declared as "SmokeBombBoltOn" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:2258:31
+     |
+2258 |             Pawn.AttachToBone(SmokeBombBolton, SmokeBombBone);
+     |                               ---------------
+     |
+     = help: Replace with `SmokeBombBoltOn` (fixable with --fix)
+
+warning[N006]: "SmokeBombBolton" is declared as "SmokeBombBoltOn" [identifier-case-mismatch]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:2259:10
+     |
+2259 |             SmokeBombBolton.SetRelativeLocation(SmokeBombOffset);
+     |             ---------------
+     |
+     = help: Replace with `SmokeBombBoltOn` (fixable with --fix)
+
+warning[R009]: Local variable "i" is never used [unused-local]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:2367:19
+     |
+2367 |         local int i;
+     |                   -
+     |
+
+warning[R009]: Local variable "InterpDif" is never used [unused-local]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:2796:22
+     |
+2796 |         local vector InterpDif;
+     |                      ---------
+     |
+
+warning[R009]: Local variable "InterpDif" is never used [unused-local]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:2969:22
+     |
+2969 |         local vector InterpDif;
+     |                      ---------
+     |
+
+warning[R009]: Local variable "JumpExponent" is never used [unused-local]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:2992:31
+     |
+2992 |         local float JumpTime, JumpExponent;
+     |                               ------------
+     |
+
+warning[R009]: Local variable "InterpDif" is never used [unused-local]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:3013:22
+     |
+3013 |         local vector InterpDif;
+     |                      ---------
+     |
+
+warning[S010]: KnockoutItemDrops(4) is assigned more than once; only the last value is used [duplicate-default-property]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/EasterBunnyController.uc:3432:5
+     |
+3432 |     KnockoutItemDrops(4)=(ItemDropCount=20,ItemPickup=class'MoneyPickup')
+     |     ---------------------------------------------------------------------
+     |
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/GaryGhost.uc:22:6
+   |
+22 |     if (InstigatedBy.Controller != None
+   |         ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/GaryGhost.uc:23:6
+   |
+23 |         && InstigatedBy.Controller.bIsPlayer
+   |            ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/GaryGhost.uc:25:44
+   |
+25 |         GaryGhostController(Controller).PawnSeen(InstigatedBy);
+   |                                                  ------------
+   |
+   = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[R009]: Local variable "CM" is never used [unused-local]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/GaryGhost.uc:33:22
+   |
+33 |     local ColorModifier CM;
+   |                         --
+   |
+
+warning[N006]: "HitLocation" is declared as "Hitlocation" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/HotBitch.uc:29:44
+   |
+29 |     super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+   |                                            -----------
+   |
+   = help: Replace with `Hitlocation` (fixable with --fix)
+
+warning[N006]: "dir" is declared as "Dir" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/HotBitchFireEmitter.uc:22:24
+   |
+22 |             Dist = FMax(1,VSize(dir));
+   |                                 ---
+   |
+   = help: Replace with `Dir` (fixable with --fix)
+
+warning[N006]: "dist" is declared as "Dist" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/HotBitchFireEmitter.uc:24:30
+   |
+24 |             DamageScale = 1 - FMax(0,(dist - Victims.CollisionRadius)/CollisionRadius);
+   |                                       ----
+   |
+   = help: Replace with `Dist` (fixable with --fix)
+
+warning[N006]: "dir" is declared as "Dir" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/HotBitchFireEmitter.uc:29:84
+   |
+29 |                 Victims.Location - 0.5 * (Victims.CollisionHeight + Victims.CollisionRadius) * dir,
+   |                                                                                                ---
+   |
+   = help: Replace with `Dir` (fixable with --fix)
+
+warning[N006]: "dir" is declared as "Dir" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/HotBitchFireEmitter.uc:30:20
+   |
+30 |                 (DamageScale * dir),
+   |                                ---
+   |
+   = help: Replace with `Dir` (fixable with --fix)
+
+warning[R018]: TakeDamage has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/HotBitchFireEmitter.uc:43:1
+   |
+43 | / {
+44 | |     // STUBBED OUT
+45 | | }
+   | |_-
+   |
+
+warning[N006]: "PotOfGoldReachedRange" is declared as "PotofGoldReachedRange" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/LeprechaunController.uc:101:60
+    |
+101 |     return VSize(PotOfGoldDest.Location - Pawn.Location) < PotOfGoldReachedRange;
+    |                                                            ---------------------
+    |
+    = help: Replace with `PotofGoldReachedRange` (fixable with --fix)
+
+warning[S016]: SpawnPotOfGold returns a value, but not every path through it ends in `return` [missing-return]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/LeprechaunController.uc:334:20
+    |
+334 | function PotOfGold SpawnPotOfGold() {
+    |                    --------------
+    |
+
+warning[N006]: "Interppct" is declared as "InterpPct" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/LeprechaunController.uc:519:33
+    |
+519 |         InterpLocation.Z += sin(Interppct * Pi) * PotOfGoldJumpHeight;
+    |                                 ---------
+    |
+    = help: Replace with `InterpPct` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "Hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/LeprechaunGary.uc:114:44
+    |
+114 |     super.TakeDamage(Damage, InstigatedBy, HitLocation, Momentum, DamageType);
+    |                                            -----------
+    |
+    = help: Replace with `Hitlocation` (fixable with --fix)
+
+warning[parse]: defaultproperties: invalid line was ignored: `BaseEquipment.Empty`
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/LeprechaunGary.uc:131:5
+    |
+131 |     BaseEquipment.Empty
+    |     -------------------
+    |
+
+warning[parse]: defaultproperties: invalid line was ignored: `ExtraAnims.Empty`
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/LeprechaunGary.uc:151:5
+    |
+151 |     ExtraAnims.Empty
+    |     ----------------
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/LeprechaunGaryInteraction.uc:77:27
+   |
+77 |     CanvasDimensions.X = ((4.0f / 3.0f) * Canvas.ClipY);
+   |                           ----------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "i" is never used [unused-local]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/PotOfGold.uc:54:23
+   |
+54 |     local int         i, MoneyAmount;
+   |                       -
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:105:17
+    |
+105 |         HitMomentum*=(SWIPE_IMPULSE);
+    |                       -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:132:17
+    |
+132 |         HitMomentum*=(SWIPE_IMPULSE);
+    |                       -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:159:17
+    |
+159 |         HitMomentum*=(SMASH_IMPULSE);
+    |                       -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:193:24
+    |
+193 |             loc = BALL_FORWARD*(vector(Rotation)) + loc;
+    |                                 ----------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:213:26
+    |
+213 |                     usev = vproj.Speed*(vector(UseRot));
+    |                                         --------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:223:26
+    |
+223 |                     usev = vproj.Speed*(vector(UseRot));
+    |                                         --------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[R009]: Local variable "yf" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:396:32
+    |
+396 |     local float rad, vi, g, t, yf;
+    |                                --
+    |
+
+warning[N006]: "hitlocation" is declared as "HitLocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:525:22
+    |
+525 |                 PercentUpBody = (hitlocation.z - Location.z)/CollisionHeight;
+    |                                  -----------
+    |
+    = help: Replace with `HitLocation` (fixable with --fix)
+
+warning[N006]: "instigatedBy" is declared as "InstigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:560:19
+    |
+560 |                         HandleSever(instigatedBy, momentum, ThisDamage, HEAD_INDEX, Damage, hitlocation);
+    |                                     ------------
+    |
+    = help: Replace with `InstigatedBy` (fixable with --fix)
+
+warning[N006]: "momentum" is declared as "Momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:560:33
+    |
+560 |                         HandleSever(instigatedBy, momentum, ThisDamage, HEAD_INDEX, Damage, hitlocation);
+    |                                                   --------
+    |
+    = help: Replace with `Momentum` (fixable with --fix)
+
+warning[N006]: "hitlocation" is declared as "HitLocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:560:75
+    |
+560 |                         HandleSever(instigatedBy, momentum, ThisDamage, HEAD_INDEX, Damage, hitlocation);
+    |                                                                                             -----------
+    |
+    = help: Replace with `HitLocation` (fixable with --fix)
+
+warning[R009]: Local variable "StateChange" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:635:13
+    |
+635 |     local byte StateChange; 
+    |                -----------
+    |
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:638:6
+    |
+638 |     if (DamageType == class'HeadKillDamage')
+    |         ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:693:19
+    |
+693 |                 bUseSuper = !(HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+    |                               ----------------------------------------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:693:31
+    |
+693 |                 bUseSuper = !(HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+    |                                           ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:693:55
+    |
+693 |                 bUseSuper = !(HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+    |                                                                   ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:693:89
+    |
+693 |                 bUseSuper = !(HandleSever(InstigatedBy, momentum, damagetype, INVALID_LIMB, Damage, HitLocation));
+    |                                                                                                     -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:695:28
+    |
+695 |                 ConvertToCuttingDamage(DamageType);
+    |                                        ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:701:19
+    |
+701 |                 bUseSuper = !(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+    |                               ---------------------------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:701:32
+    |
+701 |                 bUseSuper = !(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+    |                                            ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:701:56
+    |
+701 |                 bUseSuper = !(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+    |                                                                    ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:701:76
+    |
+701 |                 bUseSuper = !(HandleSledge(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+    |                                                                                        -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:708:19
+    |
+708 |                 bUseSuper = !(HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+    |                               ---------------------------------------------------------------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:708:32
+    |
+708 |                 bUseSuper = !(HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+    |                                            ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "damagetype" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:708:56
+    |
+708 |                 bUseSuper = !(HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+    |                                                                    ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:708:76
+    |
+708 |                 bUseSuper = !(HandleScythe(InstigatedBy, momentum, damagetype, Damage, HitLocation));
+    |                                                                                        -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:710:28
+    |
+710 |                 ConvertToCuttingDamage(DamageType);
+    |                                        ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:714:27
+    |
+714 |             ConvertToCuttingDamage(DamageType);
+    |                                    ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:729:70
+    |
+729 |         actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+    |                                                                            -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:729:83
+    |
+729 |         actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+    |                                                                                         --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:729:93
+    |
+729 |         actualDamage = Level.Game.ReduceDamage(Damage, self, instigatedBy, HitLocation, Momentum, DamageType);
+    |                                                                                                   ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:732:36
+    |
+732 |         LastDamageType = class<P2Damage>(DamageType);
+    |                                          ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "instigatedby" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:742:22
+    |
+742 |             ArmorAbsorbDamage(instigatedby, actualDamage, DamageType, HitLocation);
+    |                               ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:742:50
+    |
+742 |             ArmorAbsorbDamage(instigatedby, actualDamage, DamageType, HitLocation);
+    |                                                           ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:742:62
+    |
+742 |             ArmorAbsorbDamage(instigatedby, actualDamage, DamageType, HitLocation);
+    |                                                                       -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:754:44
+    |
+754 |                 Controller.NotifyTakeHit(instigatedBy, HitLocation, -StartDamage, DamageType, Momentum);
+    |                                                        -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:754:71
+    |
+754 |                 Controller.NotifyTakeHit(instigatedBy, HitLocation, -StartDamage, DamageType, Momentum);
+    |                                                                                   ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:754:83
+    |
+754 |                 Controller.NotifyTakeHit(instigatedBy, HitLocation, -StartDamage, DamageType, Momentum);
+    |                                                                                               --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "hitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:759:25
+    |
+759 |         PlayHit(actualDamage, hitLocation, damageType, Momentum);
+    |                               -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:759:50
+    |
+759 |         PlayHit(actualDamage, hitLocation, damageType, Momentum);
+    |                                                        --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:769:14
+    |
+769 |                 Killer = InstigatedBy.GetKillerController();
+    |                          ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:771:23
+    |
+771 |                 TearOffMomentum = Momentum / Mass;
+    |                                   --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:772:29
+    |
+772 |             Died(Killer, damageType, HitLocation);
+    |                                      -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:787:44
+    |
+787 |                 Controller.NotifyTakeHit(instigatedBy, HitLocation, Damage, DamageType, Momentum);
+    |                                                        -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:787:65
+    |
+787 |                 Controller.NotifyTakeHit(instigatedBy, HitLocation, Damage, DamageType, Momentum);
+    |                                                                             ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:787:77
+    |
+787 |                 Controller.NotifyTakeHit(instigatedBy, HitLocation, Damage, DamageType, Momentum);
+    |                                                                                         --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:793:40
+    |
+793 |         Super(PersonPawn).TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+    |                                              ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:793:54
+    |
+793 |         Super(PersonPawn).TakeDamage(Damage, InstigatedBy, HitLocation, momentum, damageType);
+    |                                                            -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:813:26
+    |
+813 |         ConvertToCuttingDamage(DamageType);     
+    |                                ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:819:30
+    |
+819 |         cutindex = DecideSeverBone(HitLocation, damageType);
+    |                                    -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:824:26
+    |
+824 |         ConvertToCuttingDamage(DamageType);
+    |                                ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:833:4
+    |
+833 |             Momentum = HeadMomMag*(vect(0,0,1.0) + 0.05*VRand());
+    |             --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:834:15
+    |
+834 |             PopOffHead(HitLocation, Momentum);
+    |                        -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "Momentum" is declared as "momentum" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:834:28
+    |
+834 |             PopOffHead(HitLocation, Momentum);
+    |                                     --------
+    |
+    = help: Replace with `momentum` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:838:14
+    |
+838 |             if(AWDude(InstigatedBy) != None)
+    |                       ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "InstigatedBy" is declared as "instigatedBy" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:839:12
+    |
+839 |                 AWDude(InstigatedBy).CutOffHead(self);
+    |                        ------------
+    |
+    = help: Replace with `instigatedBy` (fixable with --fix)
+
+warning[N006]: "DamageType" is declared as "damageType" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:845:27
+    |
+845 |             ConvertToCuttingDamage(DamageType);
+    |                                    ----------
+    |
+    = help: Replace with `damageType` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:879:6
+    |
+879 |         if(HitLocation.z > (usecoords.origin.z - HEAD_OFFSET_SCYTHE))
+    |            -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[N006]: "HitLocation" is declared as "hitlocation" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:886:11
+    |
+886 |         else if(HitLocation.z < Location.z - LEG_OFFSET_SCYTHE)
+    |                 -----------
+    |
+    = help: Replace with `hitlocation` (fixable with --fix)
+
+warning[R009]: Local variable "HitActor" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:968:14
+    |
+968 |     local Actor HitActor;
+    |                 --------
+    |
+
+warning[R009]: Local variable "checkpoint" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:969:15
+    |
+969 |     local vector checkpoint, HitLocation, HitNormal;
+    |                  ----------
+    |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:969:27
+    |
+969 |     local vector checkpoint, HitLocation, HitNormal;
+    |                              -----------
+    |
+
+warning[R009]: Local variable "HitNormal" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:969:40
+    |
+969 |     local vector checkpoint, HitLocation, HitNormal;
+    |                                           ---------
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:985:12
+    |
+985 |     local int i, BloodDrips;
+    |               -
+    |
+
+warning[R009]: Local variable "BloodDrips" is never used [unused-local]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:985:15
+    |
+985 |     local int i, BloodDrips;
+    |                  ----------
+    |
+
+warning[R009]: Local variable "headeffects" is never used [unused-local]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:1000:26
+     |
+1000 |     local PoppedHeadEffects headeffects;
+     |                             -----------
+     |
+
+warning[R009]: Local variable "HeadBloodTrail" is never used [unused-local]
+    --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonBase.uc:1001:18
+     |
+1001 |     local P2Emitter HeadBloodTrail;         // Blood trail I drip if I'm detached.
+     |                     --------------
+     |
+
+warning[R018]: PawnSeen has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonController.uc:132:31
+    |
+132 |   function PawnSeen(Pawn Other) {
+    |  _______________________________-
+133 | |     // TODO: Implement the changing of states when we find an enemy in subclass
+134 | | }
+    | |_-
+    |
+
+warning[R018]: NotifyTakeHit has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonController.uc:138:71
+    |
+138 |                          class<DamageType> DamageType, vector Momentum) {
+    |  _______________________________________________________________________-
+139 | |     // TODO: We don't normally target zombies, but if they hit us, target them
+140 | | }
+    | |_-
+    |
+
+warning[R010]: Local variable "gamediff" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonControllerZombie.uc:16:14
+   |
+16 |     local float gamediff, diffoffset;
+   |                 --------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonControllerZombie.uc:26:25
+   |
+26 |         ZPawn.GenAnimSpeed+= (diffoffset*DIFF_CHANGE_ANIM_SPEED);
+   |                               ---------------------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[N006]: "bSwiped" is declared as "bswiped" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonControllerZombie.uc:77:8
+   |
+77 | ...                   bSwiped=true;
+   |                       -------
+   |
+   = help: Replace with `bswiped` (fixable with --fix)
+
+warning[N006]: "bSwiped" is declared as "bswiped" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonControllerZombie.uc:84:8
+   |
+84 | ...                   bSwiped=true;
+   |                       -------
+   |
+   = help: Replace with `bswiped` (fixable with --fix)
+
+warning[N006]: "bSwiped" is declared as "bswiped" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonControllerZombie.uc:89:8
+   |
+89 | ...                   bSwiped=true;
+   |                       -------
+   |
+   = help: Replace with `bswiped` (fixable with --fix)
+
+warning[N006]: "bSwiped" is declared as "bswiped" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonControllerZombie.uc:94:10
+   |
+94 |                     if(!bSwiped)
+   |                         -------
+   |
+   = help: Replace with `bswiped` (fixable with --fix)
+
+warning[R009]: Local variable "HitActor" is never used [unused-local]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonHead.uc:15:14
+   |
+15 |     local Actor HitActor;
+   |                 --------
+   |
+
+warning[R009]: Local variable "checkpoint" is never used [unused-local]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonHead.uc:17:15
+   |
+17 |     local vector checkpoint, NewHitNormal, HitLocation, addvel;
+   |                  ----------
+   |
+
+warning[R009]: Local variable "NewHitNormal" is never used [unused-local]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonHead.uc:17:27
+   |
+17 |     local vector checkpoint, NewHitNormal, HitLocation, addvel;
+   |                              ------------
+   |
+
+warning[R009]: Local variable "HitLocation" is never used [unused-local]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonHead.uc:17:41
+   |
+17 |     local vector checkpoint, NewHitNormal, HitLocation, addvel;
+   |                                            -----------
+   |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonHead.uc:37:64
+   |
+37 |     Velocity = dampval*(( Velocity dot HitNormal ) * HitNormal * (-2.0) + Velocity);   // Reflect off Wall w/damping
+   |                                                                   ----
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[parse]: defaultproperties: invalid line was ignored: `ExtraAnims.Empty`
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonKamikaze.uc:82:5
+   |
+82 |     ExtraAnims.Empty
+   |     ----------------
+   |
+
+warning[R001]: Empty statement [empty-statement]
+  --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonKamikazeController.uc:68:29
+   |
+68 |             PlayBeepSound();;
+   |                             -
+   |
+   = help: Remove the `;` (fixable with --fix)
+
+warning[R010]: Local variable "FlyDir" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonMeleeController.uc:144:18
+    |
+144 |     local vector FlyDir;
+    |                  ------
+    |
+
+warning[R018]: NotifyTakeHit has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonMeleeController.uc:227:71
+    |
+227 |                          class<DamageType> DamageType, vector Momentum) {
+    |  _______________________________________________________________________-
+228 | |     // Prioritize enemies that have a gun on us
+229 | |     //if ((Enemy != none && IsCloserThanCurrentEnemy(InstigatedBy) && IsHoldingWeapon(InstigatedBy)) || Enemy == none)
+230 | |     //    SetToAttackTarget(InstigatedBy);
+231 | | }
+    | |_-
+    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+   --> ref/v1407-kizoky/Postal2Holidays/Classes/SkeletonMeleeController.uc:384:29
+    |
+384 |         bHorizontalSwing = (FRand() < 0.5);
+    |                             -------------
+    |
+    = help: Remove the parentheses (fixable with --fix)
+
+N006   identifier-case-mismatch                       73 problems in      9 files
+R001   empty-statement                                 1 problems in      1 files
+R002   redundant-parentheses                          16 problems in      7 files
+R009   unused-local                                   21 problems in      5 files
+R010   local-set-but-never-used                        3 problems in      3 files
+R018   empty-function-body                             5 problems in      4 files
+S010   duplicate-default-property                      2 problems in      2 files
+S016   missing-return                                  1 problems in      1 files
+parse  recovered-problem                               4 problems in      3 files
+project: 50 classes
+  classes that extend a class that isn't in the project: 39
+    AWZombie                                      1
+    AWZombieController                            1
+    Actor                                         4
+    BodyEffects                                   1
+    Bystander                                     2
+    CatExplosion                                  1
+    DogPawn                                       1
+    FireCatEmitter                                1
+    FireEmitter                                   1
+    Gary                                          1
+    HolidaySpawnerBase                            1
+    MolotovExplosion                              1
+    NapalmExplosion                               3
+    OwnedInv                                      1
+    OwnedPickup                                   1
+    P2EAIController                               4
+    P2EInteraction                                1
+    P2Emitter                                     3
+    P2Explosion                                   3
+    PathNode                                      1
+    RocketExplosion                               1
+    Splat                                         1
+    SplatMaker                                    1
+    Volume                                        1
+    VomitProjectile                               1
+    ZombieHead                                    1
+90 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

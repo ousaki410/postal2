@@ -1,0 +1,182 @@
+warning[N004]: Boolean variable name "LogToStdout" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Core/Classes/Commandlet.uc:61:10
+   |
+61 | var bool LogToStdout;
+   |          -----------
+   |
+
+warning[N004]: Boolean variable name "IsServer" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Core/Classes/Commandlet.uc:64:10
+   |
+64 | var bool IsServer, IsClient, IsEditor;
+   |          --------
+   |
+
+warning[N004]: Boolean variable name "IsClient" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Core/Classes/Commandlet.uc:64:20
+   |
+64 | var bool IsServer, IsClient, IsEditor;
+   |                    --------
+   |
+
+warning[N004]: Boolean variable name "IsEditor" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Core/Classes/Commandlet.uc:64:30
+   |
+64 | var bool IsServer, IsClient, IsEditor;
+   |                              --------
+   |
+
+warning[N004]: Boolean variable name "LazyLoad" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Core/Classes/Commandlet.uc:67:10
+   |
+67 | var bool LazyLoad;
+   |          --------
+   |
+
+warning[N004]: Boolean variable name "ShowErrorCount" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Core/Classes/Commandlet.uc:70:10
+   |
+70 | var bool ShowErrorCount;
+   |          --------------
+   |
+
+warning[N004]: Boolean variable name "ShowBanner" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/Core/Classes/Commandlet.uc:73:10
+   |
+73 | var bool ShowBanner;
+   |          ----------
+   |
+
+warning[R004]: Redundant specification of default value (false) of variable (ShowErrorCount) declared in this class [redundant-default-value]
+  --> ref/v1407-kizoky/Core/Classes/Commandlet.uc:85:2
+   |
+85 |     ShowErrorCount=false
+   |     --------------------
+   |
+   = help: Remove the assignment (fixable with --fix)
+
+warning[R015]: The category "Object" is the class's name, which `var()` uses already [redundant-var-category]
+  --> ref/v1407-kizoky/Core/Classes/Object.uc:16:4
+   |
+16 | var(Object) native const editconst name Name;
+   |    --------
+   |
+   = help: Replace with `var()` (fixable with --fix)
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "RF_TRANSACTIONAL"). [const-name-case]
+  --> ref/v1407-kizoky/Core/Classes/Object.uc:23:1
+   |
+23 | const RF_Transactional  = 0x00000001; // Supports editor undo/redo.
+   | -------------------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "RF_PUBLIC"). [const-name-case]
+  --> ref/v1407-kizoky/Core/Classes/Object.uc:24:1
+   |
+24 | const RF_Public         = 0x00000004; // Can be referenced by external package files.
+   | -------------------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "RF_TRANSIENT"). [const-name-case]
+  --> ref/v1407-kizoky/Core/Classes/Object.uc:25:1
+   |
+25 | const RF_Transient      = 0x00004000; // Can't be saved or loaded.
+   | -------------------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "RF_NOT_FOR_CLIENT"). [const-name-case]
+  --> ref/v1407-kizoky/Core/Classes/Object.uc:26:1
+   |
+26 | const RF_NotForClient   = 0x00100000; // Don't load for game client.
+   | -------------------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "RF_NOT_FOR_SERVER"). [const-name-case]
+  --> ref/v1407-kizoky/Core/Classes/Object.uc:27:1
+   |
+27 | const RF_NotForServer   = 0x00200000; // Don't load for game server.
+   | -------------------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "RF_NOT_FOR_EDIT"). [const-name-case]
+  --> ref/v1407-kizoky/Core/Classes/Object.uc:28:1
+   |
+28 | const RF_NotForEdit     = 0x00400000; // Don't load for editor.
+   | -------------------------------------
+   |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "MAX_INT"). [const-name-case]
+   --> ref/v1407-kizoky/Core/Classes/Object.uc:148:1
+    |
+148 | const MaxInt = 0x7fffffff;
+    | --------------------------
+    |
+
+warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "PI"). [const-name-case]
+   --> ref/v1407-kizoky/Core/Classes/Object.uc:149:1
+    |
+149 | const Pi     = 3.1415926535897932;
+    | ----------------------------------
+    |
+
+warning[N002]: Function names should begin with a capital letter [function-name-case]
+   --> ref/v1407-kizoky/Core/Classes/Object.uc:400:23
+    |
+400 | final static function debuglog(coerce string S, optional name Tag)
+    |                       --------
+    |
+
+warning[N006]: "log" is declared as "Log" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Core/Classes/Object.uc:487:2
+    |
+487 |     log("!TimeBeg!",Label,True);
+    |     ---
+    |
+    = help: Replace with `Log` (fixable with --fix)
+
+warning[N006]: "log" is declared as "Log" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/Core/Classes/Object.uc:493:2
+    |
+493 |     log("!TimeEnd!",Label,True);
+    |     ---
+    |
+    = help: Replace with `Log` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/Core/Classes/Object.uc:511:1
+    |
+511 | / defaultproperties
+512 | | {
+513 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N006]: "Temp" is declared as "temp" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/Core/Classes/SimpleCommandlet.uc:27:31
+   |
+27 |     log("Temp is min(32, 666): "$Temp);
+   |                                  ----
+   |
+   = help: Replace with `temp` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/Core/Classes/Subsystem.uc:17:1
+   |
+17 | / defaultproperties
+18 | | {
+19 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+N001   const-name-case                                 8 problems in      1 files
+N002   function-name-case                              1 problems in      1 files
+N004   bool-name-prefix                                7 problems in      1 files
+N006   identifier-case-mismatch                        3 problems in      2 files
+R004   redundant-default-value                         1 problems in      1 files
+R005   empty-defaultproperties                         2 problems in      2 files
+R015   redundant-var-category                          1 problems in      1 files
+project: 7 classes
+  classes that extend a class that isn't in the project: 0
+7 problems can be fixed with `usagi lint --fix` (preview with `--diff`)

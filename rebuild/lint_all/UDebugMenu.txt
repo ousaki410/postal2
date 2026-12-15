@@ -1,0 +1,215 @@
+warning[R009]: Local variable "index" is never used [unused-local]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugMapListCW.uc:13:12
+   |
+13 |     local int index;
+   |               -----
+   |
+
+warning[N006]: "c" is declared as "C" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugMapListCW.uc:89:20
+   |
+89 |     Super.BeforePaint(c,x,y);
+   |                       -
+   |
+   = help: Replace with `C` (fixable with --fix)
+
+warning[N006]: "x" is declared as "X" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugMapListCW.uc:89:22
+   |
+89 |     Super.BeforePaint(c,x,y);
+   |                         -
+   |
+   = help: Replace with `X` (fixable with --fix)
+
+warning[N006]: "y" is declared as "Y" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugMapListCW.uc:89:24
+   |
+89 |     Super.BeforePaint(c,x,y);
+   |                           -
+   |
+   = help: Replace with `Y` (fixable with --fix)
+
+warning[R009]: Local variable "MapName" is never used [unused-local]
+   --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugMapListCW.uc:130:43
+    |
+130 |     local string FirstMap, NextMap, TestMap, MapName;
+    |                                              -------
+    |
+
+warning[R009]: Local variable "i" is never used [unused-local]
+   --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugMapListCW.uc:131:12
+    |
+131 |     local int i, IncludeCount;
+    |               -
+    |
+
+warning[R009]: Local variable "IncludeCount" is never used [unused-local]
+   --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugMapListCW.uc:131:15
+    |
+131 |     local int i, IncludeCount;
+    |                  ------------
+    |
+
+warning[N006]: "MSg" is declared as "Msg" [identifier-case-mismatch]
+   --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugMapListCW.uc:182:20
+    |
+182 |     Super.WindowEvent(MSg,C,X,Y,Key);
+    |                       ---
+    |
+    = help: Replace with `Msg` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugMapListCW.uc:185:1
+    |
+185 | / defaultproperties
+186 | | {
+187 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R018]: SetHelp has an empty body, which is the same as no body [empty-function-body]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugMenuBar.uc:95:1
+   |
+95 | / {
+96 | | }
+   | |_-
+   |
+   = help: Remove the function's body (fixable with --fix)
+
+warning[R018]: ShowHelpItem has an empty body, which is the same as no body [empty-function-body]
+   --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugMenuBar.uc:99:1
+    |
+ 99 | / {
+100 | | }
+    | |_-
+    |
+    = help: Remove the function's body (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugMenuBar.uc:288:1
+    |
+288 | / defaultproperties
+289 | | {
+290 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R009]: Local variable "TC" is never used [unused-local]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugOpenCW.uc:13:14
+   |
+13 |     local Color TC;
+   |                 --
+   |
+
+warning[N004]: Boolean variable name "HistoryItem" should begin with a "b" [bool-name-prefix]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugOpenCW.uc:41:13
+   |
+41 |     local bool HistoryItem;
+   |                -----------
+   |
+
+warning[R001]: Empty statement [empty-statement]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugRootWindow.uc:28:22
+   |
+28 |     MenuBar.WinLeft = 0;;
+   |                         -
+   |
+   = help: Remove the `;` (fixable with --fix)
+
+warning[R001]: Empty statement [empty-statement]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugRootWindow.uc:30:30
+   |
+30 |     MenuBar.WinWidth = WinWidth;;
+   |                                 -
+   |
+   = help: Remove the `;` (fixable with --fix)
+
+warning[R009]: Local variable "MapName" is never used [unused-local]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugSmallLoadMapButton.uc:18:15
+   |
+18 |     local string MapName,NetworkName, URL;
+   |                  -------
+   |
+
+warning[N006]: "x" is declared as "X" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugSmallLoadMapButton.uc:41:14
+   |
+41 |     Super.Click(x,y);
+   |                 -
+   |
+   = help: Replace with `X` (fixable with --fix)
+
+warning[N006]: "y" is declared as "Y" [identifier-case-mismatch]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugSmallLoadMapButton.uc:41:16
+   |
+41 |     Super.Click(x,y);
+   |                   -
+   |
+   = help: Replace with `Y` (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugSmallLoadMapButton.uc:45:1
+   |
+45 | / defaultproperties
+46 | | {
+47 | |
+48 | | }
+   | |_-
+   |
+   = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R010]: Local variable "ControlRight" is assigned to, but its value is never used [local-set-but-never-used]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugVideoClient.uc:32:39
+   |
+32 |     local int ControlWidth, ControlLeft, ControlRight;
+   |                                          ------------
+   |
+
+warning[R009]: Local variable "P" is never used [unused-local]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugVideoClient.uc:75:12
+   |
+75 |     local int P;
+   |               -
+   |
+
+warning[R009]: Local variable "CurrentDepth" is never used [unused-local]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugVideoClient.uc:76:15
+   |
+76 |     local string CurrentDepth;
+   |                  ------------
+   |
+
+warning[R009]: Local variable "ParseString" is never used [unused-local]
+  --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugVideoClient.uc:77:15
+   |
+77 |     local string ParseString;
+   |                  -----------
+   |
+
+warning[R010]: Local variable "ControlRight" is assigned to, but its value is never used [local-set-but-never-used]
+   --> ref/v1407-kizoky/UDebugMenu/Classes/UDebugVideoClient.uc:121:39
+    |
+121 |     local int ControlWidth, ControlLeft, ControlRight;
+    |                                          ------------
+    |
+
+N004   bool-name-prefix                                1 problems in      1 files
+N006   identifier-case-mismatch                        6 problems in      2 files
+R001   empty-statement                                 2 problems in      1 files
+R005   empty-defaultproperties                         3 problems in      3 files
+R009   unused-local                                    9 problems in      4 files
+R010   local-set-but-never-used                        2 problems in      1 files
+R018   empty-function-body                             2 problems in      1 files
+project: 12 classes
+  classes that extend a class that isn't in the project: 12
+    UWindowDialogClientWindow                     3
+    UWindowFramedWindow                           3
+    UWindowListBox                                1
+    UWindowListBoxItem                            1
+    UWindowLookAndFeel                            1
+    UWindowMenuBar                                1
+    UWindowRootWindow                             1
+    UWindowSmallOKButton                          1
+13 problems can be fixed with `usagi lint --fix` (preview with `--diff`)
