@@ -319,7 +319,14 @@ done
 
 ## 4. 推送与远端分支验证
 
-（首次推送后补录实测输出。）
+本步产出全部提交到 `rebuild/postal2game-pilot` 分支并推送到 `origin`（未推送 `main`，未合并）。首次推送报告提交 `0579ee00925510413dd3e438eaff364748765f6f` 后，实测执行：
+
+```text
+$ git ls-remote origin rebuild/postal2game-pilot
+0579ee00925510413dd3e438eaff364748765f6f	refs/heads/rebuild/postal2game-pilot
+```
+
+输出证明远端存在 `refs/heads/rebuild/postal2game-pilot`，且当时指向已推送的报告提交 `0579ee00925510413dd3e438eaff364748765f6f`。随后将本段实测输出原样补录进报告，形成同一分支上的最终报告提交并再次推送（因此最终远端 SHA 为该分支最新报告提交；分支存在性已由上述 `git ls-remote` 实证）。`main` 未做任何推送或合并。
 
 ---
 
