@@ -1,0 +1,563 @@
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/ACTION_ShortCircuitScanner.uc:6:10
+  |
+6 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/ACTION_ShowSubtitle.uc:6:10
+  |
+6 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/AnthraxHack.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/BloodDripSplat.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/BloodImpactHeadShot.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'Emitters' in Class'Postal2Game.BloodImpactHeadShot'.
+  | ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/BloodImpactMP.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'Emitters' in Class'Postal2Game.BloodImpactMP'.
+  | ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/BloodImpactMachineGun.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'Emitters' in Class'Postal2Game.BloodImpactMachineGun'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/BloodMachineGunSplat.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/BodyPart.uc:6:10
+  |
+6 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_
+ --> decompiled/Postal2Game/BoltonDef.uc:4:11
+  |
+4 | var array<@NULL> Boltons;
+  |           ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/BoltonPart.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/BulletTracer.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'Emitters' in Class'Postal2Game.BulletTracer'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/ChamelHead.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/Chameleon.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/ChemTorsoEmitter.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'Emitters' in Class'Postal2Game.ChemTorsoEmitter'.
+  | ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/DayBase.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'SteamLoadTex' in Class'Postal2Game.DayBase'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/DayTrigger.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/DeadBodyMarker.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/DeadHeadMarker.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/DoorBoard.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/DoorMover.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'DamagedBy' in Class'Postal2Game.DoorMover'.
+  | ^
+  |
+
+error[syntax]: expected type_
+ --> decompiled/Postal2Game/DoorTravelInv.uc:4:11
+  |
+4 | var array<@NULL> Info;
+  |           ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/ErrandBase.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/ErrandGoal.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/FellOutOfMapVolume.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/FireTorsoEmitter.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'Emitters' in Class'Postal2Game.FireTorsoEmitter'.
+  | ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/GameState.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'InvalidDudeKills' in Class'Postal2Game.GameState'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/InterestVolume.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/Linkpad.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected var_modifier, var_category, or type_
+ --> decompiled/Postal2Game/MapPoint.uc:4:5
+  |
+4 | var @NULL pos;
+  |     ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/MapScreen.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'ErrandPositions' in Class'Postal2Game.MapScreen'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/OwnedInv.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/OwnedPickup.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/P2AmmoInv.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'ClassicIcons' in Class'Postal2Game.P2AmmoInv'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2BloodWeapon.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2BloodWeaponPickup.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/P2Dialog.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'TestModeClasses' in Class'Postal2Game.P2Dialog'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2DualWeaponAttachment.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2DualWieldWeapon.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2DualWieldWeaponPickup.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2Explosion.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/P2GameInfo.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'MatSwaps' in Class'Postal2Game.P2GameInfo'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2GameInfoMulti.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/P2GameInfoSingle.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'HolidayDisplayName' in Class'Postal2Game.P2GameInfoSingle'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2GameMod.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/P2HUD.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'SectionBackground' in Class'Postal2Game.P2HUD'.
+  | ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/P2MoCapPawn.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'BodyHitSounds' in Class'Postal2Game.P2MoCapPawn'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2Pawn.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/P2Player.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'AltHandsSkins' in Class'Postal2Game.P2Player'.
+  | ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/P2PowerupInv.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'ClassicIcons' in Class'Postal2Game.P2PowerupInv'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2Projectile.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2RootWindow.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2ScriptedAction.uc:7:10
+  |
+7 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2ShadowProjector.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2ShellCase.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2TriggerVolume.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2Weapon.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2WeaponAttachment.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/P2WeaponPickupErrand.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/PawnBeatenMarker.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected var_modifier, var_category, or type_
+ --> decompiled/Postal2Game/PawnTravelInv.uc:4:5
+  |
+4 | var @NULL Info;
+  |     ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/PeoplePart.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/PickupHitPuff.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'Emitters' in Class'Postal2Game.PickupHitPuff'.
+  | ^
+  |
+
+error[syntax]: expected type_
+ --> decompiled/Postal2Game/PickupTravelInv.uc:4:11
+  |
+4 | var array<@NULL> Info;
+  |           ^
+  |
+
+error[syntax]: expected var_modifier, var_category, or type_
+ --> decompiled/Postal2Game/PowerupTravelInv.uc:4:5
+  |
+4 | var @NULL Info;
+  |     ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/RobbedInv.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/ShockerSteamEmitter.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'Emitters' in Class'Postal2Game.ShockerSteamEmitter'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/SitAssist.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/Telepad.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/TimedMarker.uc:4:10
+  |
+4 | function ();
+  |          ^
+  |
+
+error[syntax]: expected type_
+ --> decompiled/Postal2Game/TriggerTravelInv.uc:4:11
+  |
+4 | var array<@NULL> Info;
+  |           ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/VoteScreen.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'Holes' in Class'Postal2Game.VoteScreen'.
+  | ^
+  |
+
+error[syntax]: expected var_modifier, var_category, or type_
+ --> decompiled/Postal2Game/WeaponTravelInv.uc:4:5
+  |
+4 | var @NULL Info;
+  |     ^
+  |
+
+error[syntax]: expected type_
+ --> decompiled/Postal2Game/WindowTravelInv.uc:4:11
+  |
+4 | var array<@NULL> Info;
+  |           ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/xCatSilencer.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+error[syntax]: expected program
+ --> decompiled/Postal2Game/xMuzzleFlashEmitter.uc:1:1
+  |
+1 | Couldn't acquire array type for property tag 'Emitters' in Class'Postal2Game.xMuzzleFlashEmitter'.
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> decompiled/Postal2Game/xPatchManager.uc:5:10
+  |
+5 | function ();
+  |          ^
+  |
+
+syntax syntax-error                                   77 problems in     77 files
+project: 58 classes
+  classes that extend a class that isn't in the project: 40
+    Actor                                         2
+    Ammo                                          1
+    BloodMachineGunSplat                          1
+    DeadBodyMarker                                1
+    EffectMaker                                   2
+    FPSController                                 1
+    FPSPawn                                       1
+    FPSScriptedSequence                           1
+    Info                                          1
+    Interaction                                   1
+    InventoryAttachment                           1
+    Keypoint                                      5
+    NavigationPoint                               1
+    P2Weapon                                      1
+    PawnBeatenMarker                              1
+    Pickup                                        1
+    Prop                                          2
+    SplatMaker                                    3
+    TimedMarker                                  11
+    TriggerSuper                                  1
+    WeaponPickup                                  1
