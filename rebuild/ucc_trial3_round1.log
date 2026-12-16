@@ -1,0 +1,5 @@
+Assertion failed: GetPropertiesSize()>=sizeof(UObject) [File:/home/runner/work/UT2004/UT2004/Core/Src/UnClass.cpp] [Line: 1142]
+
+History: UClass::Serialize <- (Class Core.Object) <- LoadObject <- (Class Core.Object 6465==6465/69714 6389 77) <- ULinkerLoad::Preload <- PreLoadObjects <- UObject::EndLoad <- UObject::StaticLoadObject <- (Core.Class Core.Object NULL) <- UEngine::Init <- UEditorEngine::InitEditor <- UMakeCommandlet::Main
+
+Exiting due to error

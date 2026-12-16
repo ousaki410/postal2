@@ -1,0 +1,17 @@
+UCC Trial 3 — 隔离副本适配明细（rebuild/ 源码 0 改动）
+
+隔离目录：/tmp/opencode/rebuild_compile2/（新建，未用第 9 步改过的 rebuild_compile）
+所有操作均为环境组装，不涉及 .uc 源码修改。
+
+1. 拷贝原版 game/POSTAL 2/System/ 下全部 41 个 .u + 34 个支持文件到隔离 System/（清单：/tmp/opencode/trial3_copied_files.txt）
+   支持文件扩展名：.ini/.int/.bmp/.png/.txt/.0/.1/.so 等
+2. 从 game/ 拷贝的 9 个 POSTAL .so（libSDL2*、libopenal、libsteam*、openal 等）保留在隔离 System/，但未加载使用；ucc 运行使用 UT2004 自带的 Core.so/Engine.so/IpDrv.so 等 15 个 .so（已从 /tmp/opencode/ut2004_dl/ut2004/System/ 拷入覆盖同名）
+3. 删除隔离 System/Postal2Game.u（3,912,023 字节原版），逼 ucc 真编；其余 40 个原版 .u 保留作依赖
+4. Postal2Game/Classes 从 rebuild/ 原样拷贝 136 个 .uc（0 改动）
+5. ini 从 rebuild/System/Postal2.ini 派生：
+   - [Editor.EditorEngine] EditPackages 只留 1 条：EditPackages=Postal2Game
+   - Paths 反斜杠→正斜杠（首条指向 ../System/*.u，其余保留各类型路径）
+6. ucc-bin 与所需 .so 沿用第 8 步已校验的 UT2004 v1.0.0-rc.16，未下载新工具
+
+源码适配：0 条（未注释/修改任何 .uc，包括 #exec IMPORT）
+失败根因：加载 POSTAL Core.u 时 ucc 自身 ABI 断言崩溃（①类），非源码可适配。
