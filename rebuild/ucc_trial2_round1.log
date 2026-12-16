@@ -1,0 +1,8 @@
+----------------------------Core - Release----------------------------
+Analyzing...
+Parsing Object
+Can't find 'intUObjectexecAtan2' in 'Core.dll'
+
+History: UPackage::GetDllExport <- UFunction::Bind <- Function/Operator <- FScriptCompiler::CompileDeclaration <- FScriptCompiler::CompileStatement <- FirstPass <- TryCompile <- FScriptCompiler::CompileScript <- (Class Core.Object, Pass 0, Line 234) <- MakeScript <- DoScripts <- UEditorEngine::MakeScripts <- UMakeCommandlet::Main
+
+Exiting due to error

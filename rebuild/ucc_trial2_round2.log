@@ -1,0 +1,14 @@
+----------------------------Core - Release----------------------------
+Analyzing...
+Parsing Object
+Assertion failed: DataCount>=sizeof(UObject) [File:/home/runner/work/UT2004/UT2004/Core/Src/UnObj.cpp] [Line: 1989]
+
+History: UObject::InitProperties <- UObject::InitClassDefaultObject <- FirstPassCleanup <- TryCompile <- FScriptCompiler::CompileScript <- (Class Core.Object, Pass 0, Line 511) <- MakeScript <- DoScripts <- UEditorEngine::MakeScripts <- UMakeCommandlet::Main
+
+Exiting due to error
+Signal: SIGIOT [iot trap]
+Aborting.
+
+
+Crash information will be saved to your logfile.
+free(): invalid next size (fast)

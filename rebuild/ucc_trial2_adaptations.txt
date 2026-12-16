@@ -1,0 +1,333 @@
+=== isolation adaptation log: #exec imports ===
+Engine/Classes/AIScript.uc:12: ORIGINAL: #exec Texture Import File=Textures\scriptedsequence.bmp  Name=S_AIScript Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Actor.uc:25: ORIGINAL: #exec Texture Import File=Textures\S_Actor.pcx Name=S_Actor Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Actor.uc:26: ORIGINAL: #exec Texture Import File=Textures\LockLocation.pcx Name=S_LockLocation Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Actor.uc:27: ORIGINAL: #exec Texture Import File=Textures\AutoAlignToTerrain.pcx Name=S_AutoAlignToTerrain Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/AmbientSound.uc:9: ORIGINAL: #exec Texture Import File=Textures\speaker_blu.bmp Name=S_Ambient Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Ammo.uc:8: ORIGINAL: #exec Texture Import File=Textures\Ammo.pcx Name=S_Ammo Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Camera.uc:8: ORIGINAL: #exec Texture Import File=Textures\S_Camera.pcx Name=S_Camera Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Canvas.uc:13: ORIGINAL: #exec new TrueTypeFontFactory PACKAGE="Engine" Name=LargeFont FontName="Arial Bold" Height=20 AntiAlias=1 CharactersPerPage=128
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Canvas.uc:14: ORIGINAL: #exec new TrueTypeFontFactory PACKAGE="Engine" Name=XLargeFont FontName="Arial Bold" Height=30 AntiAlias=1 CharactersPerPage=64
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/ClipMarker.uc:15: ORIGINAL: #exec Texture Import File=Textures\S_ClipMarker.pcx Name=S_ClipMarker Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/ClipMarker.uc:16: ORIGINAL: #exec Texture Import File=Textures\S_ClipMarker1.pcx Name=S_ClipMarker1 Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/ClipMarker.uc:17: ORIGINAL: #exec Texture Import File=Textures\S_ClipMarker2.pcx Name=S_ClipMarker2 Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/ClipMarker.uc:18: ORIGINAL: #exec Texture Import File=Textures\S_ClipMarker3.pcx Name=S_ClipMarker3 Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Console.uc:8: ORIGINAL: #exec new TrueTypeFontFactory PACKAGE="Engine" Name=ConsoleFont FontName="Verdana" Height=10 AntiAlias=1 CharactersPerPage=256
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Console.uc:9: ORIGINAL: #exec TEXTURE IMPORT NAME=ConsoleBK FILE=..\UWindow\TEXTURES\Black.PCX
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Console.uc:10: ORIGINAL: #exec TEXTURE IMPORT NAME=ConsoleBdr FILE=..\UWindow\TEXTURES\White.PCX
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/DecorationList.uc:9: ORIGINAL: #exec Texture Import File=Textures\decorationlist.bmp Name=S_DecorationList Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Door.uc:11: ORIGINAL: #exec Texture Import File=Textures\door.bmp Name=S_Door Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Emitter.uc:8: ORIGINAL: #exec Texture Import File=Textures\emitter.bmp  Name=S_Emitter Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/FluidSurfaceInfo.uc:7: ORIGINAL: #exec Texture Import File=Textures\fluidsurface.bmp  Name=S_FluidSurfaceInfo Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/FluidSurfaceOscillator.uc:15: ORIGINAL: #exec Texture Import File=Textures\FluidSurfaceOscillator.bmp Name=S_FluidSurfaceOscillator Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/HUD.uc:11: ORIGINAL: #exec Texture Import File=Textures\Border.pcx
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/HUD.uc:13: ORIGINAL: #exec new TrueTypeFontFactory PACKAGE="Engine" Name=MediumFont FontName="Arial Bold" Height=16 AntiAlias=1 CharactersPerPage=128
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/HUD.uc:14: ORIGINAL: #exec new TrueTypeFontFactory PACKAGE="Engine" Name=SmallFont FontName="Terminal" Height=10 AntiAlias=0 CharactersPerPage=256
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/InterpolationPoint.uc:9: ORIGINAL: #exec Texture Import File=Textures\matineecamera.bmp Name=S_Interp Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/InterpolationPoint.uc:10: ORIGINAL: #exec TEXTURE IMPORT File=Textures\InterpCamera_Tex.dds Name=InterpCamera_Tex
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/InterpolationPoint.uc:11: ORIGINAL: #exec NEW STATICMESH File=Models\InterpCamera_SM.ASE Name=InterpCamera_SM
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Inventory.uc:16: ORIGINAL: #exec Texture Import File=Textures\Inventry.pcx Name=S_Inventory Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/KBSJoint.uc:5: ORIGINAL: #exec Texture Import File=Textures\KBSJoint.bmp Name=S_KBSJoint Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/KCarWheelJoint.uc:6: ORIGINAL: #exec Texture Import File=Textures\KCarWheelJoint.bmp Name=S_KCarWheelJoint Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/KConeLimit.uc:5: ORIGINAL: #exec Texture Import File=Textures\KConeLimit.bmp Name=S_KConeLimit Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/KConstraint.uc:10: ORIGINAL: #exec Texture Import File=Textures\S_KConstraint.pcx Name=S_KConstraint Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/KHinge.uc:5: ORIGINAL: #exec Texture Import File=Textures\KHinge.bmp Name=S_KHinge Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Keypoint.uc:10: ORIGINAL: #exec Texture Import File=Textures\keypoint.bmp Name=S_Keypoint Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Ladder.uc:11: ORIGINAL: #exec Texture Import File=Textures\ladder_new.bmp Name=S_Ladder Mips=Off MASKED=1 ALPHA=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/LevelInfo.uc:20: ORIGINAL: #exec Texture Import File=Textures\WireframeTexture.tga
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/LevelInfo.uc:21: ORIGINAL: #exec Texture Import File=Textures\WhiteSquareTexture.pcx
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/LevelInfo.uc:22: ORIGINAL: #exec Texture Import File=Textures\S_Vertex.tga Name=LargeVertex
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/LiftCenter.uc:8: ORIGINAL: #exec Texture Import File=Textures\liftcenter.bmp Name=S_LiftCenter Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/LiftExit.uc:8: ORIGINAL: #exec Texture Import File=Textures\liftexit.bmp Name=S_LiftExit Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Light.uc:9: ORIGINAL: #exec Texture Import File=Textures\light.bmp  Name=S_Light Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/LineOfSightTrigger.uc:11: ORIGINAL: #exec Texture Import File=Textures\lineofsighttrigger.bmp Name=S_LineOfSightTrigger Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/LookTarget.uc:14: ORIGINAL: #exec Texture Import File=Textures\lookattarget.bmp Name=S_LookTarget Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/LookTarget.uc:15: ORIGINAL: #exec Texture Import File=Textures\target.bmp Name=S_Target Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/MatSubAction.uc:8: ORIGINAL: #exec Texture Import File=Textures\SubActionFOV.pcx Name=SubActionFOV Mips=Off
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/MatSubAction.uc:9: ORIGINAL: #exec Texture Import File=Textures\SubActionTrigger.pcx Name=SubActionTrigger Mips=Off
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/MatSubAction.uc:10: ORIGINAL: #exec Texture Import File=Textures\SubActionOrientation.pcx Name=SubActionOrientation Mips=Off
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/MatSubAction.uc:11: ORIGINAL: #exec Texture Import File=Textures\SubActionFade.pcx Name=SubActionFade Mips=Off
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/MatSubAction.uc:12: ORIGINAL: #exec Texture Import File=Textures\SubActionGameSpeed.pcx Name=SubActionGameSpeed Mips=Off
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/MatSubAction.uc:13: ORIGINAL: #exec Texture Import File=Textures\SubActionSceneSpeed.pcx Name=SubActionSceneSpeed Mips=Off
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/MatSubAction.uc:14: ORIGINAL: #exec Texture Import File=Textures\SubActionCameraShake.pcx Name=SubActionCameraShake Mips=Off
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Material.uc:14: ORIGINAL: #exec Texture Import File=Textures\checker512_gray.dds NAME=DefaultTexture
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/MaterialTrigger.uc:3: ORIGINAL: #exec Texture Import File=Textures\tmaterialtrigger.bmp Name=S_MaterialTrigger Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/NavigationPoint.uc:12: ORIGINAL: #exec Texture Import File=Textures\S_Pickup.pcx Name=S_Pickup Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/NavigationPoint.uc:13: ORIGINAL: #exec Texture Import File=Textures\SpwnAI.pcx Name=S_NavP Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/NavigationPoint.uc:16: ORIGINAL: #exec Texture Import File=Textures\SiteLite.pcx Name=S_Alarm Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Note.uc:10: ORIGINAL: #exec Texture Import File=Textures\Notes.bmp  Name=S_Note Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/PathNode.uc:8: ORIGINAL: #exec Texture Import File=Textures\pathnode.bmp  Name=S_PathNode Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Pawn.uc:17: ORIGINAL: #exec Texture Import File=Textures\Pawn.pcx Name=S_Pawn Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Pickup.uc:27: ORIGINAL: #exec Texture Import File=Textures\S_Inventory.pcx Name=S_Inventory Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/PlayerStart.uc:8: ORIGINAL: #exec Texture Import File=Textures\playerstart.bmp Name=S_Player Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/PolyMarker.uc:14: ORIGINAL: #exec Texture Import File=Textures\S_PolyMarker.pcx Name=S_PolyMarker Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Projector.uc:7: ORIGINAL: #exec Texture Import File=Textures\projector.bmp Name=Proj_Icon Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Projector.uc:8: ORIGINAL: #exec Texture Import file=Textures\GRADIENT_Fade.tga Name=GRADIENT_Fade Mips=Off UCLAMPMODE=CLAMP VCLAMPMODE=CLAMP
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Projector.uc:9: ORIGINAL: #exec Texture Import file=Textures\GRADIENT_Clip.tga Name=GRADIENT_Clip Mips=Off UCLAMPMODE=CLAMP VCLAMPMODE=CLAMP
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/SceneManager.uc:11: ORIGINAL: #exec Texture Import File=Textures\scenemanager.bmp  Name=S_SceneManager Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/SceneManager.uc:14: ORIGINAL: #exec Texture Import File=Textures\S_MatineeIP.pcx Name=S_MatineeIP Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/SceneManager.uc:15: ORIGINAL: #exec Texture Import File=Textures\S_MatineeIPSel.pcx Name=S_MatineeIPSel Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/SceneManager.uc:16: ORIGINAL: #exec Texture Import File=Textures\S_MatineeTimeMarker.pcx Name=S_MatineeTimeMarker Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/SceneManager.uc:17: ORIGINAL: #exec Texture Import File=Textures\ActionCamMove.pcx  Name=S_ActionCamMove Mips=Off
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/SceneManager.uc:18: ORIGINAL: #exec Texture Import File=Textures\ActionCamPause.pcx  Name=S_ActionCamPause Mips=Off
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/SceneManager.uc:19: ORIGINAL: #exec texture Import File=Textures\PathLinear.pcx  Name=S_PathLinear Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/SceneManager.uc:20: ORIGINAL: #exec Texture Import File=Textures\PathBezier.pcx  Name=S_PathBezier Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/SceneManager.uc:21: ORIGINAL: #exec Texture Import File=Textures\S_BezierHandle.pcx  Name=S_BezierHandle Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/SceneManager.uc:22: ORIGINAL: #exec Texture Import File=Textures\SubActionIndicator.pcx  Name=SubActionIndicator Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/ShadowBitmapMaterial.uc:4: ORIGINAL: #exec Texture Import file=Textures\blobshadow.tga Name=BlobTexture Mips=On UCLAMPMODE=CLAMP VCLAMPMODE=CLAMP DXT=3
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Teleporter.uc:9: ORIGINAL: #exec Texture Import File=Textures\teleporter.bmp Name=S_Teleport Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/TerrainInfo.uc:7: ORIGINAL: #exec Texture Import File=Textures\terrainzone.bmp Name=S_TerrainInfo Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/TerrainInfo.uc:8: ORIGINAL: #exec Texture Import File=Textures\S_WhiteCircle.pcx Name=S_WhiteCircle Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/TerrainInfo.uc:9: ORIGINAL: #exec Texture Import File=Textures\Bad.pcx Name=TerrainBad Mips=Off
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/TerrainInfo.uc:10: ORIGINAL: #exec Texture Import File=Textures\DecoPaint.pcx Name=DecoPaint Mips=Off
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Trigger.uc:9: ORIGINAL: #exec Texture Import File=Textures\trigger.bmp Name=S_Trigger Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/UseTrigger.uc:8: ORIGINAL: #exec Texture Import File=Textures\usetrigger.bmp  Name=S_UseTrigger Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/UseTrigger.uc:9: ORIGINAL: #exec Texture Import File=Textures\UseTrigger_64.tga Name=UseTrigger_64 Mips=Off Alpha=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/WarpZoneInfo.uc:8: ORIGINAL: #exec Texture Import File=Textures\WarpZonePortal.bmp Name=S_WarpZoneInfo Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/Weapon.uc:10: ORIGINAL: #exec Texture Import File=Textures\Weapon.pcx Name=S_Weapon Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/WeaponPickup.uc:5: ORIGINAL: #exec Texture Import File=Textures\S_Weapon.pcx Name=S_Weapon Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/ZoneInfo.uc:12: ORIGINAL: #exec Texture Import File=Textures\zoneinfo.bmp Name=S_ZoneInfo Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Engine/Classes/ZoneTrigger.uc:6: ORIGINAL: #exec Texture Import File=Textures\zonetrigger.bmp  Name=S_ZoneTrigger Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowClientWindow.uc:6: ORIGINAL: #exec TEXTURE IMPORT NAME=Background FILE=Textures\Background.pcx GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowPulldownMenu.uc:8: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuTick FILE=Textures\MenuTick.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowPulldownMenu.uc:9: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuDivider FILE=Textures\MenuDivider.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowPulldownMenu.uc:10: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuSubArrow FILE=Textures\MenuSubArrow.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowRootWindow.uc:10: ORIGINAL: #exec TEXTURE IMPORT NAME=MouseCursor FILE=Textures\MouseCursor.dds GROUP="Icons" MIPS=OFF ALPHA=1 MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowRootWindow.uc:11: ORIGINAL: #exec TEXTURE IMPORT NAME=MouseMove FILE=Textures\MouseMove.bmp GROUP="Icons" ALPHA=1 MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowRootWindow.uc:12: ORIGINAL: #exec TEXTURE IMPORT NAME=MouseDiag1 FILE=Textures\MouseDiag1.dds GROUP="Icons" ALPHA=1 MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowRootWindow.uc:13: ORIGINAL: #exec TEXTURE IMPORT NAME=MouseDiag2 FILE=Textures\MouseDiag2.dds GROUP="Icons" ALPHA=1 MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowRootWindow.uc:14: ORIGINAL: #exec TEXTURE IMPORT NAME=MouseNS FILE=Textures\MouseNS.dds GROUP="Icons" ALPHA=1 MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowRootWindow.uc:15: ORIGINAL: #exec TEXTURE IMPORT NAME=MouseWE FILE=Textures\MouseWE.dds GROUP="Icons" ALPHA=1 MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowRootWindow.uc:16: ORIGINAL: #exec TEXTURE IMPORT NAME=MouseHand FILE=Textures\MouseHand.dds GROUP="Icons" ALPHA=1 MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowRootWindow.uc:17: ORIGINAL: #exec TEXTURE IMPORT NAME=MouseHSplit FILE=Textures\MouseHSplit.dds GROUP="Icons" ALPHA=1 MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowRootWindow.uc:18: ORIGINAL: #exec TEXTURE IMPORT NAME=MouseVSplit FILE=Textures\MouseVSplit.dds GROUP="Icons" ALPHA=1 MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowRootWindow.uc:19: ORIGINAL: #exec TEXTURE IMPORT NAME=MouseWait FILE=Textures\MouseWait.dds GROUP="Icons" ALPHA=1 MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:3: ORIGINAL: #exec TEXTURE IMPORT NAME=ActiveFrame FILE=Textures\ActiveFrame.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:4: ORIGINAL: #exec TEXTURE IMPORT NAME=InactiveFrame FILE=Textures\InactiveFrame.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:5: ORIGINAL: #exec TEXTURE IMPORT NAME=ActiveFrameS FILE=Textures\ActiveFrameS.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:6: ORIGINAL: #exec TEXTURE IMPORT NAME=InactiveFrameS FILE=Textures\InactiveFrameS.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:8: ORIGINAL: #exec TEXTURE IMPORT NAME=Misc FILE=Textures\Misc.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:10: ORIGINAL: #exec TEXTURE IMPORT NAME=ChkChecked FILE=Textures\ChkChecked.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:11: ORIGINAL: #exec TEXTURE IMPORT NAME=ChkUnchecked FILE=Textures\ChkUnchecked.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:12: ORIGINAL: #exec TEXTURE IMPORT NAME=ChkCheckedDisabled FILE=Textures\ChkCheckedDisabled.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:13: ORIGINAL: #exec TEXTURE IMPORT NAME=ChkUncheckedDisabled FILE=Textures\ChkUncheckedDisabled.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:15: ORIGINAL: #exec TEXTURE IMPORT NAME=RadioSel FILE=Textures\RadioSel.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:16: ORIGINAL: #exec TEXTURE IMPORT NAME=RadioUnSel FILE=Textures\RadioUnSel.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:17: ORIGINAL: #exec TEXTURE IMPORT NAME=RadioSelDisabled FILE=Textures\RadioSelDisabled.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:18: ORIGINAL: #exec TEXTURE IMPORT NAME=RadioUnSelDisabled FILE=Textures\RadioUnSelDisabled.bmp GROUP="Icons" MASKED=1 MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:20: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuBar FILE=Textures\MenuBar.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:21: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuHighlightL FILE=Textures\MenuHighlightL.bmp MASKED=1 GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:22: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuHighlightM FILE=Textures\MenuHighlightM.bmp MASKED=1 GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:23: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuHighlightR FILE=Textures\MenuHighlightR.bmp MASKED=1 GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:25: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuArea FILE=Textures\MenuArea.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:26: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuTL FILE=Textures\MenuTL.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:27: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuT FILE=Textures\MenuT.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:28: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuTR FILE=Textures\MenuTR.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:29: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuL FILE=Textures\MenuL.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:30: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuR FILE=Textures\MenuR.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:31: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuBL FILE=Textures\MenuBL.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:32: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuB FILE=Textures\MenuB.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:33: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuBR FILE=Textures\MenuBR.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+UWindow/Classes/UWindowWin95LookAndFeel.uc:34: ORIGINAL: #exec TEXTURE IMPORT NAME=MenuHighlight FILE=Textures\MenuHighlight.bmp GROUP="Icons" MIPS=OFF
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+FPSGame/Classes/SongThing.uc:28: ORIGINAL: #exec Texture Import File=Textures\SoundThing.pcx Name=SoundThingIcon Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+FPSGame/Classes/SoundRepeater.uc:31: ORIGINAL: #exec Texture Import File=Textures\SoundRepeater.pcx Name=SoundRepeaterIcon Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+FPSGame/Classes/SoundThing.uc:34: ORIGINAL: #exec Texture Import File=Textures\SoundThing.pcx Name=SoundThingIcon Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+BaseFX/Classes/CigaretteSmoke.uc:6: ORIGINAL: #exec TEXTURE IMPORT File=Textures\CigGlow.dds
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+BaseFX/Classes/CigaretteSmoke.uc:7: ORIGINAL: #exec TEXTURE IMPORT File=Textures\CigSmoke3.dds
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+Postal2Game/Classes/MapPoint.uc:18: ORIGINAL: #exec Texture Import File=Textures\MapPoint.pcx Name=S_MapPoint Mips=Off MASKED=1
+  CHANGE: prefix with "// " (comment out; resource not in isolated tree)
+
+TOTAL: 136 #exec lines commented across 60 files
+Core/Classes/Object.uc:234: ORIGINAL: native      static final function     float Atan2 ( float A, float B );
+  CHANGE: comment out (native export intUObjectexecAtan2 absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:229: ORIGINAL: native      static final function	  float Asin  ( float A );
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:231: ORIGINAL: native      static final function     float Acos  ( float A );
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:245: ORIGINAL: native      static final function     float Floor(float N);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:246: ORIGINAL: native      static final function     float Ceil(float N);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:247: ORIGINAL: native      static final function     float Log10(float N);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:260: ORIGINAL: native static final function float FloatSpringInterp(float Dest, float Current, float Delta, optional float SpringConst);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:288: ORIGINAL: native      static final function vector VLerp(vector A, vector B, float Alpha);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:292: ORIGINAL: native static final function vector VectorSpringInterp(vector Dest, vector Current, float Delta, optional float SpringConst);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:309: ORIGINAL: native      static final function rotator OrthoRotation( vector X, vector Y, vector Z );
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:310: ORIGINAL: native      static final function rotator Normalize( rotator Rot );
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:311: ORIGINAL: native		static final operator(24) bool ClockwiseFrom( int A, int B );
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:312: ORIGINAL: native      static final function rotator RLerp(rotator A, rotator B, float Alpha);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:365: ORIGINAL: native static final function int SplitString(string InVal, string Delim, out array<string> TmpList);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:377: ORIGINAL: native static final function bool SplitStringSingle(out string S, string Delim, out string Res);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:388: ORIGINAL: native		static final function float InterpCurveEval( InterpCurve curve, float input );
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:396: ORIGINAL: native static function string Localize( string SectionName, string KeyName, string PackageName );
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:422: ORIGINAL: native static final function name GetEnum( object E, int i );
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:423: ORIGINAL: native static final function object DynamicLoadObject( string ObjectName, class ObjectClass, optional bool MayFail );
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:424: ORIGINAL: native static final function object FindObject( string ObjectName, class ObjectClass );
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:428: ORIGINAL: native static final function StaticSaveConfig();
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:429: ORIGINAL: native static final function ResetConfig();
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:448: ORIGINAL: native static final function array<string>	FindFiles(string FileName, bool bFiles, bool bDirs);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:454: ORIGINAL: native static final function int		FileSize(string FileName);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:464: ORIGINAL: native static final function bool		SaveStringToFile(out string Res, string Path);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:474: ORIGINAL: native static final function bool		LoadFileToString(out string Res, string Path);
+  CHANGE: comment out (no native index; export absent from UT2004 Core.so; class ① mismatch)
+Core/Classes/Object.uc:435: ORIGINAL: native final function bool PlatformIsSteamDeck();	// Linux Steam Deck
+  CHANGE: comment out (native export intUObjectexecPlatformIsSteamDeck absent from UT2004 Core.dll; class ① mismatch)
+Core/Classes/Object.uc:436: ORIGINAL: native final function String GetBuildDate();		// Returns a string containing the build date.
+  CHANGE: comment out (native export intUObjectexecGetBuildDate absent from UT2004 Core.dll; class ① mismatch)
+Core/Classes/Object.uc:437: ORIGINAL: native final function string GetCountryCode();		// Returns a string containing the country code identifier from Default.ini
+  CHANGE: comment out (native export intUObjectexecGetCountryCode absent from UT2004 Core.dll; class ① mismatch)
