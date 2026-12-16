@@ -188,7 +188,7 @@ function SetupClothes()
 		class'Inventory.DudeClothesInv'.default.BodyMesh = MyBodyMesh;
 		class'Inventory.DudeClothesInv'.default.BodySkin = MyBodySkin;
 		class'Inventory.DudeClothesInv'.default.HeadMesh = MyHeadMesh;
-		class'Inventory.DudeClothesInv'.default.HeadSkin = MyHeadSkin;
+		class'Inventory.DudeClothesInv'.default.HeadSkin = MyHeadSkins[1];
 	}
 	
 	// Modify Gimp Clothes
@@ -216,7 +216,7 @@ function SetupClothes()
 	{
 		DynamicLoadObject("Inventory.CopClothesInv", class'Class');
 		class'Inventory.CopClothesInv'.default.HeadMesh = MyHeadMesh;	// Same as default, add new variable if needed
-		class'Inventory.CopClothesInv'.default.HeadSkin = MyHeadSkin;	// Same as default, add new variable if needed
+		class'Inventory.CopClothesInv'.default.HeadSkin = MyHeadSkins[1];	// Same as default, add new variable if needed
 		class'Inventory.CopClothesInv'.default.HandsTexture = MyCopHandsTexture;
 		class'Inventory.CopClothesInv'.default.FootTexture = MyCopFootTexture;
 		class'Inventory.CopClothesInv'.default.BodyMesh = MyCopBodyMesh;

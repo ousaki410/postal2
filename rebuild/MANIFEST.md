@@ -1,4 +1,4 @@
-# POSTAL 2 完整编译树 MANIFEST
+# POSTAL 2 完整编译树 MANIFEST（43 包，含 IpDrv）
 
 **日期：** 2026-12-16  
 **底座：** `ref/v1407-kizoky/`（只读，未修改）  
@@ -10,8 +10,8 @@
 
 | 指标 | 实测值 | 对账 |
 |---|---:|---|
-| 包目录数（含 `Classes/`） | 42 | 与第 4 步普查一致 |
-| `.uc` 总数 | 2324 | 与第 4 步普查一致 |
+| 包目录数（含 `Classes/`） | **43** | 第 6 步 42 包 + 本步新增 `IpDrv` |
+| `.uc` 总数 | **2331** | 2324 + `IpDrv` 7 个 `.uc` |
 | 原样拷贝包数 | 35（1685 个 `.uc`） | 本步新增，`diff -rq` 逐包验证 `.uc` 逐字节一致 |
 | 已修副本包数 | 7（639 个 `.uc`） | 第 3/5 步产出，本步未改 |
 | 单包 lint error 合计 | 0 | 35 原样包在第 4 步普查中 error=0；7 已修包在第 3/5 步 after lint 中 error=0 |
@@ -70,8 +70,9 @@
 | 39 | UWeb | 7 | 原样 | 0 | `lint_all/UWeb.txt` |
 | 40 | UWindow | 81 | 已修（第 5 步） | 0 | `lint_fix_all/UWindow_after.txt` |
 | 41 | UnrealEd | 7 | 原样 | 0 | `lint_all/UnrealEd.txt` |
-| 42 | WorkshopSample | 16 | 原样 | 0 | `lint_all/WorkshopSample.txt` |
-| | **合计** | **2324** | **35 原样 + 7 已修** | **0** | |
+| 42 | WorkshopSample | 16 | 已修（第 7 步） | 0 | `lint_tree.txt`（全树） |
+| 43 | IpDrv | 7 | 原样（STP 1407，第 7 步新增） | 0 | `lint_tree.txt`（全树） |
+| | **合计** | **2331** | **35 原样 + 8 已修** | **0** | |
 
 逐包 `.uc` 数与第 4 步 `LINT_ALL_REPORT.md` §2.2 汇总表完全一致（42 包，2324 个 `.uc`）。
 
@@ -89,12 +90,9 @@
 
 结果（从 `rebuild/lint_tree.txt` 实测）：
 
-- error 总数：**20**（全部为联合跑新增；C025×18、C022×2），逐条定性与路径见 `TREE_LINT_FINDINGS.md`
-- warning 总数：**7526**（= 单包跑合计 7253 + 修复副本新增 273，勾稽一致）
-- project classes：**2324**（期望值达成）
-- 继承项目外类的类数：**5**（`TcpLink`×3、`UdpLink`×2，均为 `IpDrv` 缺源码所致；相比单包跑合计大幅下降）
-
-全树 error 尚未归零；按任务书要求只报告、不改代码。
+- 第 6 步首次联合跑（42 包、无 IpDrv）：error **20**（C025×18、C022×2），warning 7526，project classes 2324，外部继承 5；详见 `TREE_LINT_FINDINGS.md`。
+- 第 7 步补 IpDrv 且修复 3 条后最终联合跑（43 包）：**error 0**、warning **7551**、project classes **2331**、继承项目外类的类数 **0**。前后原始输出：`lint_tree_before.txt`（20→3 阶段的 3 error 态）、`lint_tree.txt`（最终 0 error）。
+- 43 包逐包 error 均为 0；warning 勾稽：7526 + IpDrv 25 = 7551（修复未引入任何新 warning，逐 code diff 全部为 0）。
 
 ---
 

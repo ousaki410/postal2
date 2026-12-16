@@ -25252,13 +25252,6 @@ warning[N006]: "Dir" is declared as "dir" [identifier-case-mismatch]
     |
     = help: Replace with `dir` (fixable with --fix)
 
-error[C025]: argument `LevelName` of `Goto` is a `string`, not a `name` [type-mismatch]
-   --> rebuild/GameTypes/Classes/GameSinglePlayerDemo.uc:153:7
-    |
-153 |     Goto('Begin');
-    |          ^^^^^^^
-    |
-
 warning[S021]: this loop never goes round again: every path through its body leaves it [loop-runs-once]
   --> rebuild/GameTypes/Classes/P2AchievementManager.uc:21:2
    |
@@ -29870,6 +29863,194 @@ warning[R018]: ProcessTouch has an empty body, which is the same as no body [emp
 41 | | }
    | |_-
    |
+
+warning[R002]: Redundant parenthetical expression [redundant-parentheses]
+  --> rebuild/IpDrv/Classes/ClientBeaconReceiver.uc:18:13
+   |
+18 |     return (ArrayCount (Beacons));
+   |             --------------------
+   |
+   = help: Remove the parentheses (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/IpDrv/Classes/ClientBeaconReceiver.uc:114:1
+    |
+114 | / defaultproperties
+115 | | {
+116 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[R005]: DefaultProperties block should not be empty. [empty-defaultproperties]
+   --> rebuild/IpDrv/Classes/InternetLink.uc:109:1
+    |
+109 | / defaultproperties
+110 | | {
+111 | | }
+    | |_-
+    |
+    = help: Remove the empty `defaultproperties` block (fixable with --fix)
+
+warning[N004]: Boolean variable name "DoBeacon" should begin with a "b" [bool-name-prefix]
+ --> rebuild/IpDrv/Classes/UdpBeacon.uc:8:31
+  |
+8 | var() globalconfig bool       DoBeacon;
+  |                               --------
+  |
+
+warning[N004]: Boolean variable name "QueryRemaining" should begin with a "b" [bool-name-prefix]
+  --> rebuild/IpDrv/Classes/UdpServerQuery.uc:79:13
+   |
+79 |     local bool QueryRemaining;
+   |                --------------
+   |
+
+warning[R010]: Local variable "TempQuery" is assigned to, but its value is never used [local-set-but-never-used]
+   --> rebuild/IpDrv/Classes/UdpServerQuery.uc:107:15
+    |
+107 |     local string TempQuery;
+    |                  ---------
+    |
+
+warning[N004]: Boolean variable name "Result" should begin with a "b" [bool-name-prefix]
+   --> rebuild/IpDrv/Classes/UdpServerQuery.uc:161:13
+    |
+161 |     local bool Result;
+    |                ------
+    |
+
+warning[N004]: Boolean variable name "Result" should begin with a "b" [bool-name-prefix]
+   --> rebuild/IpDrv/Classes/UdpServerQuery.uc:232:13
+    |
+232 |     local bool Result;
+    |                ------
+    |
+
+warning[N004]: Boolean variable name "Result" should begin with a "b" [bool-name-prefix]
+   --> rebuild/IpDrv/Classes/UdpServerQuery.uc:248:13
+    |
+248 |     local bool Result;
+    |                ------
+    |
+
+warning[N006]: "result" is declared as "Result" [identifier-case-mismatch]
+   --> rebuild/IpDrv/Classes/UdpServerQuery.uc:251:2
+    |
+251 |     result = true;
+    |     ------
+    |
+    = help: Replace with `Result` (fixable with --fix)
+
+warning[N006]: "result" is declared as "Result" [identifier-case-mismatch]
+   --> rebuild/IpDrv/Classes/UdpServerQuery.uc:253:3
+    |
+253 |         result = SendAPacket(Addr, QueryNum, PacketNum, 0);
+    |         ------
+    |
+    = help: Replace with `Result` (fixable with --fix)
+
+warning[N006]: "result" is declared as "Result" [identifier-case-mismatch]
+   --> rebuild/IpDrv/Classes/UdpServerQuery.uc:258:3
+    |
+258 |         result = SendAPacket(Addr, QueryNum, PacketNum, bFinalPacket);
+    |         ------
+    |
+    = help: Replace with `Result` (fixable with --fix)
+
+warning[N004]: Boolean variable name "Result" should begin with a "b" [bool-name-prefix]
+   --> rebuild/IpDrv/Classes/UdpServerQuery.uc:412:13
+    |
+412 |     local bool Result, SendResult;
+    |                ------
+    |
+
+warning[N004]: Boolean variable name "SendResult" should begin with a "b" [bool-name-prefix]
+   --> rebuild/IpDrv/Classes/UdpServerQuery.uc:412:21
+    |
+412 |     local bool Result, SendResult;
+    |                        ----------
+    |
+
+warning[R004]: Redundant specification of default value (0) of variable (OldQueryPortNumber) declared in this class [redundant-default-value]
+   --> rebuild/IpDrv/Classes/UdpServerQuery.uc:491:6
+    |
+491 |      OldQueryPortNumber=0
+    |      --------------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[N004]: Boolean variable name "DoUplink" should begin with a "b" [bool-name-prefix]
+  --> rebuild/IpDrv/Classes/UdpServerUplink.uc:21:20
+   |
+21 | var() config bool       DoUplink;               // If true, do the uplink
+   |                         --------
+   |
+
+warning[N004]: Boolean variable name "Result" should begin with a "b" [bool-name-prefix]
+   --> rebuild/IpDrv/Classes/UdpServerUplink.uc:103:13
+    |
+103 |     local bool Result;
+    |                ------
+    |
+
+warning[S015]: Local variable "Query" hides the variable declared on line 29 [shadowed-variable]
+   --> rebuild/IpDrv/Classes/UdpServerUplink.uc:126:15
+    |
+126 |     local string Query;
+    |                  -----
+    |
+
+warning[N004]: Boolean variable name "QueryRemaining" should begin with a "b" [bool-name-prefix]
+   --> rebuild/IpDrv/Classes/UdpServerUplink.uc:127:13
+    |
+127 |     local bool QueryRemaining;
+    |                --------------
+    |
+
+warning[S015]: Argument "Query" hides the variable declared on line 29 [shadowed-variable]
+   --> rebuild/IpDrv/Classes/UdpServerUplink.uc:151:38
+    |
+151 | function bool ParseNextQuery( string Query, out string QueryType, out string QueryValue, out string QueryRest, out string FinalPack...
+    |                                      -----
+    |
+
+warning[R010]: Local variable "TempQuery" is assigned to, but its value is never used [local-set-but-never-used]
+   --> rebuild/IpDrv/Classes/UdpServerUplink.uc:153:15
+    |
+153 |     local string TempQuery;
+    |                  ---------
+    |
+
+warning[N004]: Boolean variable name "Result" should begin with a "b" [bool-name-prefix]
+   --> rebuild/IpDrv/Classes/UdpServerUplink.uc:207:13
+    |
+207 |     local bool Result;
+    |                ------
+    |
+
+warning[N004]: Boolean variable name "Result" should begin with a "b" [bool-name-prefix]
+   --> rebuild/IpDrv/Classes/UdpServerUplink.uc:230:13
+    |
+230 |     local bool Result;
+    |                ------
+    |
+
+warning[R004]: Redundant specification of default value (false) of variable (DoUplink) declared in this class [redundant-default-value]
+   --> rebuild/IpDrv/Classes/UdpServerUplink.uc:243:6
+    |
+243 |      DoUplink=False
+    |      --------------
+    |
+    = help: Remove the assignment (fixable with --fix)
+
+warning[R004]: Redundant specification of default value (0) of variable (ServerRegion) declared in this class [redundant-default-value]
+   --> rebuild/IpDrv/Classes/UdpServerUplink.uc:247:3
+    |
+247 |      ServerRegion=0
+    |      --------------
+    |
+    = help: Remove the assignment (fixable with --fix)
 
 warning[N004]: Boolean variable name "ChangeBoolean" should begin with a "b" [bool-name-prefix]
   --> rebuild/MoreGame/Classes/ACTION_ChangeNPCValue.uc:21:18
@@ -56310,20 +56491,6 @@ warning[N006]: "i" is declared as "I" [identifier-case-mismatch]
    |
    = help: Replace with `I` (fixable with --fix)
 
-error[C025]: argument `SpawnClass` of `Spawn` is a `class<Actor>`, not a `class<UBrowserGSpyLink>` [type-mismatch]
-  --> rebuild/UBrowser/Classes/UBrowserGSpyFact.uc:14:48
-   |
-14 |     Link = GetPlayerOwner().GetEntryLevel().Spawn(class'UBrowserGSpyLink');
-   |                                                   ^^^^^^^^^^^^^^^^^^^^^^^
-   |
-
-error[C025]: no `!=` takes a `UBrowserGSpyLink` and a `None` [type-mismatch]
-  --> rebuild/UBrowser/Classes/UBrowserGSpyFact.uc:34:5
-   |
-34 |     if(Link != None)
-   |        ^^^^^^^^^^^^
-   |
-
 warning[R004]: Redundant specification of default value () of variable (MasterServerAddress) declared in this class [redundant-default-value]
   --> rebuild/UBrowser/Classes/UBrowserGSpyFact.uc:42:2
    |
@@ -56430,20 +56597,6 @@ warning[R018]: HTTPError has an empty body, which is the same as no body [empty-
     |
     = help: Remove the function's body (fixable with --fix)
 
-error[C025]: argument `SpawnClass` of `Spawn` is a `class<Actor>`, not a `class<UBrowserHTTPLink>` [type-mismatch]
-  --> rebuild/UBrowser/Classes/UBrowserHTTPFact.uc:14:48
-   |
-14 |     Link = GetPlayerOwner().GetEntryLevel().Spawn(class'UBrowserHTTPLink');
-   |                                                   ^^^^^^^^^^^^^^^^^^^^^^^
-   |
-
-error[C025]: no `!=` takes a `UBrowserHTTPLink` and a `None` [type-mismatch]
-  --> rebuild/UBrowser/Classes/UBrowserHTTPFact.uc:35:5
-   |
-35 |     if(Link != None)
-   |        ^^^^^^^^^^^^
-   |
-
 warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "FOUND_HEADER"). [const-name-case]
   --> rebuild/UBrowser/Classes/UBrowserHTTPLink.uc:20:1
    |
@@ -56484,34 +56637,6 @@ warning[R018]: ClosePage has an empty body, which is the same as no body [empty-
    |
    = help: Remove the function's body (fixable with --fix)
 
-error[C025]: no `!=` takes a `UBrowserIRCLink` and a `None` [type-mismatch]
-  --> rebuild/UBrowser/Classes/UBrowserIRCSystemPage.uc:92:5
-   |
-92 |     if(Link != None)
-   |        ^^^^^^^^^^^^
-   |
-
-error[C025]: argument `SpawnClass` of `Spawn` is a `class<Actor>`, not a `class<UBrowserIRCLink>` [type-mismatch]
-   --> rebuild/UBrowser/Classes/UBrowserIRCSystemPage.uc:114:48
-    |
-114 |     Link = GetPlayerOwner().GetEntryLevel().Spawn(class'UBrowserIRCLink');
-    |                                                   ^^^^^^^^^^^^^^^^^^^^^^
-    |
-
-error[C025]: no `!=` takes a `UBrowserIRCLink` and a `None` [type-mismatch]
-   --> rebuild/UBrowser/Classes/UBrowserIRCSystemPage.uc:147:5
-    |
-147 |     if(Link != None)
-    |        ^^^^^^^^^^^^
-    |
-
-error[C025]: no `!=` takes a `UBrowserIRCLink` and a `None` [type-mismatch]
-   --> rebuild/UBrowser/Classes/UBrowserIRCSystemPage.uc:174:5
-    |
-174 |     if(Link != None)
-    |        ^^^^^^^^^^^^
-    |
-
 warning[N004]: Boolean variable name "Initialized" should begin with a "b" [bool-name-prefix]
   --> rebuild/UBrowser/Classes/UBrowserInfoClientWindow.uc:10:10
    |
@@ -56542,20 +56667,6 @@ warning[R002]: Redundant parenthetical expression [redundant-parentheses]
    |                           ---------
    |
    = help: Remove the parentheses (fixable with --fix)
-
-error[C025]: argument `SpawnClass` of `Spawn` is a `class<Actor>`, not a `class<UBrowserLocalLink>` [type-mismatch]
-  --> rebuild/UBrowser/Classes/UBrowserLocalFact.uc:18:48
-   |
-18 |     Link = GetPlayerOwner().GetEntryLevel().Spawn(class'UBrowserLocalLink');
-   |                                                   ^^^^^^^^^^^^^^^^^^^^^^^^
-   |
-
-error[C025]: no `!=` takes a `UBrowserLocalLink` and a `None` [type-mismatch]
-  --> rebuild/UBrowser/Classes/UBrowserLocalFact.uc:53:5
-   |
-53 |     if(Link != None)
-   |        ^^^^^^^^^^^^
-   |
 
 warning[R009]: Local variable "p" is never used [unused-local]
   --> rebuild/UBrowser/Classes/UBrowserLocalLink.uc:16:12
@@ -56708,41 +56819,6 @@ warning[S015]: Local variable "Server" hides the variable declared on line 12 [s
     |
 308 |     local UBrowserServerList Server;
     |                              ------
-    |
-
-error[C025]: no `!=` takes a `UBrowserServerPing` and a `None` [type-mismatch]
-  --> rebuild/UBrowser/Classes/UBrowserServerList.uc:57:5
-   |
-57 |     if(ServerPing != None)
-   |        ^^^^^^^^^^^^^^^^^^
-   |
-
-error[C025]: argument `SpawnClass` of `Spawn` is a `class<Actor>`, not a `class<UBrowserServerPing>` [type-mismatch]
-  --> rebuild/UBrowser/Classes/UBrowserServerList.uc:74:54
-   |
-74 |     ServerPing = GetPlayerOwner().GetEntryLevel().Spawn(class'UBrowserServerPing');
-   |                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^
-   |
-
-error[C025]: argument `SpawnClass` of `Spawn` is a `class<Actor>`, not a `class<UBrowserServerPing>` [type-mismatch]
-  --> rebuild/UBrowser/Classes/UBrowserServerList.uc:86:54
-   |
-86 |     ServerPing = GetPlayerOwner().GetEntryLevel().Spawn(class'UBrowserServerPing');
-   |                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^
-   |
-
-error[C025]: no `!=` takes a `UBrowserServerPing` and a `None` [type-mismatch]
-   --> rebuild/UBrowser/Classes/UBrowserServerList.uc:106:17
-    |
-106 |     if(bPinging && ServerPing != None && ServerPing.bJustThisServer)
-    |                    ^^^^^^^^^^^^^^^^^^
-    |
-
-error[C025]: no `!=` takes a `UBrowserServerPing` and a `None` [type-mismatch]
-   --> rebuild/UBrowser/Classes/UBrowserServerList.uc:116:5
-    |
-116 |     if(ServerPing != None)
-    |        ^^^^^^^^^^^^^^^^^^
     |
 
 warning[R004]: Redundant specification of default value (0) of variable (MaxSimultaneousPings) declared in this class [redundant-default-value]
@@ -56903,20 +56979,6 @@ warning[N001]: Const variable names should be in SCREAMING_SNAKE_CASE (e.g., "GE
    |
 14 | const GetIRC = 0;
    | -----------------
-   |
-
-error[C025]: no `!=` takes a `UBrowserUpdateServerLink` and a `None` [type-mismatch]
-  --> rebuild/UBrowser/Classes/UBrowserUpdateServerWindow.uc:34:5
-   |
-34 |     if(Link != None)
-   |        ^^^^^^^^^^^^
-   |
-
-error[C025]: argument `SpawnClass` of `Spawn` is a `class<Actor>`, not a `class<UBrowserUpdateServerLink>` [type-mismatch]
-  --> rebuild/UBrowser/Classes/UBrowserUpdateServerWindow.uc:39:31
-   |
-39 |     Link = GetEntryLevel().Spawn(LinkClass);
-   |                                  ^^^^^^^^^
    |
 
 warning[R009]: Local variable "index" is never used [unused-local]
@@ -60043,20 +60105,6 @@ warning[N004]: Boolean variable name "CustomHUD" should begin with a "b" [bool-n
    |          ---------
    |
 
-error[C022]: `MyHeadSkin` isn't declared in `SamplePlayerMod` or any class it extends [undeclared-name]
-   --> rebuild/WorkshopSample/Classes/SamplePlayerMod.uc:191:54
-    |
-191 |         class'Inventory.DudeClothesInv'.default.HeadSkin = MyHeadSkin;
-    |                                                            ^^^^^^^^^^
-    |
-
-error[C022]: `MyHeadSkin` isn't declared in `SamplePlayerMod` or any class it extends [undeclared-name]
-   --> rebuild/WorkshopSample/Classes/SamplePlayerMod.uc:219:53
-    |
-219 |         class'Inventory.CopClothesInv'.default.HeadSkin = MyHeadSkin;   // Same as default, add new variable if needed
-    |                                                           ^^^^^^^^^^
-    |
-
 warning[R004]: Redundant specification of default value (false) of variable (CustomHUD) declared in this class [redundant-default-value]
    --> rebuild/WorkshopSample/Classes/SamplePlayerMod.uc:244:3
     |
@@ -60141,28 +60189,26 @@ warning[N006]: "Dir" is declared as "dir" [identifier-case-mismatch]
     |
     = help: Replace with `dir` (fixable with --fix)
 
-3954 problems can be fixed with `usagi lint --fix` (preview with `--diff`)
+3963 problems can be fixed with `usagi lint --fix` (preview with `--diff`)
 C007   array-index-out-of-bounds                       9 problems in      2 files
 C010   byte-value-out-of-range                         1 problems in      1 files
-C022   undeclared-name                                 2 problems in      1 files
-C025   type-mismatch                                  18 problems in      7 files
 D001   continued-trailing-comment                    454 problems in    163 files
 N001   const-name-case                               411 problems in     61 files
 N002   function-name-case                            154 problems in     54 files
 N003   enum-name-prefix                               21 problems in     13 files
-N004   bool-name-prefix                              240 problems in    115 files
+N004   bool-name-prefix                              252 problems in    118 files
 N005   object-literal-type-case                        9 problems in      3 files
-N006   identifier-case-mismatch                     2271 problems in    250 files
+N006   identifier-case-mismatch                     2274 problems in    251 files
 N007   class-name-ends-in-digit                       27 problems in     27 files
 P001   actor-iterator-in-per-frame-function            2 problems in      2 files
 R001   empty-statement                                14 problems in     13 files
-R002   redundant-parentheses                         818 problems in    241 files
-R004   redundant-default-value                       221 problems in    125 files
-R005   empty-defaultproperties                       166 problems in    166 files
+R002   redundant-parentheses                         819 problems in    242 files
+R004   redundant-default-value                       224 problems in    127 files
+R005   empty-defaultproperties                       168 problems in    168 files
 R007   duplicate-replication-condition                10 problems in      8 files
 R008   trailing-empty-arguments                        3 problems in      3 files
 R009   unused-local                                 1335 problems in    334 files
-R010   local-set-but-never-used                      194 problems in    113 files
+R010   local-set-but-never-used                      196 problems in    115 files
 R011   unused-private-member                           1 problems in      1 files
 R012   redundant-self                                 22 problems in     13 files
 R013   redundant-return                               40 problems in     31 files
@@ -60179,14 +60225,12 @@ S006   unreachable-code                                6 problems in      5 file
 S007   duplicate-switch-case                           1 problems in      1 files
 S008   switch-case-fallthrough                        21 problems in     17 files
 S010   duplicate-default-property                     31 problems in     26 files
-S015   shadowed-variable                              48 problems in     22 files
+S015   shadowed-variable                              50 problems in     23 files
 S016   missing-return                                 57 problems in     41 files
 S021   loop-runs-once                                  1 problems in      1 files
 parse  recovered-problem                              14 problems in     13 files
-project: 2324 classes
-  classes that extend a class that isn't in the project: 5
-    TcpLink                                       3
-    UdpLink                                       2
+project: 2331 classes
+  classes that extend a class that isn't in the project: 0
   class DustersDamage is in two packages: a bare name means rebuild/AWPStuff/Classes/DustersDamage.uc, not rebuild/AWPStuffToo/Classes/DustersDamage.uc
   class NukeDamage is in two packages: a bare name means rebuild/AWPStuff/Classes/NukeDamage.uc, not rebuild/AWPStuffToo/Classes/NukeDamage.uc
   class NukeTrail is in two packages: a bare name means rebuild/AWPStuff/Classes/NukeTrail.uc, not rebuild/AWPStuffToo/Classes/NukeTrail.uc

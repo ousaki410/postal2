@@ -150,6 +150,8 @@ Begin:
 	Sleep(REVIVE_CHECK_TIME);
 	CheckToRevivePawns();
 //	CheckDisplayTime();
+	// Built-in state-label jump; upstream exec Goto(String) causes a C025 false positive (see ERROR_FIX_REPORT.md).
+	// usagi: ignore[C025]
 	Goto('Begin');
 }
 

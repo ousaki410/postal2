@@ -20,8 +20,10 @@ rebuild/
 ├── lint_rebuild_after.txt        # 第 3 步：Postal2Game 副本修复后 lint
 ├── lint_all/                     # 第 4 步：42 包逐包 lint 原始输出（每包一份）
 ├── lint_fix_all/                 # 第 5 步：6 包 before/after lint 原始输出（12 份）
-├── lint_tree.txt                 # 第 6 步：全树联合 lint 原始输出
+├── lint_tree_before.txt           # 第 7 步：全树联合 lint（补 IpDrv 后、3 条修复前，3 error）
+├── lint_tree.txt                 # 第 7 步：全树联合 lint 最终输出（0 error）
 ├── TREE_LINT_FINDINGS.md          # 第 6 步：全树联合 lint 新增 20 条 error 的定性与清单
+├── TREE_FIX_REPORT.md             # 第 7 步：全树 error 收口报告（补 IpDrv + 修 3 条）
 ├── System/
 │   └── Postal2.ini               # 编译配置副本，来源见 §4
 ├── <包名>/Classes/*.uc           # 42 个包的源码副本，共 2324 个 .uc
@@ -82,8 +84,9 @@ rebuild/
 | UWeb | 7 | 原样 |
 | UWindow | 81 | 已修（第 5 步） |
 | UnrealEd | 7 | 原样 |
-| WorkshopSample | 16 | 原样 |
-| **合计** | **2324** | **35 原样 + 7 已修** |
+| IpDrv | 7 | 原样（STP 1407，第 7 步） |
+| WorkshopSample | 16 | 已修（第 7 步） |
+| **合计** | **2331** | **36 原样 + 7 已修** |
 
 依赖闭包（第 4 步）：以 Postal2Game 为根 6 包 `Core/Engine/UWindow/FPSGame/BaseFX/Postal2Game`（639 个 `.uc`），均在本树中。
 
@@ -158,9 +161,9 @@ ucc make -ini=Postal2.ini
 
 - 源码目录结构说明：UCC 编译时按 `EditPackages` 在各包 `Classes/` 下寻找 `.uc`，本树结构为 `rebuild/<包名>/Classes/`（与 UE2 常见 `Package/Classes/` 布局一致）；如 UCC 需要 `System/` 与包目录同级（通常已满足：`rebuild/System/` 与 `rebuild/<包名>/` 同级），待实测确认。
 
-### 4.1 `IpDrv` 缺源码的处置（不要擅自删行）
+### 4.1 `IpDrv` 源码已补齐（第 7 步）
 
-第 4 步已查明：`EditPackages=IpDrv` 在 kizoky 的 42 个包目录中**没有对应源码目录**；但 `Postal2Game` 依赖闭包不含 `IpDrv`。`rebuild/System/Postal2.ini` 中该行**原样保留，未删除**。两种候选处置方案都写在这里，待 ucc 实测决定：
+第 4 步曾查明：kizoky 42 包中无 `IpDrv` 目录；第 7 步已从 `ref/v1407-stp/IpDrv/Classes/` 原样补齐 7 个 `.uc` 到 `rebuild/IpDrv/Classes/`（`diff -rq` 验证一致）。现在 40 条 `EditPackages` 全部有对应源码目录。下面保留当时的两种候选方案作为历史记录（均已无需执行）：
 
 1. **方案 A（先试）：** 保留 `EditPackages=IpDrv`，若 ucc 因找不到 `IpDrv` 包而报错，再按错误信息决定是否处理；
 2. **方案 B（备选）：** 若 ucc 明确因缺 `IpDrv` 源码而失败、且确认闭包不依赖它，再考虑注释/移除该行（**本步未执行**；任何改动须另行记录依据）。
@@ -171,7 +174,7 @@ ucc make -ini=Postal2.ini
 
 1. **GameState travel 修饰符改动（第 3 步）：** `rebuild/Postal2Game/Classes/GameState.uc` 的 `struct DynamicGameStateVariable` 四个成员移除了 `travel` 修饰符（usagi 语法解析需要），外层 `var travel array<DynamicGameStateVariable> GameStateVariables;` 保留。潜在运行时/存档行为差异待真实编译与运行验证。
 2. **UWindow 出货行为保留（第 5 步）：** `rebuild/UWindow/Classes/UWindowLayoutControl.uc` 的 `PerformLayout()` 在 `for` 循环后仍访问已为 `None` 的 `R.CalcMinHeight()`（v5100 出货行为），仅用 `// usagi: ignore[C021]` 抑制 lint，未改执行语义。若真实编译通过，运行时仍可能 Accessed None，属原版缺陷。
-3. **IpDrv 缺源码（第 4 步）：** `EditPackages=IpDrv` 无对应 kizoky 源码目录，编译处置待 ucc 实测，见 §4.1。
+3. **IpDrv 源码来自 STP 1407（第 7 步）：** kizoky 无此目录，已从 `ref/v1407-stp/IpDrv/Classes/` 原样补齐 7 个 `.uc` 到 `rebuild/IpDrv/Classes/`；与 v5100 `IpDrv.u` 可能有版本差异，真实编译/运行行为待 ucc 实测，见 §4.1 与 §5.5。
 4. **跨包重名类 6 组（第 4 步）：** ucc 的类解析/优先级可能与 usagi 不同，需编译实测：
 
 | 类名 | 源文件 1 | 源文件 2 |
@@ -183,8 +186,8 @@ ucc make -ini=Postal2.ini
 | `NukeTrail` | `AWPStuff/Classes/NukeTrail.uc` | `AWPStuffToo/Classes/NukeTrail.uc` |
 | `ShotgunMuzzleFlash` | `FX2/Classes/ShotgunMuzzleFlash.uc` | `Inventory/Classes/ShotgunMuzzleFlash.uc` |
 
-5. **全树联合 lint 新增 20 条 error（第 6 步）：** 全树 `usagi lint` 报 error=20、warning=7526、project classes=2324；20 条均为联合跑新增（C025×18、C022×2），未改代码，逐条定性与路径见 `TREE_LINT_FINDINGS.md`。其中 17 条为 `IpDrv` 缺源码连锁、1 条为 state-label `Goto` 误报、2 条为 WorkshopSample `MyHeadSkin` 拼写错误。
-6. **未编译口径：** 全树 lint error=20（尚不为 0），且即使 error=0 也不等于通过真实编译；所有 `usagi ignore` 注释只影响 lint，不影响 UCC。
+5. **IpDrv 版本风险（第 7 步）：** `rebuild/IpDrv/Classes/` 的 7 个 `.uc` 来自 `ref/v1407-stp/IpDrv/Classes/`（STP 1407 版），与 v5100 的 `IpDrv.u` 可能有差异；本步只为补齐类定义链（`TcpLink`/`UdpLink` 等），未据此认定与 v5100 二进制行为一致。真实编译/运行时行为待 ucc 实测。
+6. **未编译口径：** 第 7 步最终全树 lint error=0、warning=7551、project classes=2331、外部继承 0；但 error=0 不等于通过真实编译，未运行 `ucc`/`make`；所有 `usagi ignore` 注释只影响 lint，不影响 UCC。
 
 ---
 
