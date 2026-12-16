@@ -1,0 +1,17 @@
+----------------------------Core - Release----------------------------
+---------------------------Engine - Release---------------------------
+---------------------------IpDrv - Release----------------------------
+--------------------------UWindow - Release---------------------------
+Analyzing...
+Parsing WindowConsole
+../UWindow/Classes/WindowConsole.uc(18) : Warning, 'bTyping' obscures 'bTyping' defined in base class 'Console'.
+Parsing JoyMouseInteraction
+Parsing UWindowBase
+Parsing UWindowWindow
+Can't find file 'TEXTURES\Black.PCX' for import
+../UWindow/Classes/UWindowWindow.uc(6) : Error, Import texture BlackTexture from TEXTURES\Black.PCX failed
+Can't find file 'TEXTURES\White.PCX' for import
+../UWindow/Classes/UWindowWindow.uc(7) : Error, Import texture WhiteTexture from TEXTURES\White.PCX failed
+../UWindow/Classes/UWindowWindow.uc(1933) : Error, Function 'ReplaceText' specifiers differ from original
+Compile aborted due to errors.
+Failure - 3 error(s), 1 warning(s)
