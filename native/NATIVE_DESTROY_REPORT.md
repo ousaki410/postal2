@@ -6,7 +6,7 @@
 **产出：** `native/NATIVE_DESTROY_REPORT.md` + `native/11_NATIVE_DESTROY_CALLSITES.csv`  
 **证据等级约定：** 符号表实锤（nm/objdump 符号与地址）/ 反汇编推断（从 `.text` 指令推导，非符号表地址）/ 未验证（运行时实际行为未观测，不得写成已验证）。  
 **只读声明：** 未改动 `game/`、`ref/`、`rebuild/` 与封存证据；所有新增产出仅位于 `native/`。  
-**CSV 对账：** `native/11_NATIVE_DESTROY_CALLSITES.csv` 表头 1 行 + 数据行 **107 行**（2 行二进制 + 26 行脚本按包分布 + 79 行库存/武器/投射物逐条），全表 9 列，含逗号字段已加引号，无 BOM，地址列仅放无 `0x` 的 8 位十六进制地址，文件路径单列。
+**CSV 对账：** `native/11_NATIVE_DESTROY_CALLSITES.csv` 表头 1 行 + 数据行 **107 行**（2 行二进制 + 30 行脚本按包分布 + 75 行库存/武器/投射物逐条），全表 9 列，含逗号字段已加引号，无 BOM，地址列仅放无 `0x` 的 8 位十六进制地址，文件路径单列。
 
 ---
 
@@ -73,7 +73,7 @@ bool execDestroy(FFrame *Stack, void *Result) {
 1. **无参数拆箱：** `Destroy()` 声明无参数，execDestroy 仅消费 1 字节并检查 `0x42` 结束标记，不拆解实参。 —— 反汇编推断（指令序列；与脚本签名对照）。
 2. **最终原生目标：** `call [edx+0xac]`（对象 vtable+0xac），返回 bool 写回结果指针。vtable+0xac 具体函数（推断为 `AActor::Destroy` 本地实现或 ULevel 链）由符号表不可解，标 反汇编推断/未验证。 —— 符号表实锤（`call` 目标为 vtable 间接调用）+ 反汇编推断。
 3. **返回值写回：** execDestroy 不自己返回 Destroy 结果，而是把 `[edx+0xac]` 调用的返回值（`eax`）写回 `[edx]`（结果指针 `[esp+0x28]`），供 VM 赋值给脚本变量（`Destroy()` 返回 `bool`）。 —— 符号表实锤（返回值在 eax）+ 反汇编推断（写回位置）。
-4. **无直接调用者：** 全 ELF `.text` 无 `call/jmp 0x08281090`；误植，应为 0x0827a0e0。全 ELF 无 `call/jmp 0x0827a0e0`；execDestroy 仅通过 VM 按索引 279 分发。 —— 全文扫描，符号表实锤 + 反汇编推断。
+4. **无直接调用者：** 全 ELF `.text` 无 `call/jmp 0x0827a0e0`；execDestroy 仅通过 VM 按索引 279 分发。 —— 全文扫描，符号表实锤 + 反汇编推断。
 
 ### 2.3 与脚本侧 `Destroy` 声明对照
 
@@ -308,7 +308,7 @@ assert_array:       // array[index] != victim → appFailAssert(0x08480072, 0x1b
 3. **立即释放 vs 延迟回收：** `bDeleted` 置位后**不立即 free 内存**。紧接着调用 `UObject::ConditionalDestroy` (0x08150d40)（0x81f0da5）进行 GC 标记，并把 victim 链入 pending 销毁链表（`[victim+0xc8]=[ebp+0xf8]; [ebp+0xf8]=victim`，0x81f0db7–0x81f0dc3）。实际内存回收由 `UObject::CollectGarbage` (0x08153a00) 标记-清除执行，**DestroyActor 内不直接调用 CollectGarbage**（两者调用关系在本函数中未定位，标 未验证）。 —— 符号表实锤（`ConditionalDestroy` 0x8150d40、`CollectGarbage` 0x8153a00 符号）+ 反汇编推断（延迟链表语义）。
 4. **`RF_PendingKill` 类标志：** `or [victim+0x1a8], 0x80`（0x81f0ade），推断为 PendingKill 类标志，语义未解，标 反汇编推断。
 5. **Owner 清理（对照 T20-09）：** 遍历 Level 数组，对每个 `[actor+0x74] == victim` 的子 Actor 调用 `AActor::SetOwner(actor, None)`（0x81f0ed0–0x81f0ed3，目标 `0x0819ca20`），即销毁 victim 时把拥有 victim 的子 Actor Owner 清空。另外检查 `[actor+0xc0]`（Owner 关联数组）中是否包含 victim，包含则 `EndTouch(victim, actor, 1)`（0x81f0e98）。 victim 自身的 Owner (`[victim+0x74]`) 后收到 Destroyed 通知（0x81f0e55–0x81f0e8e）。 —— 符号表实锤（`call 819ca20` 目标符号）+ 反汇编推断（`[actor+0x74]` Owner 偏移，与 T20-09 一致）。
-6. **Destroyed 等销毁事件派发：** 通过 `FindFunctionChecked`+`vtable+0x14` 共 **2 处**：
+6. **Destroyed 等销毁事件派发：** 通过 `FindFunctionChecked`+`vtable+0x14`，**代码调用点 2 处、对应逻辑事件 2 个**：
    - victim 的 Destroyed 事件（FName 索引 0x13d，@0x81f0b04–0x81f0b2b；FName 具体名称由 T20-16 解，本标 反汇编推断/未验证）；
    - Owner 侧通知（FName@`0x086373d0`，@0x81f0e62–0x81f0e8e；事件名未解，标 反汇编推断/未验证）。
    其余 vtable 调用（+0xb0/@0x81f0b57, +0xc0/@0x81f0bb7/0x81f0c28, +0x98/@0x81f0cfe/0x81f0f77, +0x10/@0x81f0f12, +0x24/@0x81f0d39, +0xb8/@0x81f0d9c, Level +0xb0/@0x81f0f2e）事件名未解，标 反汇编推断/未验证。
@@ -338,7 +338,7 @@ assert_array:       // array[index] != victim → appFailAssert(0x08480072, 0x1b
 
 - 统计口径：`rebuild/` 下 `*.uc`，排除注释行（`// Destroy(`）、`function Destroy/~Destroy` 声明、`Destroyed` 事件定义/调用、`lint_*`/`TREE_LINT`/`lint_fix_all`/`lint_tree*` 工具生成副本。
 - **可执行 `Destroy(` 调用总数：536 处。**
-- 按包分布（26 行，占全部 536 处）：
+- 按包分布（30 行，占全部 536 处）：
 
 | 包 | 数量 |
 |---|---:|
@@ -389,7 +389,7 @@ assert_array:       // array[index] != victim → appFailAssert(0x08480072, 0x1b
 | `rebuild/Inventory/Classes/GrenadeProjectile.uc:369` | `gp.Destroy()` | 投射物生成 |
 | `rebuild/Inventory/Classes/LauncherProjectile.uc:65/467/498` | `FTrail.Destroy()` | 轨迹特效生成 |
 | `rebuild/EDStuff/Classes/GrenadeLauncherWeapon.uc:126/440/501` | `HandGrenade.Destroy()` | 手雷生成 |
-| 其余 63 处 | 见 CSV | 各自生成端 |
+| 其余 64 处 | 见 CSV | 各自生成端 |
 
 > 其余 461 处（536 − 75）按上表包分布，不逐条贴。库存/武器/投射物销毁主要集中在 `Inventory`/`Postal2Game`/`Engine`/`EDStuff`/`BaseFX`/`AWInventory` 等包，与 T20-07 生成端的 28 处 Spawn 调用形成生成→销毁配对关系（静态配对，对象是否被正确 Destroy 仍须运行时）。
 
@@ -451,8 +451,8 @@ assert_array:       // array[index] != victim → appFailAssert(0x08480072, 0x1b
 |---|---:|---|
 | 二进制 `execDestroy` 本体条目 | 1 | 地址 `0827a0e0`，标注无直接调用点（VM 经 GNatives[279]） |
 | 二进制 `DestroyActor` 本体条目 | 1 | 标注无直接调用点（经 vtable/间接调用） |
-| 脚本按包分布 | 26 | 536 处 `Destroy(` 可执行调用的包分布（Postal2Game 91 … IpDrv 1） |
-| 脚本库存/武器/投射物逐条 | 79 | 与 GUR-026/087 关联，文件:line 逐列（对照 T20-07 生成端 28 处） |
+| 脚本按包分布 | 30 | 536 处 `Destroy(` 可执行调用的包分布（Postal2Game 91 … IpDrv 1） |
+| 脚本库存/武器/投射物逐条 | 75 | 与 GUR-026/087 关联，文件:line 逐列（对照 T20-07 生成端 28 处） |
 
 列语义（写死，全表照用）：`scope,target,address,file,line,argument,travel_inventory_relevant,evidence_level,note`。地址列仅放无 `0x` 的 8 位十六进制地址；脚本行地址留空；文件路径单列；含逗号字段已加引号；无 BOM。
 
@@ -467,12 +467,12 @@ assert_array:       // array[index] != victim → appFailAssert(0x08480072, 0x1b
 | 二进制直接调用 execDestroy | 0 处 | 0 处（实扫确认，VM 经 GNatives[279]） | ✅ |
 | 二进制直接调用 DestroyActor | 0 处 | 0 处（实扫确认，vtable/间接调用） | ✅ |
 | bDeleted 置位 | 1 处 | 1 处（0x81f0d82，[actor+0x28]&0x10） | ✅ |
-| Destroyed 事件派发（FindFunctionChecked+vtable+0x14） | 2 处 | 2 处（victim FName 0x13d @0x81f0b0f；Owner FName@0x086373d0 @0x81f0e8e） | ✅ |
+| Destroyed 事件派发（FindFunctionChecked+vtable+0x14） | 代码调用点 2 处 / 逻辑事件 2 个 | 2 处代码调用点：victim FName 0x13d @0x81f0b0f、Owner FName@0x086373d0 @0x81f0e8e；对应 2 个逻辑事件（victim Destroyed、Owner 通知） | ✅ |
 | 数组移除（置 NULL 槽） | 1 处 | 1 处（0x81f0d77，[slot]=0） | ✅ |
 | ConditionalDestroy | 1 处 | 1 处（0x81f0da5，0x8150d40） | ✅ |
 | CollectGarbage 入口符号 | 0x08153a00 | 定位到符号，DestroyActor 内不直接调用 | ✅（未验证调用关系） |
 | 脚本 Destroy( 可执行调用 | 536 处 | 536 处 | ✅ |
-| CSV 数据行数 | 107 | 107（2 二进制 + 26 包分布 + 79 库存武器投射物） | ✅ |
+| CSV 数据行数 | 107 | 107（2 二进制 + 30 包分布 + 75 库存武器投射物） | ✅ |
 | CSV 每行列数 | 9 | 全表 9 列，无畸形 | ✅ |
 | 仅 `native/` 新增 | 是 | `NATIVE_DESTROY_REPORT.md`、`11_NATIVE_DESTROY_CALLSITES.csv` | ✅ |
 | 运行时未写成已验证 | 是 | 全文标注 反汇编推断/脚本源码（行为未动态验证） | ✅ |
@@ -485,9 +485,9 @@ assert_array:       // array[index] != victim → appFailAssert(0x08480072, 0x1b
 2. **DestroyActor（0x081f0900）** 为真正实现：拦截（空/无效/bNoDelete/bDeleted）→ 数组查找 → Destroyed 事件（FName 0x13d）→ 子 Actor/Instigator/Owner 通知 → **Owner 清理**（`SetOwner(None)`，对照 T20-09）→ 数组槽置 NULL（移除）→ 置 `bDeleted` → `ConditionalDestroy` → 链入 pending 链表 → 由 `CollectGarbage` 回收。**不立即释放**，DestroyActor 内不直接调 CollectGarbage。
 3. **拒绝条件：** victim==NULL/!IsValid（assert）、`[actor+0x28]&0x5`（bNoDelete 等）、`[actor+0x28]&0x10`（bDeleted），均返回 1（视为已处理）；未在数组找到仅记日志不拒绝。
 4. **与生成端配对：** 生成端 `FArray3Add` 追加（T20-07）；销毁端置 NULL 槽，同一数组配对；bDeleted 标记配对。结构层配对成立，对象是否被正确 Destroy、悬垂引用、跨关卡守恒仍须运行时（GUR-087）。
-5. **调用点计数：** 二进制直接调 DestroyActor/execDestroy 均 0 处；脚本 `Destroy(` 536 处，其中库存/武器/投射物/特效 79 处单独列出。
+5. **调用点计数：** 二进制直接调 DestroyActor/execDestroy 均 0 处；脚本 `Destroy(` 536 处，其中库存/武器/投射物/特效 75 处单独列出。
 6. **附带复核 T20-07：** (a) SpawnTag 被读入但未传入 SpawnActor（InName 恒 NULL，"Name=NULL" 属实）；(b) 脚本 owner 传第 5 槽（非 0），但 SpawnActor 内经 `SetOwner(LevelInfo)` 覆盖，"Owner 归 LevelInfo" 结论成立，无需修正。
-7. **GUR-016/017/021/022/023/024/025/026/027/087：** GUR-026 销毁端可闭；GUR-016/017/023/024 部分（指令证据有，运行时未验证）；GUR-021/022/027/087 不能静态闭（须运行时）。与 T20-20/T20-08 边界已划清。
+7. **GUR-016/017/021/022/023/024/025/026/027/087：** GUR-026 销毁端可闭；GUR-025 部分（子 Actor 遍历与 Owner/EndTouch 清理有指令证据，精确循环语义未解）；GUR-016/017/023/024 部分（指令证据有，运行时未验证）；GUR-021/022/027/087 不能静态闭（须运行时）。与 T20-20/T20-08 边界已划清。
 
 ---
 
