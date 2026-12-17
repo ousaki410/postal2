@@ -61,8 +61,8 @@ binary_native_gpendinglevel_read,GPendingLevel=[Engine+0x118],081de133,Engine/Sr
 binary_native_gpendinglevel_read,GPendingLevel=[Engine+0x118],081de141,Engine/Src/UnGame.cpp,2763,Tick：读,反汇编推断,读点 18；无 GPendingLevel 全局符号，仅为 UGameEngine 成员
 binary_native_gpendinglevel_read,GPendingLevel=[Engine+0x118],081de14e,Engine/Src/UnGame.cpp,2764,Tick：读,反汇编推断,读点 18；无 GPendingLevel 全局符号，仅为 UGameEngine 成员
 binary_native_field_writer,SentJoin [pending+0x90] writer,0830bc97,Engine/Src/UnPenLev.cpp,340,SendJoin：[this+0x90]=1,反汇编推断,DWARF SentJoin@144=0x90；唯一写入点（网络回调侧）
-binary_native_field_writer,Error [pending+0x9c] writer（Tick）,0830be9f,Core/Inc/UnTemplate.h,1120,"Tick line 324：Driver 断线时 LocalizeError(""ConnectionFailed"") 并写 Error",反汇编推断,Tick 内也写 Error；GUR-061“只经网络回调”需按此更正（Tick 属 UNetPendingLevel 成员）
-binary_native_field_writer,LonePlayer [pending+0x94],0830bfcc,Core/Inc/UnTemplate.h,313,DWARF LonePlayer@148=0x94；pending 相关函数未见写入,未验证,仅零初始化
+binary_native_field_writer,Error [pending+0x9c] writer（Tick）,0830bef4,Engine/Src/UnPenLev.cpp,324,"Tick line 324：Driver 断线时 LocalizeError(""ConnectionFailed"") 并写 Error",反汇编推断,与报告 §4.1 实扫值 0x830bef4 统一（原标 0x830be9f 为判定/准备指令）
+binary_native_field_writer,LonePlayer [pending+0x94],,,,DWARF LonePlayer@148=0x94；pending 相关函数未见写点（无地址）,未验证,无写点（仅零初始化），未验证
 binary_native_field_writer,FilesNeeded [pending+0x98] 递减,0830c6bc,Engine/Src/UnPenLev.cpp,282,"NotifyReceivedFile line 280：subl $1,[eax+0x98]",反汇编推断,接收完成/文件名不符
 binary_native_field_writer,Error [pending+0x9c] writer（NotifyReceivedFile）,0830c7af,Engine/Src/UnPenLev.cpp,273,NotifyReceivedFile line 273：LocalizeError+Printf 后 FString::operator= 写 [edi+0x9c],反汇编推断,网络回调 writer
 binary_native_field_writer,Error [pending+0x9c] ctor 初值,0830c8dd,Core/Inc/UnTemplate.h,313,UNetPendingLevel ctor FArray 清零 + FString::operator=(空串),反汇编推断,DWARF Error@156=0x9c 实锤
@@ -70,7 +70,7 @@ binary_native_field_writer,Driver [pending+0x3c] writer（ctor）,0830ca50,Engin
 binary_native_field_writer,Driver [pending+0x3c] 清零（ctor 失败）,0830ca83,Engine/Src/UnPenLev.cpp,53,[this+0x3c]=0,反汇编推断,InitConnect 失败
 binary_native_field_writer,FilesNeeded [pending+0x98] 递增,0830daa0,Engine/Src/UnPenLev.cpp,220,"NotifyReceivedText line 220：addl $1,[eax+0x98]",反汇编推断,DWARF FilesNeeded@152=0x98
 binary_native_field_writer,Error [pending+0x9c] writer（NotifyReceivedText）,0830daf9,Engine/Src/UnPenLev.cpp,227,NotifyReceivedText line 227：FString::Printf 后 FString::operator= 写 [esi+0x9c],反汇编推断,网络回调 writer
-binary_native_field_writer,Success [pending+0x8c] writer,0830db1e,Engine/Src/UnPenLev.cpp,228,"NotifyReceivedText：movl $1,[Driver+0x68]（非 pending 字段）—— 未定位到 [pending+0x8c] 写入",反汇编推断,DWARF Success@140=0x8c；GUR-061 既有结论“Success 只经网络回调写”在本次 pending 函数中未复现，标未验证
+binary_native_field_writer,Success [pending+0x8c] writer,0830db1e,Engine/Src/UnPenLev.cpp,228,"NotifyReceivedText：movl $1,[Driver+0x68]（非 pending 字段）—— 未定位到 [pending+0x8c] 写入",反汇编推断,[Driver+0x68] 写点与下一行 0830db23 对齐为同一处，去重按 1 处；[pending+0x8c] 仍未定位写点
 binary_native_field_writer,连接状态 [Driver+0x68] writer,0830db23,Engine/Src/UnPenLev.cpp,228,"NotifyReceivedText：movl $1,[Driver+0x68]",反汇编推断,属于 UNetDriver 对象，非 pending；名称无依据
 binary_native_pending_callback,UDemoPlayPendingLevel::Tick(float) @0x8302b70 (UnDemoPenLev.cpp:93-103),08302b9d,Engine/Src/UnDemoPenLev.cpp,95,Driver([this+0x88]) 非空 -> Driver vtable+0x90/+0x8c,反汇编推断,不写 Error/Success/FilesNeeded
 binary_native_pending_callback,"UNetPendingLevel::SendJoin @0x830bc70 (UnPenLev.cpp:338-344, size 0x80)",0830bc97,Engine/Src/UnPenLev.cpp,340,[this+0x90]=1（SentJoin）；Logf + Driver vtable+0x90,反汇编推断,唯一 SentJoin writer

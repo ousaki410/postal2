@@ -179,7 +179,7 @@ LABEL_EPILOGUE: guard_pop; return ebx;           // 0x81d3380 -> 0x81d3391 ret
 |---|---|---|---|---|
 | `UNetPendingLevel` | `0x0830c8b0` | Browse `0x81d3b05` | **1** | `StaticAllocateObject @0x81d3af0`；`GPendingLevel=[this+0x118] @0x81d3b0d`；懒初始化 `GetPrivateStaticClassUNetPendingLevel @0x81d3fe8`/`InitializePrivateStaticClass @0x81d3ff2` 写 `ds:0x8741d44` |
 | `UDemoPlayPendingLevel` | `0x08302f10` | `ULevel::Exec 0x81f7a87` | **1** | demo 播放路径，非本地旅行 |
-| `UPendingLevel`（基类） | `0x0830bf90` | `UDemoPlayPendingLevel` ctor 内 `0x08302f2c` | **1** | 同上 demo 路径 |
+| `UPendingLevel`（基类） | `0x0830bf90` | `UDemoPlayPendingLevel` ctor 内 `0x08302f2c` | **1** | 同上 demo 路径；**T20-02 实扫更正**：`UPendingLevel`/`UNetPendingLevel` ctor 均调 `ULevelBase::ULevelBase @0x81f7330`，仅 `UDemoPlayPendingLevel` ctor 调 `UPendingLevel::UPendingLevel` |
 | `UNetPendingLevel::InternalConstructor 0x0830df30` | — | 仅函数指针立即数 `0x0830df30 @0x0830c361` | **0 直接 call** | 未验证其运行时调用方式 |
 | `UDemoPlayPendingLevel::InternalConstructor 0x08303700` | — | 仅函数指针立即数 `0x08303700 @0x08302cf1` | **0 直接 call** | 同上 |
 
