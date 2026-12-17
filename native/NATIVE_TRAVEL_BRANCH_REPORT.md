@@ -7,7 +7,7 @@
 **只读边界：** 未改动 `game/`、`ref/`、`rebuild/` 与封存证据；所有新增仅位于 `native/`。未运行游戏、未触碰 `.usa` 存档内容、未下载新工具。  
 **证据等级：** `符号表实锤`（符号/地址/DWARF 类型与偏移直接给出）、`反汇编推断`（从 `.text` 指令序列推导）、`未验证`（须运行时观测，不得写成已验证）。**静态分支路径存在 ≠ 运行时实际选择。**
 
-**CSV 对账（列语义写死，全表照用）：** `native/13_NATIVE_TRAVEL_BRANCH_CALLSITES.csv` 表头 1 行 + 数据行 **307 行**（260 行二进制指令地址 + 47 行脚本分布/代表行），全表 **9 列**：`scope,target,address,file,line,argument,travel_inventory_relevant,evidence_level,note`。`address` 仅放无 `0x` 的 8 位小写十六进制地址（脚本行为空）；`file`/`line` 分列；含逗号字段已加引号；无 BOM；每个非空地址唯一且在 scope 内按执行顺序（地址升序）排列。
+**CSV 对账（列语义写死，全表照用）：** `native/13_NATIVE_TRAVEL_BRANCH_CALLSITES.csv` 表头 1 行 + 数据行 **316 行**（272 行二进制（全部有地址）+ 44 行脚本分布/代表行），全表 **9 列**：`scope,target,address,file,line,argument,travel_inventory_relevant,evidence_level,note`。`address` 仅放无 `0x` 的 8 位小写十六进制地址（脚本行为空）；`file`/`line` 分列；含逗号字段已加引号；无 BOM；每个非空地址唯一且在 scope 内按执行顺序（地址升序）排列。
 
 ---
 
@@ -133,7 +133,10 @@ LABEL_PENDING:                                  // 0x81d3a66 (UnGame.cpp:1220-12
   GetTransientPackage(); lazy UNetPendingLevel::StaticClass @0x81d3fe8/0x81d3ff2;
   obj = StaticAllocateObject(...) @0x81d3af0;
   pending = new UNetPendingLevel(this,URL) @0x81d3b05; GPendingLevel = pending @0x81d3b0d;
-  if (pending->Error != "") goto LABEL_FALSE;     // 0x81d3b18 -> 0x81d3376（不销毁）
+  // T20-02 指令级更正：0x81d3b13 读 [pending+0x3c](Driver)，0x81d3b16 test，0x81d3b18 jne -> 0x81d3376
+  // Driver!=0 -> 直接返回 false（不销毁 pending）；Driver==0 才继续构造 Error 文本
+  if (pending->Driver != 0) goto LABEL_FALSE;       // 0x81d3b13/0x81d3b16 -> 0x81d3b18 -> 0x81d3376
+  // Error FString.data=[pending+0x9c]/count=[pending+0xa0]；count==0 用空串 0x845d680 (0x81d3b2b/33/35)
   Error = FString::Printf("menu:error", pending->Error);
   engine->vcall[+0xbc](this,"Networking Failed",Error); // 0x81d3b8e
   if (GPendingLevel != 0) { pending->vcall[+0x10](); GPendingLevel = 0; } // 0x81d3baa / 0x81d3bba
@@ -160,12 +163,14 @@ LABEL_EPILOGUE: guard_pop; return ebx;           // 0x81d3380 -> 0x81d3391 ret
 |---|---|---|---|---|
 | `InvalidUrl` | `URL.Valid==0` | LocalizeError + Printf 写 Error | false | `0x81d32f1`→`0x81d3376` |
 | `InvalidLink` | `.unreal` 后缀但 `GConfig("Link","Server")` 失败 | LocalizeError 写 Error | false | `0x81d34b8`→`0x81d3376` |
-| `AbortToEntry` + `ConnectionFailed` | failed/entry/disconnect 且 pending==0 | LocalizeError + engine `+0xbc` 报 `menu:error` | false | `0x81d3568`/`0x81d39c8` |
+| `AbortToEntry` + `ConnectionFailed` | failed/entry/disconnect 且 pending==0 | LocalizeError + engine `+0xbc` 报 `menu:error`；**返回 true**（`ebx=1` @`0x81d36b2`） | **true** | `0x81d3568`/`0x81d39c8`/`0x81d36b2` |
 | `Disconnected`+`ConnectLost` | disconnect 且 pending==0 | 同上 | false | `0x81d38e0` |
-| `Networking Failed` | pending 创建后 `pending->Error!=""` | LocalizeError + engine `+0xbc`；销毁 pending | false | `0x81d3b73`/`0x81d3baa` |
+| `Networking Failed` | pending 创建后 **`pending->Driver([pending+0x3c])==0`**（`0x81d3b13`-`0x81d3b18` 实扫；非 0 则直接返回 false 不销毁） | Error 文本非空取 `[pending+0x9c]`、空取 `0x845d680`；LocalizeError + engine `+0xbc`；销毁 pending | false | `0x81d3b73`/`0x81d3baa` |
 | `ServerOpen` | 第二次 `IsInternal()==true` | LocalizeError 写 Error | false | `0x81d3c05` |
 | 外部 URL | `!IsInternal()` | `ENDFULLSCREEN` + `appLaunchURL` | false | `0x81d3f41`-`0x81d3fd0` |
 | `?load=` LoadMap 失败 | vtable `+0xdc` 返回 0 | 直接返回 | false | `0x81d3d42`→`0x81d3fda` |
+
+> **T20-02 修正：** AbortToEntry/ConnectionFailed 分支在 `0x81d36b2` 设 `ebx=1` 后跳 `0x81d3380` 返回 **true**（与 §2.2 伪代码 `LABEL_TRUE` 一致）；上表原写 false 已更正。
 | pending 已存在/失败已有 pending | failed/disconnect 且 pending!=0 | 不改 Error | true | `0x81d36ad` |
 
 ### 2.4 Pending-level 全部构造点（与本步相关）
@@ -247,7 +252,7 @@ LABEL_EPILOGUE: guard_pop; return ebx;           // 0x81d3380 -> 0x81d3391 ret
 | 路径 | 条件 | package/linker 解析 | `StaticLoadObject` 参数 | 证据 |
 |---|---|---|---|---|
 | **A. Pending 约束加载** | `Pending!=0`（非本地/网络，`0x81d6ddc`） | 遍历 `[Pending+0x28]`（stride `0x44`）：`entry+0x10` 包名、`entry+0x14` FGuid*；`GetPackageLinker(entry+0x10,0,0x9a,0,entry+0x14)` @`0x81d6e75` → `entry+0xc`；`VerifyLinker` @`0x81d6eb0`；`[array+0x10]` → `[ebp-0x48bc]` outer | `StaticLoadObject(ULevel::StaticClass(), outer=[ebp-0x48bc], "MyLevel", filename=URL.Map, flags=**0x1a**)` @`0x81d6f2a` | 反汇编推断 |
-| **B. URL 直载** | `Pending==0` 且（非 `?load=` 或 `GRunningOS∉{<6,10}`） | 不查 linker；`ebx=URL.Map`（空用 `0x845d680`） | `StaticLoadObject(..., outer=[URL+0x20], "MyLevel", filename=URL.Map, flags=**1**)` @`0x81d732d` | 反汇编推断 |
+| **B. URL 直载** | `Pending==0` 且（非 `?load=` 或 `GRunningOS∉{<6,10}`） | 不查 linker；`ebx=URL.Map`（空用 `0x845d680`） | `StaticLoadObject(..., outer=[URL+0x20]（URL.Map.count 位置作 outer，异常；粗细未定，标未验证）, "MyLevel", filename=URL.Map, flags=**1**)` @`0x81d732d` | 反汇编推断 |
 | **C. `?load=` OS 复制加载** | `Pending==0` 且 `URL.HasOption("load")` 且 `GRunningOS<6 || ==10`（`cmp eax,0xa` + CF @`0x81d7147`） | `appSprintf(URL.Map路径)` @`0x81d7199`；`appSprintf("LoadMe_%i.usa")` @`0x81d71ad`；`FileSize`(vptr+0xc)/`Delete`(+0x10) 重试；`Copy`(vptr+0x14) @`0x81d7219`；`Logf("Copying '%s' to '%s'")` @`0x81d71f6` | `StaticLoadObject(..., filename=LoadMe, flags=**1**)` @`0x81d7294`；成功后 `0x85640f0=0`、`GLevel=eax` @`0x81d7346` | 反汇编推断 |
 
 - `FFileManagerUnix` vtable `0x8456820`：`+0xc` = `FFileManagerGeneric::FileSize 0x811bf10`、`+0x10` = `FFileManagerUnix::Delete 0x811ffa0`、`+0x14` = `FFileManagerGeneric::Copy 0x811bfa0`（符号表实锤）。
@@ -374,7 +379,7 @@ LABEL_EPILOGUE: guard_pop; return ebx;           // 0x81d3380 -> 0x81d3391 ret
 - 全 ELF 符号/字符串**无 `SendPlayerEx` 原生符号**；只有 `APlayerController::execClientTravel 0x0827e5c0`、`UInteractionMaster::execTravel 0x81e9dc0`、`UGameEngine::SetClientTravel 0x81d6320` 及 `intAPlayerControllerexecClientTravel 0x855a71c` 等。
 - 类链 `P2GameInfoSingle → P2GameInfo → FPSGameInfo → GameInfo → Info`；`SendPlayerEx` 为**纯脚本包装**：
   - `P2GameInfoSingle.SendPlayerEx`（`2287` 起）@`2296` `if (InStr(URL, LOADGAME_URL)>=0)` → `TravelType=TRAVEL_Absolute; TravelItems=TRAV_WithoutItems`；调整 GameState 计时；`Super.SendPlayerEx` @`2339`。
-  - `P2GameInfo.SendPlayerEx`（`0x081...` 对应脚本 `P2GameInfo.uc:323`）@`328` `Super.SendPlayerEx` → `FPSGameInfo.SendPlayerEx`（`FPSGameInfo.uc:137`）@`159` **`player.ClientTravel(URL, TRAVEL_Relative, bTravelItems)`**（硬编码 `TRAVEL_Relative`，忽略传入 TravelType；`?load=` 时 TravelItems 被置 `TRAV_WithoutItems` ⇒ `bTravelItems=false`）；否则 `ConsoleCommand("OPEN" @ URL)`。
+  - `P2GameInfo.SendPlayerEx`（脚本 `P2GameInfo.uc:323`）@`328` `Super.SendPlayerEx` → `FPSGameInfo.SendPlayerEx`（`FPSGameInfo.uc:137`）@`159` **`player.ClientTravel(URL, TRAVEL_Relative, bTravelItems)`**（硬编码 `TRAVEL_Relative`，忽略传入 TravelType；`?load=` 时 TravelItems 被置 `TRAV_WithoutItems` ⇒ `bTravelItems=false`）；否则 `ConsoleCommand("OPEN" @ URL)`。
 - 因此 `?load=` 最终以 `(URL含?load=, TRAVEL_Relative, false)` 进入原生 `execClientTravel → SetClientTravel → Tick → Browse`；**`?load=` 的地图/包解析不在脚本 SendPlayerEx，在原生 Browse `GetOption("load=")` 分支**。脚本枚举数值（`TRAVEL_Absolute`/`TRAVEL_Relative`、`TRAV_WithItems`/`TRAV_WithoutItems`）本步未核，按字面常量名写，不臆测数值。
 
 ---
@@ -405,7 +410,7 @@ LABEL_EPILOGUE: guard_pop; return ebx;           // 0x81d3380 -> 0x81d3391 ret
 
 | 核对项 | 预期 | 实际 | 状态 |
 |---|---|---|---|
-| CSV 数据行 | 307 | 307（260 二进制 + 47 脚本） | ✅ |
+| CSV 数据行 | 316 | 316（272 二进制全有地址 + 44 脚本） | ✅ |
 | CSV 列数 / 表头 / BOM | 9 列 / 固定表头 / 无 BOM | 全表 9 列、表头一致、无 BOM | ✅ |
 | 地址正则 / 前缀 / 非空 | 8 位小写 hex，无 `0x` | 260 行全部符合；脚本行地址空 | ✅ |
 | `file`/`line` 分列 | 是 | 二进制行由 DWARF 填入源路径与行号；脚本行为 rebuild 路径与行号 | ✅ |
