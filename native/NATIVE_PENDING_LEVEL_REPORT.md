@@ -7,7 +7,7 @@
 **只读边界：** 未改动 `game/`、`ref/`、`rebuild/` 与封存证据；新增仅在 `native/`。未运行游戏、未触碰 `.usa`、未发起网络连接。  
 **证据等级：** `符号表实锤`（符号/地址/DWARF 字段与对象大小直接给出）、`反汇编推断`（从 `.text` 指令推导）、`未验证`（须运行时或无法由静态确定）。**静态构造/population 路径存在 ≠ 运行时实际填充时序已证。**
 
-**CSV 对账（列语义写死）：** `native/14_NATIVE_PENDING_LEVEL_CALLSITES.csv` 表头 1 行 + 数据行 **83 行**，全表 **8 列**：`scope,target,address,file,line,argument,evidence_level,note`。scope 分为 7 类：`binary_native_ctor_field_init` 27、`binary_native_pending_ctor_callsite` 7、`binary_native_gpendinglevel_write` 9、`binary_native_gpendinglevel_read` 18、`binary_native_field_writer` 11、`binary_native_pending_callback` 5、`binary_native_pending_class` 6。地址列均为无 `0x` 的 8 位小写 hex；`file`/`line` 由 DWARF 分列填入；含逗号字段加引号；无 BOM；地址实数 83 行中 82 有地址、78 唯一、4 处跨 scope 重复（ctor/init 与 ctor callsite、回调 scope 重用）；`binary_native_pending_class` 的 3 个 vtable 行 file/line 为空（vtable 符号实锤，无源码行，已在 note 说明）；每个 scope 内按执行顺序升序。
+**CSV 对账（列语义写死）：** `native/14_NATIVE_PENDING_LEVEL_CALLSITES.csv` 表头 1 行 + 数据行 **83 行**，全表 **8 列**：`scope,target,address,file,line,argument,evidence_level,note`。scope 分为 7 类：`binary_native_ctor_field_init` 27、`binary_native_pending_ctor_callsite` 7、`binary_native_gpendinglevel_write` 9、`binary_native_gpendinglevel_read` 18、`binary_native_field_writer` 11、`binary_native_pending_callback` 5、`binary_native_pending_class` 6。地址列均为无 `0x` 的 8 位小写 hex；`file`/`line` 由 DWARF 分列填入；含逗号字段加引号；无 BOM；地址实数 83 行中 **82 有地址、77 唯一、5 处跨 scope 重复**（ctor/init 与 ctor callsite、回调 scope 重用）；`binary_native_pending_class` 的 3 个 vtable 行 file/line 为空（vtable 符号实锤，无源码行，已在 note 说明）；每个 scope 内按执行顺序升序。
 
 ---
 
