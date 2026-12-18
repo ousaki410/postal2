@@ -7,7 +7,7 @@
 **只读边界：** 未改动 `game/`、`ref/`、`rebuild/` 与封存证据；新增仅在 `native/`。未运行游戏、未触碰 `.usa`、未发起网络连接。  
 **证据等级：** `符号表实锤`（符号/地址/DWARF 字段与对象大小直接给出）、`反汇编推断`（从 `.text` 指令推导）、`未验证`（须运行时或无法由静态确定）。**静态构造/population 路径存在 ≠ 运行时实际填充时序已证。**
 
-**CSV 对账（列语义写死）：** `native/14_NATIVE_PENDING_LEVEL_CALLSITES.csv` 表头 1 行 + 数据行 **84 行**，全表 **8 列**：`scope,target,address,file,line,argument,evidence_level,note`。scope 分为 7 类：`binary_native_ctor_field_init` 27、`binary_native_pending_ctor_callsite` 7、`binary_native_gpendinglevel_write` 9、`binary_native_gpendinglevel_read` 18、`binary_native_field_writer` 12、`binary_native_pending_callback` 5、`binary_native_pending_class` 6。地址列均为无 `0x` 的 8 位小写 hex；`file`/`line` 由 DWARF 分列填入；含逗号字段加引号；无 BOM；地址实数 84 行中 83 有地址、78 唯一、5 处跨 scope 重复（ctor/init 与 ctor callsite、回调 scope 重用）；每个 scope 内按执行顺序升序。
+**CSV 对账（列语义写死）：** `native/14_NATIVE_PENDING_LEVEL_CALLSITES.csv` 表头 1 行 + 数据行 **83 行**，全表 **8 列**：`scope,target,address,file,line,argument,evidence_level,note`。scope 分为 7 类：`binary_native_ctor_field_init` 27、`binary_native_pending_ctor_callsite` 7、`binary_native_gpendinglevel_write` 9、`binary_native_gpendinglevel_read` 18、`binary_native_field_writer` 11、`binary_native_pending_callback` 5、`binary_native_pending_class` 6。地址列均为无 `0x` 的 8 位小写 hex；`file`/`line` 由 DWARF 分列填入；含逗号字段加引号；无 BOM；地址实数 83 行中 82 有地址、78 唯一、4 处跨 scope 重复（ctor/init 与 ctor callsite、回调 scope 重用）；`binary_native_pending_class` 的 3 个 vtable 行 file/line 为空（vtable 符号实锤，无源码行，已在 note 说明）；每个 scope 内按执行顺序升序。
 
 ---
 
@@ -237,9 +237,9 @@ END: guard_pop; return;                      // 0x830cdbb
 
 | 核对项 | 预期 | 实际 | 状态 |
 |---|---|---|---|
-| CSV 数据行 | 84 | 84（27+7+9+18+12+5+6） | ✅ |
+| CSV 数据行 | 83 | 83（27+7+9+18+11+5+6） | ✅ |
 | CSV 列数 / 表头 / BOM | 8 列 / 固定 / 无 BOM | 全表 8 列、无 BOM | ✅ |
-| 地址列（8 位小写 hex、按序） | 是 | 84 行全符合；83 有地址、78 唯一 + 5 跨 scope 重复（实数）；scope 内升序 | ✅ |
+| 地址列（8 位小写 hex、按序） | 是 | 83 行全符合；82 有地址、78 唯一 + 4 跨 scope 重复（实数）；scope 内升序；3 个 vtable 行 file/line 为空并已在 note 说明 | ✅ |
 | 构造点计数 | 1/1/1 + 0/0 | 实扫一致 | ✅ |
 | GPendingLevel 写/读 | 9 / 18 | CSV 9+18 行；正文一致 | ✅ |
 | 示例表 + 「其余 N 处」 | 加总 = 总数 | GPendingLevel 写 9 处表列全，读 18 处按函数归并；无“其余”分项遗漏 | ✅ |
