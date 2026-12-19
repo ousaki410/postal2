@@ -8,7 +8,7 @@
 **只读边界：** 未改动 `game/`、`ref/`、`rebuild/` 与封存证据；新增仅在 `native/`。未运行游戏、未读/写 `.usa` 文件内容、未发起网络连接。只分析“写这些文件的代码”。  
 **证据等级：** `符号表实锤`（符号/地址/DWARF/字符串常量）、`反汇编推断`（指令推导）、`未验证`（.usa 实际字节/运行时时序/flag 名称/对象同一性）。**静态路径存在 ≠ 运行时对象身份已验证。运行时实际对象身份保持未验证。**
 
-**CSV 对账（列语义写死）：** `native/16_NATIVE_LOAD_IDENTITY_CALLSITES.csv` 表头 1 行 + 数据行 **108 行**，全表 **8 列**：`scope,target,address,file,line,flag_or_arg,evidence_level,note`。含逗号字段已加引号；无 BOM；`address` 仅无 `0x` 8 位小写 hex（无地址行不硬填、不留 `??`，在 note 说明）；**92 个地址全部唯一，5 跨 scope 重复（已置空并注明“地址已在本表前文列出，不重复计数”）, 16 无地址行**；`file`/`line` 由 DWARF 分列填入，DWARF 无源码行时 file/line 为空并在 note 说明。scope 列区分 `binary_native_*`（原生）与 `script_*`（脚本）。同一计数全文统一：声称的调用/分支数与逐条清单行数相等；示例表 +「其余 N 处」加总等于总数。
+**CSV 对账（列语义写死）：** `native/16_NATIVE_LOAD_IDENTITY_CALLSITES.csv` 表头 1 行 + 数据行 **108 行**，全表 **8 列**：`scope,target,address,file,line,flag_or_arg,evidence_level,note`。含逗号字段已加引号；无 BOM；`address` 仅无 `0x` 8 位小写 hex（无地址行不硬填、不留 `??`，在 note 说明）；**92 有地址全部唯一，0 重复，16 无地址行**（其中 5 个跨 scope 重复地址已置空并注明“地址已在本表前文列出，不重复计数”，计入无地址行；另 11 行无原生写点/地址，已在 scope/note 说明）；全表实测 **108 数据行 / 92 有地址 / 92 唯一 / 0 重复 / 16 无地址**；`file`/`line` 由 DWARF 分列填入，DWARF 无源码行时 file/line 为空并在 note 说明。scope 列区分 `binary_native_*`（原生）与 `script_*`（脚本）。同一计数全文统一：声称的调用/分支数与逐条清单行数相等；示例表 +「其余 N 处」加总等于总数。
 
 ---
 
@@ -399,7 +399,7 @@ T20-03（保存序列化）中对象引用写出形式：
 |---|---|---|---|
 | CSV 数据行 | ≥100 | 108（含 LoadPackage 主干/调用者、GetPackageLinker/StaticLoadObject/LoadMap 三路、IndexToObject/CreateExport/CreateImport/StaticConstructObject/StaticAllocateObject/VerifyImport/Create/Verify/Preload 调用、身份缓存读写、脚本对照） | ✅ |
 | CSV 列数 / 表头 / BOM | 8 / 固定 / 无 | 全表 8 列、无 BOM | ✅ |
-| 地址正则 / 唯一 | 8 位小写 hex、0 重复 | 92 有地址全唯一；5 跨 scope 重复已置空注明；16 无地址行已 scope/note 说明 | ✅ |
+| 地址正则 / 唯一 | 8 位小写 hex、0 重复 | **108 数据行 / 92 有地址 / 92 唯一 / 0 重复 / 16 无地址**（原 5 跨 scope 重复行已置空注明，计入无地址行；其余 11 行已 scope/note 说明） | ✅ |
 | 无 `??` 占位符 | 无 | 全表无 `??`、`0081780c`、`008176d2` | ✅ |
 | LoadPackage 调用者 | 2 处 | `0834d1b9`/`0834d37a` | ✅ |
 | IndexToObject 分支 | export/import 路径 | §4 逐条给分支依据 | ✅ |
