@@ -18,7 +18,7 @@
 3. **LoadMap travel actor 路径（`UGameEngine::LoadMap 0x081d6b60`，size `0x6709`，`UnGame.cpp:1314`）**：**两条分支**。本地旅行分支 `appStricmp(URL 选项, "Entr" 0x847a5f8)` 匹配 → `call [edx+0xc0]` **SpawnPlayActor** `0x81db028` → `call [edx+0x74]` SetActorCollision `0x81db04c`；不匹配 → `0x81dba57` 替代路径（`Modify`、`FMemCache::Flush`、`SpawnViewActor` `[edx+0xbc]` `0x81dbaa9`、`Exec` `0x81dbac4`、FObjectIterator 标记演员 `0x400` 位）。**`?load=` 存档路径不经 SpawnPlayActor，经 SpawnViewActor。** 旧关卡演员处置：`test BYTE [actor+0x29],0x10` / `test BYTE [actor+0x28],0x5` → `DestroyActor`（vtable+0xac，对接 T20-06）；其余交换 `[actor+0x3d]/[actor+0x3e]`。GameInfo 生成经 `SpawnActor`（vtable+0xb4 `0x081f20a0`）`0x81dd01e`，写入 `[LevelInfo+0x410]`。
 4. **SpawnPlayActor 与 SpawnActor 关系**：`SpawnPlayActor` **内部经 `ULevel` vtable+0xb4 调用 `SpawnActor`** `0x81f3921`（`call eax`，eax=`[ULevel_vptr+0xb4]`），**非独立构造**。直接 `call 0x081f2c20` = **0 处**（全 ELF 精确扫描）；直接 `call 0x081f20a0` 亦无（SpawnActor 仅经 vtable 或 SpawnPlayActor 内虚表调用）。T20-07 结论"SpawnPlayActor 与 SpawnActor 相邻但独立、无 direct call 关系"按本步更正为：**SpawnPlayActor 内部经 vtable+0xb4 调用 SpawnActor，两者是包含关系而非独立**。
 5. **脚本旅行入口对照（与 T20-01 对账一致）**：`ClientTravel(` 23 出现 / 22 调用 / 16 唯一文件；`SendPlayerTo(` 38/36/13 文件；`SendPlayerEx(` 8/5/3 文件（纯脚本包装，最终 `player.ClientTravel(URL, TRAVEL_Relative, bTravelItems)`）。`execClientTravel` 注册（`native/08_NATIVE_REGISTRY_MAP.csv`）：`register_noop,index=-1`，地址 `0827e5c0`，表 `GEngineAPlayerControllerNatives`，slot 6，callsite `0811231f`，ptr `0x0855a71c`；`index=-1` 是 register_noop 字段非操作码，slot 6 为 native 函数表槽。链：`execClientTravel → ProcessEvent(ENGINE_PreClientTravel) → UGameEngine::SetClientTravel(0x081d6320)` → Tick→Browse→LoadMap（T20-01 已覆盖）。
-6. **GUR-061 分界更新**：库存/GameState 跨旅行**按索引重建**（`TravelInv` 打包 + `GameState` 载体经 `AddInventory`/`FindInventoryType` 取回），**非指针直传**；`Pre/PostTravel` 脚本重定位与库存恢复；**跨层指针同一性/守恒仍须运行时**。本步静态确认：`SpawnPlayActor` 不接受库存序列化、不转移库存 Owner；`LoadMap` 旧关卡演员经 `DestroyActor`/标记保留，新关卡演员经 `SpawnPlayActor`/`SpawnActor` 重建。静态路径显示 TravelInv+GameState carrier 为索引重建机制；指针同一性/守恒仍须运行时（不宣称"指针直传证伪"，措辞与证据等级对齐）。
+6. **GUR-061 分界更新（2026-12-20 T20-12 附带修正：措辞降回证据等级）**：库存/GameState 跨旅行——静态路径显示 `TravelInv` 打包 + `GameState` 载体经 `AddInventory` 放入 / `FindInventoryType` 取回，为库存跨旅行**载体**；**载体传递的具体机制（按索引重建 vs 指针直传）未验证**，本步不宣称"按索引重建"亦不宣称"非指针直传"；`Pre/PostTravel` 脚本重定位与库存恢复；**跨层指针同一性/守恒仍须运行时**。本步静态确认：`SpawnPlayActor` 不接受库存序列化、不转移库存 Owner；`LoadMap` 旧关卡演员经 `DestroyActor`/标记保留，新关卡演员经 `SpawnPlayActor`/`SpawnActor` 重建。措辞与证据等级对齐（前版"按索引重建/非指针直传"过头措辞已降级）。
 7. **GUR-031/033/034/068 与本步关系**：GUR-031（SpawnPlayActor accepted-actor 规则）——本步已给指令级证据：URL 选项 `"N"` 解析→哈希查找→`FAcceptInfo` 数组→PreAccept/PostAccept；**静态规则闭合，运行时接受结果未验证**。GUR-033（Travel 回调派发顺序）——本步已给指令级顺序（§0.2）；**静态顺序闭合，运行时并发/重入未验证**。GUR-034（LoadMap travel actor 接受/拒绝）——本步已给分支证据（§0.3）；**静态分支闭合，运行时对象身份未验证**。GUR-068（脚本 Pre/PostLevelChange 与原生对账）——本步已给 `PreLevelChange` 唯一实现 `GameState.uc:1089` 与 8 类 `PostTravel` 实现；**脚本侧清单闭合，与原生事件名的映射须运行时或 UProperty 核对**。
 
 ---
@@ -267,17 +267,17 @@ T20-04 已列 `TravelInv` 相关类；本步逐类实扫补齐 file:line（8 类
 
 ### 3.4 GUR-061 回收：库存/GameState 跨旅行语义
 
-**按索引重建，非指针直传。** 静态依据：
+**载体传递（机制未验证）。** 静态依据（2026-12-20 T20-12 附带修正：前版"按索引重建，非指针直传"过头措辞降回证据等级——静态路径仅显示 TravelInv+GameState 载体存在与 AddInventory/FindInventoryType 调用，未证明"按索引重建"机制本身，亦未证伪"指针直传"）：
 - `SpawnPlayActor` 不接受库存序列化、不转移库存 Owner（§1.2/§2.6）。
 - `LoadMap` 旧关卡演员经 `DestroyActor`/标记保留（§3.2），新关卡演员经 `SpawnPlayActor`/`SpawnActor` 重建（§3.3）。
 - 脚本侧 `TravelInv` 打包 + `GameState` 载体经 `AddInventory` 放入 `Player.Pawn` inventory 链，到达后 `PostTravel` 用 `FindInventoryType(GameStateClass)` 取回（T20-04/T20-09 已确认，本步沿用）。
 - `P2Player.TravelPostAccept 4533`：`!bLoadedSavedGame -> AddDefaultInventory`（重建默认库存）。
 
 **分界明确列出：**
-- **本步静态可判**：SpawnPlayActor 不转移库存、不序列化库存；LoadMap 旧关卡演员销毁/保留标志位；新关卡演员重建；脚本 `TravelInv`+`GameState` 载体为索引重建机制。
+- **本步静态可判**：SpawnPlayActor 不转移库存、不序列化库存；LoadMap 旧关卡演员销毁/保留标志位；新关卡演员重建；脚本 `TravelInv`+`GameState` 载体为库存跨旅行载体（AddInventory 放入 / FindInventoryType 取回）。
 - **仍须运行时**：跨层指针同一性/守恒（`GameState` 对象在新关卡是否同一指针）；`bLoadedSavedGame` 实际取值；运行时实际接受结果与派发并发/重入。
 
-**GUR-061** 静态路径显示 TravelInv+GameState carrier 为索引重建机制；指针同一性/守恒仍须运行时（措辞与证据等级对齐）。
+**GUR-061** 静态路径显示 TravelInv+GameState carrier 为库存跨旅行载体；载体传递的具体机制（按索引重建 vs 指针直传）**未验证**；指针同一性/守恒仍须运行时（措辞与证据等级对齐，2026-12-20 T20-12 附带修正降级）。
 
 ---
 

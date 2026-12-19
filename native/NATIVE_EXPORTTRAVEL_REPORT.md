@@ -24,7 +24,7 @@
 5. **UPlayer::Actor @ 0x30**：DWARF 完整定义实扫（line 6628050，byte_size=100）：`Actor@48(0x30)`、`Console@52(0x34)`、`InteractionMaster@84(0x54)`。UViewport 继承 UPlayer@0，故 `Viewport+0x30 = Viewport->Actor`（AActor* 指针）。Section 1 ExportTravel 目标 `[Viewport->Actor + 0x268]`（AActor byte_size=0x268，故 +0x268 是派生类首字段，具体名称未验证）。
 6. **GUR-043 更新：闭合**。触发链完全坐实（写入侧 SetClientTravel → Viewport 字段；读取侧 Tick PRE-CHECK + Section 1/2 读同一字段；条件触发 + 处理后清空）。前版"部分闭合/断链"结论**撤回**，改为**闭合**。
 7. **GUR-061 更新：措辞与证据对齐**。ExportTravel 产物 → TMap → Browse TravelInfo 静态闭合；TravelInv 8 类 + GameState carrier 为库存跨旅行载体；**不宣称"按索引重建/非指针直传"**，仅陈述静态路径显示；指针同一性/守恒仍须运行时。
-8. **计数修正**：19 号 CSV scope 算术修正（btravel_cpf 实数 3，前版误写 6；分项和=总数 37）；var travel 分布和 213 vs 总数 219 差异 6 处注明（struct 内/嵌套声明口径）；address 列 0812eca0 混填行修正（改用 081d693a 主体指令地址）。
+8. **计数修正**：19 号 CSV scope 算术修正（btravel_cpf 实数 3，前版误写 6；分项和=总数 37）；**var travel 计数更正为单一口径 A=213**（`^\s*var\s+travel\b`，真实声明，分项和=总数；前版 219 口径含 6 条误报，2026-12-20 T20-12 附带修正逐项归类）；address 列 0812eca0 混填行修正（改用 081d693a 主体指令地址）。
 
 ---
 
@@ -196,6 +196,12 @@ exit                                                   // 0x81ddb6e
 
 **不是互斥，是先后执行**。ExportTravel 产物经 TMap 传给 Browse 作为 TravelInfo 参数。
 
+**跳转路径交代（2026-12-20 补，T20-12 附带修正）**：上表地址数值上 ExportTravel 块位于 Browse 之后（如 Section 1 ExportTravel `0x81dde0b` > Browse `0x81dd631`），易被误读为"先后倒置"。实际为**跨块跳转**，控制流顺序仍是 ExportTravel 先于 Browse：
+- **Section 1**：`0x81dd58e jne 0x81ddda8`（bTravelItems≠0 → 进入 ExportTravel 块）；块内 `0x81dde0b`/`0x81dde30` call ExportTravel、TMap Set 后 `0x81dde93 jmp 0x81dd59d`（**跳回** Browse 路径入口，继续到 `0x81dd631` call Browse）。
+- **Section 2**：`0x81ddee3 test [LevelInfo+0x42c],0x1`（bit0≠0 → Path B）；Path B 内 `0x81ddfca`/`0x81ddfe8` call ExportTravel、TMap Set、清 TravelURL 后，演员循环出口 `0x81de0a7 jmp 0x81dda55`（**跳回** common path，继续到 `0x81ddb25` call Browse）。
+
+即「`0x81dde0b`→`0x81dd631`」「`0x81ddfca`→`0x81ddb25`」是**跨块跳转非顺序相邻**；前版写法未交代跳转路径，本步补齐。**顺序判定（ExportTravel 先于 Browse）维持不变。**
+
 ---
 
 ## 2. Tick 第二对 callsite（任务 2）
@@ -238,12 +244,20 @@ exit                                                   // 0x81ddb6e
 - **btravel_cpf 实数 3**（前版误写 6）：`binary_native_btravel_cpf` 3 行（CPF_Travel 全扫 16 处 / SpawnPlayActor 0x81f3431 / test DWORD+bt 0 处）+ `script_btravel_cpf` 3 行（var travel 计数 / 分布 / bTravel 脚本点）。
 - **分项和=总数**：4+12+8+2+3+3+2+3 = 37 = 总数据行。
 
-### 3.2 var travel 分布和 vs 总数
+### 3.2 var travel 计数（2026-12-20 更正为单一口径）
 
-- 分布（按包，219 行口径）：Postal2Game 145 / Inventory 31 / Engine 11 / Postal2Holidays 6 / BasePeople 5 / AWPStuff 5 / GameTypes 3 / AWInventory 3 / EDStuff 2 / Postal2Extras 1 / P2R 1
-- **分布和 = 145+31+11+6+5+5+3+3+2+1+1 = 213**
-- **总数 219；差异 6 处未归类**（口径：可能含 struct 内/嵌套声明未计入包分类）
-- 静态审计报 223（口径：活跃声明，含 struct 内但去 GameState 4 成员）；本步 219 vs 审计 223 差异 4 处
+**前版**用 219（`^\s*var\s+.*\btravel\b`）为总数、213 为分布和，差异 6 处标"未归类"。**本步（T20-12 附带修正）更正为单一口径**：
+
+- **采用口径 A**：`^\s*var\s+travel\b`（`var travel` 后紧跟类型）= **213**，为真实 `var travel <type>` 声明，无误报。
+- 分布（按包，口径 A）：Postal2Game 145 / Inventory 31 / Engine 11 / Postal2Holidays 6 / BasePeople 5 / AWPStuff 5 / GameTypes 3 / AWInventory 3 / EDStuff 2 / Postal2Extras 1 / P2R 1 = **213**（**分项和 = 总数**）。
+- **前版 219 口径 B**（`^\s*var\s+.*\btravel\b`）= 213 + **6 条误报**，逐项归类（均非真实 travel 标记）：
+  1. `FPSGame/Classes/FPSGameState.uc:28` — travel 在行尾注释（`// ... as I travel`）
+  2. `FPSGame/Classes/FPSGameState.uc:56` — travel 在行尾注释
+  3. `Inventory/Classes/DonutInv.uc:21` — `var /*travel*/ array<...>`（travel 被块注释掉）
+  4. `Postal2Game/Classes/P2GameInfoSingle.uc:182` — travel 在行尾注释
+  5. `Postal2Game/Classes/P2Pawn.uc:52` — `var (PawnAttributes) travel float Armor;`（travel 在类别括号内，非 travel 标记）
+  6. `Postal2Game/Classes/P2Screen.uc:41` — `var bool bTraveling;`（bTraveling 含 "travel" 子串，非标记）
+- **与静态审计 223 的差异**：审计口径为 `var ... travel ...`（任意位置，含注释/标识符误报），且审计自身报告 223 而明细文件 `rebuild/travel_native_detail.md` 实数 225（审计内部不一致）。本步口径 A=213 与审计 223 差 10，差异来源 = 审计含注释/标识符误报 + 审计 223/225 自身不一致。**本步采用 213 为单一权威计数。**
 
 ### 3.3 address 列 0812eca0 混填行修正
 
@@ -297,7 +311,7 @@ exit                                                   // 0x81ddb6e
 | Tick 第二对 callsite | 完整上下文 | §2（Section 2 Path B，APlayerController 迭代） | ✅ |
 | 两 Section 关系 | 互斥/顺序 | §1.2（**互斥**，PRE-CHECK NextURL 空/非空决定） | ✅ |
 | scope 算术 | 分项和=总数 | §3.1（37=37） | ✅ |
-| var travel 分布和 | 与总数对齐或注明 | §3.2（213 vs 219，差异 6 处注明） | ✅ |
+| var travel 计数 | 单一口径，分项和=总数 | §3.2（口径 A=213，分项和=总数；前版 219 含 6 误报已归类，2026-12-20 更正） | ✅ |
 | address 列 0812eca0 | 修正 | §3.3（改用 081d693a） | ✅ |
 | GUR-043 | 更新判定 | §4.1（**闭合**） | ✅ |
 | GUR-061 | 措辞对齐 | §4.2（不宣称"按索引重建/非指针直传"） | ✅ |
@@ -320,10 +334,10 @@ exit                                                   // 0x81ddb6e
 
 1. **触发链鉴定（题眼）**：**同一对象（UViewport）、同一字段（TravelURL/TravelType/bTravelItems）、同一基址来源（UGameEngine this）、同一元素类型（UViewport*）**。SetClientTravel 写，Tick 读。**触发链完全闭合。前版"不同对象/断链"结论撤回。**
 2. **「周期性」重判**：**条件触发，非周期性**。Section 1 条件 `bTravelItems != 0`；Section 2 条件 `LevelInfo+0x42c bit0 != 0`；处理后 TravelURL/NextURL 清空。
-3. **与 Browse 顺序**：**同一分支内 ExportTravel 先于 Browse**（Section 1 `0x81dde0b`→`0x81dd631`；Section 2 `0x81ddfca`→`0x81ddb25`）。
+3. **与 Browse 顺序**：**同一分支内 ExportTravel 先于 Browse**（Section 1 `0x81dde0b`→`0x81dd631`；Section 2 `0x81ddfca`→`0x81ddb25`）。**跳转路径交代（2026-12-20 补）**：此二箭头为跨块跳转——Section 1 ExportTravel 块尾 `0x81dde93 jmp 0x81dd59d` 跳回 Browse 路径；Section 2 Path B 演员循环出口 `0x81de0a7 jmp 0x81dda55` 跳回 common path。地址数值上 ExportTravel 块在 Browse 之后，但控制流先 ExportTravel 后 Browse，顺序判定不变。
 4. **Tick 第二对 callsite**：Section 2 Path B（LevelInfo-driven），遍历 GLevel->Actors 找 APlayerController，导出 `[PC+0x268]` + Inventory。
 5. **GUR-043**：**闭合**（触发链完全坐实）。**GUR-061**：措辞与证据对齐（不宣称"按索引重建/非指针直传"）。
-6. **计数修正**：scope 分项和=37=总数；var travel 分布和 213 vs 总数 219 差异 6 处注明；address 列 0812eca0 修正为 081d693a。
+6. **计数修正**：scope 分项和=37=总数；**var travel 计数更正为单一口径 A=213**（分项和=总数；前版 219 含 6 误报，2026-12-20 T20-12 附带修正逐项归类）；address 列 0812eca0 修正为 081d693a。
 
 ---
 
