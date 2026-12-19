@@ -18,7 +18,7 @@
 3. **LoadMap travel actor 路径（`UGameEngine::LoadMap 0x081d6b60`，size `0x6709`，`UnGame.cpp:1314`）**：**两条分支**。本地旅行分支 `appStricmp(URL 选项, "Entr" 0x847a5f8)` 匹配 → `call [edx+0xc0]` **SpawnPlayActor** `0x81db028` → `call [edx+0x74]` SetActorCollision `0x81db04c`；不匹配 → `0x81dba57` 替代路径（`Modify`、`FMemCache::Flush`、`SpawnViewActor` `[edx+0xbc]` `0x81dbaa9`、`Exec` `0x81dbac4`、FObjectIterator 标记演员 `0x400` 位）。**`?load=` 存档路径不经 SpawnPlayActor，经 SpawnViewActor。** 旧关卡演员处置：`test BYTE [actor+0x29],0x10` / `test BYTE [actor+0x28],0x5` → `DestroyActor`（vtable+0xac，对接 T20-06）；其余交换 `[actor+0x3d]/[actor+0x3e]`。GameInfo 生成经 `SpawnActor`（vtable+0xb4 `0x081f20a0`）`0x81dd01e`，写入 `[LevelInfo+0x410]`。
 4. **SpawnPlayActor 与 SpawnActor 关系**：`SpawnPlayActor` **内部经 `ULevel` vtable+0xb4 调用 `SpawnActor`** `0x81f3921`（`call eax`，eax=`[ULevel_vptr+0xb4]`），**非独立构造**。直接 `call 0x081f2c20` = **0 处**（全 ELF 精确扫描）；直接 `call 0x081f20a0` 亦无（SpawnActor 仅经 vtable 或 SpawnPlayActor 内虚表调用）。T20-07 结论"SpawnPlayActor 与 SpawnActor 相邻但独立、无 direct call 关系"按本步更正为：**SpawnPlayActor 内部经 vtable+0xb4 调用 SpawnActor，两者是包含关系而非独立**。
 5. **脚本旅行入口对照（与 T20-01 对账一致）**：`ClientTravel(` 23 出现 / 22 调用 / 16 唯一文件；`SendPlayerTo(` 38/36/13 文件；`SendPlayerEx(` 8/5/3 文件（纯脚本包装，最终 `player.ClientTravel(URL, TRAVEL_Relative, bTravelItems)`）。`execClientTravel` 注册（`native/08_NATIVE_REGISTRY_MAP.csv`）：`register_noop,index=-1`，地址 `0827e5c0`，表 `GEngineAPlayerControllerNatives`，slot 6，callsite `0811231f`，ptr `0x0855a71c`；`index=-1` 是 register_noop 字段非操作码，slot 6 为 native 函数表槽。链：`execClientTravel → ProcessEvent(ENGINE_PreClientTravel) → UGameEngine::SetClientTravel(0x081d6320)` → Tick→Browse→LoadMap（T20-01 已覆盖）。
-6. **GUR-061 分界更新**：库存/GameState 跨旅行**按索引重建**（`TravelInv` 打包 + `GameState` 载体经 `AddInventory`/`FindInventoryType` 取回），**非指针直传**；`Pre/PostTravel` 脚本重定位与库存恢复；**跨层指针同一性/守恒仍须运行时**。本步静态确认：`SpawnPlayActor` 不接受库存序列化、不转移库存 Owner；`LoadMap` 旧关卡演员经 `DestroyActor`/标记保留，新关卡演员经 `SpawnPlayActor`/`SpawnActor` 重建。**指针直传假设证伪，索引重建成立。**
+6. **GUR-061 分界更新**：库存/GameState 跨旅行**按索引重建**（`TravelInv` 打包 + `GameState` 载体经 `AddInventory`/`FindInventoryType` 取回），**非指针直传**；`Pre/PostTravel` 脚本重定位与库存恢复；**跨层指针同一性/守恒仍须运行时**。本步静态确认：`SpawnPlayActor` 不接受库存序列化、不转移库存 Owner；`LoadMap` 旧关卡演员经 `DestroyActor`/标记保留，新关卡演员经 `SpawnPlayActor`/`SpawnActor` 重建。静态路径显示 TravelInv+GameState carrier 为索引重建机制；指针同一性/守恒仍须运行时（不宣称"指针直传证伪"，措辞与证据等级对齐）。
 7. **GUR-031/033/034/068 与本步关系**：GUR-031（SpawnPlayActor accepted-actor 规则）——本步已给指令级证据：URL 选项 `"N"` 解析→哈希查找→`FAcceptInfo` 数组→PreAccept/PostAccept；**静态规则闭合，运行时接受结果未验证**。GUR-033（Travel 回调派发顺序）——本步已给指令级顺序（§0.2）；**静态顺序闭合，运行时并发/重入未验证**。GUR-034（LoadMap travel actor 接受/拒绝）——本步已给分支证据（§0.3）；**静态分支闭合，运行时对象身份未验证**。GUR-068（脚本 Pre/PostLevelChange 与原生对账）——本步已给 `PreLevelChange` 唯一实现 `GameState.uc:1089` 与 8 类 `PostTravel` 实现；**脚本侧清单闭合，与原生事件名的映射须运行时或 UProperty 核对**。
 
 ---
@@ -161,7 +161,7 @@ SKIP_TRAVEL_ACTORS:
 - **直接 `call 0x081f2c20`：0 处**（全 ELF objdump 精确扫描，排除计数口径写明）。
 - **vtable+0xc0 有效调用者：2 处**，均在 `UGameEngine::LoadMap`：
   - `0x81db028`：`call [edx+0xc0]`，this=ULevel=[URL+0x34]；
-  - `0x81dcdf9`：`call edx`，edx=`[vptr+0xc0]`，FObjectIterator 遍历分支内。
+  - `0x81dcdf9`：`call edx`，edx=`[vptr+0xc0]`，FObjectIterator 遍历分支内。**时序解释**：该调用位于 LoadMap 内 FObjectIterator 遍历演员的分支中，与 `0x81db028`（本地旅行分支 appStricmp "Entr" 匹配后）是不同的代码路径；`0x81dcdf9` 在演员处置/SpawnActor 分支内被调用，用于在遍历过程中为匹配演员生成 play actor。
 - 与 `LoadMap` 的衔接点：`0x81db028` 在 `appStricmp(URL 选项, "Entr")` 匹配后；`0x81dcdf9` 在演员处置/SpawnActor 分支内。**本地旅行与 `?load=` 两条路：本地旅行经 SpawnPlayActor（`0x81db028`）；`?load=` 存档路径不经 SpawnPlayActor，经 SpawnViewActor（vtable+0xbc `0x081edc80`）`0x81dbaa9`。**（指令级判定见 §3。）
 
 ---
@@ -213,7 +213,7 @@ SKIP_TRAVEL_ACTORS:
 - `rebuild/Engine/Classes/Inventory.uc:148` — `Super.TravelPreAccept(); GiveTo(Pawn(Owner));`
 - `rebuild/Engine/Classes/Powerups.uc:25` — `Super.TravelPreAccept(); if(bActive) Activate();`
 
-**TravelPostAccept 实现（grep 命中 25 文件 30 行；~21 类实现）：**
+**TravelPostAccept 实现（grep 命中 25 文件 30 行；20 类实现（grep event/function TravelPostAccept = 20 文件））：**
 
 | 类型 | 文件:行 | 处理内容 |
 |---|---|---|
@@ -228,7 +228,7 @@ SKIP_TRAVEL_ACTORS:
 
 ### 2.6 TravelInv 相关类（T20-04 记 8 类）
 
-T20-04 已列 `TravelInv` 相关类 `file:line`（8 类）；本步未重新逐类实扫，不重复计数。`TravelInv` 作为库存跨旅行载体，配合 `GameState` carrier 使用；`SpawnPlayActor` 不接受库存序列化、不转移库存 Owner。
+T20-04 已列 `TravelInv` 相关类；本步逐类实扫补齐 file:line（8 类，均 `extends TravelInv`）：`DoorTravelInv.uc:9`、`PawnTravelInv.uc:9`、`PickupTravelInv.uc:9`、`PowerupTravelInv.uc:8`、`RobbedInv.uc:7`、`TriggerTravelInv.uc:9`、`WeaponTravelInv.uc:8`、`WindowTravelInv.uc:9`。`TravelInv` 作为库存跨旅行载体，配合 `GameState` carrier 使用；`SpawnPlayActor` 不接受库存序列化、不转移库存 Owner。
 
 ---
 
@@ -277,7 +277,7 @@ T20-04 已列 `TravelInv` 相关类 `file:line`（8 类）；本步未重新逐�
 - **本步静态可判**：SpawnPlayActor 不转移库存、不序列化库存；LoadMap 旧关卡演员销毁/保留标志位；新关卡演员重建；脚本 `TravelInv`+`GameState` 载体为索引重建机制。
 - **仍须运行时**：跨层指针同一性/守恒（`GameState` 对象在新关卡是否同一指针）；`bLoadedSavedGame` 实际取值；运行时实际接受结果与派发并发/重入。
 
-**GUR-061 指针直传假设证伪，索引重建成立。** 运行时同一性未验证。
+**GUR-061** 静态路径显示 TravelInv+GameState carrier 为索引重建机制；指针同一性/守恒仍须运行时（措辞与证据等级对齐）。
 
 ---
 
@@ -339,7 +339,7 @@ T20-04 已列 `TravelInv` 相关类 `file:line`（8 类）；本步未重新逐�
 
 ### 5.3 GUR-061 分界更新
 
-**指针直传假设证伪，索引重建成立**（§3.4）。本步静态可判：SpawnPlayActor 不转移库存、不序列化库存；LoadMap 旧关卡演员销毁/保留标志位；新关卡演员重建；脚本 `TravelInv`+`GameState` 载体为索引重建机制。**仍须运行时**：跨层指针同一性/守恒；`bLoadedSavedGame` 实际取值；运行时实际接受结果与派发并发/重入。
+静态路径显示 TravelInv+GameState carrier 为索引重建机制；指针同一性/守恒仍须运行时（§3.4，措辞与证据等级对齐）。本步静态可判：SpawnPlayActor 不转移库存、不序列化库存；LoadMap 旧关卡演员销毁/保留标志位；新关卡演员重建；脚本 `TravelInv`+`GameState` 载体为索引重建机制。**仍须运行时**：跨层指针同一性/守恒；`bLoadedSavedGame` 实际取值；运行时实际接受结果与派发并发/重入。
 
 ### 5.4 与相邻 T20 的边界
 
@@ -368,7 +368,7 @@ T20-04 已列 `TravelInv` 相关类 `file:line`（8 类）；本步未重新逐�
 | Travel 回调派发点 | FindFunctionChecked/FName/vtable/守卫/顺序 | §2.1-2.2 | ✅ |
 | Pre/Post 相对顺序 | 逐跳指令地址 | §2.2（7 步顺序） | ✅ |
 | 接受/拒绝语义 | 指令级 | §2.2（Pre/Post 均 void，唯一拒绝点=Login 失败） | ✅ |
-| 脚本 TravelPreAccept/PostAccept 实现 | 逐类 file:line | §2.4（3 类 Pre；~21 类 Post） | ✅ |
+| 脚本 TravelPreAccept/PostAccept 实现 | 逐类 file:line | §2.4（3 类 Pre；20 类 Post） | ✅ |
 | TravelInv 相关类 | T20-04 对账 | §2.6（保留原结论） | ✅ |
 | LoadMap travel 路径 | 两条分支+旧 actor 处置+新 actor 时机 | §3 | ✅ |
 | GUR-061 回收 | 索引重建 vs 指针直传分界 | §3.4（证伪直传，索引重建成立） | ✅ |
@@ -385,7 +385,7 @@ T20-04 已列 `TravelInv` 相关类 `file:line`（8 类）；本步未重新逐�
 1. `SpawnPlayActor` 运行时实际接受结果（哪些类被接受/拒绝）**未验证**；静态规则（URL 选项 N → 哈希 → FAcceptInfo → Pre/PostAccept）已给指令级证据。
 2. `TravelPreAccept`/`TravelPostAccept` 运行时派发顺序/并发/重入**未验证**；静态顺序（§2.2 七步）已给指令级证据。
 3. `LoadMap` 旧关卡演员销毁/保留标志位的运行时取值**未验证**；静态标志位判定（`[actor+0x29]` bit4、`[actor+0x28]` bits0/2）已给指令级证据。
-4. `GUR-061` 跨层指针同一性/守恒、`bLoadedSavedGame` 实际取值**未验证**；索引重建机制静态成立，指针直传假设证伪。
+4. `GUR-061` 跨层指针同一性/守恒、`bLoadedSavedGame` 实际取值**未验证**；索引重建机制静态显示；指针同一性/守恒仍须运行时。
 5. 5 个 `.upkg` 未解包（若 rebuild 树含），仅二进制 grep；不下载工具，不解包。
 6. 不修改任何封存证据或源码；本轮改动仅 `native/`。
 
@@ -397,7 +397,7 @@ T20-04 已列 `TravelInv` 相关类 `file:line`（8 类）；本步未重新逐�
 2. **Travel 回调派发**：PreAccept（`0x081f3d70`）与 PostAccept（`0x081f3d20`）均为 void 事件，**PreAccept 返回值不影响接受判定，PostAccept 不可拒绝**；派发顺序七步（§2.2）；FName 全局符号 `ENGINE_TravelPreAccept 0x86372f4` / `ENGINE_TravelPostAccept 0x86372f0` / `ENGINE_PostLogin 0x86372b0` / `ENGINE_AcceptInventory 0x8637320`。
 3. **LoadMap travel 路径**：本地旅行经 SpawnPlayActor（`0x81db028`）；`?load=` 经 SpawnViewActor（`0x81dbaa9`）；旧关卡演员按标志位销毁/保留；新关卡演员重建；GameInfo 生成经 SpawnActor（vtable+0xb4 `0x81dd01e`）。
 4. **脚本对照**：`ClientTravel` 22 / `SendPlayerTo` 36 / `SendPlayerEx` 5 调用（与 T20-01 一致）；`execClientTravel` 注册 slot 6、callsite `0811231f`；链 `execClientTravel → PreClientTravel → SetClientTravel(0x081d6320)`。
-5. **GUR-061**：指针直传假设证伪，索引重建成立；运行时同一性未验证。
+5. **GUR-061**：静态路径显示索引重建机制；指针同一性/守恒仍须运行时。
 6. **GUR-031/033/034/068**：静态规则/顺序/分支/清单闭合；运行时接受结果、派发并发、对象身份、原生映射未验证。
 
 ---
