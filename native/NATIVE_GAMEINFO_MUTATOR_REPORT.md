@@ -15,7 +15,7 @@
 
 1. **GameInfo 原生面（题眼）**：脚本 `GameInfo.uc` native 声明——**函数声明 3**（GetNetworkNumber/ParseKillMessage/DeleteSave）+ **类声明 native; 1** = 4（函数声明与类声明分开计数）；注册表 08 号 CSV 交叉 **3 行**（execDeleteSave/execGetNetworkNumber/execParseKillMessage）**全 register_noop**（index=-1，名字分发，GEngineAGameInfoNatives）；未注册 0。GameInfo 生成点 = LoadMap `SpawnActor`（vtable+0xb4）`0x81dd01e` → 写入 `[LevelInfo+0x410]`（ALevelInfo::Game@0x410 DWARF）；关系字段 AGameInfo::BaseMutator@0x368 / MutatorClass@0x35c。
 2. **Mutator 链**：链表字段 AMutator::NextMutator@0x268（DWARF）/ AGameInfo::BaseMutator@0x368（链表头）；**AddMutator = 纯脚本**（GameInfo.uc:553 DynamicLoadObject+Spawn+链表插入；Mutator.uc:134 链插入），**无原生 exec**；**Mutator 事件（ModifyPlayer/ModifyLogin/CheckReplacement/PlayerChangedClass）= 纯脚本链式调用**（GameInfo.uc:1134 BaseMutator.ModifyPlayer；Mutator.uc:81 NextMutator 链），**无原生 ProcessEvent 派发**；POSTAL2 实际 Mutator 子类 **13 个**（MultiBase 1 + MultiGame 7 + MultiStuff 4 + Postal2Game 1，分项和=13）。
-3. **包表数据读取路径（T20-16/17 前置回收）**：**T20-16「表读取不在 ULinker::Serialize」错误——表读取确在 ULinker::Serialize 内**。CountBytes 之后经 operator<< 循环读取：① `0x81753fe call operator<<(FArchive&,FCompactIndex&)`；② **export 循环 `0x8175460-0x8175483`：`call [eax+0x1c]=operator<<(FName&)` 读 ObjectName@0xc，stride 0x24**；③ **import 循环 `0x8175498+`：`call [eax+0x20]=operator<<(UObject&)` 读 XObject@0x10 + `call [eax+0x1c]=operator<<(FName&)`，stride 0x1c**。FObjectExport（36B）/FObjectImport（28B）字段偏移 DWARF 实锤；FArchive vtable +0x1c=operator<<(FName&)、+0x20=operator<<(UObject*&)。CreateExport/IndexToObject 衔接：表数据读取先于对象构造。
+3. **包表数据读取路径（T20-16/17 前置回收）**：**T20-16「表读取不在 ULinker::Serialize」错误——表读取确在 ULinker::Serialize 内**。CountBytes 之后经 operator<< 循环读取：① `0x81753fe call operator<<(FArchive&,FCompactIndex&)`；② **export 循环 `0x8175460-0x8175483`：`call [eax+0x1c]=operator<<(FName&)` 读 ObjectName@0xc，stride 0x24**；③ **import 循环 `0x8175498-0x81754d4`（第 21 步更正）：`call [eax+0x20]=operator<<(UObject&)` 读 SourceLinker@0x14 + `call [eax+0x1c]=operator<<(FName&)` 读 ClassPackage@0/ClassName@4，stride 0x1c；XObject@0x10/ObjectName@0xc 不在该循环读取**。FObjectExport（36B）/FObjectImport（28B）字段偏移 DWARF 实锤；FArchive vtable +0x1c=operator<<(FName&)、+0x20=operator<<(UObject*&)。CreateExport/IndexToObject 衔接：表数据读取先于对象构造。
 4. **附带修正（T20-17 遗留 5 项，真改文件）**：① 普查 28→24 口径更正（函数声明 23+1=24，非 28；28 混合类声明/注释）；② register_noop 4 个误述更正（实为 EndClimbLadder/FindPathTowardNearest/InLatentExecution/StopWaiting，非 Poll* 系列）；③ 抽样计数统一（9 = 6 exec + 3 真实现，非「8 exec + 1 FindPath」）；④ 24 号 CSV +3 误写 +4 更正（T20-17 line 209 残留）；⑤ 25 号 CSV operator<< 行 address 改调用点（0814fa60→0814fabc）、evidence_level 回三档（符号表实锤）。
 5. **GUR-045/050**：本步 GameInfo/Mutator 原生面坐实（生成点/关系字段/Mutator 链/包表读取），但 GUR-045（weekend mode 改变 day/errand/travel 行为）/GUR-050（autosave 与 day commit 交互）属**脚本/数据层行为**，本步未深入；维持既有判定。
 
@@ -127,10 +127,12 @@ ULinker::Serialize 0x08175320:
        edx=[ebp+0x84]=ExportMap.Data; edi=index*0x24 (stride 36); edx+=edi+0xc (ObjectName@0xc)
        call [eax+0x1c]=operator<<(FName&)                 // 读 ObjectName (FName) per export
        loop: edi+=0x24, cmp [ebp+0x88]=ExportMap.Count
-  ⑥ import 循环 0x8175498+:
+  ⑥ import 循环 0x8175498-0x81754d4（第 21 步 T20-20 实扫更正）:
        esi=[ebp+0x78]=ImportMap.Data + index*0x1c (stride 28)
-       lea edx,[esi+0x14]; call [eax+0x20]=operator<<(UObject&)   // 读 XObject@0x10
-       call [eax+0x1c]=operator<<(FName&)                           // 读 ObjectName
+       0x81754a4: lea edx,[esi+0x14]; call [eax+0x20]=operator<<(UObject&)   // 读 SourceLinker@0x14（**非 XObject@0x10**）
+       0x81754b7: call [eax+0x1c]=operator<<(FName&)  arg=entry+0           // 读 ClassPackage@0
+       0x81754c6: call [edx+0x1c]=operator<<(FName&) arg=entry+4           // 读 ClassName@4
+       // XObject@0x10 / ObjectName@0xc 不在此循环读取（本循环只读 SourceLinker + ClassPackage + ClassName）
 ```
 
 **T20-16 错误**：把 CountBytes（②）当作全部，遗漏了 CountBytes **之后**的 operator<< 表读取循环（⑤⑥）。**表数据读取确在 ULinker::Serialize 内**（operator<< 循环），非「别处」。
@@ -159,11 +161,13 @@ ULinker::Serialize 0x08175320:
 | ClassName | 0x4 | int |
 | PackageIndex | 0x8 | int |
 | ObjectName | 0xc | FName |
-| XObject | 0x10 | UObject*（经 operator<<(UObject&) 读取） |
-| SourceLinker | 0x14 | ULinker* |
+| XObject | 0x10 | UObject*（**不在** import 循环读取——第 21 步更正） |
+| SourceLinker | 0x14 | ULinker*（经 operator<<(UObject&) 读取——第 21 步更正） |
 | SourceIndex | 0x18 | int |
 
 **stride 一致**：FObjectExport 0x24=36 与 export 循环 `edi+=0x24` 一致；FObjectImport 0x1c=28 与 import 循环 `esi+=0x1c` 一致。
+
+**第 21 步更正（T20-20）**：import 循环（`0x8175498-0x81754d4`）实扫：`operator<<(UObject&)` 的实参是 `entry+0x14=SourceLinker`（**非 XObject@0x10**）；两次 `operator<<(FName&)` 实参是 `entry+0=ClassPackage` 与 `entry+4=ClassName`（**非 ObjectName@0xc**）。XObject@0x10/ObjectName@0xc 不在该循环读取（由其他循环/路径读取，未逐字段定位——断链，范围：ULinker::Serialize 全函数）。
 
 ### 3.3 FArchive vtable 槽位（表读取用）
 
@@ -197,7 +201,7 @@ ULinker::Serialize（读 header + CountBytes + operator<< 表读取循环 ⑤⑥
 - `Controller.uc` 26 = **23 函数声明** + 2 类声明（18 `native` / 19 `nativereplication`）+ 1 注释（144 `// native AI functions`）。
 - `AIController.uc` 2 = **1 函数声明**（21 `WaitToSeeEnemy`）+ 1 类声明（10 `native;`）。
 - **函数声明普查 = 23 + 1 = 24**（非 28；28 混合了类声明/注释）。
-- **对账**：24 函数声明 + 5 Poll/register_noop 相关 = 29 注册表行（24 函数中部分对应注册表 register 有 index，Poll* 系列与 register_noop 另计；注册表 29 = register 25 + register_noop 4）。
+- **对账（第 21 步 T20-20 逐项构成）**：注册表 29 唯一 exec = **24 脚本函数声明**（Controller.uc 23 + AIController.uc 1）+ **5 个 Poll\* latent 轮询 exec**（execPollMoveTo/execPollMoveToward/execPollFinishRotation/execPollWaitForLanding/execPollWaitToSeeEnemy——rebuild/ 树 .uc 实扫无声明，由 VM/编译器为 latent 函数生成轮询 exec）。24 + 5 = 29 ✓。**24 函数声明中对应注册表 register 有 index 者另计**（注册表 29 = register 25 + register_noop 4；register_noop 4 = execEndClimbLadder/execFindPathTowardNearest/execInLatentExecution/execStopWaiting，见 §4.2）。
 
 ### 4.2 T20-17 遗留②：register_noop 4 个误述更正
 
@@ -242,6 +246,8 @@ ULinker::Serialize（读 header + CountBytes + operator<< 表读取循环 ⑤⑥
 | `native/25_NATIVE_NPC_AI_CALLSITES.csv` | operator<< 行 address 0814fa60→0814fabc、evidence_level 回三档、file/line 更正 | ±1 行内容替换（行数不变，仍 19 数据行） |
 
 **diff 必须真的包含被修正文件**：本步 diff 含 4 文件（2 新增 + 2 修正）。**行数变化同步对账**：25 CSV 仍 19 数据行（operator<< 行内容替换）；T20-17 报告行数变化见 diff stat；26 CSV 新增 20 行。
+
+> **第 21 步（T20-20）后续更正**：26 号 CSV 中 6 行 evidence_level 原标「脚本源码(行为未动态验证)」（非三档标准），已于第 21 步统一回三档之「未验证」（构成：gameinfo_census 1 + mutator 3 + fixup 2）。**行数/地址四数/scope 分布均不变**（仍 19 数据行、5 有地址、分项和 2+3+4+5+5），仅 evidence_level 字段值替换。详见 `native/NATIVE_PAWN_DEATH_DROP_REPORT.md` §3.4。
 
 ---
 
@@ -317,7 +323,7 @@ ULinker::Serialize（读 header + CountBytes + operator<< 表读取循环 ⑤⑥
 
 1. **GameInfo 原生面**：函数声明 3（GetNetworkNumber/ParseKillMessage/DeleteSave）+ 类声明 1 = 4（分开计数）；注册表 3 行全 register_noop（名字分发）；生成点 SpawnActor `0x81dd01e` → `[LevelInfo+0x410]`（ALevelInfo::Game@0x410）；关系字段 BaseMutator@0x368/MutatorClass@0x35c。
 2. **Mutator 链**：NextMutator@0x268/BaseMutator@0x368；AddMutator 纯脚本（DynamicLoadObject+Spawn）；事件纯脚本链式调用（无原生 ProcessEvent）；POSTAL2 子类 13（1+7+4+1）。
-3. **包表读取路径（T20-16/17 前置回收）**：**T20-16「表读取不在 ULinker::Serialize」错误更正**——表读取确在 ULinker::Serialize 内 CountBytes 之后经 operator<< 循环（export 读 ObjectName FName& stride 0x24；import 读 XObject UObject& + ObjectName stride 0x1c）；FObjectExport（36B）/FObjectImport（28B）结构 DWARF 实锤；CreateExport/IndexToObject 衔接（表读取先于对象构造）。
+3. **包表读取路径（T20-16/17 前置回收；第 21 步 T20-20 更正 import 偏移）**：**T20-16「表读取不在 ULinker::Serialize」错误更正**——表读取确在 ULinker::Serialize 内 CountBytes 之后经 operator<< 循环（export 读 ObjectName FName& stride 0x24；import 读 **SourceLinker@0x14 UObject& + ClassPackage@0/ClassName@4 FName&** stride 0x1c，第 21 步更正——非 XObject@0x10）；FObjectExport（36B）/FObjectImport（28B）结构 DWARF 实锤；CreateExport/IndexToObject 衔接（表读取先于对象构造）。
 4. **附带修正（T20-17 遗留 5 项）**：普查 28→24 / register_noop 误述 / 抽样计数 9=6exec+3真实现 / 24 CSV +3 / 25 CSV operator<< address+evidence。
 5. **GUR**：GUR-045/050 本步部分涉及/不涉及（脚本/数据层须运行时）；本步静态关闭 GameInfo 原生面/Mutator 链/包表读取路径。
 6. **T20-20 前置**：Pawn 死亡掉落链与 GameInfo/Mutator 衔接、Mutator CheckReplacement 与死亡掉落交互须 T20-20 专项；本步包加载链可复用。
