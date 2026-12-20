@@ -14,7 +14,7 @@
 ## 0. 执行摘要
 
 1. **bit24 守卫位设置点（题眼，回收 T20-14 断链）——坐实**：`ULinkerLoad::CreateExport 0x08178a60` 内 `0x8178cc8 and edx,0x067f00a5`（=RF_LoadContextFlags 掩码）+ `0x8178cce or edx,0x1000200`（置 **bit24=0x1000000** + bit9=0x200 RF_Final）→ flags 参数 → `StaticConstructObject` → `StaticAllocateObject`（flags=[ebp+0x14] 第 4 参数）→ `0x81595fa mov [esi+0x1c],eax` 写 ObjectFlags。**T20-14 断链原因明确**：bit24 经 **flags 参数间接置位**，非 `or [reg+0x1c],0x1000000` 直接指令（全 ELF 该直接指令 = 0 处）。**唯一性**：全 ELF `or 0x1000200`（bit24+bit9）仅 `0x8178cce` 1 处。
-2. **DWARF EObjectFlags 跨 CU 不一致判定**：主枚举（DWARF line 9422）bit24=`RF_Destroyed`、bit25=`RF_NeedPostLoad`；**移位枚举**（line 9504，另一编译单元）bit24=`RF_NeedPostLoad`、bit23=`RF_Destroyed`。运行时 bit24 用作 PostLoad 守卫（ConditionalPostLoad `test 0x1000000`）→ **移位枚举命名与运行时一致，主枚举命名不一致**；判定为**枚举版本不一致（头文件差异/陈旧），非位复用**，运行时语义以反汇编为准（bit24=PostLoad-need）。T20-14「RF_Destroyed 语义不符」根因即此。
+2. **DWARF EObjectFlags 跨 CU 不一致判定**：主枚举（DWARF line 9422）bit24=`RF_Destroyed`、bit25=`RF_NeedPostLoad`；**移位枚举**（line 9504，另一编译单元）bit24=`RF_NeedPostLoad`、bit23=`RF_Destroyed`。运行时 bit24 用作 PostLoad 守卫（ConditionalPostLoad `test 0x1000000`）→ **移位枚举命名与运行时一致，主枚举命名不一致**；判定为**枚举版本不一致（头文件差异/陈旧），非位复用**，运行时语义以反汇编为准（bit24=PostLoad-need）。「位值整体移位 1」系值关系观察描述非移位机制证明（2026-12-20 T20-16 降级）。T20-14「RF_Destroyed 语义不符」根因即此。
 3. **FArchive 读写分发**：vtable `vptr=symbol+8`；`Serialize(void*,int)` 在 **vptr+0x08**（base stub `repz ret`，实现在子类）；`operator<<` 经 `[vptr+0x08]` 分发（`operator<<(FNameEntry&)` `call [eax+0x8]`）。**IsLoading/IsSaving 字段偏移（DWARF）：ArIsLoading@0x10、ArIsSaving@0x14**（另 ArIsTrans@0x18、ArIsPersistent@0x1c、ArVer@0x4，byte_size=60）。FileReader/Writer/CountMem 差异：Serialize 各子类自实现；vptr+0x18=CountBytes（stub，唯 FArchiveCountMem 覆盖 0x081600f0 用于 size 计算）。
 4. **ULinkerLoad::Serialize 链**：`ULinkerLoad::Serialize(FArchive&) 0x081755d0` → `ULinker::Serialize 0x08175320`（`UObject::Serialize 0x08153250` 读包 header → export 表 [ebp+0x7c]×0x1c → import 表 [ebp+0x88]×36）→ 再读 LazyLoaders 相关表；`ULinkerLoad::Serialize(void*,int) 0x08174fc0` 委托 `[this+0x4f4](Loader)->vtable[0x8]`。属性序列化衔接：12 个 `U*Property::SerializeItem`（T20-03），入口 `UObject::Serialize`。
 5. **保存侧对照**：`SavePackage 0x0815c020` flags 过滤 = `test [edx+0x1c],ebx`（对象 ObjectFlags & 传入掩码）；`0x815c1d1 and 0xfff8ffe7` 清 bit3/4/16/17/18（RF_Public/RF_TagImp/RF_LoadForClient/Server/Edit），**不触碰 bit24/bit25/bit29**；SavePackage 全函数**无 bit24/bit29 写点**（实扫）——保存侧不重置 PostLoad-need/done 位（加载侧 transient 状态）。**GameState struct travel 风险**：维持 T20-03 未验证判定（struct 成员 travel 继承无静态证明；保存侧无新增 travel 判定点）。
@@ -41,9 +41,9 @@
 | `mov DWORD PTR [reg+0x1c], reg` | 1795 | 寄存器-寄存器写，含 ObjectFlags 整字写入 |
 | **合计** | **2779** | `[reg+0x1c]` 是跨结构体常见偏移 |
 
-**24 个 `or` 立即数枚举**（bit24=0x1000000 高亮）：`0x80004`、`0x1000`、`0x20000000`(bit29,PostLoad)、`0x2000000`(bit25)、`0x80000000`、`0x40000000`、`0x42`×3、`0x8`×2、`0x8000000`、`0x10`、`0x1`×2、`0x400`、`0x300000`、`0x300001`×2、`0x800000`。**无一个直接置 bit24（0x1000000）**。
+**24 个 `or` 立即数枚举**（bit24=0x1000000 高亮；2026-12-20 T20-16 对齐：首版列 20 漏 4×`0x1`，实扫 24）：`0x1`×6、`0x10`、`0x1000`、`0x400`、`0x42`×3、`0x8`×2、`0x300000`、`0x300001`×2、`0x80004`、`0x800000`、`0x8000000`、`0x2000000`(bit25)、`0x20000000`(bit29,PostLoad)、`0x40000000`、`0x80000000`。**无一个直接置 bit24（0x1000000）**。分项和 6+1+1+1+3+2+1+2+1+1+1+1+1+1+1 = 24 = 声称数。
 
-**9 个 `and` 立即数枚举**：`0xffffefff`(bit12)、`0xffffffbf`(bit21)、`0xfff8ffe7`(bit3/4/16/17/18)、`0xffffffef`(bit20)、`0xffff7fff`(bit15)、`0xfffffbff`(bit21)、`0xfffffffe`(bit0)、`0xff7fffff`(bit23)。**无一个清 bit24**。
+**9 个 `and` 立即数枚举**（2026-12-20 T20-16 对齐：首版列 8 漏 1×`0xfffffffe`，实扫 9；三处 and 位标注更正）：`0xffffefff`(bit12)、`0xffffffbf`(**bit6**，首版误标 bit21)、`0xfff8ffe7`(bit3/4/16/17/18)、`0xffffffef`(**bit4**，首版误标 bit20)、`0xffff7fff`(bit15)、`0xfffffbff`(**bit10**，首版误标 bit21)、`0xfffffffe`×2(bit0)、`0xff7fffff`(bit23)。**无一个清 bit24**。分项和 1+1+1+1+1+1+2+1 = 9 = 声称数。
 
 **关键阴性发现**：`or [reg+0x1c], 0x1000000` 直接指令 = **0 处**（T20-14 断链原因）；`or 0x1000200`（bit24+bit9）全 ELF = **1 处**（`0x8178cce` CreateExport）。
 
@@ -84,7 +84,7 @@ CreateExport flags(edx, 含 bit24)
 | 主枚举 | line 9422（decl_file 4 line 156） | RF_NotForEdit | **RF_Destroyed** | RF_NeedPostLoad | ✗（运行时 bit24=PostLoad-need） |
 | 移位枚举 | line 9504（另一 CU） | RF_Destroyed | **RF_NeedPostLoad** | RF_HasStack | ✓ |
 
-**判定**：DWARF 存在**两套 EObjectFlags 枚举**（不同编译单元，头文件版本差异/枚举陈旧），位值整体移位 1。**运行时 bit24 用作 PostLoad 守卫**（ConditionalPostLoad `test 0x1000000` + CreateExport `or 0x1000200`）→ **移位枚举命名（bit24=RF_NeedPostLoad）与运行时一致，主枚举命名（bit24=RF_Destroyed）不一致**。**结论：枚举版本不一致，非位复用；运行时语义以反汇编为准（bit24=PostLoad-need）。** T20-14「RF_Destroyed 语义不符」根因即此（本步回收）。
+**判定（2026-12-20 T20-16 措辞降级）**：DWARF 存在**两套 EObjectFlags 枚举**（不同编译单元，头文件版本差异/枚举陈旧），**两套枚举位值命名不一致（差 1）——「位值整体移位 1」系对值关系的观察描述，非证明存在移位机制/编译选项，本步降级**。**运行时 bit24 用作 PostLoad 守卫**（ConditionalPostLoad `test 0x1000000` + CreateExport `or 0x1000200`）→ **移位枚举命名（bit24=RF_NeedPostLoad）与运行时一致，主枚举命名（bit24=RF_Destroyed）不一致**。**结论：枚举版本不一致，非位复用；运行时语义以反汇编为准（bit24=PostLoad-need）。** T20-14「RF_Destroyed 语义不符」根因即此（本步回收）。
 
 **RF_LoadContextFlags=0x067f00a5**（主枚举）与 CreateExport 掩码精确匹配——佐证主枚举的**组合掩码常量**可靠，但**单枚举名**（RF_Destroyed/RF_NeedPostLoad）跨 CU 不一致。
 
@@ -147,15 +147,15 @@ FArchive DWARF 完整定义（byte_size=60）：
 0x817562b: call [eax+0x18]                        // 读 LazyLoaders 相关表（CountBytes/size pass）
 ```
 
-**`ULinker::Serialize 0x08175320`（`Core/Src/UnLinker.cpp:99`）读取顺序**：
+**`ULinker::Serialize 0x08175320`（`Core/Src/UnLinker.cpp:99`）读取顺序（2026-12-20 T20-16 更正两表归属与 CountBytes 改判）**：
 ```
 0x8175355: call UObject::Serialize 0x08153250     // ① 包 header（T20-03 Serialize，size 0x42b）
-0x8175367: imul edx, [ebp+0x7c], 0x1c             // ② export 表字节数 = 条目数 × 0x1c（stride 28）
-0x8175372: call [eax+0x18]                        //    读 export 表
-0x8175387: imul [ebp+0x88] × 36                   // ③ import 表字节数 = 条目数 × 36（stride 0x24）
-0x817539a: call [edx+0x18]                        //    读 import 表
+0x8175367: imul edx, [ebp+0x7c], 0x1c             // ② IMPORT 表字节数 = ImportMap.Count × 0x1c（FObjectImport stride 28）
+0x8175372: call [eax+0x18]                        //    CountBytes(ImportMap.Count×0x1c, ImportMap.ArrayDim×0x1c)——字节计数非表读取（2026-12-20 T20-16 更正）
+0x8175387: imul [ebp+0x88] × 36                   // ③ EXPORT 表字节数 = ExportMap.Count × 36（FObjectExport stride 0x24）
+0x817539a: call [edx+0x18]                        //    CountBytes(ExportMap.Count×36, ExportMap.ArrayDim×36)——字节计数非表读取（2026-12-20 T20-16 更正）
 ```
-ULinker 字段（DWARF）：ImportMap@0x78、ExportMap@0x84；+0x7c/+0x80/+0x88/+0x8c 为这些 map 的计数子字段。
+ULinker 字段（DWARF）：ImportMap@0x78（TArray<FObjectImport>：Data@0x78/**Count@0x7c**/ArrayDim@0x80）、ExportMap@0x84（TArray<FObjectExport>：Data@0x84/**Count@0x88**/ArrayDim@0x8c）；FObjectImport byte_size=28=0x1c、FObjectExport byte_size=36=0x24。**[ebp+0x7c]=ImportMap.Count（IMPORT 非 export）、[ebp+0x88]=ExportMap.Count（EXPORT 非 import）——T20-15 首版两表归属互换，T20-16 更正。**
 
 **`ULinkerLoad::Serialize(void*,int) 0x08174fc0`（`Core/Src/UnLinker.cpp:899`）**：委托 `[this+0x4f4](Loader)->vtable[0x8]=Serialize`——ULinkerLoad 持 archive 于 **+0x4f4（Loader）**（DWARF：LazyLoaders@0x4e8、Loader@0x4f4）。与保存侧 `ULinkerSave::Serialize 0x08175100` 委托 `[this+0xe0]` 对称。
 
@@ -227,19 +227,25 @@ LoadPackage 0x0815b130
 
 **本步真改**：以 DWARF `addr2line -f -C -e` 补实 22 号 CSV 全部有地址行的 file/line（前缀 `/media/sf_POSTAL2PL/` 剥为仓库相对）。补实映射（addr2line 权威值）：
 
-| address | 函数 | file | line |
+**22 号 CSV 实有 13 有地址行**（2026-12-20 T20-16 区分：首版表混入 T20-14 散文地址，本步更正并补实值）：
+
+| address（22 CSV 行） | 函数 | file | line（addr2line 实值） |
 |---|---|---|---|
-| `08150ec0` | ConditionalPostLoad | Core/Src/UnObj.cpp | （入口，取 `08150eea` 同函数 `394`） |
+| `08150ec0` | ConditionalPostLoad 入口 | Core/Src/UnObj.cpp | 392 |
 | `08150eea` | ConditionalPostLoad 守卫 | Core/Src/UnObj.cpp | 394 |
-| `08150f0e` | ConditionalPostLoad call PostLoad | Core/Src/UnObj.cpp | （同函数） |
-| `08150f11` | ConditionalPostLoad bit29 检查 | Core/Src/UnObj.cpp | （同函数） |
-| `0814fff0` | UObject::PostLoad | Core/Src/UnObj.cpp | （addr2line 取实值） |
-| `08127b53` | UClass::PostLoad call | Core/Src/UnClass.cpp | （addr2line 取实值） |
-| `08151dec` | UObject::EndLoad call | Core/Src/UnObj.cpp | （addr2line 取实值） |
+| `08150f0e` | ConditionalPostLoad call PostLoad | Core/Src/UnObj.cpp | 397 |
+| `08150f11` | ConditionalPostLoad bit29 检查 | Core/Src/UnObj.cpp | 398 |
+| `0814fff0` | UObject::PostLoad | **Core/Inc/UnFile.h** | 203 |
+| `08127b53` | UClass::PostLoad call | Core/Src/UnClass.cpp | 929 |
+| `08151dec` | UObject::EndLoad call | Core/Src/UnObj.cpp | 2620 |
 | `081dca88` | PostLoadGame 派发 | Engine/Src/UnGame.cpp | 2328 |
-| `081dcb27` | DetailChange call | Engine/Src/UnGame.cpp | （addr2line 取实值） |
-| `081dc365`/`081dc3e4` | BeginPlay 循环 | Engine/Src/UnGame.cpp / EngineClasses.h | 2102 / 1036 |
-| `081d6fb7`/`081d7006`/`081d7023`/`081dcd7c`/`081dbf62` | LoadMap 各点 | Engine/Src/UnGame.cpp | 1524/1529/1530/2088/1744 |
+| `081dcb27` | DetailChange call | Engine/Src/UnGame.cpp | 2353 |
+| `081dc365` | PreBeginPlay 循环 | Engine/Src/UnGame.cpp | 2102 |
+| `081dc3e4` | BeginPlay 循环 | Engine/Inc/EngineClasses.h | 1036 |
+| `081dbf62` | TravelInfo 消费 | Engine/Src/UnGame.cpp | 1744 |
+| `081d7023` | DestroyActor(旧 PC) | Engine/Src/UnGame.cpp | 1530 |
+
+**非 22 CSV 地址（T20-14 报告散文，不在 CSV 映射表内）**：`081dc530`/`081dc5d5`/`081d6fb7`/`081d7006`/`081dcd7c`/`081dcf3a`——这些是 T20-14 报告正文引用的地址，**非 22 号 CSV 数据行**，首版误混入本表，本步移除。
 
 **报告「DWARF 填充」说法对齐**：T20-14 报告 §0 声称 file/line 已填——本步实查为全空，**本步真填补实**，使报告声称与实际对齐（不再声称填了实际全空）。22 号 CSV 仍 24 数据行、13 有地址/13 唯一、分项和=24（行数不变，file/line 列填充）。
 
