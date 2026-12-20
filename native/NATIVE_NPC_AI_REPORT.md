@@ -13,7 +13,7 @@
 
 ## 0. 执行摘要
 
-1. **AI 原生面普查（题眼）**：脚本侧 AI native 声明——`Controller.uc` **26 处** native + `AIController.uc` **2 处** native（含 `native;` 类声明），口径 = Engine 包 Controller/AIController 两类、rebuild/ 树实扫，分项和 26+2=28。注册表 08 号 CSV 交叉：AI 相关 **29 行**（register 25 + register_noop 4），分项和 25+4=29；register_noop（index=-1）为 Poll* latent 轮询系列，走名字分发；**未注册 = 0**（AI exec 全部在注册表）。符号计数：AAIController 13 方法（2 exec）/ AController 64 方法（27 exec）——与 05 CSV（12/56）差异如实报告（nm 全符号 vs 05 CSV 可能仅虚函数口径）。
+1. **AI 原生面普查（题眼；2026-12-20 T20-19 口径更正）**：脚本侧 AI native **函数声明**——`Controller.uc` **23 处** + `AIController.uc` **1 处** = **24**（口径 = Engine 包 Controller/AIController 两类、rebuild/ 树实扫、**仅函数声明**）。原报 26+2=28 混合了类声明/注释：Controller.uc 26 = 23 函数 + 2 类声明（18 native / 19 nativereplication）+ 1 注释（144）；AIController.uc 2 = 1 函数（21 WaitToSeeEnemy）+ 1 类声明（10 native;）。对账：24 函数声明 + 5 Poll/register_noop 相关 = 29 注册表行。注册表 08 号 CSV 交叉：AI 相关 **29 行**（register 25 + register_noop 4），分项和 25+4=29；register_noop（index=-1）4 个实为 **execEndClimbLadder/execFindPathTowardNearest/execInLatentExecution/execStopWaiting**（2026-12-20 T20-19 更正：原报误述为 Poll* 系列；Poll* 如 execPollMoveTo 0x081b8f90 是 register 有 index 501），走名字分发；**未注册 = 0**（AI exec 全部在注册表）。符号计数：AAIController 13 方法（2 exec）/ AController 64 方法（27 exec）——与 05 CSV（12/56）差异如实报告（nm 全符号 vs 05 CSV 可能仅虚函数口径）。
 2. **抽样核实（分层抽样 8 函数跨 4 类，不挑软柿子）**：感知（execCanSee thin wrapper / SeePawn 真实现 / LineOfSightTo 真实现）、移动 latent（execMoveTo 真实现 / execWaitToSeeEnemy latent）、寻路（execFindPathTo wrapper / FindPath 真实现 / execFindBestInventoryPath 真实现）、目标选取（execPickTarget）。**thin wrapper 与真实现均覆盖**：execCanSee=SeePawn 包装、execFindPathTo=FindPath 包装；真实现含 SeePawn（rand+LOS）、execMoveTo（setMoveTimer+ClearSerpentine+moveToward）、FindPath（APawn::findPathToward+SetPath）、execWaitToSeeEnemy（Focus=Enemy+latent 0x1ff）。
 3. **状态机与事件边界**：状态切换原生支撑 `UObject::GotoState 0x0813ca00`→`FindState 0x08150fe0`（FName→UState）；感知事件原生派发——HearNoise 经 `AActor::CheckNoiseHearing 0x081bd910`→`CanHear 0x081bd310`→ProcessEvent(ENGINE_HearNoise)、SeePlayer 经 `AController::ShowSelf 0x081bde90`→ProcessEvent(ENGINE_SeePlayer)；ENGINE_SeePlayer=FName("SeePlayer"@0x8460dfc)、ENGINE_HearNoise=FName("HearNoise"@0x8460e10)（UEngine::Init 动态构造）。
 4. **NPC 关键链一条走通**：感知（SeePawn/ShowSelf→ProcessEvent SeePlayer→脚本 event）→ 状态切换（GotoState 原生→FindState）→ 移动（execMoveTo→APawn::moveToward 0x08232820 / execWaitToSeeEnemy 设 Focus=Enemy+latent）；原生/脚本交界 = ProcessEvent（原生→脚本）+ exec*（脚本→原生）+ GotoState（脚本 state→原生状态机）。
@@ -43,7 +43,7 @@
 | 类别 | 计数 | 说明 |
 |---|---|---|
 | register（有 index） | **25** | execMoveTo(500)/execPollMoveTo(501)/execMoveToward(502)/... 等 |
-| register_noop（index=-1） | **4** | Poll* latent 轮询系列（execPollMoveTo/execPollMoveToward/execPollFinishRotation/execPollWaitForLanding/execPollWaitToSeeEnemy 等中 index=-1 者） |
+| register_noop（index=-1） | **4** | execEndClimbLadder(0x081bf6c0)/execFindPathTowardNearest(0x081bea20)/execInLatentExecution(0x081bc120)/execStopWaiting(0x081ba280)（2026-12-20 T20-19 更正：原报误述为 Poll* 系列；Poll* 如 execPollMoveTo 0x081b8f90 是 register 有 index 501） |
 | **分项和** | **29** | 25 + 4 = 29 |
 
 **注册/未注册/名字分发**：
@@ -75,7 +75,7 @@
 | ⑧ | execFindBestInventoryPath | 寻路 | **真实现** | `0x081be440` | APawn::findPathToward + SetPath（双段）+ inventory 权重 |
 | ⑨ | execPickTarget | 目标选取 | 真实现（部分展开） | `0x081ba300` | vtable[0x64] 调用（GProperty 区域）+ 拆箱 FireDir/projStart |
 
-**共 9 个函数（8 exec + 1 真实现 FindPath），跨 4 类**（感知 3 / 移动 2 / 寻路 3 / 目标 1）。
+**共 9 个函数（6 exec + 3 真实现，2026-12-20 T20-19 更正：原报「8 exec + 1 FindPath」错误），跨 4 类**（感知 3 / 移动 2 / 寻路 3 / 目标 1）；6 exec = execCanSee/execMoveTo/execWaitToSeeEnemy/execFindPathTo/execFindBestInventoryPath/execPickTarget，3 真实现 = SeePawn/LineOfSightTo/FindPath（非 exec 前缀）。
 
 **关键字段偏移（DWARF 实锤，AController）**：Pawn@0x268 / SightCounter@0x26c / FovAngle@0x270 / Enemy@0x2d8 / Focus@0x2b8 / MoveTarget@0x29c / Destination@0x2a0 / Stimulus@0x294 / MoveTimer@0x298。
 
@@ -206,7 +206,7 @@ AController::ShowSelf 0x081bde90:
 | `native/NATIVE_ENGINE_SERIALIZE_REPORT.md` | T20-15 残留旧表述五处更正（摘要/代码/对照表/验收表/结论） | ±若干行内容替换 |
 | `native/24_NATIVE_FNAME_CALLSITES.csv` | 补 3 行（FName 全局构造点 ENGINE_LostChild/SeePlayer/HearNoise；Destroyed 已有），21→24 数据行 | +3 行 |
 
-**diff 必须真的包含被修正文件**：本步 diff 含 4 文件（2 新增 + 2 修正）。**行数变化同步对账**：24 CSV 21→25（+4）；T20-15 报告行数变化见 diff stat；25 CSV 新增 20 行。
+**diff 必须真的包含被修正文件**：本步 diff 含 4 文件（2 新增 + 2 修正）。**行数变化同步对账**：24 CSV 21→24（+3，2026-12-20 T20-19 更正：原报「21→25（+4）」误写，实际 ENGINE_Destroyed 已有不重复补，仅 +3）；T20-15 报告行数变化见 diff stat；25 CSV 新增 20 行。
 
 ---
 
@@ -277,7 +277,7 @@ AController::ShowSelf 0x081bde90:
 
 ## 7. 结论
 
-1. **AI 原生面普查**：Controller.uc 26 + AIController.uc 2 = 28 native 声明（Engine 包两类）；注册表 29 行（register 25 + register_noop 4，未注册 0）；符号 AAIController 13（2 exec）/AController 64（27 exec）。
+1. **AI 原生面普查（2026-12-20 T20-19 口径更正）**：Controller.uc 23 函数 + AIController.uc 1 函数 = **24 native 函数声明**（Engine 包两类；原报 28 混合类声明/注释）；注册表 29 行（register 25 + register_noop 4，未注册 0；register_noop 4 = EndClimbLadder/FindPathTowardNearest/InLatentExecution/StopWaiting）；符号 AAIController 13（2 exec）/AController 64（27 exec）。
 2. **抽样核实（分层 9 函数跨 4 类）**：thin wrapper（execCanSee/execFindPathTo）与真实现（SeePawn rand+LOS / execMoveTo setMoveTimer+moveToward / FindPath findPathToward+SetPath / execWaitToSeeEnemy Focus=Enemy+latent 0x1ff）均覆盖；AController 字段偏移 DWARF 实锤（Pawn@0x268/Enemy@0x2d8/Focus@0x2b8 等）。
 3. **状态机/感知/寻路**：GotoState 0x0813ca00→FindState（状态切换原生支撑）；HearNoise 经 CheckNoiseHearing→CanHear→ProcessEvent、SeePlayer 经 ShowSelf→ProcessEvent（感知派发）；寻路 execFindPathTo→FindPath→APawn::findPathToward+SetPath。
 4. **NPC 关键链**：感知（ProcessEvent→脚本 event）→ 状态（GotoState 原生）→ 移动（execMoveTo→APawn::moveToward）；三交界 ProcessEvent/exec*/GotoState。
