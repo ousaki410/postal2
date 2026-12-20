@@ -1,0 +1,15 @@
+
+===== CreateExport sample #1 =====
+ecx            0x8a6ed30           145157424
+edx            0x1ecf              7887
+esi            0x8a2ea30           144894512
+edi            0x4ec               1260
+esp            0xffffbffc          0xffffbffc
+ebp            0x879eb20           0x879eb20
+#0  ULinkerLoad::CreateExport (this=this@entry=0x8a2ea30, Index=7887) at /media/sf_POSTAL2PL/Core/Src/UnLinker.cpp:686
+#1  0x08179014 in ULinkerLoad::Create (this=this@entry=0x8a2ea30, ObjectClass=ObjectClass@entry=0x879eb20, ObjectName=..., LoadFlags=LoadFlags@entry=9, Checked=Checked@entry=0) at /media/sf_POSTAL2PL/Core/Src/UnLinker.cpp:628
+#2  0x0815b42e in UObject::StaticLoadObject (ObjectClass=0x879eb20, InOuter=0x87af2b0, InOuter@entry=0x0, InName=0x862ac2e <appStaticString1024()::Results+509966> L"\107\141\155\145\105\156\147\151\156", <incomplete sequence \145>, InName@entry=0x8455960 L"\151\156\151\072\105\156\147\151\156\145\056\105\156\147\151\156\145\056\107\141\155\145\105\156\147\151\156", <incomplete sequence \145>, Filename=Filename@entry=0x0, LoadFlags=LoadFlags@entry=9, Sandbox=Sandbox@entry=0x0) at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:2431
+#3  0x0815b771 in LoadObject<UClass> (Sandbox=0x0, LoadFlags=9, Filename=0x0, Name=0x8455960 L"\151\156\151\072\105\156\147\151\156\145\056\105\156\147\151\156\145\056\107\141\155\145\105\156\147\151\156", <incomplete sequence \145>, Outer=0x0) at /media/sf_POSTAL2PL/Core/Inc/UnObjBas.h:1148
+#4  UObject::StaticLoadClass (BaseClass=0x8839ed0, InOuter=InOuter@entry=0x0, InName=InName@entry=0x8455960 L"\151\156\151\072\105\156\147\151\156\145\056\105\156\147\151\156\145\056\107\141\155\145\105\156\147\151\156", <incomplete sequence \145>, Filename=Filename@entry=0x0, LoadFlags=LoadFlags@entry=1, Sandbox=Sandbox@entry=0x0) at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:2474
+#5  0x0811a800 in InitEngine () at /media/sf_POSTAL2PL/SDLLaunch/Src/SDLLaunch.cpp:695
+#6  0x0810d483 in main (argc=1, argv=0xffffcf24) at /media/sf_POSTAL2PL/SDLLaunch/Src/SDLLaunch.cpp:1215

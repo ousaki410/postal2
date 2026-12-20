@@ -1,0 +1,16 @@
+===== ConditionalPostLoad sample #1 =====
+ecx            0xc                 12
+edx            0xd                 13
+esi            0x0                 0
+edi            0x0                 0
+#0  UObject::ConditionalPostLoad (this=0x8b1f1f0) at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:392
+#1  0x08151df1 in UObject::EndLoad () at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:2620
+#2  0x0815b3ae in UObject::StaticLoadObject (ObjectClass=ObjectClass@entry=0x88471f0, InOuter=0x967b640, InOuter@entry=0x0, InName=0xffffa4d6 L"\144\165\144\145\137\142\145\164\164\145\162\147\145\164\157\165\164\164", <incomplete sequence \141>, InName@entry=0xffffa4c0 L"\104\165\144\145\104\151\141\154\157\147\056\144\165\144\145\137\142\145\164\164\145\162\147\145\164\157\165\164\164", <incomplete sequence \141>, Filename=Filename@entry=0x0, LoadFlags=LoadFlags@entry=2, Sandbox=Sandbox@entry=0x0) at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:2436
+#3  0x0816709d in UObjectProperty::ImportText (this=0x8ce5120, Buffer=0x967531a L"", Data=Data@entry=0x9675360 "", PortFlags=PortFlags@entry=0) at /media/sf_POSTAL2PL/Core/Src/UnProp.cpp:893
+#4  0x08158bdf in UObject::LoadConfig (this=0x8a2d100, Propagate=Propagate@entry=0, Class=0x885a1b0, Class@entry=0x0, InFilename=0x88e7d3c L"\123\165\142\164\151\164\154\145", <incomplete sequence \163>, InFilename@entry=0x0) at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:858
+#5  0x0812a86d in UClass::Serialize (this=0x885a1b0, Ar=...) at /media/sf_POSTAL2PL/Core/Src/UnClass.cpp:1005
+#6  0x08175883 in ULinkerLoad::Preload (this=0x8a2e430, Object=0x885a1b0) at /media/sf_POSTAL2PL/Core/Src/UnLinker.cpp:666
+#7  0x08151d64 in UObject::EndLoad () at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:2603
+#8  0x0815b3ae in UObject::StaticLoadObject (ObjectClass=0x879eb20, InOuter=0x87af2b0, InOuter@entry=0x0, InName=0x862ac2e <appStaticString1024()::Results+509966> L"\040\105\156\147\151\156\145\056\120\141\154\145\164\164\145\070", <incomplete sequence \062>, InName@entry=0x8455960 L"\151\156\151\072\105\156\147\151\156\145\056\105\156\147\151\156\145\056\107\141\155\145\105\156\147\151\156", <incomplete sequence \145>, Filename=Filename@entry=0x0, LoadFlags=LoadFlags@entry=9, Sandbox=Sandbox@entry=0x0) at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:2436
+#9  0x0815b771 in LoadObject<UClass> (Sandbox=0x0, LoadFlags=9, Filename=0x0, Name=0x8455960 L"\151\156\151\072\105\156\147\151\156\145\056\105\156\147\151\156\145\056\107\141\155\145\105\156\147\151\156", <incomplete sequence \145>, Outer=0x0) at /media/sf_POSTAL2PL/Core/Inc/UnObjBas.h:1148
+this=0x0000000c

@@ -1,0 +1,19 @@
+[New LWP 3320339]
+[New LWP 3320338]
+[New LWP 3320335]
+[New LWP 3320331]
+[New LWP 3320330]
+[New LWP 3320329]
+[New LWP 3320328]
+[New LWP 3320327]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0xf755731b in ?? () from /lib32/libc.so.6
+The target architecture is set to "i386".
+=== scan GEngine+0x100..0x400 for Level/GameInfo/LevelInfo objects ===
+  [+0x110] obj=0x2c3153b0 vtable for ULevel + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x114] obj=0x24dad580 vtable for ULevel + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x17c] obj=0x2ba03290 vtable for APlayerController + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+/tmp/opencode/step3/gdb_scan2.gdb:17: Error in sourced command file:
+Cannot access memory at address 0x3f800000
+[Inferior 1 (process 3320322) detached]

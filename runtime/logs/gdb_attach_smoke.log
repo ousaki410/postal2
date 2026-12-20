@@ -1,0 +1,39 @@
+[New LWP 3318053]
+[New LWP 3318052]
+[New LWP 3318049]
+[New LWP 3318045]
+[New LWP 3318044]
+[New LWP 3318043]
+[New LWP 3318042]
+[New LWP 3318041]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0xf74d131b in ?? () from /lib32/libc.so.6
+The target architecture is set to "i386".
+=== INFERO ===
+  Num  Description       Connection           Executable        
+* 1    process 3318038   1 (native)           /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin 
+=== SYMBOL CHECK: anchors ===
+No symbol "ConditionalPostLoad" in current context.
+No symbol "_ZN7UObject16ConditionalPostLoadEPv" in current context.
+=== probe main symbols ===
+All functions matching regular expression "ULinkerLoad::CreateExport":
+
+File /media/sf_POSTAL2PL/Core/Src/UnLinker.cpp:
+685:	UObject *ULinkerLoad::CreateExport(int);
+All functions matching regular expression "UObject::FindFunctionChecked":
+
+File /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:
+793:	UFunction *UObject::FindFunctionChecked(FName, int);
+=== THREADS ===
+  Id   Target Id                                        Frame 
+* 1    Thread 0xf7434740 (LWP 3318038) "postal2-bin"    0xf74d131b in ?? () from /lib32/libc.so.6
+  2    Thread 0xe2cffb40 (LWP 3318053) "postal2-bin"    0xf74d131b in ?? () from /lib32/libc.so.6
+  3    Thread 0xe410cb40 (LWP 3318052) "postal2-:gdrv0" 0xf74d131b in ?? () from /lib32/libc.so.6
+  4    Thread 0xe68ffb40 (LWP 3318049) "postal2-bin"    0xf74d131b in ?? () from /lib32/libc.so.6
+  5    Thread 0xe78feb40 (LWP 3318045) "postal2-:shlo0" 0xf74d131b in ?? () from /lib32/libc.so.6
+  6    Thread 0xe80ffb40 (LWP 3318044) "postal2-bi:sh0" 0xf74d131b in ?? () from /lib32/libc.so.6
+  7    Thread 0xe8abeb40 (LWP 3318043) "postal2:disk$0" 0xf74d131b in ?? () from /lib32/libc.so.6
+  8    Thread 0xe95a8b40 (LWP 3318042) "postal2-bi:cs0" 0xf74d131b in ?? () from /lib32/libc.so.6
+  9    Thread 0xf7433b40 (LWP 3318041) "postal2-bin"    0xf74d131b in ?? () from /lib32/libc.so.6
+[Inferior 1 (process 3318038) detached]

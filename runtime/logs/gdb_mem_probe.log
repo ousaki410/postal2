@@ -1,0 +1,48 @@
+[New LWP 3318053]
+[New LWP 3318052]
+[New LWP 3318049]
+[New LWP 3318045]
+[New LWP 3318044]
+[New LWP 3318043]
+[New LWP 3318042]
+[New LWP 3318041]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0xf74d131b in ?? () from /lib32/libc.so.6
+The target architecture is set to "i386".
+=== GEngineMem (0x08751ed8) ===
+0x8751ed8 <GEngineMem>:	0x00000000	0x00000000	0x00010000	0x00000000
+=== GWindowManager (0x08598c20) ===
+0x8598c20 <GWindowManager>:	0x00000000	0x00000000	0x3043e3e0	0x3043e4cc
+=== ENGINE_BeginPlay FName (0x08637300) ===
+0x8637300 <ENGINE_BeginPlay>:	0x000006ba	0x00000602
+=== probe UGameEngine vtable via PrivateStaticClass ===
+0x86374f0 <_ZN11UGameEngine18PrivateStaticClassE>:	0x0a7d7ee0	0x00000000	0x00000000	0x00000000
+=== backtrace main thread ===
+#0  0xf74d131b in ?? () from /lib32/libc.so.6
+#1  0xf74c49c9 in ?? () from /lib32/libc.so.6
+#2  0xf74c4a80 in ?? () from /lib32/libc.so.6
+#3  0xf755248f in poll () from /lib32/libc.so.6
+#4  0xf6a94dbd in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/libxcb.so.1
+#5  0xf6a97506 in xcb_wait_for_special_event () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/libxcb.so.1
+#6  0xf68ae192 in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/libGLX_mesa.so.0
+#7  0xf68ae3db in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/libGLX_mesa.so.0
+#8  0xf68afb07 in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/libGLX_mesa.so.0
+#9  0xf68b0ffa in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/libGLX_mesa.so.0
+#10 0xf4c079b5 in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/dri/radeonsi_dri.so
+#11 0xf4c07b3f in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/dri/radeonsi_dri.so
+#12 0xf4c0abea in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/dri/radeonsi_dri.so
+#13 0xf4cd9e52 in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/dri/radeonsi_dri.so
+#14 0xf4cda9d2 in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/dri/radeonsi_dri.so
+#15 0xf4cb3ac5 in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/dri/radeonsi_dri.so
+#16 0xf4ea4ac5 in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/dri/radeonsi_dri.so
+#17 0xf4f2b087 in ?? () from /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs/dri/radeonsi_dri.so
+#18 0x08367ad0 in FOpenGLRenderInterface::Clear (this=0x302f1d04, UseColor=UseColor@entry=0, Color=Color@entry=..., UseDepth=UseDepth@entry=1, Depth=Depth@entry=1, UseStencil=UseStencil@entry=1, Stencil=4294967295) at /media/sf_POSTAL2PL/OpenGLDrv/Src/OpenGLRenderInterface.cpp:330
+#19 0x081de684 in UGameEngine::Draw (this=0xb567240, Viewport=0x3037b270, Blit=1, HitData=0x0, HitSize=0x0) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:2431
+#20 0x0835a7c4 in USDLViewport::Repaint (this=0x3037b270, Blit=1) at /media/sf_POSTAL2PL/SDLDrv/Src/SDLViewport.cpp:667
+#21 0x08359de2 in USDLClient::Tick (this=0x25ac8cc0) at /media/sf_POSTAL2PL/SDLDrv/Src/SDLClient.cpp:283
+#22 0x081dd92d in UGameEngine::Tick (this=0xb567240, DeltaSeconds=0.0168656819) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:2783
+#23 0x08120b42 in CMainLoop::RunLoop (this=this@entry=0x21e2e9d0) at /media/sf_POSTAL2PL/SDLLaunch/Src/SDLLaunch.cpp:313
+#24 0x0811a991 in MainLoop (Engine=Engine@entry=0xb567240) at /media/sf_POSTAL2PL/SDLLaunch/Src/SDLLaunch.cpp:534
+#25 0x0810d4ec in main (argc=1, argv=0xff98a2f4) at /media/sf_POSTAL2PL/SDLLaunch/Src/SDLLaunch.cpp:1242
+[Inferior 1 (process 3318038) detached]

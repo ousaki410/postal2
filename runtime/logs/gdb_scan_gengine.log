@@ -1,0 +1,26 @@
+[New LWP 3320339]
+[New LWP 3320338]
+[New LWP 3320335]
+[New LWP 3320331]
+[New LWP 3320330]
+[New LWP 3320329]
+[New LWP 3320328]
+[New LWP 3320327]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0xf755731b in ?? () from /lib32/libc.so.6
+The target architecture is set to "i386".
+GEngine = 0x0a7041e0
+vtable: vtable for UGameEngine + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+=== scan GEngine+0..0x100 for heap pointers, resolve vtable ===
+  [+0x00] obj=0x0847cca8 vtable=UObject::QueryInterface(FGuid const&, void**) in section .text of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x08] obj=0x1561bc80 vtable=vtable for USound + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x18] obj=0x098e7fd0 vtable=vtable for UPackage + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x24] obj=0x09974ee0 vtable=vtable for UClass + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x28] obj=0x0847cdb4 vtable=non-virtual thunk to UGameEngine::Exec(wchar_t const*, FOutputDevice&) in section .text of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x2c] obj=0x238675d0 vtable=vtable for UPrimitive + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x30] obj=0x24c65ba0 vtable=vtable for USDLClient + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x34] obj=0x3116c150 vtable=vtable for UALAudioSubsystem + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x38] obj=0x2f48ebc0 vtable=vtable for UOpenGLRenderDevice + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x3c] obj=0x2e077af0 vtable=vtable for USteam + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+[Inferior 1 (process 3320322) detached]

@@ -1,0 +1,42 @@
+
+===== FindFunctionChecked sample #1 =====
+ecx(this?)=0x-88d88a0  edx=0x23bce980  esi=0x29989a20
+#0  UObject::FindFunctionChecked (this=this@entry=0x29989a20, InName=..., Global=Global@entry=0) at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:794
+#1  0x081f264b in AActor::eventPreBeginPlay (this=0x29989a20) at /media/sf_POSTAL2PL/Engine/Inc/EngineClasses.h:1032
+#2  ULevel::SpawnActor (this=0x23c720e0, Class=Class@entry=0x8869f00, InName=InName@entry=..., Location=..., Rotation=..., Template=0x8c66f20, Template@entry=0x0, bNoCollisionFail=bNoCollisionFail@entry=0, bRemoteOwned=bRemoteOwned@entry=0, Owner=Owner@entry=0x0, Instigator=Instigator@entry=0x0, SpawnSkin=SpawnSkin@entry=0x0, PropertyText=..., PropertyValue=...) at /media/sf_POSTAL2PL/Engine/Src/UnLevAct.cpp:168
+#3  0x081dd150 in UGameEngine::LoadMap (this=this@entry=0x95bd0f0, URL=..., OutURL=OutURL@entry=0x0, Pending=Pending@entry=0x0, TravelInfo=TravelInfo@entry=0x0, Error=...) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:1954
+#4  0x081d438d in UGameEngine::Init (this=0x95bd0f0) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:475
+
+===== FindFunctionChecked sample #2 =====
+ecx(this?)=0x087a9520  edx=0x23bce980  esi=0x29989a20
+#0  UObject::FindFunctionChecked (this=this@entry=0x29989a20, InName=..., Global=Global@entry=0) at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:794
+#1  0x081f268c in AActor::eventBeginPlay (this=0x29989a20) at /media/sf_POSTAL2PL/Engine/Inc/EngineClasses.h:1036
+#2  ULevel::SpawnActor (this=0x23c720e0, Class=Class@entry=0x8869f00, InName=InName@entry=..., Location=..., Rotation=..., Template=0x8c66f20, Template@entry=0x0, bNoCollisionFail=bNoCollisionFail@entry=0, bRemoteOwned=bRemoteOwned@entry=0, Owner=Owner@entry=0x0, Instigator=Instigator@entry=0x0, SpawnSkin=SpawnSkin@entry=0x0, PropertyText=..., PropertyValue=...) at /media/sf_POSTAL2PL/Engine/Src/UnLevAct.cpp:173
+#3  0x081dd150 in UGameEngine::LoadMap (this=this@entry=0x95bd0f0, URL=..., OutURL=OutURL@entry=0x0, Pending=Pending@entry=0x0, TravelInfo=TravelInfo@entry=0x0, Error=...) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:1954
+#4  0x081d438d in UGameEngine::Init (this=0x95bd0f0) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:475
+
+===== FindFunctionChecked sample #3 =====
+ecx(this?)=0x23c720e0  edx=0x00000000  esi=0x29989a20
+#0  UObject::FindFunctionChecked (this=this@entry=0x29989a20, InName=..., Global=Global@entry=0) at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:794
+#1  0x081f27c6 in AActor::eventPostBeginPlay (this=0x29989a20) at /media/sf_POSTAL2PL/Engine/Inc/EngineClasses.h:1018
+#2  ULevel::SpawnActor (this=0x23c720e0, Class=Class@entry=0x8869f00, InName=InName@entry=..., Location=..., Rotation=..., Template=0x8c66f20, Template@entry=0x0, bNoCollisionFail=bNoCollisionFail@entry=0, bRemoteOwned=bRemoteOwned@entry=0, Owner=Owner@entry=0x0, Instigator=Instigator@entry=0x0, SpawnSkin=SpawnSkin@entry=0x0, PropertyText=..., PropertyValue=...) at /media/sf_POSTAL2PL/Engine/Src/UnLevAct.cpp:201
+#3  0x081dd150 in UGameEngine::LoadMap (this=this@entry=0x95bd0f0, URL=..., OutURL=OutURL@entry=0x0, Pending=Pending@entry=0x0, TravelInfo=TravelInfo@entry=0x0, Error=...) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:1954
+#4  0x081d438d in UGameEngine::Init (this=0x95bd0f0) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:475
+
+===== FindFunctionChecked sample #4 =====
+ecx(this?)=0x087a9520  edx=0x00000006  esi=0x29989a20
+#0  UObject::FindFunctionChecked (this=this@entry=0x29989a20, InName=..., Global=Global@entry=0) at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:794
+#1  0x081f2812 in AActor::eventSetInitialState (this=0x29989a20) at /media/sf_POSTAL2PL/Engine/Inc/EngineClasses.h:994
+#2  ULevel::SpawnActor (this=0x23c720e0, Class=Class@entry=0x8869f00, InName=InName@entry=..., Location=..., Rotation=..., Template=0x8c66f20, Template@entry=0x0, bNoCollisionFail=bNoCollisionFail@entry=0, bRemoteOwned=bRemoteOwned@entry=0, Owner=Owner@entry=0x0, Instigator=Instigator@entry=0x0, SpawnSkin=SpawnSkin@entry=0x0, PropertyText=..., PropertyValue=...) at /media/sf_POSTAL2PL/Engine/Src/UnLevAct.cpp:210
+#3  0x081dd150 in UGameEngine::LoadMap (this=this@entry=0x95bd0f0, URL=..., OutURL=OutURL@entry=0x0, Pending=Pending@entry=0x0, TravelInfo=TravelInfo@entry=0x0, Error=...) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:1954
+#4  0x081d438d in UGameEngine::Init (this=0x95bd0f0) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:475
+
+===== FindFunctionChecked sample #5 =====
+ecx(this?)=0x0886a8d0  edx=0x0886a8d0  esi=0x29989a20
+#0  UObject::FindFunctionChecked (this=this@entry=0x29989a20, InName=..., Global=Global@entry=0) at /media/sf_POSTAL2PL/Core/Src/UnObj.cpp:794
+#1  0x081f28da in AActor::eventPostNetBeginPlay (this=0x29989a20) at /media/sf_POSTAL2PL/Engine/Inc/EngineClasses.h:990
+#2  ULevel::SpawnActor (this=0x23c720e0, Class=Class@entry=0x8869f00, InName=InName@entry=..., Location=..., Rotation=..., Template=0x8c66f20, Template@entry=0x0, bNoCollisionFail=bNoCollisionFail@entry=0, bRemoteOwned=bRemoteOwned@entry=0, Owner=Owner@entry=0x0, Instigator=Instigator@entry=0x0, SpawnSkin=SpawnSkin@entry=0x0, PropertyText=..., PropertyValue=...) at /media/sf_POSTAL2PL/Engine/Src/UnLevAct.cpp:222
+#3  0x081dd150 in UGameEngine::LoadMap (this=this@entry=0x95bd0f0, URL=..., OutURL=OutURL@entry=0x0, Pending=Pending@entry=0x0, TravelInfo=TravelInfo@entry=0x0, Error=...) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:1954
+#4  0x081d438d in UGameEngine::Init (this=0x95bd0f0) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:475
+
+=== FindFunctionChecked TOTAL hits in window: 122305 ===

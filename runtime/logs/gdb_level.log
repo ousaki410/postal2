@@ -1,0 +1,26 @@
+[New LWP 3320339]
+[New LWP 3320338]
+[New LWP 3320335]
+[New LWP 3320331]
+[New LWP 3320330]
+[New LWP 3320329]
+[New LWP 3320328]
+[New LWP 3320327]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0xf755731b in ?? () from /lib32/libc.so.6
+The target architecture is set to "i386".
+ULevel @ 0x2c3153b0 vtable: vtable for ULevel + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+=== scan ULevel+0..0x200 for LevelInfo/GameInfo/Controller pointers ===
+  [+0x000] obj=0x08482928 UObject::QueryInterface(FGuid const&, void**) in section .text of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x008] obj=0x24e2d560 vtable for UIntProperty + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x010] obj=0x2c30c400 vtable for ULinkerLoad + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x018] obj=0x2c30c280 vtable for UPackage + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x024] obj=0x09961250 vtable for UClass + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x028] obj=0x08482a50 non-virtual thunk to ULevel::NotifyAcceptingConnection() in section .text of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x038] obj=0x2c3153b0 vtable for ULevel + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x040] obj=0x0a7041e0 vtable for UGameEngine + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+  [+0x08c] obj=0x2c32e2d0 vtable for UModel + 8 in section .rodata of /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/postal2-bin
+/tmp/opencode/step3/gdb_level.gdb:19: Error in sourced command file:
+Cannot access memory at address 0x8c9f000
+[Inferior 1 (process 3320322) detached]

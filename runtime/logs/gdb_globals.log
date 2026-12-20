@@ -1,0 +1,28 @@
+[New LWP 3320339]
+[New LWP 3320338]
+[New LWP 3320335]
+[New LWP 3320331]
+[New LWP 3320330]
+[New LWP 3320329]
+[New LWP 3320328]
+[New LWP 3320327]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0x0811435c in _wcsicmp (String1=0xffcaab30 L"\107\105\124\103\125\122\122\105\116\124\122\105", <incomplete sequence \123>, String2=0x216b72fc L"\167\155\137\154\171\151\156\147\137\150\145\144\151\144\151\164\151\163\141\167\166", <incomplete sequence \061>) at /media/sf_POSTAL2PL/SDLLaunch/Src/../../Core/Src/UnUnix.cpp:520
+
+warning: 520	/media/sf_POSTAL2PL/SDLLaunch/Src/../../Core/Src/UnUnix.cpp: 没有那个文件或目录
+The target architecture is set to "i386".
+=== GLoadedEngine (0x08741d60) ===
+0x8741d60 <GLoadedEngine>:	0x00000000
+=== GLastLevel (0x08594420) ===
+0x8594420 <GLastLevel>:	0x00740053
+=== GEnginePackage (0x0855ad7c) ===
+0x855ad7c <GEnginePackage>:	0x006e0045
+=== GLoadedFPSGame (0x087826bc) ===
+0x87826bc <GLoadedFPSGame>:	0x00000000
+=== resolve GLoadedEngine value vtable ===
+GLoadedEngine = 0x00000000
+ >Invalid argument syntax
+Cannot access memory at address 0x0
+This command cannot be used at the top level.
+[Inferior 1 (process 3320322) detached]
