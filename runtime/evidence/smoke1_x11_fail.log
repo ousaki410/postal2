@@ -1,0 +1,18 @@
+[launch] copying game to runtime/gamecopy (first run) ...
+[launch] cwd=/home/ou/Projects/postal_rebuilt/runtime/gamecopy/System
+[launch] starting 2026-12-20T21:18:19+08:00
+ReadToken: Bad quoted string
+ReadToken: Bad quoted string
+POSTAL 2 Build Apr 17 2023 16:41:07
+
+OS: Parrot Security 6.3 (lorikeet)
+CPU: AuthenticAMD Unknown processor @ 3493 MHz
+Video: No Video
+Level: None
+
+Couldn't initialize SDL: x11 not available
+
+
+History: USDLClient::USDLClient <- UGameEngine::Init <- InitEngine
+
+Exiting due to error
