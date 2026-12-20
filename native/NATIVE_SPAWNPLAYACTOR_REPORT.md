@@ -339,7 +339,7 @@ T20-04 已列 `TravelInv` 相关类；本步逐类实扫补齐 file:line（8 类
 
 ### 5.3 GUR-061 分界更新
 
-静态路径显示 TravelInv+GameState carrier 为索引重建机制；指针同一性/守恒仍须运行时（§3.4，措辞与证据等级对齐）。本步静态可判：SpawnPlayActor 不转移库存、不序列化库存；LoadMap 旧关卡演员销毁/保留标志位；新关卡演员重建；脚本 `TravelInv`+`GameState` 载体为索引重建机制。**仍须运行时**：跨层指针同一性/守恒；`bLoadedSavedGame` 实际取值；运行时实际接受结果与派发并发/重入。
+静态路径显示 TravelInv+GameState carrier 为库存跨旅行载体（机制未验证）；指针同一性/守恒仍须运行时（§3.4，措辞与证据等级对齐，2026-12-20 T20-13 附带修正降级）。本步静态可判：SpawnPlayActor 不转移库存、不序列化库存；LoadMap 旧关卡演员销毁/保留标志位；新关卡演员重建；脚本 `TravelInv`+`GameState` 载体为库存跨旅行载体。**仍须运行时**：跨层指针同一性/守恒；`bLoadedSavedGame` 实际取值；运行时实际接受结果与派发并发/重入。
 
 ### 5.4 与相邻 T20 的边界
 
@@ -371,7 +371,7 @@ T20-04 已列 `TravelInv` 相关类；本步逐类实扫补齐 file:line（8 类
 | 脚本 TravelPreAccept/PostAccept 实现 | 逐类 file:line | §2.4（3 类 Pre；20 类 Post） | ✅ |
 | TravelInv 相关类 | T20-04 对账 | §2.6（保留原结论） | ✅ |
 | LoadMap travel 路径 | 两条分支+旧 actor 处置+新 actor 时机 | §3 | ✅ |
-| GUR-061 回收 | 索引重建 vs 指针直传分界 | §3.4（证伪直传，索引重建成立） | ✅ |
+| GUR-061 回收 | 载体传递机制分界 | §3.4（载体传递机制未验证；不宣称按索引重建/非指针直传，2026-12-20 T20-13 降级） | ✅ |
 | 脚本旅行入口对照 | 计数+execClientTravel 注册 | §4（22/36/5 与 T20-01 一致） | ✅ |
 | GUR-031/033/034/068 | 逐条判定 | §5.1 | ✅ |
 | GUR-009/010/047/050 | 沿用第 11 步 | §5.2 | ✅ |
@@ -385,7 +385,7 @@ T20-04 已列 `TravelInv` 相关类；本步逐类实扫补齐 file:line（8 类
 1. `SpawnPlayActor` 运行时实际接受结果（哪些类被接受/拒绝）**未验证**；静态规则（URL 选项 N → 哈希 → FAcceptInfo → Pre/PostAccept）已给指令级证据。
 2. `TravelPreAccept`/`TravelPostAccept` 运行时派发顺序/并发/重入**未验证**；静态顺序（§2.2 七步）已给指令级证据。
 3. `LoadMap` 旧关卡演员销毁/保留标志位的运行时取值**未验证**；静态标志位判定（`[actor+0x29]` bit4、`[actor+0x28]` bits0/2）已给指令级证据。
-4. `GUR-061` 跨层指针同一性/守恒、`bLoadedSavedGame` 实际取值**未验证**；索引重建机制静态显示；指针同一性/守恒仍须运行时。
+4. `GUR-061` 跨层指针同一性/守恒、`bLoadedSavedGame` 实际取值**未验证**；TravelInv+GameState 载体为库存跨旅行载体（传递机制未验证，2026-12-20 T20-13 降级）；指针同一性/守恒仍须运行时。
 5. 5 个 `.upkg` 未解包（若 rebuild 树含），仅二进制 grep；不下载工具，不解包。
 6. 不修改任何封存证据或源码；本轮改动仅 `native/`。
 
@@ -397,7 +397,7 @@ T20-04 已列 `TravelInv` 相关类；本步逐类实扫补齐 file:line（8 类
 2. **Travel 回调派发**：PreAccept（`0x081f3d70`）与 PostAccept（`0x081f3d20`）均为 void 事件，**PreAccept 返回值不影响接受判定，PostAccept 不可拒绝**；派发顺序七步（§2.2）；FName 全局符号 `ENGINE_TravelPreAccept 0x86372f4` / `ENGINE_TravelPostAccept 0x86372f0` / `ENGINE_PostLogin 0x86372b0` / `ENGINE_AcceptInventory 0x8637320`。
 3. **LoadMap travel 路径**：本地旅行经 SpawnPlayActor（`0x81db028`）；`?load=` 经 SpawnViewActor（`0x81dbaa9`）；旧关卡演员按标志位销毁/保留；新关卡演员重建；GameInfo 生成经 SpawnActor（vtable+0xb4 `0x81dd01e`）。
 4. **脚本对照**：`ClientTravel` 22 / `SendPlayerTo` 36 / `SendPlayerEx` 5 调用（与 T20-01 一致）；`execClientTravel` 注册 slot 6、callsite `0811231f`；链 `execClientTravel → PreClientTravel → SetClientTravel(0x081d6320)`。
-5. **GUR-061**：静态路径显示索引重建机制；指针同一性/守恒仍须运行时。
+5. **GUR-061**：静态路径显示 TravelInv+GameState 载体为库存跨旅行载体（传递机制未验证，2026-12-20 T20-13 降级）；指针同一性/守恒仍须运行时。
 6. **GUR-031/033/034/068**：静态规则/顺序/分支/清单闭合；运行时接受结果、派发并发、对象身份、原生映射未验证。
 
 ---
