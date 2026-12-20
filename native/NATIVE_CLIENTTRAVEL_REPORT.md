@@ -20,7 +20,7 @@
 5. **旧 PC 销毁时序（新发现，T20-08 未覆盖）**：LoadMap **Viewports 循环**（`0x81d6fb7`）遍历 `Client->Viewports`，清 `Viewport->Actor`，然后 `DestroyActor(旧 Pawn)`（Pawn 存在）或 `DestroyActor(旧 PC)`（Pawn 空）。此循环在 LoadMap 主 fall-through 路径，**先于** Entr 分支 `SpawnPlayActor`（`0x81db028`，新 PC/Pawn 生成）。Browse 不销毁旧 PC（`+0xac` 调用 0 处），仅 `MatchViewportsToActors` 匹配新关卡。
 6. **UE2 vtable 布局坐实**：`vptr = vtable_symbol + 8`（跳过 offset-to-top + typeinfo）。验证：UGameEngine vtable symbol `0x847cca0`，Browse 在 symbol+`0xe0`、LoadMap symbol+`0xe4`、SetClientTravel symbol+`0xb8`；T20-01/T20-10 记录 Browse=vtable+`0xd8`、LoadMap=+`0xdc`、SetClientTravel=+`0xb0`（以 vptr 为基准全部吻合）。**前步 vtable 偏移记录正确，无需修正**（本步曾疑 T20-06/08 DestroyActor=+`0xac` 有误，经坐实记录无误）。
 7. **载体存活静态依据**：ExportTravel（Tick）捕获 Pawn+Inventory 链（含 GameState）到 TMap，**先于** LoadMap 旧 PC 销毁；TMap 经 Browse TravelInfo 传入 LoadMap，LoadMap 消费后清空（`0x81dbf62` 迭代 `GLevel+0xe0` 析构 FString）。GameState actor 恢复是脚本层（PostTravel/FindInventoryType），原生层仅传递 TMap。
-8. **脚本对照**：ClientTravel 活跃调用 **22 处**（与 T20-01 计数 22 对齐）：LITERAL 3 / CONCAT 8 / VARIABLE 11 = 22；TravelType 实参 TRAVEL_Relative 6 / TRAVEL_Absolute 16 = 22。SendPlayerEx 活跃 5（与 T20-01 对齐）；SendPlayerTo 本步实扫 40（T20-01 记 36，口径差异如实报告）。
+8. **脚本对照**：ClientTravel 活跃调用 **22 处**（与 T20-01 计数 22 对齐）：LITERAL 3 / CONCAT 8 / VARIABLE 11 = 22；TravelType 实参 TRAVEL_Relative 6 / TRAVEL_Absolute 16 = 22。SendPlayerEx 活跃 5（与 T20-01 对齐）；SendPlayerTo 活跃 **36**（与 T20-01 对齐；2026-12-20 T20-14 附带修正：前版误计 40，多计 4 处块注释 `/* */` 内非活跃行 AWGameSP.uc:62/64 + AWPGameInfo.uc:96/98）。
 9. **GUR-023 静态可答**：DestroyActor 内 `PostScriptDestroyed`（vtable+`0xb0`）调用点 `0x81f0b5c`，守卫 = `!bDeleted(&0x28&0x10==0) && Class 有效([ebx+0xc]!=0) && 某位 clear`。
 
 ---
@@ -278,7 +278,7 @@ P2GameInfoSingle.SendPlayerTo @2345
 
 | 函数 | 本步实扫活跃 | T20-01 记录 | 差异说明 |
 |---|---|---|---|
-| SendPlayerTo | 40 | 36（出现 38） | 本步剥离 function 声明/注释（GameState.uc:63/73、P2GameInfoSingle.uc:2285）+ Log 字符串（`Log(self@"SendPlayerTo():...")` 2 处）后 40；T20-01 口径更严（36）。**口径差异，非机制差异。** |
+| SendPlayerTo | **36**（2026-12-20 T20-14 更正） | 36（出现 38） | **对齐**。前版（T20-13 首版）误计 40：漏剥块注释 `/* */`，多计 4 处非活跃行（`GameTypes/Classes/AWGameSP.uc:62/64` + `GameTypes/Classes/AWPGameInfo.uc:96/98`，均在 `/* */` 块注释内）；另排除 2 处 Log 字符串（`P2GameInfoSingle.uc:2459/2505`）。块注释感知重数 = 36（Postal2Game 23 / Shell 8 / GameTypes 2 / MoreGame 1 / AWShell 1 / PostalArcade 1，分项和=36），与 T20-01 一致。 |
 | SendPlayerEx | 5 | 5（出现 8） | **对齐** |
 
 ---
@@ -355,7 +355,7 @@ P2GameInfoSingle.SendPlayerTo @2345
 | DestroyActor vtable 偏移 | 坐实 | §2.4（vptr=vtable_symbol+8；前步记录正确无需修正） | ✅ |
 | 载体存活保证 | 静态依据或断点 | §2.6（ExportTravel 先于销毁；GameState actor 恢复是脚本层；机制未验证） | ✅ |
 | 脚本 ClientTravel 22 处 | file:line+形态分类 | §3.1（LITERAL 3/CONCAT 8/VARIABLE 11=22，与 T20-01 对齐） | ✅ |
-| SendPlayerTo/Ex 链复核 | 与 T20-01 对齐 | §3.2（链一致；SendPlayerEx 5=5；SendPlayerTo 40 vs 36 口径差异如实报） | ✅ |
+| SendPlayerTo/Ex 链复核 | 与 T20-01 对齐 | §3.2（链一致；SendPlayerEx 5=5；SendPlayerTo 36=36 对齐，2026-12-20 T20-14 更正前版 40 误计） | ✅ |
 | 附带修正真改 | diff 含被改文件 | §4（19 CSV 行 38 + T20-08 行 342/374/388/400 真改；2 新增 + 2 修正 = 4 文件） | ✅ |
 | GUR-059/017/023/027 | 逐条清单 | §5.1（GUR-023 静态可答；059/017 缩小范围；027 不涉及） | ✅ |
 | T20-14/T20-20 边界 | 指出前置 | §5.2 | ✅ |
@@ -370,7 +370,7 @@ P2GameInfoSingle.SendPlayerTo @2345
 2. **`.usa` 中 UFunction 实际绑定未验证**：execClientTravel 名字分发要求 `.usa` 中该 UFunction 的 Func index 为 0；未读/写/删 `.usa`。
 3. **TravelType 各值在 FURL ctor 内的具体分支未逐指令展开**（ctor 体量大，实扫后部分断链）；TravelType 对 URL 解析的实际影响未运行时验证。
 4. **GameState/Inventory 载体传递机制未验证**：ExportTravel 捕获到 TMap 是静态事实；载体恢复（索引重建 vs 指针直传）、跨层指针同一性/守恒仍须运行时（与 T20-12 GUR-061 降级口径一致）。
-5. **脚本侧计数为静态实扫**：`rebuild/` 树 `.uc` grep，SendPlayerTo 40 vs T20-01 36 为口径差异；运行时行为未验证。
+5. **脚本侧计数为静态实扫**：`rebuild/` 树 `.uc` grep（块注释 `/* */` 感知），SendPlayerTo 36 与 T20-01 对齐（前版 40 误计已更正，2026-12-20 T20-14）；运行时行为未验证。
 6. **GUR-059 远程投递、GUR-017 全销毁路径、GUR-027 PRI/GRI** 仍须运行时/专项分析。
 7. 不修改任何封存证据或源码；本轮改动仅 `native/`。
 
@@ -384,7 +384,7 @@ P2GameInfoSingle.SendPlayerTo @2345
 4. **旧 PC 销毁时序（新发现）**：LoadMap Viewports 循环（`0x81d6fb7`）销毁旧 Pawn/PC，**先于** Entr 分支 SpawnPlayActor（`0x81db028`）生成新 PC/Pawn；Browse 不销毁旧 PC。
 5. **vtable 布局**：UE2 vptr=vtable_symbol+8；前步 T20-06/08 偏移记录正确，无需修正。
 6. **载体存活**：ExportTravel（Tick）捕获 Inventory（含 GameState）到 TMap，先于旧 PC 销毁；GameState actor 恢复是脚本层；机制未验证。
-7. **脚本对照**：ClientTravel 22 处（LITERAL 3/CONCAT 8/VARIABLE 11，与 T20-01 对齐）；SendPlayerEx 5=5；SendPlayerTo 40 vs 36 口径差异如实报。
+7. **脚本对照**：ClientTravel 22 处（LITERAL 3/CONCAT 8/VARIABLE 11，与 T20-01 对齐）；SendPlayerEx 5=5；SendPlayerTo 36=36 与 T20-01 对齐（前版 40 误计已更正，2026-12-20 T20-14）。
 8. **GUR**：GUR-023 静态可答（PostScriptDestroyed 守卫坐实）；GUR-059/017 缩小范围；GUR-027 不涉及。
 
 ---
