@@ -15,3 +15,8 @@ __pycache__/
 # OS/editor noise
 .DS_Store
 *.swp
+
+# 运行时验证：i386 库二进制 stash（225M，可重建，不入库）
+/runtime/i386libs_stash/
+/runtime/gamecopy/
+
