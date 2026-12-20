@@ -16,7 +16,7 @@
 1. **bit24 守卫位设置点（题眼，回收 T20-14 断链）——坐实**：`ULinkerLoad::CreateExport 0x08178a60` 内 `0x8178cc8 and edx,0x067f00a5`（=RF_LoadContextFlags 掩码）+ `0x8178cce or edx,0x1000200`（置 **bit24=0x1000000** + bit9=0x200 RF_Final）→ flags 参数 → `StaticConstructObject` → `StaticAllocateObject`（flags=[ebp+0x14] 第 4 参数）→ `0x81595fa mov [esi+0x1c],eax` 写 ObjectFlags。**T20-14 断链原因明确**：bit24 经 **flags 参数间接置位**，非 `or [reg+0x1c],0x1000000` 直接指令（全 ELF 该直接指令 = 0 处）。**唯一性**：全 ELF `or 0x1000200`（bit24+bit9）仅 `0x8178cce` 1 处。
 2. **DWARF EObjectFlags 跨 CU 不一致判定**：主枚举（DWARF line 9422）bit24=`RF_Destroyed`、bit25=`RF_NeedPostLoad`；**移位枚举**（line 9504，另一编译单元）bit24=`RF_NeedPostLoad`、bit23=`RF_Destroyed`。运行时 bit24 用作 PostLoad 守卫（ConditionalPostLoad `test 0x1000000`）→ **移位枚举命名与运行时一致，主枚举命名不一致**；判定为**枚举版本不一致（头文件差异/陈旧），非位复用**，运行时语义以反汇编为准（bit24=PostLoad-need）。「位值整体移位 1」系值关系观察描述非移位机制证明（2026-12-20 T20-16 降级）。T20-14「RF_Destroyed 语义不符」根因即此。
 3. **FArchive 读写分发**：vtable `vptr=symbol+8`；`Serialize(void*,int)` 在 **vptr+0x08**（base stub `repz ret`，实现在子类）；`operator<<` 经 `[vptr+0x08]` 分发（`operator<<(FNameEntry&)` `call [eax+0x8]`）。**IsLoading/IsSaving 字段偏移（DWARF）：ArIsLoading@0x10、ArIsSaving@0x14**（另 ArIsTrans@0x18、ArIsPersistent@0x1c、ArVer@0x4，byte_size=60）。FileReader/Writer/CountMem 差异：Serialize 各子类自实现；vptr+0x18=CountBytes（stub，唯 FArchiveCountMem 覆盖 0x081600f0 用于 size 计算）。
-4. **ULinkerLoad::Serialize 链**：`ULinkerLoad::Serialize(FArchive&) 0x081755d0` → `ULinker::Serialize 0x08175320`（`UObject::Serialize 0x08153250` 读包 header → export 表 [ebp+0x7c]×0x1c → import 表 [ebp+0x88]×36）→ 再读 LazyLoaders 相关表；`ULinkerLoad::Serialize(void*,int) 0x08174fc0` 委托 `[this+0x4f4](Loader)->vtable[0x8]`。属性序列化衔接：12 个 `U*Property::SerializeItem`（T20-03），入口 `UObject::Serialize`。
+4. **ULinkerLoad::Serialize 链（2026-12-20 T20-17 更正残留互换）**：`ULinkerLoad::Serialize(FArchive&) 0x081755d0` → `ULinker::Serialize 0x08175320`（`UObject::Serialize 0x08153250` 读包 header → **import 表 [ebp+0x7c]=ImportMap.Count×0x1c → export 表 [ebp+0x88]=ExportMap.Count×36**）→ 再对 LazyLoaders 做 **CountBytes 字节计数**（非表读取）；`ULinkerLoad::Serialize(void*,int) 0x08174fc0` 委托 `[this+0x4f4](Loader)->vtable[0x8]`。属性序列化衔接：12 个 `U*Property::SerializeItem`（T20-03），入口 `UObject::Serialize`。
 5. **保存侧对照**：`SavePackage 0x0815c020` flags 过滤 = `test [edx+0x1c],ebx`（对象 ObjectFlags & 传入掩码）；`0x815c1d1 and 0xfff8ffe7` 清 bit3/4/16/17/18（RF_Public/RF_TagImp/RF_LoadForClient/Server/Edit），**不触碰 bit24/bit25/bit29**；SavePackage 全函数**无 bit24/bit29 写点**（实扫）——保存侧不重置 PostLoad-need/done 位（加载侧 transient 状态）。**GameState struct travel 风险**：维持 T20-03 未验证判定（struct 成员 travel 继承无静态证明；保存侧无新增 travel 判定点）。
 6. **加载链对照（T20-04）**：`Preload 0x08175710` 临时 set bit15（RF_Transient）+ clear bit9（RF_Final）包裹 `obj->Serialize`（`call vtable[0x34]` @`0x8175880`），Serialize 后 clear bit15——与 CreateExport bit24（持久 PostLoad-need）不同位不同时机。
 7. **附带修正（真改文件）**：22 号 CSV file/line 列原生行补实（DWARF addr2line），报告「DWARF 填充」说法与实际对齐（见 §4）。
@@ -144,7 +144,7 @@ FArchive DWARF 完整定义（byte_size=60）：
 0x8175603: call ULinker::Serialize 0x08175320     // 基类序列化（header/export/import）
 0x8175608: ecx = [esi+0x4f0]                      // ULinkerLoad LazyLoaders 区域字段
 0x817561b: edx = [esi+0x4ec]
-0x817562b: call [eax+0x18]                        // 读 LazyLoaders 相关表（CountBytes/size pass）
+0x817562b: call [eax+0x18]                        // CountBytes(LazyLoaders.Count×4, LazyLoaders.ArrayDim×4)——字节计数非表读取（2026-12-20 T20-17 更正）
 ```
 
 **`ULinker::Serialize 0x08175320`（`Core/Src/UnLinker.cpp:99`）读取顺序（2026-12-20 T20-16 更正两表归属与 CountBytes 改判）**：
@@ -211,7 +211,8 @@ LoadPackage 0x0815b130
 | 维度 | 加载侧（CreateExport/ULinkerLoad） | 保存侧（SavePackage/ULinkerSave） | 对称性 |
 |---|---|---|---|
 | 对象过滤 | RF_LoadContextFlags 掩码 `and 0x067f00a5` | UObject flags & 传入掩码 `test [edx+0x1c],ebx` | 对称（掩码过滤） |
-| export 表 | 读（`[ebp+0x7c]×0x1c`） | 写（export 表构建） | 对称（读 vs 写） |
+| import 表 | 读（`[ebp+0x7c]=ImportMap.Count×0x1c`，CountBytes 计数） | 写（import 表构建） | 对称（读 vs 写） |
+| export 表 | 读（`[ebp+0x88]=ExportMap.Count×36`，CountBytes 计数） | 写（export 表构建） | 对称（读 vs 写） |
 | bit24（PostLoad-need） | CreateExport `or 0x1000200` 置位 | **不触碰** | **不对称**（加载置、保存不清） |
 | bit29（PostLoad-done） | PostLoad 置位 | **不触碰** | **不对称**（同上） |
 | load-context flags | （加载时置） | ClearFlags 清 bit3/4/16/17/18 | 对称（保存清加载置） |
@@ -301,7 +302,7 @@ LoadPackage 0x0815b130
 | FArchive vtable 结构 | 槽位+指令证据 | §2.1（vptr+0x08=Serialize；operator<< 经 [vptr+0x08]） | ✅ |
 | IsLoading/IsSaving 偏移 | 符号+指令证据 | §2.2（ArIsLoading@0x10、ArIsSaving@0x14，DWARF 实锤） | ✅ |
 | FileReader/Writer/内存差异 | 差异点 | §2.3（Serialize 子类自实现；CountBytes 唯 FArchiveCountMem 覆盖） | ✅ |
-| ULinkerLoad::Serialize 本体 | 读取顺序+衔接 | §2.4（header→export×0x1c→import×36；委托 Loader@0x4f4） | ✅ |
+| ULinkerLoad::Serialize 本体 | 读取顺序+衔接 | §2.4（header→import×0x1c→export×36，CountBytes 计数；委托 Loader@0x4f4；2026-12-20 T20-17 更正互换） | ✅ |
 | 属性序列化衔接 | 12 SerializeItem 入口 | §2.5（UObject::Serialize 分发 12 个 SerializeItem，计数确认） | ✅ |
 | 保存侧 flags 过滤 | 指令证据 | §3.1（test [edx+0x1c],ebx；ClearFlags 清 bit3/4/16/17/18） | ✅ |
 | bit24/bit29 保存侧处置 | 坐实 | §3.2（SavePackage 无 bit24/bit29 写点；保存不清 PostLoad 位） | ✅ |
@@ -332,7 +333,7 @@ LoadPackage 0x0815b130
 1. **bit24 设置点（题眼，T20-14 断链回收）**：`ULinkerLoad::CreateExport 0x08178a60` 经 flags 参数 `or 0x1000200`（bit24+bit9）置位，掩码 `0x067f00a5`=RF_LoadContextFlags 不含 bit24；传递链 CreateExport→StaticConstructObject→StaticAllocateObject（flags=[ebp+0x14]）→`0x81595fa mov [esi+0x1c]`写 ObjectFlags。**全 ELF `or [reg+0x1c],0x1000000` 直接指令 = 0 处**（T20-14 断链原因：间接置位）；`or 0x1000200` 唯一（`0x8178cce`）。导出对象置 bit24→触发 PostLoad；IndexToObject 既有对象不置。
 2. **DWARF 枚举判定**：两套 EObjectFlags（主/移位）位值移位 1；移位枚举 bit24=RF_NeedPostLoad 与运行时一致，主枚举 bit24=RF_Destroyed 不一致；**枚举版本不一致（非位复用），运行时语义以反汇编为准**。
 3. **FArchive 分发**：vptr+0x08=Serialize（base stub，子类实现）；operator<< 经 [vptr+0x08]；**ArIsLoading@0x10、ArIsSaving@0x14**（DWARF）；FileReader/Writer/CountMem 差异（CountBytes 唯 FArchiveCountMem 覆盖）。
-4. **ULinkerLoad::Serialize 链**：ULinker::Serialize 读 header（UObject::Serialize）→export 表（×0x1c）→import 表（×36）；ULinkerLoad 委托 Loader@0x4f4；属性序列化 12 个 SerializeItem（UObject::Serialize 分发）。
+4. **ULinkerLoad::Serialize 链（2026-12-20 T20-17 更正残留互换）**：ULinker::Serialize 读 header（UObject::Serialize）→**import 表（[ebp+0x7c]×0x1c）→export 表（[ebp+0x88]×36）**，CountBytes 字节计数非表读取；ULinkerLoad 委托 Loader@0x4f4；属性序列化 12 个 SerializeItem（UObject::Serialize 分发）。
 5. **保存侧对照**：SavePackage flags 过滤 `test [edx+0x1c],ebx`；ClearFlags 清 bit3/4/16/17/18；**bit24/bit29 保存侧不触碰**（加载 transient 状态）；GameState struct travel 维持 T20-03 未验证。
 6. **附带修正**：22 号 CSV file/line 原生行补实（13 行 DWARF addr2line）；T20-14 报告「DWARF 填充」说法对齐（实查全空→本步真填）。
 7. **GUR**：GUR-001/047 静态缩小（`.usa` 写入/契约内容仍运行时）；GUR-051 不涉及。
