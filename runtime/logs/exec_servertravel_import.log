@@ -1,0 +1,26 @@
+The target architecture is set to "i386".
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0xf74f0b40 (LWP 3421020)]
+[New Thread 0xe9665b40 (LWP 3421021)]
+[New Thread 0xe8bbeb40 (LWP 3421022)]
+[New Thread 0xe81ffb40 (LWP 3421023)]
+[New Thread 0xe77ffb40 (LWP 3421024)]
+[New Thread 0xe69ffb40 (LWP 3421025)]
+[Thread 0xe69ffb40 (LWP 3421025) exited]
+[New Thread 0xe69ffb40 (LWP 3421026)]
+[Thread 0xe69ffb40 (LWP 3421026) exited]
+ReadToken: Bad quoted string
+ReadToken: Bad quoted string
+[New Thread 0xe69ffb40 (LWP 3421027)]
+[Thread 0xe69ffb40 (LWP 3421027) exited]
+Postal 2
+Copyright 2023 Running With Scissors Studios LLC.
+Unreal Engine
+Copyright 2001 Epic Games, Inc.
+[New Thread 0xe69ffb40 (LWP 3421028)]
+[New Thread 0xe42b1b40 (LWP 3421029)]
+[New Thread 0xe3ab0b40 (LWP 3421030)]
+Can't find file 'SERVERTRAVEL' for import
+[New Thread 0xe2cffb40 (LWP 3421031)]
+[New Thread 0xe19ffb40 (LWP 3421032)]

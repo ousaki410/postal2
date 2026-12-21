@@ -1,0 +1,18 @@
+HIT LoadMap_ENTRY (#1)
+HIT GUARD_write_0 (#1)
+HIT PostLoadGame_dispatch (#1)
+HIT LoadMap_ENTRY (#2)
+HIT GUARD_write_0 (#2)
+HIT PostLoadGame_dispatch (#2)
+HIT ULevel_SpawnPlayActor (#1)
+=== TOTALS ===
+  LoadMap_ENTRY            2
+  SetClientTravel          0
+  ExportTravel             0
+  oldPC_destroy            0
+  ULevel_SpawnPlayActor    1
+  TravelInfo_consume       0
+  GUARD_write_0            2
+  GUARD_write_1            0
+  PostLoadGame_dispatch    2
+

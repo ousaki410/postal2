@@ -1,0 +1,359 @@
+ReadToken: Bad quoted string
+Warning: ReadToken: Bad quoted string
+ReadToken: Bad quoted string
+Warning: ReadToken: Bad quoted string
+Warning: Missing Class Class Editor.TransBuffer
+Init: Unreal engine initialized
+Init: Detected 0 joysticks
+Init: SDLClient initialized.
+Log: (Karma): Beginning Karma for game.
+Log: (Karma): Creating MeAssetDB.
+Log: (Karma): Loading: All_Big.kaw
+Log: (Karma): Loading: All_Characters.kaw
+Log: (Karma): Loading: All_Fat.kaw
+Log: (Karma): Loading: All_Fem.kaw
+Log: (Karma): Loading: All_Mini.kaw
+Log: (Karma): Loading: Avg_Big.ka
+Log: (Karma): Loading: Avg_Big_Skel.ka
+Log: (Karma): Loading: Avg_Dude.ka
+Log: (Karma): Loading: Avg_Dude_Skel.ka
+Log: (Karma): Loading: Avg_Fat.ka
+Log: (Karma): Loading: Avg_Fat_Skel.ka
+Log: (Karma): Loading: Avg_Fem.ka
+Log: (Karma): Loading: Avg_Fem_Skel.ka
+Log: (Karma): Loading: Avg_Mini.ka
+Log: (Karma): Loading: Avg_Mini_Skel.ka
+Log: (Karma): Finished Creating MeAssetDB (10 Assets).
+Log: LoadMap: Entry
+Log: Game class is 'GameInfo'
+Log: Initializing PhysicsVolumes list
+Log: Level is Level Entry.MyLevel
+Log: Bringing Level Entry.MyLevel up for play (0)...
+ScriptLog: InitGame: 
+ScriptLog: Base Mutator is Entry.Mutator0
+ScriptLog: GameInfo::InitGame : bEnableStatLogging False
+ScriptLog: Entry.DialogLoader0 Preloading dialog...
+ScriptLog: Entry.DialogLoader0 Preloading BasePeople.DialogFemaleCop
+ScriptLog: Entry.DialogFemaleCop0 PLDialogCheck(): BEGIN
+ScriptLog: Entry.DialogFemaleCop0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+Warning: DialogFemaleCop Entry.DialogFemaleCop0 (Function BasePeople.DialogFemale.FillInLines:0648) Accessed None 'Game'
+ScriptLog: Entry.DialogLoader0 Preloading BasePeople.DialogMaleCop
+ScriptLog: Entry.DialogMaleCop0 PLDialogCheck(): BEGIN
+ScriptLog: Entry.DialogMaleCop0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+Warning: DialogMaleCop Entry.DialogMaleCop0 (Function BasePeople.DialogMale.FillInLines:05FE) Accessed None 'Game'
+ScriptLog: Entry.DialogLoader0 Preloading BasePeople.DialogDude
+ScriptLog: Entry.DialogDude0 PLDialogCheck(): BEGIN
+ScriptLog: Entry.DialogDude0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+Warning: DialogDude Entry.DialogDude0 (Function BasePeople.DialogMale.FillInLines:05FE) Accessed None 'Game'
+ScriptLog: FOV( float 85.00 )
+Log: Browse: Entry?Name=Player?Class=GameTypes.AWPostalDude?team=255
+Log: LoadMap: Entry?Name=Player?Class=GameTypes.AWPostalDude?team=255
+Init: Initializing Steam
+Init: Successfully connected to Steam. App ID: 223470
+Log: Initializing OpenGLDrv...
+Init: Initializing OpenGLDrv...
+Log: binding OpenGL library...
+Postal 2
+Log: Postal 2
+Copyright 2023 Running With Scissors Studios LLC.
+Log: Copyright 2023 Running With Scissors Studios LLC.
+Unreal Engine
+Log: Unreal Engine
+Copyright 2001 Epic Games, Inc.
+Log: Copyright 2001 Epic Games, Inc.
+ScriptLog: Postal2: Steam-US-5021
+Log: Got here
+Log: Created and initialized a new SDL viewport.
+Init: Game engine initialized
+ScriptLog: Team 255
+ScriptLog: Login: Player
+ScriptLog: FOV( float 85.00 )
+Log: Possessed PlayerPawn: PlayerController Entry.PlayerController1
+Log: PlayerController1 got player SDLViewport0
+Log: SpawnPlayActor() before login, pawn=None
+ScriptLog: Entry.GameInfo0 No ScoreBoardType specified in GameInfo
+Log: SpawnPlayActor() after login, pawn=None
+Init: UALAudioSubsystem::Init(): using libopenal.so.1
+Init: ALAudio: ALC_ENUMERATION_EXT supported.
+Init: ALAudio:  Available device: "ALSA Default"
+Init: ALAudio:  Available device: "No Output"
+Init: ALAudio: Default audio device is "ALSA Default"
+Init: ALAudio: Opening audio device "ALSA Default"
+Init: AL_VENDOR     : OpenAL Community
+Init: AL_RENDERER   : OpenAL Soft
+Init: AL_VERSION    : 1.1 ALSOFT 1.13
+Init: Device supports: AL
+Init: ALAudio: subsystem initialized.
+Init: Input system initialized for SDLViewport0
+Log: Enter SetRes: 1024x768 Fullscreen 1
+Log: OpenGL
+Log: GL_VENDOR     : AMD
+Log: GL_RENDERER   : AMD Radeon Vega 8 Graphics (raven, LLVM 15.0.6, DRM 3.59, 6.11+parrot-amd64)
+Log: GL_VERSION    : 4.6 (Compatibility Profile) Mesa 22.3.6
+Init: Device supports: GL
+Init: Device supports: GL_EXT_bgra
+Init: Device supports: GL_ARB_texture_compression
+Init: Device supports: GL_EXT_texture_compression_s3tc
+Init: Device supports: GL_ARB_texture_cube_map
+Init: Device supports: GL_ARB_texture_env_combine
+Init: Device supports: GL_NV_texture_env_combine4
+Init: Device supports: GL_ATI_texture_env_combine3
+Init: Device supports: GL_ARB_texture_env_crossbar
+Init: Device supports: GL_EXT_texture_lod_bias
+Init: Device supports: GL_ARB_multitexture
+Init: Device supports: GL_ARB_multisample
+Init: Device supports: GL_EXT_texture_filter_anisotropic
+Init: Device supports: GL_ARB_vertex_buffer_object
+Init: Device supports: GL_ARB_fragment_program
+Init: Device supports: GL_ARB_vertex_program
+Init: Device supports: GL_EXT_framebuffer_object
+Init: Device supports: GL_ARB_texture_non_power_of_two
+Init: Device supports: GL_EXT_stencil_wrap
+Init: C32 RGB888 Z24 S8
+Init: OpenGL: Level of anisotropy is 1.000000 (max 16.000000).
+Log: OpenGL: Have 0 multisamples buffers, 0 samples.
+Init: OpenGL: Failed to get a multisample GL context
+Log: OpenGL: Forcibly disabled pixel shaders.
+Init: Using GL_ARB_vertex_buffer_object.
+Log: OpenGL: Using GL_EXT_framebuffer_object for render-to-texture.
+Log: OpenGL: Using GL_EXT_stencil_wrap for stencil operations.
+ScriptLog: FOV( float 85.00 )
+Init: Game engine initialized
+Log: Startup time: 3.434827 seconds
+Log: FactoryCreateText: TextBuffer with TextBufferFactory (0 1 LocalTravel)
+Can't find file 'LocalTravel' for import
+Log: Can't find file 'LocalTravel' for import
+ExecWarning: Can't find file 'LocalTravel'
+Log: Allocating dynamic index buffer.
+Log: Search ..\WorkshopContent
+Signal: SIGTERM [terminate]
+Requesting Exit.
+Log: appRequestExit(0)
+Exit: Preparing to exit.
+Log: Purging garbage
+Log: 45021.0ms Unloading: Package Engine
+Log: 45021.5ms Unloading: Package Core
+Log: 45050.0ms Unloading: Package DudeDialog
+Log: 45057.4ms Unloading: Package ReopeningJune2016SO
+Log: 45057.5ms Unloading: Package AWDialog
+Log: 45058.5ms Unloading: Package Movies
+Log: 45058.8ms Unloading: Package EasterSounds
+Log: 45059.4ms Unloading: Package FanaticDialog
+Log: 45060.0ms Unloading: Package GaryDialog
+Log: 45060.2ms Unloading: Package GMaleDialog
+Log: 45061.1ms Unloading: Package HabibDialog
+Log: 45061.3ms Unloading: Package KrotchyDialog
+Log: 45061.4ms Unloading: Package MikeJDialog
+Log: 45063.1ms Unloading: Package Protestors
+Log: 45063.2ms Unloading: Package RedneckDialog
+Log: 45063.3ms Unloading: Package StPatricksDaySounds
+Log: 45063.4ms Unloading: Package VendacureDialog
+Log: 45063.5ms Unloading: Package VinceDialog
+Log: 45063.6ms Unloading: Package VinceDialog2
+Log: 45064.3ms Unloading: Package WifeDialog
+Log: 45064.4ms Unloading: Package WFemaleDialog
+Log: 45066.9ms Unloading: Package WFemaleAltDialog
+Log: 45068.6ms Unloading: Package BFemaleDialog
+Log: 45070.4ms Unloading: Package BMaleDialog
+Log: 45072.5ms Unloading: Package MFemaleDialog
+Log: 45074.2ms Unloading: Package MMaleDialog
+Log: 45075.7ms Unloading: Package WMaleDialog
+Log: 45079.0ms Unloading: Package WMaleAltDialog
+Exit: Game engine shut down
+Log: (Karma): Ending Karma for game.
+Log: (Karma): Destroying Geometry Manager.
+Log: (Karma): Destroying Asset Database.
+Log: (Karma): Destroying Framework.
+Exit: Disconnected from Steam.
+Exit: Steam interface shut down.
+Log: 45086.2ms Unloading: Package Fire
+Log: 45086.7ms Unloading: Package FPSGame
+Log: 45086.9ms Unloading: Package PostEd
+Log: 45086.9ms Unloading: Package UWindow
+Log: 45087.1ms Unloading: Package MiscSounds
+Log: 45087.1ms Unloading: Package ButtonIcons
+Log: 45087.1ms Unloading: Package levelsoundstrois
+Log: 45087.2ms Unloading: Package stuff
+Log: 45087.2ms Unloading: Package StuffSkins
+Log: 45087.2ms Unloading: Package Timb
+Log: 45087.2ms Unloading: Package WeaponSkins
+Log: 45087.2ms Unloading: Package ChameleonSkins
+Log: 45087.2ms Unloading: Package Characters
+Log: 45087.3ms Unloading: Package Krotchy_Characters
+Log: 45087.3ms Unloading: Package WeaponSounds
+Log: 45087.3ms Unloading: Package ChameleonSkins2
+Log: 45104.6ms Unloading: Package BaseFX
+Log: 45104.6ms Unloading: Package GenFX
+Log: 45104.6ms Unloading: Package AW_Textures
+Log: 45104.7ms Unloading: Package nathans
+Log: 45106.1ms Unloading: Package shell
+Log: 45106.4ms Unloading: Package Postal2Game
+Log: 45107.3ms Unloading: Package Boltons_Package
+Log: 45107.3ms Unloading: Package Boltons_Tex
+Log: 45107.3ms Unloading: Package PB_textures
+Log: 45107.3ms Unloading: Package Zo_Cmpd
+Log: 45107.4ms Unloading: Package Zo_Industrial
+Log: 45107.4ms Unloading: Package slaughterhouse-sw
+Log: 45107.4ms Unloading: Package Zo_Smeg
+Log: 45107.4ms Unloading: Package Zo_AsylumTex
+Log: 45107.4ms Unloading: Package Zo_Napalm
+Log: 45107.4ms Unloading: Package ben_skins
+Log: 45107.4ms Unloading: Package FallbackMaterials
+Log: 45107.5ms Unloading: Package Zo_Greenbelt
+Log: 45107.5ms Unloading: Package Josh-textures
+Log: 45107.5ms Unloading: Package mex_pack1
+Log: 45107.5ms Unloading: Package STV2
+Log: 45107.5ms Unloading: Package AW7Tex
+Log: 45107.5ms Unloading: Package P2Misc
+Log: 45107.5ms Unloading: Package heads
+Log: 45107.6ms Unloading: Package ChamelHeadSkins
+Log: 45107.6ms Unloading: Package xPatchTex
+Log: 45107.6ms Unloading: Package AW7EDTex
+Log: 45107.6ms Unloading: Package HUDPack
+Log: 45107.6ms Unloading: Package ClassicIcons
+Log: 45107.6ms Unloading: Package Halloweeen_Tex
+Log: 45107.7ms Unloading: Package p2misc_full
+Log: 45107.7ms Unloading: Package MRT_Holidays
+Log: 45107.7ms Unloading: Package MRT_Halloween
+Log: 45107.7ms Unloading: Package MP_FPArms
+Log: 45107.7ms Unloading: Package MPfx
+Log: 45107.7ms Unloading: Package MoreCharacters
+Log: 45107.8ms Unloading: Package Nicks_CatSilencer
+Log: 45107.8ms Unloading: Package AnimalSkins
+Log: 45107.8ms Unloading: Package AnimalSounds
+Log: 45107.8ms Unloading: Package LevelSoundsToo
+Log: 45107.8ms Unloading: Package LevelSounds
+Log: 45107.9ms Unloading: Package AmbientSounds
+Log: 45107.9ms Unloading: Package P2Fonts
+Log: 45107.9ms Unloading: Package JW_textures
+Log: 45107.9ms Unloading: Package P2R_Tex_D
+Log: 45107.9ms Unloading: Package STV-3
+Log: 45107.9ms Unloading: Package Timb_mesh
+Log: 45108.0ms Unloading: Package Zo_Highlands
+Log: 45108.0ms Unloading: Package Zo_Greenbelt_Meshes
+Log: 45108.0ms Unloading: Package MP_Strippers
+Log: 45108.0ms Unloading: Package Mp_Misc
+Log: 45108.0ms Unloading: Package MpSounds
+Log: 45108.0ms Unloading: Package ValentineMesh
+Log: 45108.0ms Unloading: Package MRT_Valentine
+Log: 45108.1ms Unloading: Package UTBrowser
+Log: 45108.1ms Unloading: Package UBrowser
+Log: 45108.4ms Unloading: Package IpDrv
+Log: 45108.5ms Unloading: Package MultiBase
+Log: 45108.9ms Unloading: Package MpAnnouncer
+Log: 45108.9ms Unloading: Package UWeb
+Log: 45109.0ms Unloading: Package UTServerAdmin
+Log: 45109.0ms Unloading: Package GameTypes
+Log: 45109.4ms Unloading: Package Inventory
+Log: 45109.8ms Unloading: Package FX
+Log: 45110.0ms Unloading: Package P2R_Meshes_D
+Log: 45110.0ms Unloading: Package Zo_Meshes
+Log: 45110.1ms Unloading: Package Zo_Mesh_Skins
+Log: 45110.1ms Unloading: Package awpeoplestatic
+Log: 45110.1ms Unloading: Package AWWeaponSkins
+Log: 45110.1ms Unloading: Package AW_Characters
+Log: 45110.1ms Unloading: Package P2_Vehicles
+Log: 45110.2ms Unloading: Package STV_Suburbs
+Log: 45110.2ms Unloading: Package dj-proto
+Log: 45110.2ms Unloading: Package MP_Weapons
+Log: 45110.2ms Unloading: Package FP_Weapons
+Log: 45110.2ms Unloading: Package Patch1_FP_Weapons
+Log: 45110.3ms Unloading: Package Patch1_skins
+Log: 45110.3ms Unloading: Package TP_Weapons
+Log: 45110.3ms Unloading: Package FX2
+Log: 45110.3ms Unloading: Package WeaponSoundsToo
+Log: 45110.3ms Unloading: Package Zo_MonsoonTex
+Log: 45110.4ms Unloading: Package Zo_Tora_Height
+Log: 45110.4ms Unloading: Package Zo_BoneyardTex
+Log: 45110.4ms Unloading: Package xPatchMesh
+Log: 45110.4ms Unloading: Package EDWeaponSounds
+Log: 45110.4ms Unloading: Package Spew
+Log: 45110.5ms Unloading: Package AW_Heads
+Log: 45110.5ms Unloading: Package ED_TPMeshes
+Log: 45110.5ms Unloading: Package ED_WeaponSkins
+Log: 45110.5ms Unloading: Package AW7Sounds
+Log: 45110.5ms Unloading: Package WeaponSkins_Bloody
+Log: 45110.5ms Unloading: Package Animals
+Log: 45110.6ms Unloading: Package Patch1_mesh
+Log: 45110.6ms Unloading: Package Josh_mesh
+Log: 45110.6ms Unloading: Package MpMeshes
+Log: 45110.6ms Unloading: Package P2R_Anims_D
+Log: 45110.6ms Unloading: Package MoreGame
+Log: 45110.6ms Unloading: Package Editor
+Log: 45110.6ms Unloading: Package furniture-STV
+Log: 45110.7ms Unloading: Package ReopeningJune2016MOD
+Log: 45110.7ms Unloading: Package ReopeningJune2016TEX
+Log: 45110.7ms Unloading: Package AW_Meshes
+Log: 45110.7ms Unloading: Package AW_Local
+Log: 45110.7ms Unloading: Package Boltons
+Log: 45110.7ms Unloading: Package BoltonSkins
+Log: 45110.7ms Unloading: Package xItemSounds
+Log: 45110.8ms Unloading: Package ED_Weapons
+Log: 45110.8ms Unloading: Package AWPStuffToo
+Log: 45110.8ms Unloading: Package AWSoundFX
+Log: 45110.8ms Unloading: Package HammerTex
+Log: 45110.8ms Unloading: Package JakeWS
+Log: 45110.8ms Unloading: Package FUArms
+Log: 45110.8ms Unloading: Package AW7Mesh
+Log: 45110.8ms Unloading: Package AW7_Bio
+Log: 45110.9ms Unloading: Package Postal2Extras
+Log: 45110.9ms Unloading: Package xVendingTex
+Log: 45110.9ms Unloading: Package P2ETextures
+Log: 45110.9ms Unloading: Package People
+Log: 45111.0ms Unloading: Package AIPack
+Log: 45111.4ms Unloading: Package BasePeople
+Log: 45111.6ms Unloading: Package AWEffects
+Log: 45111.6ms Unloading: Package AW7Characters
+Log: 45111.6ms Unloading: Package MoreMiscSounds
+Log: 45111.6ms Unloading: Package MP_Characters
+Log: 45111.7ms Unloading: Package xEDAnims
+Log: 45111.7ms Unloading: Package StPatricksMesh
+Log: 45111.8ms Unloading: Package MRT_Stpatricks
+Log: 45111.8ms Unloading: Package AWCharacters
+Log: 45111.8ms Unloading: Package Gary_Characters
+Log: 45111.9ms Unloading: Package MoreHeads
+Log: 45111.9ms Unloading: Package AW7_EDZombies
+Log: 45111.9ms Unloading: Package QuietMiscSounds
+Log: 45111.9ms Unloading: Package AwAnimals
+Log: 45111.9ms Unloading: Package AWGary_Characters
+Log: 45111.9ms Unloading: Package MP_Gary_Characters
+Log: 45111.9ms Unloading: Package AWInventory
+Log: 45112.1ms Unloading: Package AWWeaponStatic
+Log: 45112.1ms Unloading: Package AWWeaponAnim
+Log: 45112.1ms Unloading: Package AWHUD
+Log: 45112.1ms Unloading: Package Zo_poundmesh
+Log: 45112.1ms Unloading: Package Zo_PoundTex
+Log: 45112.2ms Unloading: Package Zo_Red_Tex
+Log: 45112.2ms Unloading: Package Zo_MachinerySkins
+Log: 45112.2ms Unloading: Package MpHUD
+Log: 45112.2ms Unloading: Package AchievementIcons
+Log: 45112.2ms Unloading: Package AWPStuff
+Log: 45112.3ms Unloading: Package AW7EDMesh
+Log: 45112.3ms Unloading: Package EDHud
+Log: 45112.3ms Unloading: Package Slawterhaus
+Log: 45112.3ms Unloading: Package AW7_EDWeapons
+Log: 45112.3ms Unloading: Package AW7MeshToo
+Log: 45112.3ms Unloading: Package AW7_Weapons
+Log: 45112.3ms Unloading: Package EDStuff
+Log: 45112.4ms Unloading: Package LevelSoundsFo
+Log: 45112.4ms Unloading: Package MPSkins
+Log: 45112.4ms Unloading: Package P2LookAndFeel
+Log: 45112.4ms Unloading: Package MultiStuff
+Log: 45112.4ms Unloading: Package arcade
+Log: 45112.5ms Unloading: Package jail
+Log: 45112.5ms Unloading: Package DLCBanner
+Exit: SDL client shut down
+Log: 45213.1ms Unloading: Package Entry
+Log: 45213.1ms Unloading: Package Zo_Skies
+Log: 45213.1ms Unloading: Package Zo_Highland_Meshes
+Log: 45435.0ms Unloading: Package P2SmallFonts
+Log: 45435.0ms Unloading: Package UDebugMenu
+Log: 45435.4ms Unloading: Package UWindowFonts
+Exit: OpenAL Audio subsystem shut down.
+Log: Garbage: objects: 63402->0; refs: 0
+Exit: Object subsystem successfully closed.
+Exit: Exiting.
+Log: Waiting for file streaming thread to finish...
+Uninitialized: Name subsystem shut down
+Uninitialized: Allocation checking disabled
+Uninitialized: Log file closed, Mon Dec 21 12:44:41 2026
