@@ -1,0 +1,32 @@
+
+===== LoadMap_ENTRY #1 =====
+ecx            0x0                 0
+esp            0xffff9cfc          0xffff9cfc
+ebp            0xffffc148          0xffffc148
+URL ref (arg0 FURL const&) = 0x095c92e0
+URL obj first 8 words:
+0x95c92e0:	0x0847cca8	0x000030bf	0x144e0d70	0x00000000
+0x95c92f0:	0x00000000	0xffffffff	0x087acfd0	0x00004000
+OutURL (arg1 FURL*) = 0xffff9da0
+PendingLevel (arg2) = 0x00000000
+bt 4:
+#0  UGameEngine::LoadMap (this=this@entry=0x95c92e0, URL=..., OutURL=OutURL@entry=0x0, Pending=Pending@entry=0x0, TravelInfo=TravelInfo@entry=0x0, Error=...) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:1314
+#1  0x081d438d in UGameEngine::Init (this=0x95c92e0) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:475
+#2  0x0811a77a in InitEngine () at /media/sf_POSTAL2PL/SDLLaunch/Src/SDLLaunch.cpp:703
+#3  0x0810d483 in main (argc=1, argv=0xffffcf24) at /media/sf_POSTAL2PL/SDLLaunch/Src/SDLLaunch.cpp:1215
+
+===== LoadMap_ENTRY #2 =====
+ecx            0xf7726e14          -143495660
+esp            0xffff97bc          0xffff97bc
+ebp            0xffff9cf8          0xffff9cf8
+URL ref (arg0 FURL const&) = 0x095c92e0
+URL obj first 8 words:
+0x95c92e0:	0x0847cca8	0x000030bf	0x144e0d70	0x00000000
+0x95c92f0:	0x00000000	0xffffffff	0x087acfd0	0x00004000
+OutURL (arg1 FURL*) = 0xffff9e6c
+PendingLevel (arg2) = 0xffff9e6c
+bt 4:
+#0  UGameEngine::LoadMap (this=0x95c92e0, URL=..., OutURL=0xffff9e6c, Pending=0x0, TravelInfo=0x0, Error=...) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:1314
+#1  0x081d3881 in UGameEngine::Browse (this=this@entry=0x95c92e0, URL=..., TravelInfo=TravelInfo@entry=0x0, Error=...) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:1213
+#2  0x081d4519 in UGameEngine::Init (this=0x95c92e0) at /media/sf_POSTAL2PL/Engine/Src/UnGame.cpp:548
+#3  0x0811a77a in InitEngine () at /media/sf_POSTAL2PL/SDLLaunch/Src/SDLLaunch.cpp:703
