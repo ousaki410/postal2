@@ -1,0 +1,27 @@
+=== step6 final state 2026-12-22T11:40:45+08:00 ===
+[process]
+no postal2-bin process
+no gdb process
+[display]
+Screen 0: minimum 320 x 200, current 1024 x 1280, maximum 16384 x 16384
+HDMI-A-0 disconnected (normal left inverted right x axis y axis)
+DVI-D-0 disconnected (normal left inverted right x axis y axis)
+DisplayPort-0 connected primary 1024x1280+0+0 right (normal left inverted right x axis y axis) 0mm x 0mm
+   640x480       59.94  
+   1280x1024_60.00  59.89* 
+  Width: 1024
+  Height: 1280
+[windows]
+0x01000003 -1 parrot 顶部面板
+0x01000017 -1 parrot 底部面板
+0x0320270a  1 parrot ou@parrot:~
+0x03400004  1 parrot POSTAL 2 v5100 production handover audit · OpenCode
+0x0322e3e9  1 parrot ou@parrot:~
+[run6 log tail]
+Uninitialized: Allocation checking disabled
+Uninitialized: Log file closed, Mon Dec 21 16:33:52 2026
+[run6 saves]
+/home/ou/.lgp/postal2/Save/Save20.usa size=16323110 mtime=2026-12-21 15:36:44.118863528 +0800
+/home/ou/.lgp/postal2/Save/Save21.usa size=16325887 mtime=2026-12-21 15:35:51.725817698 +0800
+c7a9373d2bf81af2fa0b74e656e28c8b1055e37b733b915b1553cdaf5e97aaae  /home/ou/.lgp/postal2/Save/Save20.usa
+d3a59446b098b8d7500d4ee0070c4077c607d05f58f57df80d590a5734d39dc9  /home/ou/.lgp/postal2/Save/Save21.usa

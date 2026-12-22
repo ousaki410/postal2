@@ -1,0 +1,20 @@
+[New LWP 3436209]
+[New LWP 3436208]
+[New LWP 3436207]
+[New LWP 3436204]
+[New LWP 3436201]
+[New LWP 3436193]
+[New LWP 3436192]
+[New LWP 3436191]
+[New LWP 3436190]
+[New LWP 3436187]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0xf74af31b in ?? () from /lib32/libc.so.6
+[New Thread 0xee9ffb40 (LWP 3442132)]
+[New Thread 0xed9ffb40 (LWP 3442133)]
+
+Thread 1 "postal2-bin" received signal SIGINT, Interrupt.
+0x0813d5db in UObject::CallFunction (this=this@entry=0x2321f3f0, Stack=..., Result=Result@entry=0xfff50a5c, Function=Function@entry=0x1f836320) at /media/sf_POSTAL2PL/Core/Src/UnCorSc.cpp:4614
+warning: 4614	/media/sf_POSTAL2PL/Core/Src/UnCorSc.cpp: 没有那个文件或目录
+[Inferior 1 (process 3436183) detached]

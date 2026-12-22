@@ -1,0 +1,9 @@
+[launch] cwd=/home/ou/Projects/postal_rebuilt/runtime/gamecopy/System
+[launch] LD_LIBRARY_PATH=/home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/i386libs:/home/ou/Projects/postal_rebuilt/runtime/gamecopy/System
+[launch] starting 2026-12-21T13:08:18+08:00
+ReadToken: Bad quoted string
+ReadToken: Bad quoted string
+Postal 2
+Copyright 2023 Running With Scissors Studios LLC.
+Unreal Engine
+Copyright 2001 Epic Games, Inc.

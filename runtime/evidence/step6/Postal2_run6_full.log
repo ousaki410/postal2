@@ -1,0 +1,1146 @@
+Log: Log file open, Mon Dec 21 15:06:38 2026
+Init: Name subsystem initialized
+Log: Detected Linux distribution: Parrot Security 6.3 (lorikeet)
+Init: Version: 5100
+Init: Compiled: Apr 17 2023 16:36:14
+Init: Command line: -log
+Init: Base directory: /home/ou/Projects/postal_rebuilt/runtime/gamecopy/System/
+Init: Character set: Unicode
+Init: (This is Linux patch version 5100.4)
+Init: Object subsystem initialized
+Init: OS Type=Parrot Security 6.3 (lorikeet)
+Init: CPU Detected: Unknown processor (AuthenticAMD)
+Init: CPU Features: CMov FPU RDTSC PAE MMX SSE
+Init: Physical RAM: 4294967295 bytes (4095 megabytes)
+Init: CPU Speed=3493.579834 MHz
+Init: File handle limit is soft=(1073741816), hard=(1073741816).
+Warning: ReadToken: Bad quoted string
+Warning: ReadToken: Bad quoted string
+Warning: Missing Class Class Editor.TransBuffer
+Init: Unreal engine initialized
+Init: Detected 0 joysticks
+Init: SDLClient initialized.
+Log: (Karma): Beginning Karma for game.
+Log: (Karma): Creating MeAssetDB.
+Log: (Karma): Loading: All_Big.kaw
+Log: (Karma): Loading: All_Characters.kaw
+Log: (Karma): Loading: All_Fat.kaw
+Log: (Karma): Loading: All_Fem.kaw
+Log: (Karma): Loading: All_Mini.kaw
+Log: (Karma): Loading: Avg_Big.ka
+Log: (Karma): Loading: Avg_Big_Skel.ka
+Log: (Karma): Loading: Avg_Dude.ka
+Log: (Karma): Loading: Avg_Dude_Skel.ka
+Log: (Karma): Loading: Avg_Fat.ka
+Log: (Karma): Loading: Avg_Fat_Skel.ka
+Log: (Karma): Loading: Avg_Fem.ka
+Log: (Karma): Loading: Avg_Fem_Skel.ka
+Log: (Karma): Loading: Avg_Mini.ka
+Log: (Karma): Loading: Avg_Mini_Skel.ka
+Log: (Karma): Finished Creating MeAssetDB (10 Assets).
+Log: LoadMap: Entry
+Log: Game class is 'GameInfo'
+Log: Initializing PhysicsVolumes list
+Log: Level is Level Entry.MyLevel
+Log: Bringing Level Entry.MyLevel up for play (0)...
+ScriptLog: InitGame: 
+ScriptLog: Base Mutator is Entry.Mutator0
+ScriptLog: GameInfo::InitGame : bEnableStatLogging False
+ScriptLog: Entry.DialogLoader0 Preloading dialog...
+ScriptLog: Entry.DialogLoader0 Preloading BasePeople.DialogFemaleCop
+ScriptLog: Entry.DialogFemaleCop0 PLDialogCheck(): BEGIN
+ScriptLog: Entry.DialogFemaleCop0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+Warning: DialogFemaleCop Entry.DialogFemaleCop0 (Function BasePeople.DialogFemale.FillInLines:0648) Accessed None 'Game'
+ScriptLog: Entry.DialogLoader0 Preloading BasePeople.DialogMaleCop
+ScriptLog: Entry.DialogMaleCop0 PLDialogCheck(): BEGIN
+ScriptLog: Entry.DialogMaleCop0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+Warning: DialogMaleCop Entry.DialogMaleCop0 (Function BasePeople.DialogMale.FillInLines:05FE) Accessed None 'Game'
+ScriptLog: Entry.DialogLoader0 Preloading BasePeople.DialogDude
+ScriptLog: Entry.DialogDude0 PLDialogCheck(): BEGIN
+ScriptLog: Entry.DialogDude0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+Warning: DialogDude Entry.DialogDude0 (Function BasePeople.DialogMale.FillInLines:05FE) Accessed None 'Game'
+ScriptLog: FOV( float 85.00 )
+Log: Browse: Startup.fuk?Name=Player?Class=GameTypes.AWPostalDude?team=255
+Log: LoadMap: Startup.fuk?Name=Player?Class=GameTypes.AWPostalDude?team=255
+Log: (Karma): Initialising Karma for Level.
+
+Log: Collecting garbage
+Log: Purging garbage
+Log: Garbage: objects: 63133->63054; refs: 658714
+Log: Game class is 'AWPGameInfo'
+Log: Initializing PhysicsVolumes list
+Log: Level is Level Startup.MyLevel
+Log: *** WARNING - PATHS MAY NOT BE VALID ***
+Log: Bringing Level Startup.MyLevel up for play (0)...
+ScriptLog: InitGame: ?team=255?Name=Player?Class=GameTypes.AWPostalDude
+ScriptLog: Base Mutator is Startup.P2GameMod0
+ScriptLog: GameInfo::InitGame : bEnableStatLogging False
+ScriptLog: Startup.ScriptedTrigger1 (loop): waiting for trigger
+ScriptLog: Startup.ScriptedTrigger2 (CheckStart): waiting for trigger
+Init: Initializing Steam
+Init: Successfully connected to Steam. App ID: 223470
+Log: Initializing OpenGLDrv...
+Init: Initializing OpenGLDrv...
+Log: binding OpenGL library...
+Log: Postal 2
+Log: Copyright 2023 Running With Scissors Studios LLC.
+Log: Unreal Engine
+Log: Copyright 2001 Epic Games, Inc.
+ScriptLog: Postal2: Steam-US-5021
+Log: Got here
+Log: Created and initialized a new SDL viewport.
+Init: Game engine initialized
+ScriptLog: Team 255
+ScriptLog: Login: Player
+ScriptLog: FOV( float 85.00 )
+Log: Possessed PlayerPawn: AWDudePlayer Startup.AWDudePlayer0
+Log: AWDudePlayer0 got player SDLViewport0
+Log: SpawnPlayActor() before login, pawn=None
+ScriptLog: Startup.DialogDude1 PLDialogCheck(): BEGIN
+ScriptLog: Startup.DialogDude1 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+Warning: AWDudePlayer Startup.AWDudePlayer0 (Function Postal2Game.P2Player.SetupCatnipUseage:00C2) Accessed None 'myHUD'
+Warning: AWDudePlayer Startup.AWDudePlayer0 (Function Postal2Game.P2Player.SetupDualWielding:0017) Accessed None 'Weapon'
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.Initialized()
+ScriptLog: PlayerStart Startup.PlayerStart0 is triggering event CheckStart
+ScriptLog: Startup.ScriptedTrigger2 (CheckStart): waiting for valid GameInfo
+ScriptLog: Startup.AWPGameInfo0 No ScoreBoardType specified in GameInfo
+ScriptLog: Startup.FPSButtonInfo0 ======================== LOADING ALL BUTTON ICONS
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Middle
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Backspace
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Tab
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Enter
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Shift
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Ctrl
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Alt
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Pause
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Caps_Lock
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Esc
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Space
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Page_Up
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Page_Down
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_End
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Home
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Up
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Down
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Print_Screen
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Insert
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Del
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_0
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_1
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_3
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_4
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_6
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_7
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_8
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_9
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_A
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_B
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_C
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_D
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_E
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_G
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_H
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_I
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_J
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_K
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_L
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_M
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_N
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_O
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_P
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Q
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_R
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_S
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_T
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_U
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_V
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_W
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_X
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Y
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Z
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Win
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_5D
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_0
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_1
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_3
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_4
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_6
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_7
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_8
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_9
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Asterisk
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Plus_Tall
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Minus
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Del
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_ForwardSlash
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F1
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F3
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F4
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F6
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F7
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F8
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F9
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F10
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F11
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F12
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Num_Lock
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_ScrollLock
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Shift_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Shift_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Ctrl_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Ctrl_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Semicolon
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Equals
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Comma
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Minus
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Period
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_ForwardSlash
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Tilda
+ScriptLog: Loaded texture  ButtonIcons.Generic_1
+ScriptLog: Loaded texture  ButtonIcons.Generic_2
+ScriptLog: Loaded texture  ButtonIcons.Generic_3
+ScriptLog: Loaded texture  ButtonIcons.Generic_4
+ScriptLog: Loaded texture  ButtonIcons.Generic_5
+ScriptLog: Loaded texture  ButtonIcons.Generic_6
+ScriptLog: Loaded texture  ButtonIcons.Generic_7
+ScriptLog: Loaded texture  ButtonIcons.Generic_8
+ScriptLog: Loaded texture  ButtonIcons.Generic_9
+ScriptLog: Loaded texture  ButtonIcons.Generic_10
+ScriptLog: Loaded texture  ButtonIcons.Generic_11
+ScriptLog: Loaded texture  ButtonIcons.Generic_12
+ScriptLog: Loaded texture  ButtonIcons.Generic_13
+ScriptLog: Loaded texture  ButtonIcons.Generic_14
+ScriptLog: Loaded texture  ButtonIcons.Generic_15
+ScriptLog: Loaded texture  ButtonIcons.Generic_16
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Bracket_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Slash
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Bracket_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_SingleQuote
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_U
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_V
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_1
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_WheelUp
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_WheelDown
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_X
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_Y
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_Z
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_R
+ScriptLog: Startup.FPSButtonInfo0 ======================== LOADED ALL BUTTON ICONS
+Log: SpawnPlayActor() after login, pawn=AWPostalDude0
+ScriptLog: Startup.AWPGameInfo0 PostTravel(): Starting new game (creating new GameState)
+ScriptLog: Startup.ScriptedTrigger2 (CheckStart): starting up now
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[0]=Unlock Achievement: TestAchievement
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[1]=IfShellMenu:  if VirginMenu is False
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[3]=end section
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[4]=IfShellMenu:  if VirginMenu is True
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[5]=trigger event StartFirstTime
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[6]=Wait for external event PrecacheMenu
+Warning: AWDudePlayer Startup.AWDudePlayer0 (Function Postal2Game.P2Player.SetupDualWielding:0017) Accessed None 'Weapon'
+Warning: AWPostalDude Startup.AWPostalDude0 (Function Postal2Game.P2MoCapPawn.ServerChangedWeapon:009D) Accessed None 'Inventory'
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.PostTravel()
+ScriptLog: Register last weapon current Startup.HandsWeaponLeft0 pending Startup.HandsWeapon0
+ScriptLog: Last weapon registered as 0 2
+Init: UALAudioSubsystem::Init(): using libopenal.so.1
+Init: ALAudio: ALC_ENUMERATION_EXT supported.
+Init: ALAudio:  Available device: "ALSA Default"
+Init: ALAudio:  Available device: "No Output"
+Init: ALAudio: Default audio device is "ALSA Default"
+Init: ALAudio: Opening audio device "ALSA Default"
+Init: AL_VENDOR     : OpenAL Community
+Init: AL_RENDERER   : OpenAL Soft
+Init: AL_VERSION    : 1.1 ALSOFT 1.13
+Init: Device supports: AL
+Init: ALAudio: subsystem initialized.
+Init: Input system initialized for SDLViewport0
+Log: Enter SetRes: 1024x768 Fullscreen 1
+Log: OpenGL
+Log: GL_VENDOR     : AMD
+Log: GL_RENDERER   : AMD Radeon Vega 8 Graphics (raven, LLVM 15.0.6, DRM 3.59, 6.11+parrot-amd64)
+Log: GL_VERSION    : 4.6 (Compatibility Profile) Mesa 22.3.6
+Init: Device supports: GL
+Init: Device supports: GL_EXT_bgra
+Init: Device supports: GL_ARB_texture_compression
+Init: Device supports: GL_EXT_texture_compression_s3tc
+Init: Device supports: GL_ARB_texture_cube_map
+Init: Device supports: GL_ARB_texture_env_combine
+Init: Device supports: GL_NV_texture_env_combine4
+Init: Device supports: GL_ATI_texture_env_combine3
+Init: Device supports: GL_ARB_texture_env_crossbar
+Init: Device supports: GL_EXT_texture_lod_bias
+Init: Device supports: GL_ARB_multitexture
+Init: Device supports: GL_ARB_multisample
+Init: Device supports: GL_EXT_texture_filter_anisotropic
+Init: Device supports: GL_ARB_vertex_buffer_object
+Init: Device supports: GL_ARB_fragment_program
+Init: Device supports: GL_ARB_vertex_program
+Init: Device supports: GL_EXT_framebuffer_object
+Init: Device supports: GL_ARB_texture_non_power_of_two
+Init: Device supports: GL_EXT_stencil_wrap
+Init: C32 RGB888 Z24 S8
+Init: OpenGL: Level of anisotropy is 1.000000 (max 16.000000).
+Log: OpenGL: Have 0 multisamples buffers, 0 samples.
+Init: OpenGL: Failed to get a multisample GL context
+Log: OpenGL: Forcibly disabled pixel shaders.
+Init: Using GL_ARB_vertex_buffer_object.
+Log: OpenGL: Using GL_EXT_framebuffer_object for render-to-texture.
+Log: OpenGL: Using GL_EXT_stencil_wrap for stencil operations.
+ScriptLog: FOV( float 85.00 )
+Init: Game engine initialized
+Log: Startup time: 7.107711 seconds
+ScriptLog: Startup.SceneManager2 SceneStarted(): Tag='StartFirstTime' PlayerScriptTag='None' PrecedingScenesPawn=None
+Warning: P2WeaponSelector Transient.InteractionMaster0.P2WeaponSelector0 (Function GameTypes.P2WeaponSelector.RefreshSelector:003B) Accessed None 'Pawn'
+Warning: AWPostalDude Startup.AWPostalDude0 (Function Postal2Game.P2MoCapPawn.SetAnimRunning:00BB) Accessed None 'Controller'
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[6]=Wait for external event PrecacheMenu
+Log: Allocating dynamic index buffer.
+Log: Allocating dynamic vertex buffer.
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[7]=shell menu - precache
+ScriptLog: Test - PlatformIsSteamDeck() worked and returned FALSE.
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[8]=end section
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): reached end of script
+Warning: AWPostalDude Startup.AWPostalDude0 (Function Postal2Game.P2MoCapPawn.SetAnimRunning:00BB) Accessed None 'Controller'
+Log: Search ..\WorkshopContent
+ScriptLog: Startup.SceneManager2 SceneEnded(): Tag='StartFirstTime' NextSceneTag='RWSLogo'
+ScriptLog: Startup.SceneManager3 SceneStarted(): Tag='RWSLogo' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.SceneManager3 SceneEnded(): Tag='RWSLogo' NextSceneTag='Postal2Logo'
+ScriptLog: Startup.SceneManager1 SceneStarted(): Tag='Postal2Logo' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.SceneManager1 SceneEnded(): Tag='Postal2Logo' NextSceneTag='loop'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController1 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController1 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController1 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Test - PlatformIsSteamDeck() worked and returned FALSE.
+ScriptLog: Startup.ScriptedTriggerController1 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController2 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController2 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController2 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController2 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController3 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController3 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController3 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController3 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController4 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController4 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController4 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController4 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController5 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController5 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController5 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController5 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController6 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController6 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController6 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController6 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController7 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController7 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController7 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController7 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController8 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController8 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController8 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController8 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController9 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController9 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController9 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController9 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController10 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController10 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController10 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController10 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController11 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController11 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController11 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController11 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController12 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController12 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController12 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController12 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController13 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController13 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController13 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController13 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController14 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController14 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController14 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController14 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController15 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController15 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController15 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController15 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController16 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController16 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController16 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController16 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController17 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController17 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController17 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController17 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController18 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController18 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController18 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController18 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController19 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController19 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController19 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController19 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+Warning: MenuStart_P2 Transient.MenuStart_P0 (Function shell.MenuStart.Notify:0386) Accessed None 'EnhancedCheckbox'
+Warning: MenuStart_P2 Transient.MenuStart_P0 (Function shell.MenuStart.Notify:03AA) Accessed None 'NoHolidaysCheckbox'
+ScriptLog: Startup.SceneManager0 SceneEnded(): Tag='loop' NextSceneTag='None'
+ScriptLog: Startup.ScriptedTrigger1 (loop): starting up now
+ScriptLog: Startup.ScriptedTriggerController20 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.ScriptedTriggerController20 Script=Startup.ScriptedTrigger1 (loop): action[0]=Wait for timer 0.50
+ScriptLog: Startup.SceneManager0 SceneStarted(): Tag='loop' PlayerScriptTag='None' PrecedingScenesPawn=Startup.AWPostalDude0
+ScriptLog: Startup.ScriptedTriggerController20 Script=Startup.ScriptedTrigger1 (loop): action[1]=shell menu - show menu
+ScriptLog: Startup.ScriptedTriggerController20 Script=Startup.ScriptedTrigger1 (loop): reached end of script
+ScriptLog: Startup.SceneManager0 Cleanup()
+Warning: AWDudePlayer Startup.AWDudePlayer0 (Function Postal2Game.P2Player.SetupDualWielding:0017) Accessed None 'Weapon'
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.PreTravel(): bEndWhenTravling=True IsRunning()=False
+ScriptLog: Startup.AWPGameInfo0 SendPlayerTo(): added GameState to player's inventory
+ScriptLog: Startup.AWPGameInfo0 SendPlayerTo(): discarded TheGameState
+ScriptLog: Startup.SceneManager0 Cleanup()
+Log: Export travel for: Player
+Log: Exporting travelling actor of class GameTypes.AWPostalDude
+Log: Exporting travelling actor of class GameTypes.AWGameState
+Log: Browse: suburbs-3?Name=Player?Class=GameTypes.AWPostalDude?team=255?Game=GameTypes.GameSinglePlayer?Mutator=?Workshop=0
+Log: LoadMap: suburbs-3?Name=Player?Class=GameTypes.AWPostalDude?team=255?Game=GameTypes.GameSinglePlayer?Mutator=?Workshop=0
+Log: (Karma): Initialising Karma for Level.
+
+Log: Initializing PhysicsVolumes list
+Log: Collecting garbage
+Log: Purging garbage
+Log: Garbage: objects: 79970->79513; refs: 1026061
+Log: Game class is 'GameSinglePlayer'
+Log: Level is Level suburbs-3.MyLevel
+Log: *** WARNING - PATHS MAY NOT BE VALID ***
+Log: Bringing Level suburbs-3.MyLevel up for play (0)...
+ScriptLog: InitGame: ?team=255?Game=GameTypes.GameSinglePlayer?Mutator=?Workshop=0?Name=Player?Class=GameTypes.AWPostalDude
+ScriptLog: Base Mutator is suburbs-3.P2GameMod1
+ScriptLog: GameInfo::InitGame : bEnableStatLogging False
+ScriptLog: suburbs-3.DialogRedneck0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogRedneck0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.DialogFemaleMex0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogFemaleMex0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.DialogFemale0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogFemale0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.DialogFemaleAlt0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogFemaleAlt0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.DialogMale0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogMale0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.ScriptedTrigger1 (voteme): waiting for trigger
+Warning: AWDogController suburbs-3.AWDogController0 (Function AIPack.DogController.ChangeHeroLove:00C3) Accessed None 'Controller'
+Warning: AWDogController suburbs-3.AWDogController0 (Function AIPack.DogController.ChangeHeroLove:00CC) Accessed None (Could not determine property)
+Warning: AWDogController suburbs-3.AWDogController1 (Function AIPack.DogController.ChangeHeroLove:00C3) Accessed None 'Controller'
+Warning: AWDogController suburbs-3.AWDogController1 (Function AIPack.DogController.ChangeHeroLove:00CC) Accessed None (Could not determine property)
+ScriptLog: suburbs-3.DialogPriest0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogPriest0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.DialogFemaleCop1 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogFemaleCop1 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.DialogMaleAlt0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogMaleAlt0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.DialogMaleBlack0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogMaleBlack0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.DialogMaleMex0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogMaleMex0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.DialogFemaleBlack0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogFemaleBlack0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.DialogGay0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogGay0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.DialogMaleCop1 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogMaleCop1 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.DialogMaleMilitary0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogMaleMilitary0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.ScriptedTrigger2 (CheckStartDay): waiting for trigger
+ScriptLog: suburbs-3.ScriptedTrigger3 (BringUpMap): waiting for trigger
+Error: ShovelWeapon suburbs-3.ShovelWeapon0 (Function Postal2Game.P2BloodWeapon.CleanWeapon:0017) Accessed array 'Skins' out of bounds (1/1)
+ScriptLog: suburbs-3.ScriptedTrigger0 (end_day): waiting for trigger
+ScriptLog: suburbs-3.ScriptedTrigger4 (qingkiller): waiting for trigger
+ScriptLog: suburbs-3.ScriptedTrigger5 (hesdeadjim): waiting for trigger
+ScriptLog: suburbs-3.ScriptedTrigger6 (DiedEarly): waiting for trigger
+ScriptLog: suburbs-3.DialogMikeJ0 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogMikeJ0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+ScriptLog: suburbs-3.InterestPoint4 ERROR: could not match with tag KissingBoothSign2
+ScriptLog: suburbs-3.InterestPoint2 ERROR: could not match with tag KissBoothpointa
+Log: Spawning new actor for Viewport SDLViewport0
+ScriptLog: Team 255
+ScriptLog: Login: Player
+ScriptLog: FOV( float 85.00 )
+Log: Possessed PlayerPawn: AWDudePlayer suburbs-3.AWDudePlayer1
+Log: AWDudePlayer1 got player SDLViewport0
+Log: SpawnPlayActor() before login, pawn=None
+ScriptLog: suburbs-3.DialogDude2 PLDialogCheck(): BEGIN
+ScriptLog: suburbs-3.DialogDude2 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+Warning: AWDudePlayer suburbs-3.AWDudePlayer1 (Function Postal2Game.P2Player.SetupCatnipUseage:00C2) Accessed None 'myHUD'
+Warning: AWDudePlayer suburbs-3.AWDudePlayer1 (Function Postal2Game.P2Player.SetupDualWielding:0017) Accessed None 'Weapon'
+ScriptLog: PlayerStart suburbs-3.PlayerStart0 is triggering event CheckStartDay
+ScriptLog: suburbs-3.ScriptedTrigger2 (CheckStartDay): waiting for valid GameInfo
+ScriptLog: suburbs-3.GameSinglePlayer0 No ScoreBoardType specified in GameInfo
+ScriptLog: suburbs-3.FPSButtonInfo1 ======================== LOADING ALL BUTTON ICONS
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Middle
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Backspace
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Tab
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Enter
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Shift
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Ctrl
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Alt
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Pause
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Caps_Lock
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Esc
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Space
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Page_Up
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Page_Down
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_End
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Home
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Up
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Down
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Print_Screen
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Insert
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Del
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_0
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_1
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_3
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_4
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_6
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_7
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_8
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_9
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_A
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_B
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_C
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_D
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_E
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_G
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_H
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_I
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_J
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_K
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_L
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_M
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_N
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_O
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_P
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Q
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_R
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_S
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_T
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_U
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_V
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_W
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_X
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Y
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Z
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Win
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_5D
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_0
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_1
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_3
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_4
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_6
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_7
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_8
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_9
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Asterisk
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Plus_Tall
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Minus
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Del
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_ForwardSlash
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F1
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F3
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F4
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F6
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F7
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F8
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F9
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F10
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F11
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F12
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Num_Lock
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_ScrollLock
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Shift_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Shift_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Ctrl_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Ctrl_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Semicolon
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Equals
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Comma
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Minus
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Period
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_ForwardSlash
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Tilda
+ScriptLog: Loaded texture  ButtonIcons.Generic_1
+ScriptLog: Loaded texture  ButtonIcons.Generic_2
+ScriptLog: Loaded texture  ButtonIcons.Generic_3
+ScriptLog: Loaded texture  ButtonIcons.Generic_4
+ScriptLog: Loaded texture  ButtonIcons.Generic_5
+ScriptLog: Loaded texture  ButtonIcons.Generic_6
+ScriptLog: Loaded texture  ButtonIcons.Generic_7
+ScriptLog: Loaded texture  ButtonIcons.Generic_8
+ScriptLog: Loaded texture  ButtonIcons.Generic_9
+ScriptLog: Loaded texture  ButtonIcons.Generic_10
+ScriptLog: Loaded texture  ButtonIcons.Generic_11
+ScriptLog: Loaded texture  ButtonIcons.Generic_12
+ScriptLog: Loaded texture  ButtonIcons.Generic_13
+ScriptLog: Loaded texture  ButtonIcons.Generic_14
+ScriptLog: Loaded texture  ButtonIcons.Generic_15
+ScriptLog: Loaded texture  ButtonIcons.Generic_16
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Bracket_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Slash
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Bracket_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_SingleQuote
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_U
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_V
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_1
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_WheelUp
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_WheelDown
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_X
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_Y
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_Z
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_R
+ScriptLog: suburbs-3.FPSButtonInfo1 ======================== LOADED ALL BUTTON ICONS
+Log: SpawnPlayActor() after login, pawn=AWPostalDude1
+Log: Incoming travelling actor of class GameTypes.AWPostalDude
+Log: Incoming travelling actor of class GameTypes.AWGameState
+ScriptLog: suburbs-3.GameSinglePlayer0 PostTravel(): Continuing existing game (got GameState from player inventory)
+ScriptLog: suburbs-3.ScriptedTrigger2 (CheckStartDay): starting up now
+ScriptLog: suburbs-3.ScriptedTriggerController21 Script=suburbs-3.ScriptedTrigger2 (CheckStartDay): action[0]=If GameState:  check if bFirstLevelOfGame is False
+ScriptLog: suburbs-3.ScriptedTriggerController21 Script=suburbs-3.ScriptedTrigger2 (CheckStartDay): action[4]=end section
+ScriptLog: suburbs-3.ScriptedTriggerController21 Script=suburbs-3.ScriptedTrigger2 (CheckStartDay): reached end of script
+Warning: AWDudePlayer suburbs-3.AWDudePlayer1 (Function Postal2Game.P2Player.SetupDualWielding:0017) Accessed None 'Weapon'
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.PostTravel()
+ScriptLog: Register last weapon current suburbs-3.HandsWeaponLeft1 pending suburbs-3.HandsWeapon147
+ScriptLog: Last weapon registered as 0 2
+ScriptLog: suburbs-3.ScriptedTriggerController21 Script=suburbs-3.ScriptedTrigger2 (CheckStartDay): reached end of script
+Log: Allocating dynamic index buffer.
+Log: Allocating dynamic vertex buffer.
+Warning: CashRegPoint suburbs-3.CashRegPoint1 (Function AIPack.CashRegPoint.LinkUp.PerformLinkup:0052) suburbs-3.CashRegPoint1 ERROR, my qpoint is none
+Warning: CashRegPoint suburbs-3.CashRegPoint1 (Function AIPack.CashRegPoint.LinkUp.PerformLinkup:00D2) suburbs-3.CashRegPoint1 ERROR: customer stand invalid, no q point either
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.Start()
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.Startup.BeginState()
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.FadeOutGame.BeginState()
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.FadeInScreen.BeginState()
+ScriptLog: Transient.InteractionMaster0.MapScreen0 MapScreen.RevealErrandsAlphaInDone.BeginState(): pausing game
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.WaitForEndThenGotoState: FadeOutScreen
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.End()
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.FadeOutScreen.BeginState()
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.FadeInGame.BeginState()
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.Shutdown.BeginState()
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.Shutdown.BeginState(): unpausing game
+ScriptLog: suburbs-3.GameSinglePlayer0 SaveGame(): Slot=21 bAutoSave=True bForcedAutoSave=True the game state difficulty 5
+ScriptLog: SaveGame - reset mouse smoothing.
+Log: 1752648.5ms Unloading: Package suburbs-3
+Log: Save=0.000000
+Log: Moving '..\Save/Save.tmp' to '..\Save/Save21.usa'
+ScriptLog: Save Successful!
+ScriptLog: suburbs-3.GameSinglePlayer0 SaveGame(): Slot=20 bAutoSave=False bForcedAutoSave=False the game state difficulty 5
+ScriptLog: SaveGame - reset mouse smoothing.
+Log: Save=0.000000
+Log: Moving '..\Save/Save.tmp' to '..\Save/Save20.usa'
+ScriptLog: Save Successful!
+ScriptLog: suburbs-3.GameSinglePlayer0 LoadMostRecentGame(): Slot=20
+ScriptLog: suburbs-3.GameSinglePlayer0 LoadGame(): Slot=20
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.PreTravel(): bEndWhenTravling=True IsRunning()=False
+ScriptLog: suburbs-3.GameSinglePlayer0 SendPlayerTo(): added GameState to player's inventory
+ScriptLog: suburbs-3.GameSinglePlayer0 SendPlayerTo(): discarded TheGameState
+Log: Browse: suburbs-3?Name=Player?Class=GameTypes.AWPostalDude?team=255?Game=GameTypes.GameSinglePlayer?Mutator=?Workshop=0?load=20
+Log: LoadMap: ..\Save\Save20.usa?Name=Player?Class=GameTypes.AWPostalDude?team=255?Game=GameTypes.GameSinglePlayer?Mutator=?Workshop=0?load
+Log: (Karma): Initialising Karma for Level.
+
+Log: Initializing PhysicsVolumes list
+Log: Collecting garbage
+Log: Purging garbage
+Log: 1929189.8ms Unloading: Package JW_Meshes
+Log: 1929197.0ms Unloading: Package Package0
+Log: Garbage: objects: 94966->93455; refs: 1439520
+Log: Spawning new actor for Viewport SDLViewport0
+ScriptLog: Team 255
+ScriptLog: Login: Player
+ScriptLog: FOV( float 85.00 )
+Log: Possessed PlayerPawn: AWDudePlayer Package1.AWDudePlayer1
+Log: AWDudePlayer1 got player SDLViewport0
+Log: SpawnPlayActor() before login, pawn=AWPostalDude1
+ScriptLog: Package1.GameSinglePlayer0 No ScoreBoardType specified in GameInfo
+ScriptLog: Package1.FPSButtonInfo2 ======================== LOADING ALL BUTTON ICONS
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Middle
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Backspace
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Tab
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Enter
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Shift
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Ctrl
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Alt
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Pause
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Caps_Lock
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Esc
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Space
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Page_Up
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Page_Down
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_End
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Home
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Up
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Down
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Print_Screen
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Insert
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Del
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_0
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_1
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_3
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_4
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_6
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_7
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_8
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_9
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_A
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_B
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_C
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_D
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_E
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_G
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_H
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_I
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_J
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_K
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_L
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_M
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_N
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_O
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_P
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Q
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_R
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_S
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_T
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_U
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_V
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_W
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_X
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Y
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Z
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Win
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_5D
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_0
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_1
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_3
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_4
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_6
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_7
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_8
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_9
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Asterisk
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Plus_Tall
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Minus
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Del
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_ForwardSlash
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F1
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F3
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F4
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F6
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F7
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F8
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F9
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F10
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F11
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F12
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Num_Lock
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_ScrollLock
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Shift_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Shift_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Ctrl_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Ctrl_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Semicolon
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Equals
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Comma
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Minus
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Period
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_ForwardSlash
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Tilda
+ScriptLog: Loaded texture  ButtonIcons.Generic_1
+ScriptLog: Loaded texture  ButtonIcons.Generic_2
+ScriptLog: Loaded texture  ButtonIcons.Generic_3
+ScriptLog: Loaded texture  ButtonIcons.Generic_4
+ScriptLog: Loaded texture  ButtonIcons.Generic_5
+ScriptLog: Loaded texture  ButtonIcons.Generic_6
+ScriptLog: Loaded texture  ButtonIcons.Generic_7
+ScriptLog: Loaded texture  ButtonIcons.Generic_8
+ScriptLog: Loaded texture  ButtonIcons.Generic_9
+ScriptLog: Loaded texture  ButtonIcons.Generic_10
+ScriptLog: Loaded texture  ButtonIcons.Generic_11
+ScriptLog: Loaded texture  ButtonIcons.Generic_12
+ScriptLog: Loaded texture  ButtonIcons.Generic_13
+ScriptLog: Loaded texture  ButtonIcons.Generic_14
+ScriptLog: Loaded texture  ButtonIcons.Generic_15
+ScriptLog: Loaded texture  ButtonIcons.Generic_16
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Bracket_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Slash
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Bracket_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_SingleQuote
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_U
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_V
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_1
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_WheelUp
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_WheelDown
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_X
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_Y
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_Z
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_R
+ScriptLog: Package1.FPSButtonInfo2 ======================== LOADED ALL BUTTON ICONS
+Log: SpawnPlayActor() after login, pawn=AWPostalDude1
+ScriptLog: Package1.GameSinglePlayer0 PostTravel(): Loaded a saved game (using the loaded GameState)
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.PostTravel()
+ScriptLog: Package1.AWDudePlayer1 restarting gary head effect?? 0
+Log: Allocating dynamic index buffer.
+Log: Allocating dynamic vertex buffer.
+Exit: Preparing to exit.
+Log: Purging garbage
+Log: 5232223.6ms Unloading: Package Engine
+Log: 5232224.1ms Unloading: Package Core
+Log: 5232254.8ms Unloading: Package DudeDialog
+Log: 5232266.2ms Unloading: Package ReopeningJune2016SO
+Log: 5232266.4ms Unloading: Package AWDialog
+Log: 5232273.8ms Unloading: Package Movies
+Log: 5232274.5ms Unloading: Package EasterSounds
+Log: 5232275.5ms Unloading: Package FanaticDialog
+Log: 5232277.4ms Unloading: Package GaryDialog
+Log: 5232277.8ms Unloading: Package GMaleDialog
+Log: 5232280.4ms Unloading: Package HabibDialog
+Log: 5232280.8ms Unloading: Package KrotchyDialog
+Log: 5232281.0ms Unloading: Package MikeJDialog
+Log: 5232284.6ms Unloading: Package Protestors
+Log: 5232284.6ms Unloading: Package RedneckDialog
+Log: 5232284.9ms Unloading: Package StPatricksDaySounds
+Log: 5232285.1ms Unloading: Package VendacureDialog
+Log: 5232285.3ms Unloading: Package VinceDialog
+Log: 5232285.4ms Unloading: Package VinceDialog2
+Log: 5232287.3ms Unloading: Package WifeDialog
+Log: 5232287.6ms Unloading: Package WFemaleDialog
+Log: 5232291.6ms Unloading: Package WFemaleAltDialog
+Log: 5232298.5ms Unloading: Package BFemaleDialog
+Log: 5232301.0ms Unloading: Package BMaleDialog
+Log: 5232303.4ms Unloading: Package MFemaleDialog
+Log: 5232305.3ms Unloading: Package MMaleDialog
+Log: 5232307.0ms Unloading: Package WMaleDialog
+Log: 5232310.4ms Unloading: Package WMaleAltDialog
+Exit: Game engine shut down
+Exit: Disconnected from Steam.
+Exit: Steam interface shut down.
+Log: 5232322.0ms Unloading: Package Fire
+Log: 5232322.5ms Unloading: Package FPSGame
+Log: 5232322.6ms Unloading: Package PostEd
+Log: 5232322.7ms Unloading: Package UWindow
+Log: 5232322.9ms Unloading: Package MiscSounds
+Log: 5232322.9ms Unloading: Package ButtonIcons
+Log: 5232322.9ms Unloading: Package levelsoundstrois
+Log: 5232322.9ms Unloading: Package stuff
+Log: 5232323.0ms Unloading: Package StuffSkins
+Log: 5232323.0ms Unloading: Package Timb
+Log: 5232323.0ms Unloading: Package WeaponSkins
+Log: 5232323.0ms Unloading: Package ChameleonSkins
+Log: 5232323.1ms Unloading: Package Characters
+Log: 5232323.1ms Unloading: Package Krotchy_Characters
+Log: 5232323.1ms Unloading: Package WeaponSounds
+Log: 5232323.1ms Unloading: Package ChameleonSkins2
+Log: 5232341.2ms Unloading: Package BaseFX
+Log: 5232341.2ms Unloading: Package GenFX
+Log: 5232341.2ms Unloading: Package AW_Textures
+Log: 5232341.3ms Unloading: Package nathans
+Log: 5232342.8ms Unloading: Package shell
+Log: 5232343.2ms Unloading: Package Postal2Game
+Log: 5232344.2ms Unloading: Package Boltons_Package
+Log: 5232344.2ms Unloading: Package Boltons_Tex
+Log: 5232344.3ms Unloading: Package PB_textures
+Log: 5232344.3ms Unloading: Package Zo_Cmpd
+Log: 5232344.3ms Unloading: Package Zo_Industrial
+Log: 5232344.3ms Unloading: Package slaughterhouse-sw
+Log: 5232344.3ms Unloading: Package Zo_Smeg
+Log: 5232344.4ms Unloading: Package Zo_AsylumTex
+Log: 5232344.4ms Unloading: Package Zo_Napalm
+Log: 5232344.4ms Unloading: Package ben_skins
+Log: 5232344.4ms Unloading: Package FallbackMaterials
+Log: 5232344.4ms Unloading: Package Zo_Greenbelt
+Log: 5232344.4ms Unloading: Package Josh-textures
+Log: 5232344.5ms Unloading: Package mex_pack1
+Log: 5232344.5ms Unloading: Package STV2
+Log: 5232344.5ms Unloading: Package AW7Tex
+Log: 5232344.5ms Unloading: Package P2Misc
+Log: 5232344.5ms Unloading: Package heads
+Log: 5232344.6ms Unloading: Package ChamelHeadSkins
+Log: 5232344.6ms Unloading: Package xPatchTex
+Log: 5232344.6ms Unloading: Package AW7EDTex
+Log: 5232344.6ms Unloading: Package HUDPack
+Log: 5232344.6ms Unloading: Package ClassicIcons
+Log: 5232344.6ms Unloading: Package Halloweeen_Tex
+Log: 5232344.7ms Unloading: Package p2misc_full
+Log: 5232344.7ms Unloading: Package MRT_Holidays
+Log: 5232344.7ms Unloading: Package MRT_Halloween
+Log: 5232344.7ms Unloading: Package MP_FPArms
+Log: 5232344.7ms Unloading: Package MPfx
+Log: 5232344.7ms Unloading: Package MoreCharacters
+Log: 5232344.7ms Unloading: Package Nicks_CatSilencer
+Log: 5232344.8ms Unloading: Package AnimalSkins
+Log: 5232344.8ms Unloading: Package AnimalSounds
+Log: 5232344.8ms Unloading: Package LevelSoundsToo
+Log: 5232344.8ms Unloading: Package LevelSounds
+Log: 5232344.8ms Unloading: Package AmbientSounds
+Log: 5232344.8ms Unloading: Package P2Fonts
+Log: 5232344.8ms Unloading: Package JW_textures
+Log: 5232344.9ms Unloading: Package P2R_Tex_D
+Log: 5232344.9ms Unloading: Package STV-3
+Log: 5232344.9ms Unloading: Package Timb_mesh
+Log: 5232344.9ms Unloading: Package Zo_Highlands
+Log: 5232344.9ms Unloading: Package Zo_Greenbelt_Meshes
+Log: 5232345.0ms Unloading: Package MP_Strippers
+Log: 5232345.0ms Unloading: Package Mp_Misc
+Log: 5232345.0ms Unloading: Package MpSounds
+Log: 5232345.0ms Unloading: Package ValentineMesh
+Log: 5232345.0ms Unloading: Package MRT_Valentine
+Log: 5232345.0ms Unloading: Package UTBrowser
+Log: 5232345.1ms Unloading: Package UBrowser
+Log: 5232345.2ms Unloading: Package IpDrv
+Log: 5232345.3ms Unloading: Package MultiBase
+Log: 5232345.5ms Unloading: Package MpAnnouncer
+Log: 5232345.5ms Unloading: Package UWeb
+Log: 5232345.5ms Unloading: Package UTServerAdmin
+Log: 5232345.5ms Unloading: Package GameTypes
+Log: 5232345.7ms Unloading: Package Inventory
+Log: 5232346.0ms Unloading: Package FX
+Log: 5232346.3ms Unloading: Package P2R_Meshes_D
+Log: 5232346.3ms Unloading: Package Zo_Meshes
+Log: 5232346.3ms Unloading: Package Zo_Mesh_Skins
+Log: 5232346.3ms Unloading: Package awpeoplestatic
+Log: 5232346.3ms Unloading: Package AWWeaponSkins
+Log: 5232346.3ms Unloading: Package AW_Characters
+Log: 5232346.3ms Unloading: Package P2_Vehicles
+Log: 5232346.3ms Unloading: Package STV_Suburbs
+Log: 5232346.4ms Unloading: Package dj-proto
+Log: 5232346.4ms Unloading: Package MP_Weapons
+Log: 5232346.4ms Unloading: Package FP_Weapons
+Log: 5232346.4ms Unloading: Package Patch1_FP_Weapons
+Log: 5232346.4ms Unloading: Package Patch1_skins
+Log: 5232346.4ms Unloading: Package TP_Weapons
+Log: 5232346.5ms Unloading: Package FX2
+Log: 5232346.5ms Unloading: Package WeaponSoundsToo
+Log: 5232346.5ms Unloading: Package Zo_MonsoonTex
+Log: 5232346.5ms Unloading: Package Zo_Tora_Height
+Log: 5232346.5ms Unloading: Package Zo_BoneyardTex
+Log: 5232346.5ms Unloading: Package xPatchMesh
+Log: 5232346.5ms Unloading: Package EDWeaponSounds
+Log: 5232346.5ms Unloading: Package Spew
+Log: 5232346.5ms Unloading: Package AW_Heads
+Log: 5232346.6ms Unloading: Package ED_TPMeshes
+Log: 5232346.6ms Unloading: Package ED_WeaponSkins
+Log: 5232346.6ms Unloading: Package AW7Sounds
+Log: 5232346.6ms Unloading: Package WeaponSkins_Bloody
+Log: 5232346.6ms Unloading: Package Animals
+Log: 5232346.6ms Unloading: Package Patch1_mesh
+Log: 5232346.6ms Unloading: Package Josh_mesh
+Log: 5232346.6ms Unloading: Package MpMeshes
+Log: 5232346.7ms Unloading: Package P2R_Anims_D
+Log: 5232346.7ms Unloading: Package MoreGame
+Log: 5232346.7ms Unloading: Package Editor
+Log: 5232346.7ms Unloading: Package furniture-STV
+Log: 5232346.7ms Unloading: Package ReopeningJune2016MOD
+Log: 5232346.7ms Unloading: Package ReopeningJune2016TEX
+Log: 5232346.8ms Unloading: Package AW_Meshes
+Log: 5232346.8ms Unloading: Package AW_Local
+Log: 5232346.8ms Unloading: Package Boltons
+Log: 5232346.8ms Unloading: Package BoltonSkins
+Log: 5232346.8ms Unloading: Package xItemSounds
+Log: 5232346.8ms Unloading: Package ED_Weapons
+Log: 5232346.8ms Unloading: Package AWPStuffToo
+Log: 5232346.8ms Unloading: Package AWSoundFX
+Log: 5232346.9ms Unloading: Package HammerTex
+Log: 5232346.9ms Unloading: Package JakeWS
+Log: 5232346.9ms Unloading: Package FUArms
+Log: 5232346.9ms Unloading: Package AW7Mesh
+Log: 5232346.9ms Unloading: Package AW7_Bio
+Log: 5232346.9ms Unloading: Package Postal2Extras
+Log: 5232347.0ms Unloading: Package xVendingTex
+Log: 5232347.0ms Unloading: Package P2ETextures
+Log: 5232347.0ms Unloading: Package People
+Log: 5232347.1ms Unloading: Package AIPack
+Log: 5232347.4ms Unloading: Package BasePeople
+Log: 5232347.6ms Unloading: Package AWEffects
+Log: 5232347.6ms Unloading: Package AW7Characters
+Log: 5232347.6ms Unloading: Package MoreMiscSounds
+Log: 5232347.6ms Unloading: Package MP_Characters
+Log: 5232347.6ms Unloading: Package xEDAnims
+Log: 5232347.6ms Unloading: Package StPatricksMesh
+Log: 5232347.6ms Unloading: Package MRT_Stpatricks
+Log: 5232347.6ms Unloading: Package AWCharacters
+Log: 5232347.7ms Unloading: Package Gary_Characters
+Log: 5232347.7ms Unloading: Package MoreHeads
+Log: 5232347.7ms Unloading: Package AW7_EDZombies
+Log: 5232347.7ms Unloading: Package QuietMiscSounds
+Log: 5232347.7ms Unloading: Package AwAnimals
+Log: 5232347.7ms Unloading: Package AWGary_Characters
+Log: 5232347.7ms Unloading: Package MP_Gary_Characters
+Log: 5232347.7ms Unloading: Package AWInventory
+Log: 5232347.8ms Unloading: Package AWWeaponStatic
+Log: 5232347.8ms Unloading: Package AWWeaponAnim
+Log: 5232347.8ms Unloading: Package AWHUD
+Log: 5232347.8ms Unloading: Package Zo_poundmesh
+Log: 5232347.9ms Unloading: Package Zo_PoundTex
+Log: 5232347.9ms Unloading: Package Zo_Red_Tex
+Log: 5232347.9ms Unloading: Package Zo_MachinerySkins
+Log: 5232347.9ms Unloading: Package MpHUD
+Log: 5232347.9ms Unloading: Package AchievementIcons
+Log: 5232348.0ms Unloading: Package AWPStuff
+Log: 5232348.0ms Unloading: Package AW7EDMesh
+Log: 5232348.0ms Unloading: Package EDHud
+Log: 5232348.0ms Unloading: Package Slawterhaus
+Log: 5232348.0ms Unloading: Package AW7_EDWeapons
+Log: 5232348.1ms Unloading: Package AW7MeshToo
+Log: 5232348.1ms Unloading: Package AW7_Weapons
+Log: 5232348.1ms Unloading: Package EDStuff
+Log: 5232348.1ms Unloading: Package LevelSoundsFo
+Log: 5232348.1ms Unloading: Package MPSkins
+Log: 5232348.1ms Unloading: Package P2LookAndFeel
+Log: 5232348.2ms Unloading: Package MultiStuff
+Log: 5232348.2ms Unloading: Package arcade
+Log: 5232348.2ms Unloading: Package jail
+Log: 5232348.2ms Unloading: Package DLCBanner
+Exit: SDL client shut down
+Log: 5232443.7ms Unloading: Package Entry
+Log: 5232443.7ms Unloading: Package Zo_Skies
+Log: 5232443.7ms Unloading: Package Zo_Highland_Meshes
+Log: 5232606.8ms Unloading: Package Startup
+Log: 5232606.9ms Unloading: Package Startup_HiRes
+Log: (Karma): Terminating Karma for Level.
+
+Log: 5232676.5ms Unloading: Package P2SmallFonts
+Log: 5232676.6ms Unloading: Package UDebugMenu
+Log: 5232677.0ms Unloading: Package UWindowFonts
+Log: (Karma): Terminating Karma for Level.
+
+Log: 5232683.5ms Unloading: Package Postal2Holidays
+Log: 5232683.6ms Unloading: Package AWPawns
+Log: 5232683.7ms Unloading: Package MRT_Easter
+Log: 5232683.7ms Unloading: Package EasterAnims
+Log: 5232683.7ms Unloading: Package EasterTextures
+Log: 5232683.7ms Unloading: Package Halloweeen_Anims
+Log: 5232683.7ms Unloading: Package MRT_Easterprops
+Log: 5232683.7ms Unloading: Package MRT_Cave
+Log: 5232683.8ms Unloading: Package MRT_Hell
+Log: 5232683.8ms Unloading: Package StPatricksAnim
+Exit: OpenAL Audio subsystem shut down.
+Log: 5232715.8ms Unloading: Package p2-outdoors-SW
+Log: 5232715.9ms Unloading: Package Zo_Industry_Meshes
+Log: 5232715.9ms Unloading: Package dj-protostuff
+Log: 5232715.9ms Unloading: Package ben_mesh
+Log: 5232715.9ms Unloading: Package P2-details
+Log: 5232716.0ms Unloading: Package stv-protocrap
+Log: 5232716.0ms Unloading: Package library-sw
+Log: 5232716.0ms Unloading: Package stv-height-1b
+Log: 5232716.0ms Unloading: Package trans-stv
+Log: 5232730.1ms Unloading: Package Package1
+Log: (Karma): Terminating Karma for Level.
+
+Log: 5232820.7ms Unloading: Package Footsteps
+Log: Garbage: objects: 93519->0; refs: 1439520
+Exit: Object subsystem successfully closed.
+Exit: Exiting.
+Log: Waiting for file streaming thread to finish...
+Uninitialized: Name subsystem shut down
+Uninitialized: Allocation checking disabled
+Uninitialized: Log file closed, Mon Dec 21 16:33:52 2026

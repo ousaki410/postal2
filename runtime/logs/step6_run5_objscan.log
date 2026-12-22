@@ -1,0 +1,20 @@
+=== run5 live UObject scan at 2026-12-21T15:05:27+08:00, pid=3436183 (post travel+save/load/death/load#2/load#3) ===
+GObjObjects data=0xf331e010 num=118751
+  #63768 obj=0x22882f30 flags=0xc2801041 name=AWDudePlayer0 class=AWDudePlayer outer=Startup
+  #63787 obj=0x231987f0 flags=0xc2801041 name=AWPostalDude0 class=AWPostalDude outer=Startup
+  #64025 obj=0x23271fe0 flags=0xc2800041 name=AWGameState0 class=AWGameState outer=Startup
+  #79452 obj=0x0bae9ea0 flags=0x42071051 name=GameSinglePlayer0 class=GameSinglePlayer outer=suburbs-3
+  #83648 obj=0x4e5a5d50 flags=0xc2871051 name=AWDudePlayer1 class=AWDudePlayer outer=suburbs-3
+  #83667 obj=0x4eed9ea0 flags=0x42071051 name=AWPostalDude1 class=AWPostalDude outer=suburbs-3
+  #83681 obj=0x4ef83610 flags=0x42070051 name=AWGameState1 class=AWGameState outer=suburbs-3
+  #97581 obj=0x52fe70d0 flags=0x62070041 name=GameSinglePlayer0 class=GameSinglePlayer outer=Package3
+  #98685 obj=0x530a3160 flags=0xc2801041 name=AWDudePlayer3 class=AWDudePlayer outer=Package3
+  #98713 obj=0x53213690 flags=0xe2871041 name=AWDudePlayer1 class=AWDudePlayer outer=Package3
+  #98716 obj=0x53b233b0 flags=0xe2870041 name=AWPostalDude1 class=AWPostalDude outer=Package3
+  #98726 obj=0x53b3bf30 flags=0xe2870041 name=AWGameState1 class=AWGameState outer=Package3
+  #110109 obj=0x56d83de0 flags=0x62070041 name=GameSinglePlayer0 class=GameSinglePlayer outer=Package5
+  #111213 obj=0x4df28430 flags=0x82801001 name=AWDudePlayer4 class=AWDudePlayer outer=Package5
+  #111241 obj=0x56faefd0 flags=0x62070041 name=AWDudePlayer1 class=AWDudePlayer outer=Package5
+  #111244 obj=0x578becf0 flags=0x62070041 name=AWPostalDude1 class=AWPostalDude outer=Package5
+  #111254 obj=0x578d7870 flags=0x62070041 name=AWGameState1 class=AWGameState outer=Package5
+[Inferior 1 (process 3436183) detached]

@@ -1,0 +1,286 @@
+ReadToken: Bad quoted string
+Warning: ReadToken: Bad quoted string
+ReadToken: Bad quoted string
+Warning: ReadToken: Bad quoted string
+Warning: Missing Class Class Editor.TransBuffer
+Init: Unreal engine initialized
+Init: Detected 0 joysticks
+Init: SDLClient initialized.
+Log: (Karma): Beginning Karma for game.
+Log: (Karma): Creating MeAssetDB.
+Log: (Karma): Loading: All_Big.kaw
+Log: (Karma): Loading: All_Characters.kaw
+Log: (Karma): Loading: All_Fat.kaw
+Log: (Karma): Loading: All_Fem.kaw
+Log: (Karma): Loading: All_Mini.kaw
+Log: (Karma): Loading: Avg_Big.ka
+Log: (Karma): Loading: Avg_Big_Skel.ka
+Log: (Karma): Loading: Avg_Dude.ka
+Log: (Karma): Loading: Avg_Dude_Skel.ka
+Log: (Karma): Loading: Avg_Fat.ka
+Log: (Karma): Loading: Avg_Fat_Skel.ka
+Log: (Karma): Loading: Avg_Fem.ka
+Log: (Karma): Loading: Avg_Fem_Skel.ka
+Log: (Karma): Loading: Avg_Mini.ka
+Log: (Karma): Loading: Avg_Mini_Skel.ka
+Log: (Karma): Finished Creating MeAssetDB (10 Assets).
+Log: LoadMap: Entry
+Log: Game class is 'GameInfo'
+Log: Initializing PhysicsVolumes list
+Log: Level is Level Entry.MyLevel
+Log: Bringing Level Entry.MyLevel up for play (0)...
+ScriptLog: InitGame: 
+ScriptLog: Base Mutator is Entry.Mutator0
+ScriptLog: GameInfo::InitGame : bEnableStatLogging False
+ScriptLog: Entry.DialogLoader0 Preloading dialog...
+ScriptLog: Entry.DialogLoader0 Preloading BasePeople.DialogFemaleCop
+ScriptLog: Entry.DialogFemaleCop0 PLDialogCheck(): BEGIN
+ScriptLog: Entry.DialogFemaleCop0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+Warning: DialogFemaleCop Entry.DialogFemaleCop0 (Function BasePeople.DialogFemale.FillInLines:0648) Accessed None 'Game'
+ScriptLog: Entry.DialogLoader0 Preloading BasePeople.DialogMaleCop
+ScriptLog: Entry.DialogMaleCop0 PLDialogCheck(): BEGIN
+ScriptLog: Entry.DialogMaleCop0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+Warning: DialogMaleCop Entry.DialogMaleCop0 (Function BasePeople.DialogMale.FillInLines:05FE) Accessed None 'Game'
+ScriptLog: Entry.DialogLoader0 Preloading BasePeople.DialogDude
+ScriptLog: Entry.DialogDude0 PLDialogCheck(): BEGIN
+ScriptLog: Entry.DialogDude0 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+Warning: DialogDude Entry.DialogDude0 (Function BasePeople.DialogMale.FillInLines:05FE) Accessed None 'Game'
+ScriptLog: FOV( float 85.00 )
+Log: Browse: Startup.fuk?Name=Player?Class=GameTypes.AWPostalDude?team=255
+Log: LoadMap: Startup.fuk?Name=Player?Class=GameTypes.AWPostalDude?team=255
+Log: (Karma): Initialising Karma for Level.
+
+Log: Collecting garbage
+Log: Purging garbage
+Log: Garbage: objects: 63133->63054; refs: 658714
+Log: Game class is 'AWPGameInfo'
+Log: Initializing PhysicsVolumes list
+Log: Level is Level Startup.MyLevel
+Log: *** WARNING - PATHS MAY NOT BE VALID ***
+Log: Bringing Level Startup.MyLevel up for play (0)...
+ScriptLog: InitGame: ?team=255?Name=Player?Class=GameTypes.AWPostalDude
+ScriptLog: Base Mutator is Startup.P2GameMod0
+ScriptLog: GameInfo::InitGame : bEnableStatLogging False
+ScriptLog: Startup.ScriptedTrigger1 (loop): waiting for trigger
+ScriptLog: Startup.ScriptedTrigger2 (CheckStart): waiting for trigger
+Init: Initializing Steam
+Init: Successfully connected to Steam. App ID: 223470
+Log: Initializing OpenGLDrv...
+Init: Initializing OpenGLDrv...
+Log: binding OpenGL library...
+Postal 2
+Log: Postal 2
+Copyright 2023 Running With Scissors Studios LLC.
+Log: Copyright 2023 Running With Scissors Studios LLC.
+Unreal Engine
+Log: Unreal Engine
+Copyright 2001 Epic Games, Inc.
+Log: Copyright 2001 Epic Games, Inc.
+ScriptLog: Postal2: Steam-US-5021
+Log: Got here
+Log: Created and initialized a new SDL viewport.
+Init: Game engine initialized
+ScriptLog: Team 255
+ScriptLog: Login: Player
+ScriptLog: FOV( float 85.00 )
+Log: Possessed PlayerPawn: AWDudePlayer Startup.AWDudePlayer0
+Log: AWDudePlayer0 got player SDLViewport0
+Log: SpawnPlayActor() before login, pawn=None
+ScriptLog: Startup.DialogDude1 PLDialogCheck(): BEGIN
+ScriptLog: Startup.DialogDude1 PLDialogCheck(): END Couldn't find PL Dialog Package PL-Dialog.uax
+Warning: AWDudePlayer Startup.AWDudePlayer0 (Function Postal2Game.P2Player.SetupCatnipUseage:00C2) Accessed None 'myHUD'
+Warning: AWDudePlayer Startup.AWDudePlayer0 (Function Postal2Game.P2Player.SetupDualWielding:0017) Accessed None 'Weapon'
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.Initialized()
+ScriptLog: PlayerStart Startup.PlayerStart0 is triggering event CheckStart
+ScriptLog: Startup.ScriptedTrigger2 (CheckStart): waiting for valid GameInfo
+ScriptLog: Startup.AWPGameInfo0 No ScoreBoardType specified in GameInfo
+ScriptLog: Startup.FPSButtonInfo0 ======================== LOADING ALL BUTTON ICONS
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Middle
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Backspace
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Tab
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Enter
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Shift
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Ctrl
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Alt
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Pause
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Caps_Lock
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Esc
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Space
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Page_Up
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Page_Down
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_End
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Home
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Up
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Arrow_Down
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Print_Screen
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Insert
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Del
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_0
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_1
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_3
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_4
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_6
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_7
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_8
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_9
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_A
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_B
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_C
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_D
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_E
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_G
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_H
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_I
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_J
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_K
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_L
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_M
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_N
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_O
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_P
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Q
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_R
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_S
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_T
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_U
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_V
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_W
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_X
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Y
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Z
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Win
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_5D
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_0
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_1
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_3
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_4
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_6
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_7
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_8
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_9
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Asterisk
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Plus_Tall
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Minus
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Del
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_ForwardSlash
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F1
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F3
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F4
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F5
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F6
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F7
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F8
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F9
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F10
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F11
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_F12
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_Black_Num_Lock
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_ScrollLock
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Shift_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Shift_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Ctrl_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Ctrl_Right
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Semicolon
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Equals
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Comma
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Minus
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Period
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_ForwardSlash
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Tilda
+ScriptLog: Loaded texture  ButtonIcons.Generic_1
+ScriptLog: Loaded texture  ButtonIcons.Generic_2
+ScriptLog: Loaded texture  ButtonIcons.Generic_3
+ScriptLog: Loaded texture  ButtonIcons.Generic_4
+ScriptLog: Loaded texture  ButtonIcons.Generic_5
+ScriptLog: Loaded texture  ButtonIcons.Generic_6
+ScriptLog: Loaded texture  ButtonIcons.Generic_7
+ScriptLog: Loaded texture  ButtonIcons.Generic_8
+ScriptLog: Loaded texture  ButtonIcons.Generic_9
+ScriptLog: Loaded texture  ButtonIcons.Generic_10
+ScriptLog: Loaded texture  ButtonIcons.Generic_11
+ScriptLog: Loaded texture  ButtonIcons.Generic_12
+ScriptLog: Loaded texture  ButtonIcons.Generic_13
+ScriptLog: Loaded texture  ButtonIcons.Generic_14
+ScriptLog: Loaded texture  ButtonIcons.Generic_15
+ScriptLog: Loaded texture  ButtonIcons.Generic_16
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Bracket_Left
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Slash
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Bracket_Right
+ScriptLog: Loaded textAL lib: alsa.c:512: Could not open playback device 'default': Device or resource busy
+ure  ButtonIcons.Keyboard_White_SingleQuote
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_Simple
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_U
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_V
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_1
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_2
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_WheelUp
+ScriptLog: Loaded texture  ButtonIcons.Keyboard_White_Mouse_WheelDown
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_X
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_Y
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_Z
+ScriptLog: Loaded texture  ButtonIcons.Generic_Axis_R
+ScriptLog: Startup.FPSButtonInfo0 ======================== LOADED ALL BUTTON ICONS
+Log: SpawnPlayActor() after login, pawn=AWPostalDude0
+ScriptLog: Startup.AWPGameInfo0 PostTravel(): Starting new game (creating new GameState)
+ScriptLog: Startup.ScriptedTrigger2 (CheckStart): starting up now
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[0]=Unlock Achievement: TestAchievement
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[1]=IfShellMenu:  if VirginMenu is False
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[3]=end section
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[4]=IfShellMenu:  if VirginMenu is True
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[5]=trigger event StartFirstTime
+ScriptLog: Startup.ScriptedTriggerController0 Script=Startup.ScriptedTrigger2 (CheckStart): action[6]=Wait for external event PrecacheMenu
+Warning: AWDudePlayer Startup.AWDudePlayer0 (Function Postal2Game.P2Player.SetupDualWielding:0017) Accessed None 'Weapon'
+Warning: AWPostalDude Startup.AWPostalDude0 (Function Postal2Game.P2MoCapPawn.ServerChangedWeapon:009D) Accessed None 'Inventory'
+ScriptLog: Transient.InteractionMaster0.MapScreen0 P2Screen.PostTravel()
+ScriptLog: Register last weapon current Startup.HandsWeaponLeft0 pending Startup.HandsWeapon0
+ScriptLog: Last weapon registered as 0 2
+Init: UALAudioSubsystem::Init(): using libopenal.so.1
+Init: ALAudio: ALC_ENUMERATION_EXT supported.
+Init: ALAudio:  Available device: "ALSA Default"
+Init: ALAudio:  Available device: "No Output"
+Init: ALAudio: Default audio device is "ALSA Default"
+Init: ALAudio: Opening audio device "ALSA Default"
+Init: ALAudio: no OpenAL devices found.
+Error: Audio initialization failed.
+Init: Input system initialized for SDLViewport0
+Log: Enter SetRes: 1024x768 Fullscreen 1
+Log: OpenGL
+Log: GL_VENDOR     : AMD
+Log: GL_RENDERER   : AMD Radeon Vega 8 Graphics (raven, LLVM 15.0.6, DRM 3.59, 6.11+parrot-amd64)
+Log: GL_VERSION    : 4.6 (Compatibility Profile) Mesa 22.3.6
+Init: Device supports: GL
+Init: Device supports: GL_EXT_bgra
+Init: Device supports: GL_ARB_texture_compression
+Init: Device supports: GL_EXT_texture_compression_s3tc
+Init: Device supports: GL_ARB_texture_cube_map
+Init: Device supports: GL_ARB_texture_env_combine
+Init: Device supports: GL_NV_texture_env_combine4
+Init: Device supports: GL_ATI_texture_env_combine3
+Init: Device supports: GL_ARB_texture_env_crossbar
+Init: Device supports: GL_EXT_texture_lod_bias
+Init: Device supports: GL_ARB_multitexture
+Init: Device supports: GL_ARB_multisample
+Init: Device supports: GL_EXT_texture_filter_anisotropic
+Init: Device supports: GL_ARB_vertex_buffer_object
+Init: Device supports: GL_ARB_fragment_program
+Init: Device supports: GL_ARB_vertex_program
+Init: Device supports: GL_EXT_framebuffer_object
+Init: Device supports: GL_ARB_texture_non_power_of_two
+Init: Device supports: GL_EXT_stencil_wrap
+Init: C32 RGB888 Z24 S8
+Init: OpenGL: Level of anisotropy is 1.000000 (max 16.000000).
+Log: OpenGL: Have 0 m

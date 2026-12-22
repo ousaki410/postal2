@@ -1,0 +1,61 @@
+=== run6 observe attached at t=0 ===
+HIT 000001 t=1564.33s SetClientTravel        eax=0x2259c010 edx=0x09e6d210 ecx=0x081d6320
+HIT 000001 t=1564.34s ExportTravel           eax=0xffdbba3c edx=0x22f74aa0 ecx=0x00000000
+    ExportTravel eax=0xffdbba3c -> nonptr=0xffdbba3c
+    ExportTravel edx=0x22f74aa0 -> Startup.AWPostalDude0 [AWPostalDude] flags=0x02001001
+    ExportTravel ecx=0x00000000 -> NULL
+    ExportTravel ebx=0x09e6d210 -> Transient.GameEngine0 [GameEngine] flags=0x40004040
+    ExportTravel esi=0x00000001 -> nonptr=0x00000001
+    ExportTravel edi=0x2259c010 -> Transient.SDLClient0.SDLViewport0 [SDLViewport] flags=0x00004000
+HIT 000002 t=1564.34s ExportTravel           eax=0xffdbba3c edx=0x2304e290 ecx=0xffd99936
+    ExportTravel eax=0xffdbba3c -> nonptr=0xffdbba3c
+    ExportTravel edx=0x2304e290 -> Startup.AWGameState0 [AWGameState] flags=0x02000001
+    ExportTravel ecx=0xffd99936 -> nonptr=0xffd99936
+    ExportTravel ebx=0x09e6d210 -> Transient.GameEngine0 [GameEngine] flags=0x40004040
+    ExportTravel esi=0x2304e290 -> Startup.AWGameState0 [AWGameState] flags=0x02000001
+    ExportTravel edi=0x2259c010 -> Transient.SDLClient0.SDLViewport0 [SDLViewport] flags=0x00004000
+HIT 000001 t=1564.34s LoadMap_ENTRY          eax=0x0847cca8 edx=0xffdbb9f8 ecx=0xf76cbe14
+SCAN LoadMap_ENTRY#1 t=1564.83s num=65006 matches=3
+    #63768 0x2265f060 Startup.AWDudePlayer0 [AWDudePlayer] flags=0x02001001
+    #63787 0x22f74aa0 Startup.AWPostalDude0 [AWPostalDude] flags=0x02001001
+    #64025 0x2304e290 Startup.AWGameState0 [AWGameState] flags=0x02000001
+HIT 000001 t=1565.04s oldPC_destroy          eax=0x00000008 edx=0x17b8e880 ecx=0x00000001
+HIT 000001 t=1570.21s GUARD_write_0          eax=0x1137a9d0 edx=0x00001944 ecx=0x00000009
+HIT 000001 t=1570.21s ULvl_SpawnPlayActor    eax=0x08482928 edx=0xffdbba3c ecx=0xffdb6af4
+HIT 000001 t=1570.25s PostLoadGame_dispatch  eax=0x17b8e880 edx=0x000004b1 ecx=0x000004b0 GUARD=0
+SCAN PostLoadGame_dispatch#1 t=1570.86s num=83715 matches=7
+    #63768 0x2265f060 Startup.AWDudePlayer0 [AWDudePlayer] flags=0xc2801041
+    #63787 0x22f74aa0 Startup.AWPostalDude0 [AWPostalDude] flags=0xc2801041
+    #64025 0x2304e290 Startup.AWGameState0 [AWGameState] flags=0xc2800041
+    #79365 0x3af2bf40 suburbs-3.GameSinglePlayer0 [GameSinglePlayer] flags=0x02001001
+    #83653 0x4e37e030 suburbs-3.AWDudePlayer1 [AWDudePlayer] flags=0x02001001
+    #83672 0x4ecb2190 suburbs-3.AWPostalDude1 [AWPostalDude] flags=0x02001001
+    #83686 0x4ed5b900 suburbs-3.AWGameState1 [AWGameState] flags=0x02000001
+HIT 000002 t=1909.85s SetClientTravel        eax=0x2259c010 edx=0x09e6d210 ecx=0x081d6320
+HIT 000002 t=1909.85s LoadMap_ENTRY          eax=0x0847cca8 edx=0x00000007 ecx=0xffdbb9e0
+SCAN LoadMap_ENTRY#2 t=1910.45s num=83746 matches=7
+    #63768 0x2265f060 Startup.AWDudePlayer0 [AWDudePlayer] flags=0xc2801041
+    #63787 0x22f74aa0 Startup.AWPostalDude0 [AWPostalDude] flags=0xc2801041
+    #64025 0x2304e290 Startup.AWGameState0 [AWGameState] flags=0xc2800041
+    #79365 0x3af2bf40 suburbs-3.GameSinglePlayer0 [GameSinglePlayer] flags=0x42071011
+    #83653 0x4e37e030 suburbs-3.AWDudePlayer1 [AWDudePlayer] flags=0x42071011
+    #83672 0x4ecb2190 suburbs-3.AWPostalDude1 [AWPostalDude] flags=0x42071011
+    #83686 0x4ed5b900 suburbs-3.AWGameState1 [AWGameState] flags=0x42070011
+HIT 000002 t=1910.55s oldPC_destroy          eax=0x00000008 edx=0x17b8e880 ecx=0x00000001
+HIT 000001 t=1911.77s TravelInfo_consume     eax=0x09e6d210 edx=0x00000000 ecx=0x00000000
+HIT 000001 t=1912.24s GUARD_write_1          eax=0x4e052aa0 edx=0x092d05c0 ecx=0x092d05c0
+HIT 000002 t=1912.24s ULvl_SpawnPlayActor    eax=0x08482928 edx=0xffdbb4e8 ecx=0xffdb6af4
+HIT 000002 t=1912.25s PostLoadGame_dispatch  eax=0x17b8e880 edx=0x00001001 ecx=0x00001000 GUARD=1
+SCAN PostLoadGame_dispatch#2 t=1912.94s num=94966 matches=12
+    #63768 0x2265f060 Startup.AWDudePlayer0 [AWDudePlayer] flags=0xc2801041
+    #63787 0x22f74aa0 Startup.AWPostalDude0 [AWPostalDude] flags=0xc2801041
+    #64025 0x2304e290 Startup.AWGameState0 [AWGameState] flags=0xc2800041
+    #79365 0x3af2bf40 suburbs-3.GameSinglePlayer0 [GameSinglePlayer] flags=0x42071051
+    #83653 0x4e37e030 suburbs-3.AWDudePlayer1 [AWDudePlayer] flags=0xc2871051
+    #83672 0x4ecb2190 suburbs-3.AWPostalDude1 [AWPostalDude] flags=0xc2871051
+    #83686 0x4ed5b900 suburbs-3.AWGameState1 [AWGameState] flags=0xc2870051
+    #86316 0x4f850830 Package1.GameSinglePlayer0 [GameSinglePlayer] flags=0x62070041
+    #87235 0x3aea6f00 Package1.AWDudePlayer2 [AWDudePlayer] flags=0x82801001
+    #87456 0x4fa7dc90 Package1.AWDudePlayer1 [AWDudePlayer] flags=0x62070041
+    #87459 0x5038d9b0 Package1.AWPostalDude1 [AWPostalDude] flags=0x62070041
+    #87469 0x503a6530 Package1.AWGameState1 [AWGameState] flags=0x62070041
