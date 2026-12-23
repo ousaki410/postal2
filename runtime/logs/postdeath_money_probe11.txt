@@ -1,0 +1,151 @@
+[New LWP 3666909]
+[New LWP 3664002]
+[New LWP 3663995]
+[New LWP 3663994]
+[New LWP 3663993]
+[New LWP 3663971]
+[New LWP 3663970]
+[New LWP 3663969]
+[New LWP 3663968]
+[New LWP 3663955]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0xf7f5f589 in __kernel_vsyscall ()
+CLASS_OBJS=1568
+PAWN_CLASSES=57 elapsed=1.1
+MONEYINV_OBJS=0x18a08c80 nathans.Inventory.MoneyInv [Engine.Texture] flags=0x60080044 flags=0x60080044, 0x18a08df0 ClassicIcons.Inventory.MoneyInv [Engine.Texture] flags=0x60080044 flags=0x60080044, 0x1ba28a30 Inventory.MoneyInv [Core.Class] flags=0x600f004c flags=0x600f004c, 0x513a8d60 suburbs-3.MoneyInv6 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x51261510 suburbs-3.MoneyInv5 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x4cd94810 suburbs-3.MoneyInv27 [Inventory.MoneyInv] flags=0x42000041 flags=0x42000041, 0x514c39f0 suburbs-3.MoneyInv7 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x511623b0 suburbs-3.MoneyInv8 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x5110dd60 suburbs-3.MoneyInv9 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x516d1010 suburbs-3.MoneyInv11 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x51f247a0 suburbs-3.MoneyInv12 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x50d6fd90 suburbs-3.MoneyInv13 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x50d263f0 suburbs-3.MoneyInv14 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x51f88b60 suburbs-3.MoneyInv15 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x51fc6cd0 suburbs-3.MoneyInv16 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x50bd3280 suburbs-3.MoneyInv17 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x50d26980 suburbs-3.MoneyInv18 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x52087f70 suburbs-3.MoneyInv19 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x5209bc90 suburbs-3.MoneyInv20 [Inventory.MoneyInv] flags=0x42070051 flags=0x42070051, 0x52bac1f0 suburbs-3.MoneyInv26 [Inventory.MoneyInv] flags=0xc2870051 flags=0xc2870051, 0x4cd70620 Package1.MoneyInv5 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x521b6e30 Package1.MoneyInv6 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x4bb92da0 Package1.MoneyInv7 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x52194710 Package1.MoneyInv8 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x4cda4bb0 Package1.MoneyInv9 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x3e040c10 Package1.MoneyInv11 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x4cd794c0 Package1.MoneyInv12 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x537d2180 Package1.MoneyInv13 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x537e10e0 Package1.MoneyInv14 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x537f2900 Package1.MoneyInv15 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x5380d830 Package1.MoneyInv16 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x53822860 Package1.MoneyInv17 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x5382b680 Package1.MoneyInv18 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x5383d160 Package1.MoneyInv19 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x53845a00 Package1.MoneyInv20 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041, 0x5418d290 Package1.MoneyInv26 [Inventory.MoneyInv] flags=0x62070041 flags=0x62070041
+MONEYINV count=36
+CATPAWN 0x4d095e80 suburbs-3.CatPawn2 [People.CatPawn] flags=0x62070051 bDeleteMe=False Health=15 loc=(-6208.00, -10720.00, -3810.71) vel=(0.00, 0.00, 0.00)
+CATPAWN 0x52bafeb0 suburbs-3.CatPawn0 [People.CatPawn] flags=0xc2800041 bDeleteMe=True Health=-35 loc=(3260.26, -12072.86, -4410.81) vel=(-136.66, 460.11, 0.00)
+CATPAWN 0x53496310 Package1.CatPawn2 [People.CatPawn] flags=0x62070041 bDeleteMe=False Health=15 loc=(-6208.00, -10720.00, -3810.71) vel=(0.00, 0.00, 0.00)
+CATCTRL 0x51ea3130 suburbs-3.AWCatController3 [People.AWCatController] flags=0xc2801041 bDeleteMe=True Pawn=0x00000000
+CATCTRL 0x51e3d9c0 suburbs-3.AWCatController2 [People.AWCatController] flags=0x42071051 bDeleteMe=False Pawn=0x4d095e80
+CATCTRL 0x53787100 Package1.AWCatController2 [People.AWCatController] flags=0x62070041 bDeleteMe=False Pawn=0x53496310
+PAWNS_WITH_MONEY=32
+OWNER 0x4ce6ecc0 suburbs-3.Bums13 [BasePeople.Bums] flags=0x62071051 Health=42 bPlayer=False Controller=0x512eb660 loc=(-6558.00, -14288.00, -3781.33)
+   ITEM 0x51261510 suburbs-3.MoneyInv5 [Inventory.MoneyInv] flags=0x42070051 Amount=30.0 bDeleteMe=False
+OWNER 0x4ce89e60 suburbs-3.Bystanders355 [BasePeople.Bystanders] flags=0x62071051 Health=42 bPlayer=False Controller=0x51406300 loc=(3191.83, -11973.67, -4363.96)
+   ITEM 0x513a8d60 suburbs-3.MoneyInv6 [Inventory.MoneyInv] flags=0x42070051 Amount=10.0 bDeleteMe=False
+OWNER 0x4ceea240 suburbs-3.Bystanders368 [BasePeople.Bystanders] flags=0x62071051 Health=42 bPlayer=False Controller=0x51559050 loc=(6107.00, -9187.00, -4648.00)
+   ITEM 0x514c39f0 suburbs-3.MoneyInv7 [Inventory.MoneyInv] flags=0x42070051 Amount=15.0 bDeleteMe=False
+OWNER 0x4cef9320 suburbs-3.Bystanders43 [BasePeople.Bystanders] flags=0x62071051 Health=95 bPlayer=False Controller=0x51570e60 loc=(-7478.10, -12101.99, -3754.15)
+   ITEM 0x511623b0 suburbs-3.MoneyInv8 [Inventory.MoneyInv] flags=0x42070051 Amount=10.0 bDeleteMe=False
+OWNER 0x4cf27220 suburbs-3.Bystanders377 [BasePeople.Bystanders] flags=0x62071051 Health=55 bPlayer=False Controller=0x515c1e00 loc=(-4917.00, -13872.00, -3760.00)
+   ITEM 0x5110dd60 suburbs-3.MoneyInv9 [Inventory.MoneyInv] flags=0x42070051 Amount=15.0 bDeleteMe=False
+OWNER 0x4d0ca1e0 suburbs-3.Bystanders0 [BasePeople.Bystanders] flags=0x62071051 Health=42 bPlayer=False Controller=0x51e48ac0 loc=(3508.98, -12251.92, -4363.81)
+   ITEM 0x4cd94810 suburbs-3.MoneyInv27 [Inventory.MoneyInv] flags=0x42000041 Amount=20.0 bDeleteMe=False
+OWNER 0x4d182a50 suburbs-3.Bystanders11 [BasePeople.Bystanders] flags=0x62071051 Health=42 bPlayer=False Controller=0x51f1a560 loc=(-2140.63, -10763.11, -4147.85)
+   ITEM 0x516d1010 suburbs-3.MoneyInv11 [Inventory.MoneyInv] flags=0x42070051 Amount=10.0 bDeleteMe=False
+OWNER 0x4d192270 suburbs-3.Bystanders13 [BasePeople.Bystanders] flags=0x62071051 Health=85 bPlayer=False Controller=0x51f31480 loc=(-3343.00, -12592.00, -3787.33)
+   ITEM 0x51f247a0 suburbs-3.MoneyInv12 [Inventory.MoneyInv] flags=0x42070051 Amount=10.0 bDeleteMe=False
+OWNER 0x4d1a96a0 suburbs-3.Bystanders16 [BasePeople.Bystanders] flags=0x62071051 Health=42 bPlayer=False Controller=0x51f585a0 loc=(-5567.00, -14512.00, -3776.00)
+   ITEM 0x50d6fd90 suburbs-3.MoneyInv13 [Inventory.MoneyInv] flags=0x42070051 Amount=5.0 bDeleteMe=False
+OWNER 0x4d1c0ad0 suburbs-3.Bystanders19 [BasePeople.Bystanders] flags=0x62071051 Health=42 bPlayer=False Controller=0x51f80b00 loc=(-5311.00, -12832.00, -3760.00)
+   ITEM 0x50d263f0 suburbs-3.MoneyInv14 [Inventory.MoneyInv] flags=0x42070051 Amount=15.0 bDeleteMe=False
+OWNER 0x4d1dfb10 suburbs-3.Bystanders23 [BasePeople.Bystanders] flags=0x62071051 Health=42 bPlayer=False Controller=0x51fb2a70 loc=(-3465.84, -10915.24, -3787.33)
+   ITEM 0x51f88b60 suburbs-3.MoneyInv15 [Inventory.MoneyInv] flags=0x42070051 Amount=5.0 bDeleteMe=False
+OWNER 0x4d20e370 suburbs-3.Bystanders29 [BasePeople.Bystanders] flags=0x62071051 Health=42 bPlayer=False Controller=0x51ffe320 loc=(-4316.18, -10788.22, -3787.02)
+   ITEM 0x51fc6cd0 suburbs-3.MoneyInv16 [Inventory.MoneyInv] flags=0x42070051 Amount=10.0 bDeleteMe=False
+OWNER 0x4d234fc0 suburbs-3.Bystanders34 [BasePeople.Bystanders] flags=0x62071051 Health=42 bPlayer=False Controller=0x520382b0 loc=(2465.00, -8032.00, -4192.00)
+   ITEM 0x50bd3280 suburbs-3.MoneyInv17 [Inventory.MoneyInv] flags=0x42070051 Amount=15.0 bDeleteMe=False
+OWNER 0x4d2447e0 suburbs-3.Bystanders36 [BasePeople.Bystanders] flags=0x62071051 Health=42 bPlayer=False Controller=0x52052980 loc=(5233.00, -7472.00, -4488.76)
+   ITEM 0x50d26980 suburbs-3.MoneyInv18 [Inventory.MoneyInv] flags=0x42070051 Amount=15.0 bDeleteMe=False
+OWNER 0x4d263820 suburbs-3.Bystanders40 [BasePeople.Bystanders] flags=0x62071051 Health=42 bPlayer=False Controller=0x52083520 loc=(3169.00, -5680.00, -4203.34)
+   ITEM 0x52087f70 suburbs-3.MoneyInv19 [Inventory.MoneyInv] flags=0x42070051 Amount=15.0 bDeleteMe=False
+OWNER 0x4d2a3cb0 suburbs-3.Gimp_AMW2 [People.Gimp_AMW] flags=0x62071051 Health=55 bPlayer=False Controller=0x52097b80 loc=(-4816.30, -12822.95, -3746.15)
+   ITEM 0x5209bc90 suburbs-3.MoneyInv20 [Inventory.MoneyInv] flags=0x42070051 Amount=200.0 bDeleteMe=False
+OWNER 0x533458d0 Package1.Bums13 [BasePeople.Bums] flags=0x62070041 Health=42 bPlayer=False Controller=0x5369a150 loc=(-6558.00, -14288.00, -3781.33)
+   ITEM 0x4cd70620 Package1.MoneyInv5 [Inventory.MoneyInv] flags=0x62070041 Amount=30.0 bDeleteMe=False
+OWNER 0x53363470 Package1.Bystanders355 [BasePeople.Bystanders] flags=0x62070041 Health=42 bPlayer=False Controller=0x536ac940 loc=(2288.00, -12160.00, -4355.09)
+   ITEM 0x521b6e30 Package1.MoneyInv6 [Inventory.MoneyInv] flags=0x62070041 Amount=10.0 bDeleteMe=False
+OWNER 0x533b52d0 Package1.Bystanders368 [BasePeople.Bystanders] flags=0x62070041 Health=42 bPlayer=False Controller=0x536e1870 loc=(6107.00, -9187.00, -4648.00)
+   ITEM 0x4bb92da0 Package1.MoneyInv7 [Inventory.MoneyInv] flags=0x62070041 Amount=15.0 bDeleteMe=False
+OWNER 0x533c4110 Package1.Bystanders43 [BasePeople.Bystanders] flags=0x62070041 Health=95 bPlayer=False Controller=0x536eb420 loc=(-7478.10, -12101.99, -3754.15)
+   ITEM 0x52194710 Package1.MoneyInv8 [Inventory.MoneyInv] flags=0x62070041 Amount=10.0 bDeleteMe=False
+OWNER 0x533d2f50 Package1.Bystanders377 [BasePeople.Bystanders] flags=0x62070041 Health=55 bPlayer=False Controller=0x536f81a0 loc=(-4917.00, -13872.00, -3760.00)
+   ITEM 0x4cda4bb0 Package1.MoneyInv9 [Inventory.MoneyInv] flags=0x62070041 Amount=15.0 bDeleteMe=False
+OWNER 0x534fbbf0 Package1.Bystanders11 [BasePeople.Bystanders] flags=0x62070041 Health=42 bPlayer=False Controller=0x537b7f90 loc=(-511.00, -10976.00, -4475.96)
+   ITEM 0x3e040c10 Package1.MoneyInv11 [Inventory.MoneyInv] flags=0x62070041 Amount=10.0 bDeleteMe=False
+OWNER 0x5350b0f0 Package1.Bystanders13 [BasePeople.Bystanders] flags=0x62070041 Health=85 bPlayer=False Controller=0x537c0cf0 loc=(-3343.00, -12592.00, -3787.33)
+   ITEM 0x4cd794c0 Package1.MoneyInv12 [Inventory.MoneyInv] flags=0x62070041 Amount=10.0 bDeleteMe=False
+OWNER 0x53522070 Package1.Bystanders16 [BasePeople.Bystanders] flags=0x62070041 Health=42 bPlayer=False Controller=0x537cf7f0 loc=(-5567.00, -14512.00, -3776.00)
+   ITEM 0x537d2180 Package1.MoneyInv13 [Inventory.MoneyInv] flags=0x62070041 Amount=5.0 bDeleteMe=False
+OWNER 0x53538ff0 Package1.Bystanders19 [BasePeople.Bystanders] flags=0x62070041 Health=42 bPlayer=False Controller=0x537de760 loc=(-5311.00, -12832.00, -3760.00)
+   ITEM 0x537e10e0 Package1.MoneyInv14 [Inventory.MoneyInv] flags=0x62070041 Amount=15.0 bDeleteMe=False
+OWNER 0x535579f0 Package1.Bystanders23 [BasePeople.Bystanders] flags=0x62070041 Health=42 bPlayer=False Controller=0x537eff70 loc=(-5615.00, -10688.00, -3787.33)
+   ITEM 0x537f2900 Package1.MoneyInv15 [Inventory.MoneyInv] flags=0x62070041 Amount=5.0 bDeleteMe=False
+OWNER 0x535858f0 Package1.Bystanders29 [BasePeople.Bystanders] flags=0x62070041 Health=42 bPlayer=False Controller=0x5380aea0 loc=(-5871.00, -10384.00, -3786.61)
+   ITEM 0x5380d830 Package1.MoneyInv16 [Inventory.MoneyInv] flags=0x62070041 Amount=10.0 bDeleteMe=False
+OWNER 0x535abd70 Package1.Bystanders34 [BasePeople.Bystanders] flags=0x62070041 Health=42 bPlayer=False Controller=0x5381fed0 loc=(2465.00, -8032.00, -4192.00)
+   ITEM 0x53822860 Package1.MoneyInv17 [Inventory.MoneyInv] flags=0x62070041 Amount=15.0 bDeleteMe=False
+OWNER 0x535bb270 Package1.Bystanders36 [BasePeople.Bystanders] flags=0x62070041 Health=42 bPlayer=False Controller=0x53828cf0 loc=(5233.00, -7472.00, -4488.76)
+   ITEM 0x5382b680 Package1.MoneyInv18 [Inventory.MoneyInv] flags=0x62070041 Amount=15.0 bDeleteMe=False
+OWNER 0x535d9c70 Package1.Bystanders40 [BasePeople.Bystanders] flags=0x62070041 Health=42 bPlayer=False Controller=0x5383a7d0 loc=(3169.00, -5680.00, -4203.34)
+   ITEM 0x5383d160 Package1.MoneyInv19 [Inventory.MoneyInv] flags=0x62070041 Amount=15.0 bDeleteMe=False
+OWNER 0x535f1140 Package1.Gimp_AMW2 [People.Gimp_AMW] flags=0x62070041 Health=55 bPlayer=False Controller=0x538430d0 loc=(-4816.30, -12822.95, -3746.15)
+   ITEM 0x53845a00 Package1.MoneyInv20 [Inventory.MoneyInv] flags=0x62070041 Amount=200.0 bDeleteMe=False
+OWNER 0x54174c10 Package1.AWPostalDude2 [GameTypes.AWPostalDude] flags=0x62070041 Health=300 bPlayer=True Controller=0x53864c50 loc=(3536.55, -12296.33, -4363.96)
+   ITEM 0x5418d290 Package1.MoneyInv26 [Inventory.MoneyInv] flags=0x62070041 Amount=20.0 bDeleteMe=False
+PAWNS_WITH_INVENTORY=207
+  INVOWNER 0x4cddbff0 suburbs-3.Rednecks14 [BasePeople.Rednecks] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'ShotGunWeapon', 'ShotGunBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Rednecks]
+  INVOWNER 0x4cddcc20 suburbs-3.Bystanders425 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cde3240 suburbs-3.Librarian_AFW1 [People.Librarian_AFW] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [People.Librarian_AFW]
+  INVOWNER 0x4cde46a0 suburbs-3.Librarian_AFW2 [People.Librarian_AFW] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [People.Librarian_AFW]
+  INVOWNER 0x4cdfbe70 suburbs-3.Scientist_AMW0 [People.Scientist_AMW] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [People.Scientist_AMW]
+  INVOWNER 0x4ce1a320 suburbs-3.Priest_AMW0 [People.Priest_AMW] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [People.Priest_AMW]
+  INVOWNER 0x4ce3f030 suburbs-3.RWSGeoff0 [People.RWSGeoff] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'MachineGunWeapon', 'MachineGunBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [People.RWSGeoff]
+  INVOWNER 0x4ce53f00 suburbs-3.ATFAgent1 [BasePeople.ATFAgent] flags=0x62071051 ['HandsWeapon', 'HandsAmmoInv', 'HandCuffsWeapon', 'HandCuffsAmmoInv', 'BatonWeapon', 'BatonAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.ATFAgent]
+  INVOWNER 0x4ce5a970 suburbs-3.ATFAgent2 [BasePeople.ATFAgent] flags=0x62071051 ['HandsWeapon', 'HandsAmmoInv', 'HandCuffsWeapon', 'HandCuffsAmmoInv', 'BatonWeapon', 'BatonAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.ATFAgent]
+  INVOWNER 0x4ce61540 suburbs-3.Bums11 [BasePeople.Bums] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bums]
+  INVOWNER 0x4ce68100 suburbs-3.Bums12 [BasePeople.Bums] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bums]
+  INVOWNER 0x4ce6ecc0 suburbs-3.Bums13 [BasePeople.Bums] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'MoneyInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bums]
+  INVOWNER 0x4ce75880 suburbs-3.Bystanders352 [BasePeople.Bystanders] flags=0x62071051 ['HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4ce7c520 suburbs-3.Bystanders353 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4ce831c0 suburbs-3.Bystanders354 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4ce89e60 suburbs-3.Bystanders355 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'MoneyInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4ce90cc0 suburbs-3.Bystanders356 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4ce983e0 suburbs-3.Bystanders357 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4ce9fb00 suburbs-3.Bystanders358 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4ceae940 suburbs-3.Bystanders360 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4ceb6060 suburbs-3.Bystanders361 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cebd780 suburbs-3.Bystanders362 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cecc5c0 suburbs-3.Bystanders364 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4ced3ce0 suburbs-3.Bystanders365 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cedb400 suburbs-3.Bystanders366 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cee2b20 suburbs-3.Bystanders367 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4ceea240 suburbs-3.Bystanders368 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'MoneyInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cef1960 suburbs-3.Bystanders369 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'ShotGunWeapon', 'ShotGunBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cef9320 suburbs-3.Bystanders43 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'MoneyInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cf08820 suburbs-3.Bystanders372 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'GSelectWeapon', 'NineAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cf27220 suburbs-3.Bystanders377 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'MoneyInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cf2eca0 suburbs-3.Bystanders378 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cf36720 suburbs-3.Bystanders379 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cf3e1a0 suburbs-3.Bystanders380 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cf45c20 suburbs-3.Bystanders44 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cf4d6a0 suburbs-3.Bystanders45 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cf55120 suburbs-3.Bystanders46 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cf5cba0 suburbs-3.Bystanders384 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4cf6c090 suburbs-3.CopBlack56 [BasePeople.CopBlack] flags=0x62071051 ['HandsWeapon', 'HandsAmmoInv', 'HandCuffsWeapon', 'HandCuffsAmmoInv', 'BatonWeapon', 'BatonAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.CopBlack]
+  INVOWNER 0x4cf73b60 suburbs-3.CopBlue32 [BasePeople.CopBlue] flags=0x62071051 ['HandsWeapon', 'HandsAmmoInv', 'HandCuffsWeapon', 'HandCuffsAmmoInv', 'BatonWeapon', 'BatonAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.CopBlue]
+  INVOWNER 0x4cf7b580 suburbs-3.CopBlue33 [BasePeople.CopBlue] flags=0x62071051 ['HandsWeapon', 'HandsAmmoInv', 'HandCuffsWeapon', 'HandCuffsAmmoInv', 'BatonWeapon', 'BatonAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.CopBlue]
+  INVOWNER 0x4cf83000 suburbs-3.CopBlue34 [BasePeople.CopBlue] flags=0x62071051 ['HandsWeapon', 'HandsAmmoInv', 'HandCuffsWeapon', 'HandCuffsAmmoInv', 'BatonWeapon', 'BatonAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.CopBlue]
+  INVOWNER 0x4cf8aa80 suburbs-3.CopBlue35 [BasePeople.CopBlue] flags=0x62071051 ['HandsWeapon', 'HandsAmmoInv', 'HandCuffsWeapon', 'HandCuffsAmmoInv', 'BatonWeapon', 'BatonAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.CopBlue]
+  INVOWNER 0x4cfaa000 suburbs-3.GangMembers10 [BasePeople.GangMembers] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.GangMembers]
+  INVOWNER 0x4cfb1990 suburbs-3.MallWorkers31 [BasePeople.MallWorkers] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.MallWorkers]
+  INVOWNER 0x4cfb9330 suburbs-3.MallWorkers32 [BasePeople.MallWorkers] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.MallWorkers]
+  INVOWNER 0x4cff0710 suburbs-3.Rednecks12 [BasePeople.Rednecks] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'ShotGunWeapon', 'ShotGunBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Rednecks]
+  INVOWNER 0x4cff8170 suburbs-3.Rednecks13 [BasePeople.Rednecks] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'ShotGunWeapon', 'ShotGunBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Rednecks]
+  INVOWNER 0x4d0178b0 suburbs-3.Slaughterers9 [BasePeople.Slaughterers] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'PistolWeapon', 'PistolBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Slaughterers]
+  INVOWNER 0x4d03eaa0 suburbs-3.Bystanders385 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4d04dfa0 suburbs-3.Bystanders387 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4d055a20 suburbs-3.Bystanders47 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4d064f20 suburbs-3.Bystanders390 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4d06c9a0 suburbs-3.Bystanders391 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'ShotGunWeapon', 'ShotGunBulletAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4d083920 suburbs-3.Bystanders394 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4d08b3f0 suburbs-3.Bystanders395 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4d0ca1e0 suburbs-3.Bystanders0 [BasePeople.Bystanders] flags=0x62071051 ['HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv', 'MoneyInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4d0d1c40 suburbs-3.Bystanders1 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4d0d9850 suburbs-3.Bystanders2 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+  INVOWNER 0x4d0e1460 suburbs-3.Bystanders3 [BasePeople.Bystanders] flags=0x62071051 ['CellPhoneWeapon', 'CellPhoneAmmoInv', 'HandsWeapon', 'HandsAmmoInv', 'NPCUrethraWeapon', 'UrethraAmmoInv'] [BasePeople.Bystanders]
+ELAPSED=14.2
+[Inferior 1 (process 3663951) detached]

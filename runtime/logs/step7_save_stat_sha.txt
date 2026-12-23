@@ -1,0 +1,15 @@
+# Step7 .usa audit — only existence/size/mtime/sha256; contents NOT parsed.
+# Captured: 2026-12-23 ~11:00 CST (game exited 11:03:25 CST)
+# 'Save20.before.usa'/'Save21.before.usa' are step6-era copies from 2026-12-21.
+STAT_CURRENT:
+2026-12-21 15:36:44.118863528 +0800 16323110 /home/ou/.lgp/postal2/Save/Save20.usa
+2026-12-23 10:33:57.600320593 +0800 16224813 /home/ou/.lgp/postal2/Save/Save21.usa
+SHA_CURRENT:
+c7a9373d2bf81af2fa0b74e656e28c8b1055e37b733b915b1553cdaf5e97aaae  /home/ou/.lgp/postal2/Save/Save20.usa
+2d916c45d119ebeed7c12a63e3e8a7f3f72224200a1e486505d650a8c3ebe001  /home/ou/.lgp/postal2/Save/Save21.usa
+STAT_STEP6_COPIES:
+2026-12-21 15:36:44.118863528 +0800 16323110 /tmp/opencode/step7live/Save20.before.usa
+2026-12-21 15:35:51.725817698 +0800 16325887 /tmp/opencode/step7live/Save21.before.usa
+SHA_STEP6_COPIES:
+c7a9373d2bf81af2fa0b74e656e28c8b1055e37b733b915b1553cdaf5e97aaae  /tmp/opencode/step7live/Save20.before.usa
+d3a59446b098b8d7500d4ee0070c4077c607d05f58f57df80d590a5734d39dc9  /tmp/opencode/step7live/Save21.before.usa

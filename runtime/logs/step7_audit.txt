@@ -1,0 +1,35 @@
+# Step7 audit 2026-12-23 13:20:00 +0800
+BRANCH rebuild/stp-ucc-trial
+HEAD 08e30714c400d63afeee82d789097a27ea3a66af
+GAME_STATUS_LINES 0
+NATIVE_STATUS_LINES 0
+GAME_TRACKED 0
+GAME_FILES_ON_DISK 1151
+RUNTIME_STATUS:
+?? runtime/evidence/step7/
+?? runtime/logs/death_trace.log
+?? runtime/logs/now_probe12.txt
+?? runtime/logs/now_probe13.txt
+?? runtime/logs/postdeath_money_probe11.txt
+?? runtime/logs/postdeath_probe10.txt
+?? runtime/logs/predeath_probe9.txt
+?? runtime/logs/probe10_post.gdb
+?? runtime/logs/probe11_money.gdb
+?? runtime/logs/probe12_now.gdb
+?? runtime/logs/probe13_state.gdb
+?? runtime/logs/probe9.gdb
+?? runtime/logs/run5.log
+?? runtime/logs/run_death.sh
+?? runtime/logs/step7_audit.txt
+?? runtime/logs/step7_save_stat_sha.txt
+?? runtime/logs/step7_timeline.txt
+?? runtime/logs/trace_death.gdb
+?? runtime/logs/trace_gdb.out
+DIFF_STAT_HEAD:
+EVIDENCE_SHA256:
+a1c535bf2fe0a1b72fa092934b23a50f582ee33aa20edbe205484cf6285581f6  runtime/logs/death_trace.log
+89ece87a5e97e02a1ed3109ebd9b5ba6317e59698fe3a75d8ce1b522f11801ee  runtime/logs/predeath_probe9.txt
+567f81ff9ce844dbc7e76fc920c143e354a253951cf670aa097c701e9fb553b7  runtime/logs/postdeath_probe10.txt
+dbd969a190398b03a0812e2c45e17d12744b72d0facddd1b4a886e37786b08b5  runtime/logs/postdeath_money_probe11.txt
+e32aa98de40dbcdb6d5beb5e160ce2758f75b4f0edefc1198b7d91ceaeb78e54  runtime/logs/run5.log
+80beebb703feb88a12fae11ad30d6c55f9df92fbc3567f7946fc33719b7a9f88  runtime/logs/step7_save_stat_sha.txt

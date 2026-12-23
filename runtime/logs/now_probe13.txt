@@ -1,0 +1,51 @@
+[New LWP 3666909]
+[New LWP 3664002]
+[New LWP 3663995]
+[New LWP 3663994]
+[New LWP 3663993]
+[New LWP 3663971]
+[New LWP 3663970]
+[New LWP 3663969]
+[New LWP 3663968]
+[New LWP 3663955]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0xf7f5f589 in __kernel_vsyscall ()
+GOBJ_NUM=102303 top_pkgs=[('Postal2Game', 15357), ('suburbs-3', 12113), ('Package1', 12023), ('Engine', 8013), ('shell', 4867), ('AIPack', 4351), ('UWindow', 3323), ('Inventory', 3025), ('MultiBase', 2460), ('BasePeople', 2357), ('FX', 2241), ('GameTypes', 1725), ('UBrowser', 1712), ('FPSGame', 1700), ('People', 1137)]
+  OBJ Startup.AWDudePlayer0 [AWDudePlayer] flags=0xc2801041  Pawn=0x00000000 bDeleteMe=True
+  OBJ Startup.AWPostalDude0 [AWPostalDude] flags=0xc2801041  Health=300 bPlayer=True Inv=0x00000000 Weapon=0x00000000 Selected=0x00000000
+  OBJ suburbs-3.AWPostalDude3 [AWPostalDude] flags=0x42001041  Health=0 bPlayer=False Inv=0x00000000 Weapon=0x00000000 Selected=0x00000000
+  OBJ suburbs-3.MoneyPickup21 [MoneyPickup] flags=0x62071051  AmountToAdd=15.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ suburbs-3.MoneyPickup2 [MoneyPickup] flags=0x62071051  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ suburbs-3.MoneyPickup17 [MoneyPickup] flags=0x62071051  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ suburbs-3.MoneyPickup4 [MoneyPickup] flags=0x62071051  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ suburbs-3.MoneyPickup18 [MoneyPickup] flags=0x62071051  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ suburbs-3.MoneyPickup13 [MoneyPickup] flags=0x62071051  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ suburbs-3.MoneyPickup9 [MoneyPickup] flags=0x62071051  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ suburbs-3.CatPawn2 [CatPawn] flags=0x62070051 
+  OBJ suburbs-3.MoneyPickup22 [MoneyPickup] flags=0x62071051  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ suburbs-3.DeadDudeMarker0 [DeadDudeMarker] flags=0x42001041 
+  OBJ suburbs-3.AWCatController3 [AWCatController] flags=0xc2801041 
+  OBJ suburbs-3.CatPawn0 [CatPawn] flags=0xc2800041 
+  OBJ suburbs-3.MoneyPickup0 [MoneyPickup] flags=0xc2801041  AmountToAdd=20.0 bPersistent=True Dropper=suburbs-3.AWDudePlayer2 [AWDudePlayer] flags=0xc2871051 bDeleteMe=True
+  OBJ suburbs-3.GameSinglePlayer1 [GameSinglePlayer] flags=0x42071051 
+  OBJ suburbs-3.DeadBodyMarker1 [DeadBodyMarker] flags=0x42001041 
+  OBJ suburbs-3.AWCatController2 [AWCatController] flags=0x42071051 
+  OBJ suburbs-3.AWDudePlayer2 [AWDudePlayer] flags=0xc2871051  Pawn=0x00000000 bDeleteMe=True
+  OBJ suburbs-3.AWPostalDude2 [AWPostalDude] flags=0x42071051  Health=-626 bPlayer=True Inv=0x00000000 Weapon=0x00000000 Selected=0x00000000
+  OBJ Package1.MoneyPickup21 [MoneyPickup] flags=0x62070041  AmountToAdd=15.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ Package1.MoneyPickup2 [MoneyPickup] flags=0x62070041  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ Package1.MoneyPickup17 [MoneyPickup] flags=0x62070041  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ Package1.MoneyPickup4 [MoneyPickup] flags=0x62070041  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ Package1.MoneyPickup18 [MoneyPickup] flags=0x62070041  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ Package1.MoneyPickup13 [MoneyPickup] flags=0x62070041  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ Package1.MoneyPickup9 [MoneyPickup] flags=0x62070041  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ Package1.CatPawn2 [CatPawn] flags=0x62070041 
+  OBJ Package1.MoneyPickup22 [MoneyPickup] flags=0x62070041  AmountToAdd=10.0 bPersistent=False Dropper=None bDeleteMe=False
+  OBJ Package1.GameSinglePlayer1 [GameSinglePlayer] flags=0x62070041 
+  OBJ Package1.AWCatController2 [AWCatController] flags=0x62070041 
+  OBJ Package1.AWDudePlayer3 [AWDudePlayer] flags=0x82801001  Pawn=0x00000000 bDeleteMe=True
+  OBJ Package1.AWDudePlayer2 [AWDudePlayer] flags=0x62071041  Pawn=0x54174c10 bDeleteMe=False
+  OBJ Package1.AWPostalDude2 [AWPostalDude] flags=0x62070041  Health=300 bPlayer=True Inv=0x541930b0 Weapon=0x5418fb80 Selected=0x5418d9d0
+done
+[Inferior 1 (process 3663951) detached]

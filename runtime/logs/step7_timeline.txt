@@ -1,0 +1,17 @@
+# Step7 live run timing cross-reference (all times CST 2026-12-23)
+10:24:52 game process PID 3663951 started (./postal2-bin -log)
+10:33:57 Save21 autowrite (game log 1072, stat/sha archived)
+10:46:25 predeath_probe9 (21 inventory items, 77 pickups)
+10:50xx trace_death.gdb attached, ARMED at trace t=0.368
+10:51:36 r5_death_00.png (first death screenshot; ~trace t=3.3?)
+10:51:38 death_trace.log finished (1041 lines, t=0.368..6.292)
+10:52:18 last r5_death_13.png
+10:52:37 now_after.png (death overlay 'Press Space to load'); screenshot loop
+10:53:20 now2.png (death overlay still)
+10:53:39 log 1150 GameOverRestart happening while Dead, 1152 LoadGame Slot=21, 1157 LoadMap Save21.usa
+10:53:43 probe10 command issued (filtered suburbs-3 only -> old dead state in memory, new Package1 exists but invisible to this probe)
+10:53:56 postdeath_probe10.txt written
+10:55:50 postdeath_money_probe11.txt written (sees new Package1 objects)
+10:56:59 post_now2.png (game loaded Save21, alive HUD)
+10:57:43 probe12 sees Package1.AWDudePlayer2 live
+10:58:44 probe13 confirms loaded save: Package1.AWPostalDude2 Health=300/Inventory/Weapon active; old suburbs-3 corpse objects stale in GObjObjects

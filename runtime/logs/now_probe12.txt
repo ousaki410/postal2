@@ -1,0 +1,41 @@
+[New LWP 3666909]
+[New LWP 3664002]
+[New LWP 3663995]
+[New LWP 3663994]
+[New LWP 3663993]
+[New LWP 3663971]
+[New LWP 3663970]
+[New LWP 3663969]
+[New LWP 3663968]
+[New LWP 3663955]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0x0829219e in ComputeSkinVerts (Mesh=0x187d2ba0, MInst=MInst@entry=0x56191af0, Destination=Destination@entry=0xcabb0000, Size=Size@entry=0, LODRequest=@0xfff8e2ec: 0) at /media/sf_POSTAL2PL/Engine/Src/UnSkeletalMesh.cpp:3128
+
+warning: 3128	/media/sf_POSTAL2PL/Engine/Src/UnSkeletalMesh.cpp: 没有那个文件或目录
+GOBJ_NUM=102303
+suburbs3_count=12112 total_tagged=245
+top_suburbs3_classes=[('ReachSpec', 2680), ('StaticMeshInstance', 1432), ('StaticMeshActor', 1429), ('TerrainSector', 1024), ('Model', 628), ('Polys', 628), ('BlockingVolume', 439), ('KarmaParamsCollision', 425), ('PathNode', 412), ('Light', 364), ('HomeNode', 210), ('Brush', 149), ('BoltonPart', 129), ('HandsAmmoInv', 104), ('HandsWeapon', 104), ('UrethraAmmoInv', 104), ('NPCUrethraWeapon', 103), ('AWHead', 103), ('CellPhoneAmmoInv', 91), ('CellPhoneWeapon', 91)]
+  OTHER_GAME Startup.AWDudePlayer0 [AWDudePlayer] flags=0xc2801041
+  OBJ suburbs-3.AWPostalDude3 [AWPostalDude] flags=0x42001041
+  OBJ suburbs-3.MoneyPickup21 [MoneyPickup] flags=0x62071051
+  OBJ suburbs-3.MoneyPickup2 [MoneyPickup] flags=0x62071051
+  OBJ suburbs-3.MoneyPickup17 [MoneyPickup] flags=0x62071051
+  OBJ suburbs-3.MoneyPickup4 [MoneyPickup] flags=0x62071051
+  OBJ suburbs-3.MoneyPickup18 [MoneyPickup] flags=0x62071051
+  OBJ suburbs-3.MoneyPickup13 [MoneyPickup] flags=0x62071051
+  OBJ suburbs-3.MoneyPickup9 [MoneyPickup] flags=0x62071051
+  OBJ suburbs-3.MoneyPickup22 [MoneyPickup] flags=0x62071051
+  OBJ suburbs-3.MoneyPickup0 [MoneyPickup] flags=0xc2801041
+  OBJ suburbs-3.GameSinglePlayer1 [GameSinglePlayer] flags=0x42071051
+  OBJ suburbs-3.AWDudePlayer2 [AWDudePlayer] flags=0xc2871051
+  OBJ suburbs-3.AWPostalDude2 [AWPostalDude] flags=0x42071051
+  OTHER_GAME Package1.GameSinglePlayer1 [GameSinglePlayer] flags=0x62070041
+  OTHER_GAME Package1.AWDudePlayer3 [AWDudePlayer] flags=0x82801001
+  OTHER_GAME Package1.AWDudePlayer2 [AWDudePlayer] flags=0x62071041
+level_tags=
+GAMEINFO_ANY Entry.GameInfo0 [GameInfo] flags=0x42000041
+GAMEINFO_ANY suburbs-3.GameSinglePlayer1 [GameSinglePlayer] flags=0x42071051
+GAMEINFO_ANY Package1.GameSinglePlayer1 [GameSinglePlayer] flags=0x62070041
+done
+[Inferior 1 (process 3663951) detached]

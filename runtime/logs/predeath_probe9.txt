@@ -1,0 +1,144 @@
+[New LWP 3666909]
+[New LWP 3664002]
+[New LWP 3663995]
+[New LWP 3663994]
+[New LWP 3663993]
+[New LWP 3663971]
+[New LWP 3663970]
+[New LWP 3663969]
+[New LWP 3663968]
+[New LWP 3663955]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0x082e94ce in FPlane::PlaneDot (P=..., this=0xef8aedf0) at /media/sf_POSTAL2PL/Core/Inc/UnMath.h:1027
+
+warning: 1027	/media/sf_POSTAL2PL/Core/Inc/UnMath.h: 没有那个文件或目录
+OBJ_SCAN total=90987 pawns=0x52b04400 ginfos=0x21aadef0 controllers=0x521cffc0 pickups=77
+GAMEINFO 0x21aadef0 suburbs-3.GameSinglePlayer1 [GameTypes.GameSinglePlayer] flags=0x42071011
+CONTROLLER 0x521cffc0 suburbs-3.AWDudePlayer2 [GameTypes.AWDudePlayer] flags=0x42071011
+PAWN#0 0x52b04400 suburbs-3.AWPostalDude2 [GameTypes.AWPostalDude] flags=0x42071011
+  health=300 weapon=0x4ccff4e0 selected=0x52bac6b0 controller=0x521cffc0 location=(3536.55, -12296.33, -4363.96) velocity=(0.00, 0.00, 0.00) rotation=(0,37333,0)
+  bPlayer=True bDeleteMe=False bCanPickupInventory=True bPlayerStarting=False
+  INVENTORY count=21 head=0x52bb2560
+  INV#00 0x52bb2560 suburbs-3.MatchesAmmoInv2 [Inventory.MatchesAmmoInv] flags=0x42070011 
+      AmmoAmount=0 MaxAmmo=0 bInfinite=True bDeleteMe=False bTossedOut=False
+  INV#01 0x52bb15a0 suburbs-3.MatchesWeapon2 [Inventory.MatchesWeapon] flags=0x42070011 
+      bCanThrow=False bCanThrowMP=True PickupAmmoCount=0 AmmoType=suburbs-3.MatchesAmmoInv2 [Inventory.MatchesAmmoInv] flags=0x42070011 bDeleteMe=False bTossedOut=False
+  INV#02 0x52bb0fe0 suburbs-3.FootAmmoInv2 [Inventory.FootAmmoInv] flags=0x42070011 
+      AmmoAmount=0 MaxAmmo=0 bInfinite=True bDeleteMe=False bTossedOut=False
+  INV#03 0x52bb09c0 suburbs-3.UrethraAmmoInv194 [Inventory.UrethraAmmoInv] flags=0x42070011 
+      AmmoAmount=20 MaxAmmo=20 bInfinite=False bDeleteMe=False bTossedOut=False
+  INV#04 0x52baf740 suburbs-3.UrethraWeapon2 [Inventory.UrethraWeapon] flags=0x42070011 
+      bCanThrow=False bCanThrowMP=True PickupAmmoCount=7 AmmoType=suburbs-3.UrethraAmmoInv194 [Inventory.UrethraAmmoInv] flags=0x42070011 bDeleteMe=False bTossedOut=False
+  INV#05 0x52bae7c0 suburbs-3.HandsWeapon194 [Inventory.HandsWeapon] flags=0x42071011 
+      bCanThrow=False bCanThrowMP=True PickupAmmoCount=0 AmmoType=suburbs-3.HandsAmmoInv194 [Inventory.HandsAmmoInv] flags=0x42070011 bDeleteMe=False bTossedOut=False
+  INV#06 0x52bae270 suburbs-3.CellPhoneAmmoInv154 [Inventory.CellPhoneAmmoInv] flags=0x42070011 
+      AmmoAmount=0 MaxAmmo=0 bInfinite=True bDeleteMe=False bTossedOut=False
+  INV#07 0x52bad6a0 suburbs-3.CellPhoneWeapon154 [Inventory.CellPhoneWeapon] flags=0x42070011 
+      bCanThrow=False bCanThrowMP=True PickupAmmoCount=0 AmmoType=suburbs-3.CellPhoneAmmoInv154 [Inventory.CellPhoneAmmoInv] flags=0x42070011 bDeleteMe=False bTossedOut=False
+  INV#08 0x52bad160 suburbs-3.HandsAmmoInv194 [Inventory.HandsAmmoInv] flags=0x42070011 
+      AmmoAmount=0 MaxAmmo=0 bInfinite=True bDeleteMe=False bTossedOut=False
+  INV#09 0x52bacc50 suburbs-3.StatInv1 [Inventory.StatInv] flags=0x42070011 
+      Amount=0.0 bThrowIndiv=True bCanThrow=False TossVel=800.0 bDeleteMe=False bTossedOut=False
+  INV#10 0x52bac6b0 suburbs-3.MapInv1 [Inventory.MapInv] flags=0x42070011 SELECTED
+      Amount=0.0 bThrowIndiv=True bCanThrow=False TossVel=800.0 bDeleteMe=False bTossedOut=False
+  INV#11 0x52bac1f0 suburbs-3.MoneyInv26 [Inventory.MoneyInv] flags=0x42070011 
+      Amount=20.0 bThrowIndiv=False bCanThrow=True TossVel=800.0 PickupClass=Inventory.MoneyPickup [Core.Class] flags=0x600f004c bDeleteMe=False bTossedOut=False
+  INV#12 0x4ccff4e0 suburbs-3.MachineGunWeapon12 [Inventory.MachineGunWeapon] flags=0x02001001 CURRENT_WEAPON
+      bCanThrow=True bCanThrowMP=True PickupAmmoCount=0 AmmoType=suburbs-3.MachineGunBulletAmmoInv12 [Inventory.MachineGunBulletAmmoInv] flags=0x02000001 PickupClass=Inventory.MachineGunPickup [Core.Class] flags=0x600f004c bDeleteMe=False bTossedOut=False
+  INV#13 0x520d3ff0 suburbs-3.MachineGunBulletAmmoInv12 [Inventory.MachineGunBulletAmmoInv] flags=0x02000001 
+      AmmoAmount=35 MaxAmmo=400 bInfinite=False PickupClass=Inventory.MachinegunAmmoPickup [Core.Class] flags=0x600f004c bDeleteMe=False bTossedOut=False
+  INV#14 0x4cd011b0 suburbs-3.GrenadeWeapon0 [Inventory.GrenadeWeapon] flags=0x02000001 
+      bCanThrow=True bCanThrowMP=True PickupAmmoCount=0 AmmoType=suburbs-3.GrenadeAmmoInv0 [Inventory.GrenadeAmmoInv] flags=0x02000001 PickupClass=Inventory.GrenadePickup [Core.Class] flags=0x600f004c bDeleteMe=False bTossedOut=False
+  INV#15 0x4d3cfb20 suburbs-3.GrenadeAmmoInv0 [Inventory.GrenadeAmmoInv] flags=0x02000001 
+      AmmoAmount=4 MaxAmmo=50 bInfinite=False PickupClass=Inventory.GrenadePickup [Core.Class] flags=0x600f004c bDeleteMe=False bTossedOut=False
+  INV#16 0x52063360 suburbs-3.catinv0 [Inventory.catinv] flags=0x02000001 
+      Amount=1.0 bThrowIndiv=True bCanThrow=True TossVel=800.0 PickupClass=Inventory.CatPickup [Core.Class] flags=0x60080044 bDeleteMe=False bTossedOut=False
+  INV#17 0x52064e70 suburbs-3.CrackInv0 [Inventory.CrackInv] flags=0x02000001 
+      Amount=1.0 bThrowIndiv=True bCanThrow=True TossVel=800.0 PickupClass=Inventory.CrackPickup [Core.Class] flags=0x600f004c bDeleteMe=False bTossedOut=False
+  INV#18 0x1abc29f0 suburbs-3.NewspaperInv0 [Inventory.NewspaperInv] flags=0x02000001 
+      Amount=1.0 bThrowIndiv=True bCanThrow=True TossVel=800.0 PickupClass=Inventory.NewspaperPickup [Core.Class] flags=0x600f004c bDeleteMe=False bTossedOut=False
+  INV#19 0x4cd08790 suburbs-3.PistolWeapon35 [Inventory.PistolWeapon] flags=0x02000001 
+      bCanThrow=True bCanThrowMP=True PickupAmmoCount=0 AmmoType=suburbs-3.PistolBulletAmmoInv35 [Inventory.PistolBulletAmmoInv] flags=0x02000001 PickupClass=Inventory.PistolPickup [Core.Class] flags=0x600f004c bDeleteMe=False bTossedOut=False
+  INV#20 0x3e033df0 suburbs-3.PistolBulletAmmoInv35 [Inventory.PistolBulletAmmoInv] flags=0x02000001 
+      AmmoAmount=9 MaxAmmo=500 bInfinite=False PickupClass=Inventory.PistolAmmoPickup [Core.Class] flags=0x60080044 bDeleteMe=False bTossedOut=False
+PICKUPS_BEGIN count=77
+  PICKUP 0x4d38b330 suburbs-3.BaliPickup2 [EDStuff.BaliPickup] flags=0x62071051 loc=(-775.46, -12379.62, -4365.82) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d0a6280 suburbs-3.CatnipPickup2 [Inventory.CatnipPickup] flags=0x62071051 loc=(-4312.70, -13739.30, -3545.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cdc39c0 suburbs-3.CrackPickup1 [Inventory.CrackPickup] flags=0x62071051 loc=(-9049.00, -15082.10, -3138.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce21b80 suburbs-3.CrackPickup12 [Inventory.CrackPickup] flags=0x62071051 loc=(-430.00, -11677.01, -4236.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d287a10 suburbs-3.CrackPickup14 [Inventory.CrackPickup] flags=0x62071051 loc=(1567.00, -13330.00, -4093.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cde2c00 suburbs-3.CrackPickup2 [Inventory.CrackPickup] flags=0x62071051 loc=(-876.42, -12152.73, -4449.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cde2260 suburbs-3.CrackPickup3 [Inventory.CrackPickup] flags=0x62071051 loc=(3964.00, -5913.00, -4193.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce06660 suburbs-3.CrackPickup5 [Inventory.CrackPickup] flags=0x62071051 loc=(5366.99, -5994.07, -4270.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce0d1a0 suburbs-3.CrackPickup9 [Inventory.CrackPickup] flags=0x62071051 loc=(4157.00, -12294.00, -4345.43) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d095020 suburbs-3.DogTreatBoxPickup0 [Inventory.DogTreatBoxPickup] flags=0x62071051 loc=(7255.00, -5503.00, -3926.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce286f0 suburbs-3.DogTreatBoxPickup1 [Inventory.DogTreatBoxPickup] flags=0x62071051 loc=(1848.00, -10464.00, -4268.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce28f70 suburbs-3.DogTreatPickup1 [Inventory.DogTreatPickup] flags=0x62071051 loc=(1806.00, -10455.00, -4270.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce28af0 suburbs-3.DogTreatPickup2 [Inventory.DogTreatPickup] flags=0x62071051 loc=(1824.00, -10432.00, -4270.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce29cf0 suburbs-3.DonutPickup3 [Inventory.DonutPickup] flags=0x62071051 loc=(2578.00, -10575.00, -4195.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce293f0 suburbs-3.DonutPickup4 [Inventory.DonutPickup] flags=0x62071051 loc=(2568.00, -10557.00, -4195.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce29870 suburbs-3.DonutPickup5 [Inventory.DonutPickup] flags=0x62071051 loc=(2583.00, -10549.00, -4195.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d396fd0 suburbs-3.DustersPickup0 [AWPStuff.DustersPickup] flags=0x62071051 loc=(3973.85, -5964.99, -4192.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d39fa60 suburbs-3.DustersPickup1 [AWPStuff.DustersPickup] flags=0x62071051 loc=(-4975.09, -13193.41, -3456.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d38f0d0 suburbs-3.DynamitePickup1 [EDStuff.DynamitePickup] flags=0x62071051 loc=(-1383.00, -13653.00, -3913.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cdd9810 suburbs-3.FastFoodPickup0 [Inventory.FastFoodPickup] flags=0x62071051 loc=(4288.00, -13120.00, -4181.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cdde930 suburbs-3.GasCanPickup10 [Inventory.GasCanPickup] flags=0x62071051 loc=(-1367.40, -11991.69, -4436.90) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cde28a0 suburbs-3.GasCanPickup5 [Inventory.GasCanPickup] flags=0x62071051 loc=(-7890.00, -11773.00, -3808.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cc274b0 suburbs-3.GasCanPickup6 [Inventory.GasCanPickup] flags=0x62071051 loc=(1850.44, -13400.16, -4408.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d363db0 suburbs-3.GrenadePickup0 [Inventory.GrenadePickup] flags=0x62071051 loc=(10592.93, -12456.85, -6159.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d363730 suburbs-3.GrenadePickup5 [Inventory.GrenadePickup] flags=0x62071051 loc=(10622.00, -12459.00, -6159.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce25600 suburbs-3.GrenadePickup7 [Inventory.GrenadePickup] flags=0x62071051 loc=(-6715.76, -12628.00, -3175.55) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d366190 suburbs-3.KevlarPickup0 [Inventory.KevlarPickup] flags=0x62071051 loc=(10668.00, -12391.00, -6154.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cdd7770 suburbs-3.KevlarPickup4 [Inventory.KevlarPickup] flags=0x62071051 loc=(1935.27, -12606.96, -4399.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cdd7aa0 suburbs-3.KevlarPickup5 [Inventory.KevlarPickup] flags=0x62071051 loc=(3554.00, -10419.00, -4166.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cde00d0 suburbs-3.MachineGunPickup0 [Inventory.MachineGunPickup] flags=0x62071051 loc=(6301.99, -4460.35, -4206.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cddeff0 suburbs-3.MachineGunPickup1 [Inventory.MachineGunPickup] flags=0x62071051 loc=(-856.42, -12292.75, -4473.61) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce069f0 suburbs-3.MachineGunPickup3 [Inventory.MachineGunPickup] flags=0x62071051 loc=(5300.76, -6103.34, -4269.91) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cddfa10 suburbs-3.MachineGunPickup4 [Inventory.MachineGunPickup] flags=0x62071051 loc=(6299.98, -4522.26, -4203.60) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cde11b0 suburbs-3.MachineGunPickup8 [Inventory.MachineGunPickup] flags=0x62071051 loc=(-7104.79, -10887.47, -3471.12) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cb8b230 suburbs-3.MachineGunPickup9 [Inventory.MachineGunPickup] flags=0x62071051 loc=(-7327.74, -12126.12, -3766.34) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x3f7f4360 suburbs-3.MachinegunAmmoPickup10 [Inventory.MachinegunAmmoPickup] flags=0x62071051 loc=(-6755.00, -12716.00, -3182.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x129082f0 suburbs-3.MachinegunAmmoPickup4 [Inventory.MachinegunAmmoPickup] flags=0x62071051 loc=(5139.26, -9026.76, -4427.90) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4caaaed0 suburbs-3.MachinegunAmmoPickup8 [Inventory.MachinegunAmmoPickup] flags=0x62071051 loc=(-6794.00, -12720.00, -3182.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cc9c450 suburbs-3.MedKitPickup0 [Inventory.MedKitPickup] flags=0x62071051 loc=(2998.13, -10389.49, -4139.86) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cde2f10 suburbs-3.MedKitPickup1 [Inventory.MedKitPickup] flags=0x62071051 loc=(-574.00, -12075.02, -4531.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cdb6dc0 suburbs-3.MedKitPickup11 [Inventory.MedKitPickup] flags=0x62071051 loc=(-3672.00, -13512.00, -3701.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce23c70 suburbs-3.MedKitPickup14 [Inventory.MedKitPickup] flags=0x62071051 loc=(-4800.00, -11916.00, -3516.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d28b010 suburbs-3.MedKitPickup15 [Inventory.MedKitPickup] flags=0x62071051 loc=(-7355.00, -13024.00, -3185.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d290630 suburbs-3.MedKitPickup16 [Inventory.MedKitPickup] flags=0x62071051 loc=(6277.00, -9000.00, -4425.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d290150 suburbs-3.MedKitPickup17 [Inventory.MedKitPickup] flags=0x62071051 loc=(6240.00, -9008.00, -4425.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce02d60 suburbs-3.MedKitPickup5 [Inventory.MedKitPickup] flags=0x62071051 loc=(4914.00, -10225.00, -4727.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cdeaed0 suburbs-3.MedKitPickup6 [Inventory.MedKitPickup] flags=0x62071051 loc=(6369.00, -5507.00, -4264.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cbeafd0 suburbs-3.MedKitPickup7 [Inventory.MedKitPickup] flags=0x62071051 loc=(5835.83, -2698.17, -4782.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cc1af10 suburbs-3.MedKitPickup8 [Inventory.MedKitPickup] flags=0x62071051 loc=(5874.63, -2717.78, -4782.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce046e0 suburbs-3.MoneyPickup13 [Inventory.MoneyPickup] flags=0x62071051 loc=(4886.75, -5897.88, -4278.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cde2570 suburbs-3.MoneyPickup17 [Inventory.MoneyPickup] flags=0x62071051 loc=(4869.89, -5912.00, -4170.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce03960 suburbs-3.MoneyPickup18 [Inventory.MoneyPickup] flags=0x62071051 loc=(4878.83, -5926.63, -4170.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cde1f30 suburbs-3.MoneyPickup2 [Inventory.MoneyPickup] flags=0x62071051 loc=(3511.85, -9531.91, -4186.75) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cdd3c40 suburbs-3.MoneyPickup21 [Inventory.MoneyPickup] flags=0x62071051 loc=(-7554.21, -12157.51, -3740.90) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d28e470 suburbs-3.MoneyPickup22 [Inventory.MoneyPickup] flags=0x62071051 loc=(-846.72, -11645.00, -4440.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cdec950 suburbs-3.MoneyPickup4 [Inventory.MoneyPickup] flags=0x62071051 loc=(-6687.41, -11659.86, -3537.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce07250 suburbs-3.MoneyPickup9 [Inventory.MoneyPickup] flags=0x62071051 loc=(3940.16, -5864.56, -4201.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cae74d0 suburbs-3.NewspaperPickup1 [Inventory.NewspaperPickup] flags=0x62071051 loc=(3829.09, -12782.58, -4429.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d288420 suburbs-3.PistolPickup1 [Inventory.PistolPickup] flags=0x62071051 loc=(-4928.00, -11944.00, -3520.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cde0430 suburbs-3.PistolPickup3 [Inventory.PistolPickup] flags=0x62071051 loc=(6270.14, -5826.55, -4151.92) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d287da0 suburbs-3.PistolPickup4 [Inventory.PistolPickup] flags=0x62071051 loc=(-4896.00, -11952.00, -3520.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d366540 suburbs-3.PistolPickup5 [Inventory.PistolPickup] flags=0x62071051 loc=(10765.00, -12290.00, -6166.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d366bc0 suburbs-3.PistolPickup6 [Inventory.PistolPickup] flags=0x62071051 loc=(10745.00, -12302.00, -6166.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cde1870 suburbs-3.PistolPickup7 [Inventory.PistolPickup] flags=0x62071051 loc=(-7563.00, -11761.00, -3448.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x3dcea1f0 suburbs-3.PistolPickup8 [Inventory.PistolPickup] flags=0x62071051 loc=(-3181.75, -11519.19, -3857.69) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d0a44a0 suburbs-3.RadarPickup0 [Inventory.RadarPickup] flags=0x62071051 loc=(3840.00, -12416.00, -4480.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d094cb0 suburbs-3.RifleAmmoPickup0 [Inventory.RifleAmmoPickup] flags=0x62071051 loc=(3690.00, -7226.00, -3909.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x3e167430 suburbs-3.RifleAmmoPickup1 [Inventory.RifleAmmoPickup] flags=0x62071051 loc=(3697.00, -7187.00, -3914.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d093070 suburbs-3.ShockerPickup0 [Inventory.ShockerPickup] flags=0x62071051 loc=(1984.00, -13292.00, -4349.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x47dca150 suburbs-3.ShotGunPickup16 [Inventory.ShotGunPickup] flags=0x62071051 loc=(-3828.92, -13046.66, -3787.08) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4cded300 suburbs-3.ShotGunPickup3 [Inventory.ShotGunPickup] flags=0x62071051 loc=(5376.77, -9932.31, -4670.94) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ce26de0 suburbs-3.ShotGunPickup6 [Inventory.ShotGunPickup] flags=0x62071051 loc=(-4643.00, -13148.00, -3193.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x3e491210 suburbs-3.ShotgunAmmoPickup4 [Inventory.ShotgunAmmoPickup] flags=0x62071051 loc=(2088.00, -9632.00, -3961.75) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d287690 suburbs-3.ShotgunAmmoPickup5 [Inventory.ShotgunAmmoPickup] flags=0x62071051 loc=(2118.00, -9673.00, -3945.40) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d094930 suburbs-3.ShotgunAmmoPickup7 [Inventory.ShotgunAmmoPickup] flags=0x62071051 loc=(2102.00, -9704.00, -3945.40) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4ccafa30 suburbs-3.ShovelPickup0 [Inventory.ShovelPickup] flags=0x62071051 loc=(4147.00, -12230.00, -4376.00) vel=(0.00, 0.00, 0.00)
+  PICKUP 0x4d16a270 suburbs-3.ShovelPickup2 [Inventory.ShovelPickup] flags=0x62071051 loc=(2683.35, -12531.80, -4368.79) vel=(0.00, 0.00, 0.00)
+PICKUPS_END
+[Inferior 1 (process 3663951) detached]

@@ -1,0 +1,14 @@
+[New LWP 3666909]
+[New LWP 3664002]
+[New LWP 3663995]
+[New LWP 3663994]
+[New LWP 3663993]
+[New LWP 3663971]
+[New LWP 3663970]
+[New LWP 3663969]
+[New LWP 3663968]
+[New LWP 3663955]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0xf7f5f589 in __kernel_vsyscall ()
+[Inferior 1 (process 3663951) detached]
