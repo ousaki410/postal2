@@ -1,0 +1,44 @@
+file,line,kind,class,code,note,evidence_level
+rebuild/Engine/Classes/Pawn.uc,1288,decl,Pawn,function TakeDamage(int Damage, Pawn instigatedBy, Vector hitlocation, Vector momentum, class<DamageType> damageType),基类入口,脚本实锤
+rebuild/Engine/Classes/Pawn.uc,1335,call,Pawn,if (Health<=0) Died(Killer,damageType,HitLocation),TakeDamage 死亡分支,脚本实锤
+rebuild/Engine/Classes/Pawn.uc,1359,decl,Pawn,function Died(Controller Killer, class<DamageType> damageType, vector HitLocation),主链早退/PreventDeath/Killed/PlayDying,脚本实锤
+rebuild/Engine/Classes/Pawn.uc,1381,call,Pawn,Level.Game.Killed(Killer,Controller,self,damageType),Killed 调用,脚本实锤
+rebuild/Engine/Classes/GameInfo.uc,1151,decl,GameInfo,function Killed(Controller Killer, Controller Killed, Pawn KilledPawn, class<DamageType> damageType),计分后 DiscardInventory,脚本实锤
+rebuild/Engine/Classes/GameInfo.uc,1176,call,GameInfo,DiscardInventory(KilledPawn),掉落入口,脚本实锤
+rebuild/Engine/Classes/GameInfo.uc,1291,decl,GameInfo,function DiscardInventory(Pawn Other),基类掉落实现（主武器 TossWeapon @1303/1305），脚本实锤
+rebuild/Postal2Game/Classes/P2GameInfo.uc,895,decl(override),P2GameInfo,function DiscardInventory(Pawn Other),真正执行体：DropArmorDead @910 / bCanPickupInventory=false @918 / 主武器 TossWeapon @938/940 / 副武器 TossThisInventory @947 / powerup 循环 @966-975 / Inv.Destroy @986,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,2576,decl(override),P2Pawn,function Died(Controller Killer, class<DamageType> damageType, vector HitLocation),实际执行体：Killed @2696 / ForceDeathUpdate @2709 / PlayDying @2711（无 TossWeapon）,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,2696,call,P2Pawn,Level.Game.Killed(Killer,Controller,self,damageType),调用 GameInfo.Killed,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,2709,call,P2Pawn,PlayerController(Controller).ForceDeathUpdate(),玩家控制器强制死亡更新,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,2711,call,P2Pawn,PlayDying(DamageType,HitLocation),死亡动画/ragdoll 入口,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,3307,decl(override),P2Pawn,function TossWeapon(vector TossVel),bCanThrow/bCanThrowMP 守卫 → ForceEndFire → Weapon.DropFrom @3335,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,3335,call,P2Pawn,Weapon.DropFrom(Location + 0.3*CollisionRadius*X + CollisionRadius*Z),当前武器掉落路径,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,3341,decl,P2Pawn,function bool TossThisInventory(vector TossVel, Inventory ThisInv),None/bCanThrow/Amount<=0 守卫 → ThisInv.DropFrom @3382,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,3382,call,P2Pawn,ThisInv.DropFrom(Location + 0.3*CollisionRadius*X + CollisionRadius*Z),副武器/powerup 掉落路径,脚本实锤
+rebuild/Postal2Game/Classes/P2Weapon.uc,625,decl(override),P2Weapon,function DropFrom(vector StartLocation),if ((Instigator.IsA('Dude')||IsA('AWDude')) && Instigator.Health<=0) return @629-632 死亡守卫,脚本实锤
+rebuild/Postal2Game/Classes/P2PowerupInv.uc,497,decl(override),P2PowerupInv,function DropFrom(vector StartLocation),if ((Dude/AWDude) && Health<=0 && !MoneyInv && !CatInv) return @500-507 死亡守卫（例外 Money/Cat）,脚本实锤
+rebuild/Inventory/Classes/CatInv.uc,243,decl(override),CatInv,function DropFrom(vector StartLocation),无死亡守卫，spawn People.CatPawn @258（活体猫）+ bThrowIndividually 分支 @268,脚本实锤
+rebuild/Engine/Classes/Inventory.uc,217,decl,Inventory,function DropFrom(vector StartLocation),基类：DetachFromPawn/DeleteInventory/spawn(PickupClass)/InitDroppedPickupFor,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,3441,decl,P2Pawn,function DestroyAllInventory(),Inv.Destroy @3450 + 清 Inventory/Weapon/SelectedItem/Armor（仅销毁不掉落）,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,3709,decl(override),P2Pawn,simulated function Destroyed(),UnhookRagdoll/GiveBackRagdoll/RemoveDeadBody/DestroyAllInventory @3740/Super.Destroyed @3761,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,3740,call,P2Pawn,DestroyAllInventory(),Destroyed 内唯一"死亡相关"调用,脚本实锤
+rebuild/Engine/Classes/Pawn.uc,1168,event,Pawn,event Destroyed(),Controller.PawnDied(self) @1179 / Role<Authority 早退 / Inv.Destroy @1187 / Super.Destroyed @1195,脚本实锤
+rebuild/Engine/Classes/Pawn.uc,1786,event,Pawn,simulated event PlayDying(class<DamageType> DamageType, vector HitLoc),GotoState('Dying')+tearoff,脚本实锤
+rebuild/Postal2Game/Classes/P2MoCapPawn.uc,2739,event(override),P2MoCapPawn,simulated event PlayDying(...),AllowRagdoll @2749 / GetKarmaSkeleton @2776 / ragdoll 分支,脚本实锤
+rebuild/BasePeople/Classes/AWPerson.uc,2630,event(override),AWPerson,simulated event PlayDying(...),AllowRagdoll @2640 / GetKarmaSkeleton @2668,脚本实锤
+rebuild/Engine/Classes/Controller.uc,328,decl,Controller,function PawnDied(Pawn P),P!=Pawn 早退/SetLocation/UnPossessed/Pawn=None/GotoState('Dead')(bIsPlayer),脚本实锤
+rebuild/Engine/Classes/PlayerController.uc,529,decl(override),PlayerController,function PawnDied(Pawn P),EndZoom/RemoteRole/ViewTarget/Super.PawnDied(P) @539,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,4005,call,P2Pawn,Controller.PawnDied(self),玩家脱离分支,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,4007,call,P2Pawn,Controller.Destroy(),NPC 脱离分支,脚本实锤
+rebuild/Postal2Game/Classes/P2GameInfo.uc,541,decl,P2GameInfo,function AddDeadBody(FPSPawn NewBody),双向链 BodiesList/BodiesTotal++,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,4028,call,P2Pawn,P2GameInfo(Level.Game).AddDeadBody(self),NoDeadBodyMarker && BodiesLifetimeMax==0,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,4034,call,P2Pawn,MyMarker = spawn(class'DeadBodyMarker',self,,Location),非玩家 + bReportDeath + !NoDeadBodyMarker,脚本实锤
+rebuild/Postal2Game/Classes/P2Pawn.uc,4049,call,P2Pawn,MyMarker = spawn(class'DeadDudeMarker',self,,Location),玩家尸体标记,脚本实锤
+rebuild/Postal2Game/Classes/P2MoCapPawn.uc,2603,decl,P2MoCapPawn,function bool AllowRagdoll(class<DamageType> DamageType),Burned/OnFire 且非 crouch → false / bForbidRagdoll → false / 否则 true,脚本实锤
+rebuild/Postal2Game/Classes/P2MoCapPawn.uc,2625,decl(override),P2MoCapPawn,function GetKarmaSkeleton(),依据 CharacterType 选 skelname / DynamicActors 找有 ViewPort 的 P2Player / GetNewRagdollSkel @2662,脚本实锤
+rebuild/Postal2Game/Classes/P2Player.uc,1092,decl,P2Player,simulated function KarmaParamsSkel GetNewRagdollSkel(FPSPawn NewPawn, name skelname),bForbidRagdolls→None / 找空槽或 FinishedWithRagdoll @1109,脚本实锤
+rebuild/FPSGame/Classes/FPSPawn.uc,416,decl,FPSPawn,function bool FinishedWithRagdoll(),(Level.TimeSeconds - RagDollStartTime) >= RAGDOLL_USE_TIME,脚本实锤
+rebuild/BasePeople/Classes/AWPerson.uc,2021,decl,AWPerson,function ChopInHalf(Pawn InstigatedBy, class<DamageType> DamageType, out vector momentum, out int Damage, out vector TrueHitLoc),分尸主函数,脚本实锤
+rebuild/BasePeople/Classes/AWPerson.uc,2782,decl,AWPerson,function HandleExplosionDead(int Damage, Pawn instigatedBy, Vector hitlocation, Vector momentum, class<DamageType> damageType),爆炸随机切肢/切半,脚本实锤
+rebuild/Postal2Game/Classes/P2GameInfoSingle.uc,1644,decl(override),P2GameInfoSingle,function DiscardPowerupStart(out int checkamount,...),bPlayer && bThrowIndividually → POWERUP_DROP_RATIO*Amount 最小 1,脚本实锤
+rebuild/Postal2Game/Classes/P2GameInfoSingle.uc,1661,decl(override),P2GameInfoSingle,function DiscardPowerupVerify(out int checkamount,...),bPlayer 时无条件 --/0,脚本实锤

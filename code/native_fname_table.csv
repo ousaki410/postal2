@@ -1,0 +1,6 @@
+fname_addr,fname_name,addr_type,construct_addr,construct_source_file,construct_source_line,rodata_wstring_addr,rodata_hex,evidence_level,note
+0x08637304,ENGINE_TakeDamage,全局 B 符号,0x081c4c8c,Engine/Src/UnGame.cpp,~2512,0x084731ee,54 61 6B 65 44 61 6D 61 67 65 00 00,符号表实锤,"FName(L\"TakeDamage\", EFindName=2) 构造; UEngine::Init 内; nm 与 rodata 双重佐证"
+0x086373d8,ENGINE_Destroyed,全局 B 符号,0x081c43ec/0x081c4405,Engine/Src/UnGame.cpp,~2512,0x08460bee,44 65 73 74 72 6F 79 65 64 00 00,符号表实锤,"FName(L\"Destroyed\", EFindName=2) 构造; rodata D.e.s.t.r.o.y.e.d"
+0x086373d0,ENGINE_LostChild,全局 B 符号,0x081c4436/0x081c444f,Engine/Src/UnGame.cpp,~2512,0x08460c1a,4C 6F 73 74 43 68 69 6C 64 00 00,符号表实锤,"FName(L\"LostChild\", EFindName=2) 构造; rodata L.o.s.t.C.h.i.l.d"
+0x086373d4,ENGINE_GainedChild,全局 B 符号,0x081c4411/0x081c442a,Engine/Src/UnGame.cpp,~2512,0x08460c02,47 61 69 6E 65 64 43 68 69 6C 64 00 00,符号表实锤,"FName(L\"GainedChild\", EFindName=2) 构造; rodata G.a.i.n.e.d.C.h.i.l.d"
+0x0000013d,EndState,硬编码 FName index,0x0814ee5c,Core/Inc/UnObjBas.h,1100,0x08460c84,45 6E 64 53 74 61 74 65 00 00,符号表实锤,"StaticInit 硬编码: mov [esp],0x8460c84; mov [esp+4],0x13d → AllocateNameEntry; rodata E.n.d.S.t.a.t.e"
