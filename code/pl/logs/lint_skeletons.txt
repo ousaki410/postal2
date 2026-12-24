@@ -1,0 +1,5194 @@
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/ACTION_AdjustPriceBoard.functions.uc:9:1
+  |
+9 | function InitActionFor()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+  --> code/pl/skeletons/(name_conflict)_PLGame/ACTION_AdjustPriceBoard.uc:10:10
+   |
+10 | function ();
+   |          ^
+   |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/(name_conflict)_PLGame/ACTION_AttachRider.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/ACTION_CoreyDudeLine.functions.uc:9:1
+  |
+9 | function InitActionFor()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+  --> code/pl/skeletons/(name_conflict)_PLGame/ACTION_CoreyDudeLine.uc:10:10
+   |
+10 | function ();
+   |          ^
+   |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/ACTION_CustomMenu.functions.uc:9:1
+  |
+9 | function InitActionFor()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+  --> code/pl/skeletons/(name_conflict)_PLGame/ACTION_CustomMenu.uc:10:10
+   |
+10 | function ();
+   |          ^
+   |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/(name_conflict)_PLGame/ACTION_IfGameStatePL.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/ACTION_KaraokeResponse.functions.uc:9:1
+  |
+9 | function InitActionFor()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+  --> code/pl/skeletons/(name_conflict)_PLGame/ACTION_KaraokeResponse.uc:10:10
+   |
+10 | function ();
+   |          ^
+   |
+
+error[syntax]: expected unqualified_identifier
+  --> code/pl/skeletons/(name_conflict)_PLGame/ACTION_SetGameStatePL.uc:11:2
+   |
+11 |     };
+   |     ^
+   |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/(name_conflict)_PLGame/BanditLeaderController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/CreditsGameInfo.functions.uc:9:1
+  |
+9 | function EndOfGame()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/CreditsGameInfo.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/HealthVendingMachine.functions.uc:9:1
+  |
+9 | function RecordMoneySpent()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/HealthVendingMachine.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/KaraokeMenu.functions.uc:9:1
+  |
+9 | function CloseMenu()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/KaraokeMenu.uc:7:11
+  |
+7 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/MountedMinigun.functions.uc:9:1
+  |
+9 | function DismountUser()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/MountedMinigun.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/MountedWeapon.functions.uc:9:1
+  |
+9 | function DismountUser()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+  --> code/pl/skeletons/(name_conflict)_PLGame/MountedWeapon.uc:10:11
+   |
+10 |     function ();
+   |              ^
+   |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/(name_conflict)_PLGame/MountedWeaponCamera.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/MountedWeaponPawnController.functions.uc:9:1
+  |
+9 | function CantFindPathToFiringPoint()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/(name_conflict)_PLGame/MountedWeaponPawnController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/MountedWeaponTrigger.functions.uc:9:1
+  |
+9 | function Touch()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/MountedWeaponTrigger.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLAchievementManager.functions.uc:9:1
+  |
+9 | function EvaluateAchievement()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLAchievementManager.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLCheatManager.functions.uc:9:1
+  |
+9 | exec function AmazingAquaCura()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLCheatManager.uc:7:11
+  |
+7 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLDudePlayer.functions.uc:9:1
+  |
+9 | function AdjustAim()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLDudePlayer.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLGameInfo.functions.uc:9:1
+  |
+9 | function AddController()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLGameInfo.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLGameMod.functions.uc:9:1
+  |
+9 | function GameInfoIsNowValid()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLGameMod.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLGameState.functions.uc:9:1
+  |
+9 | function GetPlayerRanking()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLGameState.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLHud.functions.uc:9:1
+  |
+9 | function DrawFastForwardFX()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLHud.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLMapScreen.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLPostalDude.functions.uc:9:1
+  |
+9 | function AddDefaultInventory()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLPostalDude.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLStatsScreen.functions.uc:9:1
+  |
+9 | function RenderScreen()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/PLStatsScreen.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/(name_conflict)_PLGame/SurvivalistMinigunnerController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/(name_conflict)_PLGame/WeaponsVendingMachine.functions.uc:9:1
+  |
+9 | function RecordMoneySpent()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/(name_conflict)_PLGame/WeaponsVendingMachine.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLBase/JumpSpot.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLBase/NowServingBoard.functions.uc:9:1
+  |
+9 | event PostBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLBase/NowServingBoard.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLBase/NumericSign.functions.uc:9:1
+  |
+9 | function GetValue()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLBase/NumericSign.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLBase/PLBaseGameInfo.functions.uc:9:1
+  |
+9 | function EndOfGame()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLBase/PLBaseGameInfo.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLBase/PLBaseGameState.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLBase/PLDude.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLBase/PLMover.functions.uc:9:1
+  |
+9 | function AddRider()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLBase/PLMover.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLBase/PLPlayer.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLBase/PLPointsKActor.functions.uc:9:1
+  |
+9 | simulated function PostBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLBase/PLPointsKActor.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLBase/PLPointsKActorExplodable.functions.uc:9:1
+  |
+9 | function BlowThisUp()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLBase/PLPointsKActorExplodable.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLBase/PriceBoard.functions.uc:9:1
+  |
+9 | function GetPrice()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLBase/PriceBoard.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/AnthCloudBitch.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/AnthEmitterBitch.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/CakeExplosion.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/CarExplodableBitch.functions.uc:9:1
+  |
+9 | event KImpact()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/CarExplodableBitch.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/ColdBreath.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/ColdBreathDude.functions.uc:9:1
+  |
+9 | function RenderOverlays()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/ColdBreathDude.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/ColdBreathInfo.functions.uc:9:1
+  |
+9 | event PostBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/ColdBreathInfo.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/Condor.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/CowRocket.functions.uc:9:1
+  |
+9 | function BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/CowRocket.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/FlamethrowerEmitter.functions.uc:9:1
+  |
+9 | function AddFireRingLocation()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/FlamethrowerEmitter.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/FootprintBase.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/FootprintMaker.functions.uc:9:1
+  |
+9 | simulated function MakeMoreEffects()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/FootprintMaker.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/FootprintMaker_Snow_Left.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/FootprintMaker_Snow_Right.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/Footprint_Snow_Left.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/Footprint_Snow_Right.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/GrenadeExplosionVisual.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/LabMonkeyPistolMuzzleFlashEmitter.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/LavaProjectileFire.functions.uc:9:1
+  |
+9 | function SetPawns()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/LavaProjectileFire.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/LavaSpewProjectile.functions.uc:9:1
+  |
+9 | event Destroyed()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/LavaSpewProjectile.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/LavaSplashEmitter.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/LeverShotgunMuzzleFlashEmitter.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MonsterBitchDigestionDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MonsterBitchFlamethrowerEmitter.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MonsterBitchInhaleDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MonsterBitchMeleeDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/MonsterBitchRockExplosion.functions.uc:9:1
+  |
+9 | function MakeBall()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MonsterBitchRockExplosion.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/MonsterBitchRockProjectile.functions.uc:9:1
+  |
+9 | simulated function Explode()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MonsterBitchRockProjectile.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/MonsterBitchUlcer.functions.uc:9:1
+  |
+9 | function BlowThisUp()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/MonsterBitchUlcer.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MountedWeaponBulletHitPack.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/MountedWeaponHitDirtClods.functions.uc:9:1
+  |
+9 | simulated function FitToNormal()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/MountedWeaponHitDirtClods.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/MountedWeaponHitSmoke.functions.uc:9:1
+  |
+9 | simulated function FitToNormal()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/MountedWeaponHitSmoke.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/MountedWeaponHitSpark.functions.uc:9:1
+  |
+9 | simulated function FitToNormal()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/MountedWeaponHitSpark.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MountedWeaponMuzzleFlashEmitter.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/MountedWeaponTracer.functions.uc:9:1
+  |
+9 | simulated function PostBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/MountedWeaponTracer.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/MrD_ShellProjectile.functions.uc:9:1
+  |
+9 | simulated function HitWall()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/MrD_ShellProjectile.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MutantChampBiteDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MutantChampFireballDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MutantChampFireballExplosion.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MutantChampFlamethrower.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/MutantChampMeleeDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/NukePropExplosion.functions.uc:9:1
+  |
+9 | function NotifyPawns()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/NukePropExplosion.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/ObeseBitchMeleeDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/ObeseBitchRockDropExplosion.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/ObeseBitchShockwaveExplosion.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/PLPersistantEmitter.functions.uc:9:1
+  |
+9 | simulated function SetDirection()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/PLPersistantEmitter.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/PLPropBreakable.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/PLVomitProjectile.functions.uc:9:1
+  |
+9 | simulated function GenExplosion()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/PLVomitProjectile.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/PLWeaponBulletHitPack.functions.uc:9:1
+  |
+9 | simulated function GetRandPitch()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/PLWeaponBulletHitPack.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/PisstrapExplosion.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/PisstrapMeleeDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/PropExplosion.functions.uc:9:1
+  |
+9 | event PostBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/PropExplosion.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/RaptorLandingDust.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/RevolverMuzzleFlashEmitter.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/RevolverMuzzleSmoke.functions.uc:9:1
+  |
+9 | function BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/RevolverMuzzleSmoke.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/RockExplosion.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/RockFireEmitter.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/RockProjectile.functions.uc:9:1
+  |
+9 | event Tick()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/RockProjectile.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/Shark.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/SlimBitchKatanaDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/SuperChampFireballExplosion.functions.uc:9:1
+  |
+9 | simulated function MyCheckHurtRadius()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/SuperChampFireballExplosion.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/Turtle.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/UrineExplosion.functions.uc:9:1
+  |
+9 | function GetRandPitch()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/UrineExplosion.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/UrineExplosionAir.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/UrineGlobDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLFX/UrineProjectileTrail.functions.uc:9:1
+  |
+9 | function UpdateLongStream()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLFX/UrineProjectileTrail.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/VendACureExplosion.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/WeedEmitter.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLFX/WeedShredEmitter.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/ACTION_AdjustPriceBoard.functions.uc:9:1
+  |
+9 | function InitActionFor()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+  --> code/pl/skeletons/PLGame/ACTION_AdjustPriceBoard.uc:10:10
+   |
+10 | function ();
+   |          ^
+   |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLGame/ACTION_AttachRider.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/ACTION_CoreyDudeLine.functions.uc:9:1
+  |
+9 | function InitActionFor()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+  --> code/pl/skeletons/PLGame/ACTION_CoreyDudeLine.uc:10:10
+   |
+10 | function ();
+   |          ^
+   |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/ACTION_CustomMenu.functions.uc:9:1
+  |
+9 | function InitActionFor()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+  --> code/pl/skeletons/PLGame/ACTION_CustomMenu.uc:10:10
+   |
+10 | function ();
+   |          ^
+   |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLGame/ACTION_IfGameStatePL.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/ACTION_KaraokeResponse.functions.uc:9:1
+  |
+9 | function InitActionFor()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+  --> code/pl/skeletons/PLGame/ACTION_KaraokeResponse.uc:10:10
+   |
+10 | function ();
+   |          ^
+   |
+
+error[syntax]: expected unqualified_identifier
+  --> code/pl/skeletons/PLGame/ACTION_SetGameStatePL.uc:11:2
+   |
+11 |     };
+   |     ^
+   |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLGame/BanditLeaderController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/CreditsGameInfo.functions.uc:9:1
+  |
+9 | function EndOfGame()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/CreditsGameInfo.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/HealthVendingMachine.functions.uc:9:1
+  |
+9 | function RecordMoneySpent()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/HealthVendingMachine.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/KaraokeMenu.functions.uc:9:1
+  |
+9 | function CloseMenu()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/KaraokeMenu.uc:7:11
+  |
+7 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/MountedMinigun.functions.uc:9:1
+  |
+9 | function DismountUser()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/MountedMinigun.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/MountedWeapon.functions.uc:9:1
+  |
+9 | function DismountUser()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+  --> code/pl/skeletons/PLGame/MountedWeapon.uc:10:11
+   |
+10 |     function ();
+   |              ^
+   |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLGame/MountedWeaponCamera.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/MountedWeaponPawnController.functions.uc:9:1
+  |
+9 | function CantFindPathToFiringPoint()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLGame/MountedWeaponPawnController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/MountedWeaponTrigger.functions.uc:9:1
+  |
+9 | function Touch()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/MountedWeaponTrigger.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/PLAchievementManager.functions.uc:9:1
+  |
+9 | function EvaluateAchievement()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/PLAchievementManager.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/PLCheatManager.functions.uc:9:1
+  |
+9 | exec function AmazingAquaCura()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/PLCheatManager.uc:7:11
+  |
+7 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/PLDudePlayer.functions.uc:9:1
+  |
+9 | function ClientToggleToHands()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/PLDudePlayer.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/PLGameInfo.functions.uc:9:1
+  |
+9 | function AddController()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/PLGameInfo.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/PLGameMod.functions.uc:9:1
+  |
+9 | function GameInfoIsNowValid()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/PLGameMod.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/PLGameState.functions.uc:9:1
+  |
+9 | function GetPlayerRanking()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/PLGameState.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/PLHud.functions.uc:9:1
+  |
+9 | function DrawFastForwardFX()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/PLHud.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLGame/PLMapScreen.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/PLPostalDude.functions.uc:9:1
+  |
+9 | function DudeCheckHeadSkin()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/PLPostalDude.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/PLStatsScreen.functions.uc:9:1
+  |
+9 | function RenderScreen()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/PLStatsScreen.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLGame/SurvivalistMinigunnerController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLGame/TWPCheatManager.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/TWPDudePlayer.functions.uc:9:1
+  |
+9 | function AdjustAim()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/TWPDudePlayer.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/TWPGameInfo.functions.uc:9:1
+  |
+9 | function AddController()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/TWPGameInfo.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/TWPGameState.functions.uc:9:1
+  |
+9 | function GetPlayerRankingSpeedRun()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/TWPGameState.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/TWPHud.functions.uc:9:1
+  |
+9 | function DoCoreyHeadInjury()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/TWPHud.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/TWPPostalDude.functions.uc:9:1
+  |
+9 | function CheckDialog()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/TWPPostalDude.uc:9:11
+  |
+9 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/TWPStatsScreen.functions.uc:9:1
+  |
+9 | function RenderScreen()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/TWPStatsScreen.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLGame/WeaponsVendingMachine.functions.uc:9:1
+  |
+9 | function RecordMoneySpent()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLGame/WeaponsVendingMachine.uc:8:11
+  |
+8 |     function ();
+  |              ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/ACPartInv.functions.uc:9:1
+  |
+9 | function AddAmount()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/ACPartInv.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/ACPartPickup.functions.uc:9:1
+  |
+9 | function TakeAmountFromInv()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/ACPartPickup.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/BeanBagGunAmmoInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/BeanBagGunAmmoPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/BeanBagGunAttachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/BeanBagGunDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/BeanBagGunExplosion.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/BeanBagGunPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/BeanBagGunProjectile.functions.uc:9:1
+  |
+9 | simulated function Destroyed()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/BeanBagGunProjectile.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/BeanBagWeapon.functions.uc:9:1
+  |
+9 | function ChangeSpeed()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/BeanBagWeapon.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/BlastingCapInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/BlastingCapPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/BoltonEditor.functions.uc:9:1
+  |
+9 | simulated function AllowNextWeapon()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/BoltonEditor.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/BoltonEditorPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/C4Attachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/C4Inv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/C4Pickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/CanAmmoInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/CanAttachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/CanPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/CanWeapon.functions.uc:9:1
+  |
+9 | function Fire()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/CanWeapon.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/CureInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/CurePickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/DualWieldInv.functions.uc:9:1
+  |
+9 | function Activate()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/DualWieldInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/DualWieldPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/EnsmallenAmmoInv.functions.uc:9:1
+  |
+9 | function ProcessTraceHit()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/EnsmallenAmmoInv.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/EnsmallenAttachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/EnsmallenDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/EnsmallenHelper.functions.uc:9:1
+  |
+9 | event Destroyed()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/EnsmallenHelper.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/EnsmallenPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/EnsmallenTrigger.functions.uc:9:1
+  |
+9 | function MaybeTrigger()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/EnsmallenTrigger.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/EnsmallenWeapon.functions.uc:9:1
+  |
+9 | function DoHit()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/EnsmallenWeapon.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/EnsmallenWeaponCheat.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/FGrenade.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/FGrenadeAltProjectile.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/FGrenadeAmmoInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/FGrenadeAttachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/FGrenadeExplosion.functions.uc:9:1
+  |
+9 | simulated function CheckFlashbangRadius()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/FGrenadeExplosion.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/FGrenadePickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/FGrenadeProjectile.functions.uc:9:1
+  |
+9 | simulated function GenExplosion()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/FGrenadeProjectile.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/FGrenadeWeapon.functions.uc:9:1
+  |
+9 | simulated function Destroyed()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/FGrenadeWeapon.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/FakeC4Weapon.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/FakePhotoWeapon.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/HammerAmmoInv.functions.uc:9:1
+  |
+9 | function ProcessTraceHit()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/HammerAmmoInv.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/HammerAttachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/HammerAttachmentFP.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/HammerPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/HammerWeapon.functions.uc:9:1
+  |
+9 | function BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/HammerWeapon.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/JunkInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/LawmanClothesInv.functions.uc:9:1
+  |
+9 | function ChangeWorked()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/LawmanClothesInv.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/LawmanClothesPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/LeverActionShotgunAttachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/LeverActionShotgunPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/LeverActionShotgunWeapon.functions.uc:9:1
+  |
+9 | simulated function AltFire()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/LeverActionShotgunWeapon.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/MotherboardInstallPoint.functions.uc:9:1
+  |
+9 | function InstallMotherboard()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/MotherboardInstallPoint.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/MotherboardInv.functions.uc:9:1
+  |
+9 | function UseOnArcadeCabinet()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/MotherboardInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/MotherboardPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/PLDualWieldWeapon.functions.uc:9:1
+  |
+9 | event Destroyed()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/PLDualWieldWeapon.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/PLHandsWeapon.functions.uc:9:1
+  |
+9 | simulated function PlayAltFiring()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/PLHandsWeapon.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/PLHandsWeaponLeft.functions.uc:9:1
+  |
+9 | function GiveTo()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/PLHandsWeaponLeft.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PLMapInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PLNewspaperInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PLNewspaperPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PLSwordAmmoInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PLSwordAttachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/PLSwordPickup.functions.uc:9:1
+  |
+9 | function AnnouncePickup()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/PLSwordPickup.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/PLSwordWeapon.functions.uc:9:1
+  |
+9 | function PickFireAnim()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/PLSwordWeapon.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PL_Dildo.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/PL_DildoAmmoInv.functions.uc:9:1
+  |
+9 | function ProcessTraceHit()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/PL_DildoAmmoInv.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/PL_DildoAttachment.functions.uc:9:1
+  |
+9 | event Destroyed()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/PL_DildoAttachment.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PL_DildoDamage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/PL_DildoPickup.functions.uc:9:1
+  |
+9 | function AnnouncePickup()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/PL_DildoPickup.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/PL_DildoWeapon.functions.uc:9:1
+  |
+9 | simulated function Destroyed()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/PL_DildoWeapon.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PL_Dildo_JellyAttachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/PawnDildoedMarker.functions.uc:9:1
+  |
+9 | function NotifyControllers()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/PawnDildoedMarker.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PhotoAmmoInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PhotoAttachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PhotoPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/PhotoWeapon.functions.uc:9:1
+  |
+9 | function AddToAskedList()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PhotoWeapon.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PokerChipInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/PokerChipPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/RevolverAmmoInv.functions.uc:9:1
+  |
+9 | function ProcessExecutionTraceHit()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/RevolverAmmoInv.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/RevolverAmmoPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/RevolverAttachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/RevolverMuzzleSmoke.functions.uc:9:1
+  |
+9 | function BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/RevolverMuzzleSmoke.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/RevolverPickup.functions.uc:9:1
+  |
+9 | function InitDroppedPickupFor()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/RevolverPickup.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/RevolverWeapon.functions.uc:9:1
+  |
+9 | function EmptyMarkedTargets()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/RevolverWeapon.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/StiltsInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/StiltsPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/TicketInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/TicketPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/ToiletPaperInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/ToiletPaperPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/WaterBottleInv.functions.uc:9:1
+  |
+9 | function EatIt()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/WaterBottleInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/WaterBottlePickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/WeedAttachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLInventory/WeedBlade.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/WeedPickup.functions.uc:9:1
+  |
+9 | function AnnouncePickup()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/WeedPickup.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLInventory/WeedWeapon.functions.uc:9:1
+  |
+9 | function CheckToDoHit()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLInventory/WeedWeapon.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/ACTION_BeginMilkingGame.functions.uc:9:1
+  |
+9 | function InitActionFor()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+  --> code/pl/skeletons/PLPawns/ACTION_BeginMilkingGame.uc:10:10
+   |
+10 | function ();
+   |          ^
+   |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/BanditLeader.functions.uc:9:1
+  |
+9 | function ExplodeHead()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/BanditLeader.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/Bandits.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/BigMcWillis.functions.uc:9:1
+  |
+9 | simulated function GetAnimClapping()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/BigMcWillis.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/BigMcWillisController.functions.uc:9:1
+  |
+9 | function BodyJuiceSquirtedOnMe()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/BigMcWillisController.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/BigMcWillisHead.functions.uc:9:1
+  |
+9 | simulated function Setup()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/BigMcWillisHead.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/BucketAmmoInv.functions.uc:9:1
+  |
+9 | simulated function HasAmmo()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/BucketAmmoInv.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/BucketAttachment.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/BucketPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/BucketWeapon.functions.uc:9:1
+  |
+9 | function CanMilkCow()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/BucketWeapon.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/CCCPController.functions.uc:9:1
+  |
+9 | function SetupDudeCustomer()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/CCCPController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/CashierDialogController.functions.uc:9:1
+  |
+9 | function EndState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/CashierDialogController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/CashierDialogPawn.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/ChemicalCashierController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/CockButchers.functions.uc:9:1
+  |
+9 | function PreBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/CockButchers.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/CockCashierController.functions.uc:9:1
+  |
+9 | function PickDealNumber()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/CockCashierController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/CockCashierPawn.functions.uc:9:1
+  |
+9 | function PreBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/CockCashierPawn.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/ColeMen_Stilts.functions.uc:9:1
+  |
+9 | simulated function PostBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/ColeMen_Stilts.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/Colemen.functions.uc:9:1
+  |
+9 | function GameInfoIsNowValid()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/Colemen.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/CoreyDude.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/CoreyDudeHead.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DEET.functions.uc:9:1
+  |
+9 | function PostBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DEET.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogCash4Cats.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogCash4Cats.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogChemicalCashier.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogChemicalCashier.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogDudePL.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogDudePL.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogFanaticPL.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogFanaticPL.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogJohn.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogJohn.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogMaleLawmen.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogMaleLawmen.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogMaleLunatic.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogMaleLunatic.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogMilo.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogMilo.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogPisstrap.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogPisstrap.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogSurvivalist.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogSurvivalist.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogVendACure.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogVendACure.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogWipeHouseCashier.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogWipeHouseCashier.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogZackWard.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogZackWard.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/DialogZombieVince.functions.uc:9:1
+  |
+9 | function FillInLines()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/DialogZombieVince.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/Farcii.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/FarciiController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/Farmer.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/FunlandGuard.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/GaryDummy.functions.uc:9:1
+  |
+9 | event PostBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/GaryDummy.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/Gary_Stilts.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/JunkVendors.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/LabMonkey.functions.uc:9:1
+  |
+9 | function Died()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/LabMonkey.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/LabMonkeyController.functions.uc:9:1
+  |
+9 | function BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/LabMonkeyController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/LabMonkeyFormationManager.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/LabMonkeyReleaseVolume.functions.uc:9:1
+  |
+9 | simulated function PostBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/LabMonkeyReleaseVolume.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/LawmenBase.functions.uc:9:1
+  |
+9 | function PreBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/LawmenBase.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/LawmenJacket.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/LawmenWaistcoat.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/LimbLawmen.functions.uc:9:1
+  |
+9 | simulated function SetupLimb()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/LimbLawmen.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/LimbSurvivalist.functions.uc:9:1
+  |
+9 | simulated function SetupLimb()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/LimbSurvivalist.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/Lunatics.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MarchingInfoZombie.functions.uc:9:1
+  |
+9 | function SetupPawnStates()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/MarchingInfoZombie.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/MikeJMortarController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/Milo.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MonsterBitch.functions.uc:9:1
+  |
+9 | function ActivateAttack()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/MonsterBitch.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MonsterBitchBossEye.functions.uc:9:1
+  |
+9 | function RemoveGreatEyeFromBoss()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/MonsterBitchBossEye.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MonsterBitchCollision.functions.uc:9:1
+  |
+9 | function Activate()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/MonsterBitchCollision.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MonsterBitchController.functions.uc:9:1
+  |
+9 | event BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/MonsterBitchController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MonsterBitchEarlyCheck.functions.uc:9:1
+  |
+9 | event Timer()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/MonsterBitchEarlyCheck.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MonsterBitchGaryHeadOrbit.functions.uc:9:1
+  |
+9 | function CheckForEye()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/MonsterBitchGaryHeadOrbit.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MonsterBitchInhaleEmitter.functions.uc:9:1
+  |
+9 | event BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/MonsterBitchInhaleEmitter.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MutantChamp.functions.uc:9:1
+  |
+9 | function AddVelocity()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/MutantChamp.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MutantChampCollision.functions.uc:9:1
+  |
+9 | event TakeDamage()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/MutantChampCollision.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MutantChampController.functions.uc:9:1
+  |
+9 | function BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/MutantChampController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MutantChampControllerDebug.functions.uc:9:1
+  |
+9 | function DecideNextMove()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/MutantChampControllerDebug.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/MutantChampHomingProjectile.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/MutantDogController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/MutantDogPawn.functions.uc:9:1
+  |
+9 | function PlayAttack2()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/MutantDogPawn.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/MutantDogPawn_CockAsian.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/MutantDoghousePawn.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/ObeseBitch.functions.uc:9:1
+  |
+9 | function AddVelocity()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/ObeseBitch.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/ObeseBitchCollision.functions.uc:9:1
+  |
+9 | event TakeDamage()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/ObeseBitchCollision.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/ObeseBitchController.functions.uc:9:1
+  |
+9 | function BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/ObeseBitchController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/ObeseBitchShockwave.functions.uc:9:1
+  |
+9 | function InitializeShockwave()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/ObeseBitchShockwave.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/ObeseBitchStalactiteProjectile.functions.uc:9:1
+  |
+9 | function AddRelativeVelocity()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/ObeseBitchStalactiteProjectile.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLBossPawn.functions.uc:9:1
+  |
+9 | function Died()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLBossPawn.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLBystanders.functions.uc:9:1
+  |
+9 | function PlayFootstep()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLBystanders.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLBystanders_AridDesert.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLBystanders_AshenSkies.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLBystanders_NuclearWinter.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLBystanders_RainyFoliage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLCowBossController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLCowBossPawn.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLCowController.functions.uc:9:1
+  |
+9 | function BeingMilkedBy()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLCowController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLCowPawn.functions.uc:9:1
+  |
+9 | function BeingMilkedBy()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLCowPawn.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLFanatics.functions.uc:9:1
+  |
+9 | function GameInfoIsNowValid()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLFanatics.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLFormationAnchor.functions.uc:9:1
+  |
+9 | function InitializeAnchor()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLFormationAnchor.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLFormationBlockingVolume.functions.uc:9:1
+  |
+9 | function SetBlocksTraces()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLFormationBlockingVolume.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLFormationManager.functions.uc:9:1
+  |
+9 | function AddAnchor()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLFormationManager.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLGary.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLGimp.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLGimpController.functions.uc:9:1
+  |
+9 | function BodyJuiceSquirtedOnMe()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLGimpController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLHabib.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLHabibController.functions.uc:9:1
+  |
+9 | function Trigger()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLHabibController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLKrotchy.functions.uc:9:1
+  |
+9 | simulated function GetAnimIdle()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLKrotchy.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLKumquat.functions.uc:9:1
+  |
+9 | function GameInfoIsNowValid()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLKumquat.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLMadCowController.functions.uc:9:1
+  |
+9 | event Bump()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLMadCowController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLMadCowPawn.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLMikeJ.functions.uc:9:1
+  |
+9 | simulated event AnimEnd()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLMikeJ.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLMountedWeaponPawn.functions.uc:9:1
+  |
+9 | function AddDefaultInventory()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLMountedWeaponPawn.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLOsama.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLPostalBabe.functions.uc:9:1
+  |
+9 | function GameInfoIsNowValid()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLPostalBabe.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLRWSBob.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLRWSFollower.functions.uc:9:1
+  |
+9 | function GameInfoIsNowValid()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLRWSFollower.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLRWSJon.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLRWSKurt.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLRWSMick.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLRWSMikeJ.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLRWSRickF.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLRWSRikki.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLRWSSim.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLRWSStaff.functions.uc:9:1
+  |
+9 | function GameInfoIsNowValid()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLRWSStaff.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLRWSVince.functions.uc:9:1
+  |
+9 | simulated function PlayLaughingAnim()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLRWSVince.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLRWSVinceApocalypse.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLRednecks.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLSuperChamp.functions.uc:9:1
+  |
+9 | function PlayFireballAttack()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLSuperChamp.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLSuperChampController.functions.uc:9:1
+  |
+9 | event BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLSuperChampController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLUncleDave.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLUncleDaveController.functions.uc:9:1
+  |
+9 | function IsInAttackRange()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLUncleDaveController.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLUncleDaveHelper.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLZombie.functions.uc:9:1
+  |
+9 | function CanHitTargetWithProjectile()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLZombie.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLZombieBabe.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLZombieController.functions.uc:9:1
+  |
+9 | function DecideAttack()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PLZombieController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PLZombieVince.functions.uc:9:1
+  |
+9 | simulated function PlayLaughingAnim()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PLZombieVince.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PUGamesBoss.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PUGamesEmployee.functions.uc:9:1
+  |
+9 | function PreBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PUGamesEmployee.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PartnerController.functions.uc:9:1
+  |
+9 | function AdjustAim()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PartnerPawn.functions.uc:9:1
+  |
+9 | simulated function ChunkUp()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PartnerPawn.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PartnerPawn_Pisstrap.functions.uc:9:1
+  |
+9 | function AllowRagdoll()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PartnerPawn_Pisstrap.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerPawn_RWSBob.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerPawn_RWSJon.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerPawn_RWSKurt.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerPawn_RWSMick.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerPawn_RWSMikeJ.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerPawn_RWSRickF.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerPawn_RWSRikki.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerPawn_RWSSim.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerPawn_UncleDave.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerRadioBoltOn.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerRadioPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PartnerRadioPowerupInv.functions.uc:9:1
+  |
+9 | function Activate()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerRadioPowerupInv.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerRadioPowerupPickup.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PartnerRadioWeapon.functions.uc:9:1
+  |
+9 | simulated function AllowNextWeapon()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/PartnerRadioWeapon.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PartnerRifleProjectile.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/PoliceCashierController.functions.uc:9:1
+  |
+9 | function ActOnPawnLooks()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/PoliceCashierController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/RaptorController.functions.uc:9:1
+  |
+9 | function BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/RaptorController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/RaptorPawn.functions.uc:9:1
+  |
+9 | event EncroachedBy()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/RaptorPawn.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/ReverseCashierController.functions.uc:9:1
+  |
+9 | function AcceptItem()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/ReverseCashierController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/SlimBitch.functions.uc:9:1
+  |
+9 | function AddVelocity()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/SlimBitch.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/SlimBitchArenaVolume.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/SlimBitchCake.functions.uc:9:1
+  |
+9 | function BlowThisUp()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/SlimBitchCake.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/SlimBitchController.functions.uc:9:1
+  |
+9 | function BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/SlimBitchController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/StumpLawmen.functions.uc:9:1
+  |
+9 | simulated function SetupStump()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/StumpLawmen.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/StumpSurvivalist.functions.uc:9:1
+  |
+9 | simulated function SetupStump()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/StumpSurvivalist.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/SuperChampHomingProjectile.functions.uc:9:1
+  |
+9 | event BeginState()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/SuperChampHomingProjectile.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/Survivalist.functions.uc:9:1
+  |
+9 | function PreBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/Survivalist.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/SurvivalistController.functions.uc:9:1
+  |
+9 | function AuthorityActOnPawnLooks()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/SurvivalistController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/SurvivalistHead.functions.uc:9:1
+  |
+9 | function DisgustedSpitting()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/SurvivalistHead.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/SurvivalistMinigunner.functions.uc:9:1
+  |
+9 | function PreBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/SurvivalistMinigunner.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/TestingProtestor_F_NoRand.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/TestingProtestors.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/ThatFuckingBookcase.functions.uc:9:1
+  |
+9 | function SetupBoltons()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/ThatFuckingBookcase.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/ThatFuckingBookcaseHead.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/VariablePriceCashierController.functions.uc:9:1
+  |
+9 | function DecideCustomerMoney()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/VariablePriceCashierController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/VendACureController.functions.uc:9:1
+  |
+9 | function AddPatrolNode()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/VendACureController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/VendACurePawn.functions.uc:9:1
+  |
+9 | function AllowRagdoll()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/VendACurePawn.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/VendACureProjectile.functions.uc:9:1
+  |
+9 | function UpdateRotation()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/VendACureProjectile.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/WaitingRoomCashierController.functions.uc:9:1
+  |
+9 | function AcceptItem()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/WaitingRoomCashierController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/WipeHouseCashier.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/WipeHouseCashierController.functions.uc:9:1
+  |
+9 | function PickDealNumber()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/WipeHouseCashierController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/WipeHouseSecurity.functions.uc:9:1
+  |
+9 | function SayWhat()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/WipeHouseSecurity.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/Yeeland.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/YeelandController.functions.uc:9:1
+  |
+9 | function DangerPawnBump()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/YeelandController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/ZackDude.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/ZackWard.functions.uc:9:1
+  |
+9 | function AddDefaultInventory()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/ZackWard.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/ZackWardController.functions.uc:9:1
+  |
+9 | function AdjustAim()
+  | ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/ZackWardController.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLPawns/ZackWardGrenadeProjectile.functions.uc:9:1
+  |
+9 | simulated function BounceRecoil()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLPawns/ZackWardGrenadeProjectile.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLPawns/ZackWardLiebermode.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLDebugMenu.functions.uc:9:1
+  |
+9 | function CreateMenuContents()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLDebugMenu.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLDebugMenuMain.functions.uc:9:1
+  |
+9 | function CreateMenuContents()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLDebugMenuMain.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLDebugMenu_TwoWeeks.functions.uc:9:1
+  |
+9 | function CreateMenuContents()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLDebugMenu_TwoWeeks.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuAudio.functions.uc:9:1
+  |
+9 | function AnnouncerSliderChanged()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuAudio.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuCheats.functions.uc:9:1
+  |
+9 | function CreateMenuContents()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuCheats.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuCheatsMore.functions.uc:9:1
+  |
+9 | function CreateMenuContents()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuCheatsMore.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuEnhanced.functions.uc:9:1
+  |
+9 | function Notify()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuEnhanced.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuGame.functions.uc:9:1
+  |
+9 | function CreateMenuContents()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuGame.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuGameMode.functions.uc:9:1
+  |
+9 | function CreateMenuContents()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuGameMode.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuGameModeToo.functions.uc:9:1
+  |
+9 | function CreateMenuContents()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuGameModeToo.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLShell/PLMenuGameSettings.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuMain.functions.uc:9:1
+  |
+9 | function CreateMenuContents()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuMain.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuOptions.functions.uc:9:1
+  |
+9 | function CreateMenuContents()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuOptions.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuPerformanceAdvanced.functions.uc:9:1
+  |
+9 | function AnisotropyComboChanged()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuPerformanceAdvanced.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuSeekrit.functions.uc:9:1
+  |
+9 | function ApplyCustomDifficultySettings()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuSeekrit.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuStart.functions.uc:9:1
+  |
+9 | function CreateMenuContents()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuStart.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLMenuStart_TwoWeeks.functions.uc:9:1
+  |
+9 | function Notify()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLMenuStart_TwoWeeks.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLRootWindow.functions.uc:9:1
+  |
+9 | function GetMainMenuClass()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLRootWindow.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/PLShell/PLShellMapListCW.functions.uc:9:1
+  |
+9 | function LoadButtonClicked()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/PLShell/PLShellMapListCW.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/PLShell/PLShellMapListFrame.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/RevSkr01/BigWormSkr.functions.uc:9:1
+  |
+9 | function Startdestroytime()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/RevSkr01/BigWormSkr.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/RevSkr01/BigwormAttakActor.functions.uc:9:1
+  |
+9 | simulated event PostNetBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/RevSkr01/BigwormAttakActor.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/RevSkr01/DAttachLight.functions.uc:9:1
+  |
+9 | function Trigger()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/RevSkr01/DAttachLight.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/RevSkr01/DrillMachine.functions.uc:9:1
+  |
+9 | function Tick()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/RevSkr01/DrillMachine.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/RevSkr01/MinecartMover.functions.uc:9:1
+  |
+9 | function Tick()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/RevSkr01/MinecartMover.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr01/WormAttak.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr01/WormExplosion.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/RevSkr01/Wormrun.functions.uc:9:1
+  |
+9 | function PostBeginPlay()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/RevSkr01/Wormrun.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/RevSkr01/WormsControl.functions.uc:9:1
+  |
+9 | function Testterrain()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/RevSkr01/WormsControl.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/RevSkr02/ActorVelTrigger.functions.uc:9:1
+  |
+9 | function Touch()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/RevSkr02/ActorVelTrigger.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr02/BarrelBroken.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr02/CompStyl.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/RevSkr02/FactoryGarbage.functions.uc:9:1
+  |
+9 | simulated function Bump()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/RevSkr02/FactoryGarbage.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/RevSkr02/FactorySpawner.functions.uc:9:1
+  |
+9 | function DoSpawn()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/RevSkr02/FactorySpawner.uc:8:10
+  |
+8 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr02/FireBarrel.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr02/FireCran.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr02/MetallGarbage.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr02/MetallTrash.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr02/PlastikowaiaHren.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr02/PostBox.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr02/RoboCorpus.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+error[syntax]: expected class_declaration or program_statement_pre
+ --> code/pl/skeletons/RevSkr02/RobobuilderMachine.functions.uc:9:1
+  |
+9 | function Timer()
+  | ^
+  |
+
+error[syntax]: expected type_, function_modifier_type, function_type, or function_name
+ --> code/pl/skeletons/RevSkr02/RobobuilderMachine.uc:9:10
+  |
+9 | function ();
+  |          ^
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr02/Telephone.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr02/Ynitaz.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+warning[parse]: The file is UTF-8, so UCC reads "—" as "â\u{80}\u{94}"; save it as Windows-1252 or UTF-16
+ --> code/pl/skeletons/RevSkr02/rock.uc:1:18
+  |
+1 | // SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+  |                  -
+  |
+
+parse  recovered-problem                             264 problems in    264 files
+syntax syntax-error                                  462 problems in    462 files
+project: 256 classes
+  classes that extend a class that isn't in the project: 231
+    ACTION_AttachActor                            1
+    ACTION_IfDynamicVariable                      1
+    AIController                                  1
+    AWCowBossController                           1
+    AWCowBossPawn                                 1
+    AWCowController                               1
+    AWDogController                               1
+    AWDudeHead                                    1
+    AWDudePlayer                                  1
+    AWGameState                                   1
+    AWHead                                        1
+    AWPostalDude                                  1
+    AWZombieController                            1
+    Actor                                         7
+    AnthCloud                                     1
+    BatonDamage                                   1
+    BatonWeapon                                   1
+    BludgeonDamage                                3
+    BodyDamage                                    1
+    BossMilkProjectile                            1
+    Bystander                                    14
+    BystanderController                           1
+    Bystanders                                    1
+    CatRocket                                     1
+    CellPhoneWeapon                               2
+    ClipboardAmmoInv                              2
+    ClipboardWeapon                               2
+    ClothesPickup                                 1
+    CuttingDamage                                 6
+    DogController                                 1
+    DualCatableWeapon                             1
+    FFCashierController                           8
+    FGrenadeProjectile                            1
+    FactoryGarbage                                2
+    FireEmitter                                   1
+    FootprintMaker                                2
+    Gary                                          1
+    GaryHeadHomingProjectile                      1
+    GimpController                                1
+    Gimp_AMW                                      1
+    GrenadeExplosion                              2
+    JumpDest                                      1
+    LauncherProjectile                            1
+    LawmenBase                                    2
+    MacheteAmmoInv                                1
+    MadCowController                              1
+    MapInv                                        1
+    MapScreen                                     1
+    MarchingInfo                                  1
+    MenuGameSettings                              1
+    MilitaryController                            1
+    MutantDogPawn                                 2
+    NewspaperInv                                  1
+    NewspaperPickup                               1
+    OwnedInv                                     11
+    OwnedPickup                                  11
+    P2AmmoInv                                     2
+    P2AmmoPickup                                  2
+    P2Damage                                      1
+    P2DualWeaponAttachment                        1
+    P2DualWieldWeaponPickup                       1
+    P2EAIController                               9
+    P2Emitter                                     8
+    P2Explosion                                   6
+    P2Projectile                                  3
+    P2Weapon                                      2
+    P2WeaponAttachment                           11
+    P2WeaponPickup                                9
+    P2WeaponStreaming                             1
+    PLBaseGameInfo                                1
+    PLBossPawn                                    2
+    PLBystanders                                  5
+    PLCheatManager                                1
+    PLCowPawn                                     1
+    PLFanatics                                    1
+    PLFormationManager                            1
+    PLPersistantEmitter                           4
+    PLRWSStaff                                    8
+    PLRWSVince                                    1
+    PLWeaponBulletHitPack                         1
+    PLZombie                                      1
+    PartnerPawn                                  10
+    PawnExplosion                                 1
+    PersonPawn                                    1
+    PipeSmokeFPS                                  1
+    PropAnimated                                  3
+    PropBreakable                                 1
+    Protestors                                    1
+    Rednecks                                      1
+    RifleProjectile                               1
+    RocketExplosion                               1
+    ShovelAttachment                              1
+    Splat                                         1
+    SuperChampController                          1
+    UWindowFramedWindow                           1
+    UrineDamage                                   1
+    Volume                                        1
+    Wemitter                                      1
+    Wormrun                                       1
+    ZackWard                                      2
+  class ACTION_AttachRider is declared twice in one package: code/pl/skeletons/(name_conflict)_PLGame/ACTION_AttachRider.uc is used, code/pl/skeletons/PLGame/ACTION_AttachRider.uc isn't
+  class ACTION_IfGameStatePL is declared twice in one package: code/pl/skeletons/(name_conflict)_PLGame/ACTION_IfGameStatePL.uc is used, code/pl/skeletons/PLGame/ACTION_IfGameStatePL.uc isn't
+  class BanditLeaderController is declared twice in one package: code/pl/skeletons/(name_conflict)_PLGame/BanditLeaderController.uc is used, code/pl/skeletons/PLGame/BanditLeaderController.uc isn't
+  class MountedWeaponCamera is declared twice in one package: code/pl/skeletons/(name_conflict)_PLGame/MountedWeaponCamera.uc is used, code/pl/skeletons/PLGame/MountedWeaponCamera.uc isn't
+  class MountedWeaponPawnController is declared twice in one package: code/pl/skeletons/(name_conflict)_PLGame/MountedWeaponPawnController.uc is used, code/pl/skeletons/PLGame/MountedWeaponPawnController.uc isn't
+  class PLMapScreen is declared twice in one package: code/pl/skeletons/(name_conflict)_PLGame/PLMapScreen.uc is used, code/pl/skeletons/PLGame/PLMapScreen.uc isn't
+  class SurvivalistMinigunnerController is declared twice in one package: code/pl/skeletons/(name_conflict)_PLGame/SurvivalistMinigunnerController.uc is used, code/pl/skeletons/PLGame/SurvivalistMinigunnerController.uc isn't
+  class RevolverMuzzleSmoke is declared twice in one package: code/pl/skeletons/PLFX/RevolverMuzzleSmoke.uc is used, code/pl/skeletons/PLInventory/RevolverMuzzleSmoke.uc isn't

@@ -1,0 +1,100 @@
+// SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+// UELib: EliotVU UELib 1.12.0 (tag 1.12.0, net8.0 build; UEnum.FormatNames null guard patch in /tmp only)
+// Source package: game/POSTAL 2/Paradise Lost/System/PLPawns.u
+// Performing command: 'obj decompile PLPawns.MonsterBitchController'
+class MonsterBitchController extends P2EAIController
+	hidecategories(Shadow);
+
+state WaitToAttack
+{
+}
+
+defaultproperties
+{
+	AbsorbedDamageBeforeTaunt=200.0000000
+	TakenDamageBeforeOuch=300.0000000
+	MIN_WAIT_BETWEEN_ATTACKS=0.2500000
+	MELEE_ATTACK_RANGE=1800.0000000
+	SlapDamage=15
+	SlapMomentum=1000.0000000
+	SlapRadius=500.0000000
+	SlapDamageType=Class'PLFX.MonsterBitchMeleeDamage'
+	SlapEffect=Class'FX.DustHitPuff'
+	SlapSound=Sound'WeaponSounds.foot_kickwall'
+	SlapShake=100.0000000
+	SlapHitSound=Sound'WeaponSounds.foot_kickhead'
+	SmashDamage=100
+	SmashMomentum=400.0000000
+	SmashRadius=400.0000000
+	SmashEffect=Class'FX.DustHitPuff'
+	SmashSound=Sound'WeaponSounds.foot_kickwall'
+	SmashDamageType=Class'PLFX.MonsterBitchMeleeDamage'
+	SmashShake=100.0000000
+	SmashHitSound=Sound'WeaponSounds.foot_kickhead'
+	LONG_PUNCH_RANGE=2000.0000000
+	LongPunchDamage=30
+	LongPunchMomentum=500.0000000
+	LongPunchDamageType=Class'PLFX.MonsterBitchMeleeDamage'
+	LongPunchHitSound=Sound'WeaponSounds.foot_kickhead'
+	FLAMETHROWER_RANGE=2500.0000000
+	FlamethrowerEmitterClass=Class'PLFX.MonsterBitchFlamethrowerEmitter'
+	FlamethrowerRelRot=(Pitch=0,Yaw=2048,Roll=0)
+	FlamethrowerRotRange=(Min=46500.0000000,Max=48500.0000000)
+	FlamethrowerYawOffset=49000.0000000
+	FlamethrowerSound=Sound'LevelSoundsToo.Napalm.napalmFlameBurst'
+	GasRange=1800.0000000
+	GasDist=400.0000000
+	GasEmitterClass=Class'PLFX.AnthEmitterBitch'
+	GasCloudClass=Class'PLFX.AnthCloudBitch'
+	GasRelRot=(Pitch=0,Yaw=2048,Roll=0)
+	GasRotRange=(Min=46500.0000000,Max=48500.0000000)
+	GasYawOffset=49000.0000000
+	GasSound=Sound'WeaponSounds.cowhead_gas'
+	MAX_DUDE_RANGE=3500.0000000
+	DiveWaitTime=(Min=3.0000000,Max=5.0000000)
+	LavaDiveProjectileClass=Class'PLFX.LavaSpewProjectile'
+	LavaDiveProjectileCount=(Min=20.0000000,Max=40.0000000)
+	LavaSpewRadius=960.0000000
+	LavaSpewZOffset=352.0000000
+	LavaSpewRandFactor=200.0000000
+	ROCK_SPEW_TOSSZ_LOWER=900.0000000
+	ROCK_SPEW_TOSSZ_UPPER=2200.0000000
+	LavaSplashEmitterClass=Class'PLFX.LavaSplashEmitter'
+	LavaSplashSound=Sound'MiscSounds.Props.splash'
+	GroundPoundDamage=50
+	GroundPoundMomentum=250.0000000
+	GroundPoundRadius=400.0000000
+	GroundPoundDamageType=Class'PLFX.MonsterBitchMeleeDamage'
+	GroundPoundProjectileClass=Class'PLFX.RockProjectile'
+	GroundPoundProjectileRadius=3000.0000000
+	GROUNDPOUND_CEILING_Z=8500.0000000
+	GroundPoundProjectileCount=(Min=20.0000000,Max=40.0000000)
+	GroundPoundEffect=Class'FX.DustHitPuff'
+	GroundPoundSound=Sound'WeaponSounds.foot_kickwall'
+	GroundPoundShake=200.0000000
+	GroundPoundHitSound=Sound'WeaponSounds.foot_kickhead'
+	CaughtActorDragTime=2.0000000
+	CaughtActorDragAccel=8000.0000000
+	CaughtActorFlyAccel=12000.0000000
+	INHALE_RANGE_MAX=3500.0000000
+	INHALE_RANGE_MIN=1500.0000000
+	InhaleHitDamagePct=0.1000000
+	InhaleEffect=Class'PLPawns.MonsterBitchInhaleEmitter'
+	InhaleSound=Sound'PL-Ambience.Hell.MonsterBitch-Inhale'
+	SpitPowerups=/* Array type was not detected. */
+	SpitPowerupCount=(Min=1.0000000,Max=3.0000000)
+	SpitPowerupChance=0.5000000
+	SpitPowerupSpeed=1500.0000000
+	SpitPowerupZThrow=3000.0000000
+	SpitPowerupDist=500.0000000
+	Spit_GaryHead_Max=3
+	Spit_GaryHead_Delay=0.5000000
+	Spit_GaryHead_Cooldown=30.0000000
+	Spit_GaryHead_Last=-9999.0000000
+	Spit_Car_Class=Class'PLFX.CarExplodableBitch'
+	Spit_Car_Speed=300000.0000000
+	Spit_Rock_Class=Class'PLFX.MonsterBitchRockProjectile'
+	SWITCH_LEVEL_TIME=1.2500000
+	SmashEventsMax=4
+	SilentSound=Sound'QuietMiscSounds.Shaddup.Silence'
+}

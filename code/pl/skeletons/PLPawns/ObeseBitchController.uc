@@ -1,0 +1,124 @@
+// SKELETON ONLY — UELib decompilation, NOT compilable UnrealScript
+// UELib: EliotVU UELib 1.12.0 (tag 1.12.0, net8.0 build; UEnum.FormatNames null guard patch in /tmp only)
+// Source package: game/POSTAL 2/Paradise Lost/System/PLPawns.u
+// Performing command: 'obj decompile PLPawns.ObeseBitchController'
+class ObeseBitchController extends P2EAIController
+	hidecategories(Shadow);
+
+state RockDrop
+{
+}
+
+defaultproperties
+{
+	ThinkInterval=0.1000000
+	MoveReachedRadius=128.0000000
+	AnimBlendTime=0.1000000
+	LedgeNodeTag="LedgeNode"
+	IdleAnim=(Anim="fatbitch_idle",Rate=1.0000000,AnimTime=2.0999999)
+	WalkAnim=(Anim="fatbitch_walk",Rate=1.0000000,AnimTime=1.2600000)
+	runanim=(Anim="fatbitch_run",Rate=1.0000000,AnimTime=0.5600000)
+	RunSound=Sound'AWSoundFX.Elephant.elephant_charging'
+	RunSoundVolume=255.0000000
+	RunSoundRadius=200.0000000
+	BansheeScreamTime=2.0300000
+	BansheeScreamSounds=/* Array type was not detected. */
+	BansheeScreamAnim=(Anim="fatbitch_shriek",AnimTime=2.0300000)
+	ImpactEmitterClass=Class'Postal2Holidays.EasterBunnyGroundImpact'
+	StompAttackRadius=300.0000000
+	StompTime=1.3000000
+	StompRadius=500.0000000
+	StompDamage=100.0000000
+	StompFlyVel=750.0000000
+	StompMovementSpeed=750.0000000
+	StompMomentum=60000.0000000
+	StompShakeMag=100.0000000
+	StompSound=Sound'WeaponSounds.foot_kickwall'
+	StompDamageType=Class'PLFX.ObeseBitchMeleeDamage'
+	StompAnim=(Anim="fatbitch_stomp",AnimTime=1.3000000)
+	bUseHigherLeapArcFromDude=true
+	bUseHigherLeapArcToLedge=true
+	LeapToDudeSpeed=1500.0000000
+	LeapBackFromDudeSpeed=1500.0000000
+	LeapToLedgeSpeed=1800.0000000
+	LeapTowardMinDistance=750.0000000
+	LeapBackDistance=1000.0000000
+	LeapPrepTime=0.5300000
+	LeapLandTime=0.7000000
+	LeapAnimUpdateInterval=0.2000000
+	LeapLandShakeMag=200.0000000
+	LeapPrepAnim=(Anim="LeapStart",AnimTime=0.5300000)
+	LeapAnim=(Anim="LeapLoop",Rate=1.0000000,AnimTime=0.3600000)
+	LeapLandAnim=(Anim="LeapLand",AnimTime=0.7000000)
+	LeapTimeMax=3.0000000
+	BellyFlopStartTime=0.5300000
+	BellyFlopEndTime=1.0300000
+	BellyFlopRadius=500.0000000
+	BellyFlopDamage=100.0000000
+	BellyFlopFlyVel=750.0000000
+	BellyFlopMomentum=60000.0000000
+	BellyFlopShakeMag=200.0000000
+	BellyFlopDamageType=Class'PLFX.ObeseBitchMeleeDamage'
+	BellyFlopStartAnim=(Anim="bellyflop_in",AnimTime=0.5300000)
+	BellyFlopAnim=(Anim="bellyflop_loop",Rate=1.0000000,AnimTime=0.9000000)
+	BellyFlopEndAnim=(Anim="bellyflop_out",AnimTime=1.0300000)
+	FlopSound=Sound'WeaponSounds.foot_kickhead'
+	DashCooldown=10.0000000
+	DashMinDistance=500.0000000
+	DashSpeed=1000.0000000
+	DashDamage=100.0000000
+	DashHitAngle=45.0000000
+	DashMomentum=60000.0000000
+	DashHitRadius=150.0000000
+	DashHitFlyVel=300.0000000
+	DashHitVelPct=0.5000000
+	DashMissVelPct=0.7500000
+	DashWallHitVelPct=0.3000000
+	DashPrepTime=1.2000000
+	DashHitTime=1.1600000
+	DashWallHitTime=1.7300000
+	DashRecoverTime=1.7300000
+	DashMissTime=1.8300000
+	DashWallHitSelfDamagePct=0.2000000
+	DashDamageType=Class'PLFX.ObeseBitchMeleeDamage'
+	DashPrepAnim=(Anim="DashPrep",AnimTime=1.2000000)
+	DashRunAnim=(Anim="DashLoop",Rate=1.0000000,AnimTime=0.5600000)
+	DashHitAnim=(Anim="DashHit",AnimTime=1.1600000)
+	DashWallHitAnim=(Anim="FallDown",AnimTime=1.7300000)
+	DashRecoverAnim=(Anim="GetUp",AnimTime=1.7300000)
+	DashMissAnim=(Anim="DashMiss",AnimTime=1.8300000)
+	DashHitSound=Sound'WeaponSounds.foot_kickhead'
+	DashHitWallSound=Sound'LevelSoundsToo.library.woodCrash03'
+	ShockwaveCooldown=15.0000000
+	ShockwaveTime=2.7000000
+	ShockwaveDamage=45.0000000
+	ShockwaveRadius=500.0000000
+	ShockwaveMomentum=60000.0000000
+	ShockwaveFlyVel=750.0000000
+	ShockwaveShakeMag=150.0000000
+	ShockwaveDamageType=Class'PLFX.ObeseBitchMeleeDamage'
+	ShockwaveClass=Class'PLPawns.ObeseBitchShockwave'
+	ShockwaveAnim=(Anim="Shockwave",AnimTime=2.7000000)
+	RockDropCooldown=20.0000000
+	RockDropTime=4.5999999
+	RockDropDamage=9.0000000
+	RockDropRadius=500.0000000
+	RockDropMomentum=60000.0000000
+	RockDropFlyVel=100.0000000
+	RockDropSpread=500.0000000
+	RockDropZOffset=-100.0000000
+	RockDropShakeMag=250.0000000
+	RockDropDamageType=Class'PLFX.ObeseBitchMeleeDamage'
+	RockDropProjectileClass=Class'PLPawns.ObeseBitchStalactiteProjectile'
+	RockDropAnim=(Anim="Rock_Drop",AnimTime=4.5999999)
+	MinMagForShake=20.0000000
+	MaxShakeDist=2000.0000000
+	WalkShakeMag=50.0000000
+	RunShakeMag=75.0000000
+	PathNotFoundThreshold=10
+	GrowStageScales=/* Array type was not detected. */
+	BreakablePropTag="ObeseBitchBreakable"
+	BreakPropSound=Sound'LevelSoundsToo.library.woodCrash01'
+	BreakPropEffect=Class'PLFX.RockExplosion'
+	bControlAnimations=true
+}
