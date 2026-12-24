@@ -1,10 +1,10 @@
 file,line,class,spawn_expr,note
-rebuild/Engine/Classes/Inventory.uc,232,Inventory,P = spawn(PickupClass,,,StartLocation),基类 DropFrom 内 spawn Pickup
-rebuild/Postal2Game/Classes/P2Weapon.uc,650,P2Weapon,P = spawn(PickupClass,Instigator,,StartLocation),老兵模式武器分支
-rebuild/Postal2Game/Classes/P2Weapon.uc,657,P2Weapon,P = spawn(AmmoType.PickupClass,Instigator,,StartLocation),老兵模式只掉弹药
-rebuild/Postal2Game/Classes/P2Weapon.uc,666,P2Weapon,P = spawn(PickupClass,Instigator,,StartLocation),正常分支
-rebuild/Postal2Game/Classes/P2PowerupInv.uc,510,P2PowerupInv,P = spawn(PickupClass,Instigator,,StartLocation),powerup 正常分支
-rebuild/Postal2Game/Classes/P2PowerupInv.uc,514,P2PowerupInv,P = spawn(PickupClass,Instigator,,Instigator.Location),spawn 失败重试
-rebuild/Inventory/Classes/CatInv.uc,258,CatInv,ThrowMe = spawn(aclass,,,DropSpot),掉活体 CatPawn（aclass=People.CatPawn）
-rebuild/AWPawns/Classes/AWCatInv.uc,34,AWCatInv,ThrowMe = spawn(aclass,,,DropSpot),掉活体 AWCatPawn
-rebuild/P2R/Classes/ProtestSignWeapon.uc,147,ProtestSignWeapon,P = spawn(PickupClass,Instigator,,StartLocation),抗议牌武器掉落
+rebuild/Engine/Classes/Inventory.uc,232,Inventory,"P = spawn(PickupClass,,,StartLocation)",基类 DropFrom 内 spawn Pickup
+rebuild/Postal2Game/Classes/P2Weapon.uc,650,P2Weapon,"P = spawn(PickupClass,Instigator,,StartLocation)",老兵模式武器分支
+rebuild/Postal2Game/Classes/P2Weapon.uc,657,P2Weapon,"P = spawn(AmmoType.PickupClass,Instigator,,StartLocation)",老兵模式只掉弹药
+rebuild/Postal2Game/Classes/P2Weapon.uc,666,P2Weapon,"P = spawn(PickupClass,Instigator,,StartLocation)",正常分支
+rebuild/Postal2Game/Classes/P2PowerupInv.uc,510,P2PowerupInv,"P = spawn(PickupClass,Instigator,,StartLocation)",powerup 正常分支
+rebuild/Postal2Game/Classes/P2PowerupInv.uc,514,P2PowerupInv,"P = spawn(PickupClass,Instigator,,Instigator.Location)",spawn 失败重试
+rebuild/Inventory/Classes/CatInv.uc,258,CatInv,"ThrowMe = spawn(aclass,,,DropSpot)",掉活体 CatPawn（aclass=People.CatPawn）
+rebuild/AWPawns/Classes/AWCatInv.uc,34,AWCatInv,"ThrowMe = spawn(aclass,,,DropSpot)",掉活体 AWCatPawn
+rebuild/P2R/Classes/ProtestSignWeapon.uc,147,ProtestSignWeapon,"P = spawn(PickupClass,Instigator,,StartLocation)",抗议牌武器掉落
