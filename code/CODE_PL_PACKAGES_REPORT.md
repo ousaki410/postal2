@@ -15,35 +15,35 @@
 
 | 题眼 | 结论 | 等级 |
 |---|---|---|
-| **9 包盘点与类/函数总数** | 9 个 `.u` 共 **467 个 Class 导出**（与数据库 `classes` 表 2777 中 PL 9 包的 467 行**逐包完全一致**）、**2370 个 Function 导出**（与数据库 `functions` 表逐包完全一致；与既有 `decompiled_functions/` 的 2370 个函数体文件 1:1 对账）。全部 467 类的父类闭包已在数据库 2777 类中闭合，依赖 20 个外部代码包与 20 个未解析（多为 `.utx/.ukx/.uax`）资源包。 | 符号表实锤 |
-| **PLGame 双 payload 冲突定性** | **同版本（均 `118/2`、`AllowDownload`）、不同内容/不同 GUID 的编译变体**；328,643 B `(name_conflict)_PLGame.u` 是内部包名同为 `PLGame` 的早期快照（28 类 / 171 函数），452,851 B `PLGame.u` 是**实际加载版**（35 类 / 235 函数，多出 `TWP*` 7 类）。证据：`Default.ini:34 DefaultGame=PLGame.PLGameInfo`、`PLGame.int:2`、`WorkshopInfoDLC.int:2-3`、`DefUser.ini:3` 全部写 `PLGame.*`；`PLShell.u` 与 `PLGame.u` 的导入项均指向 `PLGame.*` 而 `(name_conflict)_PLGame.u` 的导入表无任何 `PLGame.*` / `PLShell.*` 类引用。运行时实例化未实测（**未验证**）。 | 符号表实锤 + 脚本实锤（file:line） |
+| **9 包盘点与类/函数总数** | 9 个 `.u` 共 **467 个 Class 导出**（与数据库 `classes` 表 2777 中 PL 9 包的 467 行**逐包完全一致**）、**2370 个 Function 导出**（与数据库 `functions` 表逐包完全一致；与既有 `decompiled_functions/` 的 2370 个函数体文件 1:1 对账）。全部 467 类的父类闭包已在数据库 2777 类中闭合：9 包并集共依赖 **22 个外部祖先代码包**（其中主游戏包 **20 个**，另 2 个为 PL 包内部依赖 `PLBase`/`PLGame`），并有 217 条未解析导入（多为 `.utx/.ukx/.uax`）资源包。 | 符号表实锤 |
+| **PLGame 双 payload 冲突定性** | **同版本（均 `118/2`、`AllowDownload`）、不同内容/不同 GUID 的编译变体**；328,643 B `(name_conflict)_PLGame.u` 是内部包名同为 `PLGame` 的早期快照（28 类 / 171 函数，GUID `3E7D40B949F5872DF3822F818FEC0F3F`），452,851 B `PLGame.u` 是**实际加载版**（35 类 / 235 函数，多出 `TWP*` 7 类，GUID `0CF5F0CE449FB538E19E01A0D676A120`）。证据：`Default.ini:34 DefaultGame=PLGame.PLGameInfo`、`PLGame.int:2`、`WorkshopInfoDLC.int:2-3`、`DefUser.ini:3` 全部写 `PLGame.*`；`PLShell.u` 与 `PLGame.u` 的导入项均指向 `PLGame.*` 而 `(name_conflict)_PLGame.u` 的导入表无任何 `PLGame.*` / `PLShell.*` 类引用。GUID 全报告与 CSV 统一为 UELib `Guid.ToString` 写法（包头偏移 `0x24` 起每 4 字节小端读 uint32 后按大端 hex 输出、4 段顺次拼接）。运行时实例化未实测（**未验证**）。 | 符号表实锤 + 脚本实锤（file:line） |
 | **反编译产出与骨架质量** | 9 包共 **726 个 `.uc` 文件**（467 类骨架 + 259 函数分组文件，逐函数头 2370 条），**0 空输出、0 崩溃、0 找不到对象**。UELib stdout 有 **437** 行 `Couldn't acquire array type` / stderr 有 **435** 行 `PropertyTag value size error` + 12 行 `PLPawns.CashierDialogPawn` 异常堆栈 = **447 stderr 行**（对账见 §3.2）；类骨架中 200 文件含 434 处 `/* Array type was not detected. */`；函数中 225/259 文件含 **10,870** 处 `__NFUN_*`、615 处 `@NULL`、207 行 `goto`。 | 符号表实锤 |
 | **usagi lint（逐包/联合）** | 逐包求和与联合 lint 完全一致：**462 error（全部 `syntax`）+ 264 warning（全部 `parse`）**，0 类被识别（`project: 0 classes`）。按既往规矩可等价规范化的只有 201 处 `function ();` 空构造声明可删除；其余 `__NFUN_*`/`@NULL`/`goto`/未知类型/数组默认值无法在不重构反编译器或补齐 UCC 签名库的前提下清零。**未把任何 skeleton 并入 `rebuild/` 43 包树，43 包 lint error=0 保持不变**。 | 符号表实锤 |
-| **9 包补齐后完整度** | `.u` 代码包计数：主游戏 41 + DLC 9 = **50/50（100%）**；类计数：数据库 2777 行中 467 行来自本 9 包，**全 50 包骨架覆盖 2777/2777（100% 按包/按类导出计数，其中 2742 个不同类名）**；但**可编译 UnrealScript 完整度仍只限已封存 `rebuild/` 43 包/2331 `.uc` + v1407 参考 42 包**，本 9 包仅骨架，**仍未 UCC 编译**。资源包（`.utx/.ukx/.uax/.fuk` 等）不在本步。 | 符号表实锤 + 未验证（编译） |
+| **9 包补齐后完整度（双口径）** | **文件口径**：主游戏 41 + DLC 9 = **50/50 个 `.u` 文件已全导出**（含冲突快照 `(name_conflict)_PLGame.u`，骨架覆盖数据库 2777/2777 类行、18965/18965 函数行，2742 个不同类名）；**实际加载口径**：排除冲突快照后 **49 个不同包**（主游戏 41 + DLC 8，PLGame 双 payload 只加载 452,851 B 版），对应数据库 **2749/2777 类行、18794/18965 函数行**（2742 个不同类名）。**可编译 UnrealScript 完整度仍只限已封存 `rebuild/` 43 包/2331 `.uc` + v1407 参考 42 包**，本 9 包仅骨架，**仍未 UCC 编译**。资源包（`.utx/.ukx/.uax/.fuk` 等）不在本步。 | 符号表实锤 + 未验证（编译） |
 
 ---
 
 ## 1. 9 包盘点（大小 / 类数 / 父类闭包 / 依赖）
 
-`code/pl_package_inventory.csv` 逐包列出 `.u` 大小、SHA-256、包头版本/四项计数/GUID、UELib 导出类/函数数、数据库类数、父类闭包、未解析导入、lint 与文件数。逐包摘要：
+`code/pl_package_inventory.csv` 逐包列出 `.u` 大小、SHA-256、包头版本/四项计数/GUID（统一 UELib `Guid.ToString` 写法）、UELib 导出类/函数数、数据库类数、父类闭包（含自身/不含自身/外部代码包数不含自身）、未解析导入、lint 与文件数。逐包摘要：
 
-| # | 包 | `.u` bytes | UELib 类 / 函数 | DB 类 / 函数 | 父类闭包（含自身 / 外部祖先类 / 外部代码包数） | 未解析导入 | lint err / warn | `.uc` 文件 |
+| # | 包 | `.u` bytes | UELib 类 / 函数 | DB 类 / 函数 | 父类闭包（含自身 / 不含自身 / 不含自身外部代码包数） | 未解析导入 | lint err / warn | `.uc` 文件 |
 |---:|---|---:|---:|---:|---|---:|---:|---:|
-| 1 | PLBase | 44,158 | 11 / 31 | 11 / 31 | 21 / 20 / 8 | 7 | 14 / 4 | 18 |
-| 2 | PLFX | 177,214 | 69 / 78 | 69 / 78 | 44 / 36 / 9 | 16 | 44 / 51 | 95 |
-| 3 | PLInventory | 301,864 | 99 / 211 | 99 / 211 | 54 / 51 / 8 | 57 | 64 / 73 | 137 |
-| 4 | PLPawns | 1,580,871 | 180 / 1,537 | 180 / 1,537 | 106 / 83 / 15 | 71 | 187 / 104 | 291 |
-| 5 | PLGame | 452,851 | 35 / 235 | 35 / 235 | 52 / 45 / 10 | 24 | 54 / 8 | 62 |
-| 6 | PLShell | 175,926 | 20 / 86 | 20 / 86 | 23 / 21 / 4 | 4 | 36 / 2 | 38 |
-| 7 | (name_conflict)_PLGame | 328,643 | 28 / 171 | 28 / 171 | 45 / 42 / 10 | 27 | 41 / 8 | 49 |
-| 8 | RevSkr01 | 23,673 | 9 / 15 | 9 / 15 | 13 / 12 / 7 | 7 | 14 / 2 | 16 |
-| 9 | RevSkr02 | 17,528 | 16 / 6 | 16 / 6 | 10 / 7 / 4 | 4 | 8 / 12 | 20 |
-| | **合计** | **3,102,728** | **467 / 2,370** | **467 / 2,370** | **9 包互不重复；20 个外部代码包** | **217** | **462 / 264** | **726** |
+| 1 | PLBase | 44,158 | 11 / 31 | 11 / 31 | 31 / 30 / 8 | 7 | 14 / 4 | 18 |
+| 2 | PLFX | 177,214 | 69 / 78 | 69 / 78 | 105 / 104 / 9 | 16 | 44 / 51 | 95 |
+| 3 | PLInventory | 301,864 | 99 / 211 | 99 / 211 | 150 / 149 / 8 | 57 | 64 / 73 | 137 |
+| 4 | PLPawns | 1,580,871 | 180 / 1,537 | 180 / 1,537 | 263 / 262 / 15 | 71 | 187 / 104 | 291 |
+| 5 | PLGame | 452,851 | 35 / 235 | 35 / 235 | 80 / 79 / 10 | 24 | 54 / 8 | 62 |
+| 6 | PLShell | 175,926 | 20 / 86 | 20 / 86 | 41 / 40 / 4 | 4 | 36 / 2 | 38 |
+| 7 | (name_conflict)_PLGame | 328,643 | 28 / 171 | 28 / 171 | 70 / 69 / 11 | 27 | 41 / 8 | 49 |
+| 8 | RevSkr01 | 23,673 | 9 / 15 | 9 / 15 | 21 / 20 / 7 | 7 | 14 / 2 | 16 |
+| 9 | RevSkr02 | 17,528 | 16 / 6 | 16 / 6 | 23 / 22 / 4 | 4 | 8 / 12 | 20 |
+| | **合计** | **3,102,728** | **467 / 2,370** | **467 / 2,370** | **逐包可复算；9 包并集 22 个外部祖先代码包（20 主游戏 + PLBase/PLGame）** | **217** | **462 / 264** | **726** |
 
-**对账**：`11+69+99+180+35+20+28+9+16=467` ✔；`31+78+211+1537+235+86+171+15+6=2370` ✔；`18+95+137+291+62+38+49+16+20=726` ✔；`14+44+64+187+54+36+41+14+8=462` ✔；`4+51+73+104+8+2+8+2+12=264` ✔。
+**对账**：`11+69+99+180+35+20+28+9+16=467` ✔；`31+78+211+1537+235+86+171+15+6=2370` ✔；`18+95+137+291+62+38+49+16+20=726` ✔；`14+44+64+187+54+36+41+14+8=462` ✔；`4+51+73+104+8+2+8+2+12=264` ✔；逐包不含自身外部祖先类数 `20+36+51+83+45+21+45+12+7=320`（含 `(name_conflict)_PLGame` 经 `PLGame` 继承的 3 个 PLGame 类；该快照旧口径曾漏算 `PLGame(3)` 与 3 个传递祖先）。
 
 - 全部 9 包包头版本均 `118/2`，flags `0x1:AllowDownload`；`header_names/exports/imports` 见 CSV。
-- **父类闭包**：沿数据库 `classes.parent_class_name` 逐层上行，9 包 467 类共依赖 **20 个外部代码包**（`AIPack, AWInventory, AWPStuff, AWPStuffToo, AWPawns, BaseFX, BasePeople, Core, Engine, FPSGame, FX, GameTypes, Inventory, MoreGame, MultiBase, People, Postal2Extras, Postal2Game, Shell, UWindow`），**0 处父类断裂**（全部落在既有 2777 类数据库内）。逐包外部祖先类数与外部包名+每包祖先类数见 CSV `parent_closure_external_packages` 列。
+- **父类闭包（逐包复算，含自身 / 不含自身 / 外部代码包数不含自身）**：沿数据库 `classes.parent_class_name` 逐层上行并取传递闭包。以 `PLBase` 为例：自身 11 类 + 20 个外部祖先类 = **31（含自身）**、**30（不含自身）**、**8 个外部代码包**（BasePeople(3);Core(1);Engine(5);FPSGame(1);FX(1);GameTypes(5);MultiBase(1);Postal2Game(3)），与 CSV `parent_closure_count` 及 `parent_closure_external_packages` 完全一致。9 包逐包含自身数为 `31/105/150/263/80/41/70/21/23`，不含自身数为 `30/104/149/262/79/40/69/20/22`，外部代码包数（不含自身）为 `8/9/8/15/10/4/11/7/4`。**9 包文件口径并集**共依赖 **22 个外部祖先代码包**（实际加载 8 个 DLC 包并集不含 `(name_conflict)_PLGame` 对 `PLGame` 的引用，为 21 个）：20 个主游戏包（`AIPack, AWInventory, AWPStuff, AWPStuffToo, AWPawns, BaseFX, BasePeople, Core, Engine, FPSGame, FX, GameTypes, Inventory, MoreGame, MultiBase, People, Postal2Extras, Postal2Game, Shell, UWindow`）+ 2 个 PL 包内部依赖（`PLBase, PLGame`），**0 处父类断裂**（全部落在既有 2777 类数据库内）。逐包外部祖先类数与包名明细见 CSV `parent_closure_external_packages` 列。
 - **未解析导入 217 条**：与 `package_imports.resolution_status='unresolved'` 一致；逐包列表见 CSV 的 `unresolved_resource_imports` 计数，实际名称可在 `database/postal2_reverse.sqlite3` 按 `package_id` 查询。绝大部分为 `.utx/.ukx/.uax` 资源包（如 `MrD_PL_Tex`、`PLHud`、`WeaponSounds`、`PLWeapons`、`PLCharacters`）。这些不是 `.u` 代码包，故不构成 9 包代码闭包缺口；资源包不在本步交付范围。
 
 ### 1.1 既有数据库与反编译函数体对账
@@ -62,7 +62,9 @@
 | 大小 | 328,643 B | 452,851 B |
 | SHA-256 | `1922ebc74eb22a2168c71566baadf50163e77e1ebed4c5473e43f1a1dc9a8d82` | `e855964494800f57f9439513e0cd1e877bc2516a7bc5a984cd50261b5a399efa` |
 | 包头版本 / flags | `118/2` / `0x1:AllowDownload` | `118/2` / `0x1:AllowDownload` |
-| GUID | `3E7D40B949F5872DF3822F818FEC0F3F` | `0CF5F0CE449FB538E19E01A0D676A120` |
+| GUID（统一 UELib `Guid.ToString` 写法） | `3E7D40B949F5872DF3822F818FEC0F3F` | `0CF5F0CE449FB538E19E01A0D676A120` |
+
+**GUID 字节序说明**：包头 `FPackageFileSummary.Guid` 位于偏移 `0x24`（16 字节）；UELib `Guid.ToString()` 将每 4 字节按小端读为 uint32、再以大端 hex 输出并顺次拼接 4 段（等价把文件 16 字节按 4 字节分组各自反转）。本报告与 `code/pl_package_inventory.csv` 的 `package_guid` 列**全部统一为此写法**。若按文件原始连续 16 字节直接大写 hex，则 `(name_conflict)_PLGame.u` 为 `B9407D3E2D87F549812F82F33F0FEC8F`、`PLGame.u` 为 `CEF0F50C38B59F44A0019EE120A176D6`（仅作字节序对照，不作为交付主键）。
 | 内部 Names / Exports / Imports | 2109 / 961 / 874 | 2310 / 1316 / 953 |
 | Class 导出（UELib） | 28 | 35（多 `TWPCheatManager, TWPDudePlayer, TWPGameInfo, TWPGameState, TWPHud, TWPPostalDude, TWPStatsScreen` 7 类） |
 | Function 导出（UELib） | 171 | 235（多 64 条，含 `TWP*` 与 `PLGameInfo.QuitGame` 等） |
@@ -130,14 +132,15 @@
 
 ## 4. 判定：完整度、仍缺什么、与编译线的关系
 
-### 4.1 覆盖率（按数据库口径对账）
+### 4.1 覆盖率（双口径并列，按数据库口径对账）
 
 | 口径 | 分子 / 分母 | 覆盖率 | 说明 |
 |---|---:|---:|---|
-| `.u` 代码包文件数 | 50 / 50 | **100%** | 主游戏 41 + Paradise Lost 9（本步补齐最后 9 包盘点） |
-| 数据库 `classes` 行（按包） | 2777 / 2777 | **100%** | 本步 9 包 467 行 + 主游戏 41 包 2310 行；`2,777` 为题述基线 |
-| 不同类名（去重） | 2742 个不同类名 | — | 2777 行减去 35 个 TWP 等跨包重名/PLGame 双包同名；`(name_conflict)_PLGame` 28 类与 `PLGame` 28 类同名 |
-| 数据库 `functions` 行（PL 9 包） | 2370 / 2370 | **100%** | 与 UELib 1.12.0 导出及既有 `decompiled_functions/` 2370 文件三方一致 |
+| **文件口径**：`.u` 文件已全导出 | **50 / 50** | **100%** | 主游戏 41 + DLC 9 个 `.u` 文件（**含冲突快照 `(name_conflict)_PLGame.u`**），骨架覆盖数据库 2777/2777 类行、18965/18965 函数行 |
+| **实际加载口径**：不同代码包 | **49 / 49** | **100%** | 主游戏 41 + DLC 8 个实际加载包（**PLGame 双 payload 只算 452,851 B 的 `PLGame.u`**，排除 328,643 B 冲突快照），对应数据库 **2749/2777 类行、18794/18965 函数行**（与文件口径之差 28 类 / 171 函数来自排除冲突快照 `(name_conflict)_PLGame.u`，其 28 个类名与 `PLGame` 重复、并非独立代码包；不同类名仍为 2742） |
+| 数据库 `classes` 行（文件口径） | 2777 / 2777 | **100%** | 本步 9 包 467 行 + 主游戏 41 包 2310 行；`2,777` 为题述基线 |
+| 不同类名（去重） | 2742 个不同类名 | — | 2777 行减去 35 个 TWP 等跨包重名/PLGame 双包同名；`(name_conflict)_PLGame` 28 类与 `PLGame` 28 类同名，故双口径去重类名均为 2742 |
+| 数据库 `functions` 行（PL 9 包，文件口径） | 2370 / 2370 | **100%** | 与 UELib 1.12.0 导出及既有 `decompiled_functions/` 2370 文件三方一致；实际加载口径为 2199/2199（2370−171） |
 | 可编译 `.uc` 源码（rebuild 树） | 43 包 / 2331 `.uc` | **未变** | 本 9 包仅骨架，未并入 rebuild 树 |
 | UCC 编译通过 | 0 / 9（未编译） | **0%（未验证）** | 本步不启动游戏、不运行 UCC；骨架不可编译 |
 
@@ -174,7 +177,17 @@
 
 | CSV | 表头字段 | 数据行 | 字段数≠表头 | BOM | `\"` 反斜杠转义 | 分项和校验 |
 |---|---:|---:|---:|---|---|---|
-| `code/pl_package_inventory.csv` | 23 | **9** | 0 | 无 | 0 | 类 `11+69+99+180+35+20+28+9+16=467` ✔；函数 `31+78+211+1537+235+86+171+15+6=2370` ✔；lint `462/264` ✔；files `726` ✔ |
-| `code/pl_class_inventory.csv` | 10 | **467** | 0 | 无 | 0 | 逐包类数 11/69/99/180/35/20/28/9/16，和 467 ✔；逐类函数导出数和 2370 ✔ |
+| `code/pl_package_inventory.csv` | 23 | **9** | 0 | 无 | 0 | 类 `11+69+99+180+35+20+28+9+16=467` ✔；函数 `31+78+211+1537+235+86+171+15+6=2370` ✔；lint `462/264` ✔；files `726` ✔；逐包 `parent_closure_count` 三元组（含自身/不含自身/外部代码包数不含自身）与数据库传递闭包逐行复算 9/9 一致 ✔；9 行 `package_guid` 全部与 `.u` 包头 UELib 写法一致且 9/9 唯一 ✔ |
+| `code/pl_class_inventory.csv` | 10 | **467** | 0 | 无 | 0 | 逐包类数 11/69/99/180/35/20/28/9/16，和 467 ✔；逐类函数导出数和 2370 ✔；467 个 `skeleton_file` 路径全部存在 ✔ |
 
-两份 CSV 均为 UTF-8/LF、无 BOM、含逗号字段已加双引号；`evidence_level` 全部为允许四种之一。自检脚本在交付前实跑通过（同时校验 `class_inventory` 中每类对应的 `skeleton_file` 均存在于 `code/pl/skeletons/`）。
+两份 CSV 均为 UTF-8/LF、无 BOM、含逗号字段已加双引号；`evidence_level` 全部为允许四种之一。自检脚本 `/tmp/opencode/verify_pl_revision.py` 在交付前实跑通过（同时校验 `class_inventory` 中每类对应的 `skeleton_file` 均存在于 `code/pl/skeletons/`）。
+
+### 6.1 口径返修前后对照（本次改动）
+
+| 返修项 | 改前 | 改后 |
+|---|---|---|
+| 覆盖率口径 | 报告仅写 `50/50`（把冲突快照 `(name_conflict)_PLGame.u` 计作第 9 个 DLC 包） | 双口径并列：**文件口径 50/50 个 `.u` 文件已全导出**（含快照，数据库 2777/2777 类行、18965/18965 函数行）；**实际加载口径 49/49 个不同包**（主游戏 41 + DLC 8，PLGame 双 payload 只加载 452,851 B 版，数据库 2749/2777 类行、18794/18965 函数行）；全文 TL;DR、§1、§4.1 统一 |
+| 父类闭包数 | CSV `parent_closure_count` 把外部数重复写成含自身（如 PLBase `20(incl self)+20(external)`，漏报自身 11 类）；报告逐包表写 `21 / 20 / 8` 与 CSV 口径不一致；`(name_conflict)_PLGame` 外部明细漏 `PLGame(3)` 传递祖先 | 逐包复算且报告/CSV 对齐：三元组 `含自身类数+不含自身类数+不含自身外部代码包数`，PLBase `31(incl self)+30(excl self)+8(external pkgs excl self)`（CSV）与 `31 / 30 / 8`（报告）；9 包并集 **22 个外部祖先代码包**（20 主游戏 + `PLBase`/`PLGame`），`(name_conflict)_PLGame` 补 `PLGame(3)` 后为 `70 / 69 / 11`、外部祖先类 45 |
+| PLGame 双包 GUID | 报告 §2.1 写 UELib 逐 4 字节逆序写法（`3E7D40B949F5872DF3822F818FEC0F3F` / `0CF5F0CE449FB538E19E01A0D676A120`），CSV `package_guid` 写文件原始 16 字节连续写法（`B9407D3E...` / `CEF0F50C...`），两处不一致 | 全报告与 CSV `package_guid` **统一为 UELib `Guid.ToString` 写法**（包头偏移 `0x24` 起每 4 字节小端读 uint32 后大端 hex 顺次拼接）：`(name_conflict)_PLGame` `3E7D40B949F5872DF3822F818FEC0F3F`、`PLGame` `0CF5F0CE449FB538E19E01A0D676A120`，并在 §2.1 注明字节序及原始连续 hex 对照 |
+
+骨架 `code/pl/skeletons/`（726 文件）与封存证据未改动；仅 `code/CODE_PL_PACKAGES_REPORT.md` 与 `code/pl_package_inventory.csv` 两文件有 diff。
