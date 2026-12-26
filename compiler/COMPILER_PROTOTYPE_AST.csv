@@ -1,0 +1,19 @@
+kind,package,name,parent,line,file,extra
+class,ReopeningJune2016Scr,ACTION_AttachActorToBone,ScriptedAction,5,rebuild/ReopeningJune2016Scr/Classes/ACTION_AttachActorToBone.uc,
+var,ReopeningJune2016Scr,AttachmentTag,ACTION_AttachActorToBone,7,rebuild/ReopeningJune2016Scr/Classes/ACTION_AttachActorToBone.uc,Name [Action]
+var,ReopeningJune2016Scr,BoneName,ACTION_AttachActorToBone,8,rebuild/ReopeningJune2016Scr/Classes/ACTION_AttachActorToBone.uc,Name [Action]
+var,ReopeningJune2016Scr,Detach,ACTION_AttachActorToBone,9,rebuild/ReopeningJune2016Scr/Classes/ACTION_AttachActorToBone.uc,bool [Action]
+function,ReopeningJune2016Scr,InitActionFor,ACTION_AttachActorToBone,11,rebuild/ReopeningJune2016Scr/Classes/ACTION_AttachActorToBone.uc,script;ret=bool;body_lines=22
+defaultproperties,ReopeningJune2016Scr,defaultproperties,ACTION_AttachActorToBone,0,rebuild/ReopeningJune2016Scr/Classes/ACTION_AttachActorToBone.uc,
+class,ReopeningJune2016Scr,ACTION_LinkSkelAnim,ScriptedAction,5,rebuild/ReopeningJune2016Scr/Classes/ACTION_LinkSkelAnim.uc,
+var,ReopeningJune2016Scr,NewAnim,ACTION_LinkSkelAnim,7,rebuild/ReopeningJune2016Scr/Classes/ACTION_LinkSkelAnim.uc,MeshAnimation [Action]
+function,ReopeningJune2016Scr,InitActionFor,ACTION_LinkSkelAnim,9,rebuild/ReopeningJune2016Scr/Classes/ACTION_LinkSkelAnim.uc,script;ret=bool;body_lines=4
+defaultproperties,ReopeningJune2016Scr,defaultproperties,ACTION_LinkSkelAnim,0,rebuild/ReopeningJune2016Scr/Classes/ACTION_LinkSkelAnim.uc,
+class,ReopeningJune2016Scr,ACTION_SetActorHidden,ScriptedAction,5,rebuild/ReopeningJune2016Scr/Classes/ACTION_SetActorHidden.uc,
+var,ReopeningJune2016Scr,ActorTag,ACTION_SetActorHidden,7,rebuild/ReopeningJune2016Scr/Classes/ACTION_SetActorHidden.uc,Name [Action]
+var,ReopeningJune2016Scr,bHidden,ACTION_SetActorHidden,8,rebuild/ReopeningJune2016Scr/Classes/ACTION_SetActorHidden.uc,bool [Action]
+function,ReopeningJune2016Scr,InitActionFor,ACTION_SetActorHidden,10,rebuild/ReopeningJune2016Scr/Classes/ACTION_SetActorHidden.uc,script;ret=bool;body_lines=15
+defaultproperties,ReopeningJune2016Scr,defaultproperties,ACTION_SetActorHidden,0,rebuild/ReopeningJune2016Scr/Classes/ACTION_SetActorHidden.uc,
+class,ReopeningJune2016Scr,DialogMikeJSteme,DialogMikeJ,4,rebuild/ReopeningJune2016Scr/Classes/DialogMikeJSteme.uc,
+function,ReopeningJune2016Scr,FillInLines,DialogMikeJSteme,10,rebuild/ReopeningJune2016Scr/Classes/DialogMikeJSteme.uc,script;ret=;body_lines=20
+defaultproperties,ReopeningJune2016Scr,defaultproperties,DialogMikeJSteme,0,rebuild/ReopeningJune2016Scr/Classes/DialogMikeJSteme.uc,

@@ -1,0 +1,2 @@
+package,file,size_bytes,version,flags,name_count,import_count,export_count,header_offset,names_end,import_offset,imports_end,export_offset,exports_end,bit_exact_roundtrip
+ReopeningJune2016Scr,game/POSTAL 2/System/ReopeningJune2016Scr.u,6895,118/2,0x1,56,29,26,64,948,6317,6520,6520,6895,True

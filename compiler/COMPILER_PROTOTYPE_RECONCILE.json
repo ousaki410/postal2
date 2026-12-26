@@ -1,0 +1,37 @@
+{
+  "package": "ReopeningJune2016Scr",
+  "parser_errors": 0,
+  "classes": {
+    "ast": 4,
+    "db": 4,
+    "matched": 4,
+    "ast_only": [],
+    "db_only": [],
+    "parent_match": 4,
+    "parent_mismatch": {}
+  },
+  "functions": {
+    "ast_total": 4,
+    "db_total": 4,
+    "matched": 4,
+    "ast_only": [],
+    "db_only": [],
+    "count_mismatch": {}
+  },
+  "properties": {
+    "ast_total": 6,
+    "db_total": 6,
+    "matched": 6,
+    "ast_only": [],
+    "db_only": [],
+    "count_mismatch": {}
+  },
+  "states": {
+    "ast_total": 0,
+    "db_total": 0,
+    "matched": 0,
+    "ast_only": [],
+    "db_only": [],
+    "count_mismatch": {}
+  }
+}
