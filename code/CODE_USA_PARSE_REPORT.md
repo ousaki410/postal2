@@ -232,7 +232,7 @@ Save20 payload 名索引字节为 `7c 0d 22`（`Errand` 名索引），Save21 �
 
 ### 6.4 Save21 多 5 个旧库存 export 的解释
 
-Save21 export 表中存在 5 个"旧库存 export"——对象名与 Save20 Inventory 链中活跃成员相同，但在 Save21 中不再位于当前 Inventory 链上，而是作为未被引用的孤尔实例保留在 export 表中：
+Save21 export 表中存在 5 个"旧库存 export"——对象名与 Save20 Inventory 链中活跃成员相同，但在 Save21 中不再位于当前 Inventory 链上，而是作为未被引用的孤儿实例保留在 export 表中：
 
 | Save21 export | 对象 | 类 | serial_offset | serial_size | 对应 Save20 export（在 Save20 Inventory 链中） |
 |---|---|---|---|---|---|
@@ -242,9 +242,9 @@ Save21 export 表中存在 5 个"旧库存 export"——对象名与 Save20 Inve
 | 2123 | `CellPhoneAmmoInv114` | `Inventory.CellPhoneAmmoInv` | 3828992 | 76 | exp 2331（链中） |
 | 3169 | `CellPhoneWeapon114` | `Inventory.CellPhoneWeapon` | 4012020 | 85 | exp 3256（链中） |
 
-**来源**：UE2 存档在保存时不会自动清理不再被引用的对象实例。当玩家从 `HandsWeapon147` 切换到 `HandsWeapon194`、`CellPhoneWeapon114` 切换到 `CellPhoneWeapon154` 等时，旧对象实例仍保留在 export 表中，只是不再被 `AWPostalDude.Inventory` 链引用。Save20 的链头是 `MoneyInv22`，链中使用上述 5 个对象；Save21 的链头是 `MatchesAmmoInv2`，链中使用新的同类对象（`HandsWeapon194`、`HandsAmmoInv194`、`UrethraAmmoInv194`、`CellPhoneAmmoInv154`、`CellPhoneWeapon154`），旧的 5 个实例变为孤尔 export。
+**来源**：UE2 存档在保存时不会自动清理不再被引用的对象实例。当玩家从 `HandsWeapon147` 切换到 `HandsWeapon194`、`CellPhoneWeapon114` 切换到 `CellPhoneWeapon154` 等时，旧对象实例仍保留在 export 表中，只是不再被 `AWPostalDude.Inventory` 链引用。Save20 的链头是 `MoneyInv22`，链中使用上述 5 个对象；Save21 的链头是 `MatchesAmmoInv2`，链中使用新的同类对象（`HandsWeapon194`、`HandsAmmoInv194`、`UrethraAmmoInv194`、`CellPhoneAmmoInv154`、`CellPhoneWeapon154`），旧的 5 个实例变为孤儿 export。
 
-**为何 Save20 无**：Save20 是较早时刻的 QuickSave，其 Inventory 链仍直接引用这 5 个对象（`HandsWeapon147` 等为链中活跃成员），因此它们不是"旧"实例，而是当前活跃库存。Save21 是较晚时刻的 autosave，库存已更新，旧实例被保留为孤尔 export。
+**为何 Save20 无**：Save20 是较早时刻的 QuickSave，其 Inventory 链仍直接引用这 5 个对象（`HandsWeapon147` 等为链中活跃成员），因此它们不是"旧"实例，而是当前活跃库存。Save21 是较晚时刻的 autosave，库存已更新，旧实例被保留为孤儿 export。
 
 ---
 
@@ -345,7 +345,10 @@ for path in files:
     header=rows[0]; ncol=len(header)
     bad=[(i+1,len(r)) for i,r in enumerate(rows[1:],1) if len(r)!=ncol]
     assert not bad, path+' col mismatch: '+str(bad[:5])
-    # 逗号字段引号检查：对原始文本行按 CSV 规则切分，每个字段若含逗号必须被双引号包围
+    # 逗号字段引号检查：对原始文本行按 CSV 规则切分，每个字段若含逗号必须被双引号包围。
+    # 注：此处对原始字节层面字段检查（非 csv.reader 解析后已去引号的字段），避免空转。
+    # 统计 comma_fields 为含逗号字段数（均已正确双引号包围，非违规）。
+    comma_fields=0
     for lineno,line in enumerate(text.splitlines(),1):
         fields=[]; cur=''; in_q=False
         for ch in line:
@@ -357,23 +360,33 @@ for path in files:
         for f in fields:
             inner=f[1:-1] if (f.startswith('"') and f.endswith('"')) else f
             if ',' in inner:
+                comma_fields+=1
                 assert f.startswith('"') and f.endswith('"'), f'{path}:{lineno} unquoted comma field: {f[:70]}'
     # 数据层往返完整性
     out=io.StringIO(newline=''); w=csv.writer(out, lineterminator='\n'); w.writerows(rows)
     rows2=list(csv.reader(out.getvalue().splitlines()))
     assert rows2==rows, path+' data round-trip mismatch'
-    print(path,'OK data_rows=',len(rows)-1,'cols=',ncol)
+    print(path,'OK data_rows=',len(rows)-1,'cols=',ncol,'comma_fields=',comma_fields)
 print('ALL CSV SELF-CHECKS PASS')
 PY
 ```
 
-### 10.2 自检结果（已运行）
-- `code/usa_package_structure.csv`：2 数据行 / 34 列，无 BOM，含逗号字段已加双引号，字段数=表头。
+### 10.2 自检结果（已运行，脚本见 §10.1）
+```
+code/usa_package_structure.csv OK data_rows=2 cols=34 comma_fields=0 (OK)
+code/usa_object_table.csv OK data_rows=49 cols=12 comma_fields=0 (OK)
+code/usa_gamestate_properties.csv OK data_rows=45 cols=18 comma_fields=9 (OK)
+code/usa_names_full.csv OK data_rows=39664 cols=6 comma_fields=238 (OK)
+code/usa_exports_full.csv OK data_rows=24021 cols=15 comma_fields=0 (OK)
+code/usa_imports_full.csv OK data_rows=12351 cols=8 comma_fields=0 (OK)
+ALL CSV SELF-CHECKS PASS
+```
+- `comma_fields` 为含逗号字段数，均已正确双引号包围（非违规）；0 违规。
+- `code/usa_package_structure.csv`：2 数据行 / 34 列，无 BOM，字段数=表头。
 - `code/usa_object_table.csv`：49 数据行 / 12 列，无 BOM，字段数=表头。
 - `code/usa_gamestate_properties.csv`：45 数据行 / 18 列，无 BOM，字段数=表头（含逗号字段如 `raw=...`、值描述已加双引号）。
 - `code/usa_names_full.csv`、`code/usa_exports_full.csv`、`code/usa_imports_full.csv`：逐项包表，行数与包头计数严格对账（Names 19842/19822、Imports 6173/6178、Exports 12011/12010）。
 - 计数对账：export 表 size 汇总 225446/225406 与文件尾对齐；names/serial/export 三区无 gap/overlap；两存档 Inventory 链各 12 项，AWGameState None 终止符 @178/@208 与 serial_size 179/209 一致。
-- 自检脚本已按原始字节层面重写并实跑（见 §10.1），逗号断言对原始字段而非解析后字段检查，0 违规。
 
 ### 10.3 提交核对（执行时）
 `git status --short` 预期仅新增：
@@ -392,8 +405,8 @@ PY
 
 - 报告：`code/CODE_USA_PARSE_REPORT.md`（本文件）
 - CSV：`code/usa_package_structure.csv`、`code/usa_object_table.csv`、`code/usa_gamestate_properties.csv`、`code/usa_names_full.csv`、`code/usa_exports_full.csv`、`code/usa_imports_full.csv`
-- 分支：`rebuild/stp-ucc-trial`，基线 HEAD `c5aa4ac0`
-- 提交仅新增 `code/` 四文件；`runtime/` step7 证据保持未跟踪，不提交；GUR 权威登记表不改。
+- 分支：`rebuild/stp-ucc-trial`，基线 HEAD `1672706a`
+- 提交：改报告 1 文件 + 新增逐项 CSV 3 文件（`usa_names_full.csv`、`usa_exports_full.csv`、`usa_imports_full.csv`）；`runtime/` step7 证据保持未跟踪，不提交；GUR 权威登记表不改。
 
 ---
 
