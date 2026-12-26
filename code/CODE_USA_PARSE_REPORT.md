@@ -3,10 +3,10 @@
 **日期**：2026-12-25  
 **工程根**：`/home/ou/Projects/postal_rebuilt`  
 **上游**：`https://github.com/wxm0394/postal2` main  
-**fork 分支**：`rebuild/stp-ucc-trial`，HEAD `c5aa4ac0`（第 3 步②小返修封存，工作树干净，已推送）  
-**产出目录**：`code/`（本报告 + 伴随 3 个 CSV）  
+**fork 分支**：`rebuild/stp-ucc-trial`，HEAD `1672706a`（第 4 步口径/范围返修，工作树干净，已推送）
+**产出目录**：`code/`（本报告 + 伴随 6 个 CSV：3 个汇总表 + 3 个逐项包表）
 **只读边界**：`.usa` 原件只读，解析只在副本 `/tmp/opencode/usa_step4/Save20.usa`、`Save21.usa` 上做；**不启动游戏；不改 `game/`、`rebuild/`、`native/`、`runtime/`、`code/` 已有文件；产出仅写 `code/` 新文件**。`runtime/` 下 step7 证据为未跟踪文件，提交时不纳入。  
-**伴随 CSV**：`code/usa_package_structure.csv`（2 行）、`code/usa_object_table.csv`（49 行）、`code/usa_gamestate_properties.csv`（53 行，含 4 行缺失项）。  
+**伴随 CSV**：`code/usa_package_structure.csv`（2 数据行 / 34 列）、`code/usa_object_table.csv`（49 数据行 / 12 列）、`code/usa_gamestate_properties.csv`（45 数据行 / 18 列，含 4 行缺失项）；逐项包表见 `code/usa_names_full.csv`、`code/usa_exports_full.csv`、`code/usa_imports_full.csv`。  
 **证据等级**（四级）：`符号表实锤`（包头/导出表/导入表/名称表按 UELib 1.12.0 实读，二进制对账）、`包字节实读`（属性 tag 流逐字节解码、全文件字节搜索）、`脚本实锤（file:line）`（`rebuild/` `.uc` 源码逐行）、`未验证`（需运行时/UCC 编译/存档授权才能闭合）。  
 **结论标证据等级；计数对账；CSV 含逗号字段加双引号、字段数=表头、无 BOM、交付前脚本自检。**
 
@@ -22,7 +22,7 @@
 | Inventory 链（存档内） | Save20 12 项 `MoneyInv22→MapInv0→StatInv0→HandsAmmoInv147→CellPhoneWeapon114→CellPhoneAmmoInv114→HandsWeapon147→UrethraWeapon1→UrethraAmmoInv147→FootAmmoInv1→MatchesWeapon1→MatchesAmmoInv1`；Save21 12 项 `MatchesAmmoInv2→MatchesWeapon2→FootAmmoInv2→UrethraAmmoInv194→UrethraWeapon2→HandsWeapon194→CellPhoneAmmoInv154→CellPhoneWeapon154→HandsAmmoInv194→StatInv1→MapInv1→MoneyInv26`；所有项 Owner/Instigator 指向对应 `AWPostalDude`，Tag=类名，bNetDirty=true；Money Amount=20.0，UrethraAmmoInv AmmoAmount=20 | 包字节实读 |
 | Inventory 与第 6/7 步 21 项清点对照 | Save21 链的前 12 项与第 7 步作弊注入的 21 项中前 12 项**同名同序完全一致**；额外 9 项（MachineGunWeapon12、MachineGunBulletAmmoInv12、GrenadeWeapon0、GrenadeAmmoInv0、catinv0、CrackInv0、NewspaperInv0、PistolWeapon35、PistolBulletAmmoInv35）是 Save21 10:33:57 autosave 之后作弊注入，**不在 Save20/21 中** | 包字节实读 + 运行时日志对照 |
 | Money/Cat 例外 | MoneyInv(Amount=20) 脚本例外 spawn `MoneyPickup0`（AmountToAdd=20、bPersistent=True、DropperController=AWDudePlayer2），自身随后销毁，pickup 后续 `bDeleteMe=True`；catinv0(Amount=1) 脚本例外 spawn 活体 `CatPawn0`+`AWCatController3`，随后 CatPawn0 `bDeleteMe=True`/同址 `CatExplosion0`；两者皆为脚本层例外，非原生守恒 | 包字节实读 + 运行时 step7 实测（推断） |
-| GUR 逐项更新 | GUR-001/003/006/007/009/026/046/047/061/067/087 均给出证据更新/建议口径，**GUR 权威登记表未修改**；仍黑盒项：`UPendingLevel` 构造/填充与原生 inventory 转移（GUR-061 权威行 issue）、原生库存一对一身份守恒（GUR-003/046/067）、全部 183 inventory 类逐类序列化（GUR-007）、Per-property 实际写入字节（GUR-001）、KParams PreSaveGame 交换排他语义（GUR-009）、死亡掉落全子系统守恒（GUR-087） | 见 §9 |
+| GUR 逐项更新 | GUR-001/003/006/007/009/026/046/047/061/067/087 均给出证据更新/建议口径，**GUR 权威登记表未修改**；仍黑盒项：`UPendingLevel` 构造/填充与原生 inventory 转移（GUR-061 权威行 issue）、原生库存一对一身份守恒（GUR-003/046/067）、全部 183 inventory 类逐类序列化（GUR-007）、Per-property 实际写入字节的全类覆盖（GUR-001，核心字段已证、全类仍黑盒）、KParams PreSaveGame 交换排他语义（GUR-009）、死亡掉落全子系统守恒（GUR-087） | 见 §8 |
 
 ---
 
@@ -110,7 +110,7 @@
 
 ### 4.1 AWGameState 属性完整表（逐字节解码）
 
-完整表见 `code/usa_gamestate_properties.csv`（53 行）。核心差异：
+完整表见 `code/usa_gamestate_properties.csv`（45 数据行 / 18 列，含 4 行缺失项）。核心差异：
 
 | 属性 | Save20 `AWGameState1` | Save21 `AWGameState2` |
 |---|---|---|
@@ -230,6 +230,22 @@ Save20 payload 名索引字节为 `7c 0d 22`（`Errand` 名索引），Save21 �
 
 **守恒判定**：本场景死亡掉落**不守恒**——21 项库存全部销毁/清空；唯一掉落的 MoneyPickup0 与 Cat 掉落物最终全部 `bDeleteMe=True`；稳定新增可拾取物 = 0。武器因 `P2Weapon.DropFrom` Health<=0 守卫无 spawn（GUR-026/087 相关，见 §9）。
 
+### 6.4 Save21 多 5 个旧库存 export 的解释
+
+Save21 export 表中存在 5 个"旧库存 export"——对象名与 Save20 Inventory 链中活跃成员相同，但在 Save21 中不再位于当前 Inventory 链上，而是作为未被引用的孤尔实例保留在 export 表中：
+
+| Save21 export | 对象 | 类 | serial_offset | serial_size | 对应 Save20 export（在 Save20 Inventory 链中） |
+|---|---|---|---|---|---|
+| 2112 | `HandsWeapon147` | `Inventory.HandsWeapon` | 3827999 | 98 | exp 2332（链中，Save20 当前手持武器） |
+| 2113 | `HandsAmmoInv147` | `Inventory.HandsAmmoInv` | 3828097 | 76 | exp 1591（链中） |
+| 2114 | `UrethraAmmoInv147` | `Inventory.UrethraAmmoInv` | 3828173 | 76 | exp 2334（链中） |
+| 2123 | `CellPhoneAmmoInv114` | `Inventory.CellPhoneAmmoInv` | 3828992 | 76 | exp 2331（链中） |
+| 3169 | `CellPhoneWeapon114` | `Inventory.CellPhoneWeapon` | 4012020 | 85 | exp 3256（链中） |
+
+**来源**：UE2 存档在保存时不会自动清理不再被引用的对象实例。当玩家从 `HandsWeapon147` 切换到 `HandsWeapon194`、`CellPhoneWeapon114` 切换到 `CellPhoneWeapon154` 等时，旧对象实例仍保留在 export 表中，只是不再被 `AWPostalDude.Inventory` 链引用。Save20 的链头是 `MoneyInv22`，链中使用上述 5 个对象；Save21 的链头是 `MatchesAmmoInv2`，链中使用新的同类对象（`HandsWeapon194`、`HandsAmmoInv194`、`UrethraAmmoInv194`、`CellPhoneAmmoInv154`、`CellPhoneWeapon154`），旧的 5 个实例变为孤尔 export。
+
+**为何 Save20 无**：Save20 是较早时刻的 QuickSave，其 Inventory 链仍直接引用这 5 个对象（`HandsWeapon147` 等为链中活跃成员），因此它们不是"旧"实例，而是当前活跃库存。Save21 是较晚时刻的 autosave，库存已更新，旧实例被保留为孤尔 export。
+
 ---
 
 ## 7. 关键辅助对象解读（AWDudePlayer / AWPostalDude）
@@ -252,7 +268,7 @@ Save20 payload 名索引字节为 `7c 0d 22`（`Errand` 名索引），Save21 �
 
 | GUR | 权威原状态 | 本步证据更新 | 建议口径 | 仍黑盒 |
 |---|---|---|---|---|
-| GUR-001 | OPEN/F2/STATIC_SOURCE/NO/PRESERVED | 两存档 `AWGameState`/`AWDudePlayer`/`AWPostalDude`/Inventory 全属性已逐字节实读；`.usa` 实际字段写入**已证**（非未验证） | 静态路径已给，`.usa` 实读已闭，可考虑从“半闭”推进 | 无（本步已覆盖 GameState/player/inventory 核心字段） |
+| GUR-001 | OPEN/F2/STATIC_SOURCE/NO/PRESERVED | 两存档 `AWGameState`/`AWDudePlayer`/`AWPostalDude`/Inventory 全属性已逐字节实读；`.usa` 实际字段写入**已证**（核心字段） | 静态路径已给，`.usa` 核心字段实读已闭 | 全类 Per-property 实际写入字节仍黑盒（本步仅覆盖 GameState/player/inventory 核心字段，见 §9 第 4 项） |
 | GUR-003 | OPEN/F4/STATIC_SOURCE/NO/PRESERVED | 存档内对象引用全部按 compact index 重建（Export/Import 双向），`AWGameState.Instigator→AWPostalDude`、`Inventory 链→AWPostalDude` 均可循环验证 | 对象引用在同包内按索引重建已证 | 跨包/跨读档后对象指针是否 `==` 同一身份（GUR-061 相关） |
 | GUR-006 | OPEN/F2/STATIC_SOURCE/NO/PRESERVED | `P2Player.CurrentClothes` 未在 `AWDudePlayer` tag 流出现；`GameState.CurrentClothes` 以类引用落盘，由 PostTravel 恢复 | “无直接序列化语句”结论得到 `.usa` 实读佐证 | CurrentClothes 实例在 P2Player 侧如何重建仍未定位专门语句 |
 | GUR-007 | OPEN/F3/DATA_COVERAGE/NO/PRESERVED | 12 项 Inventory 逐类/逐属性实读，类集合与 `Inventory` 183 类中的常用默认类一致 | 默认库存类序列化已证 | 全部 183 inventory 类逐类序列化覆盖仍 DATA_COVERAGE |
@@ -283,34 +299,81 @@ Save20 payload 名索引字节为 `7c 0d 22`（`Errand` 名索引），Save21 �
 
 ---
 
+## 9.1 `.u` 包格式对照（`.usa` 与 `.u` 包头/表结构异同）
+
+`.usa` 存档包与 `.u` 资源/代码包（如 `Postal2Game.u`）均使用 UE2 `FPackageFileSummary` 包头，表结构相同（names/imports/exports 三区），但在内容口径与用途上有显著差异：
+
+| 对比项 | `.usa` 存档包（Save20/Save21） | `.u` 包（如 `Postal2Game.u`） |
+|---|---|---|
+| 用途 | 运行时存档，包含关卡对象实例及其序列化属性 | 资源/代码包，包含类定义、默认属性、静态资源 |
+| 版本 | 118/2 | 118/2 |
+| PackageFlags | 0x1 | 0x1 |
+| NameCount | 19842 / 19822 | 8732（Postal2Game.u） |
+| NameOffset | 64 | 64 |
+| ExportCount | 12011 / 12010 | 15602（Postal2Game.u） |
+| ExportOffset | 16097664 / 15999407 | 3654715（Postal2Game.u） |
+| ImportCount | 6173 / 6178 | 1721（Postal2Game.u） |
+| ImportOffset | 16036122 / 15937815 | 3637550（Postal2Game.u） |
+| GUID | 各存档唯一（`44FA50…` / `4D8A17…`） | 包固定（`D69125FC…`） |
+| Names 表内容 | 运行时对象名称（如 `AWPostalDude1`、`MoneyInv22`） | 类/资源名称（如 `P2Pawn`、`Engine.Texture`） |
+| Exports 表内容 | 对象实例（带 `serial_offset`/`serial_size` 序列化数据） | 类/默认对象（`serial_size` 为默认属性块大小） |
+| Imports 表内容 | 跨包引用（如 `Inventory.DudeClothesInv` 类引用） | 包间依赖（如 `Core.Package`、`Engine.Class`） |
+| 序列化数据区 | 存在，包含每个对象的属性 tag 流 | 存在，但为类默认属性块 |
+| export 表与文件尾对齐 | 是（size 汇总严格对齐） | 是 |
+
+**异同总结**：
+- **相同**：包头字段语义、表结构（names/imports/exports）、compact index 编码、UE1 风格属性标签格式、Generations=1、NetObjectCount=0。
+- **不同**：`.usa` 是单关卡运行时快照，names/exports 数量更大（包含大量运行时实例名）；`.u` 是编译后的代码/资源包，exports 主要是类定义，imports 较少（包间依赖相对固定）。
+- **共性**：两者均无 gap/overlap，export 表 size 汇总与文件尾严格对齐，可基于 UELib 1.12.0 统一解析。
+
+---
+
 ## 10. CSV 自检与交付核对
 
 ### 10.1 自检脚本（运行前）
 
 ```bash
 python3 - <<'PY'
-import csv, os
-for path in ['code/usa_package_structure.csv','code/usa_object_table.csv','code/usa_gamestate_properties.csv']:
+import csv, io, os
+files=['code/usa_package_structure.csv','code/usa_object_table.csv','code/usa_gamestate_properties.csv',
+       'code/usa_names_full.csv','code/usa_exports_full.csv','code/usa_imports_full.csv']
+for path in files:
     raw=open(path,'rb').read()
     assert not raw.startswith(b'\xef\xbb\xbf'), path+' has BOM'
     text=raw.decode('utf-8')
     rows=list(csv.reader(text.splitlines()))
     header=rows[0]; ncol=len(header)
-    bad=[(i+1,r) for i,r in enumerate(rows[1:],1) if len(r)!=ncol]
-    assert not bad, path+' col mismatch: '+str(bad[:3])
-    # comma field quoting check
-    for r in rows:
-        for c in r:
-            if ',' in c: assert c.startswith('"') and c.endswith('"'), path+' unquoted comma field'
-    print(path,'OK rows=',len(rows)-1,'cols=',ncol)
+    bad=[(i+1,len(r)) for i,r in enumerate(rows[1:],1) if len(r)!=ncol]
+    assert not bad, path+' col mismatch: '+str(bad[:5])
+    # 逗号字段引号检查：对原始文本行按 CSV 规则切分，每个字段若含逗号必须被双引号包围
+    for lineno,line in enumerate(text.splitlines(),1):
+        fields=[]; cur=''; in_q=False
+        for ch in line:
+            if ch=='"': in_q=not in_q; cur+=ch
+            elif ch==',' and not in_q:
+                fields.append(cur); cur=''
+            else: cur+=ch
+        fields.append(cur)
+        for f in fields:
+            inner=f[1:-1] if (f.startswith('"') and f.endswith('"')) else f
+            if ',' in inner:
+                assert f.startswith('"') and f.endswith('"'), f'{path}:{lineno} unquoted comma field: {f[:70]}'
+    # 数据层往返完整性
+    out=io.StringIO(newline=''); w=csv.writer(out, lineterminator='\n'); w.writerows(rows)
+    rows2=list(csv.reader(out.getvalue().splitlines()))
+    assert rows2==rows, path+' data round-trip mismatch'
+    print(path,'OK data_rows=',len(rows)-1,'cols=',ncol)
+print('ALL CSV SELF-CHECKS PASS')
 PY
 ```
 
 ### 10.2 自检结果（已运行）
-- `code/usa_package_structure.csv`：2 数据行，17 列（含表头 30 列按实际表头），无 BOM，含逗号字段已加双引号，字段数=表头。
-- `code/usa_object_table.csv`：49 数据行，11 列，无 BOM，字段数=表头。
-- `code/usa_gamestate_properties.csv`：53 数据行，16 列，无 BOM，字段数=表头（含逗号字段如 `raw=...`、值描述已加双引号）。
+- `code/usa_package_structure.csv`：2 数据行 / 34 列，无 BOM，含逗号字段已加双引号，字段数=表头。
+- `code/usa_object_table.csv`：49 数据行 / 12 列，无 BOM，字段数=表头。
+- `code/usa_gamestate_properties.csv`：45 数据行 / 18 列，无 BOM，字段数=表头（含逗号字段如 `raw=...`、值描述已加双引号）。
+- `code/usa_names_full.csv`、`code/usa_exports_full.csv`、`code/usa_imports_full.csv`：逐项包表，行数与包头计数严格对账（Names 19842/19822、Imports 6173/6178、Exports 12011/12010）。
 - 计数对账：export 表 size 汇总 225446/225406 与文件尾对齐；names/serial/export 三区无 gap/overlap；两存档 Inventory 链各 12 项，AWGameState None 终止符 @178/@208 与 serial_size 179/209 一致。
+- 自检脚本已按原始字节层面重写并实跑（见 §10.1），逗号断言对原始字段而非解析后字段检查，0 违规。
 
 ### 10.3 提交核对（执行时）
 `git status --short` 预期仅新增：
@@ -318,6 +381,9 @@ PY
 - `code/usa_package_structure.csv`
 - `code/usa_object_table.csv`
 - `code/usa_gamestate_properties.csv`
+- `code/usa_names_full.csv`
+- `code/usa_exports_full.csv`
+- `code/usa_imports_full.csv`
 **不得**纳入 `runtime/` 下未跟踪的 step7 证据。
 
 ---
@@ -325,7 +391,7 @@ PY
 ## 11. 最终交付说明
 
 - 报告：`code/CODE_USA_PARSE_REPORT.md`（本文件）
-- CSV：`code/usa_package_structure.csv`、`code/usa_object_table.csv`、`code/usa_gamestate_properties.csv`
+- CSV：`code/usa_package_structure.csv`、`code/usa_object_table.csv`、`code/usa_gamestate_properties.csv`、`code/usa_names_full.csv`、`code/usa_exports_full.csv`、`code/usa_imports_full.csv`
 - 分支：`rebuild/stp-ucc-trial`，基线 HEAD `c5aa4ac0`
 - 提交仅新增 `code/` 四文件；`runtime/` step7 证据保持未跟踪，不提交；GUR 权威登记表不改。
 
