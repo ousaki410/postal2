@@ -1,0 +1,122 @@
+game_state_field,declaration_line,declaration,convert_status,convert_copy_lines,semantic_note
+bCheated,92,var travel private bool bCheated;		// if player used any cheat codes,COPIED,1826,
+bActuallyCheated,93,var travel private bool bActuallyCheated;	// xPatch: Since bCheated is set true by workshop I need this one to tell if player used actual cheat codes.,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+bMultiSegment,94,var travel private bool bMultiSegment;	// Speed runs only: set to true if PostLoadGame is ever called,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+PeopleKilled,95,var travel int PeopleKilled;		// total people player killed in game,COPIED,1827,
+ZombiesKilledOverall,96,var travel int ZombiesKilledOverall;,COPIED,1828,
+HeadsLopped,97,var travel int HeadsLopped;,COPIED,1829,
+LimbsHacked,98,var travel int LimbsHacked;,COPIED,1830,
+ZombiesResurrected,99,var travel int ZombiesResurrected;,COPIED,1831,
+CopsKilled,100,var travel int CopsKilled;			// total cops player killed in game,COPIED,1832,
+ElephantsKilled,101,var travel int ElephantsKilled;		// total elephants player killed in game,COPIED,1833,
+DogsKilled,102,var travel int DogsKilled;			// total dogs player killed in game,COPIED,1834,
+CatsKilled,103,var travel int CatsKilled;			// total cats player killed in game (includes ones used on guns),COPIED,1835,
+PistolHeadShot,104,var travel int PistolHeadShot;		// people that you snuck up behind to get a silent pistol head shot on,COPIED,1836,
+ShotgunHeadShot,105,"var travel int ShotgunHeadShot;		// people you shotgunned in the face, blowing up their heads",COPIED,1837,
+RifleHeadShot,106,var travel int RifleHeadShot;		// people you got a one-shot rifle kill on,COPIED,1838,
+CatsUsed,107,var travel int CatsUsed;			// cats you violated with your gun,COPIED,1839,
+MoneySpent,108,var travel int MoneySpent;			// money the player spent,COPIED,1840,
+PeeTotal,109,var travel int PeeTotal;			// 'gallons' of piss you peed. (divide by 10-ish),COPIED,1841,
+DoorsKicked,110,var travel int DoorsKicked;			// number of times you kicked a door in a game,COPIED,1842,
+TimesArrested,111,var travel int TimesArrested;		// number of times you've been arrested,COPIED,1843,
+DressedAsCop,112,var travel int DressedAsCop;		// number of times you impersonated a cop (dressed like him),COPIED,1844,
+DogsTrained,113,var travel int DogsTrained;			// number of dogs (non-unique) you trained,COPIED,1845,
+PeopleRoasted,114,var travel int PeopleRoasted;		// number of people killed by fire,COPIED,1846,
+CopsLuredByDonuts,115,var travel int CopsLuredByDonuts;	// Number of cops you've lured by dropping donuts,COPIED,1847,
+BaseballHeads,116,var travel int BaseballHeads;,COPIED,1848,
+FanaticsKilled,117,var travel int FanaticsKilled;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+ArmyKilled,118,var travel int ArmyKilled;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+ChainsawKills,119,var travel int ChainsawKills;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+bNightMode,120,"var travel bool bNightMode;			// If true, game is in ""night mode"", nighttime maps will be loaded if present (ngt-XXXXX.fuk)",NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+BirdsFlipped,121,var travel int BirdsFlipped;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+BaliStabs,123,var travel int BaliStabs;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+CheatCodesUsed,124,"var travel int CheatCodesUsed;		// Record how many too, let them be ashamed >:D",NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+TeleportedPawns,176,var travel array<TeleportedPawnInfo> TeleportedPawns;,COPIED,"1918,1919",
+VendorInfo,179,var travel array<PersistentVendorInfo> VendorInfo;,NOT_DIRECTLY_COPIED,,vendor state; not copied
+CompletedErrands,189,var travel array<SErrand> CompletedErrands;,COPIED,"1920,1921",
+ActivatedErrands,192,var travel array<SErrand> ActivatedErrands;,COPIED,"1922,1923",
+DeActivatedErrands,193,var travel array<SErrand> DeActivatedErrands;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+RevealedErrands,196,var travel array<SErrand> RevealedErrands;,COPIED,"1924,1925",
+RevealedLocationTex,197,var travel array<SErrand> RevealedLocationTex;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+LocationTexActivatedErrands,200,var travel array<SErrand> LocationTexActivatedErrands;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+LocationTexDeActivatedErrands,201,var travel array<SErrand> LocationTexDeActivatedErrands;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+CurrentHaters,212,var travel array<SHater> CurrentHaters;,COPIED,"1926,1927",
+bAddedNewHaters,217,var travel bool bAddedNewHaters;,COPIED,1849,
+CurrentDay,220,var travel int CurrentDay;,COPIED,1850,
+bChangeDayPostTravel,225,var travel bool bChangeDayPostTravel;,COPIED,1851,
+bChangeDayForDebug,226,var travel bool bChangeDayForDebug;,COPIED,1852,
+NextDay,227,var travel int NextDay;,COPIED,1853,
+ErrandsCompletedToday,230,var travel int ErrandsCompletedToday;,COPIED,1854,
+bFirstLevelOfGame,235,var travel bool bFirstLevelOfGame;,COPIED,1855,
+bFirstLevelOfDay,240,var travel bool bFirstLevelOfDay;,COPIED,1856,
+JailCellNumber,244,var travel int JailCellNumber;,COPIED,1857,
+LastJailCellNumber,245,var travel int LastJailCellNumber;,COPIED,1858,
+bLastLevelExitWasReal,249,var travel bool bLastLevelExitWasReal;,COPIED,1859,
+bShowGameInfo,252,var travel bool bShowGameInfo;,COPIED,1860,
+CopRadioTime,260,var travel float CopRadioTime;,COPIED,1861,
+bPlayerInCell,295,var travel bool bPlayerInCell;,COPIED,1862,
+bTakePlayerInventory,308,var travel bool bTakePlayerInventory;,COPIED,1863,
+bNiceDude,312,var travel bool bNiceDude;,COPIED,1864,
+LastWeaponGroupPee,318,var travel int LastWeaponGroupPee;		// Last weapon group we had before changing to the urethra.,COPIED,1865,
+LastWeaponOffsetPee,319,var travel int LastWeaponOffsetPee;		// specific weapon in the LastWeaponGroupPee we were using,COPIED,1866,
+LastWeaponGroupHands,320,var travel int LastWeaponGroupHands;		// Last weapon group we had before swapping to the hands.,COPIED,1867,
+LastWeaponOffsetHands,321,var travel int LastWeaponOffsetHands;		// specific weapon in the LastWeaponGroupHands we were using,COPIED,1868,
+LastSelectedInventoryGroup,324,var travel int LastSelectedInventoryGroup;,COPIED,1869,
+LastSelectedInventoryOffset,325,var travel int LastSelectedInventoryOffset;,COPIED,1870,
+CatnipUseTime,328,var travel float CatnipUseTime;,COPIED,1871,
+DualWieldUseTime,331,var travel float DualWieldUseTime;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+HudArmorClass,335,var travel class<Inventory> HudArmorClass;,COPIED,1872,
+bCheatGod,338,var travel bool bCheatGod;,COPIED,1873,
+bTheQuick,339,var travel bool bTheQuick;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+CheatGameSpeed,340,var travel float CheatGameSpeed;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+bMightyFoot,341,var travel bool bMightyFoot;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+bCopKilla,342,var travel bool bCopKilla;,COPIED,1904,
+bCharisma,343,var travel bool bCharisma;,COPIED,1905,
+bSuperMario,344,var travel bool bSuperMario;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+bSonicBoom,345,var travel bool bSonicBoom;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+bMoonMan,346,var travel bool bMoonMan;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+bDualWield,347,var travel bool bDualWield;,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+bEGameStart,350,var travel bool bEGameStart;,COPIED,1874,
+bNoHolidays,353,var travel bool bNoHolidays;,NOT_DIRECTLY_COPIED,,no-holidays flag; not copied
+bNoEDWeapons,356,var travel bool bNoEDWeapons;	// Classic Game,NOT_DIRECTLY_COPIED,,classic mode flag; not copied
+bForceMap,357,var travel bool bForceMap;		// for intro skip,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+bStartDayPostTravel,358,var travel bool bStartDayPostTravel;	// for starting new game from the selected day.,NOT_DIRECTLY_COPIED,,"xPatch selected-day flag; PostTravel reads, not copied by ConvertToNewGameState"
+StartDay,359,var travel int StartDay;				// keeps number of the day we started the game on (after we used day select option),NOT_DIRECTLY_COPIED,,xPatch selected-day start; handled by bStartDayPostTravel in PostTravel
+bPreGameMode,364,var travel bool bPreGameMode;,COPIED,1875,
+CurrentClothes,367,var travel class<Inventory> CurrentClothes;,COPIED,1876,
+InactiveInvHints,380,var travel array<int> InactiveInvHints;	// Numbers in here represent the inventory ranking,COPIED,"1930,1931",
+TimeSinceErrandCheck,384,var travel float TimeSinceErrandCheck;// Stored in P2Player--This is how long since the last time the player did something,COPIED,1877,
+MapReminderCount,388,var travel int	 MapReminderCount;	// Stored in P2Player--Number of times you've had to tell him about checking the map,COPIED,1878,
+bIsApocalypse,390,var travel bool  bIsApocalypse;		// It's the Apocalypse! If this is set that is.. happens after last errand,COPIED,1879,
+MostRecentGameSlot,395,var travel int	MostRecentGameSlot;	// Remembers the most recent slot,COPIED,1880,
+DemoTime,397,var travel float DemoTime;			// How much longer the demo can be played for (this play session),COPIED,1881,
+bGetsHeadShots,399,"var travel bool bGetsHeadShots;		// If true, bullets from the player pistol or machinegun will instantly kill people",COPIED,1882,
+GameDifficulty,402,var travel int  GameDifficulty;		// New Game difficulty. To be saved with each saved game seperately. Added in the,COPIED,1883,
+bLieberMode,406,"var travel bool bLieberMode;		// 1 if in Liebermode - NPCs won't get guns, just melee.",COPIED,1884,
+bHestonMode,407,"var travel bool bHestonMode;		// 1 if in Hestonmode - ALL NPC's get pistols, machine guns, or shotguns.",COPIED,1885,
+bTheyHateMeMode,408,var travel bool bTheyHateMeMode;	// 1 if in They Hate Me. All armed NPC's hate you.,COPIED,1886,
+bInsaneoMode,409,var travel bool bInsaneoMode;		// 1 if in Insaneo Mode. All NPC's get weapons of all varieties.,COPIED,1887,
+bLudicrousMode,410,var travel bool bLudicrousMode;		// 1 if in Ludicrous Mode. Same as Insaneo but adds a fuckton of guns,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+bExpertMode,411,"var travel bool bExpertMode;		// 1 if in Expert Mode. Only one autosave and one normal save allowed per level, and health pickups cannot be saved. Crack pickups turn into medkits.",COPIED,1888,
+bCustomMode,412,var travel bool bCustomMode;		// 1 if using a Custom Difficulty. Player chooses NPC difficulty plus any of the above flags.,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+bMeeleMode,415,var travel bool bMeeleMode;			// for Custom Difficulty,COPIED,1891,
+bHardLieberMode,416,var travel bool bHardLieberMode;	// for Custom Difficulty,COPIED,1892,
+bNukeMode,417,var travel bool bNukeMode;			// for Custom Difficulty,COPIED,1893,
+bVeteranMode,418,var travel bool bVeteranMode;		// Ludicrous Difficulty,COPIED,1890,
+bMasochistMode,419,var travel bool bMasochistMode;		// Ludicrous Difficulty,COPIED,1889,
+TimeElapsed,486,var travel float TimeElapsed;			// time elapsed in current game,COPIED,1894,
+TimeStart,487,var travel Vector TimeStart;			// real-world time start,NOT_DIRECTLY_COPIED,,real-world start timestamp; ConvertToNewGameState copies TimeElapsed only
+PreTravelTime,488,var travel Vector PreTravelTime;		// real-world time where we entered a loading zone,NOT_DIRECTLY_COPIED,,pre-travel timing; not copied
+TimeStop,489,var travel Vector TimeStop;				// real-world time stop,NOT_DIRECTLY_COPIED,,time stop state; not copied
+bUsedCheats,491,var travel private bool bUsedCheats;	// Using cheats at any time disqualifies this save from unlocking achievements.,NOT_DIRECTLY_COPIED,,not copied by ConvertToNewGameState; semantic requirement unverified
+bShovelEndingDQ,492,var travel bool bShovelEndingDQ;		// shovel ending disqualified? (if the dude fires any weapon other than the shovel or urethra),COPIED,1895,
+bReadMondayPaper,495,var travel bool bReadMondayPaper;,COPIED,1896,
+bReadTuesdayPaper,496,var travel bool bReadTuesdayPaper;,COPIED,1897,
+bReadWednesdayPaper,497,var travel bool bReadWednesdayPaper;,COPIED,1898,
+bReadThursdayPaper,498,var travel bool bReadThursdayPaper;,COPIED,1899,
+bReadFridayPaper,499,var travel bool bReadFridayPaper;,COPIED,1900,
+DressedAsGimp,504,"var travel int DressedAsGimp;	// for ""fabulous"" achievement",COPIED,1901,
+CrackSmoked,507,var travel int CrackSmoked;		// for Fear and Loathing,COPIED,1902,
+CatnipSmoked,508,var travel int CatnipSmoked;	// for Fear and Loathing,COPIED,1903,
+RandSeed,511,var travel int RandSeed;				// Chameleon randomizer for this game,COPIED,1907,
+GameStateVariables,555,var travel array<DynamicGameStateVariable> GameStateVariables;	// Various gamestate variables that can be defined dynamically by level designers.,NOT_DIRECTLY_COPIED,,dynamic level-designer variables; no copy in ConvertToNewGameState; runtime/level-specific semantics
