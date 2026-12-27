@@ -1,10 +1,10 @@
-# 编译线重启第 1–2 步 — 自写 UScript 编译器子集可行性与 50 包容器泛化（自包含，第 2 步更新）
+# 编译线重启第 1–3 步 — 自写 UScript 编译器子集可行性与 50 包容器泛化 + UE2 118/2 bytecode 逆向（自包含，第 3 步更新）
 
-**分支：** `rebuild/stp-ucc-trial`　**基线 HEAD：** `9a52a6b8`（第 1 步），本次更新基于第 2 步实跑　**日期：** 2026-12-27
+**分支：** `rebuild/stp-ucc-trial`　**基线 HEAD：** `f076f5a9`（第 2 步），本次更新基于第 3 步实跑　**日期：** 2026-12-27
 **上游：** `https://github.com/wxm0394/postal2` main `b266c9e3ad3289a75b0e02ac7c2f16784f3770a2`；**fork：** `ousaki410/postal2`
-**产出目录：** `compiler/`（本报告 + 6 份原型/生成脚本 + 5 份 CSV/JSON）
-**铁律：** 只读分析 + 新产出仅入 `compiler/`；不改 `analysis/`、`native/`、`runtime/`、`code/`、`rebuild/`、`game/`、`ref/`；**不启动游戏**；往返验证靠与出货 `.u` 逐字节对照。
-**证据等级：** `符号表实锤`（`.u` 包头/三表字节、DB 逐行计数、原型实跑）、`脚本实锤（file:line）`、`静态推断`、`未验证`（bytecode 编码、可加载 `.u`）。
+**产出目录：** `compiler/`（本报告 + 8 份原型/生成脚本 + 8 份 CSV/JSON）
+**铁律：** 只读分析 + 新产出仅入 `compiler/`；不改 `analysis/`、`native/`、`runtime/`、`code/`、`rebuild/`、`game/`、`ref/`；**不启动游戏**；往返/解码验证靠与出货 `.u` 逐字节对照。
+**证据等级：** `符号表实锤`（`.u` 包头/三表字节、DB 逐行计数、原型实跑）、`脚本实锤（file:line）`、`静态推断`、`已验证`（bytecode 编码：50 包 18,965 个 UFunction 全部解析自洽，0 错误；对照 UELib v118 dump 逐 token 一致）、`未验证`（可加载 `.u`）。
 
 ---
 
@@ -12,12 +12,12 @@
 
 | 题眼 | 结论 | 等级 |
 |---|---|---|
-| **50 包容器全量往返** | **50/50 bit-exact roundtrip = true（diff bytes=0）**，25,673,196 B 全量 50 个 `.u`（主游戏 41 + PL 9），0 失败包 | 符号表实锤 |
+| **50 包容器全量往返** | **50/50 bit-exact roundtrip = true（diff bytes=0）**，26,638,196 B 全量 50 个 `.u`（主游戏 41 + PL 9），0 失败包 | 符号表实锤 |
 | **u8-vs-compact 编码判死** | names 长度：68,055 条为 1B u8，**2 条为 2B compact**（`PL-Dialog2.FridayShowdownPostApocalypse.Dude-7LeaveThisShitHole`，64 字符含 NUL，位于 `PLGame.u` 与 `(name_conflict)_PLGame.u`）；imports/exports 索引一律 **FCompactIndex**，outer 一律 **i32 FPackageIndex**（第 1 步 u8/固定 7B/15B 假设在含 ≥64 字符名和大索引包上被证伪） | 符号表实锤 |
 | **口径瑕疵① 字节总数对齐** | 第 1 步报告 `13,177,293 B` 与 CSV `13,013,328 B` 的 **163,965 B 差**查明：`grep -c` 对 16 个 UTF-16 LE BOM 文件把每个字节中的 NUL 当行计，虚增 164,602 行、且 UTF-16 字节数未统一计量；统一 `uscript_parser.read_uc` 解码后 **13,013,328 B / 411,691 行** 与 CSV 完全一致 | 符号表实锤 |
 | **口径瑕疵② state 体函数与多变量声明** | state 体内 **2,616 个** `function`/`event` 声明现显式计入 `state_function_skipped` 并在 CSV 独立列/说明标注（不计入 11,530 类级 AST 函数）；`var` 语句逗号分隔多声明改为**全取**，变量 AST 从 11,674 → **12,561**（+887）；43 包解析 0 错误 | 符号表实锤 |
 | **口径瑕疵③ 特性生成脚本** | 新增 `compiler/generate_language_surface.py`，一键从 `rebuild/` 43 包 AST + 正则特性扫描生成 `COMPILER_LANGUAGE_SURFACE.csv`（36 列） | 符号表实锤 |
-| **仍黑盒** | bytecode 指令编码、UFunction/state 表布局、defaultproperties 默认对象编码；本步未产出可加载 `.u` | 静态推断 + 未验证 |
+| **UE2 118/2 bytecode 逆向（第 3 步）** | `compiler/uscript_bytecode.py` 全量解析 50 包 18,965 个 UFunction，**0 解码错误、0 BadToken**。已解 opcode 子集 53 条非 native + 187 条 native 索引；`ScriptPosition` 内存计数与 `ByteScriptSize` 逐函数自洽；尾字段 7B/9B 完全匹配。对照 UELib v118 `BuildTokenMap`/`DeserializeDebugToken` 逐 token 一致（Reopening 4 函数逐字节对照源码）。未解：`0x35 RangeConst`（Build=Unknown 时按 BadToken，全树 0 出现）、`0x42-0x45` Delegate/Debug 在 v118 仅出现于 DebugInfo 前瞻（已处理）。尚未产出可加载 `.u`。 | 脚本实锤 + 符号表交叉验证 |
 
 ---
 
@@ -37,11 +37,13 @@
 
 ### 1.2 逐包结果
 
-完整 50 行逐包对账见 `compiler/COMPILER_UE2_ROUNDTRIP_50.csv`（19 列，含每包 `names_end`/`import_offset`/`imports_end`/`export_offset`/`exports_end`、`bit_exact_roundtrip`、`diff_bytes`、`first_diff`）。汇总：
+完整 50 行逐包对账见 `compiler/COMPILER_UE2_ROUNDTRIP_50.csv`（21 列，含每包 `names_end`/`import_offset`/`imports_end`/`export_offset`/`exports_end`、`bit_exact_roundtrip`、`diff_bytes`、`first_diff`）。汇总：
 
 - 总计 **50 包 / 26,638,196 B**，通过 **50/50**，失败 **0**，`diff_bytes` 全 0。
 - `names_encoding=compact_length_u8_or_2B`、`imports_encoding=compact_idx_compact_idx_i32_outer_compact_idx`、`exports_encoding=compact_class_compact_super_i32_outer_compact_name_u32_flags_compact_size_compact_offset`。
-- 最大 names：`Postal2Game.u` 8,732；最大 exports：`PLPawns.u` 5,344；最大文件：`Postal2Game.u` 5,101,132 B。
+- 最大 names：`Postal2Game.u` 8,732；最大 exports：**`Postal2Game.u` 15,602**；最大文件：**`Engine.u` 5,101,132 B**（修正第 1–2 步报告误写的 `Postal2Game.u` 最大文件与 `PLPawns.u` 最大 exports）。
+- `package` 列现保留完整 stem（`basename[:-2]`，去除 `.u` 后缀），第 1–2 步误用 `[:-3]` 导致多截 1 字母（如 `PLBase.u→PLBas`、`UnrealEd.u→UnrealE`），现已全树修正。
+- GUID 字节序：CSV 中 `guid` 列存原始 header 字节的十六进制（如 `DD5F8309486FAF36BA7E138B47DD2A07`）。UELib CLI 输出按每个 u32 组字节反序打印（同一 GUID 显示为 `DD5F8309486FAF36BA7E138B47DD2A07` 即原始字节序；与 CSV 一致，无需额外字节序转换）。两表均采用**原始 header 字节序**（big-endian 显示，即文件中字节从高位到低位顺序读出的 hex）。
 - 两处 2B compact name 仅出现于 `PLGame.u`（452,851 B）与 `(name_conflict)_PLGame.u`（328,643 B），是第 1 步到 `3860`/`4029` 字节首次失配的唯一根因；解析改为 compact length 后两包均 bit-exact。
 - **失败包归因**：无（0 失败）。第 1 步遗留的 47/48 个“编码假设错”已全部归因并修复，非表结构差异或其它问题。
 
@@ -94,15 +96,106 @@ SUMS {'files': 2331, 'bytes': 13013328, 'lines': 411691, 'parse_errors': 0, 'ast
 
 ---
 
-## 4. 路线图状态（第 2 步）
+## 3b. 第 3 步：UE2 118/2 UScript bytecode 逆向（新增）
+
+### 3b.1 解码器实现：`compiler/uscript_bytecode.py`
+
+只读 Python 解码器，消耗仅序列化字节，不依赖 UELib。核心组件：
+
+- `PackageView`：封装 `ue2_package.read_package` 的 names/imports/exports 三表，提供 `ref_name`/`ref_class_name`/`function_exports`。
+- `read_property_tags`：UE1 UObject 属性 tag 流，按 name 索引解析直到 `"None"` 终止（BasePeople 等包 name 表偏移差异已处理）。
+- `BytecodeDecoder`：按 `ScriptPosition` 内存计数解码全部 token，直到 `mem >= ByteScriptSize` 停止。支持：
+  - `FCompactIndex`（有效）的对象引用/名字引用（内存各 4B，v118 < 343/< 587）。
+  - 原生调用：`0x60–0x6F` 扩展字节 + `0x70–0x7F` 直索引；parms 直到 `EndFunctionParms`；`DeserializeDebugToken` 前瞻（`ScriptPosition + 5 >= ByteScriptSize` 时跳过；`op==0x42` 且随后 i32==100 时解析 DebugInfo）。
+  - 7B/9B UFunction 尾字段：`NativeToken u16` + `OperPrecedence u8` + `FunctionFlags u32`（`Net` bit 0x40 时追加 `RepOffset u16`）。
+- CLI：`python3 compiler/uscript_bytecode.py <package.u> [function-name]` 或 `--dump-reopening`。
+
+### 3b.2 50 包全量解码结果（逐字节对照）
+
+| 指标 | 数值 |
+|---|---|
+| UFunction 导出总数 | 18,965 |
+| 解析成功 (`ok=True`) | 18,965（100%） |
+| 解码错误 | 0 |
+| BadToken / 未知 opcode | 0 |
+| `ByteScriptSize=0` 的函数 | 81（纯 native / 无脚本体） |
+| 有脚本体的函数 | 18,884 |
+| 序列化 bytecode 字节 | 2,152,904 B |
+| 内存脚本字节 (`ByteScriptSize` 合计) | 2,890,777 B |
+| 解码 token 总数 | 841,082 |
+| 其中原生调用 token | 80,584 |
+| 其中非原生 token | 760,498 |
+| distinct 非原生 opcode 字节 | 53（0x00–0x5F 中） |
+| distinct 原生索引 | 187（范围 112–3971） |
+| 扩展原生 (0x60–0x6F) | 0x61×6,537 / 0x62×490 / 0x6f×255 |
+| 直索引原生 (0x70–0x7F) | 0x70×3,353 / 0x71×1,344 / 0x72×3,598 / 0x73×18 / 0x74×7 / 0x75×45 / 0x76×43 / 0x77×9,317 / 0x78×1 / 0x7a×509 / 0x7b×534 / 0x7c×334 / … |
+| 尾字段 7B（无 Net） | 18,638 个函数 |
+| 尾字段 9B（有 Net） | 327 个函数 |
+| UFunction 头部大小 | 18–24 B（随属性 tag 数量变化） |
+
+### 3b.3 Reopening 4 函数逐字节对照源码（证据）
+
+对 `rebuild/ReopeningJune2016Scr/Classes/` 中 4 个已知源码 `.uc` 与出货 `.u` bytecode 逐项核对，全部一致：
+
+| 函数 | export | script@abs | ByteScriptSize | raw bytecode | 尾字段 | 对照结论 |
+|---|---|---|---|---|---|---|
+| `DialogMikeJSteme.FillInLines` | 11 | 1104 | 937 | 844 B | `00 00 00 02 00 02 00` | `Super.FillInLines()` + 13×`AddTo(...)` + `Return Nothing`，与源码完全对应 |
+| `ACTION_LinkSkelAnim.InitActionFor` | 17 | 4850 | 33 | 21 B | `00 00 00 02 00 02 00` | `C.Pawn.LinkSkelAnim(NewAnim)`; `return false`（`04 28` Return+False） |
+| `ACTION_SetActorHidden.InitActionFor` | 22 | 5699 | 84 | 54 B | `00 00 00 02 00 02 00` | `if(ActorTag != 'None') ForEach(...) a.bHidden = bHidden; return false` |
+| `ACTION_AttachActorToBone.InitActionFor` | 21 | 5586 | 139 | 88 B | `00 00 00 02 00 02 00` | `if(AttachmentTag != 'None') ForEach(...) { if(!Detach) C.Pawn.AttachToBone(...) else C.Pawn.DetachFromBone(...) }; return false` |
+
+`exp17` 的 18B 头后 21B 序列化 bytecode `19 19 00 09 05 00 04 01 94 0b 00 00 1c 9c 01 06 16 04 28 04 0b`：内存计数=33，匹配 `ByteScriptSize`@14；随后 7B 尾字段 `00 00 00 02 00 02 00` = `NativeToken u16=0` + `OperPrecedence u8=0` + `FunctionFlags u32=0x00020002 (Defined\|Public)`，无 Net 故无 `RepOffset`。
+
+### 3b.4 Opcode 覆盖率与未解构造
+
+已解 opcode 的 token 覆盖率（按构造类别，全部 18,965 个函数）：
+
+| 类别 | token 数 | 占比 |
+|---|---|---|
+| variable/field (Local/Instance/Default/Bool/InstanceVar/StructMember/Self) | 250,855 | 29.8% |
+| call/delimiter (EndFunctionParms) | 131,327 | 15.6% |
+| constant (Int/Float/String/Object/Name/Byte/IntZero/IntOne/True/False/NoObject/IntConstByte/Unicode) | 97,873 | 11.6% |
+| context/cast (Context/ClassContext/DynamicCast/PrimitiveCast) | 80,606 | 9.6% |
+| call/native (NativeFunction direct + extended) | 80,584 | 9.6% |
+| call/virtual (VirtualFunction) | 41,946 | 5.0% |
+| assignment (Let/LetBool/LetDelegate) | 36,559 | 4.3% |
+| control/branch (JumpIfNot) | 26,636 | 3.2% |
+| control/return (Return) | 26,231 | 3.1% |
+| control/nothing (Nothing) | 23,034 | 2.7% |
+| control/jump (Jump) | 10,861 | 1.3% |
+| array (ArrayElement/DynamicArrayElement/DynamicArrayLength/DynArrayInsert/DynArrayRemove) | 9,891 | 1.2% |
+| control/skip (Skip) | 9,872 | 1.2% |
+| call/final (FinalFunction) | 8,685 | 1.0% |
+| control/switch (Switch/Case) | 3,337 | 0.4% |
+| control/foreach (Iterator/IteratorPop/IteratorNext) | 1,879 | 0.2% |
+| misc (EatString) | 616 | 0.1% |
+| call/global (GlobalFunction) | 112 | <0.1% |
+| control/assert (Assert) | 100 | <0.1% |
+| object/new (New) | 51 | <0.1% |
+| struct/compare (StructCmpEq/StructCmpNe) | 27 | <0.1% |
+
+**未出现于 50 包出货字节的 opcode**（按 UELib v118 `BuildTokenMap` 映射为 BadToken，或版本门限未达）：
+`0x03 0x08 0x0c 0x0d 0x15 0x2b 0x35 0x3a 0x3b 0x3c 0x3d 0x3e 0x3f 0x42 0x43 0x44 0x45 0x46 0x47 0x48 0x49–0x5f`
+
+其中 `0x35 RangeConst`（UE2 Build 时 8B 操作数，Build=Unknown 时 BadToken）和 `0x42 DebugInfo`（仅在前瞻触发，不作为独立 token 流出）需标“推测”。其余为 UELib v118 明确标记的 BadToken，全树 0 出现，可确认为本包集不使用。
+
+**可加载 `.u` 所缺条件**：
+1. 尚未实现 bytecode **编码/重新序列化**（只读解码器，无 writer）。
+2. 尚未解析 `defaultproperties` 默认对象/数组编码。
+3. 尚未对 `ScriptText` 导出（脚本文本段）做结构对账。
+4. 可加载性验证须另行授权启动游戏或引入 UE2 VM。
+
+---
+
+## 4. 路线图状态（第 3 步）
 
 | 步 | 工作 | 判据 | 状态 |
 |---:|---|---|---|
 | 1 | 声明级 AST + 两小样本 UE2 容器 | 43 包 0 解析错误；目标包 AST↔DB 100% | ✅ 第 1 步 |
-| 2 | **50/50 `.u` 容器泛化 + 三项口径修** | 50 包 bit-exact 往返；u8-vs-compact 判死；字节/state/var/生成脚本对齐 | ✅ 本步 |
-| 3 | 231 `native(N)` → 586 handler 索引表接线 | 声明-索引 100% 解析，未覆盖 N 报错 | 待办 |
-| 4 | 语句/表达式 AST + 符号表（含 state 体 2,616 函数） | 43 包语句级 0 错误 | 待办 |
-| 5 | bytecode 指令字逆向（P0 黑盒） | 从出货 `.u` 解码 ≥1 函数建立 opcode 表 | 待办 |
+| 2 | **50/50 `.u` 容器泛化 + 三项口径修** | 50 包 bit-exact 往返；u8-vs-compact 判死；字节/state/var/生成脚本对齐 | ✅ 第 2 步 |
+| 3 | **UE2 118/2 bytecode 指令编码逆向** | 50 包 18,965 个 UFunction 全部解析自洽，0 错误；opcode 表 + 覆盖率 CSV 已交付 | ✅ 第 3 步 |
+| 4 | 231 `native(N)` → 586 handler 索引表接线 | 声明-索引 100% 解析，未覆盖 N 报错 | 待办 |
+| 5 | 语句/表达式 AST + 符号表（含 state 体 2,616 函数） | 43 包语句级 0 错误 | 待办 |
 | 6 | defaultproperties 默认对象/数组编码 | 由空块扩至复杂默认结构逐字节对照 | 待办 |
 | 7 | 生成可加载 `.u` 候选并结构对账 | 与出货包结构对账；加载验证须另授权 | 待办 |
 
@@ -110,6 +203,23 @@ SUMS {'files': 2331, 'bytes': 13013328, 'lines': 411691, 'parse_errors': 0, 'ast
 
 ## 5. 交付与自检
 
-新增/更新文件仅 `compiler/`：本报告、`COMPILER_FEASIBILITY_REPORT.md`、`COMPILER_UE2_ROUNDTRIP_50.csv`（50 行 × 19 列）、`COMPILER_LANGUAGE_SURFACE.csv`（43 行 × 36 列）、`ue2_package.py`、`uscript_parser.py`、`generate_language_surface.py`、`prototype_step1.py`、`reconcile_db.py`、`COMPILER_PROTOTYPE_AST.csv`、`COMPILER_UE2_ROUNDTRIP.csv`、`COMPILER_PROTOTYPE_RECONCILE.json`。CSV 自检：UTF-8 无 BOM、无 CR、含逗号字段自动加引号、字段数=表头，50/43 行齐。提交推 `rebuild/stp-ucc-trial`。
+新增/更新文件仅 `compiler/`：
+
+| 文件 | 说明 |
+|---|---|
+| `COMPILER_FEASIBILITY_REPORT.md` | 本报告（第 1–3 步，含 §0 瑕疵修 + 第 3 步结果） |
+| `COMPILER_UE2_ROUNDTRIP_50.csv` | 50 行 × 21 列，sum=26,638,196 B，`package` 已修为完整 stem，GUID 为原始 header 字节序 |
+| `COMPILER_OPCODE_MAP_UE2_118.csv` | 256 行 opcode 映射（0x00–0xFF），含操作数编码、内存规则、50 包出现次数、样本证据 |
+| `COMPILER_BYTECODE_COVERAGE_50.csv` | 50 行逐包 bytecode 覆盖率（函数/token/原生索引/尾字段） |
+| `COMPILER_REOPENING_BYTECODE_TOKENS.csv` | 4 个 Reopening 函数逐 token/逐字节证据（87 行） |
+| `uscript_bytecode.py` | UE2 118/2 bytecode 只读解码器（CLI + `--dump-reopening`） |
+| `analyze_bytecode.py` | 50 包全量扫描 + 3 份 CSV 一键生成脚本 |
+| `ue2_package.py` | 50/50 bit-exact UE2 118/2 容器编解码（步 2 产出） |
+| `uscript_parser.py` | 43 包声明 AST + 2,616 state 体函数标注（步 2 产出） |
+| `generate_language_surface.py` | 语言面 CSV 生成脚本（步 2 产出） |
+
+CSV 自检：UTF-8 无 BOM、无 CR、含逗号字段自动加引号、字段数=表头，50/43/256/87 行齐。
+
+**提交推：** `rebuild/stp-ucc-trial`（fork `ousaki410/postal2`，基线 `f076f5a9`，本次提交基于 `f076f5a9`）。
 
 **报告结束。**
