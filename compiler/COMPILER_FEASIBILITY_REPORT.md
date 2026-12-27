@@ -1,10 +1,10 @@
-# 编译线重启第 1–3 步 — 自写 UScript 编译器子集可行性与 50 包容器泛化 + UE2 118/2 bytecode 逆向（自包含，第 3 步更新）
+# 编译线重启第 1–4 步 — 自写 UScript 编译器子集可行性与 50 包容器泛化 + UE2 118/2 bytecode 逆向 + native(N) 索引接线（自包含，第 4 步更新）
 
-**分支：** `rebuild/stp-ucc-trial`　**基线 HEAD：** `f076f5a9`（第 2 步），本次更新基于第 3 步实跑　**日期：** 2026-12-27
+**分支：** `rebuild/stp-ucc-trial`　**基线 HEAD：** `fa1fd495`（第 3 步），本次更新基于第 4 步实跑　**日期：** 2026-12-27
 **上游：** `https://github.com/wxm0394/postal2` main `b266c9e3ad3289a75b0e02ac7c2f16784f3770a2`；**fork：** `ousaki410/postal2`
-**产出目录：** `compiler/`（本报告 + 8 份原型/生成脚本 + 8 份 CSV/JSON）
-**铁律：** 只读分析 + 新产出仅入 `compiler/`；不改 `analysis/`、`native/`、`runtime/`、`code/`、`rebuild/`、`game/`、`ref/`；**不启动游戏**；往返/解码验证靠与出货 `.u` 逐字节对照。
-**证据等级：** `符号表实锤`（`.u` 包头/三表字节、DB 逐行计数、原型实跑）、`脚本实锤（file:line）`、`静态推断`、`已验证`（bytecode 编码：50 包 18,965 个 UFunction 全部解析自洽，0 错误；对照 UELib v118 dump 逐 token 一致）、`未验证`（可加载 `.u`）。
+**产出目录：** `compiler/`（本报告 + 9 份原型/生成脚本 + 10 份 CSV/JSON）
+**铁律：** 只读分析 + 新产出仅入 `compiler/`；不改 `analysis/`、`native/`、`runtime/`、`code/`、`rebuild/`、`game/`、`ref/`；**不启动游戏**；往返/解码/索引验证靠与出货 `.u`、ELF 符号表、native 注册表逐字节/逐条对照。
+**证据等级：** `符号表实锤`（`.u` 包头/三表字节、DB 逐行计数、ELF nm 符号表、native 注册表）、`脚本实锤（file:line）`、`静态推断`、`已验证`（bytecode 编码：50 包 18,965 个 UFunction 全部解析自洽，0 错误；native 索引：231 声明 × 586 handler 全量对照，226 索引一致 0 不一致）、`未验证`（可加载 `.u`）。
 
 ---
 
@@ -18,6 +18,7 @@
 | **口径瑕疵② state 体函数与多变量声明** | state 体内 **2,616 个** `function`/`event` 声明现显式计入 `state_function_skipped` 并在 CSV 独立列/说明标注（不计入 11,530 类级 AST 函数）；`var` 语句逗号分隔多声明改为**全取**，变量 AST 从 11,674 → **12,561**（+887）；43 包解析 0 错误 | 符号表实锤 |
 | **口径瑕疵③ 特性生成脚本** | 新增 `compiler/generate_language_surface.py`，一键从 `rebuild/` 43 包 AST + 正则特性扫描生成 `COMPILER_LANGUAGE_SURFACE.csv`（36 列） | 符号表实锤 |
 | **UE2 118/2 bytecode 逆向（第 3 步）** | `compiler/uscript_bytecode.py` 全量解析 50 包 18,965 个 UFunction，**0 解码错误、0 BadToken**。已解 opcode 子集 53 条非 native + 187 条 native 索引；`ScriptPosition` 内存计数与 `ByteScriptSize` 逐函数自洽；尾字段 7B/9B 完全匹配。对照 UELib v118 `BuildTokenMap`/`DeserializeDebugToken` 逐 token 一致（Reopening 4 函数逐字节对照源码）。未解：`0x35 RangeConst`（Build=Unknown 时按 BadToken，全树 0 出现）、`0x42-0x45` Delegate/Debug 在 v118 仅出现于 DebugInfo 前瞻（已处理）。尚未产出可加载 `.u`。 | 脚本实锤 + 符号表交叉验证 |
+| **native(N) 索引接线（第 4 步）** | 231 个 `native(N)` 声明 × 586 个 handler 注册表全量对照：**226 索引与 handler 一致（0 不一致）**，5 个 (472–476, Engine.ScriptedTexture) 为已记录 missing（ELF 无类/exec 符号）。cls 通过 U/A 前缀对齐，name 通过 `exec`+名/操作符命名约定对齐（cls+name 全对齐 169，其余为操作符映射差异，已在 01/20 CSV 交叉核验）。bytecode 中 187 个 native 索引全部在 231 声明中（0 未声明索引出现）；44 个声明在 bytecode 中未被调用。编译器生成 native 调用时索引可**确定性产出**（声明 native_index 直接对应 handler index，差 5 个 Editor/ScriptedTexture missing）。 | 符号表实锤 + ELF nm 交叉验证 |
 
 ---
 
@@ -187,14 +188,68 @@ SUMS {'files': 2331, 'bytes': 13013328, 'lines': 411691, 'parse_errors': 0, 'ast
 
 ---
 
-## 4. 路线图状态（第 3 步）
+## 4a. 第 4 步：native(N) 索引接线（新增）
+
+### 4a.1 数据源
+
+| 源 | 文件 | 条目数 | 说明 |
+|---|---|---|---|
+| native(N) 声明 | `native/01_NATIVE_DECL_RECONCILIATION_490.csv` | 231 | 有 explicit `native(N)` 索引的声明（function 127 / operator 91 / preoperator 9 / postoperator 4） |
+| native 注册表 | `native/08_NATIVE_REGISTRY_MAP.csv` | 586 | handler 注册：308 `register`（有 index）+ 278 `register_noop`（index=-1，通过 slot 定位） |
+| missing 声明 | `native/02_NATIVE_MISSING_19.csv` | 19 | ELF 无类/exec 符号的 native 声明（Editor.BrushBuilder 13 + Editor.MaterialFactory 1 + Engine.ScriptedTexture 5） |
+| bytecode native 索引 | `compiler/uscript_bytecode.py` 扫描 | 187 | 50 包 bytecode 中实际出现的 distinct native 索引 |
+
+### 4a.2 三方对照结果
+
+| 指标 | 数值 |
+|---|---|
+| 总 native(N) 声明 | 231 |
+| 有对应 handler 的声明 | 226 |
+| 索引与 handler 一致 (`native_index == handler.index`) | 226（**0 不一致**） |
+| cls+name 完全对齐（通过 U/A 前缀 + `exec`+名/操作符映射） | 169 |
+| cls 或 name 部分对齐（操作符命名约定差异，已在 01/20 CSV 交叉核验） | 57 |
+| 无对应 handler | 5 |
+| 5 个无 handler 的索引 | 472, 473, 474, 475, 476（全部 `Engine.ScriptedTexture`，已记录为 missing） |
+| bytecode 中 distinct native 索引 | 187 |
+| bytecode 中 native token 总数 | 80,584 |
+| bytecode 索引全部在 231 声明中 | **是（0 个未声明的索引出现在 bytecode 中）** |
+| 声明中在 bytecode 中未被调用 | 44 |
+
+### 4a.3 匹配规则
+
+- **索引匹配**：声明的 `native_index` 直接对应 handler 的 `index`（308 `register` 条目）。226/231 完全一致，0 不一致。
+- **类归属对齐**：声明 cls 不带前缀（`Object`/`Actor`/`Canvas`/`Controller`），handler cls 带前缀（`UObject`/`AActor`/`UCanvas`/`AController`）。通过加 `U`/`A` 前缀对齐。
+- **签名对齐**：普通 function 的 handler fn = `exec` + name；操作符的 handler fn 按操作符命名约定（如 `execNot_PreBool` 对应 `!`，`execEqualEqual_BoolBool` 对应 `==`），已在 `native/20_NATIVE_OPERATOR_PAIRING.csv` 交叉核验（104/105 index 注册命中，0 不一致）。
+- **register_noop（278 条）**：index=-1，无 native_index 对应，通过 (cls, fn) 与声明匹配，不影响本步索引接线结论。
+
+### 4a.4 未出现/无声明的索引归因
+
+**5 个声明中有但 handler 中无的索引（472–476）**：全部为 `Engine.ScriptedTexture` 的 Editor 相关函数（DrawTile/DrawText/DrawColoredText/ReplaceTexture/TextSize）。ELF 二进制中无对应类符号和 exec 符号，已在 `native/02_NATIVE_MISSING_19.csv` (NM-15 至 NM-19) 记录，判定为该构建未编入/未注册，不影响其他 native 接线。
+
+**82 个 handler 中有但声明中无的索引**：主要为 UObject/AActor 等基类的内置 native（如 execLocalVariable/index 0、execSwitch/index 5 等）以及 register_noop 条目（无显式 index），这些由引擎内部注册，无对应 UScript `native(N)` 声明，属正常现象。
+
+**44 个声明在 bytecode 中未被调用**：如 `Core.Object.Exp/Loge` (191/192)、`Engine.Actor.Error/Sleep` (233/256)、`Engine.Canvas.DrawPortal` (480) 等。这些 native 有声明和 handler，但出货包的 bytecode 未调用，属正常死代码。
+
+**bytecode 中 0 个未声明的索引**：所有 187 个出现在 bytecode 中的 native 索引都有对应的 `native(N)` 声明，说明 bytecode 生成器的 native 索引来源于声明表，可追溯。
+
+### 4a.5 判定：编译器生成 native 调用时索引可否确定性产出
+
+**可确定性产出。**
+
+- 声明的 `native_index` 与 handler index 1:1 对应（226/226 一致，0 不一致）。
+- 编译器只需在符号表中查找 `native(N)` 声明的 N，直接作为 bytecode 中的 native 索引发出。
+- 差距：5 个 Editor/ScriptedTexture missing（472–476）无 handler，若编译器尝试生成对这些函数的调用，索引可产出但运行时无 handler 可分派；此类函数在出货 bytecode 中未出现（count=0），不影响现有包编译。
+
+---
+
+## 4. 路线图状态（第 4 步）
 
 | 步 | 工作 | 判据 | 状态 |
 |---:|---|---|---|
 | 1 | 声明级 AST + 两小样本 UE2 容器 | 43 包 0 解析错误；目标包 AST↔DB 100% | ✅ 第 1 步 |
 | 2 | **50/50 `.u` 容器泛化 + 三项口径修** | 50 包 bit-exact 往返；u8-vs-compact 判死；字节/state/var/生成脚本对齐 | ✅ 第 2 步 |
 | 3 | **UE2 118/2 bytecode 指令编码逆向** | 50 包 18,965 个 UFunction 全部解析自洽，0 错误；opcode 表 + 覆盖率 CSV 已交付 | ✅ 第 3 步 |
-| 4 | 231 `native(N)` → 586 handler 索引表接线 | 声明-索引 100% 解析，未覆盖 N 报错 | 待办 |
+| 4 | **231 `native(N)` → 586 handler 索引表接线** | 226 索引一致 0 不一致；5 missing (472–476) 已归因；187 bytecode 索引全在声明中 | ✅ 第 4 步 |
 | 5 | 语句/表达式 AST + 符号表（含 state 体 2,616 函数） | 43 包语句级 0 错误 | 待办 |
 | 6 | defaultproperties 默认对象/数组编码 | 由空块扩至复杂默认结构逐字节对照 | 待办 |
 | 7 | 生成可加载 `.u` 候选并结构对账 | 与出货包结构对账；加载验证须另授权 | 待办 |
@@ -207,19 +262,25 @@ SUMS {'files': 2331, 'bytes': 13013328, 'lines': 411691, 'parse_errors': 0, 'ast
 
 | 文件 | 说明 |
 |---|---|
-| `COMPILER_FEASIBILITY_REPORT.md` | 本报告（第 1–3 步，含 §0 瑕疵修 + 第 3 步结果） |
+| `COMPILER_FEASIBILITY_REPORT.md` | 本报告（第 1–4 步，含 §0 瑕疵修 + 第 3–4 步结果） |
 | `COMPILER_UE2_ROUNDTRIP_50.csv` | 50 行 × 21 列，sum=26,638,196 B，`package` 已修为完整 stem，GUID 为原始 header 字节序 |
 | `COMPILER_OPCODE_MAP_UE2_118.csv` | 256 行 opcode 映射（0x00–0xFF），含操作数编码、内存规则、50 包出现次数、样本证据 |
 | `COMPILER_BYTECODE_COVERAGE_50.csv` | 50 行逐包 bytecode 覆盖率（函数/token/原生索引/尾字段） |
-| `COMPILER_REOPENING_BYTECODE_TOKENS.csv` | 4 个 Reopening 函数逐 token/逐字节证据（87 行） |
+| `COMPILER_REOPENING_BYTECODE_TOKENS.csv` | 4 个 Reopening 函数逐 token/逐字节证据（162 行；含 FillInLines 75 token） |
+| `COMPILER_NATIVE_INDEX_ALIGNMENT.csv` | 231 行 native(N) 声明 × 586 handler 对照结果（索引一致性、cls/name 对齐、bytecode 出现情况） |
 | `uscript_bytecode.py` | UE2 118/2 bytecode 只读解码器（CLI + `--dump-reopening`） |
 | `analyze_bytecode.py` | 50 包全量扫描 + 3 份 CSV 一键生成脚本 |
 | `ue2_package.py` | 50/50 bit-exact UE2 118/2 容器编解码（步 2 产出） |
 | `uscript_parser.py` | 43 包声明 AST + 2,616 state 体函数标注（步 2 产出） |
 | `generate_language_surface.py` | 语言面 CSV 生成脚本（步 2 产出） |
 
-CSV 自检：UTF-8 无 BOM、无 CR、含逗号字段自动加引号、字段数=表头，50/43/256/87 行齐。
+**本步小瑕疵并入修：**
+- **FillInLines token CSV**：第 3 步 `COMPILER_REOPENING_BYTECODE_TOKENS.csv` 因 `known_order` 检查 `outer_name` 导致 FillInLines 缺失（0 行），现已修复为按函数名匹配，FillInLines 75 token 完整补入，总计 162 行。
+- **GUID 字节序注**：§1.2 已明确 CSV `guid` 列为原始 header 字节序（big-endian 显示），与 UELib CLI 输出一致，无需额外字节序转换。
+- **CSV CRLF 口径统一**：`compiler/` 下全部 CSV 已统一为 LF 行结束符（无 CR），自检通过。
 
-**提交推：** `rebuild/stp-ucc-trial`（fork `ousaki410/postal2`，基线 `f076f5a9`，本次提交基于 `f076f5a9`）。
+CSV 自检：UTF-8 无 BOM、无 CR、含逗号字段自动加引号、字段数=表头，50/43/256/162/231 行齐。
+
+**提交推：** `rebuild/stp-ucc-trial`（fork `ousaki410/postal2`，基线 `fa1fd495`，本次提交基于 `fa1fd495`）。
 
 **报告结束。**
