@@ -46,6 +46,7 @@ class ClassDecl:
     structs:list=field(default_factory=list); vars:list=field(default_factory=list)
     functions:list=field(default_factory=list); states:list=field(default_factory=list)
     replication:bool=False; defaultproperties:bool=False; cpptext:bool=False
+    state_functions_skipped:int=0
 
 MODIFIERS={'simulated','static','native','final','exec','event','singular','iterator',
            'latent','private','protected','const','abstract','notplaceable','placeable',
@@ -98,7 +99,8 @@ def _parse_var_group(src,toks,i,j,cls,line):
         if x.text in ('(','['): depth+=1; continue
         if x.text in (')',']'): depth-=1; continue
         if depth==0 and x.kind=='IDENT': names.append(x.text)
-    for nm in names[:1]:  # take primary declarator; multi-var groups rarely used
+    # Phase-2 fix #2: capture ALL comma-separated declarators in one var statement
+    for nm in names:
         cls.vars.append(VarDecl(name=nm,typ=typ,flags=flags,line=line,raw=_raw(src,toks,i,j)))
 
 def read_uc(path):
@@ -110,6 +112,7 @@ def read_uc(path):
 def parse_file(path):
     src=read_uc(path)
     toks=lex(src); n=len(toks); cls=None; i=0
+    state_body_ranges=[]
     while i<n:
         t=toks[i]
         if t.kind!='IDENT': i+=1; continue
@@ -163,8 +166,11 @@ def parse_file(path):
             j=i+1; ret=''
             if j<n and toks[j].kind=='IDENT' and toks[j].text not in MODIFIERS and not (j+1<n and toks[j+1].text=='('):
                 ret=toks[j].text; j+=1
-            if j>=n or toks[j].kind!='IDENT': i+=1; continue
-            fname=toks[j].text; j+=1
+            if j<n and toks[j].text=='(' and ret=='':
+                fname=toks[i+1].text; ret=''; j=i+2
+            elif j<n and toks[j].kind=='IDENT':
+                fname=toks[j].text; j+=1
+            else: i+=1; continue
             p=j
             while p<n and toks[p].text!='(' and toks[p].text not in (';','{'): p+=1
             if p<n and toks[p].text=='(': q=skip_paren(toks,p); params=_raw(src,toks,p,q)
@@ -174,13 +180,28 @@ def parse_file(path):
             mods=[x.text for x in toks[i+1:p] if x.kind=='IDENT' and x.text in MODIFIERS]
             nidx=_find_native_index(toks,i,h)
             bl=0
+            header_start=i
+            in_state = any(a<=header_start<b for a,b in state_body_ranges)
             if h<n and toks[h].text=='{':
-                try: e=skip_brace(toks,h); bl=toks[e-1].line-toks[h].line+1; i=e
-                except SyntaxError: bl=0; i=h+1
+                e=skip_brace(toks,h)
+                bl=0 if in_state else toks[e-1].line-toks[h].line+1
+                if in_state:
+                    # skip only this function's body; continue scanning remaining state-body declarations
+                    i=h+1
+                    while i<e:
+                        if toks[i].kind=='IDENT' and (toks[i].text=='state' or (toks[i].text=='auto' and i+1<n and toks[i+1].text=='state')):
+                            break
+                        if toks[i].kind=='IDENT' and toks[i].text in ('function','event'):
+                            break
+                        i+=1
+                else: i=e
             else: i=h+1
-            cls.functions.append(FuncDecl(name=fname,ret=ret,modifiers=mods,params=params,line=t.line,body_line_count=bl,native_index=nidx))
+            if in_state:
+                cls.state_functions_skipped+=1
+            else:
+                cls.functions.append(FuncDecl(name=fname,ret=ret,modifiers=mods,params=params,line=t.line,body_line_count=bl,native_index=nidx))
             continue
-        if w=='state' or (w=='auto' and i+1<n and toks[i+1].text=='state'):
+        if (w=='state' or (w=='auto' and i+1<n and toks[i+1].text=='state')) and cls is not None:
             j=i+2 if w=='auto' else i+1
             sname=toks[j].text if j<n and toks[j].kind=='IDENT' else ''
             k=j+1
@@ -188,7 +209,8 @@ def parse_file(path):
             if k<n and toks[k].text=='{':
                 e=skip_brace(toks,k); mods=[x.text for x in toks[j+1:k] if x.kind=='IDENT' and x.text in MODIFIERS]
                 cls.states.append(StateDecl(name=sname,modifiers=mods,line=t.line,ignores=[],functions=[]))
-                i=e; continue
+                state_body_ranges.append((k,e))
+                i=k+1; continue
         if w in ('replication','defaultproperties','cpptext'):
             j=i+1
             while j<n and toks[j].text not in ('{',';'): j+=1
@@ -223,7 +245,9 @@ def to_rows(pkg):
         for v in c.vars: rows.append(dict(kind='var',package=pkg['package'],name=v.name,parent=c.name,line=v.line,file=c.file,extra=v.typ+(' ['+','.join(v.flags)+']' if v.flags else '')))
         for f in c.functions: rows.append(dict(kind='function',package=pkg['package'],name=f.name,parent=c.name,line=f.line,file=c.file,extra=('native(%d)'%f.native_index if f.native_index else 'script')+';ret='+f.ret+';body_lines='+str(f.body_line_count)))
         for s in c.states: rows.append(dict(kind='state',package=pkg['package'],name=s.name,parent=c.name,line=s.line,file=c.file,extra=';'.join(s.modifiers)))
-        if c.replication: rows.append(dict(kind='replication',package=pkg['package'],name='replication',parent=c.name,line=0,file=c.file,extra=''))
+        for _ in range(c.state_functions_skipped): rows.append(dict(kind='state_function_skipped',package=pkg['package'],name='(state body function)',parent=c.name,line=0,file=c.file,extra='not counted in AST class/function rows'))
+        if c.replication:
+            rows.append(dict(kind='replication',package=pkg['package'],name='replication',parent=c.name,line=0,file=c.file,extra=''))
         if c.defaultproperties: rows.append(dict(kind='defaultproperties',package=pkg['package'],name='defaultproperties',parent=c.name,line=0,file=c.file,extra=''))
     return rows
 
