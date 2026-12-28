@@ -1,0 +1,13 @@
+category,file,line,count,detail,status
+truncated_defaultproperties,/home/ou/Projects/postal_rebuilt/rebuild/FPSGame/Classes/ACTION_NavigationPoint.uc,111,1,line 111: defaultproperties block truncated at EOF (missing '}'); recovered leniently,WARNING_LENIENT_RECOVERY
+truncated_defaultproperties,/home/ou/Projects/postal_rebuilt/rebuild/Shell/Classes/MenuAchievementList.uc,437,1,line 437: defaultproperties block truncated at EOF (missing '}'); recovered leniently,WARNING_LENIENT_RECOVERY
+parse_failure_none,(all 2331 files),,0,0 files failed; 0 unrecognized syntax constructs; strict errors=0,OK
+cpptext_opaque,(corpus),,43,"C++ blocks skipped as raw text (not UScript AST), balanced braces",TOLERATED
+preprocessor_directive,(corpus),,196,"#exec / #ifdef / #include kept as DirectiveDecl, not expanded",TOLERATED
+defaultproperties_raw_entries,(corpus),,34635,defaultproperties tolerant entry scan; Begin/End Object counted,TOLERATED
+inline_enum_var,(corpus),,48,var inline enum declarations materialized in AST,TOLERATED
+inline_struct_var,(corpus),,2,var inline struct declarations materialized in AST,TOLERATED
+local_const_stmt,(corpus),,76,function-local const declarations,TOLERATED
+typed_object_literal,(corpus),,238,Texture'...'/Sound'...' style typed literals,TOLERATED
+empty_call_arg,(corpus),,1883,"empty actual parameters such as spawn(class,,,Loc)",TOLERATED
+truncated_defaultproperties,(corpus),,2,physical EOF truncation without closing brace; lenient recovery with explicit warnings,TOLERATED

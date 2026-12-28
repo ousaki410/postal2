@@ -95,8 +95,8 @@ def mem_rule(op, kind):
         0x39: "1 + 1 (CastOpCode) + nested", 0x3A: "1",
         0x3B: "1 + nested x3", 0x3C: "1 + nested x3", 0x3D: "1 + nested x3",
         0x3E: "1 + nested x3", 0x3F: "1",
-        0x40: "1 + nested x2 + optional DebugInfo",
-        0x41: "1 + nested x2 + optional DebugInfo",
+        0x40: "1 + nested x3 + optional DebugInfo",
+        0x41: "1 + nested x3 + optional DebugInfo",
         0x42: "1 + 13", 0x43: "1 + 4 (object ref) + 4 (FName) + nested parms + optional DebugInfo",
         0x44: "1 + 4 (FName)", 0x45: "1 + nested x2", 0x46: "1",
         0x47: "1", 0x48: "1 + nested + 2 + nested + 2 + nested",
@@ -257,7 +257,7 @@ def main(argv):
     ]
     opcode_path = os.path.join(OUT_DIR, "COMPILER_OPCODE_MAP_UE2_118.csv")
     with open(opcode_path, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=opcode_fields)
+        w = csv.DictWriter(f, fieldnames=opcode_fields, lineterminator="\n")
         w.writeheader()
         for op in range(256):
             if 0x60 <= op < 0x70:
@@ -321,7 +321,7 @@ def main(argv):
     cov_fields = list(coverage_rows[0].keys())
     cov_path = os.path.join(OUT_DIR, "COMPILER_BYTECODE_COVERAGE_50.csv")
     with open(cov_path, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=cov_fields)
+        w = csv.DictWriter(f, fieldnames=cov_fields, lineterminator="\n")
         w.writeheader()
         w.writerows(coverage_rows)
 
@@ -333,13 +333,17 @@ def main(argv):
         "token_name", "operands_summary", "storage_hex",
     ]
     reo_path = os.path.join(OUT_DIR, "COMPILER_REOPENING_BYTECODE_TOKENS.csv")
-    known_order = {"FillInLines": 0, "ACTION_LinkSkelAnim": 1,
-                   "ACTION_SetActorHidden": 2, "ACTION_AttachActorToBone": 3}
+    known_order = {
+        ("DialogMikeJSteme", "FillInLines"): 0,
+        ("ACTION_LinkSkelAnim", "InitActionFor"): 1,
+        ("ACTION_SetActorHidden", "InitActionFor"): 2,
+        ("ACTION_AttachActorToBone", "InitActionFor"): 3,
+    }
     with open(reo_path, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=reo_fields)
+        w = csv.DictWriter(f, fieldnames=reo_fields, lineterminator="\n")
         w.writeheader()
         for pkg, fr, t in all_tokens_reopening:
-            if fr["outer_name"] not in known_order:
+            if (fr["outer_name"], fr["function"]) not in known_order:
                 continue
             parts = []
             for k in ("object_ref", "object_name", "object_class", "object_kind",

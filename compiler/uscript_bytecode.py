@@ -478,7 +478,7 @@ class BytecodeDecoder:
                 self.mem += MEM_OBJECT_REF
                 tok["object_ref"] = idx
                 tok["object_name"] = self.pkg.ref_name(idx)
-                tok["object_class"] = self.pkg.ref_class_name(idx)
+                tok["object_class"] = self.pkg.ref_target_class_name(idx)
                 tok["object_kind"] = self.pkg.ref_raw(idx)["kind"]
             elif op == 0x04:
                 self._child(tok)
@@ -575,7 +575,7 @@ class BytecodeDecoder:
                 self.mem += MEM_OBJECT_REF
                 tok["object_ref"] = idx
                 tok["object_name"] = self.pkg.ref_name(idx)
-                tok["object_class"] = self.pkg.ref_class_name(idx)
+                tok["object_class"] = self.pkg.ref_target_class_name(idx)
                 tok["object_kind"] = self.pkg.ref_raw(idx)["kind"]
                 self._parms(tok)
                 self._maybe_debug(tok)
@@ -594,7 +594,7 @@ class BytecodeDecoder:
                 self.mem += MEM_OBJECT_REF
                 tok["object_ref"] = idx
                 tok["object_name"] = self.pkg.ref_name(idx)
-                tok["object_class"] = self.pkg.ref_class_name(idx)
+                tok["object_class"] = self.pkg.ref_target_class_name(idx)
                 tok["object_kind"] = self.pkg.ref_raw(idx)["kind"]
             elif op == 0x21:
                 ni = self.rd.compact()
@@ -659,7 +659,7 @@ class BytecodeDecoder:
                 # UELib DynamicArrayInsert/Remove: Array, Param1, Param2;
                 # no EFP or skip size in v118 (both were added at v>Huxley),
                 # then DeserializeDebugToken lookahead.
-                self._child(tok); self._child(tok)
+                self._child(tok); self._child(tok); self._child(tok)
                 self._maybe_debug(tok)
             elif op == 0x42:
                 tok["version"] = self.rd.i32(); self.mem += 4
@@ -759,7 +759,7 @@ def parse_function(pkg: PackageView, export_idx: int, range_const=False):
         script_buf = buf[header_end:]
         dec = BytecodeDecoder(pkg, script_buf, byte_script_size,
                               range_const=range_const)
-        tokens = dec.decode() if byte_script_size > 0 or True else []
+        tokens = dec.decode()
         bytecode_raw_end = dec.rd.p
         res.update({
             "tokens": tokens,

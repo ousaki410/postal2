@@ -1,0 +1,45 @@
+package,ast_class_funcs,ast_state_funcs,ast_operators,ast_func_total,db_func_rows,db_operator_rows,exact_matched,case_insensitive_matched,ast_only,db_only,note
+AIPack,328,575,0,903,1501,0,903,903,0,598,DB-only rows = inherited state-function expansions
+AWEffects,12,3,0,15,15,0,15,15,0,0,
+AWGame,0,0,0,0,0,0,0,0,0,0,DB absent (rebuild-only package)
+AWInventory,185,46,0,231,258,0,229,231,2,29,DB-only rows = inherited state-function expansions
+AWPStuff,132,33,0,165,165,0,165,165,0,0,
+AWPStuffToo,1,0,0,1,1,0,1,1,0,0,
+AWPawns,360,169,0,529,660,0,526,529,3,134,DB-only rows = inherited state-function expansions
+AWShell,14,2,0,16,16,0,16,16,0,0,
+AWWrapGame,0,0,0,0,0,0,0,0,0,0,DB absent (rebuild-only package)
+BaseFX,98,13,0,111,111,0,111,111,0,0,
+BasePeople,445,82,0,527,560,0,526,527,1,34,DB-only rows = inherited state-function expansions
+Core,89,0,101,89,89,101,89,89,0,0,
+EDStuff,176,57,0,233,252,0,232,233,1,20,DB-only rows = inherited state-function expansions
+Editor,37,0,0,37,37,0,37,37,0,0,
+Engine,1403,219,4,1622,1645,4,1605,1622,17,40,DB-only rows = inherited state-function expansions
+FPSGame,449,60,0,509,509,0,496,509,13,13,
+FX,330,92,0,422,427,0,418,422,4,9,DB-only rows = inherited state-function expansions
+FX2,13,7,0,20,20,0,19,20,1,1,
+Fire,0,0,0,0,0,0,0,0,0,0,DB absent (rebuild-only package)
+GameTypes,440,13,0,453,461,0,450,453,3,11,DB-only rows = inherited state-function expansions
+Inventory,684,229,0,913,983,0,904,913,9,79,DB-only rows = inherited state-function expansions
+IpDrv,71,0,0,71,73,0,71,71,0,2,DB-only rows = inherited state-function expansions
+MoreGame,118,16,0,134,134,0,133,134,1,1,
+MultiBase,503,144,0,647,661,0,604,647,43,57,DB-only rows = inherited state-function expansions
+MultiGame,130,3,0,133,133,0,128,133,5,5,
+MultiStuff,42,7,0,49,51,0,48,49,1,3,DB-only rows = inherited state-function expansions
+P2R,19,3,0,22,22,0,22,22,0,0,
+People,252,58,0,310,398,0,310,310,0,88,DB-only rows = inherited state-function expansions
+Postal2Extras,174,10,0,184,190,0,183,184,1,7,DB-only rows = inherited state-function expansions
+Postal2Game,2059,692,0,2751,4087,0,2735,2751,16,1352,DB-only rows = inherited state-function expansions
+Postal2Holidays,311,120,0,431,431,0,431,431,0,0,
+PostalArcade,40,3,0,43,43,0,43,43,0,0,
+ReopeningJune2016Scr,4,0,0,4,4,0,4,4,0,0,
+Setup,0,0,0,0,0,0,0,0,0,0,DB absent (rebuild-only package)
+Shell,921,9,0,930,930,0,921,930,9,9,
+UBrowser,425,10,0,435,435,0,421,435,14,14,
+UDebugMenu,78,2,0,80,80,0,80,80,0,0,
+UTBrowser,196,0,0,196,196,0,196,196,0,0,
+UTServerAdmin,60,0,0,60,60,0,60,60,0,0,
+UWeb,47,0,0,47,47,0,47,47,0,0,
+UWindow,797,8,0,805,805,0,785,805,20,20,
+UnrealEd,0,0,0,0,0,0,0,0,0,0,DB absent (rebuild-only package)
+WorkshopSample,44,2,0,46,0,0,0,0,46,0,DB absent (rebuild-only package)
+TOTAL,11487,2687,105,14174,16490,105,13964,14128,210,2526,43 rebuild packages; operator rows counted separately (105 AST = 92 DB operator + 13 DB unknown)

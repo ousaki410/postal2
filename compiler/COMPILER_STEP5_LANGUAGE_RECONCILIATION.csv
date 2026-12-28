@@ -1,0 +1,23 @@
+metric,old_language_surface,ast_truth,delta,explanation
+files,2330,2331,1,old parser returned None on capitalized Class keyword; AST counts 1 file/class
+ast_classes,2330,2331,1,+1 rebuild/FX2/Classes/MuzzleFlashCatBlood.uc (capitalized Class)
+ast_functions_class_nonoperator,11530,11487,-43,"-71 functions inside capitalized State blocks reclassified to state scope +28 real function declarations missed by old parser (case-insensitive Function, class</array</dotted return types)"
+state_function_skipped,2616,2687,71,+71 functions moved from old class count (capitalized State blocks not recognized by old parser)
+function_total_nonoperator,14146,14174,28,"old 11,530 + 2,616 = 14,146 -> AST 11,487 + 2,687 = 14,174 (+28 newly recognized class declarations)"
+operator_decl,92,105,13,AST operator/preoperator/postoperator = 92 + 9 + 4 = 105; old counted only operator(92)
+ast_states,1312,1343,31,+31 capitalized State headers missed by old parser
+ast_vars,12561,12552,-9,"-70 spurious type tokens in class<>/array</dotted var lines +61 real vars missed by old parser (51 inline enum/struct, 10 var(Group) type Name)"
+ast_consts,2249,2249,0,0
+ast_enums_standalone,102,102,0,0
+enums_inline,0,49,49,48 var-inline + 1 struct-inline enum; old parser did not count inline enum declarations
+ast_structs_standalone,181,181,0,0
+structs_inline,0,2,2,2 var-inline structs; old parser did not count inline structs
+struct_fields,0,859,859,struct member fields (new AST detail)
+defaultproperties,2156,2166,10,+10 capitalized DefaultProperties blocks missed by old parser
+replication,64,64,0,0
+cpptext,43,43,0,0
+native_index,231,231,0,0 (matches native/01 231 declarations)
+stmt_total,0,137651,137651,new statement AST nodes
+expr_total,0,561539,561539,new expression AST nodes
+parse_errors,0,0,0,0 strict errors; 2 lenient truncated-defaultproperties warnings
+warnings,0,2,2,2 physically truncated defaultproperties blocks recovered leniently

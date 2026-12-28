@@ -63,8 +63,8 @@ opcode_hex,opcode_dec,token_name,operands_encoding,memory_size_rule,observed_cou
 0x3d,61,DelegateFunctionCmpEq,"nested expr x3 (Left, Right, End)",1 + nested x3,0,0,0,,,,,,,,,,,implemented per UELib v118; 0 occurrences in 50 shipped packages (not byte-exercised)
 0x3e,62,DelegateFunctionCmpNe,"nested expr x3 (Left, Right, End)",1 + nested x3,0,0,0,,,,,,,,,,,implemented per UELib v118; 0 occurrences in 50 shipped packages (not byte-exercised)
 0x3f,63,EmptyDelegate,none,1,0,0,0,,,,,,,,,,,implemented per UELib v118; 0 occurrences in 50 shipped packages (not byte-exercised)
-0x40,64,DynamicArrayInsert,nested array expr; nested param1; nested param2; debug lookahead,1 + nested x2 + optional DebugInfo,205,142,25,(name_conflict)_PLGame.u,PopulateNormalFiringNodes,MountedWeaponPawnController,624,30,76074,8,12,40 01 42 01 37 01 42 01,,
-0x41,65,DynamicArrayRemove,nested array expr; nested param1; nested param2; debug lookahead,1 + nested x2 + optional DebugInfo,88,73,18,PLBase.u,RemoveRider,PLMover,93,36,7673,5,11,41 01 01 00 0d,,
+0x40,64,DynamicArrayInsert,nested array expr; nested param1; nested param2; debug lookahead,1 + nested x3 + optional DebugInfo,205,142,25,(name_conflict)_PLGame.u,PopulateNormalFiringNodes,MountedWeaponPawnController,624,30,76074,9,13,40 01 42 01 37 01 42 01 26,,
+0x41,65,DynamicArrayRemove,nested array expr; nested param1; nested param2; debug lookahead,1 + nested x3 + optional DebugInfo,88,73,18,PLBase.u,RemoveRider,PLMover,93,36,7673,6,12,41 01 01 00 0d 26,,
 0x42,66,DebugInfo,i32 Version; i32 Line; i32 TextPos; u8 DebugOpCode; mem+13,1 + 13,0,0,0,,,,,,,,,,,implemented per UELib v118; 0 occurrences in 50 shipped packages (not byte-exercised)
 0x43,67,DelegateFunction,compact object ref (delegate UProperty); compact FName; parms; debug lookahead,1 + 4 (object ref) + 4 (FName) + nested parms + optional DebugInfo,0,0,0,,,,,,,,,,,implemented per UELib v118; 0 occurrences in 50 shipped packages (not byte-exercised)
 0x44,68,DelegateProperty,compact FName (v118 <611: no field object),1 + 4 (FName),0,0,0,,,,,,,,,,,implemented per UELib v118; 0 occurrences in 50 shipped packages (not byte-exercised)
